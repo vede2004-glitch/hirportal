@@ -1,0 +1,181 @@
+import raw from "@/data/news.json";
+import { newsSlug } from "@/lib/news-slug";
+
+export type NewsSource = { source: string; title: string; link: string };
+
+type RawItem = {
+  group_id: string;
+  tags?: string[] | null;
+  category?: string | null;
+  image: string | null;
+  is_synthesized: boolean;
+  /** A hírfájl jelöli az egyetlen kiemelt (hero) cikket: `is_top_hero: true`. */
+  is_top_hero?: boolean | null;
+  /** A backend által adott toplista-helyezés (1, 2, 3…), vagy null, ha nincs a toplistán. */
+  top_rank?: number | null;
+  sources_count?: number | undefined;
+  sources: NewsSource[];
+  published_at?: number | null;
+  // Lapos magyar mezők
+  title_hu?: string;
+  lead_hu?: string;
+  content_hu?: string;
+};
+
+export type NewsItem = Omit<RawItem, "title_hu" | "lead_hu" | "content_hu" | "category"> & {
+  // Magyar alapértelmezések (kereséshez, AI-hoz, SEO-hoz)
+  title: string;
+  lead: string;
+  content: string;
+  category: string;
+  is_top_hero: boolean;
+  top_rank: number | null;
+};
+
+export const CATEGORIES = ["Általános", "Politika", "Gazdaság", "Sport", "Kultúra", "Bulvár"] as const;
+export const ALL = "Összes hír";
+
+const normCategory = (c?: string | null) => {
+  const key = (c ?? "").trim();
+  const hit = CATEGORIES.find((k) => k.toLocaleLowerCase("hu") === key.toLocaleLowerCase("hu"));
+  return hit ?? "Általános";
+};
+
+const clean = (s?: string) => (s ?? "").replace(/\.{3,}$/, "…");
+
+// Ha nincs published_at, a group_id-ben lévő unix időbélyeget használjuk (group_<ts>_<n>)
+const tsFromId = (id: string) => {
+  const m = /_(\d{9,11})_/.exec(id);
+  return m ? Number(m[1]) : null;
+};
+
+/** Címke URL-barát alakja: kisbetű, ékezet nélkül, kötőjellel. */
+export function tagSlug(tag: string) {
+  return tag.replace(/^#/, "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+}
+
+/** Címkéből olvasható felirat: "orban-aron" → "Orban Aron". */
+export const tagLabel = (tag: string) => tag.split("-").filter(Boolean).map((w) => w.charAt(0).toLocaleUpperCase("hu") + w.slice(1)).join(" ");
+
+/** A friss (24 órás) cikkek, amelyek a címkét viselik; az archívumot a címkeoldal teszi hozzá. */
+export const newsByTag = (tag: string) => news.filter((n) => n.tags?.includes(tag));
+
+/** Hírgyűjtő címkéi tisztítva; ha nincsenek, a téma lesz a címke (mint a STIRIX-en). */
+export function normalizeTags(tags: unknown, category: string): string[] {
+  const list = Array.isArray(tags) ? tags.filter((t): t is string => typeof t === "string").map(tagSlug).filter(Boolean) : [];
+  const unique = [...new Set(list)];
+  return unique.length ? unique : [tagSlug(category)].filter(Boolean);
+}
+
+function normalize(r: RawItem): NewsItem {
+  return {
+    group_id: r.group_id,
+    tags: normalizeTags(r.tags, normCategory(r.category)),
+    image: r.image,
+    is_synthesized: r.is_synthesized,
+    is_top_hero: r.is_top_hero === true,
+    top_rank: typeof r.top_rank === "number" && r.top_rank > 0 ? r.top_rank : null,
+    sources_count: r.sources_count,
+    sources: r.sources || [],
+    published_at: r.published_at ?? tsFromId(r.group_id),
+    title: r.title_hu ?? "",
+    lead: clean(r.lead_hu),
+    content: r.content_hu ?? "",
+    category: normCategory(r.category),
+  };
+}
+
+/** Nyers news.json → NewsItem lista. Az élő frissítés is ezzel dolgozik. */
+export function normalizeNewsList(input: unknown): NewsItem[] {
+  if (!Array.isArray(input)) return [];
+  return (input as RawItem[]).filter((r) => r && typeof r.group_id === "string").map(normalize);
+}
+
+export const news = normalizeNewsList(raw);
+
+// A) csoportosított, AI által összefűzött hírek (2+ forrás)
+export const synthesized = news.filter((n) => n.is_synthesized);
+
+// B) egyedi, egyforrású hírek → élő idősáv
+export const singles = news
+  .filter((n) => !n.is_synthesized)
+  .sort((a, b) => (b.published_at ?? 0) - (a.published_at ?? 0));
+
+
+export function timeAgo(ts: number | null | undefined) {
+  if (!ts) return "Friss";
+  const min = Math.max(1, Math.round((Date.now() / 1000 - ts) / 60));
+  if (min < 60) return `${min} perce`;
+  const h = Math.round(min / 60);
+  return h < 24 ? `${h} órája` : `${Math.round(h / 24)} napja`;
+}
+
+/** Pontos dátum + időpont magyar idő szerint, pl. „okt. 5. 14:20" (szerveren és böngészőben ugyanaz). */
+export function formatDate(ts: number | null | undefined) {
+  if (!ts) return "";
+  return new Date(ts * 1000).toLocaleString("hu-HU", {
+    month: "short", day: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Budapest",
+  });
+}
+
+export const RECENT_HOURS = 12;
+/** Igaz, ha a hír az elmúlt 24 órában jelent meg (dátum nélküli hír frissnek számít).
+ *  Szándékosan csak egy paramétert vesz: a `.filter(isRecent)` hívásnál a filter az elem
+ *  indexét adná át második argumentumként, ami egy korábbi `now` paraméterrel felülírta
+ *  volna a Date.now()-t, és minden hír átment volna a szűrőn. */
+export const isRecent = (n: NewsItem) =>
+  !n.published_at || Date.now() / 1000 - n.published_at <= RECENT_HOURS * 3600;
+
+export const getNews = (id: string) => news.find((n) => n.group_id === id) ?? news.find((n) => newsSlug(n) === id);
+
+/** Relevancia: több forrás + AI összefűzés előre, azon belül frissebb előre. */
+export const byRelevanceCmp = (a: NewsItem, b: NewsItem) =>
+  ((b.sources_count ?? b.sources.length) + (b.is_synthesized ? 1 : 0)) - ((a.sources_count ?? a.sources.length) + (a.is_synthesized ? 1 : 0)) ||
+  (b.published_at ?? 0) - (a.published_at ?? 0);
+
+// ---------------------------------------------------------------------------
+// Élő frissítés: a böngésző a kiszolgált news.json tartalmát használja, ha az
+// újabb, mint ami a betöltött Oldalba be van égetve. A listákat helyben cseréljük
+// le, így a már nyitott oldalak újrarajzolódnak.
+// ---------------------------------------------------------------------------
+export type NewsMeta = { count: number; latest: number; synthesized: number };
+
+const metaOf = (items: NewsItem[]): NewsMeta => ({
+  count: items.length,
+  latest: items.reduce((m, n) => Math.max(m, n.published_at ?? 0), 0),
+  synthesized: items.filter((n) => n.is_synthesized).length,
+});
+
+/** A build időpontjában ismert hír-adatok – enélkül újabbat fogadunk el. */
+export const bundledNewsMeta = metaOf(news);
+
+let newsVersion = 0;
+const newsListeners = new Set<() => void>();
+
+/** Irányított újrarajzolás: a komponensek ezzel figyelik a hírlistákat. */
+export const subscribeNews = (fn: () => void) => {
+  newsListeners.add(fn);
+  return () => {
+    newsListeners.delete(fn);
+  };
+};
+export const getNewsVersion = () => newsVersion;
+
+/**
+ * Friss hír-adatok beültetése a már exportált listákba.
+ * Csak akkor fogadja el, ha a kapott lista valóban újabb, mint a beépített.
+ */
+export function applyLiveNews(items: NewsItem[]): boolean {
+  if (!items.length) return false;
+  const next = metaOf(items);
+  const current = metaOf(news);
+  if (next.latest <= current.latest && next.count <= current.count) return false;
+
+  news.splice(0, news.length, ...items);
+  synthesized.splice(0, synthesized.length, ...news.filter((n) => n.is_synthesized));
+  singles.splice(0, singles.length, ...news.filter((n) => !n.is_synthesized).sort((a, b) => (b.published_at ?? 0) - (a.published_at ?? 0)));
+
+  newsVersion++;
+  for (const fn of newsListeners) fn();
+  return true;
+}
