@@ -1,10 +1,261 @@
 {
   "kod": "hu",
-  "nev": "HIREKX.hu",
-  "domain": "hirekx.hu",
+  "nyelv": "hu",
   "nyelvek": [
     "hu"
   ],
+  "nev": "HIREKX.hu",
+  "domain": "hirekx.hu",
+  "domainek": {
+    "hu": "hirekx.hu"
+  },
   "idozona": "Europe/Budapest",
-  "repo": "vede2004-glitch/hirportal"
+  "repo": "vede2004-glitch/hirportal",
+  "kategoriak": [
+    "Általános",
+    "Politika",
+    "Gazdaság",
+    "Sport",
+    "Kultúra",
+    "Bulvár"
+  ],
+  "szovegek": {},
+  "forrasok": [
+    [
+      "Index",
+      "https://index.hu"
+    ],
+    [
+      "Telex",
+      "https://telex.hu"
+    ],
+    [
+      "444.hu",
+      "https://444.hu"
+    ],
+    [
+      "Híradó.hu (MTI)",
+      "https://hirado.hu"
+    ],
+    [
+      "Magyar Nemzet",
+      "https://magyarnemzet.hu"
+    ],
+    [
+      "Mandiner",
+      "https://mandiner.hu"
+    ],
+    [
+      "ATV",
+      "https://www.atv.hu"
+    ],
+    [
+      "Magyar Narancs",
+      "https://magyarnarancs.hu"
+    ],
+    [
+      "Szeretlek Magyarország",
+      "https://www.szeretlekmagyarorszag.hu"
+    ],
+    [
+      "Vadhajtások",
+      "https://www.vadhajtasok.hu"
+    ],
+    [
+      "Magyar Jelen",
+      "https://magyarjelen.hu"
+    ],
+    [
+      "Konfront",
+      "https://konfront.hu"
+    ],
+    [
+      "Hír TV",
+      "https://hirtv.origo.hu"
+    ],
+    [
+      "Infostart",
+      "https://infostart.hu"
+    ],
+    [
+      "RTL.hu",
+      "https://rtl.hu"
+    ],
+    [
+      "Ellenpólus",
+      "https://ellenpolus.hu"
+    ],
+    [
+      "Origo",
+      "https://www.origo.hu"
+    ],
+    [
+      "Portfolio",
+      "https://www.portfolio.hu"
+    ],
+    [
+      "Világgazdaság",
+      "https://www.vg.hu"
+    ],
+    [
+      "Nemzeti Sport",
+      "https://www.nemzetisport.hu"
+    ],
+    [
+      "M4 Sport",
+      "https://m4sport.hu"
+    ],
+    [
+      "HWSW",
+      "https://www.hwsw.hu"
+    ],
+    [
+      "Prohardver",
+      "https://prohardver.hu"
+    ],
+    [
+      "HVG",
+      "https://hvg.hu"
+    ],
+    [
+      "Rakéta.hu",
+      "https://raketa.hu"
+    ],
+    [
+      "PC World",
+      "https://pcworld.hu"
+    ],
+    [
+      "Blikk",
+      "https://www.blikk.hu"
+    ],
+    [
+      "Bors",
+      "https://borsonline.origo.hu"
+    ],
+    [
+      "Femina",
+      "https://femina.hu"
+    ],
+    [
+      "Ripost",
+      "https://ripost.hu"
+    ],
+    [
+      "NLC (Nők Lapja Café)",
+      "https://nlc.hu"
+    ],
+    [
+      "24.hu",
+      "https://24.hu"
+    ],
+    [
+      "Magyar Hang",
+      "https://hang.hu"
+    ],
+    [
+      "ZAOL (Zala)",
+      "https://www.zaol.hu"
+    ],
+    [
+      "HAON (Hajdú-Bihar)",
+      "https://www.haon.hu"
+    ],
+    [
+      "Délmagyar (Csongrád)",
+      "https://www.delmagyar.hu"
+    ],
+    [
+      "BAMA (Baranya)",
+      "https://www.bama.hu"
+    ],
+    [
+      "Kisalföld (Győr)",
+      "https://www.kisalfold.hu"
+    ],
+    [
+      "BOON (Borsod)",
+      "https://www.boon.hu"
+    ],
+    [
+      "BAON (Bács-Kiskun)",
+      "https://www.baon.hu"
+    ],
+    [
+      "BEOL (Békés)",
+      "https://www.beol.hu"
+    ],
+    [
+      "FEOL (Fejér)",
+      "https://www.feol.hu"
+    ],
+    [
+      "HEOL (Heves)",
+      "https://www.heol.hu"
+    ],
+    [
+      "KEMMA (Komárom)",
+      "https://www.kemma.hu"
+    ],
+    [
+      "NOOL (Nógrád)",
+      "https://www.nool.hu"
+    ],
+    [
+      "SONLINE (Somogy)",
+      "https://www.sonline.hu"
+    ],
+    [
+      "SZOLJON (Szolnok)",
+      "https://www.szoljon.hu"
+    ],
+    [
+      "SZON (Szabolcs)",
+      "https://www.szon.hu"
+    ],
+    [
+      "TEOL (Tolna)",
+      "https://www.teol.hu"
+    ],
+    [
+      "VAOL (Vas)",
+      "https://www.vaol.hu"
+    ],
+    [
+      "VEOL (Veszprém)",
+      "https://www.veol.hu"
+    ],
+    [
+      "DUOL (Dunaújváros)",
+      "https://www.duol.hu"
+    ],
+    [
+      "Maszol",
+      "https://maszol.ro"
+    ],
+    [
+      "Transtelex",
+      "https://transtelex.ro"
+    ],
+    [
+      "Hargita Népe",
+      "https://hargitanepe.ro"
+    ],
+    [
+      "Manna",
+      "https://manna.ro"
+    ],
+    [
+      "Kolozsvári Rádió",
+      "https://www.kolozsvariradio.ro"
+    ],
+    [
+      "Marosvásárhelyi Rádió",
+      "https://www.marosvasarhelyiradio.ro"
+    ],
+    [
+      "Vásárhely.ma",
+      "https://www.vasarhely.ma"
+    ]
+  ]
 }

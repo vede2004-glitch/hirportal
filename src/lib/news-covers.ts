@@ -33,6 +33,15 @@ const gallery = {
     "/galeria/politika/panel-microphones-before-a-corporate-town-hall-mee-2026-09-23-12-40-01-utc-1.jpg",
     "/galeria/politika/podium-microphones-overlooking-cityscape-2026-09-22-19-31-10-utc-1.jpg"
   ],
+  "erdely": [
+    "/galeria/erdely/aerial-shot-of-rimetea-town-in-an-amazing-mountain.webp",
+    "/galeria/erdely/beautiful-landscape-with-the-apuseni-mountains-in.webp",
+    "/galeria/erdely/bucegi-mountains-in-carpathians-transylvania-roman.webp",
+    "/galeria/erdely/carpathian-mountains-snowy-winter-landscape-peste.webp",
+    "/galeria/erdely/mountainside-peaks-and-clouds-in-beautiful-nature.webp",
+    "/galeria/erdely/rolling-green-hills-and-valleys-under-a-blue-sky.webp",
+    "/galeria/erdely/rural-transylvania-landscape-at-sunset-piatra-fan.webp"
+  ],
   "sport": [
     "/galeria/sport/aerial-view-of-people-playing-on-green-field-2026-09-22-22-48-18-utc.jpg",
     "/galeria/sport/athlete-leans-over-goal-post-on-green-field-2026-09-23-12-39-57-utc-1.jpg",
@@ -52,6 +61,7 @@ export const CATEGORY_COVERS: Record<string, readonly string[]> = {
   "Kultúra": gallery.kultura,
   "Bulvár": gallery.bulvar,
   "Általános": gallery.altalanos,
+  "Erdély": gallery.erdely,
   "Gazdaság": gallery.altalanos.filter((url) => /business|global/.test(url)),
 };
 

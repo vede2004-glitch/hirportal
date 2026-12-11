@@ -1,7 +1,6 @@
 """Magyarország (hirekx.hu): besorolás, kategóriák, névjavítás."""
 import re
 
-KATEGORIAK = ["Politika", "Gazdaság", "Sport", "Kultúra", "Bulvár", "Általános"]
 
 CATEGORIES = {
     "Politika": [

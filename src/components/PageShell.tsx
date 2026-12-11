@@ -2,13 +2,14 @@ import { BrandLogo } from "@/components/BrandLogo";
 import { Link } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 import { SiteMenu } from "@/components/SiteMenu";
+import { ORSZAG, t } from "@/lib/domains";
 
 export function PageShell({ eyebrow, title, intro, children }: { eyebrow: string; title: string; intro?: string; children: ReactNode }) {
   return (
     <div className="min-h-screen bg-background font-sans text-foreground antialiased">
       <header className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur-xl">
         <div className="mx-auto flex h-17 max-w-7xl items-center justify-between px-4">
-          <Link to="/" aria-label="HIREKX.hu"><BrandLogo className="h-10 w-32 origin-left object-contain object-left sm:w-40" /></Link>
+          <Link to="/" aria-label={ORSZAG.nev}><BrandLogo className="h-10 w-32 origin-left object-contain object-left sm:w-40" /></Link>
           <div className="flex items-center gap-2">
             
             <SiteMenu />
@@ -24,7 +25,7 @@ export function PageShell({ eyebrow, title, intro, children }: { eyebrow: string
         </div>
       </section>
       <main className="mx-auto max-w-6xl px-4 py-10 sm:py-14">{children}</main>
-      <footer className="border-t border-border py-8 text-center text-xs text-muted-foreground">© {new Date().getFullYear()} HIREKX.hu</footer>
+      <footer className="border-t border-border py-8 text-center text-xs text-muted-foreground">© {new Date().getFullYear()} {ORSZAG.nev}</footer>
     </div>
   );
 }
@@ -32,7 +33,10 @@ export function PageShell({ eyebrow, title, intro, children }: { eyebrow: string
 export const glass = "rounded-xl border border-border bg-card/70 p-6 shadow-lg backdrop-blur-md";
 export const field = "w-full rounded-md border border-input bg-secondary px-3 py-2.5 text-sm outline-none placeholder:text-muted-foreground focus:border-primary/60";
 
+/** Oldal-metaadatok az oldal nyelvén: "Cím – Oldalnév". */
 export function meta(title: string, description: string) {
+  title = `${t(title)} – ${ORSZAG.nev}`;
+  description = t(description);
   return {
     meta: [
       { title },

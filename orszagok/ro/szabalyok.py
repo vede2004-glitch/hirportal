@@ -1,7 +1,6 @@
 """Románia (stirix.ro / hirx.ro): besorolás, kategóriák, névjavítás."""
 import re
 
-KATEGORIAK = ["Politika", "Gazdaság", "Sport", "Kultúra", "Erdély", "Bulvár", "Általános"]
 
 CATEGORIES = {
     "Sport": ["foci", "labdarúgás", "mérkőzés", "bajnokság", "edző", "győzelem", "vereség", "liga", "kupa", "meccs", "gól", "kézilabda", "kosárlabda", "jégkorong", "hoki", "fotbal", "meci", "campionat"],

@@ -1,7 +1,7 @@
 import type { NewsItem } from "@/lib/news";
 import { newsSlug } from "@/lib/news-slug";
 
-import { SITE_ORIGIN } from "@/lib/domains";
+import { NYELV, ORSZAG, SITE_ORIGIN, t } from "@/lib/domains";
 
 export const SITE_URL = SITE_ORIGIN;
 
@@ -19,12 +19,12 @@ export function articleSchema(item: NewsItem, image: string | null) {
     headline: plain(item.title),
     description: plain(item.lead),
     articleBody: plain(item.content),
-    articleSection: item.category,
-    inLanguage: "hu",
+    articleSection: t(item.category),
+    inLanguage: NYELV,
     ...(published && Number.isFinite(published.getTime()) ? { datePublished: published.toISOString() } : {}),
     ...(image?.startsWith("https://") ? { image: [image] } : {}),
-    author: { "@type": "Organization", name: "HIREKX.hu", url: SITE_URL },
-    publisher: { "@type": "Organization", name: "HIREKX.hu", url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/hirekx-logo.png` } },
+    author: { "@type": "Organization", name: ORSZAG.nev, url: SITE_URL },
+    publisher: { "@type": "Organization", name: ORSZAG.nev, url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png` } },
     ...(item.tags?.length ? { keywords: item.tags.join(", ") } : {}),
     citation: item.sources.filter((source) => /^https?:\/\//.test(source.link)).map((source) => ({
       "@type": "CreativeWork",
@@ -41,8 +41,8 @@ export function breadcrumbSchema(item: NewsItem) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Főoldal", item: `${SITE_URL}/` },
-      { "@type": "ListItem", position: 2, name: "Összes hír", item: `${SITE_URL}/osszes` },
+      { "@type": "ListItem", position: 1, name: t("Főoldal"), item: `${SITE_URL}/` },
+      { "@type": "ListItem", position: 2, name: t("Összes hír"), item: `${SITE_URL}/osszes` },
       { "@type": "ListItem", position: 3, name: plain(item.title), item: url },
     ],
   };

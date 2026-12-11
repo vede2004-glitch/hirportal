@@ -12,7 +12,8 @@ from rangsor import apply_ranking
 import orszag
 from orszag import szabalyok
 
-KATEGORIA_LISTA = ", ".join(f'"{k}"' for k in szabalyok.KATEGORIAK)
+KATEGORIAK = orszag.BEALLITAS["kategoriak"]
+KATEGORIA_LISTA = ", ".join(f'"{k}"' for k in KATEGORIAK)
 # A magyar mellett megírandó további nyelvek (pl. stirix.ro: román). A magyar mindig az alap.
 # shortcut: a promptok magyar alapnyelvűek; egy magyar nélküli országnál ezt át kell gondolni.
 TOVABBI_NYELVEK = [l for l in orszag.NYELVEK if l != "hu"]
@@ -258,7 +259,7 @@ def process_group_direct(g_id: str, articles: list, send_articles: list, existin
             return None, "rejected"
 
         ai_category = parsed_article.get("category", default_cat)
-        if ai_category not in szabalyok.KATEGORIAK:
+        if ai_category not in KATEGORIAK:
             ai_category = default_cat
 
         title_hu = szabalyok.fix_names(parsed_article.get("title_hu", ""))

@@ -34,7 +34,7 @@ export async function fetchRepoText(path: string, ttlMs: number, expectStart: "[
   const hit = cache.get(path);
   if (hit && Date.now() - hit.at < ttlMs) return hit.text;
   const token = process.env["GITHUB_TOKEN"];
-  const base: Record<string, string> = { "User-Agent": "hirekx-news" };
+  const base: Record<string, string> = { "User-Agent": "hirportal-news" };
   if (token) base["Authorization"] = `Bearer ${token}`;
   const t = Date.now();
   const text =
