@@ -144,10 +144,6 @@ export const isRecent = (n: NewsItem) =>
 
 export const getNews = (id: string) => news.find((n) => n.group_id === id) ?? news.find((n) => newsSlug(n) === id);
 
-/** Relevancia: több forrás + AI összefűzés előre, azon belül frissebb előre. */
-export const byRelevanceCmp = (a: NewsItem, b: NewsItem) =>
-  ((b.sources_count ?? b.sources.length) + (b.is_synthesized ? 1 : 0)) - ((a.sources_count ?? a.sources.length) + (a.is_synthesized ? 1 : 0)) ||
-  (b.published_at ?? 0) - (a.published_at ?? 0);
 
 // ---------------------------------------------------------------------------
 // Élő frissítés: a böngésző a kiszolgált news.json tartalmát használja, ha az
