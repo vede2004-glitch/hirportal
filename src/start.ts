@@ -1,6 +1,8 @@
 import { createStart, createCsrfMiddleware, createMiddleware } from "@tanstack/react-start";
 
 import { renderErrorPage } from "./lib/error-page";
+import { NYELV, ORSZAG } from "./lib/domains";
+import { magyarBongeszo } from "./lib/nyelv-atiranyitas";
 
 
 const errorMiddleware = createMiddleware().server(async ({ next }) => {
@@ -42,6 +44,27 @@ const htmlNoStore = createMiddleware().server(async ({ next }) => {
 });
 
 
+// Nem magyar változat (pl. stirix.ro): a magyar böngészőt a magyar domainre (hirx.ro) küldjük,
+// hacsak nem ezt a nyelvet választotta a nyelvváltóval (?nyelv=ro, utána sütiben megjegyezve).
+const HU_DOMAIN = NYELV === "hu" ? undefined : ORSZAG.domainek.hu;
+const nyelvMiddleware = createMiddleware().server(async ({ next, request }) => {
+  if (!HU_DOMAIN || request.method !== "GET" || !(request.headers.get("accept") ?? "").includes("text/html")) return next();
+  const url = new URL(request.url);
+  if (url.searchParams.get("nyelv") === NYELV) {
+    const result = await next();
+    const response: Response | undefined = result instanceof Response ? result : (result as { response?: Response })?.response;
+    try {
+      response?.headers.append("set-cookie", `nyelv=${NYELV}; Path=/; Max-Age=31536000; SameSite=Lax`);
+    } catch {
+      // nem írható fejléc: a választás csak erre az oldalbetöltésre érvényes
+    }
+    return result;
+  }
+  if (new RegExp(`(?:^|;\\s*)nyelv=${NYELV}(?:;|$)`).test(request.headers.get("cookie") ?? "")) return next();
+  if (!magyarBongeszo(request.headers.get("accept-language"))) return next();
+  return new Response(null, { status: 302, headers: { location: `https://${HU_DOMAIN}${url.pathname}${url.search}`, vary: "Accept-Language, Cookie" } });
+});
+
 export const startInstance = createStart(() => ({
-  requestMiddleware: [htmlNoStore, errorMiddleware, csrfMiddleware],
+  requestMiddleware: [htmlNoStore, nyelvMiddleware, errorMiddleware, csrfMiddleware],
 }));

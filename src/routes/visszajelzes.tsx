@@ -5,17 +5,18 @@ import { z } from "zod";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { PageShell, glass, field, meta } from "@/components/PageShell";
+import { t } from "@/lib/domains";
 
 export const Route = createFileRoute("/visszajelzes")({
-  head: () => meta("Visszajelzés & Hibabejelentés – HIREKX.hu", "Jelezd a hibás fordítást, technikai hibát vagy rossz kategóriát, vagy oszd meg fejlesztési ötleted."),
+  head: () => meta("Visszajelzés & Hibabejelentés", "Jelezd a hibás fordítást, technikai hibát vagy rossz kategóriát, vagy oszd meg fejlesztési ötleted."),
   component: Feedback,
 });
 
 const types = [
-  { id: "translation", hu: "Hibás fordítás", icon: Languages },
-  { id: "tech", hu: "Technikai hiba", icon: Bug },
-  { id: "category", hu: "Kategória besorolási hiba", icon: Tags },
-  { id: "idea", hu: "Fejlesztési ötlet", icon: Lightbulb },
+  { id: "translation", hu: t("Hibás fordítás"), icon: Languages },
+  { id: "tech", hu: t("Technikai hiba"), icon: Bug },
+  { id: "category", hu: t("Kategória besorolási hiba"), icon: Tags },
+  { id: "idea", hu: t("Fejlesztési ötlet"), icon: Lightbulb },
 ];
 const schema = z.object({
   url: z.union([z.literal(""), z.string().trim().url().max(500)]),
@@ -28,12 +29,12 @@ function Feedback() {
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const r = schema.safeParse(Object.fromEntries(new FormData(e.currentTarget)));
-    if (!r.success) { toast.error("Ellenőrizd a linket, a leírást és az emailt."); return; }
+    if (!r.success) { toast.error(t("Ellenőrizd a linket, a leírást és az emailt.")); return; }
     e.currentTarget.reset();
-    toast.success("Köszönjük a visszajelzést!");
+    toast.success(t("Köszönjük a visszajelzést!"));
   };
   return (
-    <PageShell eyebrow="Visszajelzés" title="Segíts, hogy jobbak legyünk" intro="Hibát találtál vagy van egy ötleted? Írd meg nekünk.">
+    <PageShell eyebrow={t("Visszajelzés")} title={t("Segíts, hogy jobbak legyünk")} intro={t("Hibát találtál vagy van egy ötleted? Írd meg nekünk.")}>
       <form onSubmit={onSubmit} className="mx-auto max-w-2xl space-y-6">
         <div role="radiogroup" className="grid grid-cols-2 gap-3">
           {types.map(({ id, hu, icon: I }) => (
@@ -43,10 +44,10 @@ function Feedback() {
           ))}
         </div>
         <div className={`${glass} space-y-4`}>
-          <input name="url" maxLength={500} placeholder="Cikk linkje (opcionális)" className={field} />
-          <textarea name="text" rows={6} maxLength={3000} placeholder="Részletes leírás" className={field} />
-          <input name="email" maxLength={255} placeholder="Email cím (opcionális)" className={field} />
-          <Button type="submit" className="w-full">Küldés</Button>
+          <input name="url" maxLength={500} placeholder={t("Cikk linkje (opcionális)")} className={field} />
+          <textarea name="text" rows={6} maxLength={3000} placeholder={t("Részletes leírás")} className={field} />
+          <input name="email" maxLength={255} placeholder={t("Email cím (opcionális)")} className={field} />
+          <Button type="submit" className="w-full">{t("Küldés")}</Button>
         </div>
       </form>
     </PageShell>

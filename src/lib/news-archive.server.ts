@@ -1,13 +1,13 @@
 // Tartós cikkarchívum (archivalas.py → archive/). Futásidőben, a repóból
 // töltjük be, így nem növeli a szervercsomagot, és újraépítés nélkül frissül.
 import { fetchRepoText } from "@/lib/news-source.server";
-import { ORSZAG } from "@/lib/domains";
+import { NYELV, ORSZAG } from "@/lib/domains";
 
 const ARCHIVE = `adatok/${ORSZAG.kod}/archive`;
 
 export type ArchiveIndex = {
-  // h: cím, c: kategória, g: címkék, n: források száma (a régebbi bejegyzésekből hiányozhatnak)
-  items: Record<string, { d: string; s: string; t: number; h?: string; c?: string; g?: string[]; n?: number }>;
+  // h: cím, h_<nyelv>: cím más nyelven, c: kategória, g: címkék, n: források száma (a régebbi bejegyzésekből hiányozhatnak)
+  items: Record<string, { d: string; s: string; t: number; h?: string; c?: string; g?: string[]; n?: number; [hNyelv: `h_${string}`]: string | undefined }>;
   slugs: Record<string, string>;
 };
 
@@ -58,7 +58,7 @@ export async function listArchivedRaw(tag: string): Promise<Record<string, unkno
   return Object.entries(index.items)
     .filter(([, m]) => m.h && (tag ? m.g?.includes(tag) : m.t >= since))
     .map(([group_id, m]) => ({
-      group_id, title_hu: m.h, category: m.c, tags: m.g, published_at: m.t,
+      group_id, title_hu: m.h, [`title_${NYELV}`]: m[`h_${NYELV}`], category: m.c, tags: m.g, published_at: m.t,
       is_synthesized: true, image: null, sources: [], sources_count: m.n,
     }));
 }

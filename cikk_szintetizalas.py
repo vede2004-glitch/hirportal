@@ -10,6 +10,25 @@ from openai import OpenAI
 from archivalas import archive_items
 from rangsor import apply_ranking
 import orszag
+from orszag import szabalyok
+
+KATEGORIAK = orszag.BEALLITAS["kategoriak"]
+KATEGORIA_LISTA = ", ".join(f'"{k}"' for k in KATEGORIAK)
+# A magyar mellett megírandó további nyelvek (pl. stirix.ro: román). A magyar mindig az alap.
+# shortcut: a promptok magyar alapnyelvűek; egy magyar nélküli országnál ezt át kell gondolni.
+TOVABBI_NYELVEK = [l for l in orszag.NYELVEK if l != "hu"]
+NYELV_NEVEK = {"ro": "ROMÁN", "sk": "SZLOVÁK", "de": "NÉMET", "en": "ANGOL", "sr": "SZERB", "uk": "UKRÁN"}
+
+
+def nyelvi_kiegeszites() -> str:
+    """A prompt vége: ugyanaz a cikk a további nyelveken is, külön JSON-mezőkben."""
+    if not TOVABBI_NYELVEK:
+        return ""
+    sorok = []
+    for l in TOVABBI_NYELVEK:
+        sorok.append(f'- {NYELV_NEVEK.get(l, l.upper())} nyelven: "title_{l}", "lead_{l}", "content_{l}" '
+                     f'(a "content_{l}" is gondolatjellel (•) kezdődő pontokból álljon, ugyanazokkal a tényekkel).')
+    return "\n\nTOVÁBBI NYELVEK: Ugyanezt a cikket írd meg ezeken a nyelveken is, ugyanabban a JSON-objektumban:\n" + "\n".join(sorok)
 
 # ==============================================================================
 # 1. KONFIGURÁCIÓ
@@ -35,7 +54,6 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
 
-ALLOWED_CATEGORIES = ["Politika", "Gazdaság", "Sport", "Kultúra", "Bulvár", "Általános"]
 
 # ==============================================================================
 # 2. SEGÉDFUNKCIÓK
@@ -53,20 +71,6 @@ def slugify(text: str) -> str:
     text = text.lower()
     text = re.sub(r'[^a-z0-9\s-]', '', text)
     return re.sub(r'[\s-]+', '-', text).strip('-')[:50]
-
-def fix_hungarian_names(text: str) -> str:
-    """Biztonsági védőháló a leggyakoribb félreírt magyar nevek javítására."""
-    if not text:
-        return text
-    replacements = {
-        "Peter Magyar": "Magyar Péter",
-        "Péter Magyar": "Magyar Péter",
-        "Viktor Orbán": "Orbán Viktor",
-    }
-    for wrong, correct in replacements.items():
-        if wrong in text:
-            text = text.replace(wrong, correct)
-    return text
 
 def calculate_fingerprint(articles_or_sources: list) -> str:
     links = [item.get("link", "") for item in articles_or_sources if item.get("link")]
@@ -169,7 +173,7 @@ FELADAT:
 1. Vizsgáld meg az új forrásokat!
 2. HA tartalmaz új tényt/adatot, EGÉSZÍTSD KI a gondolatjelekkel (•) kezdődő pontokat!
 3. HA nincs benne új információ, állítsd a "skip" mezőt true-ra!
-4. Kategóriák: "Politika", "Gazdaság", "Sport", "Kultúra", "Bulvár", "Általános". (Politikai téma esetén KÖTELEZŐ a "Politika").
+4. Kategóriák: {KATEGORIA_LISTA}. (Politikai téma esetén KÖTELEZŐ a "Politika").
 
 FORMÁTUMSZABÁLYOK:
 - A "content_hu" mezőben KIZÁRÓLAG gondolatjelekkel (•) kezdődő pontokat írj!
@@ -186,7 +190,7 @@ JSON SZERKEZET:
   "used_sources_indices": [1, 2]
 }}
 """
-        return prompt, cover_image, sources_used, default_cat
+        return prompt + nyelvi_kiegeszites(), cover_image, sources_used, default_cat
 
     combined_sources = ""
     for idx, res in enumerate(scraped_results, 1):
@@ -201,7 +205,7 @@ FELADAT ÉS SZŰRÉS:
 1. Vizsgáld meg a forrásokat! HA BÁRMELYIK NEM UGYANARRÓL AZ ESEMÉNYRŐL SZÓL, AZT HAGYD KI!
 2. Ha nem marad legalább 2 összetartozó forrás, állítsd a "skip" mezőt true-ra!
 3. Készíts egy összefoglalót MAGYARUL!
-4. Kategóriák: "Politika", "Gazdaság", "Sport", "Kultúra", "Bulvár", "Általános". (Politikai téma esetén KÖTELEZŐ a "Politika").
+4. Kategóriák: {KATEGORIA_LISTA}. (Politikai téma esetén KÖTELEZŐ a "Politika").
 
 FORMÁTUMSZABÁLYOK:
 - A "content_hu" mezőben KIZÁRÓLAG gondolatjelekkel (•) kezdődő pontokat írj!
@@ -221,7 +225,7 @@ JSON SZERKEZET:
 FORRÁSOK:
 {combined_sources}
 """
-    return prompt, cover_image, sources_used, default_cat
+    return prompt + nyelvi_kiegeszites(), cover_image, sources_used, default_cat
 
 def process_group_direct(g_id: str, articles: list, send_articles: list, existing_synthesized: dict, group_fingerprint: str):
     """Visszatérés: (bejegyzés vagy None, állapot): "ok", "rejected" (új csoport, nem összetartozó),
@@ -255,12 +259,12 @@ def process_group_direct(g_id: str, articles: list, send_articles: list, existin
             return None, "rejected"
 
         ai_category = parsed_article.get("category", default_cat)
-        if ai_category not in ALLOWED_CATEGORIES:
+        if ai_category not in KATEGORIAK:
             ai_category = default_cat
 
-        title_hu = fix_hungarian_names(parsed_article.get("title_hu", ""))
-        lead_hu = fix_hungarian_names(parsed_article.get("lead_hu", ""))
-        content_hu = fix_hungarian_names(parsed_article.get("content_hu", ""))
+        title_hu = szabalyok.fix_names(parsed_article.get("title_hu", ""))
+        lead_hu = szabalyok.fix_names(parsed_article.get("lead_hu", ""))
+        content_hu = szabalyok.fix_names(parsed_article.get("content_hu", ""))
 
         raw_tags = parsed_article.get("tags", [])
         clean_tags = [slugify(t) for t in raw_tags if slugify(t)]
@@ -284,6 +288,9 @@ def process_group_direct(g_id: str, articles: list, send_articles: list, existin
             "lead_hu": lead_hu,
             "content_hu": content_hu
         }
+        for l in TOVABBI_NYELVEK:
+            for mezo in ("title", "lead", "content"):
+                synthesized_entry[f"{mezo}_{l}"] = parsed_article.get(f"{mezo}_{l}", "")
         return synthesized_entry, "ok"
 
     except Exception as e:
@@ -331,9 +338,9 @@ def run_synthesis_direct():
         unique_sources = set(art.get("source") for art in articles if art.get("source"))
         if len(unique_sources) < 2:
             art = max(articles, key=lambda a: int(a.get("published_at", a.get("fetched_at", 0))))
-            summ = fix_hungarian_names(art.get("summary", "") or "")
+            summ = szabalyok.fix_names(art.get("summary", "") or "")
             lead = (summ[:200] + "…") if len(summ) > 200 else summ
-            title = fix_hungarian_names(art.get("title", ""))
+            title = szabalyok.fix_names(art.get("title", ""))
             
             # A scraper már besorolta a cikket (forrás + cím alapján).
             cat = art.get("category", "Általános")
@@ -349,7 +356,9 @@ def run_synthesis_direct():
                 "published_at": latest_timestamp,
                 "title_hu": title, 
                 "lead_hu": lead, 
-                "content_hu": summ
+                "content_hu": summ,
+                # Egyforrású hír: a további nyelveken az eredeti (fordítatlan) szöveg.
+                **{f"{m}_{l}": v for l in TOVABBI_NYELVEK for m, v in (("title", art.get("title", "")), ("lead", lead), ("content", summ))},
             })
             continue
 

@@ -233,3 +233,20 @@
 .studio-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 @media (max-width: 1150px) { .studio-header { flex-wrap: wrap; gap: 8px 20px; } .studio-nav { order: 4; width: 100%; overflow-x: auto; } }
 @media (max-width: 700px) { .studio-header { padding: 12px 16px; } .studio-layout { grid-template-columns: minmax(0,1fr); } .studio-sidebar { border-right: 0; border-bottom: 1px solid var(--border); } .studio-columns { grid-template-columns: minmax(0,1fr); } }
+
+/* Országonkénti kiemelőszín (a <html data-orszag="..."> alapján). Román oldal: mentazöld. */
+[data-orszag="ro"] {
+  --primary: oklch(0.81 0.176 160.1);
+  --primary-foreground: oklch(0.155 0.021 236.2);
+  --accent: oklch(0.81 0.176 160.1);
+  --accent-foreground: oklch(0.155 0.021 236.2);
+  --ring: oklch(0.81 0.176 160.1);
+  --success: oklch(0.81 0.176 160.1);
+}
+[data-orszag="ro"].light {
+  --primary: oklch(0.58 0.15 160);
+  --primary-foreground: oklch(0.99 0 0);
+  --accent: oklch(0.58 0.15 160);
+  --accent-foreground: oklch(0.99 0 0);
+  --ring: oklch(0.58 0.15 160);
+}

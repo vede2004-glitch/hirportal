@@ -11,6 +11,7 @@ import { getLiveNews } from "@/lib/news-live.functions";
 import { hydrateLiveNews } from "@/lib/news-live";
 import { RichText, plainBold } from "@/components/RichText";
 import { articleSchema, breadcrumbSchema, serializeArticleSchema, SITE_URL } from "@/lib/article-schema";
+import { ORSZAG, t } from "@/lib/domains";
 
 export const Route = createFileRoute("/hir/$id")({
   loader: async ({ params }) => {
@@ -35,8 +36,8 @@ export const Route = createFileRoute("/hir/$id")({
     return item;
   },
   head: ({ loaderData }) => {
-    const title = loaderData?.title || "Hír – HIREKX.hu";
-    const desc = plainBold(loaderData?.lead ?? "").slice(0, 160) ?? "HIREKX.hu hír";
+    const title = loaderData?.title || `${t("Hír")} – ${ORSZAG.nev}`;
+    const desc = plainBold(loaderData?.lead ?? "").slice(0, 160) || ORSZAG.nev;
     const meta = [
       { title },
       { name: "description", content: desc },
@@ -73,16 +74,16 @@ function Article() {
     <div className="min-h-screen bg-background font-sans text-foreground antialiased">
       <header className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur-xl">
         <div className="mx-auto flex h-16 max-w-4xl items-center justify-between px-4">
-          <Link to="/" className="inline-flex items-center gap-2 text-xs font-bold uppercase text-muted-foreground hover:text-primary"><ArrowLeft className="size-4" />Vissza</Link>
+          <Link to="/" className="inline-flex items-center gap-2 text-xs font-bold uppercase text-muted-foreground hover:text-primary"><ArrowLeft className="size-4" />{t("Vissza")}</Link>
           
-          <Link to="/" aria-label="HIREKX.hu"><BrandLogo className="h-9 w-28 origin-left object-contain sm:w-36" /></Link>
+          <Link to="/" aria-label={ORSZAG.nev}><BrandLogo className="h-9 w-28 origin-left object-contain sm:w-36" /></Link>
           <SiteMenu />
         </div>
       </header>
       <main className="mx-auto max-w-3xl px-4 py-8">
         <div className="mb-4 flex flex-wrap items-center gap-3 text-[10px] font-bold uppercase">
-          {item.is_synthesized ? <span className="inline-flex items-center gap-1 rounded-sm border border-primary/20 bg-primary/10 px-2 py-1 text-primary"><Sparkles className="size-3" />AI Összesített Hír</span> : <span className="rounded-sm border border-border px-2 py-1 text-muted-foreground">Egyedi forrás</span>}
-          <span className="text-muted-foreground">{item.category}</span>
+          {item.is_synthesized ? <span className="inline-flex items-center gap-1 rounded-sm border border-primary/20 bg-primary/10 px-2 py-1 text-primary"><Sparkles className="size-3" />{t("AI Összesített Hír")}</span> : <span className="rounded-sm border border-border px-2 py-1 text-muted-foreground">{t("Egyedi forrás")}</span>}
+          <span className="text-muted-foreground">{t(item.category)}</span>
           <span className="text-muted-foreground">{timeAgo(item.published_at)}</span>
         </div>
         <h1 className="font-display text-3xl font-extrabold leading-tight sm:text-4xl"><RichText text={t.title} /></h1>
@@ -99,11 +100,11 @@ function Article() {
         {item.is_synthesized && (
           <p className="mt-10 flex w-full items-start gap-3 rounded-lg border border-primary/25 bg-primary/10 px-4 py-3.5 text-[15px] leading-relaxed text-foreground/90">
             <Sparkles className="mt-1 size-4 shrink-0 text-primary" />
-            <span className="text-balance">Ezt az összefoglalót mesterséges intelligencia készítette. Igyekszik okos lenni, de néha neki is lehet rossz napja.</span>
+            <span className="text-balance">{t("Ezt az összefoglalót mesterséges intelligencia készítette. Igyekszik okos lenni, de néha neki is lehet rossz napja.")}</span>
           </p>
         )}
         <section className="mt-12 rounded-lg border border-border bg-card p-6">
-          <h2 className="mb-4 font-display text-sm font-extrabold uppercase">{item.is_synthesized ? (`Felhasznált források (${item.sources.length})`) : ("Forrás")}</h2>
+          <h2 className="mb-4 font-display text-sm font-extrabold uppercase">{item.is_synthesized ? `${t("Felhasznált források")} (${item.sources.length})` : t("Forrás")}</h2>
           <ul className="space-y-3">
             {item.sources.map((s) => <li key={s.link}><a href={s.link} target="_blank" rel="noopener noreferrer" className="group flex items-start justify-between gap-4 rounded-md border border-border p-3 transition-colors hover:border-primary/40"><div><p className="text-[10px] font-bold uppercase text-primary">{s.source}</p><p className="mt-1 text-sm font-semibold leading-snug group-hover:text-primary">{s.title}</p></div><ExternalLink className="mt-1 size-4 shrink-0 text-muted-foreground" /></a></li>)}
           </ul>

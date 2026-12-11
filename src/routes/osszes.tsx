@@ -7,20 +7,13 @@ import { ALL, CATEGORIES, byRelevanceCmp, formatDate, news, normalizeNewsList } 
 import { getArchivedList } from "@/lib/news-archive.functions";
 import { useNewsVersion } from "@/lib/news-live";
 import { newsSlug } from "@/lib/news-slug";
+import { meta } from "@/components/PageShell";
+import { t } from "@/lib/domains";
 
 export const Route = createFileRoute("/osszes")({
   // A friss 24 óra mellé az archívum utolsó 30 napja.
   loader: async () => ({ archived: await getArchivedList({ data: "" }).catch(() => "[]") }),
-  head: () => ({
-    meta: [
-      { title: "Minden hír relevancia szerint – HIREKX.hu" },
-      { name: "description", content: "A HIREKX.hu összes híre egy helyen, a legtöbb forrásból összefűzött hírekkel elöl." },
-      { property: "og:title", content: "Minden hír relevancia szerint – HIREKX.hu" },
-      { property: "og:description", content: "A HIREKX.hu összes híre egy helyen, relevancia szerint rendezve." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-    ],
-  }),
+  head: () => meta("Minden hír relevancia szerint", "Az összes hírünk egy helyen, a legtöbb forrásból összefűzött hírekkel elöl."),
   component: AllNews,
 });
 
@@ -42,24 +35,24 @@ function AllNews() {
 
   return (
     <PageShell
-      eyebrow="Archívum"
-      title="Minden hír relevancia szerint"
-      intro="Elöl a több forrásból összefűzött hírek, utánuk a legfrissebbek."
+      eyebrow={t("Archívum")}
+      title={t("Minden hír relevancia szerint")}
+      intro={t("Elöl a több forrásból összefűzött hírek, utánuk a legfrissebbek.")}
     >
       <div className="mb-6 flex flex-col gap-3">
-        <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Keresés hírekre..." className="h-10 rounded-md border border-border bg-secondary px-3 text-sm outline-none focus:border-primary/50" />
+        <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder={t("Keresés hírekre…")} className="h-10 rounded-md border border-border bg-secondary px-3 text-sm outline-none focus:border-primary/50" />
         <div className="flex gap-2 overflow-x-auto">
           {([
-            ["all", "Minden hír"],
-            ["ai", "✨ AI összesített hírek"],
-            ["single", "Egyforrású hírek"],
+            ["all", t("Minden hír")],
+            ["ai", t("✨ AI összesített hírek")],
+            ["single", t("Egyforrású hírek")],
           ] as const).map(([k, label]) => <Button key={k} size="sm" variant={kind === k ? "default" : "outline"} onClick={() => setKind(k)} className="whitespace-nowrap">{label}</Button>)}
         </div>
         <div className="flex gap-2 overflow-x-auto">
-          {[ALL, ...CATEGORIES].map((c) => <Button key={c} size="sm" variant={category === c ? "default" : "ghost"} onClick={() => setCategory(c)} className="whitespace-nowrap">{c}</Button>)}
+          {[ALL, ...CATEGORIES].map((c) => <Button key={c} size="sm" variant={category === c ? "default" : "ghost"} onClick={() => setCategory(c)} className="whitespace-nowrap">{t(c)}</Button>)}
         </div>
       </div>
-      <p className="mb-4 text-xs font-bold uppercase text-muted-foreground">{list.length} {"hír"}</p>
+      <p className="mb-4 text-xs font-bold uppercase text-muted-foreground">{list.length} {t("hír")}</p>
       <ol className="divide-y divide-border rounded-lg border border-border bg-card">
         {list.slice(0, limit).map((n) => (
           <li key={n.group_id}>
@@ -68,7 +61,7 @@ function AllNews() {
               <div className="min-w-0">
                 <p className="text-[10px] font-bold uppercase text-muted-foreground">
                   {n.is_synthesized && <span className="text-primary">✨ AI · </span>}
-                  {n.category} · {formatDate(n.published_at)} · {(n.sources_count ?? n.sources.length) > 1 ? `${n.sources_count ?? n.sources.length} forrás` : n.sources[0]?.source}
+                  {t(n.category)} · {formatDate(n.published_at)} · {(n.sources_count ?? n.sources.length) > 1 ? `${n.sources_count ?? n.sources.length} ${t("forrás")}` : n.sources[0]?.source}
                 </p>
                 <h2 className="mt-1 font-display text-base font-bold leading-snug transition-colors group-hover:text-primary"><RichText text={n.title} /></h2>
                 <p className="mt-1 line-clamp-2 text-sm text-muted-foreground"><RichText text={n.lead} /></p>
@@ -76,9 +69,9 @@ function AllNews() {
             </Link>
           </li>
         ))}
-        {!list.length && <li className="p-8 text-center text-sm text-muted-foreground">Nincs találat.</li>}
+        {!list.length && <li className="p-8 text-center text-sm text-muted-foreground">{t("Nincs találat.")}</li>}
       </ol>
-      {list.length > limit && <div className="mt-6 flex justify-center"><Button variant="outline" onClick={() => setLimit((n) => n + 100)}>További hírek</Button></div>}
+      {list.length > limit && <div className="mt-6 flex justify-center"><Button variant="outline" onClick={() => setLimit((n) => n + 100)}>{t("További hírek")}</Button></div>}
     </PageShell>
   );
 }

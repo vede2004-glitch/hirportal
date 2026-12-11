@@ -1,5 +1,6 @@
 import raw from "@/data/news.json";
 import { newsSlug } from "@/lib/news-slug";
+import { LOCALE_KOD, NYELV, ORSZAG, t } from "@/lib/domains";
 
 export type NewsSource = { source: string; title: string; link: string };
 
@@ -23,7 +24,9 @@ type RawItem = {
 };
 
 export type NewsItem = Omit<RawItem, "title_hu" | "lead_hu" | "content_hu" | "category"> & {
-  // Magyar alapértelmezések (kereséshez, AI-hoz, SEO-hoz)
+  /** A magyar cím: ebből készül a link (slug), minden nyelvi változatban ugyanaz. */
+  title_hu: string;
+  // Az oldal nyelvén (pl. title_ro); ha az hiányzik, a magyar szöveg
   title: string;
   lead: string;
   content: string;
@@ -32,7 +35,8 @@ export type NewsItem = Omit<RawItem, "title_hu" | "lead_hu" | "content_hu" | "ca
   top_rank: number | null;
 };
 
-export const CATEGORIES = ["Általános", "Politika", "Gazdaság", "Sport", "Kultúra", "Bulvár"] as const;
+/** Az ország kategóriái (orszagok/<kód>/beallitas.json); a kulcs magyar, a felirat t()-vel fordul. */
+export const CATEGORIES = ORSZAG.kategoriak;
 export const ALL = "Összes hír";
 
 const normCategory = (c?: string | null) => {
@@ -67,6 +71,12 @@ export function normalizeTags(tags: unknown, category: string): string[] {
   return unique.length ? unique : [tagSlug(category)].filter(Boolean);
 }
 
+/** A cikk szövege az oldal nyelvén (pl. title_ro), hiányában magyarul. */
+function mezo(r: RawItem, nev: "title" | "lead" | "content"): string {
+  const sajat = NYELV === "hu" ? undefined : (r as Record<string, unknown>)[`${nev}_${NYELV}`];
+  return typeof sajat === "string" && sajat.trim() ? sajat : (r[`${nev}_hu`] ?? "");
+}
+
 function normalize(r: RawItem): NewsItem {
   return {
     group_id: r.group_id,
@@ -78,9 +88,10 @@ function normalize(r: RawItem): NewsItem {
     sources_count: r.sources_count,
     sources: r.sources || [],
     published_at: r.published_at ?? tsFromId(r.group_id),
-    title: r.title_hu ?? "",
-    lead: clean(r.lead_hu),
-    content: r.content_hu ?? "",
+    title_hu: r.title_hu ?? "",
+    title: mezo(r, "title"),
+    lead: clean(mezo(r, "lead")),
+    content: mezo(r, "content"),
     category: normCategory(r.category),
   };
 }
@@ -103,18 +114,19 @@ export const singles = news
 
 
 export function timeAgo(ts: number | null | undefined) {
-  if (!ts) return "Friss";
+  if (!ts) return t("Friss");
   const min = Math.max(1, Math.round((Date.now() / 1000 - ts) / 60));
-  if (min < 60) return `${min} perce`;
   const h = Math.round(min / 60);
-  return h < 24 ? `${h} órája` : `${Math.round(h / 24)} napja`;
+  if (NYELV === "hu") return min < 60 ? `${min} perce` : h < 24 ? `${h} órája` : `${Math.round(h / 24)} napja`;
+  const ido = new Intl.RelativeTimeFormat(LOCALE_KOD);
+  return min < 60 ? ido.format(-min, "minute") : h < 24 ? ido.format(-h, "hour") : ido.format(-Math.round(h / 24), "day");
 }
 
-/** Pontos dátum + időpont magyar idő szerint, pl. „okt. 5. 14:20" (szerveren és böngészőben ugyanaz). */
+/** Pontos dátum + időpont az ország ideje szerint, pl. „okt. 5. 14:20" (szerveren és böngészőben ugyanaz). */
 export function formatDate(ts: number | null | undefined) {
   if (!ts) return "";
-  return new Date(ts * 1000).toLocaleString("hu-HU", {
-    month: "short", day: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Budapest",
+  return new Date(ts * 1000).toLocaleString(LOCALE_KOD, {
+    month: "short", day: "numeric", hour: "2-digit", minute: "2-digit", timeZone: ORSZAG.idozona,
   });
 }
 

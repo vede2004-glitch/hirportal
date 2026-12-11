@@ -70,12 +70,18 @@ def _save(path, data):
 
 
 DAY_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+LANG_FIELD_RE = re.compile(r"^(title|lead|content)_[a-z]{2}$")
 
 
 def _list_fields(it: dict) -> dict:
     """Az indexben a listázó oldalaknak (/osszes, /tag) szükséges mezők."""
-    return {"h": it.get("title_hu") or "", "c": it.get("category") or "Általános",
-            "g": it.get("tags") or [], "n": len(it.get("sources") or [])}
+    mezok = {"h": it.get("title_hu") or "", "c": it.get("category") or "Általános",
+             "g": it.get("tags") or [], "n": len(it.get("sources") or [])}
+    # További nyelvek címe (pl. "h_ro"), hogy a román lista is a saját nyelvén mutassa.
+    for k, v in it.items():
+        if k.startswith("title_") and k != "title_hu" and v:
+            mezok["h_" + k[6:]] = v
+    return mezok
 
 
 def archive_items(items: list) -> int:
@@ -113,7 +119,8 @@ def archive_items(items: list) -> int:
 
     for it in candidates:
         g_id = it["group_id"]
-        entry = {k: it.get(k) for k in KEEP_FIELDS if k in it}
+        # A további nyelvek szövegei (title_ro, lead_ro, content_ro, ...) is megmaradnak.
+        entry = {k: v for k, v in it.items() if k in KEEP_FIELDS or LANG_FIELD_RE.match(k)}
         slug = news_slug(it["title_hu"], it["published_at"])
 
         known = index["items"].get(g_id)
