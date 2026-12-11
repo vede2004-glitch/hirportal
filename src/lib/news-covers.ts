@@ -78,3 +78,7 @@ export function heroPhoto(category: string, text: string, id = text): string {
   for (const char of id) hash = (hash * 31 + char.charCodeAt(0)) | 0;
   return candidates[Math.abs(hash) % candidates.length] ?? gallery.altalanos[0] ?? "";
 }
+
+/** A cikk borítóképe: a szabad (Wikimedia/Pexels) kép, ha van, különben a galéria. */
+export const coverOf = (n: { kep?: { url: string } | null; category: string; title: string; lead: string; group_id: string }) =>
+  n.kep?.url ?? heroPhoto(n.category, `${n.title} ${n.lead}`, n.group_id);
