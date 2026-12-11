@@ -11,6 +11,7 @@ from archivalas import archive_items
 from rangsor import apply_ranking
 import orszag
 from orszag import szabalyok
+from kepek import kep_keresese
 
 KATEGORIAK = orszag.BEALLITAS["kategoriak"]
 KATEGORIA_LISTA = ", ".join(f'"{k}"' for k in KATEGORIAK)
@@ -18,6 +19,14 @@ KATEGORIA_LISTA = ", ".join(f'"{k}"' for k in KATEGORIAK)
 # shortcut: a promptok magyar alapnyelvűek; egy magyar nélküli országnál ezt át kell gondolni.
 TOVABBI_NYELVEK = [l for l in orszag.NYELVEK if l != "hu"]
 NYELV_NEVEK = {"ro": "ROMÁN", "sk": "SZLOVÁK", "de": "NÉMET", "en": "ANGOL", "sr": "SZERB", "uk": "UKRÁN"}
+
+
+# A borítóképhez: a szabad képet a kepek.py keresi meg ezek alapján (a portálok képeit nem használjuk).
+KEP_UTASITAS = """
+
+BORÍTÓKÉP: ugyanebben a JSON-objektumban add meg ezt a két mezőt is:
+- "kep_wikipedia": a cikk főszereplőjének (ismert személy, intézmény, település) PONTOS angol Wikipedia-szócikk címe, ha egyértelműen van ilyen; különben "".
+- "kep_kulcsszavak": 2-4 angol szó egy általános, témához illő fotóhoz (pl. "parliament building", "flooded street"); személynév nélkül."""
 
 
 def nyelvi_kiegeszites() -> str:
@@ -190,7 +199,7 @@ JSON SZERKEZET:
   "used_sources_indices": [1, 2]
 }}
 """
-        return prompt + nyelvi_kiegeszites(), cover_image, sources_used, default_cat
+        return prompt + nyelvi_kiegeszites() + KEP_UTASITAS, cover_image, sources_used, default_cat
 
     combined_sources = ""
     for idx, res in enumerate(scraped_results, 1):
@@ -225,7 +234,7 @@ JSON SZERKEZET:
 FORRÁSOK:
 {combined_sources}
 """
-    return prompt + nyelvi_kiegeszites(), cover_image, sources_used, default_cat
+    return prompt + nyelvi_kiegeszites() + KEP_UTASITAS, cover_image, sources_used, default_cat
 
 def process_group_direct(g_id: str, articles: list, send_articles: list, existing_synthesized: dict, group_fingerprint: str):
     """Visszatérés: (bejegyzés vagy None, állapot): "ok", "rejected" (új csoport, nem összetartozó),
@@ -291,6 +300,11 @@ def process_group_direct(g_id: str, articles: list, send_articles: list, existin
         for l in TOVABBI_NYELVEK:
             for mezo in ("title", "lead", "content"):
                 synthesized_entry[f"{mezo}_{l}"] = parsed_article.get(f"{mezo}_{l}", "")
+        # A kép marad, ha már van; frissítésnél nem keresünk újat.
+        kep = (existing_synthesized or {}).get("kep") or kep_keresese(
+            str(parsed_article.get("kep_wikipedia") or ""), str(parsed_article.get("kep_kulcsszavak") or ""), g_id)
+        if kep:
+            synthesized_entry["kep"] = kep
         return synthesized_entry, "ok"
 
     except Exception as e:
