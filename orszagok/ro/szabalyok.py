@@ -2,6 +2,10 @@
 import re
 
 
+# Mint a régi román oldalon: az AI-cikk a hírgyűjtő kategóriáját kapja (forrás alapján, pl. Erdély),
+# az AI nem írja felül.
+AI_KATEGORIA = False
+
 CATEGORIES = {
     "Sport": ["foci", "labdarúgás", "mérkőzés", "bajnokság", "edző", "győzelem", "vereség", "liga", "kupa", "meccs", "gól", "kézilabda", "kosárlabda", "jégkorong", "hoki", "fotbal", "meci", "campionat"],
     "Politika": ["kormány", "parlament", "választás", "párt", "politika", "tanács", "polgármester", "miniszter", "szenátus", "döntés", "törvény", "rmdsz", "psd", "pnl", "usr", "aur", "guvern", "alegeri", "primar"],
