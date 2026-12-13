@@ -110,7 +110,7 @@ export function NewsFeed({ view }: { view: "top" | "latest" | "singles" }) {
                 <h2 className="max-w-3xl font-display text-3xl font-extrabold leading-tight sm:text-4xl"><RichText text={lead.title} /></h2>
                 {lead.lead && <p className="mt-4 line-clamp-3 max-w-2xl text-sm leading-relaxed text-foreground/65 sm:text-base"><RichText text={lead.lead} /></p>}
                 <p className="mt-5 text-xs font-medium uppercase text-muted-foreground">{lead.sources.length} {t("forrás alapján")}</p>
-                {lead.kep && <p className="mt-2 text-[10px] text-muted-foreground/80">{t("Fotó")}: {lead.kep.szerzo} / {lead.kep.forras}{lead.kep.forras === "Pexels" ? "" : ` (${lead.kep.licenc})`}</p>}
+                {lead.kep && <p className="mt-2 text-[10px] text-muted-foreground/80">{t("Fotó")}: {lead.kep.szerzo} / {lead.kep.forras}{lead.kep.forras === "Unsplash" ? "" : ` (${lead.kep.licenc})`}</p>}
               </div>
             </StoryLink>
           </article>

@@ -3,7 +3,7 @@ import { newsSlug } from "@/lib/news-slug";
 import { LOCALE_KOD, NYELV, ORSZAG, t } from "@/lib/domains";
 
 export type NewsSource = { source: string; title: string; link: string };
-/** Szabad felhasználású borítókép (kepek.py: Wikimedia Commons vagy Pexels) a forrásmegjelöléshez szükséges adatokkal. */
+/** Szabad felhasználású borítókép (kepek.py: Wikimedia Commons vagy Unsplash) a forrásmegjelöléshez szükséges adatokkal. */
 export type Kep = { url: string; szerzo: string; forras: string; licenc: string; link: string };
 
 type RawItem = {

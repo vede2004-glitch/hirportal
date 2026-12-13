@@ -3,7 +3,7 @@
 A hírportálok saját képeit jogi okból NEM használjuk. Sorrend:
 1. Wikimedia Commons: a cikk főszereplőjének (személy, intézmény, település) angol
    Wikipedia-képe, csak ha a Commonson van és szabad licencű (CC BY, CC BY-SA, CC0, közkincs).
-2. Pexels: témához illő fotó az AI által adott angol kulcsszavakra (PEXELS_API_KEY kell).
+2. Unsplash: témához illő fotó az AI által adott angol kulcsszavakra (UNSPLASH_ACCESS_KEY kell).
 Ha egyik sincs, a weboldal a saját galériájából választ (src/lib/news-covers.ts).
 """
 import hashlib
@@ -15,7 +15,7 @@ import requests
 
 UA = {"User-Agent": "hirportal/1.0 (https://github.com/vede2004-glitch/hirportal)"}
 SZABAD_LICENC = re.compile(r"^(CC BY(-SA)?( \d\.\d)?|CC0|Public domain|PD.*)$", re.I)
-ENGEDETT_HOSZT = ("https://upload.wikimedia.org/", "https://images.pexels.com/")
+ENGEDETT_HOSZT = ("https://upload.wikimedia.org/", "https://images.unsplash.com/")
 
 
 def _html_nelkul(s: str) -> str:
@@ -45,23 +45,27 @@ def wikimedia_kep(wiki_cim: str) -> dict | None:
             "forras": "Wikimedia Commons", "licenc": licenc, "link": info.get("descriptionurl", "")}
 
 
-def pexels_kep(kulcsszavak: str, group_id: str) -> dict | None:
-    kulcs = os.environ.get("PEXELS_API_KEY")
+def unsplash_kep(kulcsszavak: str, group_id: str) -> dict | None:
+    kulcs = os.environ.get("UNSPLASH_ACCESS_KEY")
     if not kulcs or not kulcsszavak:
         return None
-    r = requests.get("https://api.pexels.com/v1/search", headers={"Authorization": kulcs}, timeout=10,
-                     params={"query": kulcsszavak, "per_page": 8, "orientation": "landscape"})
-    fotok = r.json().get("photos", []) if r.status_code == 200 else []
+    auth = {"Authorization": f"Client-ID {kulcs}"}
+    r = requests.get("https://api.unsplash.com/search/photos", headers=auth, timeout=10,
+                     params={"query": kulcsszavak, "per_page": 8, "orientation": "landscape", "content_filter": "high"})
+    fotok = r.json().get("results", []) if r.status_code == 200 else []
     if not fotok:
         return None
     # Ugyanarra a kulcsszóra se legyen minden cikkben ugyanaz a kép.
     f = fotok[int(hashlib.md5(group_id.encode()).hexdigest(), 16) % len(fotok)]
-    return {"url": f["src"]["landscape"], "szerzo": f.get("photographer", "")[:80], "forras": "Pexels",
-            "licenc": "Pexels License", "link": f.get("url", "")}
+    # Az Unsplash szabálya: a kép felhasználását a download_location hívásával jelezni kell.
+    requests.get(f["links"]["download_location"], headers=auth, timeout=10)
+    utm = "?utm_source=hirportal&utm_medium=referral"
+    return {"url": f["urls"]["regular"], "szerzo": f.get("user", {}).get("name", "")[:80], "forras": "Unsplash",
+            "licenc": "Unsplash License", "link": f["links"]["html"] + utm}
 
 
 def kep_keresese(wiki_cim: str, kulcsszavak: str, group_id: str) -> dict | None:
-    for keres in (lambda: wikimedia_kep(wiki_cim), lambda: pexels_kep(kulcsszavak, group_id)):
+    for keres in (lambda: wikimedia_kep(wiki_cim), lambda: unsplash_kep(kulcsszavak, group_id)):
         try:
             kep = keres()
         except Exception as e:  # a kép nem kötelező: hiba esetén a galéria marad
