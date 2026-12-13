@@ -92,7 +92,7 @@ function Article() {
         {item.kep && (
           <figure className="mt-6">
             <img src={item.kep.url} alt="" className="aspect-video w-full rounded-lg object-cover" />
-            <figcaption className="mt-2 text-xs text-muted-foreground">{t("Fotó")}: <a href={item.kep.link} target="_blank" rel="noopener noreferrer" className="underline hover:text-primary">{item.kep.szerzo} / {item.kep.forras}</a>{item.kep.forras === "Pexels" ? "" : ` (${item.kep.licenc})`} · {item.kep.forras === "Pexels" ? t("Illusztráció") : t("Archív kép")}</figcaption>
+            <figcaption className="mt-2 text-xs text-muted-foreground">{t("Fotó")}: <a href={item.kep.link} target="_blank" rel="noopener noreferrer" className="underline hover:text-primary">{item.kep.szerzo} / {item.kep.forras}</a>{item.kep.forras === "Unsplash" ? "" : ` (${item.kep.licenc})`} · {item.kep.forras === "Unsplash" ? t("Illusztráció") : t("Archív kép")}</figcaption>
           </figure>
         )}
         <div className="mt-6 h-px w-24 bg-primary" />
