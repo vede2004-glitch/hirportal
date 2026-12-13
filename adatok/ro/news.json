@@ -1399,7 +1399,7 @@
     "kep_kereses": {
       "wiki": "",
       "wiki_en": "Orit Farkash-Hacohen",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 40.0,
     "top_rank": 23,
@@ -2713,46 +2713,33 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_a999326521",
+    "group_id": "group_c5d6c80323",
     "tags": [
-      "arsenal",
-      "bournemouth",
-      "premier-league",
-      "labdarugas"
+      "erdely"
     ],
-    "fingerprint": "f9e90c18fb3fd22ba0a124a928ce63e0",
-    "synth_links": [
-      "https://www.gsp.ro/international/campionate/arsenal-bournemouth-live-premier-league-1008733.html",
-      "https://www.news.ro/sport/premier-league-arsenal-londra-bournemouth-4-1-1922400813022026121823052757"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/13122026/67a0eac6-f580-406b-9a30-2ea1ed73a5f1.jpg?width=290&height=208",
-    "is_synthesized": true,
-    "rejected": false,
+    "category": "Erdély",
+    "image": "",
+    "is_synthesized": false,
     "sources_count": 2,
     "sources": [
       {
-        "source": "News.ro",
-        "title": "Premier League: Arsenal Londra – Bournemouth 4-1",
-        "link": "https://www.news.ro/sport/premier-league-arsenal-londra-bournemouth-4-1-1922400813022026121823052757"
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
+        "link": "https://www.ebihoreanul.ro/stiri/in-oradea-vitrinele-sunt-sexy-ca-la-amsterdam-207332.html"
       },
       {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Arsenal s-a descătușat în Premier League! Victorie la scor cu Bournemouth",
-        "link": "https://www.gsp.ro/international/campionate/arsenal-bournemouth-live-premier-league-1008733.html"
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
+        "link": "https://www.ebihoreanul.ro/stiri/in-oradea-vitrinele-sunt-sexy-amsterdam-207332.html"
       }
     ],
-    "published_at": 1797178082,
-    "title_hu": "Az Arsenal négy góllal győzte le a Bournemouthot",
-    "lead_hu": "Az Arsenal 4–1-re nyert a Bournemouth ellen az angol labdarúgó-bajnokság 15. fordulójában. A londoni csapat 34 ponttal vezeti a tabellát, előnye hat pont a második Manchester City előtt.",
-    "content_hu": "• **Arsenal-siker:** A hazai csapat 4–1-re verte a Bournemouthot a Premier League 15. fordulójában.\n\n• **Gólszerzők:** Kai Havertz a 9. percben büntetőből szerzett vezetést, James Hill a 32. percben egyenlített. Martin Ødegaard a 52. percben szintén tizenegyesből talált be, Bruno Guimarães pedig a második félidőben növelte az előnyt; Ødegaard a 75. percben állította be a végeredményt.\n\n• **Tabella:** Az Arsenal 34 ponttal az első helyen áll, hat ponttal megelőzve a Manchester Cityt. A Bournemouth 22 ponttal a kilencedik.",
-    "title_ro": "Arsenal a învins Bournemouth cu 4-1",
-    "lead_ro": "Arsenal a obținut o victorie cu 4-1 în fața lui Bournemouth, în etapa a 15-a din Premier League. Formația londoneză conduce clasamentul cu 34 de puncte, având un avans de șase puncte față de Manchester City.",
-    "content_ro": "• **Victoria lui Arsenal:** Gazdele au câștigat cu 4-1 partida disputată împotriva lui Bournemouth în etapa a 15-a a campionatului englez.\n\n• **Marcatorii:** Kai Havertz a înscris din penalty în minutul 9, iar James Hill a egalat în minutul 32. Martin Ødegaard a transformat o lovitură de pedeapsă în minutul 52, Bruno Guimarães a mărit avantajul după pauză, iar Ødegaard a stabilit scorul final în minutul 75.\n\n• **Clasamentul:** Arsenal ocupă primul loc, cu 34 de puncte, cu șase mai multe decât Manchester City. Bournemouth se află pe poziția a noua, cu 22 de puncte.",
-    "kep_kereses": {
-      "wiki": "Arsenal F.C.",
-      "kulcsszavak": "football match stadium"
-    },
+    "published_at": 1797179760,
+    "title_hu": "Bihorel: În Nagyvárad vitrinele sunt sexy, ca la Amsterdam",
+    "lead_hu": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitr…",
+    "content_hu": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitrinele noastre sunt și mai sexy, că-s complet goale. Proprietarii cărora nu le convine chiria preferă să lase spațiile nepopulate numai să nu scadă prețul.",
+    "title_ro": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
+    "lead_ro": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitr…",
+    "content_ro": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitrinele noastre sunt și mai sexy, că-s complet goale. Proprietarii cărora nu le convine chiria preferă să lase spațiile nepopulate numai să nu scadă prețul.",
     "importance_score": 35.0,
     "top_rank": 52,
     "is_top_hero": false,
@@ -2911,6 +2898,52 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_a999326521",
+    "tags": [
+      "arsenal",
+      "bournemouth",
+      "premier-league",
+      "labdarugas"
+    ],
+    "fingerprint": "f9e90c18fb3fd22ba0a124a928ce63e0",
+    "synth_links": [
+      "https://www.gsp.ro/international/campionate/arsenal-bournemouth-live-premier-league-1008733.html",
+      "https://www.news.ro/sport/premier-league-arsenal-londra-bournemouth-4-1-1922400813022026121823052757"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/13122026/67a0eac6-f580-406b-9a30-2ea1ed73a5f1.jpg?width=290&height=208",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Premier League: Arsenal Londra – Bournemouth 4-1",
+        "link": "https://www.news.ro/sport/premier-league-arsenal-londra-bournemouth-4-1-1922400813022026121823052757"
+      },
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Arsenal s-a descătușat în Premier League! Victorie la scor cu Bournemouth",
+        "link": "https://www.gsp.ro/international/campionate/arsenal-bournemouth-live-premier-league-1008733.html"
+      }
+    ],
+    "published_at": 1797178082,
+    "title_hu": "Az Arsenal négy góllal győzte le a Bournemouthot",
+    "lead_hu": "Az Arsenal 4–1-re nyert a Bournemouth ellen az angol labdarúgó-bajnokság 15. fordulójában. A londoni csapat 34 ponttal vezeti a tabellát, előnye hat pont a második Manchester City előtt.",
+    "content_hu": "• **Arsenal-siker:** A hazai csapat 4–1-re verte a Bournemouthot a Premier League 15. fordulójában.\n\n• **Gólszerzők:** Kai Havertz a 9. percben büntetőből szerzett vezetést, James Hill a 32. percben egyenlített. Martin Ødegaard a 52. percben szintén tizenegyesből talált be, Bruno Guimarães pedig a második félidőben növelte az előnyt; Ødegaard a 75. percben állította be a végeredményt.\n\n• **Tabella:** Az Arsenal 34 ponttal az első helyen áll, hat ponttal megelőzve a Manchester Cityt. A Bournemouth 22 ponttal a kilencedik.",
+    "title_ro": "Arsenal a învins Bournemouth cu 4-1",
+    "lead_ro": "Arsenal a obținut o victorie cu 4-1 în fața lui Bournemouth, în etapa a 15-a din Premier League. Formația londoneză conduce clasamentul cu 34 de puncte, având un avans de șase puncte față de Manchester City.",
+    "content_ro": "• **Victoria lui Arsenal:** Gazdele au câștigat cu 4-1 partida disputată împotriva lui Bournemouth în etapa a 15-a a campionatului englez.\n\n• **Marcatorii:** Kai Havertz a înscris din penalty în minutul 9, iar James Hill a egalat în minutul 32. Martin Ødegaard a transformat o lovitură de pedeapsă în minutul 52, Bruno Guimarães a mărit avantajul după pauză, iar Ødegaard a stabilit scorul final în minutul 75.\n\n• **Clasamentul:** Arsenal ocupă primul loc, cu 34 de puncte, cu șase mai multe decât Manchester City. Bournemouth se află pe poziția a noua, cu 22 de puncte.",
+    "kep_kereses": {
+      "wiki": "Arsenal F.C.",
+      "kulcsszavak": "football match stadium"
+    },
+    "importance_score": 28.0,
+    "top_rank": 56,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_9abf7bc166",
     "tags": [
       "ukrajna",
@@ -2952,7 +2985,7 @@
       "kulcsszavak": "NATO summit"
     },
     "importance_score": 28.0,
-    "top_rank": 56,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2999,7 +3032,7 @@
       "kulcsszavak": "disaster relief, community support, damaged kindergarten"
     },
     "importance_score": 28.0,
-    "top_rank": 57,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3045,7 +3078,7 @@
       "kulcsszavak": "European Union summit"
     },
     "importance_score": 28.0,
-    "top_rank": 58,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3091,7 +3124,7 @@
       "kulcsszavak": "presidential meeting ceremony"
     },
     "importance_score": 28.0,
-    "top_rank": 59,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3138,7 +3171,7 @@
       "kulcsszavak": "military meeting, NATO troops"
     },
     "importance_score": 28.0,
-    "top_rank": 60,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3184,7 +3217,7 @@
       "kulcsszavak": "election ballot"
     },
     "importance_score": 28.0,
-    "top_rank": 61,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3231,7 +3264,7 @@
       "kulcsszavak": "political debate, charity donation"
     },
     "importance_score": 28.0,
-    "top_rank": 62,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3277,7 +3310,7 @@
       "kulcsszavak": "medical infusion treatment"
     },
     "importance_score": 28.0,
-    "top_rank": 63,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3323,7 +3356,7 @@
       "kulcsszavak": "French presidential campaign"
     },
     "importance_score": 28.0,
-    "top_rank": 64,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3369,7 +3402,7 @@
       "kulcsszavak": "football derby stadium"
     },
     "importance_score": 28.0,
-    "top_rank": 65,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3415,7 +3448,7 @@
       "kulcsszavak": "solar panels wind turbines"
     },
     "importance_score": 28.0,
-    "top_rank": 66,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3461,7 +3494,7 @@
       "kulcsszavak": "Gaza hospital newborn"
     },
     "importance_score": 28.0,
-    "top_rank": 67,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3508,7 +3541,7 @@
       "kulcsszavak": "Romania Bulgaria diplomacy"
     },
     "importance_score": 28.0,
-    "top_rank": 68,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3554,7 +3587,7 @@
       "kulcsszavak": "Moldova Romania flags"
     },
     "importance_score": 28.0,
-    "top_rank": 69,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3600,7 +3633,7 @@
       "kulcsszavak": "missile system, military base, Hokkaido"
     },
     "importance_score": 23.0,
-    "top_rank": 70,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3646,7 +3679,7 @@
       "kulcsszavak": "football executive mourning"
     },
     "importance_score": 23.0,
-    "top_rank": 71,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3692,7 +3725,7 @@
       "kulcsszavak": "police investigation, emergency responders"
     },
     "importance_score": 23.0,
-    "top_rank": 72,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3722,7 +3755,7 @@
     "lead_hu": "Europarlamentarul AUR/ECR Gheorghe Piperea atrage atenția că Bruxelles-ul a blocat 2,17 miliarde de euro din PNRR din cauza celor 29 de jaloane neîndeplinite, de la Autostrada A7 la reforma salarizări...",
     "content_hu": "Europarlamentarul AUR/ECR Gheorghe Piperea atrage atenția că Bruxelles-ul a blocat 2,17 miliarde de euro din PNRR din cauza celor 29 de jaloane neîndeplinite, de la Autostrada A7 la reforma salarizării și renovarea blocurilor. Chiar dacă la televizor încasarea a 4,26 mld euro din PNRR este prezentată drept o mare victorie, în realitate tot românii, firmele mici și domeniile-cheie vor duce greul scumpirilor și al facturilor în această iarnă, arată europarlamentarul AUR/ECR.",
     "importance_score": 23.0,
-    "top_rank": 73,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3768,7 +3801,7 @@
       "kulcsszavak": "Italian election campaign"
     },
     "importance_score": 23.0,
-    "top_rank": 74,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3814,7 +3847,7 @@
       "kulcsszavak": "artificial intelligence education"
     },
     "importance_score": 23.0,
-    "top_rank": 75,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3860,7 +3893,7 @@
       "kulcsszavak": "artificial intelligence workplace"
     },
     "importance_score": 23.0,
-    "top_rank": 76,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3906,7 +3939,7 @@
       "kulcsszavak": "munitions factory explosion"
     },
     "importance_score": 23.0,
-    "top_rank": 77,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3953,7 +3986,7 @@
       "kulcsszavak": "industrial explosives factory"
     },
     "importance_score": 23.0,
-    "top_rank": 78,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3999,7 +4032,7 @@
       "kulcsszavak": "helium balloons flying house"
     },
     "importance_score": 23.0,
-    "top_rank": 79,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4029,9 +4062,34 @@
     "lead_hu": "Poliţia italiană a folosit sâmbătă tunuri cu apă în centrul Romei pentru a dispersa tineri cu feţele acoperite, după ce au izbucnit violenţe pe marginea unui protest privind costul vieţii, relatează R...",
     "content_hu": "Poliţia italiană a folosit sâmbătă tunuri cu apă în centrul Romei pentru a dispersa tineri cu feţele acoperite, după ce au izbucnit violenţe pe marginea unui protest privind costul vieţii, relatează Reuters.",
     "importance_score": 20.0,
-    "top_rank": 80,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_8edb8360e3",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33670/23053099/1/premier-league-03.png?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Premier League: Set la zero pentru Aston Villa la Coventry",
+        "link": "https://www.news.ro/sport/premier-league-set-la-zero-pentru-aston-villa-la-coventry-1922400313482026122123053099"
+      }
+    ],
+    "published_at": 1797188628,
+    "title_hu": "Premier League: Set la zero pentru Aston Villa la Coventry",
+    "lead_hu": "Echipa engleză Aston Villa a învins duminică, în deplasare, scor 6-0, formaţia Coventry City, în etapa a 15-a din Premier League....",
+    "content_hu": "Echipa engleză Aston Villa a învins duminică, în deplasare, scor 6-0, formaţia Coventry City, în etapa a 15-a din Premier League.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_452a47c46f",
@@ -6016,34 +6074,6 @@
     "title_ro": "Aglomeraţie, duminică seară, la punctele de trecere a frontierei Sculeni şi Albiţa, la ieşirea spre Republica Moldova / Poliţia de Frontieră recomandă şoferilor să se îndrepte şi spre punctele de trecere de la Stânca, Bumbăta, Oancea şi Galaţi",
     "lead_ro": "Valorile de trafic sunt „uşor crescute”, duminică seară, la ieşirea din România spre Republica Moldova, în punctele de trecere a frontierei Sculeni şi Albiţa. Poliţia de Frontieră recomandă şoferilor …",
     "content_ro": "Valorile de trafic sunt „uşor crescute”, duminică seară, la ieşirea din România spre Republica Moldova, în punctele de trecere a frontierei Sculeni şi Albiţa. Poliţia de Frontieră recomandă şoferilor care vor să iasă din ţară să se îndrepte şi spre punctele de trecere de la Stânca, Bumbăta, Oancea şi Galaţi.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_c5d6c80323",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ebihoreanul (Nagyvárad/Bihar)",
-        "title": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
-        "link": "https://www.ebihoreanul.ro/stiri/in-oradea-vitrinele-sunt-sexy-ca-la-amsterdam-207332.html"
-      }
-    ],
-    "published_at": 1797179760,
-    "title_hu": "Bihorel: În Nagyvárad vitrinele sunt sexy, ca la Amsterdam",
-    "lead_hu": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitr…",
-    "content_hu": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitrinele noastre sunt și mai sexy, că-s complet goale. Proprietarii cărora nu le convine chiria preferă să lase spațiile nepopulate numai să nu scadă prețul.",
-    "title_ro": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
-    "lead_ro": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitr…",
-    "content_ro": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitrinele noastre sunt și mai sexy, că-s complet goale. Proprietarii cărora nu le convine chiria preferă să lase spațiile nepopulate numai să nu scadă prețul.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -13455,7 +13485,7 @@
       "kulcsszavak": "football transfer market"
     },
     "importance_score": 23.0,
-    "top_rank": 81,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13501,7 +13531,7 @@
       "kulcsszavak": "IKEA furniture factory"
     },
     "importance_score": 23.0,
-    "top_rank": 82,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13547,7 +13577,7 @@
       "kulcsszavak": "home burglary"
     },
     "importance_score": 23.0,
-    "top_rank": 83,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
