@@ -70,7 +70,6 @@ function Article() {
   useEffect(() => {
     if (id !== slug) void navigate({ to: "/hir/$id", params: { id: slug }, replace: true });
   }, [id, slug, navigate]);
-  const t = item;
   return (
     <div className="min-h-screen bg-background font-sans text-foreground antialiased">
       <header className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur-xl">
@@ -87,8 +86,8 @@ function Article() {
           <span className="text-muted-foreground">{t(item.category)}</span>
           <span className="text-muted-foreground">{timeAgo(item.published_at)}</span>
         </div>
-        <h1 className="font-display text-3xl font-extrabold leading-tight sm:text-4xl"><RichText text={t.title} /></h1>
-        {item.is_synthesized && !t.content.trim().startsWith(t.lead.replace(/…$/, "").trim().slice(0, 60)) && <p className="mt-4 text-lg font-medium leading-relaxed text-foreground/75"><RichText text={t.lead} /></p>}
+        <h1 className="font-display text-3xl font-extrabold leading-tight sm:text-4xl"><RichText text={item.title} /></h1>
+        {item.is_synthesized && !item.content.trim().startsWith(item.lead.replace(/…$/, "").trim().slice(0, 60)) && <p className="mt-4 text-lg font-medium leading-relaxed text-foreground/75"><RichText text={item.lead} /></p>}
         {item.kep && (
           <figure className="mt-6">
             <img src={item.kep.url} alt="" className="aspect-video w-full rounded-lg object-cover" />
@@ -97,7 +96,7 @@ function Article() {
         )}
         <div className="mt-6 h-px w-24 bg-primary" />
         <div className="mt-8 space-y-5 text-base leading-relaxed text-foreground/85">
-          {t.content.split(/\n\n+/).map((p, i) => <p key={i}><RichText text={p} /></p>)}
+          {item.content.split(/\n\n+/).map((p, i) => <p key={i}><RichText text={p} /></p>)}
         </div>
         {!!item.tags?.length && (
           <div className="mt-8 flex flex-wrap gap-2">
