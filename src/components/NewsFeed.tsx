@@ -8,7 +8,7 @@ import { RichText } from "@/components/RichText";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { news, normalizeNewsList, CATEGORIES, ALL, formatDate, type NewsItem } from "@/lib/news";
 import { splitNewsFeed } from "@/lib/news-feed";
-import { heroPhoto } from "@/lib/news-covers";
+import { coverOf } from "@/lib/news-covers";
 import { useNewsVersion } from "@/lib/news-live";
 import { cn } from "@/lib/utils";
 import { ORSZAG, t } from "@/lib/domains";
@@ -102,7 +102,7 @@ export function NewsFeed({ view }: { view: "top" | "latest" | "singles" }) {
         {lead && <section aria-label={t("Kiemelt hírek")} className="grid grid-cols-12 gap-4 lg:auto-rows-[240px]">
           <article data-news-id={lead.group_id} className="col-span-12 min-w-0 lg:col-span-8 lg:row-span-2">
             <StoryLink item={lead} className="group relative flex h-full min-h-80 flex-col justify-end overflow-hidden rounded-lg border border-primary/25 bg-card transition-colors hover:border-primary/50">
-              <img src={heroPhoto(lead.category, `${lead.title} ${lead.lead}`, lead.group_id)} alt="" loading="eager" className="absolute inset-0 size-full object-cover opacity-75 transition-opacity duration-500 group-hover:opacity-90" />
+              <img src={coverOf(lead)} alt="" loading="eager" className="absolute inset-0 size-full object-cover opacity-75 transition-opacity duration-500 group-hover:opacity-90" />
               <div className="absolute inset-0 bg-gradient-to-t from-background via-background/75 to-background/25" />
               <div className="absolute inset-y-0 left-0 w-1 bg-primary" />
               <div className="relative p-5 sm:p-8">
@@ -110,6 +110,7 @@ export function NewsFeed({ view }: { view: "top" | "latest" | "singles" }) {
                 <h2 className="max-w-3xl font-display text-3xl font-extrabold leading-tight sm:text-4xl"><RichText text={lead.title} /></h2>
                 {lead.lead && <p className="mt-4 line-clamp-3 max-w-2xl text-sm leading-relaxed text-foreground/65 sm:text-base"><RichText text={lead.lead} /></p>}
                 <p className="mt-5 text-xs font-medium uppercase text-muted-foreground">{lead.sources.length} {t("forrás alapján")}</p>
+                {lead.kep && <p className="mt-2 text-[10px] text-muted-foreground/80">{t("Fotó")}: {lead.kep.szerzo} / {lead.kep.forras}{lead.kep.forras === "Pexels" ? "" : ` (${lead.kep.licenc})`}</p>}
               </div>
             </StoryLink>
           </article>

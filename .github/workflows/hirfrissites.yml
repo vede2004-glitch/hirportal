@@ -65,6 +65,9 @@ jobs:
           restore-keys: embeddings-${{ env.ORSZAG }}-
 
       - name: Scraper futtatása
+        env:
+          # a bizonytalan csoportosításokat egy rövid AI-kérdés dönti el (futásonként max. 15)
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: python weboldalparolas.py
 
       - name: Friss adatok pusholása (scraper után, azonnal)
@@ -97,6 +100,8 @@ jobs:
         if: steps.szint.outputs.run == 'true'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          # szabad borítóképek (pexels.com/api, ingyenes kulcs); nélküle csak Wikimedia + galéria
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
           python cikk_szintetizalas.py
           python -c "import json,time; json.dump({'utolso_szintezis': int(time.time())}, open('adatok/$ORSZAG/pipeline_allapot.json','w'))"

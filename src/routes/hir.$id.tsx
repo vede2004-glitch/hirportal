@@ -6,7 +6,7 @@ import { ArrowLeft, ExternalLink, Sparkles } from "lucide-react";
 import { SiteMenu } from "@/components/SiteMenu";
 import { getNews, normalizeNewsList, tagLabel, timeAgo } from "@/lib/news";
 import { getArchivedNews } from "@/lib/news-archive.functions";
-import { heroPhoto } from "@/lib/news-covers";
+import { coverOf } from "@/lib/news-covers";
 import { getLiveNews } from "@/lib/news-live.functions";
 import { hydrateLiveNews } from "@/lib/news-live";
 import { RichText, plainBold } from "@/components/RichText";
@@ -45,6 +45,7 @@ export const Route = createFileRoute("/hir/$id")({
       { property: "og:description", content: desc },
       { property: "og:type", content: "article" },
       { name: "twitter:card", content: "summary_large_image" },
+      ...(loaderData?.kep ? [{ property: "og:image", content: loaderData.kep.url }] : []),
     ];
     const url = loaderData ? `${SITE_URL}/hir/${newsSlug(loaderData)}` : undefined;
     return {
@@ -52,7 +53,7 @@ export const Route = createFileRoute("/hir/$id")({
       links: url ? [{ rel: "canonical", href: url }] : [],
       scripts: loaderData
         ? [
-            { type: "application/ld+json", children: serializeArticleSchema(articleSchema(loaderData, `${SITE_URL}${heroPhoto(loaderData.category, `${loaderData.title} ${loaderData.lead}`, loaderData.group_id)}`)) },
+            { type: "application/ld+json", children: serializeArticleSchema(articleSchema(loaderData, coverOf(loaderData).startsWith("https://") ? coverOf(loaderData) : `${SITE_URL}${coverOf(loaderData)}`)) },
             { type: "application/ld+json", children: serializeArticleSchema(breadcrumbSchema(loaderData)) },
           ]
         : [],
@@ -88,6 +89,12 @@ function Article() {
         </div>
         <h1 className="font-display text-3xl font-extrabold leading-tight sm:text-4xl"><RichText text={t.title} /></h1>
         {item.is_synthesized && !t.content.trim().startsWith(t.lead.replace(/…$/, "").trim().slice(0, 60)) && <p className="mt-4 text-lg font-medium leading-relaxed text-foreground/75"><RichText text={t.lead} /></p>}
+        {item.kep && (
+          <figure className="mt-6">
+            <img src={item.kep.url} alt="" className="aspect-video w-full rounded-lg object-cover" />
+            <figcaption className="mt-2 text-xs text-muted-foreground">{t("Fotó")}: <a href={item.kep.link} target="_blank" rel="noopener noreferrer" className="underline hover:text-primary">{item.kep.szerzo} / {item.kep.forras}</a>{item.kep.forras === "Pexels" ? "" : ` (${item.kep.licenc})`} · {item.kep.forras === "Pexels" ? t("Illusztráció") : t("Archív kép")}</figcaption>
+          </figure>
+        )}
         <div className="mt-6 h-px w-24 bg-primary" />
         <div className="mt-8 space-y-5 text-base leading-relaxed text-foreground/85">
           {t.content.split(/\n\n+/).map((p, i) => <p key={i}><RichText text={p} /></p>)}

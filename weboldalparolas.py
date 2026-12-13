@@ -35,6 +35,16 @@ EMBEDDING_CACHE_FILE = os.path.join(".cache", orszag.KOD, "embeddings.json")
 
 SIMILARITY_THRESHOLD_CROSS_SOURCE = 0.72
 SIMILARITY_THRESHOLD_SAME_SOURCE = 0.80
+# Egy csoport (egy hír) legfeljebb ennyi óráig fogad új cikket; utána az új fejlemény új hír lesz.
+# E nélkül egy csoport napokig „vándorolhat” (pl. Bangó-interjú → bármilyen Magyar Péter-hír → sporthír).
+CSOPORT_MAX_ORA = 24
+# Az új cikknek a csoport egészéhez (tagjai átlagához) is hasonlítania kell, nem csak egyetlen taghoz.
+CSOPORT_KOZEP_MIN = 0.62
+# Bizonytalan sáv (más forrásnál 0.64–0.72): itt egy rövid AI-kérdés dönti el, ugyanarról a hírről van-e szó.
+# Futásonként legfeljebb ennyi AI-hívás (költségkorlát); OPENAI_API_KEY nélkül kimarad.
+SIMILARITY_GRAY_LOW = 0.64
+AI_CSOPORT_MAX_HIVAS = 15
+AI_CSOPORT_MODELL = "gpt-6-luna"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
@@ -163,6 +173,29 @@ def cosine_similarity(v1, v2):
         return 0.0
     return float(np.dot(a, b) / (norm_a * norm_b))
 
+_AI_CLIENT = None
+
+def ai_ugyanaz_a_hir(art, jeloltek):
+    """Melyik jelölt (memória-cikk) szól ugyanarról az eseményről? Visszatérés: a jelölt vagy None."""
+    global _AI_CLIENT
+    if _AI_CLIENT is None:
+        from openai import OpenAI
+        _AI_CLIENT = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
+    lista = "\n".join(f"{i}. {c['title']} – {clean_text(c.get('summary', ''))[:200]}" for i, c in enumerate(jeloltek, 1))
+    prompt = ("Az ÚJ cikk ugyanarról a konkrét eseményről/hírről szól, mint valamelyik jelölt? "
+              "Csak a téma hasonlósága (pl. mindkettő politika) NEM elég.\n\n"
+              f"ÚJ: {art['title']} – {clean_text(art.get('summary', ''))[:200]}\n\nJELÖLTEK:\n{lista}\n\n"
+              'Válasz JSON: {"jelolt": <a jelölt száma, vagy 0 ha egyik sem>}')
+    try:
+        r = _AI_CLIENT.chat.completions.create(model=AI_CSOPORT_MODELL, response_format={"type": "json_object"},
+                                               messages=[{"role": "user", "content": prompt}])
+        n = int(json.loads(r.choices[0].message.content).get("jelolt", 0))
+    except Exception as e:
+        print(f"⚠️ AI-csoportosítás hiba: {e}")
+        return None
+    return jeloltek[n - 1] if 0 < n <= len(jeloltek) else None
+
+
 def extract_article_data(entry, source_name, cutoff_24h):
     title = clean_text(entry.get('title', ''))
     link = entry.get('link', '').strip()
@@ -249,6 +282,19 @@ def run_pipeline():
         n = np.linalg.norm(a)
         return a / n if n else a
     matrix = np.vstack([_norm(m["embedding"]) for m in vec_rows]) if vec_rows else None
+    # Csoportonként a kezdés ideje (régi, mező nélküli tagoknál a legrégebbi tag ideje).
+    csoport_kezdet = {}
+    for m in memory:
+        k = m.get("csoport_kezdet") or m.get("fetched_at", 0)
+        csoport_kezdet[m["group_id"]] = min(k, csoport_kezdet.get(m["group_id"], k))
+    ai_hivas = 0 if os.environ.get("OPENAI_API_KEY") else AI_CSOPORT_MAX_HIVAS
+
+    def csoport_fogad(gid, art_vec):
+        """Fogadhat-e még új cikket a csoport: nem túl régi, és az új cikk a csoport egészéhez illik."""
+        if time.time() - csoport_kezdet.get(gid, time.time()) > CSOPORT_MAX_ORA * 3600:
+            return False
+        tagok = [i for i, r in enumerate(vec_rows) if r["group_id"] == gid]
+        return float(_norm(matrix[tagok].mean(axis=0)) @ art_vec) >= CSOPORT_KOZEP_MIN
 
     for art in fetched_articles:
         existing_item = by_link.get(art["link"])
@@ -279,14 +325,28 @@ def run_pipeline():
 
         required_threshold = SIMILARITY_THRESHOLD_SAME_SOURCE if art["source"] == best_match_source else SIMILARITY_THRESHOLD_CROSS_SOURCE
 
-        if highest_similarity >= required_threshold and best_match_group_id:
+        if highest_similarity >= required_threshold and best_match_group_id and csoport_fogad(best_match_group_id, art_vec):
             group_id = best_match_group_id
+        elif ai_hivas < AI_CSOPORT_MAX_HIVAS and highest_similarity >= SIMILARITY_GRAY_LOW:
+            # Bizonytalan: a 3 leghasonlóbb, különböző csoportba tartozó, más forrású cikk közül kérdezzük az AI-t.
+            jeloltek, latott = [], set()
+            for i in np.argsort(-sims)[:20]:
+                c = vec_rows[int(i)]
+                if sims[int(i)] < SIMILARITY_GRAY_LOW or len(jeloltek) == 3:
+                    break
+                if c["group_id"] not in latott and c["source"] != art["source"] and csoport_fogad(c["group_id"], art_vec):
+                    latott.add(c["group_id"]); jeloltek.append(c)
+            ai_hivas += 1 if jeloltek else 0
+            talalat = ai_ugyanaz_a_hir(art, jeloltek) if jeloltek else None
+            group_id = talalat["group_id"] if talalat else f"group_{hashlib.md5(art['link'].encode('utf-8')).hexdigest()[:10]}"
         else:
             link_hash = hashlib.md5(art["link"].encode("utf-8")).hexdigest()[:10]
             group_id = f"group_{link_hash}"
 
+        csoport_kezdet.setdefault(group_id, int(time.time()))
         new_item = {
             "group_id": group_id,
+            "csoport_kezdet": csoport_kezdet[group_id],
             "source": art["source"],
             "title": art["title"],
             "link": art["link"],
@@ -320,7 +380,8 @@ def run_pipeline():
         if g_id in news_map:
             existing_sources = {s.get("link") for s in news_map[g_id].get("sources", [])}
             new_source_link = item.get("link")
-            if new_source_link and new_source_link not in existing_sources:
+            # Kész AI-cikk forrásai közé csak az AI vesz fel újat (a frissítéskor kiszűri a nem odaillőt).
+            if new_source_link and new_source_link not in existing_sources and not news_map[g_id].get("is_synthesized"):
                 news_map[g_id].setdefault("sources", []).append({
                     "source": item.get("source"),
                     "title": item.get("title"),

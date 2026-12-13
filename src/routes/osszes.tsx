@@ -3,7 +3,7 @@ import { RichText } from "@/components/RichText";
 import { useMemo, useState } from "react";
 import { PageShell } from "@/components/PageShell";
 import { Button } from "@/components/ui/button";
-import { ALL, CATEGORIES, byRelevanceCmp, formatDate, news, normalizeNewsList } from "@/lib/news";
+import { ALL, CATEGORIES, formatDate, news, normalizeNewsList } from "@/lib/news";
 import { getArchivedList } from "@/lib/news-archive.functions";
 import { useNewsVersion } from "@/lib/news-live";
 import { newsSlug } from "@/lib/news-slug";
@@ -13,7 +13,7 @@ import { t } from "@/lib/domains";
 export const Route = createFileRoute("/osszes")({
   // A friss 24 óra mellé az archívum utolsó 30 napja.
   loader: async () => ({ archived: await getArchivedList({ data: "" }).catch(() => "[]") }),
-  head: () => meta("Minden hír relevancia szerint", "Az összes hírünk egy helyen, a legtöbb forrásból összefűzött hírekkel elöl."),
+  head: () => meta("Minden hír időrendben", "Az összes hírünk egy helyen, időrendben, a legfrissebbekkel elöl."),
   component: AllNews,
 });
 
@@ -26,7 +26,7 @@ function AllNews() {
   const { archived } = Route.useLoaderData();
   const all = useMemo(() => {
     const ids = new Set(news.map((n) => n.group_id));
-    return [...news, ...normalizeNewsList(JSON.parse(archived)).filter((n) => !ids.has(n.group_id))].sort(byRelevanceCmp);
+    return [...news, ...normalizeNewsList(JSON.parse(archived)).filter((n) => !ids.has(n.group_id))].sort((a, b) => (b.published_at ?? 0) - (a.published_at ?? 0));
   }, [archived, newsVersion]);
   const list = useMemo(
     () => all.filter((n) => (kind === "all" || (kind === "ai") === n.is_synthesized) && (category === ALL || n.category === category) && `${n.title} ${n.lead}`.toLocaleLowerCase("hu").includes(query.toLocaleLowerCase("hu"))),
@@ -36,8 +36,8 @@ function AllNews() {
   return (
     <PageShell
       eyebrow={t("Archívum")}
-      title={t("Minden hír relevancia szerint")}
-      intro={t("Elöl a több forrásból összefűzött hírek, utánuk a legfrissebbek.")}
+      title={t("Minden hír időrendben")}
+      intro={t("A legfrissebb hírek elöl; a keresővel és a szűrőkkel visszakereshetsz az elmúlt 30 napban.")}
     >
       <div className="mb-6 flex flex-col gap-3">
         <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder={t("Keresés hírekre…")} className="h-10 rounded-md border border-border bg-secondary px-3 text-sm outline-none focus:border-primary/50" />

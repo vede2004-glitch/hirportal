@@ -3,6 +3,8 @@ import { newsSlug } from "@/lib/news-slug";
 import { LOCALE_KOD, NYELV, ORSZAG, t } from "@/lib/domains";
 
 export type NewsSource = { source: string; title: string; link: string };
+/** Szabad felhasználású borítókép (kepek.py: Wikimedia Commons vagy Pexels) a forrásmegjelöléshez szükséges adatokkal. */
+export type Kep = { url: string; szerzo: string; forras: string; licenc: string; link: string };
 
 type RawItem = {
   group_id: string;
@@ -17,6 +19,7 @@ type RawItem = {
   sources_count?: number | undefined;
   sources: NewsSource[];
   published_at?: number | null;
+  kep?: Kep | null;
   // Lapos magyar mezők
   title_hu?: string;
   lead_hu?: string;
@@ -88,6 +91,7 @@ function normalize(r: RawItem): NewsItem {
     sources_count: r.sources_count,
     sources: r.sources || [],
     published_at: r.published_at ?? tsFromId(r.group_id),
+    kep: r.kep?.url?.startsWith("https://") ? r.kep : null,
     title_hu: r.title_hu ?? "",
     title: mezo(r, "title"),
     lead: clean(mezo(r, "lead")),
@@ -140,10 +144,6 @@ export const isRecent = (n: NewsItem) =>
 
 export const getNews = (id: string) => news.find((n) => n.group_id === id) ?? news.find((n) => newsSlug(n) === id);
 
-/** Relevancia: több forrás + AI összefűzés előre, azon belül frissebb előre. */
-export const byRelevanceCmp = (a: NewsItem, b: NewsItem) =>
-  ((b.sources_count ?? b.sources.length) + (b.is_synthesized ? 1 : 0)) - ((a.sources_count ?? a.sources.length) + (a.is_synthesized ? 1 : 0)) ||
-  (b.published_at ?? 0) - (a.published_at ?? 0);
 
 // ---------------------------------------------------------------------------
 // Élő frissítés: a böngésző a kiszolgált news.json tartalmát használja, ha az

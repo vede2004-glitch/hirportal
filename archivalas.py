@@ -29,7 +29,7 @@ INDEX_FILE = os.path.join(ARCHIVE_DIR, "index.json")
 
 # Ezek a mezők kerülnek az archívumba (a news.json elemeinek szerkezete).
 KEEP_FIELDS = [
-    "group_id", "tags", "category", "image", "is_synthesized",
+    "group_id", "tags", "category", "image", "kep", "is_synthesized",
     "sources_count", "sources", "published_at", "title_hu", "lead_hu", "content_hu",
 ]
 
