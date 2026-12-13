@@ -84,7 +84,7 @@
     "kep_kereses": {
       "wiki": "",
       "wiki_en": "Barič",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 105.0,
     "top_rank": 1,
@@ -1114,7 +1114,7 @@
     "kep_kereses": {
       "wiki": "Traian Băsescu",
       "wiki_en": "Traian Băsescu",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 45.0,
     "top_rank": 17,
@@ -2380,6 +2380,39 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_bedf478f9e",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/13122026/173c7e30-bdbc-4002-85ff-96171c6c321d.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "A marcat iar și a prins curaj: „Simt că ne putem bate cu Craiova până la capăt”",
+        "link": "https://www.gsp.ro/fotbal/liga-1/reactie-zona-mixta-alex-musi-martin-pascual-fc-voluntari-dinamo-1008851.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Alexandru Musi, declarație curajoasă după victoria lui Dinamo: „Ne putem bate cu ei până la capăt”",
+        "link": "https://hotnews.ro/alexandru-musi-declaratie-curajoasa-dupa-victoria-lui-dinamo-ne-putem-bate-cu-ei-pana-la-capat-2430941"
+      }
+    ],
+    "published_at": 1797185901,
+    "title_hu": "A marcat iar și a prins curaj: „Simt că ne putem bate cu Craiova până la capăt”",
+    "lead_hu": "Alexandru Musi (22 de ani), jucătorul celor de la Dinamo, a analizat la zona mixtă victoria clară obținută duminică după-amiaza de echipa lui, scor 2-0, în deplasare, pe terenul celor de la FC Volunta…",
+    "content_hu": "Alexandru Musi (22 de ani), jucătorul celor de la Dinamo, a analizat la zona mixtă victoria clară obținută duminică după-amiaza de echipa lui, scor 2-0, în deplasare, pe terenul celor de la FC Voluntari, în etapa a 15-a din Superliga. ...",
+    "title_ro": "A marcat iar și a prins curaj: „Simt că ne putem bate cu Craiova până la capăt”",
+    "lead_ro": "Alexandru Musi (22 de ani), jucătorul celor de la Dinamo, a analizat la zona mixtă victoria clară obținută duminică după-amiaza de echipa lui, scor 2-0, în deplasare, pe terenul celor de la FC Volunta…",
+    "content_ro": "Alexandru Musi (22 de ani), jucătorul celor de la Dinamo, a analizat la zona mixtă victoria clară obținută duminică după-amiaza de echipa lui, scor 2-0, în deplasare, pe terenul celor de la FC Voluntari, în etapa a 15-a din Superliga. ...",
+    "importance_score": 35.0,
+    "top_rank": 44,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_00f952f295",
     "tags": [
       "ilan-sor",
@@ -2422,7 +2455,7 @@
       "wiki_en": "Ilan Shor"
     },
     "importance_score": 35.0,
-    "top_rank": 44,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2468,7 +2501,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 45,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2514,7 +2547,7 @@
       "wiki_en": "Geminids"
     },
     "importance_score": 35.0,
-    "top_rank": 46,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2560,7 +2593,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 47,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2606,101 +2639,7 @@
       "wiki_en": "Cristian Bușoi"
     },
     "importance_score": 35.0,
-    "top_rank": 48,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_4b9d0933e6",
-    "tags": [
-      "koltsegvetesi-tervezet",
-      "kozszfera-berei",
-      "jovedeki-adok",
-      "bankado",
-      "energiaado"
-    ],
-    "fingerprint": "f53d630c50ddd15ddcb19a6b15426c3c",
-    "synth_links": [
-      "https://www.g4media.ro/exclusiv-economedia-salariile-bugetarilor-pensiile-speciale-si-angajarile-la-stat-raman-inghetate-accizele-cresc-taxele-speciale-pe-banci-si-energie-se-prelungesc-pana-in-2028-platile-restante-ca.html",
-      "https://www.sfin.ro/ordonanta-fiscal-bugetara-2027/"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2021/11/243446203_416554916503731_3052725918263997465_n-e1636627354822.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Draftul ordonanței pentru 2027: salarii și angajări înghețate la stat, accize mai mari și taxe pe bănci și energie până în 2028",
-        "link": "https://www.sfin.ro/ordonanta-fiscal-bugetara-2027/"
-      },
-      {
-        "source": "G4Media",
-        "title": "EXCLUSIV Economedia: Salariile bugetarilor, pensiile speciale și angajările la stat rămân înghețate, accizele cresc, taxele speciale pe bănci și energie se prelungesc până în 2028, plățile restanțe către magistrați se eșalonează pe cinci ani – Draft al ordonanței trenuleț",
-        "link": "https://www.g4media.ro/exclusiv-economedia-salariile-bugetarilor-pensiile-speciale-si-angajarile-la-stat-raman-inghetate-accizele-cresc-taxele-speciale-pe-banci-si-energie-se-prelungesc-pana-in-2028-platile-restante-ca.html"
-      }
-    ],
-    "published_at": 1797181621,
-    "title_hu": "Befagyasztanák a közszféra béreit, emelkednének a jövedéki adók",
-    "lead_hu": "A 2027-es romániai költségvetési intézkedésekről szóló, december 11-i tervezet a közalkalmazotti bérek és a különnyugdíjak befagyasztásával, valamint a közszférában történő felvételek felfüggesztésével számol. A bankokra és az energiaágazatra kivetett különadók 2028-ig maradnának érvényben, a jövedéki adók pedig emelkednének.",
-    "content_hu": "• **A tervezet fő intézkedései** A közalkalmazotti fizetéseket a 2026. decemberi szinten tartanák, a közszférában pedig felfüggesztenék az új alkalmazottak felvételét.\n\n• **Nyugdíjak és adók** A tervezet befagyasztaná a szolgálati nyugdíjakat, emelné a jövedéki adókat, valamint 2028-ig meghosszabbítaná a bankokra és az energiaágazatra vonatkozó különadókat.\n\n• **A bíráknak járó elmaradt összegek** A dokumentum szerint a bíráknak fennálló tartozásokat öt év alatt, részletekben fizetnék ki.\n\n• **A dokumentum státusza** A december 11-én keltezett tervezet még nem végleges, elfogadásáig változhat.",
-    "title_ro": "Salariile din sectorul public ar putea fi înghețate, iar accizele majorate",
-    "lead_ro": "Proiectul de măsuri fiscal-bugetare pentru 2027, datat 11 decembrie, prevede menținerea salariilor bugetarilor la nivelul din decembrie 2026 și suspendarea angajărilor în sectorul public. Taxele speciale aplicate băncilor și sectorului energetic ar urma să fie prelungite până în 2028, iar accizele ar crește.",
-    "content_ro": "• **Principalele măsuri propuse** Salariile bugetarilor ar rămâne la nivelul din decembrie 2026, iar angajările în sectorul public ar fi suspendate.\n\n• **Pensii și taxe** Proiectul prevede înghețarea pensiilor de serviciu, majorarea accizelor și prelungirea până în 2028 a taxelor speciale aplicate băncilor și sectorului energetic.\n\n• **Restanțele către magistrați** Sumele restante datorate magistraților ar urma să fie achitate eșalonat, pe o perioadă de cinci ani.\n\n• **Statutul documentului** Proiectul datat 11 decembrie nu este definitiv și poate fi modificat înainte de adoptare.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 35.0,
     "top_rank": 49,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_560bf67e91",
-    "tags": [
-      "nicusor-dan",
-      "romania",
-      "fegyvergyarak",
-      "sri",
-      "biztonsag"
-    ],
-    "fingerprint": "26d8f19927825a260123db49dcd93db0",
-    "synth_links": [
-      "https://www.digi24.ro/stiri/actualitate/politica/ce-spune-nicusor-dan-despre-siguranta-in-fabricile-de-armament-ale-romaniei-directia-de-contraterorism-a-sri-functioneaza-bine-4077609",
-      "https://www.news.ro/politic-intern/nicusor-dan-orice-fabrica-de-armament-din-romania-are-un-protocol-de-siguranta-care-este-avizat-de-anumite-institutii-exista-o-directie-de-contraterorism-a-sri-care-in-opinia-mea-functioneaza-bine-1922402513062026121823052770"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33605/23052770/1/screenshot-2026-12-13-181107.png?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Ce spune Nicușor Dan despre siguranța în fabricile de armament ale României. „Direcția de contraterorism a SRI funcționează bine”",
-        "link": "https://www.digi24.ro/stiri/actualitate/politica/ce-spune-nicusor-dan-despre-siguranta-in-fabricile-de-armament-ale-romaniei-directia-de-contraterorism-a-sri-functioneaza-bine-4077609"
-      },
-      {
-        "source": "News.ro",
-        "title": "Nicuşor Dan: Orice fabrică de armament din România are un protocol de siguranţă, care este avizat de anumite instituţii. Există o direcţie de contraterorism a SRI, care, în opinia mea, funcţionează bine",
-        "link": "https://www.news.ro/politic-intern/nicusor-dan-orice-fabrica-de-armament-din-romania-are-un-protocol-de-siguranta-care-este-avizat-de-anumite-institutii-exista-o-directie-de-contraterorism-a-sri-care-in-opinia-mea-functioneaza-bine-1922402513062026121823052770"
-      }
-    ],
-    "published_at": 1797181603,
-    "title_hu": "Nicușor Dan szerint megfelelő biztonsági protokollok védik a román fegyvergyárakat",
-    "lead_hu": "Nicușor Dan román államfő szerint az ország fegyvergyáraiban intézmények által jóváhagyott biztonsági protokollok működnek. Úgy vélte, a Román Hírszerző Szolgálat terrorellenes részlege is jól végzi a munkáját.",
-    "content_hu": "• **Biztonsági előírások a gyárakban** Nicușor Dan vasárnap arról beszélt, hogy minden romániai fegyvergyár rendelkezik illetékes intézmények által jóváhagyott biztonsági protokollal.\n\n• **A hírszerzés szerepe** Az államfő szerint a Román Hírszerző Szolgálat terrorellenes igazgatósága hatékonyan működik; úgy fogalmazott, a demokratikus időszakban Romániában gyakorlatilag nem történt ilyen jellegű incidens.\n\n• **Felülvizsgálták és megerősítették az intézkedéseket** A szerbiai lőszergyárban történt robbanás, valamint az európai szabotázskísérletek nyomán a terrorizmus elleni védekezést és a gyárak közvetlen biztonságát is értékelték, majd továbbfejlesztették.\n\n• **Részvétét fejezte ki Szerbiának** Dan együttérzéséről biztosította a robbanásban érintett családokat és a szerb társadalmat. A román és a portugál elnök közös sajtótájékoztatóján nyilatkozott, António José Martins Seguro hivatalos romániai látogatása idején.",
-    "title_ro": "Nicușor Dan afirmă că fabricile de armament din România au protocoale de siguranță",
-    "lead_ro": "Președintele Nicușor Dan a declarat că fabricile de armament din România au protocoale de siguranță aprobate de instituții competente. În opinia sa, structura antiteroristă a Serviciului Român de Informații funcționează eficient.",
-    "content_ro": "• **Protocoale de siguranță în fabrici** Nicușor Dan a spus duminică faptul că fiecare fabrică de armament din România are un protocol de siguranță avizat de instituții competente.\n\n• **Rolul serviciului de informații** Președintele consideră că direcția antiteroristă a Serviciului Român de Informații își îndeplinește bine atribuțiile. El a afirmat că, în perioada democratică, România nu s-a confruntat practic cu incidente de acest fel.\n\n• **Măsurile au fost reevaluate și întărite** După explozia de la fabrica de muniție din Serbia și pe fondul tentativelor de sabotaj observate în Europa, au fost analizate și consolidate atât măsurile antiteroriste, cât și securitatea propriu-zisă a fabricilor.\n\n• **Mesaj de solidaritate pentru Serbia** Nicușor Dan și-a exprimat solidaritatea față de familiile afectate de explozie și față de societatea sârbă. Declarațiile au fost făcute la o conferință de presă comună cu președintele portughez António José Martins Seguro, aflat în vizită oficială în România.",
-    "kep_kereses": {
-      "wiki": "Nicușor Dan",
-      "wiki_en": "Nicușor Dan"
-    },
-    "importance_score": 35.0,
-    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2746,7 +2685,7 @@
       "wiki_en": "Karol Nawrocki"
     },
     "importance_score": 33.0,
-    "top_rank": 51,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2798,7 +2737,7 @@
       "kulcsszavak": "mosquito bite"
     },
     "importance_score": 33.0,
-    "top_rank": 52,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2850,7 +2789,7 @@
       "kulcsszavak": "journalists Gaza press"
     },
     "importance_score": 33.0,
-    "top_rank": 53,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2904,7 +2843,7 @@
       "kulcsszavak": "Ukraine peace talks"
     },
     "importance_score": 33.0,
-    "top_rank": 54,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2956,7 +2895,101 @@
       "kulcsszavak": "border patrol truck"
     },
     "importance_score": 33.0,
+    "top_rank": 54,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_4b9d0933e6",
+    "tags": [
+      "koltsegvetesi-tervezet",
+      "kozszfera-berei",
+      "jovedeki-adok",
+      "bankado",
+      "energiaado"
+    ],
+    "fingerprint": "f53d630c50ddd15ddcb19a6b15426c3c",
+    "synth_links": [
+      "https://www.g4media.ro/exclusiv-economedia-salariile-bugetarilor-pensiile-speciale-si-angajarile-la-stat-raman-inghetate-accizele-cresc-taxele-speciale-pe-banci-si-energie-se-prelungesc-pana-in-2028-platile-restante-ca.html",
+      "https://www.sfin.ro/ordonanta-fiscal-bugetara-2027/"
+    ],
+    "category": "Általános",
+    "image": "https://www.g4media.ro/wp-content/uploads/2021/11/243446203_416554916503731_3052725918263997465_n-e1636627354822.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Draftul ordonanței pentru 2027: salarii și angajări înghețate la stat, accize mai mari și taxe pe bănci și energie până în 2028",
+        "link": "https://www.sfin.ro/ordonanta-fiscal-bugetara-2027/"
+      },
+      {
+        "source": "G4Media",
+        "title": "EXCLUSIV Economedia: Salariile bugetarilor, pensiile speciale și angajările la stat rămân înghețate, accizele cresc, taxele speciale pe bănci și energie se prelungesc până în 2028, plățile restanțe către magistrați se eșalonează pe cinci ani – Draft al ordonanței trenuleț",
+        "link": "https://www.g4media.ro/exclusiv-economedia-salariile-bugetarilor-pensiile-speciale-si-angajarile-la-stat-raman-inghetate-accizele-cresc-taxele-speciale-pe-banci-si-energie-se-prelungesc-pana-in-2028-platile-restante-ca.html"
+      }
+    ],
+    "published_at": 1797181621,
+    "title_hu": "Befagyasztanák a közszféra béreit, emelkednének a jövedéki adók",
+    "lead_hu": "A 2027-es romániai költségvetési intézkedésekről szóló, december 11-i tervezet a közalkalmazotti bérek és a különnyugdíjak befagyasztásával, valamint a közszférában történő felvételek felfüggesztésével számol. A bankokra és az energiaágazatra kivetett különadók 2028-ig maradnának érvényben, a jövedéki adók pedig emelkednének.",
+    "content_hu": "• **A tervezet fő intézkedései** A közalkalmazotti fizetéseket a 2026. decemberi szinten tartanák, a közszférában pedig felfüggesztenék az új alkalmazottak felvételét.\n\n• **Nyugdíjak és adók** A tervezet befagyasztaná a szolgálati nyugdíjakat, emelné a jövedéki adókat, valamint 2028-ig meghosszabbítaná a bankokra és az energiaágazatra vonatkozó különadókat.\n\n• **A bíráknak járó elmaradt összegek** A dokumentum szerint a bíráknak fennálló tartozásokat öt év alatt, részletekben fizetnék ki.\n\n• **A dokumentum státusza** A december 11-én keltezett tervezet még nem végleges, elfogadásáig változhat.",
+    "title_ro": "Salariile din sectorul public ar putea fi înghețate, iar accizele majorate",
+    "lead_ro": "Proiectul de măsuri fiscal-bugetare pentru 2027, datat 11 decembrie, prevede menținerea salariilor bugetarilor la nivelul din decembrie 2026 și suspendarea angajărilor în sectorul public. Taxele speciale aplicate băncilor și sectorului energetic ar urma să fie prelungite până în 2028, iar accizele ar crește.",
+    "content_ro": "• **Principalele măsuri propuse** Salariile bugetarilor ar rămâne la nivelul din decembrie 2026, iar angajările în sectorul public ar fi suspendate.\n\n• **Pensii și taxe** Proiectul prevede înghețarea pensiilor de serviciu, majorarea accizelor și prelungirea până în 2028 a taxelor speciale aplicate băncilor și sectorului energetic.\n\n• **Restanțele către magistrați** Sumele restante datorate magistraților ar urma să fie achitate eșalonat, pe o perioadă de cinci ani.\n\n• **Statutul documentului** Proiectul datat 11 decembrie nu este definitiv și poate fi modificat înainte de adoptare.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 28.0,
     "top_rank": 55,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_560bf67e91",
+    "tags": [
+      "nicusor-dan",
+      "romania",
+      "fegyvergyarak",
+      "sri",
+      "biztonsag"
+    ],
+    "fingerprint": "26d8f19927825a260123db49dcd93db0",
+    "synth_links": [
+      "https://www.digi24.ro/stiri/actualitate/politica/ce-spune-nicusor-dan-despre-siguranta-in-fabricile-de-armament-ale-romaniei-directia-de-contraterorism-a-sri-functioneaza-bine-4077609",
+      "https://www.news.ro/politic-intern/nicusor-dan-orice-fabrica-de-armament-din-romania-are-un-protocol-de-siguranta-care-este-avizat-de-anumite-institutii-exista-o-directie-de-contraterorism-a-sri-care-in-opinia-mea-functioneaza-bine-1922402513062026121823052770"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33605/23052770/1/screenshot-2026-12-13-181107.png?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Ce spune Nicușor Dan despre siguranța în fabricile de armament ale României. „Direcția de contraterorism a SRI funcționează bine”",
+        "link": "https://www.digi24.ro/stiri/actualitate/politica/ce-spune-nicusor-dan-despre-siguranta-in-fabricile-de-armament-ale-romaniei-directia-de-contraterorism-a-sri-functioneaza-bine-4077609"
+      },
+      {
+        "source": "News.ro",
+        "title": "Nicuşor Dan: Orice fabrică de armament din România are un protocol de siguranţă, care este avizat de anumite instituţii. Există o direcţie de contraterorism a SRI, care, în opinia mea, funcţionează bine",
+        "link": "https://www.news.ro/politic-intern/nicusor-dan-orice-fabrica-de-armament-din-romania-are-un-protocol-de-siguranta-care-este-avizat-de-anumite-institutii-exista-o-directie-de-contraterorism-a-sri-care-in-opinia-mea-functioneaza-bine-1922402513062026121823052770"
+      }
+    ],
+    "published_at": 1797181603,
+    "title_hu": "Nicușor Dan szerint megfelelő biztonsági protokollok védik a román fegyvergyárakat",
+    "lead_hu": "Nicușor Dan román államfő szerint az ország fegyvergyáraiban intézmények által jóváhagyott biztonsági protokollok működnek. Úgy vélte, a Román Hírszerző Szolgálat terrorellenes részlege is jól végzi a munkáját.",
+    "content_hu": "• **Biztonsági előírások a gyárakban** Nicușor Dan vasárnap arról beszélt, hogy minden romániai fegyvergyár rendelkezik illetékes intézmények által jóváhagyott biztonsági protokollal.\n\n• **A hírszerzés szerepe** Az államfő szerint a Román Hírszerző Szolgálat terrorellenes igazgatósága hatékonyan működik; úgy fogalmazott, a demokratikus időszakban Romániában gyakorlatilag nem történt ilyen jellegű incidens.\n\n• **Felülvizsgálták és megerősítették az intézkedéseket** A szerbiai lőszergyárban történt robbanás, valamint az európai szabotázskísérletek nyomán a terrorizmus elleni védekezést és a gyárak közvetlen biztonságát is értékelték, majd továbbfejlesztették.\n\n• **Részvétét fejezte ki Szerbiának** Dan együttérzéséről biztosította a robbanásban érintett családokat és a szerb társadalmat. A román és a portugál elnök közös sajtótájékoztatóján nyilatkozott, António José Martins Seguro hivatalos romániai látogatása idején.",
+    "title_ro": "Nicușor Dan afirmă că fabricile de armament din România au protocoale de siguranță",
+    "lead_ro": "Președintele Nicușor Dan a declarat că fabricile de armament din România au protocoale de siguranță aprobate de instituții competente. În opinia sa, structura antiteroristă a Serviciului Român de Informații funcționează eficient.",
+    "content_ro": "• **Protocoale de siguranță în fabrici** Nicușor Dan a spus duminică faptul că fiecare fabrică de armament din România are un protocol de siguranță avizat de instituții competente.\n\n• **Rolul serviciului de informații** Președintele consideră că direcția antiteroristă a Serviciului Român de Informații își îndeplinește bine atribuțiile. El a afirmat că, în perioada democratică, România nu s-a confruntat practic cu incidente de acest fel.\n\n• **Măsurile au fost reevaluate și întărite** După explozia de la fabrica de muniție din Serbia și pe fondul tentativelor de sabotaj observate în Europa, au fost analizate și consolidate atât măsurile antiteroriste, cât și securitatea propriu-zisă a fabricilor.\n\n• **Mesaj de solidaritate pentru Serbia** Nicușor Dan și-a exprimat solidaritatea față de familiile afectate de explozie și față de societatea sârbă. Declarațiile au fost făcute la o conferință de presă comună cu președintele portughez António José Martins Seguro, aflat în vizită oficială în România.",
+    "kep_kereses": {
+      "wiki": "Nicușor Dan",
+      "wiki_en": "Nicușor Dan"
+    },
+    "importance_score": 28.0,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3002,7 +3035,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 28.0,
-    "top_rank": 56,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3048,7 +3081,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 57,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3078,7 +3111,7 @@
     "lead_hu": "Roș-albaștrii au câștigat cu 1-0 pe terenul formației CS Afumați, în ultima etapă din 2026 a Ligii 2. Un gol superb al lui Alexandru Bota a făcut diferența, iar echipa pregătită de Erik Lincar a urcat...",
     "content_hu": "Roș-albaștrii au câștigat cu 1-0 pe terenul formației CS Afumați, în ultima etapă din 2026 a Ligii 2. Un gol superb al lui Alexandru Bota a făcut diferența, iar echipa pregătită de Erik Lincar a urcat la 26 de puncte în clasament.",
     "importance_score": 28.0,
-    "top_rank": 58,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3120,7 +3153,7 @@
     "lead_ro": "Pe 13 decembrie 2026 au avut loc trageri pentru mai multe jocuri organizate de Loteria Română. La categoria I a jocului Loto 6/49 reportul depășea 3,23 milioane de lei, iar la Joker premiul de categoria I era de peste 815.000 de lei.",
     "content_ro": "• **Tragerile din 13 decembrie** Loteria Română a organizat extrageri la Loto 6/49, Noroc, Joker, Noroc Plus, Loto 5/40 și Super Noroc.\n\n• **Premii principale și reporturi** La categoria I a jocului Loto 6/49 erau în joc peste 3,23 milioane de lei, iar la Noroc reportul cumulat depășea 1,63 milioane de lei. Premiul de categoria I la Joker trecea de 815.100 de lei, iar la categoria a II-a reportul depășea 90.800 de lei.\n\n• **Alte reporturi** La categoria I a jocului Noroc Plus erau disponibile peste 16.700 de lei, la categoria a II-a Loto 5/40 peste 70.600 de lei, iar la categoria I Super Noroc peste 610.500 de lei.\n\n• **Rezultatele din 10 decembrie** Premiul de categoria I la Loto 5/40, în valoare de 1.657.209,20 lei, a fost câștigat cu un bilet jucat la o agenție din Hunedoara. La categoria a II-a Loto 6/49 au fost patru câștiguri, fiecare de 56.730,94 de lei; biletele au fost jucate la agenții din Brăila, Constanța și Iași, precum și prin aplicația AmParcat.ro.",
     "importance_score": 28.0,
-    "top_rank": 59,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3167,7 +3200,40 @@
       "kulcsszavak": "winter weather forecast"
     },
     "importance_score": 28.0,
-    "top_rank": 60,
+    "top_rank": 61,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_c5d6c80323",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
+        "link": "https://www.ebihoreanul.ro/stiri/in-oradea-vitrinele-sunt-sexy-ca-la-amsterdam-207332.html"
+      },
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
+        "link": "https://www.ebihoreanul.ro/stiri/in-oradea-vitrinele-sunt-sexy-amsterdam-207332.html"
+      }
+    ],
+    "published_at": 1797179760,
+    "title_hu": "Bihorel: În Nagyvárad vitrinele sunt sexy, ca la Amsterdam",
+    "lead_hu": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitr…",
+    "content_hu": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitrinele noastre sunt și mai sexy, că-s complet goale. Proprietarii cărora nu le convine chiria preferă să lase spațiile nepopulate numai să nu scadă prețul.",
+    "title_ro": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
+    "lead_ro": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitr…",
+    "content_ro": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitrinele noastre sunt și mai sexy, că-s complet goale. Proprietarii cărora nu le convine chiria preferă să lase spațiile nepopulate numai să nu scadă prețul.",
+    "importance_score": 28.0,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3213,7 +3279,7 @@
       "kulcsszavak": "football match stadium"
     },
     "importance_score": 28.0,
-    "top_rank": 61,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3259,7 +3325,7 @@
       "kulcsszavak": "NATO summit"
     },
     "importance_score": 28.0,
-    "top_rank": 62,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3306,7 +3372,7 @@
       "kulcsszavak": "disaster relief, community support, damaged kindergarten"
     },
     "importance_score": 28.0,
-    "top_rank": 63,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3352,7 +3418,7 @@
       "kulcsszavak": "European Union summit"
     },
     "importance_score": 28.0,
-    "top_rank": 64,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3398,7 +3464,7 @@
       "kulcsszavak": "presidential meeting ceremony"
     },
     "importance_score": 28.0,
-    "top_rank": 65,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3445,7 +3511,7 @@
       "kulcsszavak": "military meeting, NATO troops"
     },
     "importance_score": 28.0,
-    "top_rank": 66,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3491,7 +3557,7 @@
       "kulcsszavak": "election ballot"
     },
     "importance_score": 28.0,
-    "top_rank": 67,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3538,7 +3604,7 @@
       "kulcsszavak": "political debate, charity donation"
     },
     "importance_score": 28.0,
-    "top_rank": 68,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3584,7 +3650,7 @@
       "kulcsszavak": "medicine pharmacy"
     },
     "importance_score": 28.0,
-    "top_rank": 69,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3631,7 +3697,7 @@
       "kulcsszavak": "Romania Bulgaria diplomacy"
     },
     "importance_score": 28.0,
-    "top_rank": 70,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3677,7 +3743,7 @@
       "kulcsszavak": "Moldova Romania flags"
     },
     "importance_score": 28.0,
-    "top_rank": 71,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3723,7 +3789,7 @@
       "kulcsszavak": "medical infusion treatment"
     },
     "importance_score": 23.0,
-    "top_rank": 72,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3769,7 +3835,7 @@
       "kulcsszavak": "French presidential campaign"
     },
     "importance_score": 23.0,
-    "top_rank": 73,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3815,7 +3881,7 @@
       "kulcsszavak": "football derby stadium"
     },
     "importance_score": 23.0,
-    "top_rank": 74,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3861,7 +3927,7 @@
       "kulcsszavak": "solar panels wind turbines"
     },
     "importance_score": 23.0,
-    "top_rank": 75,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3907,7 +3973,7 @@
       "kulcsszavak": "Gaza hospital newborn"
     },
     "importance_score": 23.0,
-    "top_rank": 76,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3953,7 +4019,7 @@
       "kulcsszavak": "missile system, military base, Hokkaido"
     },
     "importance_score": 23.0,
-    "top_rank": 77,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3999,7 +4065,7 @@
       "kulcsszavak": "football executive mourning"
     },
     "importance_score": 23.0,
-    "top_rank": 78,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4045,7 +4111,7 @@
       "kulcsszavak": "police investigation, emergency responders"
     },
     "importance_score": 23.0,
-    "top_rank": 79,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4075,7 +4141,7 @@
     "lead_hu": "Europarlamentarul AUR/ECR Gheorghe Piperea atrage atenția că Bruxelles-ul a blocat 2,17 miliarde de euro din PNRR din cauza celor 29 de jaloane neîndeplinite, de la Autostrada A7 la reforma salarizări...",
     "content_hu": "Europarlamentarul AUR/ECR Gheorghe Piperea atrage atenția că Bruxelles-ul a blocat 2,17 miliarde de euro din PNRR din cauza celor 29 de jaloane neîndeplinite, de la Autostrada A7 la reforma salarizării și renovarea blocurilor. Chiar dacă la televizor încasarea a 4,26 mld euro din PNRR este prezentată drept o mare victorie, în realitate tot românii, firmele mici și domeniile-cheie vor duce greul scumpirilor și al facturilor în această iarnă, arată europarlamentarul AUR/ECR.",
     "importance_score": 23.0,
-    "top_rank": 80,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4121,7 +4187,7 @@
       "kulcsszavak": "Italian election campaign"
     },
     "importance_score": 23.0,
-    "top_rank": 81,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4167,7 +4233,7 @@
       "kulcsszavak": "artificial intelligence education"
     },
     "importance_score": 23.0,
-    "top_rank": 82,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4213,7 +4279,7 @@
       "kulcsszavak": "artificial intelligence workplace"
     },
     "importance_score": 23.0,
-    "top_rank": 83,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4259,7 +4325,7 @@
       "kulcsszavak": "munitions factory explosion"
     },
     "importance_score": 23.0,
-    "top_rank": 84,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4306,7 +4372,7 @@
       "kulcsszavak": "industrial explosives factory"
     },
     "importance_score": 23.0,
-    "top_rank": 85,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4352,9 +4418,34 @@
       "kulcsszavak": "helium balloons flying house"
     },
     "importance_score": 23.0,
-    "top_rank": 86,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_d947559e13",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33605/23053205/1/manole.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Florin Manole: Va fi o discuţie cu patronatele şi cu sindicatele despre salariul minim. Există argumente pro şi contra / Decizia, luată în Consiliul Naţional Tripartit, miercuri",
+        "link": "https://www.news.ro/politic-intern/florin-manole-va-fi-o-discutie-cu-patronatele-si-cu-sindicatele-despre-salariul-minim-exista-argumente-pro-si-contra-decizia-luata-in-consiliul-national-tripartit-miercuri-1922400713002026122223053205"
+      }
+    ],
+    "published_at": 1797192420,
+    "title_hu": "Florin Manole: Va fi o discuţie cu patronatele şi cu sindicatele despre salariul minim. Există argumente pro şi contra / Decizia, luată în Consiliul Naţional Tripartit, miercuri",
+    "lead_hu": "Ministrul Muncii, Florin Manole, a declarat că va fi o discuţie cu patronatele şi cu sindicatele, în cursul următoarelor zile, despre salariul minim, el precizând că există argumente pro şi contra dar...",
+    "content_hu": "Ministrul Muncii, Florin Manole, a declarat că va fi o discuţie cu patronatele şi cu sindicatele, în cursul următoarelor zile, despre salariul minim, el precizând că există argumente pro şi contra dar decizia va fi luată în Consiliul Naţional Tripartit, miercuri. El a mai arătat că proiectul bugetului pe 2027 va fi trimis săptămâna aceasta, la sfârşit, sau săptămâna viitoare, Parlamentului.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_c39c938a38",
@@ -5499,34 +5590,6 @@
     "title_ro": "Ianis Tarbă recunoaște: „Trebuie să fiu mai calm!”",
     "lead_ro": "Ianis Tarbă (20 de ani), aripa dreaptă a celor de la Dinamo, a jucat titular în victoria cu FC Voluntari, scor 2-0, din runda 19 a Superligii, și a oferit declarații la finalul partidei. Ianis Tarbă a…",
     "content_ro": "Ianis Tarbă (20 de ani), aripa dreaptă a celor de la Dinamo, a jucat titular în victoria cu FC Voluntari, scor 2-0, din runda 19 a Superligii, și a oferit declarații la finalul partidei. Ianis Tarbă a jucat până în minutul 75, când a fost înlocuit cu Alexandru Musi. A recunoscut că există anumite momente în care își pierde luciditatea tocmai din cauza faptului că își dorește foarte mult să își ajute echipa. Este conștient că trebuie să lucreze la acest lucru. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_bedf478f9e",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/13122026/173c7e30-bdbc-4002-85ff-96171c6c321d.jpg?width=290&height=208",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "A marcat iar și a prins curaj: „Simt că ne putem bate cu Craiova până la capăt”",
-        "link": "https://www.gsp.ro/fotbal/liga-1/reactie-zona-mixta-alex-musi-martin-pascual-fc-voluntari-dinamo-1008851.html"
-      }
-    ],
-    "published_at": 1797185901,
-    "title_hu": "A marcat iar și a prins curaj: „Simt că ne putem bate cu Craiova până la capăt”",
-    "lead_hu": "Alexandru Musi (22 de ani), jucătorul celor de la Dinamo, a analizat la zona mixtă victoria clară obținută duminică după-amiaza de echipa lui, scor 2-0, în deplasare, pe terenul celor de la FC Volunta…",
-    "content_hu": "Alexandru Musi (22 de ani), jucătorul celor de la Dinamo, a analizat la zona mixtă victoria clară obținută duminică după-amiaza de echipa lui, scor 2-0, în deplasare, pe terenul celor de la FC Voluntari, în etapa a 15-a din Superliga. ...",
-    "title_ro": "A marcat iar și a prins curaj: „Simt că ne putem bate cu Craiova până la capăt”",
-    "lead_ro": "Alexandru Musi (22 de ani), jucătorul celor de la Dinamo, a analizat la zona mixtă victoria clară obținută duminică după-amiaza de echipa lui, scor 2-0, în deplasare, pe terenul celor de la FC Volunta…",
-    "content_ro": "Alexandru Musi (22 de ani), jucătorul celor de la Dinamo, a analizat la zona mixtă victoria clară obținută duminică după-amiaza de echipa lui, scor 2-0, în deplasare, pe terenul celor de la FC Voluntari, în etapa a 15-a din Superliga. ...",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -6899,34 +6962,6 @@
     "title_ro": "Aglomeraţie, duminică seară, la punctele de trecere a frontierei Sculeni şi Albiţa, la ieşirea spre Republica Moldova / Poliţia de Frontieră recomandă şoferilor să se îndrepte şi spre punctele de trecere de la Stânca, Bumbăta, Oancea şi Galaţi",
     "lead_ro": "Valorile de trafic sunt „uşor crescute”, duminică seară, la ieşirea din România spre Republica Moldova, în punctele de trecere a frontierei Sculeni şi Albiţa. Poliţia de Frontieră recomandă şoferilor …",
     "content_ro": "Valorile de trafic sunt „uşor crescute”, duminică seară, la ieşirea din România spre Republica Moldova, în punctele de trecere a frontierei Sculeni şi Albiţa. Poliţia de Frontieră recomandă şoferilor care vor să iasă din ţară să se îndrepte şi spre punctele de trecere de la Stânca, Bumbăta, Oancea şi Galaţi.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_c5d6c80323",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ebihoreanul (Nagyvárad/Bihar)",
-        "title": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
-        "link": "https://www.ebihoreanul.ro/stiri/in-oradea-vitrinele-sunt-sexy-ca-la-amsterdam-207332.html"
-      }
-    ],
-    "published_at": 1797179760,
-    "title_hu": "Bihorel: În Nagyvárad vitrinele sunt sexy, ca la Amsterdam",
-    "lead_hu": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitr…",
-    "content_hu": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitrinele noastre sunt și mai sexy, că-s complet goale. Proprietarii cărora nu le convine chiria preferă să lase spațiile nepopulate numai să nu scadă prețul.",
-    "title_ro": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
-    "lead_ro": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitr…",
-    "content_ro": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitrinele noastre sunt și mai sexy, că-s complet goale. Proprietarii cărora nu le convine chiria preferă să lase spațiile nepopulate numai să nu scadă prețul.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -13905,34 +13940,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_b3a3fd731b",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/12122026/e57e6b3c-f722-426d-89a4-80cb7d4329c1.jpeg?width=290&height=208",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Note GSP: FCSB - Sepsi 3-0, dar au fost jucători roș-albaștri care au dezamăgit",
-        "link": "https://www.gsp.ro/fotbal/liga-1/note-gsp-fcsb-sepsi-3-0-ratinguri-jucatori-1008565.html"
-      }
-    ],
-    "published_at": 1797106253,
-    "title_hu": "Note GSP: FCSB - Sepsi 3-0, dar au fost jucători roș-albaștri care au dezamăgit",
-    "lead_hu": "FCSB - Sepsi, scor 3-0, un meci fără istoric, practic, dar în care nu toți elevii lui Laurențiu Reghecampf au luat ochii FCSB - Sepsi, scor 3-0, meci rezolvat, practic, prin prezența la meci a roș-alb…",
-    "content_hu": "FCSB - Sepsi, scor 3-0, un meci fără istoric, practic, dar în care nu toți elevii lui Laurențiu Reghecampf au luat ochii FCSB - Sepsi, scor 3-0, meci rezolvat, practic, prin prezența la meci a roș-albaștrilor. Covăsnenii au fost reduși la tăcere din elan, după doar jumătate de oră. FCSB și-a făcut loc în play-off, are confortul psihic de a aborda liniștită finalul lui 2026. Fără să transpire prea mult. ...",
-    "title_ro": "Note GSP: FCSB - Sepsi 3-0, dar au fost jucători roș-albaștri care au dezamăgit",
-    "lead_ro": "FCSB - Sepsi, scor 3-0, un meci fără istoric, practic, dar în care nu toți elevii lui Laurențiu Reghecampf au luat ochii FCSB - Sepsi, scor 3-0, meci rezolvat, practic, prin prezența la meci a roș-alb…",
-    "content_ro": "FCSB - Sepsi, scor 3-0, un meci fără istoric, practic, dar în care nu toți elevii lui Laurențiu Reghecampf au luat ochii FCSB - Sepsi, scor 3-0, meci rezolvat, practic, prin prezența la meci a roș-albaștrilor. Covăsnenii au fost reduși la tăcere din elan, după doar jumătate de oră. FCSB și-a făcut loc în play-off, are confortul psihic de a aborda liniștită finalul lui 2026. Fără să transpire prea mult. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_be94bb878c",
     "tags": [
       "ursula-von-der-leyen",
@@ -13980,7 +13987,7 @@
       "wiki_en": "Ursula von der Leyen"
     },
     "importance_score": 45.0,
-    "top_rank": 87,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14026,7 +14033,7 @@
       "kulcsszavak": "football transfer market"
     },
     "importance_score": 23.0,
-    "top_rank": 88,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14072,7 +14079,7 @@
       "kulcsszavak": "IKEA furniture factory"
     },
     "importance_score": 23.0,
-    "top_rank": 89,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14118,7 +14125,7 @@
       "kulcsszavak": "home burglary"
     },
     "importance_score": 23.0,
-    "top_rank": 90,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
