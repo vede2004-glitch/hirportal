@@ -25,8 +25,9 @@ NYELV_NEVEK = {"ro": "ROMÁN", "sk": "SZLOVÁK", "de": "NÉMET", "en": "ANGOL", 
 KEP_UTASITAS = """
 
 BORÍTÓKÉP: ugyanebben a JSON-objektumban add meg ezt a két mezőt is:
-- "kep_wikipedia": a cikk főszereplőjének (ismert személy, intézmény, település) PONTOS angol Wikipedia-szócikk címe, ha egyértelműen van ilyen; különben "".
-- "kep_kulcsszavak": 2-4 angol szó egy általános, témához illő fotóhoz (pl. "parliament building", "flooded street"); személynév nélkül."""
+- "kep_wikipedia": a cikk főszereplőjének (ismert személy, intézmény, település, sportegyesület) PONTOS MAGYAR Wikipédia-szócikk címe (pl. "Nyárádszereda", "Gyürk András"), ha egyértelműen van ilyen; különben "".
+- "kep_wikipedia_en": ugyanennek a PONTOS ANGOL Wikipedia-szócikk címe, ha van; különben "".
+Csak a hír főszereplőjét add meg, ne egy mellékszereplőt vagy általános fogalmat (pl. ne "Rendőrség" vagy "Lottó")."""
 
 
 def nyelvi_kiegeszites() -> str:
@@ -308,7 +309,7 @@ def process_group_direct(g_id: str, articles: list, send_articles: list, existin
             synthesized_entry["kep"] = regi["kep"]
         else:
             synthesized_entry["kep_kereses"] = regi.get("kep_kereses") or {
-                "wiki": str(parsed_article.get("kep_wikipedia") or ""), "kulcsszavak": str(parsed_article.get("kep_kulcsszavak") or "")}
+                "wiki": str(parsed_article.get("kep_wikipedia") or ""), "wiki_en": str(parsed_article.get("kep_wikipedia_en") or "")}
         return synthesized_entry, "ok"
 
     except Exception as e:

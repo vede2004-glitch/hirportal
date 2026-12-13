@@ -100,8 +100,6 @@ jobs:
         if: steps.szint.outputs.run == 'true'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          # szabad borítóképek (unsplash.com/developers, ingyenes kulcs); nélküle csak Wikimedia + galéria
-          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
         run: |
           python cikk_szintetizalas.py
           python -c "import json,time; json.dump({'utolso_szintezis': int(time.time())}, open('adatok/$ORSZAG/pipeline_allapot.json','w'))"
