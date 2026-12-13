@@ -3,7 +3,7 @@ import { createFileRoute, Link, notFound, useNavigate } from "@tanstack/react-ro
 import { useEffect } from "react";
 import { newsSlug } from "@/lib/news-slug";
 import { ArrowLeft, ExternalLink, Sparkles } from "lucide-react";
-import { SiteMenu } from "@/components/SiteMenu";
+import { NyelvValto, SiteMenu } from "@/components/SiteMenu";
 import { getNews, normalizeNewsList, tagLabel, timeAgo } from "@/lib/news";
 import { getArchivedNews } from "@/lib/news-archive.functions";
 import { coverOf } from "@/lib/news-covers";
@@ -77,7 +77,7 @@ function Article() {
           <Link to="/" className="inline-flex items-center gap-2 text-xs font-bold uppercase text-muted-foreground hover:text-primary"><ArrowLeft className="size-4" />{t("Vissza")}</Link>
           
           <Link to="/" aria-label={ORSZAG.nev}><BrandLogo className="h-9 w-28 origin-left object-contain sm:w-36" /></Link>
-          <SiteMenu />
+          <div className="flex items-center gap-2"><NyelvValto /><SiteMenu /></div>
         </div>
       </header>
       <main className="mx-auto max-w-3xl px-4 py-8">
