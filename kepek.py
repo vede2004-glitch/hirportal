@@ -89,11 +89,14 @@ def kiemelt_kepek(lista: list) -> None:
     for x in {id(x): x for x in (top, friss) if x}.values():
         if x.get("kep") or not x.get("kep_kereses"):
             continue
-        # shortcut: sikertelen keresést (pl. elfogyott óránkénti keret) nem ismétlünk, a cikk galériaképet kap.
-        k = x.pop("kep_kereses")
+        k = x["kep_kereses"]
         kep = kep_keresese(k.get("wiki", ""), k.get("kulcsszavak", ""), x["group_id"])
+        # Sikertelen keresés (pl. elfogyott az óránkénti keret) a következő futásokban újra, legfeljebb 3-szor.
+        k["probak"] = k.get("probak", 0) + 1
         if kep:
             x["kep"] = kep
+        if kep or k["probak"] >= 3:
+            x.pop("kep_kereses")
 
 
 if __name__ == "__main__":
@@ -107,4 +110,10 @@ if __name__ == "__main__":
              {"group_id": "c", "is_synthesized": True, "published_at": 5, "kep_kereses": {"kulcsszavak": "z"}}]
     kiemelt_kepek(lista)
     assert sorted(hivas) == ["a", "b"] and "kep" in lista[0] and "kep" not in lista[2], hivas
+    kep_keresese = lambda w, k, g: None  # noqa: F811 – nincs találat: 3 próba után feladja
+    sikertelen = [{"group_id": "d", "is_synthesized": True, "published_at": 1, "kep_kereses": {"kulcsszavak": "x"}}]
+    for _ in range(3):
+        assert "kep_kereses" in sikertelen[0]
+        kiemelt_kepek(sikertelen)
+    assert "kep_kereses" not in sikertelen[0] and "kep" not in sikertelen[0]
     print("ok")

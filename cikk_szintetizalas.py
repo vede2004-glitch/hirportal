@@ -268,6 +268,8 @@ def process_group_direct(g_id: str, articles: list, send_articles: list, existin
             return None, "rejected"
 
         ai_category = parsed_article.get("category", default_cat)
+        if not getattr(szabalyok, "AI_KATEGORIA", True):
+            ai_category = default_cat
         if ai_category not in KATEGORIAK:
             ai_category = default_cat
 
