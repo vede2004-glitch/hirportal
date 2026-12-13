@@ -12,6 +12,7 @@ from rangsor import apply_ranking
 import orszag
 from orszag import szabalyok
 from kepek import kiemelt_kepek
+import indexnow
 
 KATEGORIAK = orszag.BEALLITAS["kategoriak"]
 KATEGORIA_LISTA = ", ".join(f'"{k}"' for k in KATEGORIAK)
@@ -461,6 +462,9 @@ def run_synthesis_direct():
         print(f"🗄️ Archívum frissítve: {archived} cikk változott.")
     except Exception as e:
         print(f"⚠️ Archiválási hiba (a news.json ettől még elkészült): {e}")
+
+    # Az új és frissített AI-cikkek azonnali bejelentése a keresőknek.
+    indexnow.bejelent(synthesized_results)
 
     print("\n==================================================================")
     print(f"🎉 FOLYAMAT SIKERESEN BEFEJEZŐDÖTT! Mentve: {len(final_sorted_list)} friss cikk.")
