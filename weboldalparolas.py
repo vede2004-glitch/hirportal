@@ -14,6 +14,7 @@ from bs4 import BeautifulSoup
 from concurrent.futures import ThreadPoolExecutor
 from sentence_transformers import SentenceTransformer
 from rangsor import apply_ranking
+from kepek import kiemelt_kepek
 import orszag
 from orszag import szabalyok
 
@@ -415,6 +416,7 @@ def run_pipeline():
     # A kategóriát már a besorolás (egyforrású hír) vagy az AI (összesített hír)
     # adta meg – itt nem írjuk felül kulcsszavak alapján.
     final_list = apply_ranking(valid_news_list)
+    kiemelt_kepek(final_list)
     save_json_file(OUTPUT_FILE, final_list)
     print(f"⚡ [{orszag.KOD}] Hírfrissítés kész! Megőrizve {len(final_list)} cikk a {OUTPUT_FILE}-ban.")
 
