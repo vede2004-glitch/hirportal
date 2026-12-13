@@ -9399,17 +9399,17 @@
   },
   "group_be26fac82e": {
    "d": "2026-12-13",
-   "s": "valtozekony-idovel-indul-a-het-hetvegere-akar-14-fok-is-lehet-2026-12-13-15-30-46",
-   "t": 1797175846,
-   "h": "Változékony idővel indul a hét, hétvégére akár 14 fok is lehet",
+   "s": "ho-es-eso-elozi-meg-a-jovo-heti-enyhulest-2026-12-13-16-41-00",
+   "t": 1797180060,
+   "h": "Hó és eső előzi meg a jövő heti enyhülést",
    "c": "Általános",
    "g": [
     "idojaras",
+    "idojaras-elorejelzes",
     "havazas",
-    "homerseklet",
-    "hungaromet"
+    "melegfront"
    ],
-   "n": 3
+   "n": 4
   },
   "group_d09427d73b": {
    "d": "2026-12-13",
@@ -9525,17 +9525,17 @@
   },
   "group_d9c46add07": {
    "d": "2026-12-13",
-   "s": "megerositettek-a-hadiipari-letesitmenyek-vedelmet-szerbiaban-2026-12-13-16-19-00",
-   "t": 1797178740,
-   "h": "Megerősítették a hadiipari létesítmények védelmét Szerbiában",
-   "c": "Általános",
+   "s": "tovabbra-sem-terhetnek-haza-a-baricsbol-kitelepitettek-2026-12-13-17-28-10",
+   "t": 1797182890,
+   "h": "Továbbra sem térhetnek haza a Baricsból kitelepítettek",
+   "c": "Politika",
    "g": [
     "szerbia",
     "baric",
-    "robbanas",
-    "hadiipar"
+    "prva-iskra",
+    "robbanas"
    ],
-   "n": 2
+   "n": 5
   },
   "group_d25a5c8f4e": {
    "d": "2026-12-13",
@@ -9890,9 +9890,9 @@
   },
   "group_735dd9481a": {
    "d": "2026-12-13",
-   "s": "gyertyagyujtassal-emlekeztek-gyurk-andrasra-pasareten-2026-12-13-16-32-00",
-   "t": 1797179520,
-   "h": "Gyertyagyújtással emlékeztek Gyürk Andrásra Pasaréten",
+   "s": "politikusok-es-tamogatok-emlekeztek-gyurk-andrasra-pasareten-2026-12-13-17-58-00",
+   "t": 1797184680,
+   "h": "Politikusok és támogatók emlékeztek Gyürk Andrásra Pasaréten",
    "c": "Politika",
    "g": [
     "gyurk-andras",
@@ -9900,7 +9900,7 @@
     "gyertyagyujtas",
     "megemlekezes"
    ],
-   "n": 2
+   "n": 5
   },
   "group_67a3626685": {
    "d": "2026-12-13",
@@ -12291,6 +12291,63 @@
     "gyerekprogram"
    ],
    "n": 19
+  },
+  "group_26810f4aff": {
+   "d": "2026-12-13",
+   "s": "gyertyagyujtassal-emlekeztek-gyurk-andrasra-pasareten-2026-12-13-17-20-41",
+   "t": 1797182441,
+   "h": "Gyertyagyújtással emlékeztek Gyürk Andrásra Pasaréten",
+   "c": "Politika",
+   "g": [
+    "gyurk-andras",
+    "fidesz",
+    "gyertyagyujtas",
+    "megemlekezes"
+   ],
+   "n": 3
+  },
+  "group_93369e5bd6": {
+   "d": "2026-12-13",
+   "s": "tervezett-aramszunetekre-kell-keszulni-tobb-varmegyeben-2026-12-13-17-10-39",
+   "t": 1797181839,
+   "h": "Tervezett áramszünetekre kell készülni több vármegyében",
+   "c": "Általános",
+   "g": [
+    "tervezett-aramszunet",
+    "mvm",
+    "heves",
+    "bacs-kiskun",
+    "csongrad-csanad"
+   ],
+   "n": 3
+  },
+  "group_0af32af460": {
+   "d": "2026-12-13",
+   "s": "vamos-miklos-tulzonak-tartja-a-nagy-ervint-ero-biralatokat-2026-12-13-17-34-33",
+   "t": 1797183273,
+   "h": "Vámos Miklós túlzónak tartja a Nagy Ervint érő bírálatokat",
+   "c": "Politika",
+   "g": [
+    "nagy-ervin",
+    "vamos-miklos",
+    "kulturalis-tamogatas",
+    "fuggetlen-szinhazak"
+   ],
+   "n": 2
+  },
+  "group_3470946b5e": {
+   "d": "2026-12-13",
+   "s": "esovel-es-eros-szellel-kezdodik-a-het-2026-12-13-17-00-00",
+   "t": 1797181200,
+   "h": "Esővel és erős széllel kezdődik a hét",
+   "c": "Általános",
+   "g": [
+    "idojaras",
+    "eso",
+    "eros-szel",
+    "magyarorszag"
+   ],
+   "n": 2
   }
  },
  "slugs": {
@@ -13712,7 +13769,7 @@
   "megerositettek-a-hadiipari-letesitmenyek-vedelmet-szerbiaban-2026-12-13-16-19-00": "group_d9c46add07",
   "biralta-a-kozmedia-testulete-koltay-andras-doktori-temajat-2026-12-13-15-31-00": "group_d25a5c8f4e",
   "csokkent-a-szeleromu-palyazatban-elerheto-halozati-kapacitas-2026-12-13-15-23-56": "group_e119cd8dd3",
-  "ujabb-magyar-borok-kerultek-unios-oltalom-ala-2026-12-13-15-20-44": "group_86fd6bd0b3",
+  "ujabb-magyar-borok-kerultek-unios-oltalom-ala-2026-12-13-15-20-44": "group_1d36ada44c",
   "jelentosen-csokkenhet-a-romaniai-iskolasok-szama-2026-12-13-14-42-09": "group_7f717e8790",
   "athelyezi-magyarorszagi-tevekenyseget-a-cooper-companies-2026-12-13-14-15-18": "group_c0ad069f15",
   "tobb-mint-31-milliard-forint-tamogatast-kaphatnak-vallalati-fejlesztesek-2026-12-13-13-18-14": "group_abd4ec0a94",
@@ -13725,8 +13782,8 @@
   "xiv-leo-papa-a-szerbiai-robbanas-aldozataiert-imadkozott-2026-12-13-12-51-33": "group_0ee70b0f39",
   "bango-sandor-allitasairol-jelent-meg-ket-videoreszlet-2026-12-13-12-47-31": "group_19749dcc0d",
   "a-kurtoskalacs-tortenete-es-rokonsaga-2026-12-13-12-23-05": "group_a8139ca371",
-  "ket-fiatal-meghalt-a-sydney-i-epik-fesztival-utan-2026-12-13-10-53-00": "group_2c76059bb6",
-  "negy-telepulesen-tartanak-idokozi-onkormanyzati-valasztast-2026-12-13-08-09-00": "group_2ea7a2866a",
+  "ket-fiatal-meghalt-a-sydney-i-epik-fesztival-utan-2026-12-13-10-53-00": "group_5a0b7611bb",
+  "negy-telepulesen-tartanak-idokozi-onkormanyzati-valasztast-2026-12-13-08-09-00": "group_95b870ebab",
   "kamion-es-szemelyauto-utkozott-az-m7-esen-polgardinal-2026-12-13-06-38-50": "group_2412c520cf",
   "vasarnap-eso-es-havazas-is-erkezhet-2026-12-13-06-00-00": "group_56841aeac7",
   "visszahivtak-a-bialetti-mogyoroizu-orolt-kavejat-2026-12-13-10-15-00": "group_09a8c50750",
@@ -13902,6 +13959,13 @@
   "kamionbaleset-miatt-lezartak-az-m7-es-budapest-fele-vezeto-oldalat-2026-12-13-06-23-25": "group_c556739e26",
   "havazas-es-havas-eso-erkezhet-vasarnap-az-orszag-egyes-reszeire-2026-12-13-05-59-26": "group_df417f41f3",
   "schiffer-andras-es-fodor-gabor-a-politikai-legkorrol-es-a-gazdasagpolitikarol-beszelt-2026-12-13-05-47-22": "group_40094e00bd",
-  "regi-jatekokkal-es-elo-nepzenevel-tehetik-tartalmassa-a-teli-szunetet-2026-12-13-05-40-35": "group_e7ade3ebef"
+  "regi-jatekokkal-es-elo-nepzenevel-tehetik-tartalmassa-a-teli-szunetet-2026-12-13-05-40-35": "group_e7ade3ebef",
+  "politikusok-es-tamogatok-emlekeztek-gyurk-andrasra-pasareten-2026-12-13-17-58-00": "group_735dd9481a",
+  "tovabbra-sem-terhetnek-haza-a-baricsbol-kitelepitettek-2026-12-13-17-28-10": "group_d9c46add07",
+  "ho-es-eso-elozi-meg-a-jovo-heti-enyhulest-2026-12-13-16-41-00": "group_be26fac82e",
+  "gyertyagyujtassal-emlekeztek-gyurk-andrasra-pasareten-2026-12-13-17-20-41": "group_26810f4aff",
+  "tervezett-aramszunetekre-kell-keszulni-tobb-varmegyeben-2026-12-13-17-10-39": "group_93369e5bd6",
+  "vamos-miklos-tulzonak-tartja-a-nagy-ervint-ero-biralatokat-2026-12-13-17-34-33": "group_0af32af460",
+  "esovel-es-eros-szellel-kezdodik-a-het-2026-12-13-17-00-00": "group_3470946b5e"
  }
 }
