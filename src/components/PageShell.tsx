@@ -1,7 +1,7 @@
 import { BrandLogo } from "@/components/BrandLogo";
 import { Link } from "@tanstack/react-router";
 import type { ReactNode } from "react";
-import { SiteMenu } from "@/components/SiteMenu";
+import { NyelvValto, SiteMenu } from "@/components/SiteMenu";
 import { ORSZAG, t } from "@/lib/domains";
 
 export function PageShell({ eyebrow, title, intro, children }: { eyebrow: string; title: string; intro?: string; children: ReactNode }) {
@@ -12,7 +12,7 @@ export function PageShell({ eyebrow, title, intro, children }: { eyebrow: string
           <Link to="/" aria-label={ORSZAG.nev}><BrandLogo className="h-10 w-32 origin-left object-contain object-left sm:w-40" /></Link>
           <div className="flex items-center gap-2">
             
-            <SiteMenu />
+            <NyelvValto /><SiteMenu />
           </div>
         </div>
       </header>

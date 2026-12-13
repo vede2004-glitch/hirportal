@@ -2,7 +2,7 @@ import { useMemo, useState, useSyncExternalStore, type ReactNode } from "react";
 import { Link, useLoaderData } from "@tanstack/react-router";
 import { Clock3, Flame, Layers3, Search, Radio, X, Library } from "lucide-react";
 import { BrandLogo } from "@/components/BrandLogo";
-import { SiteMenu } from "@/components/SiteMenu";
+import { NyelvValto, SiteMenu } from "@/components/SiteMenu";
 import { TagChips } from "@/components/TagChips";
 import { RichText } from "@/components/RichText";
 import { Button, buttonVariants } from "@/components/ui/button";
@@ -79,7 +79,7 @@ export function NewsFeed({ view }: { view: "top" | "latest" | "singles" }) {
             <input type="search" value={query} onChange={e => { setQuery(e.target.value); setLimit(60); }} placeholder={t("Keresés hírekre…")} className="h-10 w-60 min-w-0 bg-transparent text-sm outline-none placeholder:text-muted-foreground" />
           </label>
         </div>
-        <div className="flex shrink-0 items-center gap-2 sm:gap-4"><span className="hidden items-center gap-2 text-[10px] font-bold uppercase text-muted-foreground lg:flex"><span className="size-2 rounded-full bg-primary motion-safe:animate-live" />{t("Minden hír egy helyen")}</span><Button variant="outline" size="icon" className="md:hidden" aria-label={t(mobileSearch ? "Kereső bezárása" : "Keresés")} onClick={() => setMobileSearch(value => !value)}>{mobileSearch ? <X className="size-4" /> : <Search className="size-4" />}</Button><SiteMenu /></div>
+        <div className="flex shrink-0 items-center gap-2 sm:gap-4"><span className="hidden items-center gap-2 text-[10px] font-bold uppercase text-muted-foreground lg:flex"><span className="size-2 rounded-full bg-primary motion-safe:animate-live" />{t("Minden hír egy helyen")}</span><Button variant="outline" size="icon" className="md:hidden" aria-label={t(mobileSearch ? "Kereső bezárása" : "Keresés")} onClick={() => setMobileSearch(value => !value)}>{mobileSearch ? <X className="size-4" /> : <Search className="size-4" />}</Button><NyelvValto /><SiteMenu /></div>
       </div>
       {mobileSearch && <div className="border-t border-border px-4 py-3 md:hidden"><label className="flex items-center gap-2 rounded-md border border-input bg-secondary px-3"><Search className="size-4 shrink-0 text-muted-foreground" /><span className="sr-only">{t("Keresés a hírek között")}</span><input type="search" autoFocus value={query} onChange={e => { setQuery(e.target.value); setLimit(60); }} placeholder={t("Keresés hírekre…")} className="h-10 w-full min-w-0 bg-transparent text-sm outline-none placeholder:text-muted-foreground" /></label></div>}
     </header>
