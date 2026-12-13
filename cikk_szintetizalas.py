@@ -11,7 +11,7 @@ from archivalas import archive_items
 from rangsor import apply_ranking
 import orszag
 from orszag import szabalyok
-from kepek import kep_keresese
+from kepek import kiemelt_kepek
 
 KATEGORIAK = orszag.BEALLITAS["kategoriak"]
 KATEGORIA_LISTA = ", ".join(f'"{k}"' for k in KATEGORIAK)
@@ -300,11 +300,13 @@ def process_group_direct(g_id: str, articles: list, send_articles: list, existin
         for l in TOVABBI_NYELVEK:
             for mezo in ("title", "lead", "content"):
                 synthesized_entry[f"{mezo}_{l}"] = parsed_article.get(f"{mezo}_{l}", "")
-        # A kép marad, ha már van; frissítésnél nem keresünk újat.
-        kep = (existing_synthesized or {}).get("kep") or kep_keresese(
-            str(parsed_article.get("kep_wikipedia") or ""), str(parsed_article.get("kep_kulcsszavak") or ""), g_id)
-        if kep:
-            synthesized_entry["kep"] = kep
+        # Képet csak a kiemelt helyre kerülő cikk kap (kepek.kiemelt_kepek); itt csak a keresés adatai mennek el.
+        regi = existing_synthesized or {}
+        if regi.get("kep"):
+            synthesized_entry["kep"] = regi["kep"]
+        else:
+            synthesized_entry["kep_kereses"] = regi.get("kep_kereses") or {
+                "wiki": str(parsed_article.get("kep_wikipedia") or ""), "kulcsszavak": str(parsed_article.get("kep_kulcsszavak") or "")}
         return synthesized_entry, "ok"
 
     except Exception as e:
@@ -445,6 +447,7 @@ def run_synthesis_direct():
     # Toplista újraszámolása, hogy az új AI-cikkek azonnal bekerüljenek
     # (korábban a következő scraper-futásig rangsor nélkül maradtak).
     final_sorted_list = apply_ranking(fresh_items)
+    kiemelt_kepek(final_sorted_list)
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(final_sorted_list, f, ensure_ascii=False, indent=2)
