@@ -121,7 +121,7 @@
     "kep_kereses": {
       "wiki": "Andy Burnham",
       "wiki_en": "Andy Burnham",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 175.0,
     "top_rank": 1,
@@ -1184,6 +1184,153 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_ddcdafdc20",
+    "tags": [
+      "duna",
+      "szerbia",
+      "formaldehid",
+      "levegominoseg",
+      "szava"
+    ],
+    "fingerprint": "10d7e1fc1facc6a96c0db1e4441e1fac",
+    "synth_links": [
+      "https://adevarul.ro/stiri-interne/evenimente/ce-au-descoperit-specialistii-in-apa-dunarii-dupa-2578681.html",
+      "https://maszol.ro/belfold/Szerbiai-robbanasok-Folyamatosan-ellenorzik-Romaniaban-a-levego-es-a-Duna-vizenek-minoseget",
+      "https://www.digi24.ro/stiri/actualitate/ministerul-mediului-noi-informatii-privind-calitatea-aerului-si-a-apei-dunarii-dupa-explozia-din-serbia-si-bulgaria-face-monitorizari-4077323",
+      "https://www.g4media.ro/calitatea-aerului-si-a-apei-dunarii-monitorizata-dupa-exploziile-din-serbia-primele-analize-nu-indica-semne-de-poluare.html",
+      "https://www.mediafax.ro/social/exploziile-din-serbia-ministerul-mediului-anunta-rezultatele-masuratorilor-privind-calitatea-aerului-si-a-apei-dunarii-in-romania-23859120",
+      "https://www.mediatica.ro/radio-koko-hirek/nem-mutattak-ki-rendkivuli-szennyezest-a-dunaban-a-szerbiai-robbanasok-utan",
+      "https://www.news.ro/externe/explozii-serbia-concentratie-formaldehida-peste-limita-admisa-apropierea-uzinei-baric-autoritatile-recomanda-populatiei-tina-ferestrele-inchise-mortalitate-piscicola-ridicata-raul-sava-1922401114082026120323053483"
+    ],
+    "category": "Általános",
+    "image": "https://maszol.ro/resized/2026_December/13/cikk_duna_viz_roman_vizugy_fb.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 7,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Szerbiai robbanások: Folyamatosan ellenőrzik Romániában a levegő és a Duna vizének minőségét",
+        "link": "https://maszol.ro/belfold/Szerbiai-robbanasok-Folyamatosan-ellenorzik-Romaniaban-a-levego-es-a-Duna-vizenek-minoseget"
+      },
+      {
+        "source": "Digi24",
+        "title": "Ultimele informații de la Ministerul Mediului privind calitatea aerului şi a apei Dunării după explozia din Serbia",
+        "link": "https://www.digi24.ro/stiri/actualitate/ministerul-mediului-noi-informatii-privind-calitatea-aerului-si-a-apei-dunarii-dupa-explozia-din-serbia-si-bulgaria-face-monitorizari-4077323"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Ce au descoperit specialiștii în apa Dunării, după exploziile din Serbia. Primele rezultate ale analizelor făcute la intrarea fluviului în România",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/ce-au-descoperit-specialistii-in-apa-dunarii-dupa-2578681.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Exploziile din Serbia. Ministerul Mediului anunță rezultatele măsurătorilor privind calitatea aerului și a apei Dunării în România",
+        "link": "https://www.mediafax.ro/social/exploziile-din-serbia-ministerul-mediului-anunta-rezultatele-masuratorilor-privind-calitatea-aerului-si-a-apei-dunarii-in-romania-23859120"
+      },
+      {
+        "source": "G4Media",
+        "title": "Calitatea aerului şi a apei Dunării, monitorizată după exploziile din Serbia: primele analize nu indică semne de poluare",
+        "link": "https://www.g4media.ro/calitatea-aerului-si-a-apei-dunarii-monitorizata-dupa-exploziile-din-serbia-primele-analize-nu-indica-semne-de-poluare.html"
+      },
+      {
+        "source": "Mediatica.ro",
+        "title": "Nem mutattak ki rendkívüli szennyezést a Dunában a szerbiai robbanások után",
+        "link": "https://www.mediatica.ro/radio-koko-hirek/nem-mutattak-ki-rendkivuli-szennyezest-a-dunaban-a-szerbiai-robbanasok-utan"
+      },
+      {
+        "source": "News.ro",
+        "title": "EXPLOZII ÎN SERBIA - Concentraţie de formaldehidă peste limita admisă în apropierea uzinei din Barič. Autorităţile recomandă populaţiei să ţină ferestrele închise. Mortalitate piscicolă ridicată în râul Sava",
+        "link": "https://www.news.ro/externe/explozii-serbia-concentratie-formaldehida-peste-limita-admisa-apropierea-uzinei-baric-autoritatile-recomanda-populatiei-tina-ferestrele-inchise-mortalitate-piscicola-ridicata-raul-sava-1922401114082026120323053483"
+      }
+    ],
+    "published_at": 1797231025,
+    "title_hu": "Formaldehid-túllépést mértek a szerbiai robbanás közelében",
+    "lead_hu": "A romániai mérések nem jeleztek rendkívüli szennyezést a Dunában vagy határérték feletti légszennyezést. Szerbiában viszont Mislođinban a megengedettnél magasabb formaldehid-koncentrációt mértek a Barič közelében történt robbanások és tűz után; a Szávában tömeges halpusztulást észleltek.",
+    "content_hu": "• **A Duna romániai szakasza:** A december 12-én, Báziásnál vett mintákban megfelelő oxigénszintet mértek. A kőolajszármazékok, fenolok, cianidok és a legtöbb vizsgált nehézfém mennyisége a laboratóriumi kimutatási határ alatt maradt, ezért az eredmények alapján nem indokolt korlátozni a vízhasználatot.\n\n• **Romániai levegőmérések:** A szerb határ közelében és a Duna mentén működő romániai állomások nem jeleztek határérték-túllépést. A hatóságok a víz és a levegő ellenőrzését folytatják, és a Duna-medencei riasztórendszeren keresztül szerb, illetve bolgár tájékoztatást is kértek.\n\n• **Formaldehid Mislođinban:** A Belgrád melletti közegészségügyi intézet 24 órás mérési átlaga 121,1 mikrogramm volt köbméterenként, ami 21,1 százalékkal haladta meg a megengedett értéket. A szakértők valószínűnek tartják, hogy a Baričban működő fegyvergyár közelében történt robbanások és az azt követő tűz okozta a szennyezést; acroleint és benzolt ugyanakkor nem mutattak ki Mislođinban.\n\n• **Óvintézkedések a lakosságnak:** Az érintett térségben azt javasolták, hogy az emberek lehetőleg ne tartózkodjanak a szabadban, és tartsák zárva az ablakokat, amíg a formaldehidszint nem csökken. A mért koncentráció az érzékenyebb embereknél átmeneti szem- és felső légúti irritációt okozhat.\n\n• **Ivóvíz és halpusztulás:** A belgrádi közüzemi hálózat vizét ihatónak minősítették. Obrenovacban a vizsgált vízminták megfeleltek az előírásoknak, de elővigyázatosságból továbbra sem ajánlják ivásra vagy ételkészítésre a helyi vizet. A Szávában jelentős halpusztulást észleltek; a lakosságnak azt tanácsolták, hogy halat kizárólag szaküzletből vásároljon, a tetemek eltávolítását pedig megkezdték.",
+    "title_ro": "A fost măsurat un nivel excesiv de formaldehidă în apropierea exploziilor din Serbia",
+    "lead_ro": "Măsurătorile din România nu au indicat poluare neobișnuită în Dunăre sau depășiri ale limitelor pentru poluanții atmosferici. În Serbia, însă, la Mislođin a fost înregistrată o concentrație de formaldehidă peste limita admisă după exploziile și incendiul din apropierea localității Barič; pe râul Sava a fost observată o mortalitate piscicolă ridicată.",
+    "content_ro": "• **Dunărea pe teritoriul României:** Probele prelevate pe 12 decembrie la Baziaș au indicat un nivel corespunzător de oxigen. Cantitățile de produse petroliere, fenoli, cianuri și majoritatea metalelor grele analizate au rămas sub pragul de detecție al laboratoarelor, astfel că rezultatele nu justifică restricții privind folosirea apei.\n\n• **Măsurătorile aerului din România:** Stațiile de monitorizare din apropierea frontierei cu Serbia și de-a lungul Dunării nu au semnalat depășiri ale limitelor. Autoritățile continuă verificarea aerului și a apei și au solicitat informații de la instituțiile din Serbia și Bulgaria prin sistemul de alertă al bazinului Dunării.\n\n• **Formaldehidă la Mislođin:** Institutul de sănătate publică din Belgrad a înregistrat o medie pe 24 de ore de 121,1 micrograme pe metru cub, cu 21,1% peste limita admisă. Specialiștii consideră probabil ca poluarea să fi fost provocată de exploziile și incendiul izbucnit ulterior în apropierea fabricii de armament din Barič; la Mislođin nu au fost depistate acroleină sau benzen.\n\n• **Recomandări pentru populație:** Locuitorilor din zona afectată li s-a recomandat să evite ieșirile în aer liber și să țină ferestrele închise până la scăderea nivelului de formaldehidă. Concentrația măsurată poate provoca iritații temporare ale ochilor și ale căilor respiratorii superioare, mai ales persoanelor vulnerabile.\n\n• **Apa potabilă și peștii morți:** Apa din rețeaua publică a Belgradului a fost declarată potabilă. În Obrenovac, probele au respectat normele, însă autoritățile mențin, ca măsură de precauție, recomandarea de a nu folosi apa pentru băut sau gătit. Pe Sava a fost constatată o mortalitate piscicolă ridicată; populației i s-a recomandat să cumpere pește doar din magazine specializate, iar îndepărtarea peștilor morți a început.",
+    "kep_kereses": {
+      "wiki": "Danube",
+      "kulcsszavak": "river water testing"
+    },
+    "importance_score": 83.0,
+    "top_rank": 13,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_a2a1d200aa",
+    "tags": [
+      "serbia",
+      "baric",
+      "prva-iskra",
+      "robbanas"
+    ],
+    "fingerprint": "fff3b5b535d6fc13cd8dc870dcecdfd2",
+    "synth_links": [
+      "https://adevarul.ro/securitate-si-aparare/parca-e-zona-de-razboi-liderul-romanilor-din-2578708.html",
+      "https://www.digi24.ro/stiri/externe/marturiile-unor-romance-aflate-in-serbia-in-momentul-exploziilor-toata-lumea-era-in-strada-la-donatii-un-popor-foarte-unit-4077563",
+      "https://www.digi24.ro/stiri/romania-solidara-cu-serbia-dupa-exploziile-de-langa-belgrad-niculescu-suntem-pregatiti-sa-oferim-sprijin-imediat-4076555",
+      "https://www.gsp.ro/sporturi/handbal/bobana-klikovac-muntenegru-interviu-gsp-1009027.html",
+      "https://www.gsp.ro/sporturi/handbal/in-ziua-meciului-muntenegru-romania-vorbeste-cu-emotie-despre-plecarea-de-la-csm-bucuresti-1008794.html",
+      "https://www.mediafax.ro/social/primarul-moravitei-vizita-in-serbia-donatiile-romanilor-ajung-unde-este-durerea-si-nevoia-mai-mare-23859293"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/13122026/6725a3f2-3524-4767-88e2-a63bd4885714.jpg?width=290&height=208",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 6,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Mărturiile unor românce aflate în Serbia în momentul exploziilor: „Toată lumea era în stradă, la donații. Un popor foarte unit”",
+        "link": "https://www.digi24.ro/stiri/externe/marturiile-unor-romance-aflate-in-serbia-in-momentul-exploziilor-toata-lumea-era-in-strada-la-donatii-un-popor-foarte-unit-4077563"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Expert în explozibili despre deflagrația din Serbia: A fost o reacție în lanț declanșată de detonarea unui explozibil",
+        "link": "https://stirileprotv.ro/stiri/international/expert-in-explozibili-despre-deflagratia-din-serbia-a-fost-o-reactie-in-lant-declansata-de-detonarea-unui-explozibil.html"
+      },
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "„Rămâi puternică, Serbia” » Ultrașii români, mesaj de susținere pentru țara vecină în BTarena, la Ungaria - România",
+        "link": "https://www.gsp.ro/sporturi/handbal/mesaj-ultrasi-romani-sustinere-serbia-euro-ungaria-romania-1008712.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Primarul Moraviței, vizită în Serbia: Donațiile românilor ajung unde este durerea și nevoia mai mare",
+        "link": "https://www.mediafax.ro/social/primarul-moravitei-vizita-in-serbia-donatiile-romanilor-ajung-unde-este-durerea-si-nevoia-mai-mare-23859293"
+      },
+      {
+        "source": "Adevărul",
+        "title": "„Parcă e zonă de război”. Liderul românilor din Serbia, tranșant după explozia de la Belgrad: „Trebuie făcută o investigație foarte detaliată“",
+        "link": "https://adevarul.ro/securitate-si-aparare/parca-e-zona-de-razboi-liderul-romanilor-din-2578708.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Luca Niculescu: România, solidară cu Serbia după exploziile de lângă Belgrad",
+        "link": "https://www.digi24.ro/stiri/romania-solidara-cu-serbia-dupa-exploziile-de-langa-belgrad-niculescu-suntem-pregatiti-sa-oferim-sprijin-imediat-4076555"
+      }
+    ],
+    "published_at": 1797240300,
+    "title_hu": "Robbanások Baričban: romániai támogatást ajánlott fel a kormány",
+    "lead_hu": "A Prva Iskra üzemnél történt robbanások után a szerbiai károkról és a segítségnyújtásról érkeztek újabb információk. Luca Niculescu román miniszterelnök és a külügyminisztérium szolidaritásáról biztosította Szerbiát; a kormányfő azonnali támogatást is felajánlott.",
+    "content_hu": "• **Tíz robbanás és jelentős károk** A Mediafax beszámolója szerint szombat reggel mintegy negyedórán belül tíz detonáció történt a Belgrádtól körülbelül 30 kilométerre fekvő bariči Prva Iskra üzemben. Ivica Dačić szerb belügyminiszter közlése alapján a település valamennyi háza károsodott, néhány épület pedig összeomlott.\n\n• **A robbanások oka egyelőre nem ismert** Tomislav Matović korábbi robbanóanyag-szakértő szerint egy eszköz aktiválódása további robbanásokat válthatott ki. Trajan Kacina, a szerbiai Román Nemzeti Tanács vezetője alapos vizsgálatot sürgetett. A szabotázsról és a hadiiparral való esetleges kapcsolatról terjedő felvetéseket egyelőre találgatásként kezelte.\n\n• **Eltérő számok az áldozatokról** A Mediafax vasárnapi tudósítása 14 halottról számolt be. Kacina egy több mint 24 órával később adott interjúban 13 megtalált áldozatot, 1770 sérültet és 42 kórházban kezelt gyermeket említett.\n\n• **Románia támogatást ajánlott Szerbiának** Luca Niculescu miniszterelnök részvétét fejezte ki az áldozatok hozzátartozóinak, mielőbbi felépülést kívánt a sérülteknek, és közölte, hogy a román kormány kész azonnali segítséget nyújtani a szomszédos országnak. A román külügyminisztérium szintén szolidaritásáról biztosította Szerbiát.\n\n• **Adományokat szerveznek a rászorulóknak** Răzvan Brăzdău moravicai polgármester és Pavel atya Obrenovacban Miloš Peković polgármesterrel, valamint Trajan Kacinával egyeztetett a támogatások elosztásáról. A romániai gyűjtés karácsony előestéjéig tart; a környékbeliek vért, ruhát, élelmiszert és pénzt ajánlottak fel. Románia orvosi segítséget, két repülőgépet és 11 kórházi férőhelyet biztosított.\n\n• **Szolidaritási üzenet a kézilabda-mérkőzésen** A magyar–román női találkozón az Uniți sub Tricolor szurkolói csoport a Szerbiát támogató feliratot mutatott be. A mérkőzésen 8050 néző előtt a magyar csapat 19–34-re kikapott.",
+    "title_ro": "Exploziile de la Barič: guvernul României a oferit sprijin Serbiei",
+    "lead_ro": "După exploziile de la fabrica Prva Iskra au apărut informații suplimentare despre pagube și ajutorul acordat în Serbia. Premierul român Luca Niculescu și Ministerul Afacerilor Externe și-au exprimat solidaritatea, iar șeful guvernului a anunțat că România este pregătită să ofere sprijin imediat.",
+    "content_ro": "• **Zece explozii și pagube importante** Potrivit relatării Mediafax, sâmbătă dimineață au avut loc zece deflagrații la fabrica Prva Iskra din Barič, într-un interval de aproximativ 15 minute. Localitatea se află la circa 30 de kilometri de Belgrad. Ministrul sârb de interne, Ivica Dačić, a declarat că toate casele din Barič au fost afectate, iar unele clădiri s-au prăbușit.\n\n• **Cauza deflagrațiilor nu a fost stabilită** Fostul specialist în explozibili Tomislav Matović a apreciat că activarea unui singur dispozitiv ar fi putut declanșa și alte explozii. Trajan Kacina, președintele Consiliului Național al Minorității Naționale Române din Serbia, a cerut o anchetă amănunțită. El a menționat că ipotezele privind un posibil sabotaj sau legături cu industria de apărare nu sunt confirmate.\n\n• **Bilanțuri diferite privind victimele** Într-o relatare de duminică, Mediafax a indicat 14 persoane decedate. Într-un interviu acordat la peste 24 de ore după incident, Kacina a vorbit despre 13 victime găsite, 1.770 de răniți și 42 de copii internați.\n\n• **România s-a oferit să sprijine Serbia** Premierul Luca Niculescu a transmis condoleanțe familiilor îndoliate, le-a urat însănătoșire celor răniți și a anunțat că guvernul român poate acorda ajutor imediat țării vecine. Ministerul Afacerilor Externe și-a exprimat, la rândul său, solidaritatea cu Serbia.\n\n• **Se organizează donații pentru persoanele afectate** Primarul din Moravița, Răzvan Brăzdău, și părintele Pavel s-au întâlnit la Obrenovac cu primarul Miloš Peković și cu Trajan Kacina pentru a discuta distribuirea ajutoarelor. Campania de solidaritate din România continuă până în ajunul Crăciunului. Localnicii au oferit sânge, haine, alimente și bani, iar România a pus la dispoziție sprijin medical, două aeronave și 11 locuri de spitalizare.\n\n• **Mesaj de susținere la un meci de handbal** La partida feminină Ungaria–România, grupul de suporteri Uniți sub Tricolor a afișat un mesaj de încurajare pentru Serbia. Meciul, urmărit de 8.050 de spectatori, s-a încheiat cu scorul de 34–19 pentru România.",
+    "kep_kereses": {
+      "wiki": "Serbia",
+      "kulcsszavak": "industrial explosion factory"
+    },
+    "importance_score": 80.0,
+    "top_rank": 14,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_e5aa18bf99",
     "tags": [
       "romania",
@@ -1257,154 +1404,7 @@
       "wiki": "",
       "kulcsszavak": "arms factory security"
     },
-    "importance_score": 85.0,
-    "top_rank": 13,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_ddcdafdc20",
-    "tags": [
-      "duna",
-      "szerbia",
-      "formaldehid",
-      "levegominoseg",
-      "szava"
-    ],
-    "fingerprint": "10d7e1fc1facc6a96c0db1e4441e1fac",
-    "synth_links": [
-      "https://adevarul.ro/stiri-interne/evenimente/ce-au-descoperit-specialistii-in-apa-dunarii-dupa-2578681.html",
-      "https://maszol.ro/belfold/Szerbiai-robbanasok-Folyamatosan-ellenorzik-Romaniaban-a-levego-es-a-Duna-vizenek-minoseget",
-      "https://www.digi24.ro/stiri/actualitate/ministerul-mediului-noi-informatii-privind-calitatea-aerului-si-a-apei-dunarii-dupa-explozia-din-serbia-si-bulgaria-face-monitorizari-4077323",
-      "https://www.g4media.ro/calitatea-aerului-si-a-apei-dunarii-monitorizata-dupa-exploziile-din-serbia-primele-analize-nu-indica-semne-de-poluare.html",
-      "https://www.mediafax.ro/social/exploziile-din-serbia-ministerul-mediului-anunta-rezultatele-masuratorilor-privind-calitatea-aerului-si-a-apei-dunarii-in-romania-23859120",
-      "https://www.mediatica.ro/radio-koko-hirek/nem-mutattak-ki-rendkivuli-szennyezest-a-dunaban-a-szerbiai-robbanasok-utan",
-      "https://www.news.ro/externe/explozii-serbia-concentratie-formaldehida-peste-limita-admisa-apropierea-uzinei-baric-autoritatile-recomanda-populatiei-tina-ferestrele-inchise-mortalitate-piscicola-ridicata-raul-sava-1922401114082026120323053483"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/13/cikk_duna_viz_roman_vizugy_fb.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 7,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Szerbiai robbanások: Folyamatosan ellenőrzik Romániában a levegő és a Duna vizének minőségét",
-        "link": "https://maszol.ro/belfold/Szerbiai-robbanasok-Folyamatosan-ellenorzik-Romaniaban-a-levego-es-a-Duna-vizenek-minoseget"
-      },
-      {
-        "source": "Digi24",
-        "title": "Ultimele informații de la Ministerul Mediului privind calitatea aerului şi a apei Dunării după explozia din Serbia",
-        "link": "https://www.digi24.ro/stiri/actualitate/ministerul-mediului-noi-informatii-privind-calitatea-aerului-si-a-apei-dunarii-dupa-explozia-din-serbia-si-bulgaria-face-monitorizari-4077323"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Ce au descoperit specialiștii în apa Dunării, după exploziile din Serbia. Primele rezultate ale analizelor făcute la intrarea fluviului în România",
-        "link": "https://adevarul.ro/stiri-interne/evenimente/ce-au-descoperit-specialistii-in-apa-dunarii-dupa-2578681.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Exploziile din Serbia. Ministerul Mediului anunță rezultatele măsurătorilor privind calitatea aerului și a apei Dunării în România",
-        "link": "https://www.mediafax.ro/social/exploziile-din-serbia-ministerul-mediului-anunta-rezultatele-masuratorilor-privind-calitatea-aerului-si-a-apei-dunarii-in-romania-23859120"
-      },
-      {
-        "source": "G4Media",
-        "title": "Calitatea aerului şi a apei Dunării, monitorizată după exploziile din Serbia: primele analize nu indică semne de poluare",
-        "link": "https://www.g4media.ro/calitatea-aerului-si-a-apei-dunarii-monitorizata-dupa-exploziile-din-serbia-primele-analize-nu-indica-semne-de-poluare.html"
-      },
-      {
-        "source": "Mediatica.ro",
-        "title": "Nem mutattak ki rendkívüli szennyezést a Dunában a szerbiai robbanások után",
-        "link": "https://www.mediatica.ro/radio-koko-hirek/nem-mutattak-ki-rendkivuli-szennyezest-a-dunaban-a-szerbiai-robbanasok-utan"
-      },
-      {
-        "source": "News.ro",
-        "title": "EXPLOZII ÎN SERBIA - Concentraţie de formaldehidă peste limita admisă în apropierea uzinei din Barič. Autorităţile recomandă populaţiei să ţină ferestrele închise. Mortalitate piscicolă ridicată în râul Sava",
-        "link": "https://www.news.ro/externe/explozii-serbia-concentratie-formaldehida-peste-limita-admisa-apropierea-uzinei-baric-autoritatile-recomanda-populatiei-tina-ferestrele-inchise-mortalitate-piscicola-ridicata-raul-sava-1922401114082026120323053483"
-      }
-    ],
-    "published_at": 1797231025,
-    "title_hu": "Formaldehid-túllépést mértek a szerbiai robbanás közelében",
-    "lead_hu": "A romániai mérések nem jeleztek rendkívüli szennyezést a Dunában vagy határérték feletti légszennyezést. Szerbiában viszont Mislođinban a megengedettnél magasabb formaldehid-koncentrációt mértek a Barič közelében történt robbanások és tűz után; a Szávában tömeges halpusztulást észleltek.",
-    "content_hu": "• **A Duna romániai szakasza:** A december 12-én, Báziásnál vett mintákban megfelelő oxigénszintet mértek. A kőolajszármazékok, fenolok, cianidok és a legtöbb vizsgált nehézfém mennyisége a laboratóriumi kimutatási határ alatt maradt, ezért az eredmények alapján nem indokolt korlátozni a vízhasználatot.\n\n• **Romániai levegőmérések:** A szerb határ közelében és a Duna mentén működő romániai állomások nem jeleztek határérték-túllépést. A hatóságok a víz és a levegő ellenőrzését folytatják, és a Duna-medencei riasztórendszeren keresztül szerb, illetve bolgár tájékoztatást is kértek.\n\n• **Formaldehid Mislođinban:** A Belgrád melletti közegészségügyi intézet 24 órás mérési átlaga 121,1 mikrogramm volt köbméterenként, ami 21,1 százalékkal haladta meg a megengedett értéket. A szakértők valószínűnek tartják, hogy a Baričban működő fegyvergyár közelében történt robbanások és az azt követő tűz okozta a szennyezést; acroleint és benzolt ugyanakkor nem mutattak ki Mislođinban.\n\n• **Óvintézkedések a lakosságnak:** Az érintett térségben azt javasolták, hogy az emberek lehetőleg ne tartózkodjanak a szabadban, és tartsák zárva az ablakokat, amíg a formaldehidszint nem csökken. A mért koncentráció az érzékenyebb embereknél átmeneti szem- és felső légúti irritációt okozhat.\n\n• **Ivóvíz és halpusztulás:** A belgrádi közüzemi hálózat vizét ihatónak minősítették. Obrenovacban a vizsgált vízminták megfeleltek az előírásoknak, de elővigyázatosságból továbbra sem ajánlják ivásra vagy ételkészítésre a helyi vizet. A Szávában jelentős halpusztulást észleltek; a lakosságnak azt tanácsolták, hogy halat kizárólag szaküzletből vásároljon, a tetemek eltávolítását pedig megkezdték.",
-    "title_ro": "A fost măsurat un nivel excesiv de formaldehidă în apropierea exploziilor din Serbia",
-    "lead_ro": "Măsurătorile din România nu au indicat poluare neobișnuită în Dunăre sau depășiri ale limitelor pentru poluanții atmosferici. În Serbia, însă, la Mislođin a fost înregistrată o concentrație de formaldehidă peste limita admisă după exploziile și incendiul din apropierea localității Barič; pe râul Sava a fost observată o mortalitate piscicolă ridicată.",
-    "content_ro": "• **Dunărea pe teritoriul României:** Probele prelevate pe 12 decembrie la Baziaș au indicat un nivel corespunzător de oxigen. Cantitățile de produse petroliere, fenoli, cianuri și majoritatea metalelor grele analizate au rămas sub pragul de detecție al laboratoarelor, astfel că rezultatele nu justifică restricții privind folosirea apei.\n\n• **Măsurătorile aerului din România:** Stațiile de monitorizare din apropierea frontierei cu Serbia și de-a lungul Dunării nu au semnalat depășiri ale limitelor. Autoritățile continuă verificarea aerului și a apei și au solicitat informații de la instituțiile din Serbia și Bulgaria prin sistemul de alertă al bazinului Dunării.\n\n• **Formaldehidă la Mislođin:** Institutul de sănătate publică din Belgrad a înregistrat o medie pe 24 de ore de 121,1 micrograme pe metru cub, cu 21,1% peste limita admisă. Specialiștii consideră probabil ca poluarea să fi fost provocată de exploziile și incendiul izbucnit ulterior în apropierea fabricii de armament din Barič; la Mislođin nu au fost depistate acroleină sau benzen.\n\n• **Recomandări pentru populație:** Locuitorilor din zona afectată li s-a recomandat să evite ieșirile în aer liber și să țină ferestrele închise până la scăderea nivelului de formaldehidă. Concentrația măsurată poate provoca iritații temporare ale ochilor și ale căilor respiratorii superioare, mai ales persoanelor vulnerabile.\n\n• **Apa potabilă și peștii morți:** Apa din rețeaua publică a Belgradului a fost declarată potabilă. În Obrenovac, probele au respectat normele, însă autoritățile mențin, ca măsură de precauție, recomandarea de a nu folosi apa pentru băut sau gătit. Pe Sava a fost constatată o mortalitate piscicolă ridicată; populației i s-a recomandat să cumpere pește doar din magazine specializate, iar îndepărtarea peștilor morți a început.",
-    "kep_kereses": {
-      "wiki": "Danube",
-      "kulcsszavak": "river water testing"
-    },
-    "importance_score": 83.0,
-    "top_rank": 14,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_a2a1d200aa",
-    "tags": [
-      "serbia",
-      "baric",
-      "prva-iskra",
-      "robbanas"
-    ],
-    "fingerprint": "fff3b5b535d6fc13cd8dc870dcecdfd2",
-    "synth_links": [
-      "https://adevarul.ro/securitate-si-aparare/parca-e-zona-de-razboi-liderul-romanilor-din-2578708.html",
-      "https://www.digi24.ro/stiri/externe/marturiile-unor-romance-aflate-in-serbia-in-momentul-exploziilor-toata-lumea-era-in-strada-la-donatii-un-popor-foarte-unit-4077563",
-      "https://www.digi24.ro/stiri/romania-solidara-cu-serbia-dupa-exploziile-de-langa-belgrad-niculescu-suntem-pregatiti-sa-oferim-sprijin-imediat-4076555",
-      "https://www.gsp.ro/sporturi/handbal/bobana-klikovac-muntenegru-interviu-gsp-1009027.html",
-      "https://www.gsp.ro/sporturi/handbal/in-ziua-meciului-muntenegru-romania-vorbeste-cu-emotie-despre-plecarea-de-la-csm-bucuresti-1008794.html",
-      "https://www.mediafax.ro/social/primarul-moravitei-vizita-in-serbia-donatiile-romanilor-ajung-unde-este-durerea-si-nevoia-mai-mare-23859293"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/13122026/6725a3f2-3524-4767-88e2-a63bd4885714.jpg?width=290&height=208",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 6,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Mărturiile unor românce aflate în Serbia în momentul exploziilor: „Toată lumea era în stradă, la donații. Un popor foarte unit”",
-        "link": "https://www.digi24.ro/stiri/externe/marturiile-unor-romance-aflate-in-serbia-in-momentul-exploziilor-toata-lumea-era-in-strada-la-donatii-un-popor-foarte-unit-4077563"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Expert în explozibili despre deflagrația din Serbia: A fost o reacție în lanț declanșată de detonarea unui explozibil",
-        "link": "https://stirileprotv.ro/stiri/international/expert-in-explozibili-despre-deflagratia-din-serbia-a-fost-o-reactie-in-lant-declansata-de-detonarea-unui-explozibil.html"
-      },
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "„Rămâi puternică, Serbia” » Ultrașii români, mesaj de susținere pentru țara vecină în BTarena, la Ungaria - România",
-        "link": "https://www.gsp.ro/sporturi/handbal/mesaj-ultrasi-romani-sustinere-serbia-euro-ungaria-romania-1008712.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Primarul Moraviței, vizită în Serbia: Donațiile românilor ajung unde este durerea și nevoia mai mare",
-        "link": "https://www.mediafax.ro/social/primarul-moravitei-vizita-in-serbia-donatiile-romanilor-ajung-unde-este-durerea-si-nevoia-mai-mare-23859293"
-      },
-      {
-        "source": "Adevărul",
-        "title": "„Parcă e zonă de război”. Liderul românilor din Serbia, tranșant după explozia de la Belgrad: „Trebuie făcută o investigație foarte detaliată“",
-        "link": "https://adevarul.ro/securitate-si-aparare/parca-e-zona-de-razboi-liderul-romanilor-din-2578708.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Luca Niculescu: România, solidară cu Serbia după exploziile de lângă Belgrad",
-        "link": "https://www.digi24.ro/stiri/romania-solidara-cu-serbia-dupa-exploziile-de-langa-belgrad-niculescu-suntem-pregatiti-sa-oferim-sprijin-imediat-4076555"
-      }
-    ],
-    "published_at": 1797240300,
-    "title_hu": "Robbanások Baričban: romániai támogatást ajánlott fel a kormány",
-    "lead_hu": "A Prva Iskra üzemnél történt robbanások után a szerbiai károkról és a segítségnyújtásról érkeztek újabb információk. Luca Niculescu román miniszterelnök és a külügyminisztérium szolidaritásáról biztosította Szerbiát; a kormányfő azonnali támogatást is felajánlott.",
-    "content_hu": "• **Tíz robbanás és jelentős károk** A Mediafax beszámolója szerint szombat reggel mintegy negyedórán belül tíz detonáció történt a Belgrádtól körülbelül 30 kilométerre fekvő bariči Prva Iskra üzemben. Ivica Dačić szerb belügyminiszter közlése alapján a település valamennyi háza károsodott, néhány épület pedig összeomlott.\n\n• **A robbanások oka egyelőre nem ismert** Tomislav Matović korábbi robbanóanyag-szakértő szerint egy eszköz aktiválódása további robbanásokat válthatott ki. Trajan Kacina, a szerbiai Román Nemzeti Tanács vezetője alapos vizsgálatot sürgetett. A szabotázsról és a hadiiparral való esetleges kapcsolatról terjedő felvetéseket egyelőre találgatásként kezelte.\n\n• **Eltérő számok az áldozatokról** A Mediafax vasárnapi tudósítása 14 halottról számolt be. Kacina egy több mint 24 órával később adott interjúban 13 megtalált áldozatot, 1770 sérültet és 42 kórházban kezelt gyermeket említett.\n\n• **Románia támogatást ajánlott Szerbiának** Luca Niculescu miniszterelnök részvétét fejezte ki az áldozatok hozzátartozóinak, mielőbbi felépülést kívánt a sérülteknek, és közölte, hogy a román kormány kész azonnali segítséget nyújtani a szomszédos országnak. A román külügyminisztérium szintén szolidaritásáról biztosította Szerbiát.\n\n• **Adományokat szerveznek a rászorulóknak** Răzvan Brăzdău moravicai polgármester és Pavel atya Obrenovacban Miloš Peković polgármesterrel, valamint Trajan Kacinával egyeztetett a támogatások elosztásáról. A romániai gyűjtés karácsony előestéjéig tart; a környékbeliek vért, ruhát, élelmiszert és pénzt ajánlottak fel. Románia orvosi segítséget, két repülőgépet és 11 kórházi férőhelyet biztosított.\n\n• **Szolidaritási üzenet a kézilabda-mérkőzésen** A magyar–román női találkozón az Uniți sub Tricolor szurkolói csoport a Szerbiát támogató feliratot mutatott be. A mérkőzésen 8050 néző előtt a magyar csapat 19–34-re kikapott.",
-    "title_ro": "Exploziile de la Barič: guvernul României a oferit sprijin Serbiei",
-    "lead_ro": "După exploziile de la fabrica Prva Iskra au apărut informații suplimentare despre pagube și ajutorul acordat în Serbia. Premierul român Luca Niculescu și Ministerul Afacerilor Externe și-au exprimat solidaritatea, iar șeful guvernului a anunțat că România este pregătită să ofere sprijin imediat.",
-    "content_ro": "• **Zece explozii și pagube importante** Potrivit relatării Mediafax, sâmbătă dimineață au avut loc zece deflagrații la fabrica Prva Iskra din Barič, într-un interval de aproximativ 15 minute. Localitatea se află la circa 30 de kilometri de Belgrad. Ministrul sârb de interne, Ivica Dačić, a declarat că toate casele din Barič au fost afectate, iar unele clădiri s-au prăbușit.\n\n• **Cauza deflagrațiilor nu a fost stabilită** Fostul specialist în explozibili Tomislav Matović a apreciat că activarea unui singur dispozitiv ar fi putut declanșa și alte explozii. Trajan Kacina, președintele Consiliului Național al Minorității Naționale Române din Serbia, a cerut o anchetă amănunțită. El a menționat că ipotezele privind un posibil sabotaj sau legături cu industria de apărare nu sunt confirmate.\n\n• **Bilanțuri diferite privind victimele** Într-o relatare de duminică, Mediafax a indicat 14 persoane decedate. Într-un interviu acordat la peste 24 de ore după incident, Kacina a vorbit despre 13 victime găsite, 1.770 de răniți și 42 de copii internați.\n\n• **România s-a oferit să sprijine Serbia** Premierul Luca Niculescu a transmis condoleanțe familiilor îndoliate, le-a urat însănătoșire celor răniți și a anunțat că guvernul român poate acorda ajutor imediat țării vecine. Ministerul Afacerilor Externe și-a exprimat, la rândul său, solidaritatea cu Serbia.\n\n• **Se organizează donații pentru persoanele afectate** Primarul din Moravița, Răzvan Brăzdău, și părintele Pavel s-au întâlnit la Obrenovac cu primarul Miloš Peković și cu Trajan Kacina pentru a discuta distribuirea ajutoarelor. Campania de solidaritate din România continuă până în ajunul Crăciunului. Localnicii au oferit sânge, haine, alimente și bani, iar România a pus la dispoziție sprijin medical, două aeronave și 11 locuri de spitalizare.\n\n• **Mesaj de susținere la un meci de handbal** La partida feminină Ungaria–România, grupul de suporteri Uniți sub Tricolor a afișat un mesaj de încurajare pentru Serbia. Meciul, urmărit de 8.050 de spectatori, s-a încheiat cu scorul de 34–19 pentru România.",
-    "kep_kereses": {
-      "wiki": "Serbia",
-      "kulcsszavak": "industrial explosion factory"
-    },
-    "importance_score": 80.0,
+    "importance_score": 78.0,
     "top_rank": 15,
     "is_top_hero": false,
     "is_top_list": true
@@ -2343,6 +2343,49 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_aba6df8cbd",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/21335/23300364/1/analiza-echilibru-180x250mm-cmyk.jpg?width=700",
+    "is_synthesized": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Anuar Cele mai dinamice companii din România 2026. Dinamici dincolo de cifre",
+        "link": "https://www.zf.ro/companii/retail-agrobusiness/anuar-cele-mai-dinamice-companii-din-romania-2026-dinamici-dincolo-de-cifre-23300364"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Peste 60% din companiile dinamice incluse în ediţia din acest an a anuarului nu se află între cele mai mari 1.000 de companii din România. Când vor ajunge acolo?",
+        "link": "https://www.zf.ro/suplimente/peste-60-din-companiile-dinamice-incluse-in-editia-din-acest-an-a-anuarului-nu-se-afla-intre-cele-mai-mari-1-000-de-companii-din-romania-cand-vor-ajunge-acolo-23299659"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Care sunt cele mai dinamice 250 de companii din România? Răspunsul îl găsiţi de astăzi în anuarul ZF Cele mai dinamice companii din România, ediţia a V-a.",
+        "link": "https://www.zf.ro/media-advertising/care-sunt-cele-mai-dinamice-250-de-companii-din-romania-raspunsul-il-gasiti-de-astazi-in-anuarul-zf-cele-mai-dinamice-companii-din-romania-editia-a-v-a-23302780"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Anuar Cele mai dinamice companii din România 2026. Micro, mic, mediu şi mare",
+        "link": "https://www.zf.ro/suplimente/anuar-cele-mai-dinamice-companii-din-romania-2026-micro-mic-mediu-si-mare-23300360"
+      }
+    ],
+    "published_at": 1797242400,
+    "title_hu": "Anuar Cele mai dinamice companii din România 2026. Dinamici dincolo de cifre",
+    "lead_hu": "Fabricarea jocurilor şi a jucăriilor, cu cifră de afaceri mai mult decât dublă şi cu 68% mai mulţi salariaţi în 2025 faţă de 2024, domină clasamentul creşterilor cifrei de afaceri de la un an la altul…",
+    "content_hu": "Fabricarea jocurilor şi a jucăriilor, cu cifră de afaceri mai mult decât dublă şi cu 68% mai mulţi salariaţi în 2025 faţă de 2024, domină clasamentul creşterilor cifrei de afaceri de la un an la altul, acest domeniu fiind urmat de serviciile de securizare (plus 52%), caroserii şi remorci (plus 49%), fabricarea de mâncăruri preparate (plus 45%), construcţiile de căi ferate (plus 45%), creşterea bovinelor (plus 43%), hrana pentru animale (plus 42%), reţelele electrice şi de telecomunicaţii (plus 42%) şi altele, arată datele centralizate de Bridge to Information, o platformă care analizează şi contextualizează date statistice.",
+    "title_ro": "Anuar Cele mai dinamice companii din România 2026. Dinamici dincolo de cifre",
+    "lead_ro": "Fabricarea jocurilor şi a jucăriilor, cu cifră de afaceri mai mult decât dublă şi cu 68% mai mulţi salariaţi în 2025 faţă de 2024, domină clasamentul creşterilor cifrei de afaceri de la un an la altul…",
+    "content_ro": "Fabricarea jocurilor şi a jucăriilor, cu cifră de afaceri mai mult decât dublă şi cu 68% mai mulţi salariaţi în 2025 faţă de 2024, domină clasamentul creşterilor cifrei de afaceri de la un an la altul, acest domeniu fiind urmat de serviciile de securizare (plus 52%), caroserii şi remorci (plus 49%), fabricarea de mâncăruri preparate (plus 45%), construcţiile de căi ferate (plus 45%), creşterea bovinelor (plus 43%), hrana pentru animale (plus 42%), reţelele electrice şi de telecomunicaţii (plus 42%) şi altele, arată datele centralizate de Bridge to Information, o platformă care analizează şi contextualizează date statistice.",
+    "importance_score": 55.0,
+    "top_rank": 30,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_c15b7ed442",
     "tags": [
       "tunel-momaia",
@@ -2396,7 +2439,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 30,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2454,7 +2497,7 @@
       "wiki_en": "Etihad Airways"
     },
     "importance_score": 55.0,
-    "top_rank": 31,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2512,7 +2555,7 @@
       "wiki_en": "Vrancea County"
     },
     "importance_score": 55.0,
-    "top_rank": 32,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2571,7 +2614,7 @@
       "kulcsszavak": "energy infrastructure winter electricity"
     },
     "importance_score": 55.0,
-    "top_rank": 33,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2627,65 +2670,6 @@
     "kep_kereses": {
       "wiki": "Real Madrid CF",
       "wiki_en": "Real Madrid CF"
-    },
-    "importance_score": 55.0,
-    "top_rank": 34,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_2e45440808",
-    "tags": [
-      "romania",
-      "parlament",
-      "radu-oprea",
-      "florin-barbu",
-      "inditvany"
-    ],
-    "fingerprint": "93d9be468f1d12da0dacc56f37c55189",
-    "synth_links": [
-      "https://adevarul.ro/politica/doua-motiuni-simple-dezbatute-luni-in-camera-2578797.html",
-      "https://stirileprotv.ro/stiri/politic/parlamentul-dezbate-doua-motiuni-simple-impotriva-ministrilor-apararii-si-agriculturii-cand-are-loc-votul.html",
-      "https://www.mediatica.ro/radio-koko-hirek/ket-miniszter-ellen-egyszeru-inditvanyt-nyujtott-be-az-ellenzek",
-      "https://www.news.ro/politic-intern/camera-deputatilor-dezbate-luni-doua-motiuni-simple-impotriva-ministrului-apararii-si-impotriva-ministrului-agriculturii-votul-in-sedinta-de-plen-de-miercuri-1922400014002026120623053107"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33605/23053107/1/plen.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Două moțiuni simple, dezbătute luni în Camera Deputaților. Radu Oprea și Florin Barbu, vizați de acuzațiile AUR, PNL și USR",
-        "link": "https://adevarul.ro/politica/doua-motiuni-simple-dezbatute-luni-in-camera-2578797.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Camera Deputaţilor dezbate luni două moţiuni simple, împotriva ministrului Apărării şi împotriva ministrului Agriculturii / Votul, în şedinţa de plen de miercuri",
-        "link": "https://www.news.ro/politic-intern/camera-deputatilor-dezbate-luni-doua-motiuni-simple-impotriva-ministrului-apararii-si-impotriva-ministrului-agriculturii-votul-in-sedinta-de-plen-de-miercuri-1922400014002026120623053107"
-      },
-      {
-        "source": "Mediatica.ro",
-        "title": "Két miniszter ellen egyszerű indítványt nyújtott be az ellenzék",
-        "link": "https://www.mediatica.ro/radio-koko-hirek/ket-miniszter-ellen-egyszeru-inditvanyt-nyujtott-be-az-ellenzek"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Parlamentul dezbate două moțiuni simple împotriva miniștrilor Apărării și Agriculturii. Când are loc votul",
-        "link": "https://stirileprotv.ro/stiri/politic/parlamentul-dezbate-doua-motiuni-simple-impotriva-ministrilor-apararii-si-agriculturii-cand-are-loc-votul.html"
-      }
-    ],
-    "published_at": 1797232226,
-    "title_hu": "Két román miniszter elleni indítványt tárgyal a képviselőház",
-    "lead_hu": "A román képviselőház hétfőn vitatja meg a védelmi és a mezőgazdasági minisztert bíráló egyszerű indítványokat. A szerdai szavazás előtt a kezdeményezők a SAFE-program beszerzéseit, illetve a gazdáknak szánt intézkedéseket kifogásolják.",
-    "content_hu": "• **Hétfői vita, szerdai szavazás** A képviselőház két egyszerű indítványt tárgyal, a plenáris ülésen pedig szerdán döntenek róluk.\n\n• **Ștefan Radu Oprea és a SAFE-program** A védelmi minisztert érintő indítványt az AUR 61 képviselője nyújtotta be; a vitát hétfőn 15 órára tűzték ki. A párt a SAFE-program keretében tervezett beszerzéseket, köztük a német Rheinmetall vállalattal kötendő szerződéseket bírálja.\n\n• **Florin Barbu és a mezőgazdaság** A mezőgazdasági minisztert érintő indítványt 77 PNL-s és USR-es képviselő kezdeményezte. A benyújtók szerint nem születtek megfelelő megoldások a gazdák problémáira, és késnek az öntözési beruházások, valamint a támogatások.",
-    "title_ro": "Camera Deputaților dezbate moțiuni împotriva a doi miniștri",
-    "lead_ro": "Camera Deputaților discută luni două moțiuni simple care îi vizează pe miniștrii Apărării și Agriculturii. Votul este programat miercuri, iar inițiatorii contestă achizițiile din programul SAFE și măsurile pentru fermieri.",
-    "content_ro": "• **Dezbatere luni, vot miercuri** Camera Deputaților discută două moțiuni simple, asupra cărora plenul urmează să se pronunțe miercuri.\n\n• **Ștefan Radu Oprea și programul SAFE** Moțiunea împotriva ministrului Apărării a fost inițiată de 61 de deputați AUR, iar dezbaterea este programată luni, la ora 15:00. AUR critică achizițiile planificate prin programul SAFE, inclusiv contractele cu compania germană Rheinmetall.\n\n• **Florin Barbu și agricultura** Moțiunea care îl vizează pe ministrul Agriculturii a fost depusă de 77 de parlamentari PNL și USR. Inițiatorii susțin că problemele fermierilor nu au fost rezolvate și că sunt întârziate investițiile pentru extinderea irigațiilor, precum și acordarea sprijinului financiar.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
     },
     "importance_score": 55.0,
     "top_rank": 35,
@@ -2988,6 +2972,65 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_2e45440808",
+    "tags": [
+      "romania",
+      "parlament",
+      "radu-oprea",
+      "florin-barbu",
+      "inditvany"
+    ],
+    "fingerprint": "93d9be468f1d12da0dacc56f37c55189",
+    "synth_links": [
+      "https://adevarul.ro/politica/doua-motiuni-simple-dezbatute-luni-in-camera-2578797.html",
+      "https://stirileprotv.ro/stiri/politic/parlamentul-dezbate-doua-motiuni-simple-impotriva-ministrilor-apararii-si-agriculturii-cand-are-loc-votul.html",
+      "https://www.mediatica.ro/radio-koko-hirek/ket-miniszter-ellen-egyszeru-inditvanyt-nyujtott-be-az-ellenzek",
+      "https://www.news.ro/politic-intern/camera-deputatilor-dezbate-luni-doua-motiuni-simple-impotriva-ministrului-apararii-si-impotriva-ministrului-agriculturii-votul-in-sedinta-de-plen-de-miercuri-1922400014002026120623053107"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33605/23053107/1/plen.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Două moțiuni simple, dezbătute luni în Camera Deputaților. Radu Oprea și Florin Barbu, vizați de acuzațiile AUR, PNL și USR",
+        "link": "https://adevarul.ro/politica/doua-motiuni-simple-dezbatute-luni-in-camera-2578797.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Camera Deputaţilor dezbate luni două moţiuni simple, împotriva ministrului Apărării şi împotriva ministrului Agriculturii / Votul, în şedinţa de plen de miercuri",
+        "link": "https://www.news.ro/politic-intern/camera-deputatilor-dezbate-luni-doua-motiuni-simple-impotriva-ministrului-apararii-si-impotriva-ministrului-agriculturii-votul-in-sedinta-de-plen-de-miercuri-1922400014002026120623053107"
+      },
+      {
+        "source": "Mediatica.ro",
+        "title": "Két miniszter ellen egyszerű indítványt nyújtott be az ellenzék",
+        "link": "https://www.mediatica.ro/radio-koko-hirek/ket-miniszter-ellen-egyszeru-inditvanyt-nyujtott-be-az-ellenzek"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Parlamentul dezbate două moțiuni simple împotriva miniștrilor Apărării și Agriculturii. Când are loc votul",
+        "link": "https://stirileprotv.ro/stiri/politic/parlamentul-dezbate-doua-motiuni-simple-impotriva-ministrilor-apararii-si-agriculturii-cand-are-loc-votul.html"
+      }
+    ],
+    "published_at": 1797232226,
+    "title_hu": "Két román miniszter elleni indítványt tárgyal a képviselőház",
+    "lead_hu": "A román képviselőház hétfőn vitatja meg a védelmi és a mezőgazdasági minisztert bíráló egyszerű indítványokat. A szerdai szavazás előtt a kezdeményezők a SAFE-program beszerzéseit, illetve a gazdáknak szánt intézkedéseket kifogásolják.",
+    "content_hu": "• **Hétfői vita, szerdai szavazás** A képviselőház két egyszerű indítványt tárgyal, a plenáris ülésen pedig szerdán döntenek róluk.\n\n• **Ștefan Radu Oprea és a SAFE-program** A védelmi minisztert érintő indítványt az AUR 61 képviselője nyújtotta be; a vitát hétfőn 15 órára tűzték ki. A párt a SAFE-program keretében tervezett beszerzéseket, köztük a német Rheinmetall vállalattal kötendő szerződéseket bírálja.\n\n• **Florin Barbu és a mezőgazdaság** A mezőgazdasági minisztert érintő indítványt 77 PNL-s és USR-es képviselő kezdeményezte. A benyújtók szerint nem születtek megfelelő megoldások a gazdák problémáira, és késnek az öntözési beruházások, valamint a támogatások.",
+    "title_ro": "Camera Deputaților dezbate moțiuni împotriva a doi miniștri",
+    "lead_ro": "Camera Deputaților discută luni două moțiuni simple care îi vizează pe miniștrii Apărării și Agriculturii. Votul este programat miercuri, iar inițiatorii contestă achizițiile din programul SAFE și măsurile pentru fermieri.",
+    "content_ro": "• **Dezbatere luni, vot miercuri** Camera Deputaților discută două moțiuni simple, asupra cărora plenul urmează să se pronunțe miercuri.\n\n• **Ștefan Radu Oprea și programul SAFE** Moțiunea împotriva ministrului Apărării a fost inițiată de 61 de deputați AUR, iar dezbaterea este programată luni, la ora 15:00. AUR critică achizițiile planificate prin programul SAFE, inclusiv contractele cu compania germană Rheinmetall.\n\n• **Florin Barbu și agricultura** Moțiunea care îl vizează pe ministrul Agriculturii a fost depusă de 77 de parlamentari PNL și USR. Inițiatorii susțin că problemele fermierilor nu au fost rezolvate și că sunt întârziate investițiile pentru extinderea irigațiilor, precum și acordarea sprijinului financiar.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 48.0,
+    "top_rank": 41,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_fd257a552a",
     "tags": [
       "prva-iskra",
@@ -3035,7 +3078,7 @@
       "wiki_en": "Prva Iskra"
     },
     "importance_score": 45.0,
-    "top_rank": 41,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3087,7 +3130,45 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 42,
+    "top_rank": 43,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_04f2499467",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33613/23054007/1/ins.png?width=800",
+    "is_synthesized": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "INS: 13081 locuinţe, date în folosinţă, în trimestrul III 2026, în scădere faţă de trimestrul similar din 2025/Recul în şapte dintre cele opt regiuni de dezvoltare",
+        "link": "https://www.news.ro/economic/ins-13081-locuinte-date-in-folosinta-in-trimestrul-iii-2026-in-scadere-fata-de-trimestrul-similar-din-2025-recul-in-sapte-dintre-cele-opt-regiuni-de-dezvoltare-1922402014472026121023054007"
+      },
+      {
+        "source": "News.ro",
+        "title": "INS: 13081 de locuinţe, date în folosinţă, în trimestrul III 2026, în scădere faţă de trimestrul similar din 2025/Recul în şapte dintre cele opt regiuni de dezvoltare",
+        "link": "https://www.news.ro/economic/ins-13081-de-locuinte-date-in-folosinta-in-trimestrul-iii-2026-in-scadere-fata-de-trimestrul-similar-din-2025-recul-in-sapte-dintre-cele-opt-regiuni-de-dezvoltare-1922402014472026121023054007"
+      },
+      {
+        "source": "News.ro",
+        "title": "INS: 13. 081 de locuinţe, date în folosinţă, în trimestrul III 2026, în scădere faţă de trimestrul similar din 2025/ Recul în şapte dintre cele opt regiuni de dezvoltare",
+        "link": "https://www.news.ro/economic/ins-13-081-de-locuinte-date-in-folosinta-in-trimestrul-iii-2026-in-scadere-fata-de-trimestrul-similar-din-2025-recul-in-sapte-dintre-cele-opt-regiuni-de-dezvoltare-1922402014002026121023054007"
+      }
+    ],
+    "published_at": 1797236447,
+    "title_hu": "INS: 13081 locuinţe, date în folosinţă, în trimestrul III 2026, în scădere faţă de trimestrul similar din 2025/Recul în şapte dintre cele opt regiuni de dezvoltare",
+    "lead_hu": "În trimestrul III 2026 au fost date în folosinţă 13081 locuinţe, în scădere cu 2632 locuinţe faţă de trimestrul III 2025, potrivit datelor provizorii anunţate de Institutul Naţional de Statistică (INS…",
+    "content_hu": "În trimestrul III 2026 au fost date în folosinţă 13081 locuinţe, în scădere cu 2632 locuinţe faţă de trimestrul III 2025, potrivit datelor provizorii anunţate de Institutul Naţional de Statistică (INS). Mediul urban a deţinut, în trimestrul III 2026, o pondere de 57,9% din totalul locuinţelor terminate. INS arată că a scăzut numărul locuinţelor finalizate în şapte dintre cele opt regiuni de dezvoltare, printre care se află Bucureşti–Ilfov, Vest şi Sud–Est (378).",
+    "title_ro": "INS: 13081 locuinţe, date în folosinţă, în trimestrul III 2026, în scădere faţă de trimestrul similar din 2025/Recul în şapte dintre cele opt regiuni de dezvoltare",
+    "lead_ro": "În trimestrul III 2026 au fost date în folosinţă 13081 locuinţe, în scădere cu 2632 locuinţe faţă de trimestrul III 2025, potrivit datelor provizorii anunţate de Institutul Naţional de Statistică (INS…",
+    "content_ro": "În trimestrul III 2026 au fost date în folosinţă 13081 locuinţe, în scădere cu 2632 locuinţe faţă de trimestrul III 2025, potrivit datelor provizorii anunţate de Institutul Naţional de Statistică (INS). Mediul urban a deţinut, în trimestrul III 2026, o pondere de 57,9% din totalul locuinţelor terminate. INS arată că a scăzut numărul locuinţelor finalizate în şapte dintre cele opt regiuni de dezvoltare, printre care se află Bucureşti–Ilfov, Vest şi Sud–Est (378).",
+    "importance_score": 45.0,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3142,7 +3223,7 @@
       "wiki_en": "Bucharest"
     },
     "importance_score": 45.0,
-    "top_rank": 43,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3200,7 +3281,7 @@
       "kulcsszavak": "car crash, emergency responders"
     },
     "importance_score": 45.0,
-    "top_rank": 44,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3246,7 +3327,7 @@
       "wiki_en": "Delcy Rodríguez"
     },
     "importance_score": 40.0,
-    "top_rank": 45,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3292,7 +3373,7 @@
       "wiki_en": "Cristian Bușoi"
     },
     "importance_score": 40.0,
-    "top_rank": 46,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3338,7 +3419,7 @@
       "wiki_en": "South Korea"
     },
     "importance_score": 40.0,
-    "top_rank": 47,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3384,7 +3465,7 @@
       "wiki_en": "Massimiliano Allegri"
     },
     "importance_score": 40.0,
-    "top_rank": 48,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3430,7 +3511,7 @@
       "wiki_en": "Apple Inc."
     },
     "importance_score": 40.0,
-    "top_rank": 49,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3477,7 +3558,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 50,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3523,7 +3604,7 @@
       "wiki_en": "Mykhailo Fedorov"
     },
     "importance_score": 40.0,
-    "top_rank": 51,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3582,7 +3663,7 @@
       "wiki_en": "FC Dinamo București"
     },
     "importance_score": 40.0,
-    "top_rank": 52,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3641,7 +3722,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 40.0,
-    "top_rank": 53,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3699,7 +3780,7 @@
       "kulcsszavak": "winter storm mountains"
     },
     "importance_score": 40.0,
-    "top_rank": 54,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3757,7 +3838,7 @@
       "kulcsszavak": "school children classroom"
     },
     "importance_score": 40.0,
-    "top_rank": 55,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3809,7 +3890,7 @@
       "wiki_en": "National Bank of Romania"
     },
     "importance_score": 38.0,
-    "top_rank": 56,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3853,10 +3934,10 @@
     "kep_kereses": {
       "wiki": "Marosvásárhely",
       "wiki_en": "Târgu Mureș",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 35.0,
-    "top_rank": 57,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3902,7 +3983,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 58,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3949,7 +4030,7 @@
       "wiki_en": "Tărcaia"
     },
     "importance_score": 35.0,
-    "top_rank": 59,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3995,7 +4076,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 60,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4041,7 +4122,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 35.0,
-    "top_rank": 61,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4087,7 +4168,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 62,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4133,7 +4214,7 @@
       "wiki_en": "Cristian Bușoi"
     },
     "importance_score": 35.0,
-    "top_rank": 63,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4179,7 +4260,7 @@
       "wiki_en": "Serbia"
     },
     "importance_score": 35.0,
-    "top_rank": 64,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4226,7 +4307,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 65,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4272,7 +4353,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 66,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4318,7 +4399,7 @@
       "wiki_en": "Israel"
     },
     "importance_score": 35.0,
-    "top_rank": 67,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4348,7 +4429,7 @@
     "lead_hu": "Salariul net real mediu din România a fost cu 2% mai mic și a ajuns la cel mai redus nivel din ultimii trei ani....",
     "content_hu": "Salariul net real mediu din România a fost cu 2% mai mic și a ajuns la cel mai redus nivel din ultimii trei ani.",
     "importance_score": 35.0,
-    "top_rank": 68,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4390,7 +4471,7 @@
     "lead_ro": "Fundația înființată de Novak și Jelena Djokovic va oferi ajutor familiilor afectate de exploziile produse la Barič, în Serbia. Sprijinul va include asistență financiară, consiliere psihologică și contribuții la refacerea grădinițelor avariate.",
     "content_ro": "• **Formele de sprijin** Fundația va acorda ajutor financiar, va organiza consiliere psihologică pentru părinți și copii și va contribui la reconstruirea unităților preșcolare avariate.\n\n• **Urmările exploziilor** Potrivit autorităților sârbe, 11 persoane au murit, iar 1.772 au solicitat asistență medicală. În Serbia au fost declarate trei zile de doliu național, între 13 și 15 decembrie.\n\n• **Ajutor pe termen lung** Fundația intenționează să sprijine familiile afectate și după încheierea intervențiilor de urgență. Lucrările de refacere vor începe când condițiile din zonă vor permite acest lucru.",
     "importance_score": 35.0,
-    "top_rank": 69,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4436,7 +4517,7 @@
       "wiki_en": "Iran"
     },
     "importance_score": 35.0,
-    "top_rank": 70,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4483,7 +4564,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 71,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4529,7 +4610,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 72,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4576,7 +4657,7 @@
       "wiki_en": "Japan"
     },
     "importance_score": 35.0,
-    "top_rank": 73,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4622,7 +4703,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 74,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4668,7 +4749,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 75,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4714,7 +4795,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 76,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4760,7 +4841,73 @@
       "wiki_en": "Paul Martin (Canadian politician)"
     },
     "importance_score": 35.0,
-    "top_rank": 77,
+    "top_rank": 79,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_a1b1a853bd",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/28072026/232e7387-d61a-4cd4-85b1-d8296baa2d77.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Mircea Bornescu, invitatul zilei la GSP Live",
+        "link": "https://www.gsp.ro/gsp-special/media/mircea-bornescu-invitatul-zilei-la-gsp-live-1009009.html"
+      },
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Mircea Bornescu la GSP Live: Dinamo s-a apropiat de Craiova și Rapid",
+        "link": "https://www.gsp.ro/gsp-special/media/mircea-bornescu-la-gsp-live-dinamo-s-a-apropiat-de-craiova-si-rapid-1009009.html"
+      }
+    ],
+    "published_at": 1797235195,
+    "title_hu": "Mircea Bornescu, invitatul zilei la GSP Live",
+    "lead_hu": "Alexandru Barbu revine cu o nouă ediție GSP Live, astăzi, de la ora 11:00, alături de Mircea Bornescu, fost portar al Rapidului, și Adrian Duță, jurnalist GSP. Câteva dintre subiectele pe care le vom …",
+    "content_hu": "Alexandru Barbu revine cu o nouă ediție GSP Live, astăzi, de la ora 11:00, alături de Mircea Bornescu, fost portar al Rapidului, și Adrian Duță, jurnalist GSP. Câteva dintre subiectele pe care le vom aborda în direct: remiză între Rapid și UTA, scor 2-2. analizăm jocul disputat ieri seară, în Giulești;FC Voluntari - Dinamo 0-2. Pascual și Musi au marcat;FCSB, victorie categorică cu Sepsi (3-0);două zile până la Superlativele GSP 2026. ...",
+    "title_ro": "Mircea Bornescu, invitatul zilei la GSP Live",
+    "lead_ro": "Alexandru Barbu revine cu o nouă ediție GSP Live, astăzi, de la ora 11:00, alături de Mircea Bornescu, fost portar al Rapidului, și Adrian Duță, jurnalist GSP. Câteva dintre subiectele pe care le vom …",
+    "content_ro": "Alexandru Barbu revine cu o nouă ediție GSP Live, astăzi, de la ora 11:00, alături de Mircea Bornescu, fost portar al Rapidului, și Adrian Duță, jurnalist GSP. Câteva dintre subiectele pe care le vom aborda în direct: remiză între Rapid și UTA, scor 2-2. analizăm jocul disputat ieri seară, în Giulești;FC Voluntari - Dinamo 0-2. Pascual și Musi au marcat;FCSB, victorie categorică cu Sepsi (3-0);două zile până la Superlativele GSP 2026. ...",
+    "importance_score": 35.0,
+    "top_rank": 80,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_03525c2145",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/22466/23303816/1/5-valentin-tataru-ing.jpg?width=700",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Valentin Tătaru, economist-şef ING Bank: Industria României se îndreaptă către al patrulea an consecutiv de contracţie, dar 2026 ar putea marca totuşi un punct de cotitură",
+        "link": "https://www.zf.ro/zf-24/valentin-tataru-economist-sef-ing-bank-industria-romaniei-se-indreapta-catre-al-patrulea-an-consecutiv-de-contractie-dar-2026-ar-putea-marca-totusi-un-punct-de-cotitura-23303816"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Valentin Tătaru, economist-şef ING Bank: Industria României se îndreaptă către al patrulea an consecutiv de contracţie, dar 2026 ar putea marca un punct de cotitură. Transformarea oportunităţilor actuale într-un proces durabil de reindustrializare, şi nu doar într-o redresare ciclică modestă, presupune reducerea decalajelor în domeniul roboticii, al AI şi în ceea ce priveşte predictibilitatea fiscală şi instituţională",
+        "link": "https://www.zf.ro/zf-24/valentin-tataru-economist-sef-ing-bank-industria-romaniei-indreapta-catre-patrulea-an-consecutiv-contractie-2026-ar-putea-marca-punct-cotitura-transformarea-oportunitatilor-actuale-intr-proces-23303816"
+      }
+    ],
+    "published_at": 1797235171,
+    "title_hu": "Valentin Tătaru, economist-şef ING Bank: Industria României se îndreaptă către al patrulea an consecutiv de contracţie, dar 2026 ar putea marca totuşi un punct de cotitură",
+    "lead_hu": "",
+    "content_hu": "",
+    "title_ro": "Valentin Tătaru, economist-şef ING Bank: Industria României se îndreaptă către al patrulea an consecutiv de contracţie, dar 2026 ar putea marca totuşi un punct de cotitură",
+    "lead_ro": "",
+    "content_ro": "",
+    "importance_score": 35.0,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4806,7 +4953,40 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 78,
+    "top_rank": 82,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_bed557748e",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "https://www.presasm.ro/uploads/2026/12/targ-craciun-carei-2.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "PresaSM (Szatmár)",
+        "title": "VIDEO. Crăciunul se scrie cu glasuri de copii, la Carei. Colindele care au încălzit inimile într-o seară de iarnă",
+        "link": "https://www.presasm.ro/video-craciunul-se-scrie-cu-glasuri-de-copii-la-carei-colindele-care-au-incalzit-inimile-intr-o/54764"
+      },
+      {
+        "source": "PresaSM (Szatmár)",
+        "title": "FOTO. Crăciunul se scrie cu glasuri de copii, la Carei. Colindele care au încălzit inimile într-o seară de iarnă",
+        "link": "https://www.presasm.ro/foto-craciunul-se-scrie-cu-glasuri-de-copii-la-carei-colindele-care-au-incalzit-inimile-intr-o/54764"
+      }
+    ],
+    "published_at": 1797234480,
+    "title_hu": "VIDEO. Crăciunul se scrie cu glasuri de copii, la Carei. Colindele care au încălzit inimile într-o seară de iarnă",
+    "lead_hu": "Există seri în care frigul iernii își pierde puterea, iar căldura vine nu din sobe, ci din glasurile cristaline ale copiilor. O astfel de seară a fost la Târgul de Crăciun din municipiul Carei, unde m…",
+    "content_hu": "Există seri în care frigul iernii își pierde puterea, iar căldura vine nu din sobe, ci din glasurile cristaline ale copiilor. O astfel de seară a fost la Târgul de Crăciun din municipiul Carei, unde micii artiști ai Centrului Cultural au împletit colindele, po…",
+    "title_ro": "VIDEO. Crăciunul se scrie cu glasuri de copii, la Carei. Colindele care au încălzit inimile într-o seară de iarnă",
+    "lead_ro": "Există seri în care frigul iernii își pierde puterea, iar căldura vine nu din sobe, ci din glasurile cristaline ale copiilor. O astfel de seară a fost la Târgul de Crăciun din municipiul Carei, unde m…",
+    "content_ro": "Există seri în care frigul iernii își pierde puterea, iar căldura vine nu din sobe, ci din glasurile cristaline ale copiilor. O astfel de seară a fost la Târgul de Crăciun din municipiul Carei, unde micii artiști ai Centrului Cultural au împletit colindele, po…",
+    "importance_score": 35.0,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4852,7 +5032,40 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 79,
+    "top_rank": 84,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_bb10222066",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Unde ieșim săptămâna asta în Oradea: Începe Orașul Faptelor Bune, iar concertele Georgianei Lobonț și serile de colinde completează agenda",
+        "link": "https://www.ebihoreanul.ro/stiri/unde-iesim-saptamana-asta-in-oradea-incepe-orasul-faptelor-bune-iar-concertele-georgianei-lobont-si-serile-de-colinde-completeaza-agenda-207333.html"
+      },
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Unde ieșim săptămâna asta în Oradea: Începe Orașul Faptelor Bune, iar concertul Georgianei Lobonț și serile de colinde completează agenda",
+        "link": "https://www.ebihoreanul.ro/stiri/unde-iesim-saptamana-asta-in-oradea-incepe-orasul-faptelor-bune-iar-concertul-georgianei-lobont-si-serile-de-colinde-completeaza-agenda-207333.html"
+      }
+    ],
+    "published_at": 1797234300,
+    "title_hu": "Unde ieșim săptămâna asta în Nagyvárad: Începe Orașul Faptelor Bune, iar concertele Georgianei Lobonț și serile de colinde completează agenda",
+    "lead_hu": "Noua săptămână aduce și mai multă atmosferă de Crăciun în Nagyvárad, cu colinde, concerte, târguri, petreceri și spectacole pentru toate gusturile. Miercuri începe Orașul faptelor bune. Sâmbătă, Georg…",
+    "content_hu": "Noua săptămână aduce și mai multă atmosferă de Crăciun în Nagyvárad, cu colinde, concerte, târguri, petreceri și spectacole pentru toate gusturile. Miercuri începe Orașul faptelor bune. Sâmbătă, Georgiana Lobonț urcă pe scena Nagyvárad Arena alături de Orchestra „Lăutarii” din Chișinău, pentru concertul „Știu românii să colinde”, iar joi și vineri Filarmonica propune „Ajun Simfonic”. Duminică, muzica trupelor Coldplay și Imagine Dragons va fi reinterpretată de un cvartet de coarde într-un decor luminat de lumânări, iar vineri Tudor Chirilă vine la Muzeul Țării Crișurilor pentru premiera documentarului „Filmu’ cu Mami și povestea Marianei”. În centrul orașului continuă și Târgul de Crăciun, cu roată panoramică, patinoar, bunătăți de sezon și întâlniri cu Moș Crăciun.",
+    "title_ro": "Unde ieșim săptămâna asta în Oradea: Începe Orașul Faptelor Bune, iar concertele Georgianei Lobonț și serile de colinde completează agenda",
+    "lead_ro": "Noua săptămână aduce și mai multă atmosferă de Crăciun în Nagyvárad, cu colinde, concerte, târguri, petreceri și spectacole pentru toate gusturile. Miercuri începe Orașul faptelor bune. Sâmbătă, Georg…",
+    "content_ro": "Noua săptămână aduce și mai multă atmosferă de Crăciun în Nagyvárad, cu colinde, concerte, târguri, petreceri și spectacole pentru toate gusturile. Miercuri începe Orașul faptelor bune. Sâmbătă, Georgiana Lobonț urcă pe scena Nagyvárad Arena alături de Orchestra „Lăutarii” din Chișinău, pentru concertul „Știu românii să colinde”, iar joi și vineri Filarmonica propune „Ajun Simfonic”. Duminică, muzica trupelor Coldplay și Imagine Dragons va fi reinterpretată de un cvartet de coarde într-un decor luminat de lumânări, iar vineri Tudor Chirilă vine la Muzeul Țării Crișurilor pentru premiera documentarului „Filmu’ cu Mami și povestea Marianei”. În centrul orașului continuă și Târgul de Crăciun, cu roată panoramică, patinoar, bunătăți de sezon și întâlniri cu Moș Crăciun.",
+    "importance_score": 35.0,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4898,7 +5111,7 @@
       "wiki_en": "Lindsey Vonn"
     },
     "importance_score": 35.0,
-    "top_rank": 80,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4944,7 +5157,7 @@
       "wiki_en": "CFR Călători"
     },
     "importance_score": 35.0,
-    "top_rank": 81,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4990,54 +5203,7 @@
       "wiki_en": "Dario Amodei"
     },
     "importance_score": 35.0,
-    "top_rank": 82,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_ed380f6549",
-    "tags": [
-      "vonatkozlekedes",
-      "vasuti-kesesek",
-      "romania",
-      "pontossag"
-    ],
-    "fingerprint": "e7142c54db11ed05ccc4ce288c1c5124",
-    "synth_links": [
-      "https://adevarul.ro/stiri-interne/societate/santierul-inghetat-al-marilor-tuneluri-feroviare-2576768.html",
-      "https://www.mediafax.ro/social/cate-ore-de-intarziere-au-adunat-trenurile-din-romania-in-decembrie-2026-un-sfert-dintre-curse-nu-au-ajuns-la-timp-23859407",
-      "https://www.sfin.ro/intarzieri-trenuri-romania/"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-e/e8eef951-9d4c-4170-ab23-17781fe87c29/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Trenurile din România au acumulat 1.004 ore de întârziere în nouă zile. 24% dintre curse au ajuns târziu",
-        "link": "https://www.sfin.ro/intarzieri-trenuri-romania/"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Câte ore de întârziere au adunat trenurile din România în decembrie 2026. Un sfert dintre curse nu au ajuns la timp",
-        "link": "https://www.mediafax.ro/social/cate-ore-de-intarziere-au-adunat-trenurile-din-romania-in-decembrie-2026-un-sfert-dintre-curse-nu-au-ajuns-la-timp-23859407"
-      }
-    ],
-    "published_at": 1797232289,
-    "title_hu": "Ezer óránál is több késést mértek a romániai vonatoknál",
-    "lead_hu": "A Harta Trenuri adatai szerint december 4. és 12. között 11 598 személyvonat közlekedését követték nyomon Romániában. A járatok 24 százaléka több mint öt percet késett, az összesített késési idő pedig elérte az 1004 órát.",
-    "content_hu": "• **A járatok közel negyede késett:** A vizsgált kilenc nap alatt a vonatok 24 százaléka több mint ötperces késéssel érkezett meg. A késések átlagos mértéke a célállomásokon 5,2 perc volt.\n\n• **Összesen 1004 óra késés gyűlt össze:** A Harta Trenuri 11 598 személyvonat adatait rögzítette december 4. és 12. között. A járatok 76 százaléka legfeljebb öt perc késéssel, vagy pontosan érkezett.\n\n• **Nagy eltérések voltak az egyes napok között:** December 12-én volt a legjobb a pontosság, a vonatok 81 százaléka érkezett időben. December 4-én ez az arány 66 százalékot tett ki; a hét napjai közül kedden volt a legmagasabb, 80 százalékos a pontosság.\n\n• **A szolgáltatók között is különbségek mutatkoztak:** A Transferoviar Călători járatainak 15 százaléka késett öt percnél többet, az átlagos késés 2,7 perc volt. A Regio Călători és az InterRegional Călători esetében egyaránt 22 százalékos volt ez az arány, míg a CFR Călători vonatainak 27 százaléka késett a megadott küszöbön túl.",
-    "title_ro": "Trenurile din România au acumulat peste 1.000 de ore de întârziere",
-    "lead_ro": "Datele Harta Trenuri arată că, între 4 și 12 decembrie, au fost monitorizate 11.598 de trenuri de călători din România. Un sfert dintre curse au avut întârzieri mai mari de cinci minute, iar timpul total cumulat al întârzierilor a ajuns la 1.004 ore.",
-    "content_ro": "• **Aproape un sfert dintre curse au avut întârzieri:** În cele nouă zile monitorizate, 24% dintre trenuri au ajuns la destinație cu peste cinci minute întârziere. Media întârzierilor la capătul traseului a fost de 5,2 minute.\n\n• **Întârzierile au însumat 1.004 ore:** Harta Trenuri a urmărit 11.598 de trenuri de călători în perioada 4–12 decembrie. Dintre acestea, 76% au ajuns la timp sau cu o întârziere de cel mult cinci minute.\n\n• **Punctualitatea a variat de la o zi la alta:** Cea mai bună zi a fost 12 decembrie, când 81% dintre trenuri au ajuns la timp. La 4 decembrie, proporția a fost de 66%; dintre zilele săptămânii, marțea a avut cea mai ridicată punctualitate, de 80%.\n\n• **Operatorii au înregistrat rezultate diferite:** La Transferoviar Călători, 15% dintre curse au avut întârzieri de peste cinci minute, iar media a fost de 2,7 minute. Proporția a fost de 22% atât la Regio Călători, cât și la InterRegional Călători, în timp ce la CFR Călători a ajuns la 27%.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 35.0,
-    "top_rank": 83,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5083,7 +5249,7 @@
       "wiki_en": "BAE Systems"
     },
     "importance_score": 33.0,
-    "top_rank": 84,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5129,7 +5295,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 85,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5181,7 +5347,7 @@
       "wiki_en": "FC Rapid București"
     },
     "importance_score": 30.0,
-    "top_rank": 86,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5233,7 +5399,7 @@
       "wiki_en": "Traian Băsescu"
     },
     "importance_score": 30.0,
-    "top_rank": 87,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5285,7 +5451,7 @@
       "wiki_en": "Ursula von der Leyen"
     },
     "importance_score": 30.0,
-    "top_rank": 88,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5337,7 +5503,7 @@
       "kulcsszavak": "European Union flags, political rally"
     },
     "importance_score": 30.0,
-    "top_rank": 89,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5389,7 +5555,7 @@
       "kulcsszavak": "police investigation"
     },
     "importance_score": 30.0,
-    "top_rank": 90,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5441,7 +5607,7 @@
       "kulcsszavak": "intercontinental ballistic missile"
     },
     "importance_score": 30.0,
-    "top_rank": 91,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5493,7 +5659,7 @@
       "kulcsszavak": "mosquito bite"
     },
     "importance_score": 30.0,
-    "top_rank": 92,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5545,7 +5711,87 @@
       "kulcsszavak": "journalists Gaza press"
     },
     "importance_score": 30.0,
-    "top_rank": 93,
+    "top_rank": 98,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_ed380f6549",
+    "tags": [
+      "vonatkozlekedes",
+      "vasuti-kesesek",
+      "romania",
+      "pontossag"
+    ],
+    "fingerprint": "e7142c54db11ed05ccc4ce288c1c5124",
+    "synth_links": [
+      "https://adevarul.ro/stiri-interne/societate/santierul-inghetat-al-marilor-tuneluri-feroviare-2576768.html",
+      "https://www.mediafax.ro/social/cate-ore-de-intarziere-au-adunat-trenurile-din-romania-in-decembrie-2026-un-sfert-dintre-curse-nu-au-ajuns-la-timp-23859407",
+      "https://www.sfin.ro/intarzieri-trenuri-romania/"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-e/e8eef951-9d4c-4170-ab23-17781fe87c29/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Trenurile din România au acumulat 1.004 ore de întârziere în nouă zile. 24% dintre curse au ajuns târziu",
+        "link": "https://www.sfin.ro/intarzieri-trenuri-romania/"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Câte ore de întârziere au adunat trenurile din România în decembrie 2026. Un sfert dintre curse nu au ajuns la timp",
+        "link": "https://www.mediafax.ro/social/cate-ore-de-intarziere-au-adunat-trenurile-din-romania-in-decembrie-2026-un-sfert-dintre-curse-nu-au-ajuns-la-timp-23859407"
+      }
+    ],
+    "published_at": 1797232289,
+    "title_hu": "Ezer óránál is több késést mértek a romániai vonatoknál",
+    "lead_hu": "A Harta Trenuri adatai szerint december 4. és 12. között 11 598 személyvonat közlekedését követték nyomon Romániában. A járatok 24 százaléka több mint öt percet késett, az összesített késési idő pedig elérte az 1004 órát.",
+    "content_hu": "• **A járatok közel negyede késett:** A vizsgált kilenc nap alatt a vonatok 24 százaléka több mint ötperces késéssel érkezett meg. A késések átlagos mértéke a célállomásokon 5,2 perc volt.\n\n• **Összesen 1004 óra késés gyűlt össze:** A Harta Trenuri 11 598 személyvonat adatait rögzítette december 4. és 12. között. A járatok 76 százaléka legfeljebb öt perc késéssel, vagy pontosan érkezett.\n\n• **Nagy eltérések voltak az egyes napok között:** December 12-én volt a legjobb a pontosság, a vonatok 81 százaléka érkezett időben. December 4-én ez az arány 66 százalékot tett ki; a hét napjai közül kedden volt a legmagasabb, 80 százalékos a pontosság.\n\n• **A szolgáltatók között is különbségek mutatkoztak:** A Transferoviar Călători járatainak 15 százaléka késett öt percnél többet, az átlagos késés 2,7 perc volt. A Regio Călători és az InterRegional Călători esetében egyaránt 22 százalékos volt ez az arány, míg a CFR Călători vonatainak 27 százaléka késett a megadott küszöbön túl.",
+    "title_ro": "Trenurile din România au acumulat peste 1.000 de ore de întârziere",
+    "lead_ro": "Datele Harta Trenuri arată că, între 4 și 12 decembrie, au fost monitorizate 11.598 de trenuri de călători din România. Un sfert dintre curse au avut întârzieri mai mari de cinci minute, iar timpul total cumulat al întârzierilor a ajuns la 1.004 ore.",
+    "content_ro": "• **Aproape un sfert dintre curse au avut întârzieri:** În cele nouă zile monitorizate, 24% dintre trenuri au ajuns la destinație cu peste cinci minute întârziere. Media întârzierilor la capătul traseului a fost de 5,2 minute.\n\n• **Întârzierile au însumat 1.004 ore:** Harta Trenuri a urmărit 11.598 de trenuri de călători în perioada 4–12 decembrie. Dintre acestea, 76% au ajuns la timp sau cu o întârziere de cel mult cinci minute.\n\n• **Punctualitatea a variat de la o zi la alta:** Cea mai bună zi a fost 12 decembrie, când 81% dintre trenuri au ajuns la timp. La 4 decembrie, proporția a fost de 66%; dintre zilele săptămânii, marțea a avut cea mai ridicată punctualitate, de 80%.\n\n• **Operatorii au înregistrat rezultate diferite:** La Transferoviar Călători, 15% dintre curse au avut întârzieri de peste cinci minute, iar media a fost de 2,7 minute. Proporția a fost de 22% atât la Regio Călători, cât și la InterRegional Călători, în timp ce la CFR Călători a ajuns la 27%.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 28.0,
+    "top_rank": 99,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_e68858af17",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Informare Compania de Apă Oradea",
+        "link": "https://www.ebihoreanul.ro/stiri/informare-compania-de-apa-oradea-207299.html"
+      },
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Informare Compania de Apă Oradea",
+        "link": "https://www.ebihoreanul.ro/stiri/informare-compania-de-apa-oradea-207298.html"
+      }
+    ],
+    "published_at": 1797232200,
+    "title_hu": "Informare Compania de Apă Nagyvárad",
+    "lead_hu": "Această informare este efectuată de: MUNICIPIUL BEIUȘ, cu sediul social în jud. Bihor, Municipiul Beiuș, str. Piața Samuil Vulcan nr. 14, tel. 0259321935, ce intenționează să solicite de la ADMINISTRA…",
+    "content_hu": "Această informare este efectuată de: MUNICIPIUL BEIUȘ, cu sediul social în jud. Bihor, Municipiul Beiuș, str. Piața Samuil Vulcan nr. 14, tel. 0259321935, ce intenționează să solicite de la ADMINISTRAŢIA NAŢIONALĂ “APELE ROMÂNE”, ADMINISTRAŢIA BAZINALĂ DE APĂ CRIŞURI aviz de gospodarire a apelor pentru realizarea lucrărilor aferente investiției: „REABILITARE ȘI EXTINDERE UZINA DE APĂ BEIUȘ”, amplasate în Municipiul Beiuș, jud. Bihor.",
+    "title_ro": "Informare Compania de Apă Oradea",
+    "lead_ro": "Această informare este efectuată de: MUNICIPIUL BEIUȘ, cu sediul social în jud. Bihor, Municipiul Beiuș, str. Piața Samuil Vulcan nr. 14, tel. 0259321935, ce intenționează să solicite de la ADMINISTRA…",
+    "content_ro": "Această informare este efectuată de: MUNICIPIUL BEIUȘ, cu sediul social în jud. Bihor, Municipiul Beiuș, str. Piața Samuil Vulcan nr. 14, tel. 0259321935, ce intenționează să solicite de la ADMINISTRAŢIA NAŢIONALĂ “APELE ROMÂNE”, ADMINISTRAŢIA BAZINALĂ DE APĂ CRIŞURI aviz de gospodarire a apelor pentru realizarea lucrărilor aferente investiției: „REABILITARE ȘI EXTINDERE UZINA DE APĂ BEIUȘ”, amplasate în Municipiul Beiuș, jud. Bihor.",
+    "importance_score": 28.0,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5591,7 +5837,7 @@
       "wiki_en": "Xiamen Xiang'an International Airport"
     },
     "importance_score": 28.0,
-    "top_rank": 94,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5637,7 +5883,7 @@
       "wiki_en": "ExxonMobil"
     },
     "importance_score": 28.0,
-    "top_rank": 95,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5683,7 +5929,7 @@
       "wiki_en": "Lunca de Sus"
     },
     "importance_score": 28.0,
-    "top_rank": 96,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5729,7 +5975,7 @@
       "wiki_en": "ASC Oțelul Galați"
     },
     "importance_score": 28.0,
-    "top_rank": 97,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5762,7 +6008,7 @@
     "lead_ro": "Románia 2026 végére megközelítheti az 1600 kilométeres autópálya- és gyorsforgalmiút-hálózatot, amennyiben decemberben valamennyi tervezett útszakaszt megnyitják a forgalom előtt. Ennek ellenére 17 me…",
     "content_ro": "Románia 2026 végére megközelítheti az 1600 kilométeres autópálya- és gyorsforgalmiút-hálózatot, amennyiben decemberben valamennyi tervezett útszakaszt megnyitják a forgalom előtt. Ennek ellenére 17 megye továbbra is …",
     "importance_score": 28.0,
-    "top_rank": 98,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5808,7 +6054,7 @@
       "wiki_en": "European Parliament"
     },
     "importance_score": 28.0,
-    "top_rank": 99,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5854,7 +6100,7 @@
       "wiki_en": "Italy national under-17 football team"
     },
     "importance_score": 28.0,
-    "top_rank": 100,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5901,7 +6147,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 101,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5947,7 +6193,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 28.0,
-    "top_rank": 102,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5993,7 +6239,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 103,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6039,7 +6285,7 @@
       "wiki_en": "Dominic Fritz"
     },
     "importance_score": 28.0,
-    "top_rank": 104,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6085,7 +6331,7 @@
       "wiki_en": "Sichuan University"
     },
     "importance_score": 28.0,
-    "top_rank": 105,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6131,7 +6377,40 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 106,
+    "top_rank": 113,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_2f44ee5541",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "HotNews.ro",
+        "title": "O boală îngrijorătoare se întâlnește la practicanții unui sport extrem de popular și în România într-o proporție dublă față de restul populați",
+        "link": "https://hotnews.ro/o-boala-ingrijoratoare-se-intalneste-la-practicantii-unui-sport-extrem-de-popular-si-in-romania-intr-o-proportie-dubla-fata-de-restul-populati-2431038"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "O boală îngrijorătoare se întâlnește la practicanții unui sport extrem de popular și în România într-o proporție dublă față de restul populației",
+        "link": "https://hotnews.ro/o-boala-ingrijoratoare-se-intalneste-la-practicantii-unui-sport-extrem-de-popular-si-in-romania-intr-o-proportie-dubla-fata-de-restul-populatiei-2430786"
+      }
+    ],
+    "published_at": 1797227056,
+    "title_hu": "O boală îngrijorătoare se întâlnește la practicanții unui sport extrem de popular și în România într-o proporție dublă față de restul populați",
+    "lead_hu": "Scleroza laterală amiotrofică (SLA) afectează mai mult fotbaliștii față de restul oamenilor, a fost concluzia unui studiu prezentat la Congresul Internațional SLA. O afecțiune neurodegenerativă care p…",
+    "content_hu": "Scleroza laterală amiotrofică (SLA) afectează mai mult fotbaliștii față de restul oamenilor, a fost concluzia unui studiu prezentat la Congresul Internațional SLA. O afecțiune neurodegenerativă care provoacă pierderea progresivă a neuronilor motori, celule nervoase ale creierului și măduvei spinării care controlează mișcarea voluntară. Mușchii se „sting”, mișcarea mâinilor și a picioarelor dispare în timp. Pe …",
+    "title_ro": "O boală îngrijorătoare se întâlnește la practicanții unui sport extrem de popular și în România într-o proporție dublă față de restul populați",
+    "lead_ro": "Scleroza laterală amiotrofică (SLA) afectează mai mult fotbaliștii față de restul oamenilor, a fost concluzia unui studiu prezentat la Congresul Internațional SLA. O afecțiune neurodegenerativă care p…",
+    "content_ro": "Scleroza laterală amiotrofică (SLA) afectează mai mult fotbaliștii față de restul oamenilor, a fost concluzia unui studiu prezentat la Congresul Internațional SLA. O afecțiune neurodegenerativă care provoacă pierderea progresivă a neuronilor motori, celule nervoase ale creierului și măduvei spinării care controlează mișcarea voluntară. Mușchii se „sting”, mișcarea mâinilor și a picioarelor dispare în timp. Pe …",
+    "importance_score": 28.0,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6161,7 +6440,7 @@
     "lead_hu": "Administrația publică centrală folosește peste 600 de aplicații informatice, însă acestea nu comunică între ele, ceea ce reprezintă una dintre principalele probleme ale digitalizării instituțiilor de ...",
     "content_hu": "Administrația publică centrală folosește peste 600 de aplicații informatice, însă acestea nu comunică între ele, ceea ce reprezintă una dintre principalele probleme ale digitalizării instituțiilor de stat, a declarat ministrul delegat pentru digitalizare și inteligență artificială, Bogdan Dumitru.",
     "importance_score": 28.0,
-    "top_rank": 107,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6207,7 +6486,40 @@
       "wiki_en": "Asansol"
     },
     "importance_score": 28.0,
-    "top_rank": 108,
+    "top_rank": 116,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_fd9ff18fc7",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNDkyM18zMTI0/OTIzX0RpZ2ktMjRfMjAyNl8xMl8xNF8w/N18yNV8xMy5wbmcmaGFzaD0xM2IzOWVi/MTFhYmVhYWUxZDE1OTVjMWQ4YTU3YzcyMA==.png",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Digistoria - cele mai importante evenimente petrecute pe 14 decembrie",
+        "link": "https://www.digi24.ro/digistoria/digistoria-cele-mai-importante-evenimente-petrecute-pe-14-decembrie-2-4077899"
+      },
+      {
+        "source": "Digi24",
+        "title": "Digistoria - cele mai importante evenimente petrecute pe 13 decembrie",
+        "link": "https://www.digi24.ro/digistoria/digistoria-cele-mai-importante-evenimente-petrecute-pe-13-decembrie-3-4077175"
+      }
+    ],
+    "published_at": 1797226502,
+    "title_hu": "Digistoria - cele mai importante evenimente petrecute pe 14 decembrie",
+    "lead_hu": "Cele mai importante evenimente petrecute pe 14 decembrie.",
+    "content_hu": "Cele mai importante evenimente petrecute pe 14 decembrie.",
+    "title_ro": "Digistoria - cele mai importante evenimente petrecute pe 14 decembrie",
+    "lead_ro": "Cele mai importante evenimente petrecute pe 14 decembrie.",
+    "content_ro": "Cele mai importante evenimente petrecute pe 14 decembrie.",
+    "importance_score": 28.0,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6253,53 +6565,7 @@
       "wiki_en": "Giorgio Armani"
     },
     "importance_score": 28.0,
-    "top_rank": 109,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_701ff49574",
-    "tags": [
-      "tadej-pogacar",
-      "turul-spaniei",
-      "paris-roubaix",
-      "ciclism"
-    ],
-    "fingerprint": "27e5b714ccba107b962f3713eaffb939",
-    "synth_links": [
-      "https://www.mediafax.ro/sport/tadej-pogacar-dezvaluiri-despre-cel-mai-dificil-moment-al-carierei-nu-ma-puteam-misca-ce-spune-despre-obiectivele-pentru-2027-23858318",
-      "https://www.sfin.ro/tadej-pogacar-paris-roubaix-2/"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/tadej-pogacar-1200x800.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Tadej Pogacar, după accidentul din Turul Spaniei: revine în 2027 cu Paris-Roubaix drept obiectiv principal",
-        "link": "https://www.sfin.ro/tadej-pogacar-paris-roubaix-2/"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Tadej Pogacar, dezvăluiri despre cel mai dificil moment al carierei: „Nu mă puteam mișca”. Ce spune despre obiectivele pentru 2027",
-        "link": "https://www.mediafax.ro/sport/tadej-pogacar-dezvaluiri-despre-cel-mai-dificil-moment-al-carierei-nu-ma-puteam-misca-ce-spune-despre-obiectivele-pentru-2027-23858318"
-      }
-    ],
-    "published_at": 1797221286,
-    "title_hu": "Pogačar 2027-ben a Paris–Roubaix-ra összpontosít a bukása után",
-    "lead_hu": "Tadej Pogačar a 2026-os Vuelta a Españán elszenvedett súlyos bukása után a felépüléséről beszélt. A szlovén kerékpáros 2027-re a Paris–Roubaix-t jelölte meg elsődleges céljaként.",
-    "content_hu": "• **A Paris–Roubaix a fő cél 2027-ben:** Pogačar a balesetét követő visszatérés után erre a versenyre összpontosít.\n\n• **A bukás augusztus 29-én történt:** A Vuelta a España nyolcadik szakaszán, a piros trikót viselve esett el.\n\n• **Súlyos sérüléseket szenvedett:** Agyrázkódást, bal oldali, elmozdult kulcscsonttörést és stabil C7-es nyakcsigolyatörést állapítottak meg nála. Augusztus 31-én Barcelonában megoperálták a kulcscsontját.\n\n• **2026-ban már nem versenyzett:** Sérülései miatt kihagyta az év hátralévő versenyeit, köztük a világbajnokságot, az Európa-bajnokságot és az Il Lombardiát.\n\n• **A kerékpárra visszatérve erősödött az önbizalma:** Elmondása szerint a kórházi ágyban még voltak kétségei a felépülésével kapcsolatban, de amikor újra biciklire ült, úgy érezte, visszanyerheti korábbi formáját.",
-    "title_ro": "Pogačar vizează Paris-Roubaix în 2027, după accidentul din Turul Spaniei",
-    "lead_ro": "Tadej Pogačar a vorbit despre recuperarea după accidentul grav suferit în Turul Spaniei din 2026. Ciclistul sloven a indicat Paris-Roubaix drept principalul său obiectiv pentru 2027.",
-    "content_ro": "• **Paris-Roubaix este obiectivul principal pentru 2027:** După accident și perioada de recuperare, Pogačar își propune să se concentreze asupra acestei curse.\n\n• **Accidentul a avut loc pe 29 august:** Slovenul a căzut în etapa a opta din Turul Spaniei, în timp ce purta tricoul roșu.\n\n• **Pogačar a suferit leziuni grave:** Medicii au constatat o comoție cerebrală, o fractură deplasată a claviculei stângi și o fractură cervicală stabilă la vertebra C7. La 31 august, el a fost operat la claviculă, la Barcelona.\n\n• **Nu a mai concurat în 2026:** Din cauza accidentărilor, a ratat restul sezonului, inclusiv Campionatele Mondiale și Europene, precum și cursa Il Lombardia.\n\n• **Revenirea pe bicicletă i-a redat încrederea:** Pogačar a spus că, deși a avut îndoieli cât timp era imobilizat în spital, după ce a început din nou să pedaleze a simțit că își poate regăsi forma.",
-    "kep_kereses": {
-      "wiki": "Tadej Pogačar",
-      "wiki_en": "Tadej Pogačar"
-    },
-    "importance_score": 28.0,
-    "top_rank": 110,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6341,7 +6607,7 @@
     "lead_ro": "Ministrul Muncii, Florin Manole, a afirmat că Nicușor Dan nu intervine nejustificat în activitatea guvernului. El a spus că instituțiile trebuie să colaboreze potrivit Constituției și a respins posibilitatea ca președintele să candideze la funcția supremă din partea PSD.",
     "content_ro": "• **Manole nu vede o intervenție prezidențială nejustificată:** Ministrul a spus că Nicușor Dan nu se implică excesiv în activitatea guvernamentală și că instituțiile au obligația constituțională de a coopera.\n\n• **A abordat și obiectivele bugetare:** Manole a indicat că respectarea țintei de deficit pentru anii următori și reducerea cheltuielilor sunt importante, dar a avertizat că efortul consolidării bugetare nu ar trebui pus din nou pe seama pensionarilor.\n\n• **A respins scenariul unei candidaturi susținute de PSD:** Potrivit ministrului, nici partidul, nici Nicușor Dan nu au luat în calcul această posibilitate.",
     "importance_score": 25.0,
-    "top_rank": 111,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6387,7 +6653,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 112,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6431,7 +6697,7 @@
     "lead_ro": "Mai mulți membri ai noului cabinet israelian condus de Gadi Eisenkot au legături familiale cu România sau Republica Moldova. Orit Farkash-Hacohen a preluat portofoliul Energiei și Infrastructurii, iar Avigdor Lieberman conduce Ministerul Apărării.",
     "content_ro": "• **Noul guvern al Israelului** Cabinetul condus de Gadi Eisenkot a fost învestit joi, încheind perioada de aproape două decenii în care Benjamin Netanyahu a avut un rol dominant în politica israeliană.\n\n• **Orit Farkash-Hacohen** Jurista în vârstă de 55 de ani conduce Ministerul Energiei și Infrastructurii. Familia tatălui ei provine dintr-un sat din Transilvania, iar ea a condus anterior timp de cinci ani Autoritatea pentru Electricitate din Israel.\n\n• **Avigdor Lieberman** Noul ministru al Apărării s-a născut la Chișinău și a emigrat în Israel la 20 de ani. El a fost desemnat să preia atribuțiile de prim-ministru dacă Gadi Eisenkot nu își poate exercita funcția.\n\n• **Yair Lapid** Noul ministru de externe are rădăcini românești pe linie maternă. Familia sa provenea din Cehu Silvaniei, iar în 2017, într-o vizită în România, a găsit mormântul străbunicului său.",
     "importance_score": 25.0,
-    "top_rank": 113,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6473,7 +6739,7 @@
     "lead_ro": "Ministrul israelian de externe Yair Lapid a atribuit fostului guvern condus de Benjamin Netanyahu deteriorarea gravă a relațiilor diplomatice ale țării. El a anunțat că vrea să recâștige încrederea partenerilor occidentali și să restabilească legăturile cu Spania și Irlanda.",
     "content_ro": "• **Promisiunea unei schimbări diplomatice** Lapid a preluat portofoliul de externe de la Gideon Saar și a pus criza diplomatică a Israelului pe seama politicilor guvernului Netanyahu.\n\n• **Situația din Gaza și Cisiordania** Ministrul a vorbit despre condițiile dificile în care trăiesc locuitorii din Fâșia Gaza și despre violențele coloniștilor împotriva palestinienilor din Cisiordania. În opinia sa, criticile legate de palestinieni nu trebuie considerate automat antisemitism.\n\n• **Relațiile cu Europa** Lapid a anunțat că intenționează să trimită din nou ambasadorul Israelului la Madrid și să redeschidă ambasada de la Dublin. El a exclus înființarea unui stat palestinian în următorii ani.",
     "importance_score": 25.0,
-    "top_rank": 114,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6519,7 +6785,7 @@
       "wiki_en": "Jean-Luc Mélenchon"
     },
     "importance_score": 25.0,
-    "top_rank": 115,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6565,7 +6831,7 @@
       "wiki_en": "Karol Nawrocki"
     },
     "importance_score": 25.0,
-    "top_rank": 116,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6611,7 +6877,7 @@
       "kulcsszavak": "medicine pharmacy"
     },
     "importance_score": 25.0,
-    "top_rank": 117,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6657,7 +6923,53 @@
       "kulcsszavak": "Moldova Romania flags"
     },
     "importance_score": 25.0,
-    "top_rank": 118,
+    "top_rank": 126,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_701ff49574",
+    "tags": [
+      "tadej-pogacar",
+      "turul-spaniei",
+      "paris-roubaix",
+      "ciclism"
+    ],
+    "fingerprint": "27e5b714ccba107b962f3713eaffb939",
+    "synth_links": [
+      "https://www.mediafax.ro/sport/tadej-pogacar-dezvaluiri-despre-cel-mai-dificil-moment-al-carierei-nu-ma-puteam-misca-ce-spune-despre-obiectivele-pentru-2027-23858318",
+      "https://www.sfin.ro/tadej-pogacar-paris-roubaix-2/"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/tadej-pogacar-1200x800.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Tadej Pogacar, după accidentul din Turul Spaniei: revine în 2027 cu Paris-Roubaix drept obiectiv principal",
+        "link": "https://www.sfin.ro/tadej-pogacar-paris-roubaix-2/"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Tadej Pogacar, dezvăluiri despre cel mai dificil moment al carierei: „Nu mă puteam mișca”. Ce spune despre obiectivele pentru 2027",
+        "link": "https://www.mediafax.ro/sport/tadej-pogacar-dezvaluiri-despre-cel-mai-dificil-moment-al-carierei-nu-ma-puteam-misca-ce-spune-despre-obiectivele-pentru-2027-23858318"
+      }
+    ],
+    "published_at": 1797221286,
+    "title_hu": "Pogačar 2027-ben a Paris–Roubaix-ra összpontosít a bukása után",
+    "lead_hu": "Tadej Pogačar a 2026-os Vuelta a Españán elszenvedett súlyos bukása után a felépüléséről beszélt. A szlovén kerékpáros 2027-re a Paris–Roubaix-t jelölte meg elsődleges céljaként.",
+    "content_hu": "• **A Paris–Roubaix a fő cél 2027-ben:** Pogačar a balesetét követő visszatérés után erre a versenyre összpontosít.\n\n• **A bukás augusztus 29-én történt:** A Vuelta a España nyolcadik szakaszán, a piros trikót viselve esett el.\n\n• **Súlyos sérüléseket szenvedett:** Agyrázkódást, bal oldali, elmozdult kulcscsonttörést és stabil C7-es nyakcsigolyatörést állapítottak meg nála. Augusztus 31-én Barcelonában megoperálták a kulcscsontját.\n\n• **2026-ban már nem versenyzett:** Sérülései miatt kihagyta az év hátralévő versenyeit, köztük a világbajnokságot, az Európa-bajnokságot és az Il Lombardiát.\n\n• **A kerékpárra visszatérve erősödött az önbizalma:** Elmondása szerint a kórházi ágyban még voltak kétségei a felépülésével kapcsolatban, de amikor újra biciklire ült, úgy érezte, visszanyerheti korábbi formáját.",
+    "title_ro": "Pogačar vizează Paris-Roubaix în 2027, după accidentul din Turul Spaniei",
+    "lead_ro": "Tadej Pogačar a vorbit despre recuperarea după accidentul grav suferit în Turul Spaniei din 2026. Ciclistul sloven a indicat Paris-Roubaix drept principalul său obiectiv pentru 2027.",
+    "content_ro": "• **Paris-Roubaix este obiectivul principal pentru 2027:** După accident și perioada de recuperare, Pogačar își propune să se concentreze asupra acestei curse.\n\n• **Accidentul a avut loc pe 29 august:** Slovenul a căzut în etapa a opta din Turul Spaniei, în timp ce purta tricoul roșu.\n\n• **Pogačar a suferit leziuni grave:** Medicii au constatat o comoție cerebrală, o fractură deplasată a claviculei stângi și o fractură cervicală stabilă la vertebra C7. La 31 august, el a fost operat la claviculă, la Barcelona.\n\n• **Nu a mai concurat în 2026:** Din cauza accidentărilor, a ratat restul sezonului, inclusiv Campionatele Mondiale și Europene, precum și cursa Il Lombardia.\n\n• **Revenirea pe bicicletă i-a redat încrederea:** Pogačar a spus că, deși a avut îndoieli cât timp era imobilizat în spital, după ce a început din nou să pedaleze a simțit că își poate regăsi forma.",
+    "kep_kereses": {
+      "wiki": "Tadej Pogačar",
+      "wiki_en": "Tadej Pogačar"
+    },
+    "importance_score": 23.0,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6700,7 +7012,40 @@
     "lead_ro": "Varșovia folosește summitul G20 de la Miami pentru a obține sprijin în favoarea aderării permanente. Donald Trump i-a oferit deja Poloniei un loc la masa discuțiilor, însă acceptarea ca membru permanent necesită acordul tuturor membrilor actuali.",
     "content_ro": "• **Summitul de la Miami** Reuniunea G20 este programată pentru 14–15 decembrie 2026, în Statele Unite. Polonia vrea să profite de eveniment pentru a obține susținere în vederea aderării permanente.\n\n• **Greutatea economică a Poloniei** Țara este a 21-a economie a lumii, cu un PIB de peste 1.000 de miliarde de dolari. Candidatura testează și capacitatea Varșoviei de a transforma creșterea economică în influență politică internațională.\n\n• **Opoziție față de aderare** Polonia are nevoie de sprijinul tuturor membrilor actuali. Rusia și mai multe state, în special unele asociate blocului BRICS, se opun inițiativei. Marcin Przydacz, consilier pentru politică externă al președintelui polonez, a declarat că rezistența unor state se diminuează, dar nu și cea a Moscovei.\n\n• **Invitația lui Trump nu garantează statutul permanent** Donald Trump a oferit Poloniei un loc la masa discuțiilor, fără ca aceasta să însemne automat aderarea permanentă. În octombrie, la Atlanta, ministrul rus de Externe Serghei Lavrov a susținut că economia poloneză nu justifică includerea și că Uniunea Europeană și NATO sunt deja reprezentate suficient.",
     "importance_score": 23.0,
-    "top_rank": 119,
+    "top_rank": 128,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_bf99cc9cd2",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/22466/23303573/1/fini-nou-2a.jpg?width=700",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Cel mai mare câştig macroeconomic al anului 2026, dacă s-ar putea spune aşa, este faptul că firmele nu au tăiat salariile şi nici nu au dat angajaţi afară în corpore",
+        "link": "https://www.zf.ro/opinii/cel-mai-mare-castig-macroeconomic-al-anului-2026-daca-s-ar-putea-spune-asa-este-faptul-ca-firmele-nu-au-taiat-salariile-si-nici-nu-au-dat-angajati-afara-in-corpore-23303573"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Cel mai mare câştig macroeconomic al anului 2026, dacă s-ar putea spune aşa, este faptul că firmele nu au tăiat salariile şi nici nu prea au dat angajaţi afară, reuşind cumva să absoarbă toate loviturile primite",
+        "link": "https://www.zf.ro/opinii/cel-mare-castig-macroeconomic-anului-2026-s-ar-putea-spune-faptul-firmele-au-taiat-salariile-nici-prea-au-dat-angajati-afara-reusind-cumva-absoarba-toate-loviturile-primite-23303573"
+      }
+    ],
+    "published_at": 1797203046,
+    "title_hu": "Cel mai mare câştig macroeconomic al anului 2026, dacă s-ar putea spune aşa, este faptul că firmele nu au tăiat salariile şi nici nu au dat angajaţi afară în corpore",
+    "lead_hu": "",
+    "content_hu": "",
+    "title_ro": "Cel mai mare câştig macroeconomic al anului 2026, dacă s-ar putea spune aşa, este faptul că firmele nu au tăiat salariile şi nici nu au dat angajaţi afară în corpore",
+    "lead_ro": "",
+    "content_ro": "",
+    "importance_score": 23.0,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6733,7 +7078,7 @@
     "lead_ro": "Piaţa de fuziuni şi achiziţii din România a dat anul acesta trei tranzacţii majore, de peste 500 de milioane de euro, plus mai multe altele a căror valoare a depăşit pragul de 100 de milioane de euro,…",
     "content_ro": "Piaţa de fuziuni şi achiziţii din România a dat anul acesta trei tranzacţii majore, de peste 500 de milioane de euro, plus mai multe altele a căror valoare a depăşit pragul de 100 de milioane de euro, arată o analiză ZF făcută pe baza datelor din piaţă. Printre cele mai importante mutări se numără preluarea Carrefour România de către Pavăl Holding (823 mil. euro), achiziţia Evryo Group de către Premier Energy (763 mil. euro) şi exit-ul Garanti BBVA din România, businessul fiind cumpărat de Raiffeisen.",
     "importance_score": 20.0,
-    "top_rank": 120,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6779,7 +7124,7 @@
       "wiki_en": "Traian Băsescu"
     },
     "importance_score": 20.0,
-    "top_rank": 121,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6825,7 +7170,7 @@
       "wiki_en": "Manchester United F.C."
     },
     "importance_score": 20.0,
-    "top_rank": 122,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6858,7 +7203,7 @@
     "lead_ro": "Odată cu instalarea sezonului rece, încălzirea locuinței reprezintă una dintre cele mai mari cheltuieli ale românilor, în special în cazul consumatorilor care folosesc centrale termice. Anumite măsuri…",
     "content_ro": "Odată cu instalarea sezonului rece, încălzirea locuinței reprezintă una dintre cele mai mari cheltuieli ale românilor, în special în cazul consumatorilor care folosesc centrale termice. Anumite măsuri de reducere a consumului de gaze naturale ar putea face diferența la finalul lunii. Experții atrag atenția asupra unui detaliu care este adesea trecut cu vederea în majoritatea […]",
     "importance_score": 20.0,
-    "top_rank": 123,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6904,7 +7249,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 124,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6951,7 +7296,7 @@
       "wiki_en": "Strait of Hormuz"
     },
     "importance_score": 20.0,
-    "top_rank": 125,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6997,7 +7342,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 126,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7043,7 +7388,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 127,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7089,7 +7434,7 @@
       "wiki_en": "Radu Drăgușin"
     },
     "importance_score": 20.0,
-    "top_rank": 128,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7135,7 +7480,7 @@
       "wiki_en": "Arsenal F.C."
     },
     "importance_score": 20.0,
-    "top_rank": 129,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7181,7 +7526,7 @@
       "wiki_en": "Aston Villa F.C."
     },
     "importance_score": 20.0,
-    "top_rank": 130,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7214,7 +7559,7 @@
     "lead_ro": "Havazás közepette tartották meg vasárnap délután a harmadik adventi gyertyagyújtást Marosvásárhelyen, a Bolyai téren. Az óriási adventi koszorún ezúttal az öröm gyertyáját gyújtották meg. Az …",
     "content_ro": "Havazás közepette tartották meg vasárnap délután a harmadik adventi gyertyagyújtást Marosvásárhelyen, a Bolyai téren. Az óriási adventi koszorún ezúttal az öröm gyertyáját gyújtották meg. Az …",
     "importance_score": 20.0,
-    "top_rank": 131,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7261,7 +7606,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 20.0,
-    "top_rank": 132,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7307,7 +7652,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 133,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7353,7 +7698,7 @@
       "wiki_en": "FC Bayern Munich"
     },
     "importance_score": 20.0,
-    "top_rank": 134,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7399,7 +7744,7 @@
       "wiki_en": "Airbus"
     },
     "importance_score": 20.0,
-    "top_rank": 135,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7445,7 +7790,7 @@
       "wiki_en": "Aston Martin in Formula One"
     },
     "importance_score": 20.0,
-    "top_rank": 136,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7491,7 +7836,7 @@
       "wiki_en": "Cluj County"
     },
     "importance_score": 20.0,
-    "top_rank": 137,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7538,7 +7883,7 @@
       "wiki_en": "Ilan Shor"
     },
     "importance_score": 20.0,
-    "top_rank": 138,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7584,7 +7929,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 139,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7617,7 +7962,7 @@
     "lead_ro": "",
     "content_ro": "",
     "importance_score": 20.0,
-    "top_rank": 140,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7650,7 +7995,7 @@
     "lead_ro": "România ocupă locul 9 într-un clasament al randamentelor investițiilor imobiliare din 60 de țări, cu un câștig anual estimat de 11,25% în ultimul deceniu. Europa Centrală și de Est domină clasamentul.…",
     "content_ro": "România ocupă locul 9 într-un clasament al randamentelor investițiilor imobiliare din 60 de țări, cu un câștig anual estimat de 11,25% în ultimul deceniu. Europa Centrală și de Est domină clasamentul. Calculele includ atât creșterea prețurilor locuințelor, cât și veniturile din chirii, dar nu iau în considerare taxele și celelalte costuri suportate de proprietari. Investițiile …",
     "importance_score": 20.0,
-    "top_rank": 141,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7696,7 +8041,7 @@
       "wiki_en": "Geminids"
     },
     "importance_score": 20.0,
-    "top_rank": 142,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7742,7 +8087,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 143,
+    "top_rank": 153,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7789,7 +8134,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 20.0,
-    "top_rank": 144,
+    "top_rank": 154,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7835,7 +8180,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 20.0,
-    "top_rank": 145,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7881,7 +8226,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 146,
+    "top_rank": 156,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7911,7 +8256,7 @@
     "lead_hu": "Roș-albaștrii au câștigat cu 1-0 pe terenul formației CS Afumați, în ultima etapă din 2026 a Ligii 2. Un gol superb al lui Alexandru Bota a făcut diferența, iar echipa pregătită de Erik Lincar a urcat...",
     "content_hu": "Roș-albaștrii au câștigat cu 1-0 pe terenul formației CS Afumați, în ultima etapă din 2026 a Ligii 2. Un gol superb al lui Alexandru Bota a făcut diferența, iar echipa pregătită de Erik Lincar a urcat la 26 de puncte în clasament.",
     "importance_score": 20.0,
-    "top_rank": 147,
+    "top_rank": 157,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7953,7 +8298,7 @@
     "lead_ro": "Pe 13 decembrie 2026 au avut loc trageri pentru mai multe jocuri organizate de Loteria Română. La categoria I a jocului Loto 6/49 reportul depășea 3,23 milioane de lei, iar la Joker premiul de categoria I era de peste 815.000 de lei.",
     "content_ro": "• **Tragerile din 13 decembrie** Loteria Română a organizat extrageri la Loto 6/49, Noroc, Joker, Noroc Plus, Loto 5/40 și Super Noroc.\n\n• **Premii principale și reporturi** La categoria I a jocului Loto 6/49 erau în joc peste 3,23 milioane de lei, iar la Noroc reportul cumulat depășea 1,63 milioane de lei. Premiul de categoria I la Joker trecea de 815.100 de lei, iar la categoria a II-a reportul depășea 90.800 de lei.\n\n• **Alte reporturi** La categoria I a jocului Noroc Plus erau disponibile peste 16.700 de lei, la categoria a II-a Loto 5/40 peste 70.600 de lei, iar la categoria I Super Noroc peste 610.500 de lei.\n\n• **Rezultatele din 10 decembrie** Premiul de categoria I la Loto 5/40, în valoare de 1.657.209,20 lei, a fost câștigat cu un bilet jucat la o agenție din Hunedoara. La categoria a II-a Loto 6/49 au fost patru câștiguri, fiecare de 56.730,94 de lei; biletele au fost jucate la agenții din Brăila, Constanța și Iași, precum și prin aplicația AmParcat.ro.",
     "importance_score": 20.0,
-    "top_rank": 148,
+    "top_rank": 158,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8000,7 +8345,40 @@
       "kulcsszavak": "winter weather forecast"
     },
     "importance_score": 20.0,
-    "top_rank": 149,
+    "top_rank": 159,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_c5d6c80323",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
+        "link": "https://www.ebihoreanul.ro/stiri/in-oradea-vitrinele-sunt-sexy-ca-la-amsterdam-207332.html"
+      },
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
+        "link": "https://www.ebihoreanul.ro/stiri/in-oradea-vitrinele-sunt-sexy-amsterdam-207332.html"
+      }
+    ],
+    "published_at": 1797179760,
+    "title_hu": "Bihorel: În Nagyvárad vitrinele sunt sexy, ca la Amsterdam",
+    "lead_hu": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitr…",
+    "content_hu": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitrinele noastre sunt și mai sexy, că-s complet goale. Proprietarii cărora nu le convine chiria preferă să lase spațiile nepopulate numai să nu scadă prețul.",
+    "title_ro": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
+    "lead_ro": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitr…",
+    "content_ro": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitrinele noastre sunt și mai sexy, că-s complet goale. Proprietarii cărora nu le convine chiria preferă să lase spațiile nepopulate numai să nu scadă prețul.",
+    "importance_score": 20.0,
+    "top_rank": 160,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8046,7 +8424,7 @@
       "kulcsszavak": "football match stadium"
     },
     "importance_score": 20.0,
-    "top_rank": 150,
+    "top_rank": 161,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8092,7 +8470,7 @@
       "kulcsszavak": "NATO summit"
     },
     "importance_score": 20.0,
-    "top_rank": 151,
+    "top_rank": 162,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8138,7 +8516,40 @@
       "kulcsszavak": "European Union summit"
     },
     "importance_score": 20.0,
-    "top_rank": 152,
+    "top_rank": 163,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_3ba19442d0",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediatica.ro",
+        "title": "Négyezer megawattal bővülhet idén Románia energiatermelési kapacitása",
+        "link": "https://www.mediatica.ro/hirek/gazdasag/negyezer-megawattal-bovulhet-iden-romania-energiatermelesi-kapacitasa"
+      },
+      {
+        "source": "Maszol",
+        "title": "Látványosan nőtt idén a hazai áramtermelési kapacitás",
+        "link": "https://maszol.ro/gazdasag/Latvanyosan-nott-iden-a-hazai-aramtermelesi-kapacitas"
+      }
+    ],
+    "published_at": 1797176183,
+    "title_hu": "Négyezer megawattal bővülhet idén Románia energiatermelési kapacitása",
+    "lead_hu": "A Transelectrica arra számít, hogy 2027-ben is mintegy 4000 MW-tal bővülhet Románia energiatermelési kapacitása.",
+    "content_hu": "A Transelectrica arra számít, hogy 2027-ben is mintegy 4000 MW-tal bővülhet Románia energiatermelési kapacitása.",
+    "title_ro": "Négyezer megawattal bővülhet idén Románia energiatermelési kapacitása",
+    "lead_ro": "A Transelectrica arra számít, hogy 2027-ben is mintegy 4000 MW-tal bővülhet Románia energiatermelési kapacitása.",
+    "content_ro": "A Transelectrica arra számít, hogy 2027-ben is mintegy 4000 MW-tal bővülhet Románia energiatermelési kapacitása.",
+    "importance_score": 20.0,
+    "top_rank": 164,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8184,7 +8595,7 @@
       "kulcsszavak": "presidential meeting ceremony"
     },
     "importance_score": 20.0,
-    "top_rank": 153,
+    "top_rank": 165,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8231,7 +8642,7 @@
       "kulcsszavak": "political debate, charity donation"
     },
     "importance_score": 20.0,
-    "top_rank": 154,
+    "top_rank": 166,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8277,7 +8688,7 @@
       "kulcsszavak": "medical infusion treatment"
     },
     "importance_score": 20.0,
-    "top_rank": 155,
+    "top_rank": 167,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8325,7 +8736,7 @@
       "kulcsszavak": "French presidential campaign"
     },
     "importance_score": 20.0,
-    "top_rank": 156,
+    "top_rank": 168,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8371,7 +8782,7 @@
       "kulcsszavak": "football derby stadium"
     },
     "importance_score": 20.0,
-    "top_rank": 157,
+    "top_rank": 169,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8417,7 +8828,7 @@
       "kulcsszavak": "solar panels wind turbines"
     },
     "importance_score": 20.0,
-    "top_rank": 158,
+    "top_rank": 170,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8463,7 +8874,7 @@
       "kulcsszavak": "Gaza hospital newborn"
     },
     "importance_score": 20.0,
-    "top_rank": 159,
+    "top_rank": 171,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8496,7 +8907,7 @@
     "lead_ro": "Az orosz elnök szerint a Szarmat hatótávolsága meghaladja a 35 ezer kilométert és a rendszere képes kijátszani minden rakétavédelmi mechanizmust.",
     "content_ro": "Az orosz elnök szerint a Szarmat hatótávolsága meghaladja a 35 ezer kilométert és a rendszere képes kijátszani minden rakétavédelmi mechanizmust.",
     "importance_score": 20.0,
-    "top_rank": 160,
+    "top_rank": 172,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8526,7 +8937,7 @@
     "lead_hu": "Europarlamentarul AUR/ECR Gheorghe Piperea atrage atenția că Bruxelles-ul a blocat 2,17 miliarde de euro din PNRR din cauza celor 29 de jaloane neîndeplinite, de la Autostrada A7 la reforma salarizări...",
     "content_hu": "Europarlamentarul AUR/ECR Gheorghe Piperea atrage atenția că Bruxelles-ul a blocat 2,17 miliarde de euro din PNRR din cauza celor 29 de jaloane neîndeplinite, de la Autostrada A7 la reforma salarizării și renovarea blocurilor. Chiar dacă la televizor încasarea a 4,26 mld euro din PNRR este prezentată drept o mare victorie, în realitate tot românii, firmele mici și domeniile-cheie vor duce greul scumpirilor și al facturilor în această iarnă, arată europarlamentarul AUR/ECR.",
     "importance_score": 20.0,
-    "top_rank": 161,
+    "top_rank": 173,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8572,7 +8983,7 @@
       "kulcsszavak": "Italian election campaign"
     },
     "importance_score": 20.0,
-    "top_rank": 162,
+    "top_rank": 174,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8618,7 +9029,7 @@
       "kulcsszavak": "artificial intelligence education"
     },
     "importance_score": 20.0,
-    "top_rank": 163,
+    "top_rank": 175,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8666,9 +9077,59 @@
       "kulcsszavak": "artificial intelligence workplace"
     },
     "importance_score": 20.0,
-    "top_rank": 164,
+    "top_rank": 176,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_30b2fc463a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/colaj-nicusor-dan-grecia-euro-jpg-1200x825.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Presa spaniolă spune că românii iau lecții de la greci. „Elevul slab al UE a devenit profesor pentru economiile cu dificultăți, precum cea a României”",
+        "link": "https://www.mediafax.ro/stirile-zilei/presa-spaniola-spune-ca-romanii-iau-lectii-de-la-greci-elevul-slab-al-ue-a-devenit-profesor-pentru-economiile-cu-dificultati-precum-cea-a-romaniei-23859504"
+      }
+    ],
+    "published_at": 1797242859,
+    "title_hu": "Presa spaniolă spune că românii iau lecții de la greci. „Elevul slab al UE a devenit profesor pentru economiile cu dificultăți, precum cea a României”",
+    "lead_hu": "Țara criticată în timpul crizei euro oferă acum sfaturi României. Grecia a înregistrat o creștere economică solidă și a ajuns să aibă finanțe publice sănătoase. România are în prezent unul dintre cele...",
+    "content_hu": "Țara criticată în timpul crizei euro oferă acum sfaturi României. Grecia a înregistrat o creștere economică solidă și a ajuns să aibă finanțe publice sănătoase. România are în prezent unul dintre cele mai mari deficite bugetare din Uniunea Europeană.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_9a4204f302",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/22466/23303933/1/lacramioara-isarescu-002.png?width=700",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Lăcrămioara Isărescu, fiica guvernatorului BNR, intră în Advisory Board la FlowX.AI pentru a consolida divizia de soluţii suverane, sector public şi apărare",
+        "link": "https://www.zf.ro/zf-24/lacramioara-isarescu-fiica-guvernatorului-bnr-intra-in-advisory-board-la-flowx-ai-pentru-a-consolida-divizia-de-solutii-suverane-sector-public-si-aparare-23303933"
+      }
+    ],
+    "published_at": 1797242844,
+    "title_hu": "Lăcrămioara Isărescu, fiica guvernatorului BNR, intră în Advisory Board la FlowX.AI pentru a consolida divizia de soluţii suverane, sector public şi apărare",
+    "lead_hu": "",
+    "content_hu": "",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_63e3e7d9ca",
@@ -8721,6 +9182,31 @@
     "title_ro": "Megszületett a 15. mokány borjú a marosvásárhelyi állatkertben",
     "lead_ro": "Ezzel tovább gyarapodott a veszélyeztetett, ősi kárpáti szarvasmarhafajta egyetlen romániai génmegőrző állománya.",
     "content_ro": "Ezzel tovább gyarapodott a veszélyeztetett, ősi kárpáti szarvasmarhafajta egyetlen romániai génmegőrző állománya.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_b1e0470e5b",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/18112026/99d2aa70-66c4-4094-8607-2a5b470e2448.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "„Ioanițoaia la zi” » Directorul GSP, sinteză generală asupra Superligii: „A ajuns într-o situație dramatică, chiar disperată”",
+        "link": "https://www.gsp.ro/fotbal/liga-1/ioanitoaia-la-zi-gsp-live-play-off-superliga-depunctare-cfr-cluj-situatie-denis-alibec-1009043.html"
+      }
+    ],
+    "published_at": 1797242667,
+    "title_hu": "„Ioanițoaia la zi” » Directorul GSP, sinteză generală asupra Superligii: „A ajuns într-o situație dramatică, chiar disperată”",
+    "lead_hu": "În cadrul rubricii „Ioanițoaia la zi” din emisiunea GSP Live, directorul Gazetei Sporturilor a comentat situația din Superliga, unde este convins că play-off-ul va fi format din actualele ocupante ale...",
+    "content_hu": "În cadrul rubricii „Ioanițoaia la zi” din emisiunea GSP Live, directorul Gazetei Sporturilor a comentat situația din Superliga, unde este convins că play-off-ul va fi format din actualele ocupante ale primelor 6 locuri: Universitatea Craiova, Rapid, Dinamo, U Cluj, Corvinul Hunedoara și FCSB. ...",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8833,34 +9319,6 @@
     "title_ro": "Tenaris integrează fabricile Artrom din Slatina și Reșița în rețeaua sa globală. Grupul a investit deja 700 de milioane de euro în România",
     "lead_ro": "Grupul Tenaris vrea să integreze fabricile de la Slatina și Reșița în rețeaua sa industrială globală și să le folosească pentru a-și extinde oferta de produse și accesul la piețele internaționale.",
     "content_ro": "Grupul Tenaris vrea să integreze fabricile de la Slatina și Reșița în rețeaua sa industrială globală și să le folosească pentru a-și extinde oferta de produse și accesul la piețele internaționale.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_aba6df8cbd",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/21335/23300364/1/analiza-echilibru-180x250mm-cmyk.jpg?width=700",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Anuar Cele mai dinamice companii din România 2026. Dinamici dincolo de cifre",
-        "link": "https://www.zf.ro/companii/retail-agrobusiness/anuar-cele-mai-dinamice-companii-din-romania-2026-dinamici-dincolo-de-cifre-23300364"
-      }
-    ],
-    "published_at": 1797242400,
-    "title_hu": "Anuar Cele mai dinamice companii din România 2026. Dinamici dincolo de cifre",
-    "lead_hu": "Fabricarea jocurilor şi a jucăriilor, cu cifră de afaceri mai mult decât dublă şi cu 68% mai mulţi salariaţi în 2025 faţă de 2024, domină clasamentul creşterilor cifrei de afaceri de la un an la altul…",
-    "content_hu": "Fabricarea jocurilor şi a jucăriilor, cu cifră de afaceri mai mult decât dublă şi cu 68% mai mulţi salariaţi în 2025 faţă de 2024, domină clasamentul creşterilor cifrei de afaceri de la un an la altul, acest domeniu fiind urmat de serviciile de securizare (plus 52%), caroserii şi remorci (plus 49%), fabricarea de mâncăruri preparate (plus 45%), construcţiile de căi ferate (plus 45%), creşterea bovinelor (plus 43%), hrana pentru animale (plus 42%), reţelele electrice şi de telecomunicaţii (plus 42%) şi altele, arată datele centralizate de Bridge to Information, o platformă care analizează şi contextualizează date statistice.",
-    "title_ro": "Anuar Cele mai dinamice companii din România 2026. Dinamici dincolo de cifre",
-    "lead_ro": "Fabricarea jocurilor şi a jucăriilor, cu cifră de afaceri mai mult decât dublă şi cu 68% mai mulţi salariaţi în 2025 faţă de 2024, domină clasamentul creşterilor cifrei de afaceri de la un an la altul…",
-    "content_ro": "Fabricarea jocurilor şi a jucăriilor, cu cifră de afaceri mai mult decât dublă şi cu 68% mai mulţi salariaţi în 2025 faţă de 2024, domină clasamentul creşterilor cifrei de afaceri de la un an la altul, acest domeniu fiind urmat de serviciile de securizare (plus 52%), caroserii şi remorci (plus 49%), fabricarea de mâncăruri preparate (plus 45%), construcţiile de căi ferate (plus 45%), creşterea bovinelor (plus 43%), hrana pentru animale (plus 42%), reţelele electrice şi de telecomunicaţii (plus 42%) şi altele, arată datele centralizate de Bridge to Information, o platformă care analizează şi contextualizează date statistice.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -11667,34 +12125,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_04f2499467",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33613/23054007/1/ins.png?width=800",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "INS: 13081 locuinţe, date în folosinţă, în trimestrul III 2026, în scădere faţă de trimestrul similar din 2025/Recul în şapte dintre cele opt regiuni de dezvoltare",
-        "link": "https://www.news.ro/economic/ins-13081-locuinte-date-in-folosinta-in-trimestrul-iii-2026-in-scadere-fata-de-trimestrul-similar-din-2025-recul-in-sapte-dintre-cele-opt-regiuni-de-dezvoltare-1922402014472026121023054007"
-      }
-    ],
-    "published_at": 1797236447,
-    "title_hu": "INS: 13081 locuinţe, date în folosinţă, în trimestrul III 2026, în scădere faţă de trimestrul similar din 2025/Recul în şapte dintre cele opt regiuni de dezvoltare",
-    "lead_hu": "În trimestrul III 2026 au fost date în folosinţă 13081 locuinţe, în scădere cu 2632 locuinţe faţă de trimestrul III 2025, potrivit datelor provizorii anunţate de Institutul Naţional de Statistică (INS…",
-    "content_hu": "În trimestrul III 2026 au fost date în folosinţă 13081 locuinţe, în scădere cu 2632 locuinţe faţă de trimestrul III 2025, potrivit datelor provizorii anunţate de Institutul Naţional de Statistică (INS). Mediul urban a deţinut, în trimestrul III 2026, o pondere de 57,9% din totalul locuinţelor terminate. INS arată că a scăzut numărul locuinţelor finalizate în şapte dintre cele opt regiuni de dezvoltare, printre care se află Bucureşti–Ilfov, Vest şi Sud–Est (378).",
-    "title_ro": "INS: 13081 locuinţe, date în folosinţă, în trimestrul III 2026, în scădere faţă de trimestrul similar din 2025/Recul în şapte dintre cele opt regiuni de dezvoltare",
-    "lead_ro": "În trimestrul III 2026 au fost date în folosinţă 13081 locuinţe, în scădere cu 2632 locuinţe faţă de trimestrul III 2025, potrivit datelor provizorii anunţate de Institutul Naţional de Statistică (INS…",
-    "content_ro": "În trimestrul III 2026 au fost date în folosinţă 13081 locuinţe, în scădere cu 2632 locuinţe faţă de trimestrul III 2025, potrivit datelor provizorii anunţate de Institutul Naţional de Statistică (INS). Mediul urban a deţinut, în trimestrul III 2026, o pondere de 57,9% din totalul locuinţelor terminate. INS arată că a scăzut numărul locuinţelor finalizate în şapte dintre cele opt regiuni de dezvoltare, printre care se află Bucureşti–Ilfov, Vest şi Sud–Est (378).",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_b3c197221e",
     "tags": [
       "altalanos"
@@ -12171,62 +12601,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_a1b1a853bd",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/28072026/232e7387-d61a-4cd4-85b1-d8296baa2d77.jpg?width=290&height=208",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Mircea Bornescu, invitatul zilei la GSP Live",
-        "link": "https://www.gsp.ro/gsp-special/media/mircea-bornescu-invitatul-zilei-la-gsp-live-1009009.html"
-      }
-    ],
-    "published_at": 1797235195,
-    "title_hu": "Mircea Bornescu, invitatul zilei la GSP Live",
-    "lead_hu": "Alexandru Barbu revine cu o nouă ediție GSP Live, astăzi, de la ora 11:00, alături de Mircea Bornescu, fost portar al Rapidului, și Adrian Duță, jurnalist GSP. Câteva dintre subiectele pe care le vom …",
-    "content_hu": "Alexandru Barbu revine cu o nouă ediție GSP Live, astăzi, de la ora 11:00, alături de Mircea Bornescu, fost portar al Rapidului, și Adrian Duță, jurnalist GSP. Câteva dintre subiectele pe care le vom aborda în direct: remiză între Rapid și UTA, scor 2-2. analizăm jocul disputat ieri seară, în Giulești;FC Voluntari - Dinamo 0-2. Pascual și Musi au marcat;FCSB, victorie categorică cu Sepsi (3-0);două zile până la Superlativele GSP 2026. ...",
-    "title_ro": "Mircea Bornescu, invitatul zilei la GSP Live",
-    "lead_ro": "Alexandru Barbu revine cu o nouă ediție GSP Live, astăzi, de la ora 11:00, alături de Mircea Bornescu, fost portar al Rapidului, și Adrian Duță, jurnalist GSP. Câteva dintre subiectele pe care le vom …",
-    "content_ro": "Alexandru Barbu revine cu o nouă ediție GSP Live, astăzi, de la ora 11:00, alături de Mircea Bornescu, fost portar al Rapidului, și Adrian Duță, jurnalist GSP. Câteva dintre subiectele pe care le vom aborda în direct: remiză între Rapid și UTA, scor 2-2. analizăm jocul disputat ieri seară, în Giulești;FC Voluntari - Dinamo 0-2. Pascual și Musi au marcat;FCSB, victorie categorică cu Sepsi (3-0);două zile până la Superlativele GSP 2026. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_03525c2145",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/22466/23303816/1/5-valentin-tataru-ing.jpg?width=700",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Valentin Tătaru, economist-şef ING Bank: Industria României se îndreaptă către al patrulea an consecutiv de contracţie, dar 2026 ar putea marca totuşi un punct de cotitură",
-        "link": "https://www.zf.ro/zf-24/valentin-tataru-economist-sef-ing-bank-industria-romaniei-se-indreapta-catre-al-patrulea-an-consecutiv-de-contractie-dar-2026-ar-putea-marca-totusi-un-punct-de-cotitura-23303816"
-      }
-    ],
-    "published_at": 1797235171,
-    "title_hu": "Valentin Tătaru, economist-şef ING Bank: Industria României se îndreaptă către al patrulea an consecutiv de contracţie, dar 2026 ar putea marca totuşi un punct de cotitură",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Valentin Tătaru, economist-şef ING Bank: Industria României se îndreaptă către al patrulea an consecutiv de contracţie, dar 2026 ar putea marca totuşi un punct de cotitură",
-    "lead_ro": "",
-    "content_ro": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_1efeceb72e",
     "tags": [
       "kultura"
@@ -12395,34 +12769,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_bed557748e",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "https://www.presasm.ro/uploads/2026/12/targ-craciun-carei-2.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "PresaSM (Szatmár)",
-        "title": "VIDEO. Crăciunul se scrie cu glasuri de copii, la Carei. Colindele care au încălzit inimile într-o seară de iarnă",
-        "link": "https://www.presasm.ro/video-craciunul-se-scrie-cu-glasuri-de-copii-la-carei-colindele-care-au-incalzit-inimile-intr-o/54764"
-      }
-    ],
-    "published_at": 1797234480,
-    "title_hu": "VIDEO. Crăciunul se scrie cu glasuri de copii, la Carei. Colindele care au încălzit inimile într-o seară de iarnă",
-    "lead_hu": "Există seri în care frigul iernii își pierde puterea, iar căldura vine nu din sobe, ci din glasurile cristaline ale copiilor. O astfel de seară a fost la Târgul de Crăciun din municipiul Carei, unde m…",
-    "content_hu": "Există seri în care frigul iernii își pierde puterea, iar căldura vine nu din sobe, ci din glasurile cristaline ale copiilor. O astfel de seară a fost la Târgul de Crăciun din municipiul Carei, unde micii artiști ai Centrului Cultural au împletit colindele, po…",
-    "title_ro": "VIDEO. Crăciunul se scrie cu glasuri de copii, la Carei. Colindele care au încălzit inimile într-o seară de iarnă",
-    "lead_ro": "Există seri în care frigul iernii își pierde puterea, iar căldura vine nu din sobe, ci din glasurile cristaline ale copiilor. O astfel de seară a fost la Târgul de Crăciun din municipiul Carei, unde m…",
-    "content_ro": "Există seri în care frigul iernii își pierde puterea, iar căldura vine nu din sobe, ci din glasurile cristaline ale copiilor. O astfel de seară a fost la Târgul de Crăciun din municipiul Carei, unde micii artiști ai Centrului Cultural au împletit colindele, po…",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_eff9c176e8",
     "tags": [
       "altalanos"
@@ -12473,34 +12819,6 @@
     "title_ro": "„Citeam fiecare etichetă cu lanterna telefonului și tot îmi era greu să identific alergenii”. Cum a ajuns un tată să creeze o aplicație pentru persoanele cu alergii",
     "lead_ro": "Pentru părinții copiilor cu alergii alimentare, cumpărăturile obișnuite de la supermarket presupun timp suplimentar, atenție maximă și cunoștințe despre ingredientele tuturor produselor pe care urmeaz…",
     "content_ro": "Pentru părinții copiilor cu alergii alimentare, cumpărăturile obișnuite de la supermarket presupun timp suplimentar, atenție maximă și cunoștințe despre ingredientele tuturor produselor pe care urmează să le consume cel mic. Și chiar și atunci când părinții sunt extrem de vigilenți, le pot scăpa detalii și pot cumpăra alimente care îi pun în pericol pe cei …",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_bb10222066",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ebihoreanul (Nagyvárad/Bihar)",
-        "title": "Unde ieșim săptămâna asta în Oradea: Începe Orașul Faptelor Bune, iar concertele Georgianei Lobonț și serile de colinde completează agenda",
-        "link": "https://www.ebihoreanul.ro/stiri/unde-iesim-saptamana-asta-in-oradea-incepe-orasul-faptelor-bune-iar-concertele-georgianei-lobont-si-serile-de-colinde-completeaza-agenda-207333.html"
-      }
-    ],
-    "published_at": 1797234300,
-    "title_hu": "Unde ieșim săptămâna asta în Nagyvárad: Începe Orașul Faptelor Bune, iar concertele Georgianei Lobonț și serile de colinde completează agenda",
-    "lead_hu": "Noua săptămână aduce și mai multă atmosferă de Crăciun în Nagyvárad, cu colinde, concerte, târguri, petreceri și spectacole pentru toate gusturile. Miercuri începe Orașul faptelor bune. Sâmbătă, Georg…",
-    "content_hu": "Noua săptămână aduce și mai multă atmosferă de Crăciun în Nagyvárad, cu colinde, concerte, târguri, petreceri și spectacole pentru toate gusturile. Miercuri începe Orașul faptelor bune. Sâmbătă, Georgiana Lobonț urcă pe scena Nagyvárad Arena alături de Orchestra „Lăutarii” din Chișinău, pentru concertul „Știu românii să colinde”, iar joi și vineri Filarmonica propune „Ajun Simfonic”. Duminică, muzica trupelor Coldplay și Imagine Dragons va fi reinterpretată de un cvartet de coarde într-un decor luminat de lumânări, iar vineri Tudor Chirilă vine la Muzeul Țării Crișurilor pentru premiera documentarului „Filmu’ cu Mami și povestea Marianei”. În centrul orașului continuă și Târgul de Crăciun, cu roată panoramică, patinoar, bunătăți de sezon și întâlniri cu Moș Crăciun.",
-    "title_ro": "Unde ieșim săptămâna asta în Oradea: Începe Orașul Faptelor Bune, iar concertele Georgianei Lobonț și serile de colinde completează agenda",
-    "lead_ro": "Noua săptămână aduce și mai multă atmosferă de Crăciun în Nagyvárad, cu colinde, concerte, târguri, petreceri și spectacole pentru toate gusturile. Miercuri începe Orașul faptelor bune. Sâmbătă, Georg…",
-    "content_ro": "Noua săptămână aduce și mai multă atmosferă de Crăciun în Nagyvárad, cu colinde, concerte, târguri, petreceri și spectacole pentru toate gusturile. Miercuri începe Orașul faptelor bune. Sâmbătă, Georgiana Lobonț urcă pe scena Nagyvárad Arena alături de Orchestra „Lăutarii” din Chișinău, pentru concertul „Știu românii să colinde”, iar joi și vineri Filarmonica propune „Ajun Simfonic”. Duminică, muzica trupelor Coldplay și Imagine Dragons va fi reinterpretată de un cvartet de coarde într-un decor luminat de lumânări, iar vineri Tudor Chirilă vine la Muzeul Țării Crișurilor pentru premiera documentarului „Filmu’ cu Mami și povestea Marianei”. În centrul orașului continuă și Târgul de Crăciun, cu roată panoramică, patinoar, bunătăți de sezon și întâlniri cu Moș Crăciun.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -13201,34 +13519,6 @@
     "title_ro": "Rusia anunță lovirea unui centru logistic Nova Poshta în Dnipropetrovsk; un mort la Dnipro",
     "lead_ro": "Rusia anunță lovirea unui centru logistic Nova Poshta în Dnipropetrovsk. Atacurile au provocat victime și în alte regiuni.",
     "content_ro": "Rusia anunță lovirea unui centru logistic Nova Poshta în Dnipropetrovsk. Atacurile au provocat victime și în alte regiuni.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e68858af17",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ebihoreanul (Nagyvárad/Bihar)",
-        "title": "Informare Compania de Apă Oradea",
-        "link": "https://www.ebihoreanul.ro/stiri/informare-compania-de-apa-oradea-207299.html"
-      }
-    ],
-    "published_at": 1797232200,
-    "title_hu": "Informare Compania de Apă Nagyvárad",
-    "lead_hu": "Această informare este efectuată de: MUNICIPIUL BEIUȘ, cu sediul social în jud. Bihor, Municipiul Beiuș, str. Piața Samuil Vulcan nr. 14, tel. 0259321935, ce intenționează să solicite de la ADMINISTRA…",
-    "content_hu": "Această informare este efectuată de: MUNICIPIUL BEIUȘ, cu sediul social în jud. Bihor, Municipiul Beiuș, str. Piața Samuil Vulcan nr. 14, tel. 0259321935, ce intenționează să solicite de la ADMINISTRAŢIA NAŢIONALĂ “APELE ROMÂNE”, ADMINISTRAŢIA BAZINALĂ DE APĂ CRIŞURI aviz de gospodarire a apelor pentru realizarea lucrărilor aferente investiției: „REABILITARE ȘI EXTINDERE UZINA DE APĂ BEIUȘ”, amplasate în Municipiul Beiuș, jud. Bihor.",
-    "title_ro": "Informare Compania de Apă Oradea",
-    "lead_ro": "Această informare este efectuată de: MUNICIPIUL BEIUȘ, cu sediul social în jud. Bihor, Municipiul Beiuș, str. Piața Samuil Vulcan nr. 14, tel. 0259321935, ce intenționează să solicite de la ADMINISTRA…",
-    "content_ro": "Această informare este efectuată de: MUNICIPIUL BEIUȘ, cu sediul social în jud. Bihor, Municipiul Beiuș, str. Piața Samuil Vulcan nr. 14, tel. 0259321935, ce intenționează să solicite de la ADMINISTRAŢIA NAŢIONALĂ “APELE ROMÂNE”, ADMINISTRAŢIA BAZINALĂ DE APĂ CRIŞURI aviz de gospodarire a apelor pentru realizarea lucrărilor aferente investiției: „REABILITARE ȘI EXTINDERE UZINA DE APĂ BEIUȘ”, amplasate în Municipiul Beiuș, jud. Bihor.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -14467,34 +14757,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_2f44ee5541",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "O boală îngrijorătoare se întâlnește la practicanții unui sport extrem de popular și în România într-o proporție dublă față de restul populați",
-        "link": "https://hotnews.ro/o-boala-ingrijoratoare-se-intalneste-la-practicantii-unui-sport-extrem-de-popular-si-in-romania-intr-o-proportie-dubla-fata-de-restul-populati-2431038"
-      }
-    ],
-    "published_at": 1797227056,
-    "title_hu": "O boală îngrijorătoare se întâlnește la practicanții unui sport extrem de popular și în România într-o proporție dublă față de restul populați",
-    "lead_hu": "Scleroza laterală amiotrofică (SLA) afectează mai mult fotbaliștii față de restul oamenilor, a fost concluzia unui studiu prezentat la Congresul Internațional SLA. O afecțiune neurodegenerativă care p…",
-    "content_hu": "Scleroza laterală amiotrofică (SLA) afectează mai mult fotbaliștii față de restul oamenilor, a fost concluzia unui studiu prezentat la Congresul Internațional SLA. O afecțiune neurodegenerativă care provoacă pierderea progresivă a neuronilor motori, celule nervoase ale creierului și măduvei spinării care controlează mișcarea voluntară. Mușchii se „sting”, mișcarea mâinilor și a picioarelor dispare în timp. Pe …",
-    "title_ro": "O boală îngrijorătoare se întâlnește la practicanții unui sport extrem de popular și în România într-o proporție dublă față de restul populați",
-    "lead_ro": "Scleroza laterală amiotrofică (SLA) afectează mai mult fotbaliștii față de restul oamenilor, a fost concluzia unui studiu prezentat la Congresul Internațional SLA. O afecțiune neurodegenerativă care p…",
-    "content_ro": "Scleroza laterală amiotrofică (SLA) afectează mai mult fotbaliștii față de restul oamenilor, a fost concluzia unui studiu prezentat la Congresul Internațional SLA. O afecțiune neurodegenerativă care provoacă pierderea progresivă a neuronilor motori, celule nervoase ale creierului și măduvei spinării care controlează mișcarea voluntară. Mușchii se „sting”, mișcarea mâinilor și a picioarelor dispare în timp. Pe …",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_e625937b16",
     "tags": [
       "bulvar"
@@ -14601,34 +14863,6 @@
     "title_ro": "Prințul Marco și „prințesa” Bianca intră la Power Couple? Planul secret al Antenei 1",
     "lead_ro": "Marco și Bianca ar putea continua aventura în lumea televiziunii și după experiența care i-a transformat în unele dintre cele mai comentate personaje ale sezonului 2026 de la Insula Iubirii. Cei doi a…",
     "content_ro": "Marco și Bianca ar putea continua aventura în lumea televiziunii și după experiența care i-a transformat în unele dintre cele mai comentate personaje ale sezonului 2026 de la Insula Iubirii. Cei doi au atras atenția publicului pe parcursul emisiunii, iar interesul telespectatorilor pentru povestea lor ar putea reprezenta un motiv suficient pentru ca Antena 1 […]",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_fd9ff18fc7",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNDkyM18zMTI0/OTIzX0RpZ2ktMjRfMjAyNl8xMl8xNF8w/N18yNV8xMy5wbmcmaGFzaD0xM2IzOWVi/MTFhYmVhYWUxZDE1OTVjMWQ4YTU3YzcyMA==.png",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Digistoria - cele mai importante evenimente petrecute pe 14 decembrie",
-        "link": "https://www.digi24.ro/digistoria/digistoria-cele-mai-importante-evenimente-petrecute-pe-14-decembrie-2-4077899"
-      }
-    ],
-    "published_at": 1797226502,
-    "title_hu": "Digistoria - cele mai importante evenimente petrecute pe 14 decembrie",
-    "lead_hu": "Cele mai importante evenimente petrecute pe 14 decembrie.",
-    "content_hu": "Cele mai importante evenimente petrecute pe 14 decembrie.",
-    "title_ro": "Digistoria - cele mai importante evenimente petrecute pe 14 decembrie",
-    "lead_ro": "Cele mai importante evenimente petrecute pe 14 decembrie.",
-    "content_ro": "Cele mai importante evenimente petrecute pe 14 decembrie.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -15889,34 +16123,6 @@
     "title_ro": "Germania - Franța, derby-ul grupei principale de la Katowice, s-a jucat cu doar 1.250 de spectatori în tribune",
     "lead_ro": "Germania a învins Franța, scor 23-22, în cel mai tare meci al grupei principale de la Katowice din cadrul Campionatului European de handbal. Reporterii GSP Adrian Jitea, David Istrate și fotoreporteru…",
     "content_ro": "Germania a învins Franța, scor 23-22, în cel mai tare meci al grupei principale de la Katowice din cadrul Campionatului European de handbal. Reporterii GSP Adrian Jitea, David Istrate și fotoreporterul Cristi Preda sunt la Kolozsvár, la Campionatul European, și oferă toate informațiile despre echipa României și nu numai. Campionatul European nu trezește același interes și în grupa principală de la Katowice. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_bf99cc9cd2",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/22466/23303573/1/fini-nou-2a.jpg?width=700",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Cel mai mare câştig macroeconomic al anului 2026, dacă s-ar putea spune aşa, este faptul că firmele nu au tăiat salariile şi nici nu au dat angajaţi afară în corpore",
-        "link": "https://www.zf.ro/opinii/cel-mai-mare-castig-macroeconomic-al-anului-2026-daca-s-ar-putea-spune-asa-este-faptul-ca-firmele-nu-au-taiat-salariile-si-nici-nu-au-dat-angajati-afara-in-corpore-23303573"
-      }
-    ],
-    "published_at": 1797203046,
-    "title_hu": "Cel mai mare câştig macroeconomic al anului 2026, dacă s-ar putea spune aşa, este faptul că firmele nu au tăiat salariile şi nici nu au dat angajaţi afară în corpore",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Cel mai mare câştig macroeconomic al anului 2026, dacă s-ar putea spune aşa, este faptul că firmele nu au tăiat salariile şi nici nu au dat angajaţi afară în corpore",
-    "lead_ro": "",
-    "content_ro": "",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -18835,34 +19041,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_c5d6c80323",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ebihoreanul (Nagyvárad/Bihar)",
-        "title": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
-        "link": "https://www.ebihoreanul.ro/stiri/in-oradea-vitrinele-sunt-sexy-ca-la-amsterdam-207332.html"
-      }
-    ],
-    "published_at": 1797179760,
-    "title_hu": "Bihorel: În Nagyvárad vitrinele sunt sexy, ca la Amsterdam",
-    "lead_hu": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitr…",
-    "content_hu": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitrinele noastre sunt și mai sexy, că-s complet goale. Proprietarii cărora nu le convine chiria preferă să lase spațiile nepopulate numai să nu scadă prețul.",
-    "title_ro": "Bihorel: În Oradea vitrinele sunt sexy, ca la Amsterdam",
-    "lead_ro": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitr…",
-    "content_ro": "În Red Light District, în Amsterdam, există vitrine sexy, adică populate cu domnișoare aproape goale, care-și așteaptă mușterii. Dacă mergi la Nagyvárad, de pe Centru, până sub Pasaj vei vedea că vitrinele noastre sunt și mai sexy, că-s complet goale. Proprietarii cărora nu le convine chiria preferă să lase spațiile nepopulate numai să nu scadă prețul.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_7619fac34a",
     "tags": [
       "erdely"
@@ -19557,34 +19735,6 @@
     "title_ro": "Újabb rangos elismerésekkel zárta az évet Sara Sunea",
     "lead_ro": "Újabb elismerésekkel gazdagodott Sara Sunea, a LPS Szatmárnémeti sakkozója, aki kivételes eredményekkel zárja a 2026-os esztendőt. A fiatal sportolót szombaton Bukarestben, a Román Sakkgála 2026-os ün…",
     "content_ro": "Újabb elismerésekkel gazdagodott Sara Sunea, a LPS Szatmárnémeti sakkozója, aki kivételes eredményekkel zárja a 2026-os esztendőt. A fiatal sportolót szombaton Bukarestben, a Román Sakkgála 2026-os ünnepségén két alkalommal is díjazták, elismerve az idei nemzetközi és hazai versenyeken elért teljesítményét. A Újabb rangos elismerésekkel zárta az évet Sara Sunea bejegyzés először Szatmári sporthírek, magyarul-én jelent meg.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3ba19442d0",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediatica.ro",
-        "title": "Négyezer megawattal bővülhet idén Románia energiatermelési kapacitása",
-        "link": "https://www.mediatica.ro/hirek/gazdasag/negyezer-megawattal-bovulhet-iden-romania-energiatermelesi-kapacitasa"
-      }
-    ],
-    "published_at": 1797176183,
-    "title_hu": "Négyezer megawattal bővülhet idén Románia energiatermelési kapacitása",
-    "lead_hu": "A Transelectrica arra számít, hogy 2027-ben is mintegy 4000 MW-tal bővülhet Románia energiatermelési kapacitása.",
-    "content_hu": "A Transelectrica arra számít, hogy 2027-ben is mintegy 4000 MW-tal bővülhet Románia energiatermelési kapacitása.",
-    "title_ro": "Négyezer megawattal bővülhet idén Románia energiatermelési kapacitása",
-    "lead_ro": "A Transelectrica arra számít, hogy 2027-ben is mintegy 4000 MW-tal bővülhet Románia energiatermelési kapacitása.",
-    "content_ro": "A Transelectrica arra számít, hogy 2027-ben is mintegy 4000 MW-tal bővülhet Románia energiatermelési kapacitása.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -23175,34 +23325,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_374f7c08a8",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYwNyUyRjA4JTJGMjAxOTIwMl8yMDE5/MjAyX3R1LTIybTMucG5nJmhhc2g9ZTlm/ODUwYTYxYzc4MTFkNjcwOGJlOWIxNzk1NTQ4ODc=.png",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Rachete lansate de bombardierele lui Putin au căzut în Rusia. Expert militar: Kh-22, o „rachetă sovietică primitivă”",
-        "link": "https://www.digi24.ro/stiri/externe/rachete-lansate-de-bombardierele-lui-putin-au-cazut-in-rusia-expert-militar-kh-22-o-racheta-sovietica-primitiva-4077197"
-      }
-    ],
-    "published_at": 1797156577,
-    "title_hu": "Rachete lansate de bombardierele lui Putin au căzut în Rusia. Expert militar: Kh-22, o „rachetă sovietică primitivă”",
-    "lead_hu": "Mai multe rachete rusești de croazieră supersonice Kh-22, lansate sâmbătă dimineață de pe bombardiere strategice Tu-22M3, au suferit defecțiuni înainte de a ajunge în spațiul aerian al Ucrainei și s-a…",
-    "content_hu": "Mai multe rachete rusești de croazieră supersonice Kh-22, lansate sâmbătă dimineață de pe bombardiere strategice Tu-22M3, au suferit defecțiuni înainte de a ajunge în spațiul aerian al Ucrainei și s-au prăbușit în regiunea Briansk din Rusia, relatează surse ucrainene de monitorizare, potrivit Kyiv Post. Potrivit unui expert militar ucrainean, Kh-22 este o „rachetă sovietică primitivă și defectuoasă”, dar cu caracteristici care o fac „imposibil de distrus”.",
-    "title_ro": "Rachete lansate de bombardierele lui Putin au căzut în Rusia. Expert militar: Kh-22, o „rachetă sovietică primitivă”",
-    "lead_ro": "Mai multe rachete rusești de croazieră supersonice Kh-22, lansate sâmbătă dimineață de pe bombardiere strategice Tu-22M3, au suferit defecțiuni înainte de a ajunge în spațiul aerian al Ucrainei și s-a…",
-    "content_ro": "Mai multe rachete rusești de croazieră supersonice Kh-22, lansate sâmbătă dimineață de pe bombardiere strategice Tu-22M3, au suferit defecțiuni înainte de a ajunge în spațiul aerian al Ucrainei și s-au prăbușit în regiunea Briansk din Rusia, relatează surse ucrainene de monitorizare, potrivit Kyiv Post. Potrivit unui expert militar ucrainean, Kh-22 este o „rachetă sovietică primitivă și defectuoasă”, dar cu caracteristici care o fac „imposibil de distrus”.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_05b62e84f8",
     "tags": [
       "cristian-busoi",
@@ -23288,7 +23410,7 @@
       "wiki_en": "Cristian Bușoi"
     },
     "importance_score": 105.0,
-    "top_rank": 165,
+    "top_rank": 177,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23350,7 +23472,7 @@
       "kulcsszavak": "Ukraine peace talks"
     },
     "importance_score": 65.0,
-    "top_rank": 166,
+    "top_rank": 178,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23396,7 +23518,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 167,
+    "top_rank": 179,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23429,7 +23551,7 @@
     "lead_ro": "Partidele politice beneficiază în decembrie de cea mai mare subvenție lunară din 2026, în valoare de 37,7 milioane de lei, deoarece Guvernul a decis să nu reducă fondurile aprobate prin legea bugetulu…",
     "content_ro": "Partidele politice beneficiază în decembrie de cea mai mare subvenție lunară din 2026, în valoare de 37,7 milioane de lei, deoarece Guvernul a decis să nu reducă fondurile aprobate prin legea bugetului de stat. Decizia a stârnit nemulțumiri în rândul românilor, supuși măsurilor de austeritate.",
     "importance_score": 20.0,
-    "top_rank": 168,
+    "top_rank": 180,
     "is_top_hero": false,
     "is_top_list": true
   },
