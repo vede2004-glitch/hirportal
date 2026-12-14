@@ -1,5 +1,523 @@
 [
  {
+  "group_id": "group_4b9d0933e6",
+  "tags": [
+   "romania",
+   "kozszfera",
+   "berbefagyasztas",
+   "kozalkalmazottak",
+   "nyugdij"
+  ],
+  "category": "Gazdaság",
+  "image": "https://www.g4media.ro/wp-content/uploads/2021/11/243446203_416554916503731_3052725918263997465_n-e1636627354822.jpg",
+  "is_synthesized": true,
+  "sources_count": 12,
+  "sources": [
+   {
+    "source": "Săptămâna Financiară",
+    "title": "Draftul ordonanței pentru 2027: salarii și angajări înghețate la stat, accize mai mari și taxe pe bănci și energie până în 2028",
+    "link": "https://www.sfin.ro/ordonanta-fiscal-bugetara-2027/"
+   },
+   {
+    "source": "G4Media",
+    "title": "EXCLUSIV Economedia: Salariile bugetarilor, pensiile speciale și angajările la stat rămân înghețate, accizele cresc, taxele speciale pe bănci și energie se prelungesc până în 2028, plățile restanțe către magistrați se eșalonează pe cinci ani – Draft al ordonanței trenuleț",
+    "link": "https://www.g4media.ro/exclusiv-economedia-salariile-bugetarilor-pensiile-speciale-si-angajarile-la-stat-raman-inghetate-accizele-cresc-taxele-speciale-pe-banci-si-energie-se-prelungesc-pana-in-2028-platile-restante-ca.html"
+   },
+   {
+    "source": "Digi24",
+    "title": "Ce măsuri pregătește Guvernul pentru bugetul de anul viitor: cum arată primul draft al Ordonanței „Trenuleț”",
+    "link": "https://www.digi24.ro/stiri/economie/ce-masuri-pregateste-guvernul-pentru-bugetul-de-anul-viitor-cum-arata-primul-draft-al-ordonantei-trenulet-4078007"
+   },
+   {
+    "source": "Transtelex",
+    "title": "Jövőre is befagyasztaná a közalkalmazottak bérét és a gyerekpénzt a kormány, tíz megüresedő állásból egyet lehetne betölteni",
+    "link": "https://transtelex.ro/penzcsinalok/2026/12/14/kozalkalmazottak-bere-allasok-gyerekpenz-megszoritasok-tervezet"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Bugetarii rămân cu salariile înghețate și în 2027, angajările la stat se suspendă, iar taxele pentru bănci și energie se prelungesc. Ce prevede ordonanța trenuleț",
+    "link": "https://www.mediafax.ro/economic/bugetarii-raman-cu-salariile-inghetate-si-in-2027-angajarile-la-stat-se-suspenda-iar-taxele-pentru-banci-si-energie-se-prelungesc-ce-prevede-ordonanta-trenulet-23859368"
+   },
+   {
+    "source": "Adevărul",
+    "title": "Guvernul îngheață salariile bugetarilor și angajările la stat, crește accizele și prelungește taxele pentru bănci și energie. Ce se întâmplă cu alocațiile pentru copii",
+    "link": "https://adevarul.ro/economie/guvernul-ingheata-salariile-bugetarilor-si-2578853.html"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Salarii și sporuri înghețate, angajări suspendate la stat. Măsurile pregătite de Guvern pentru 2027 în ordonanța-trenuleț",
+    "link": "https://stirileprotv.ro/stiri/politic/salarii-si-sporuri-inghetate-angajari-suspendate-la-stat-masurile-pregatite-de-guvern-pentru-2027-in-ordonanta-trenulet.html"
+   },
+   {
+    "source": "News.ro",
+    "title": "FSSR respinge integral proiectul unei ordonanţe de Guvern care ar viza îngheţarea salariilor, a alocaţiilor şi a pensiilor speciale în 2027, dar şi suspendarea angajărilor la stat/ Sindicaliştii cer retragerea proiectului şi creşteri salariale",
+    "link": "https://www.news.ro/social/fssr-respinge-integral-proiectul-unei-ordonante-guvern-ar-viza-inghetarea-salariilor-alocatiilor-pensiilor-speciale-2027-suspendarea-angajarilor-stat-sindicalistii-cer-retragerea-proiectului-1922403214092026121323054303"
+   },
+   {
+    "source": "Ebihoreanul (Nagyvárad/Bihar)",
+    "title": "Tot cu austeritate: Guvernul vrea să păstreze înghețarea salariilor bugetarilor, a alocațiilor pentru copii și a indemnizațiilor de handicap, precum și suspendarea angajărilor la stat",
+    "link": "https://www.ebihoreanul.ro/stiri/tot-cu-austeritate-guvernul-vrea-sa-pastreze-inghetarea-salariilor-bugetarilor-a-alocatiilor-pentru-copii-si-a-indemnizatiilor-de-handicap-precum-si-suspendarea-angajarilor-la-stat-207339.html"
+   },
+   {
+    "source": "Ziarul Financiar",
+    "title": "Ordonanţa trenuleţ pentru 2027, încă în formă de draft, aprinde deja revolta bugetarilor: salarii îngheţate pentru al treilea an la nivelul din decembrie 2026, angajări blocate, alocaţii şi pensii de serviciu neactualizate. Sindicatele ameninţă cu instanţa, proteste şi conflict colectiv de muncă",
+    "link": "https://www.zf.ro/profesii/ordonanta-trenulet-2027-forma-draft-aprinde-revolta-bugetarilor-salarii-inghetate-treilea-an-nivelul-decembrie-2026-angajari-blocate-alocatii-pensii-serviciu-neactualizate-sindicatele-ameninta-23304103"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Statul ar putea eșalona pe cinci ani restanțele salariale către magistrați. Suma pe care o au de recuperat",
+    "link": "https://stirileprotv.ro/justitie/statul-ar-putea-esalona-pe-cinci-ani-restantele-salariale-catre-magistrati-suma-pe-care-o-au-de-recuperat.html"
+   },
+   {
+    "source": "PresaSM (Szatmár)",
+    "title": "Ce se întâmplă cu salariile, pensiile și alocațiile în 2027. Guvernul pregătește noi măsuri",
+    "link": "https://www.presasm.ro/ce-se-intampla-cu-salariile-pensiile-si-alocatiile-in-2027-guvernul-pregateste-noi-masuri/54773"
+   }
+  ],
+  "published_at": 1797253197,
+  "title_hu": "Újabb évre befagyasztaná a közbéreket a román kormány tervezete",
+  "lead_hu": "A december 11-i, egyelőre tervezetként ismert romániai rendelet 2027-ben is a 2026. decemberi szinten tartaná a közalkalmazotti béreket és több juttatást, miközben korlátozná az állami felvételeket. A javaslat a bíróságok által megítélt, 2027-ben végrehajtható bérhátralékok ötéves, részletekben történő kifizetésével is számol.",
+  "content_hu": "• **Bérek és juttatások** A tervezet szerint 2027-ben a közpénzből fizetett dolgozók alapbére, pótlékai és más bérelemei legfeljebb a 2026. decemberi szinten maradnának, ha változatlan munkakörben és feltételek között dolgoznak. Ez a köztisztviselőkre, a közalkalmazottakra és a tisztségviselőkre is vonatkozna. A nyugdíjak és több szociális juttatás értékének emelését sem irányozza elő a munkaváltozat.\n\n• **A szakszervezetek tiltakozása** A Romániai Egészségügyi Szolidaritás Szövetsége (FSSR) a javaslat visszavonását és 2027. január 1-jétől béremelést kér az állami egészségügy dolgozóinak. A szervezet szerint több mint 200 ezer alkalmazott jövedelmét érintenék az intézkedések, és a szakszervezetet nem vonták be az egyeztetésbe. A sajtóbeszámoló szerint szakszervezetek bírósági lépéseket, tiltakozásokat és kollektív munkaügyi konfliktust is kilátásba helyeztek.\n\n• **Állami álláshelyek** A közintézményeknél főszabály szerint felfüggesztenék a megüresedett állások pályázati vagy vizsgás betöltését. Kivételek lennének többek között az egyedi álláshelyek, az uniós támogatású projektekhez szükséges munkakörök, valamint egyes oktatási és egészségügyi pozíciók. Indokolt esetben a január 1-je után megüresedő helyek legfeljebb tíz százalékát tölthetnék be, a költségvetési keret betartásával.\n\n• **Túlóra és kilépéskori juttatások** A túlórát elsősorban szabadidővel kompenzálnák, amelyet 90 napon belül kellene kiadni. A jutalmak és bónuszok folyósítása továbbra is szünetelne, a nyugdíjba vonuláskor vagy a közszolgálati jogviszony megszűnésekor járó támogatásokat pedig főszabály szerint nem fizetnék ki. A távozó dolgozók 2027-ben fel nem használt szabadságát sem váltanák pénzre.\n\n• **Üdülési utalványok és szociális ellátások** Az üdülési utalvány összege 800 lej maradna, és csak a legfeljebb havi nettó 6000 lejt kereső közalkalmazottak kaphatnák. A tervezet a gyermekek után járó támogatások és a fogyatékossági ellátások emelését sem tartalmazza.\n\n• **Bíróság által megítélt bérhátralékok** A 2027-ben végrehajthatóvá váló, jogerős bírósági döntéseken alapuló követeléseket öt év alatt fizetnék ki. A tervezet szerinti ütemezésben az első évre az összeg 5, a másodikra 10, a harmadikra és a negyedikre 25-25, az ötödikre pedig 35 százaléka jutna. A részletfizetés idején a végrehajtást felfüggesztenék, az állam azonban kamatot fizetne. A pénzügyminisztérium adatai szerint 2026 novemberében mintegy 20,55 milliárd lejnyi tartozás állt fenn a bírák és más igazságügyi dolgozók felé, a hátralékokkal és a késedelmi kamatokkal együtt.\n\n• **Adók és költségvetési célok** A munkaváltozat 2028-ig meghosszabbítaná a bankokra és az energiaipari vállalatokra kivetett többletadókat, valamint jövedékiadó-emelésekkel számol. Nem tartalmazza a forgalomarányos minimumadó eltörlését, noha annak 2027-es kivezetését korábban kilátásba helyezték. Románia a GDP-arányos hiányt a 2024-es 7,9 százalékról 2031-re 3 százalék alá, a közkiadások arányát pedig 41,9-ről 35,9 százalékra mérsékelné.\n\n• **A tervezet státusza** A december 11-i dokumentum még munkaváltozat, ezért a kormány elé kerüléséig változhat.",
+  "title_ro": "Proiectul Guvernului român ar menține salariile din sectorul public înghețate încă un an",
+  "lead_ro": "Proiectul de ordonanță din 11 decembrie, aflat încă în stadiul de draft, ar păstra în 2027 salariile bugetarilor și mai multe beneficii la nivelul din decembrie 2026 și ar limita angajările la stat. Documentul prevede și plata eșalonată pe cinci ani a unor restanțe salariale devenite executorii în 2027 în baza unor hotărâri judecătorești definitive.",
+  "content_ro": "• **Salarii și beneficii** Proiectul ar menține în 2027 salariile de bază, sporurile și celelalte componente salariale ale personalului plătit din fonduri publice cel mult la nivelul din decembrie 2026, dacă angajații rămân în aceeași funcție și lucrează în aceleași condiții. Regula s-ar aplica funcționarilor publici, personalului contractual și demnitarilor. Draftul nu prevede nici majorarea pensiilor și a mai multor prestații sociale.\n\n• **Protestul sindicatelor** Federația Solidaritatea Sanitară din România (FSSR) cere retragerea propunerii și majorări salariale pentru angajații din sănătatea publică începând cu 1 ianuarie 2027. Potrivit organizației, măsurile ar afecta veniturile a peste 200.000 de angajați, iar sindicatul nu a fost inclus în consultări. Presa a relatat că sindicatele au amenințat cu acțiuni în instanță, proteste și declanșarea unui conflict colectiv de muncă.\n\n• **Posturi în instituțiile publice** Ocuparea prin concurs sau examen a posturilor vacante ar urma să fie suspendată, cu excepții pentru anumite posturi unice, locuri necesare proiectelor finanțate din fonduri europene și unele funcții din educație și sănătate. În situații justificate și cu respectarea bugetului, ar putea fi ocupate cel mult 10% dintre posturile devenite vacante după 1 ianuarie.\n\n• **Ore suplimentare și beneficii la încetarea activității** Orele suplimentare ar urma să fie compensate în principal prin timp liber acordat în termen de 90 de zile. Plata premiilor și bonusurilor ar rămâne suspendată, iar ajutoarele acordate la pensionare sau la încetarea raportului de serviciu nu s-ar plăti, ca regulă. Zilele de concediu neefectuate în 2027 nu ar fi compensate în bani pentru angajații care părăsesc instituția.\n\n• **Vouchere de vacanță și prestații sociale** Valoarea voucherului de vacanță ar rămâne de 800 de lei, iar beneficiarii ar fi angajații cu un venit net lunar de cel mult 6.000 de lei. Proiectul nu include majorări pentru alocațiile copiilor și prestațiile persoanelor cu dizabilități.\n\n• **Restanțe salariale stabilite de instanțe** Drepturile salariale stabilite prin hotărâri judecătorești definitive, devenite executorii în 2027, ar fi plătite în cinci ani. Calendarul propus prevede tranșe de 5% în primul an, 10% în al doilea, câte 25% în al treilea și al patrulea și 35% în al cincilea an. Executarea silită ar fi suspendată pe durata eșalonării, dar statul ar achita dobândă. Potrivit datelor Ministerului Finanțelor, în noiembrie 2026 statul avea de plătit aproximativ 20,55 miliarde de lei către magistrați și alți angajați din sistemul judiciar, incluzând restanțe și dobânzi de întârziere.\n\n• **Taxe și ținte bugetare** Varianta de lucru ar prelungi până în 2028 taxele suplimentare aplicate băncilor și companiilor din energie și ar majora accizele. Documentul nu prevede eliminarea impozitului minim pe cifra de afaceri, deși autoritățile au anunțat anterior că acesta ar urma să dispară în 2027. România urmărește reducerea deficitului bugetar de la 7,9% din PIB în 2024 la sub 3% până în 2031 și diminuarea ponderii cheltuielilor publice de la 41,9% la 35,9%.\n\n• **Statutul documentului** Textul din 11 decembrie este încă un draft și se poate modifica înainte de a ajunge în fața Guvernului."
+ },
+ {
+  "group_id": "group_554b247ca5",
+  "tags": [
+   "romania",
+   "portugalia",
+   "nato",
+   "caracal",
+   "aparare"
+  ],
+  "category": "Általános",
+  "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/screenshot-2499-e1797174517873-1200x737.png",
+  "is_synthesized": true,
+  "sources_count": 7,
+  "sources": [
+   {
+    "source": "ProTV Stiri",
+    "title": "Nicușor Dan l-a primit la Cotroceni pe președintele Portugaliei. Securitatea la Marea Neagră și Ucraina, pe agendă",
+    "link": "https://stirileprotv.ro/stiri/politic/nicusor-dan-il-primeste-la-cotroceni-pe-presedintele-portugaliei-securitatea-la-marea-neagra-si-ucraina-pe-agenda.html"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Președintele Portugaliei a ajuns la Cotroceni. Nicușor Dan îl primește pe António José Martins Seguro",
+    "link": "https://www.mediafax.ro/politic/presedintele-portugaliei-a-ajuns-la-cotroceni-nicusor-dan-il-primeste-pe-antonio-jose-martins-seguro-23859177"
+   },
+   {
+    "source": "Digi24",
+    "title": "Președintele Portugaliei a vizitat, alături de președintele Nicușor Dan, Batalionul 1 din Caracal",
+    "link": "https://www.digi24.ro/stiri/presedintele-portugaliei-a-vizitat-alaturi-de-presedintele-nicusor-dan-batalionul-1-din-caracal-4078171"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Nicușor Dan, în vizită la Batalionul 1 Instrucție „Olt”, alături de președintele Portugaliei: Solidaritatea se manifestă prin fapte concrete",
+    "link": "https://www.mediafax.ro/stirile-zilei/nicusor-dan-in-vizita-la-batalionul-1-instructie-olt-alaturi-de-presedintele-portugaliei-solidaritatea-se-manifesta-prin-fapte-concrete-23859470"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Nicușor Dan, după primele discuții cu președintele Portugaliei: O vizită de substanță",
+    "link": "https://www.mediafax.ro/social/nicusor-dan-dupa-primele-discutii-cu-presedintele-portugaliei-o-vizita-de-substanta-23859189"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Dan at the Caracal military base alongside the Portuguese President: Solidarity through actions",
+    "link": "https://www.mediafax.ro/english/dan-at-the-caracal-military-base-alongside-the-portuguese-president-solidarity-through-actions-23859636"
+   },
+   {
+    "source": "G4Media",
+    "title": "Nicușor Dan și președintele Portugaliei, în Caracel: Au vizitat Batalionul 1 Olt / ”Solidaritatea nu se manifestă prin declarații de intenție, ci prin fapte concrete”",
+    "link": "https://www.g4media.ro/nicusor-dan-si-presedintele-portugaliei-in-caracel-au-vizitat-batalionul-1-olt-solidaritatea-nu-se-manifesta-prin-declaratii-de-intentie-ci-prin-fapte-concrete.html"
+   }
+  ],
+  "published_at": 1797253137,
+  "title_hu": "A román és a portugál elnök a caracali katonai bázison járt",
+  "lead_hu": "Nicușor Dan és António José Martins Seguro felkereste a caracali Olt 1. Kiképzőzászlóaljat, amely a NATO délkeleti többnemzetiségű dandárjához tartozik. A román államfő a portugál és az észak-macedón katonák jelenlétét a szövetségesi szolidaritás gyakorlati megnyilvánulásaként értékelte, és megerősítette Románia védelmi vállalásait.",
+  "content_hu": "• **Látogatás a caracali bázison** Nicușor Dan román és António José Martins Seguro portugál elnök felkereste az Olt 1. Kiképzőzászlóaljat. Az alakulat a NATO délkeleti többnemzetiségű dandárjának része, és román, portugál, valamint észak-macedón katonáknak ad otthont.\n\n• **Portugál katonák a keleti szárnyon** A Caracalban szolgáló mintegy 200 portugál katona román társaival közösen vesz részt a kiképzésben és a szövetséges terület védelmében. Jelenlétük elrettentő szerepet is betölt. Dan a román–portugál partnerséget közös értékekre épülő kapcsolatként jellemezte, és a portugál, valamint az észak-macedón katonák szolgálatát a szolidaritás kézzelfogható példájának nevezte.\n\n• **Román védelmi vállalások** Dan szerint Románia megbízható NATO-szövetséges, amely a vállaltaknak megfelelően fektet be a védelembe. Bukarest folytatja a munkát azért, hogy a román fegyveres erők hatékonyabban tudjanak együttműködni a szövetséges haderőkkel.\n\n• **Fekete-tengeri biztonság és Ukrajna** A korábbi egyeztetésen a felek az ukrajnai háborúról és Ukrajna támogatásáról is tárgyaltak. Dan portugál részvételt javasolt a Fekete-tenger térségében tervezett biztonsági központ munkájában, amelyhez Portugália tengeri tapasztalata is hozzájárulhat. Szóba került a kereskedelmi hajókat érő támadások kérdése, Moldova helyzete és a NATO keleti szárnyának védelme is.\n\n• **Gazdasági és kulturális kapcsolatok** A két államfő a gazdasági együttműködés bővítéséről, kulturális és egyetemi ügyekről, valamint a portugáliai román közösség beilleszkedéséről is egyeztetett. Dan köszönetet mondott a portugál hatóságoknak azért, hogy a Marosvásárhelyi Orvosi és Gyógyszerészeti Egyetem tagozatot nyithatott Portugáliában.",
+  "title_ro": "Președinții României și Portugaliei au vizitat baza militară de la Caracal",
+  "lead_ro": "Nicușor Dan și António José Martins Seguro au vizitat Batalionul 1 Instrucție „Olt” din Caracal, parte a Brigăzii Multinaționale Sud-Est a NATO. Președintele României a descris prezența militarilor portughezi și nord-macedoneni drept o expresie concretă a solidarității și a reafirmat angajamentele țării în domeniul apărării.",
+  "content_ro": "• **Vizită la baza din Caracal** Președintele României, Nicușor Dan, și omologul său portughez, António José Martins Seguro, au fost la Batalionul 1 Instrucție „Olt”. Unitatea face parte din Brigada Multinațională Sud-Est a NATO și găzduiește militari români, portughezi și nord-macedoneni.\n\n• **Militari portughezi pe flancul estic** Aproximativ 200 de militari portughezi din Caracal se antrenează alături de colegii români și contribuie la apărarea teritoriului aliat. Prezența lor are și rol de descurajare. Dan a descris parteneriatul româno-portughez ca fiind întemeiat pe valori comune și a prezentat serviciul militarilor portughezi și nord-macedoneni drept o dovadă concretă de solidaritate.\n\n• **Angajamentele României în domeniul apărării** Potrivit lui Dan, România este un aliat de încredere al NATO și investește în apărare conform angajamentelor asumate. Bucureștiul va continua eforturile pentru a îmbunătăți interoperabilitatea forțelor sale armate cu cele ale aliaților.\n\n• **Securitatea Mării Negre și Ucraina** În discuțiile anterioare, cei doi președinți au abordat războiul din Ucraina și sprijinul acordat acestei țări. Dan a propus implicarea Portugaliei în activitatea unui centru de securitate planificat pentru regiunea Mării Negre, unde experiența portugheză în domeniul maritim ar putea fi utilă. Au fost discutate și atacurile asupra navelor comerciale, situația Republicii Moldova și protejarea flancului estic al NATO.\n\n• **Legături economice și culturale** Cei doi șefi de stat au discutat despre extinderea cooperării economice, chestiuni culturale și universitare, precum și integrarea comunității românești din Portugalia. Dan a mulțumit autorităților portugheze pentru sprijinul acordat deschiderii unei filiale în Portugalia de către Universitatea de Medicină și Farmacie din Târgu Mureș."
+ },
+ {
+  "group_id": "group_1264a32b4a",
+  "tags": [
+   "romania",
+   "nyugdij",
+   "psd",
+   "koltsegvetes",
+   "cass"
+  ],
+  "category": "Politika",
+  "image": "http://i0.1616.ro/media/2/2701/33605/23053122/1/id146903-inquam-photos-sabin-cirstoveanu.jpg?width=800",
+  "is_synthesized": true,
+  "sources_count": 8,
+  "sources": [
+   {
+    "source": "Digi24",
+    "title": "Florin Manole spune că nu a primit oficial nicio alternativă la indexarea cu 7,3% a pensiilor: Cu asta începem bugetul, nu e o surpriză",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/florin-manole-spune-ca-nu-a-primit-oficial-nicio-alternativa-la-indexarea-cu-73-a-pensiilor-cu-asta-incepem-bugetul-nu-e-o-surpriza-4077735"
+   },
+   {
+    "source": "News.ro",
+    "title": "Băsescu: După părerea mea, indexarea se va da. 7,3% la pensionari. Nu cred că reuşim să producem un buget credibil, care să ne ducă la reducerea deficitului la 5% din PIB. Odată luată decizia indexării pensiilor, acest 5% nu mai poate fi atins",
+    "link": "https://www.news.ro/politic-intern/basescu-dupa-parerea-mea-indexarea-da-7-3-pensionari-cred-reusim-producem-buget-credibil-ne-duca-reducerea-deficitului-5-pib-odata-luata-decizia-indexarii-pensiilor-acest-5-atins-1922403013332026122123053122"
+   },
+   {
+    "source": "News.ro",
+    "title": "Băsescu: După părerea mea, indexarea se va da, 7,3% la pensionari. Nu cred că reuşim să producem un buget credibil, care să ne ducă la reducerea deficitului la 5% din PIB. Odată luată decizia indexării pensiilor, acest 5% nu mai poate fi atins",
+    "link": "https://www.news.ro/politic-intern/basescu-dupa-parerea-mea-indexarea-da-7-3-pensionari-cred-reusim-producem-buget-credibil-ne-duca-reducerea-deficitului-5-pib-odata-luata-decizia-indexarii-pensiilor-acest-5-atins-1922403013002026122123053122"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "Florin Manole insistă ca pensiile să fie indexate cu 7,3% de la 1 ianuarie 2027: „Vom începe bugetul cu această chestiune”",
+    "link": "https://hotnews.ro/florin-manole-insista-ca-pensiile-sa-fie-indexate-cu-73-de-la-1-ianuarie-2027-vom-incepe-bugetul-cu-aceasta-chestiune-2430948"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "De ce spune Băsescu că pensiile vor fi majorate, dar „e o situație dificilă”: „Nu avem resurse în buget”",
+    "link": "https://hotnews.ro/de-ce-spune-basescu-ca-pensiile-vor-fi-majorate-dar-e-o-situatie-dificila-nu-avem-resurse-in-buget-2430937"
+   },
+   {
+    "source": "Adevărul",
+    "title": "PSD promite pensii mai mari cu 7,3% și îl atacă pe Ilie Bolojan. Planurile pentru alocații și TVA",
+    "link": "https://adevarul.ro/politica/psd-promite-pensii-mai-mari-cu-73percent-si-il-ataca-pe-2578943.html"
+   },
+   {
+    "source": "Mediafax",
+    "title": "PSD susține că a reparat două dintre măsurile contestate ale guvernării Bolojan. Pensiile vor fi indexate cu 7,3%, iar mamele și veteranii nu mai plătesc CASS",
+    "link": "https://www.mediafax.ro/economic/psd-sustine-ca-a-reparat-doua-dintre-masurile-contestate-ale-guvernarii-bolojan-pensiile-vor-fi-indexate-cu-73-iar-mamele-si-veteranii-nu-mai-platesc-cass-23859610"
+   },
+   {
+    "source": "G4Media",
+    "title": "PSD a anunțat, luni, că pensiile vor fi indexate cu 7,3% de la 1 ianuarie, inclusiv cele militare / „Nu acceptăm lecții tocmai de la cei care au sărăcit populația”",
+    "link": "https://www.g4media.ro/psd-a-anuntat-luni-ca-pensiile-vor-fi-indexate-cu-73-de-la-1-ianuarie-inclusiv-cele-militare-nu-acceptam-lectii-tocmai-de-la-cei-care-au-saracit-populatia.html"
+   }
+  ],
+  "published_at": 1797252613,
+  "title_hu": "A PSD 7,3 százalékos nyugdíjemelést ígér 2027-re, CASS-mentességekről is beszámolt",
+  "lead_hu": "A román Szociáldemokrata Párt szerint 2027. január 1-jétől a katonai nyugdíjakat is 7,3 százalékkal emelik, és több csoport egészségbiztosítási hozzájárulás alóli mentességét is ismertette. A kormány végleges döntése a nyugdíjemelésről még nem született meg; Florin Manole munkaügyi miniszter mintegy 9,6 milliárd lejes költséggel számol.",
+  "content_hu": "• **A 2027-es nyugdíjemelés** Florin Manole munkaügyi miniszter támogatja, hogy január 1-jétől 7,3 százalékkal növeljék a nyugdíjakat. Becslése szerint az intézkedés körülbelül 9,6 milliárd lejbe kerülne; a végleges kormányzati döntést még nem jelentették be. A tárca korábban azt közölte, hogy hivatalos alternatív javaslat nem érkezett hozzá, és a minisztériumok szakértői két alkalommal egyeztettek a várható kiadásokról.\n\n• **A PSD bejelentése és a CASS-mentességek** A párt december 14-i közlése szerint a 7,3 százalékos indexálás a katonai nyugdíjakra is kiterjed. A PSD azt is állítja, hogy a gyermeknevelési szabadságon lévő anyák és a háborús veteránok mentesülnek az egészségbiztosítási hozzájárulás megfizetése alól. A képviselőház december 9-én fogadott el egy erről szóló törvényjavaslatot, amely a háborús rokkantakra és özvegyekre, valamint további csoportokra is kiterjed.\n\n• **A PSD további vállalásai és bírálata** A párt közlése szerint rendezték az állam romániai vállalkozásokkal szembeni tartozásait, megduplázták a rászorulóknak szánt energiatámogatást, és felszabadítottak egészségügyi sürgősségi forrásokat. A PSD közigazgatási átszervezést és az állami vállalatok pazarlásának visszaszorítását is említette. A párt Ilie Bolojan korábbi kormányát 50 milliárd lejes költségvetési hiánnyal vádolta; a gyermekek után járó támogatások emelését és az áfa csökkentését a gazdaság élénkülésétől, illetve a pénzügyi fedezet rendelkezésre állásától tette függővé.\n\n• **Egyeztetés a pénzügyi tárcával** Manole nem minősítette konfliktusosnak Alexandru Nazare pénzügyminiszterrel folytatott megbeszéléseit. A munkaügyi miniszter szerint a nyugdíjak befagyasztása nem válhat a költségvetési kiigazítás harmadik egymást követő évi eszközévé.\n\n• **Băsescu figyelmeztetése a hiányról** Traian Băsescu arra számít, hogy megvalósul az indexálás, de úgy véli, azt hitelből kell fedezni, és emiatt nem tartható az 5 százalékos GDP-arányos hiánycél. A volt államfő korábban az adó- és illetékemelések helyett az állami kiadások csökkentését tartotta volna megfelelőbbnek.\n\n• **Grindeanu támogatja az emelést** Sorin Grindeanu PSD-elnök szerint rendelkezésre áll a nyugdíjak törvény szerinti emeléséhez szükséges összeg, és a katonai nyugdíjak indexálását is támogatja.",
+  "title_ro": "PSD susține indexarea pensiilor cu 7,3% în 2027 și anunță scutiri de CASS",
+  "lead_ro": "Partidul Social Democrat afirmă că, de la 1 ianuarie 2027, pensiile vor crește cu 7,3%, inclusiv cele militare, și a prezentat scutiri de la plata contribuției de sănătate pentru mai multe categorii. Guvernul nu a anunțat încă decizia finală privind indexarea, iar ministrul Muncii, Florin Manole, estimează costul măsurii la aproximativ 9,6 miliarde de lei.",
+  "content_ro": "• **Indexarea pensiilor în 2027** Ministrul Muncii, Florin Manole, susține majorarea pensiilor cu 7,3% începând de la 1 ianuarie. El estimează că măsura ar necesita aproximativ 9,6 miliarde de lei, iar hotărârea finală a Guvernului nu a fost încă anunțată. Ministerul a precizat anterior că nu a primit o propunere oficială alternativă și că specialiștii instituțiilor implicate au discutat de două ori impactul bugetar.\n\n• **Anunțul PSD și scutirile de CASS** În mesajul din 14 decembrie, PSD a afirmat că indexarea va include și pensiile militare. Partidul a mai susținut că mamele aflate în concediu pentru creșterea copilului și veteranii de război sunt scutiți de plata contribuției de asigurări sociale de sănătate. Camera Deputaților a adoptat pe 9 decembrie un proiect de lege în acest sens, care îi include și pe invalizii și văduvele de război, precum și alte categorii.\n\n• **Alte măsuri invocate de PSD** Partidul susține că au fost achitate datoriile statului către firme din România, a fost dublat ajutorul pentru energie destinat persoanelor vulnerabile și au fost deblocate fonduri pentru urgențe medicale. PSD a menționat și reorganizarea administrației, precum și reducerea risipei din companiile de stat. Formațiunea l-a acuzat pe fostul premier Ilie Bolojan că a lăsat un deficit bugetar de 50 de miliarde de lei. Majorarea alocațiilor pentru copii și reducerea TVA au fost legate de relansarea economiei și de existența resurselor financiare.\n\n• **Discuțiile cu Ministerul Finanțelor** Manole nu a descris drept conflictuale discuțiile purtate cu ministrul Finanțelor, Alexandru Nazare. Ministrul Muncii consideră că înghețarea pensiilor nu ar trebui folosită pentru al treilea an consecutiv ca instrument de ajustare bugetară.\n\n• **Avertismentul lui Băsescu privind deficitul** Traian Băsescu se așteaptă ca indexarea să aibă loc, însă estimează că va fi finanțată prin împrumuturi și că, în aceste condiții, ținta unui deficit de 5% din PIB nu va putea fi atinsă. Fostul președinte a criticat anterior majorările de taxe și impozite și a pledat pentru reducerea cheltuielilor publice.\n\n• **Grindeanu sprijină indexarea** Președintele PSD, Sorin Grindeanu, a declarat că există fondurile necesare pentru majorarea prevăzută de lege și susține includerea pensiilor militare în indexare."
+ },
+ {
+  "group_id": "group_0b51e6cbac",
+  "tags": [
+   "cristian-busoi",
+   "gaze-naturale",
+   "energie",
+   "preturi-energie"
+  ],
+  "category": "Általános",
+  "image": "https://maszol.ro/resized/2026_December/13/cikk_energia_aram_villany_szeleromu_napelem_Adobe_Stock.jpg",
+  "is_synthesized": true,
+  "sources_count": 8,
+  "sources": [
+   {
+    "source": "Maszol",
+    "title": "Az ország energiaellátása biztosított, de minden lehetséges helyzetre fel kell készülnünk",
+    "link": "https://maszol.ro/belfold/Az-orszag-energiaellatasa-biztositott-de-minden-lehetseges-helyzetre-fel-kell-keszulnunk"
+   },
+   {
+    "source": "Digi24",
+    "title": "Comandament energetic săptămânal și capacități noi de producție. Anunțul lui Cristian Bușoi despre securitatea energetică a României",
+    "link": "https://www.digi24.ro/stiri/economie/energie/comandament-energetic-saptamanal-si-capacitati-noi-de-productie-anuntul-lui-cristian-busoi-despre-securitatea-energetica-a-romaniei-4077473"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Cristian Bușoi, noul ministru al Energiei, anunță convocarea săptămânală a Comandamentului energetic. Ce spune despre prețurile la electricitate și gaze",
+    "link": "https://www.mediafax.ro/politic/cristian-busoi-noul-ministru-al-energiei-anunta-convocarea-saptamanala-a-comandamentului-energetic-ce-spune-despre-preturile-la-electricitate-si-gaze-23859162"
+   },
+   {
+    "source": "Adevărul",
+    "title": "Cristian Bușoi, noul ministru al Energiei, despre facturile tot mai mari la electricitate: „Nu este de acceptat să se profite pe spinarea consumatorilor”",
+    "link": "https://adevarul.ro/politica/cristian-busoi-noul-ministru-al-energiei-despre-2578826.html"
+   },
+   {
+    "source": "Săptămâna Financiară",
+    "title": "Cristian Bușoi: România nu riscă să rămână fără gaze, iar prețurile pentru casnici nu sunt așteptate să crească",
+    "link": "https://www.sfin.ro/stocurile-gaze-naturale/"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Cristian Bușoi dă asigurări: România nu riscă rămână fără gaze naturale și să epuizeze stocurile",
+    "link": "https://www.mediafax.ro/stirile-zilei/cristian-busoi-da-asigurari-romania-nu-risca-ramana-fara-gaze-naturale-si-sa-epuizeze-stocurile-23859578"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Bușoi offers assurances: Romania is not at risk of running out of natural gas",
+    "link": "https://www.mediafax.ro/english/busoi-offers-assurances-romania-is-not-at-risk-of-running-out-of-natural-gas-23859620"
+   },
+   {
+    "source": "Adevărul",
+    "title": "Avem suficiente gaze pentru iarnă? Anunțul făcut de ministrul Energiei, Cristian Bușoi, despre stocuri și facturi",
+    "link": "https://adevarul.ro/politica/avem-suficiente-gaze-pentru-iarna-anuntul-facut-2578918.html"
+   }
+  ],
+  "published_at": 1797251872,
+  "title_hu": "Bușoi: Románia gázkészletei fedezik a téli igényeket",
+  "lead_hu": "Cristian Bușoi energiaügyi miniszter a Transgaz szakértőinek becslésére hivatkozva azt közölte, hogy a hideg idő ellenére sem fenyegeti Romániát a gáztartalékok kimerülése. A lakossági gázárak közeljövőbeli emelkedésére nem számít, a tárolók töltöttsége és az ipari fogyasztók költségei azonban továbbra is figyelmet igényelnek.",
+  "content_hu": "• **A téli ellátás biztosított** Bușoi szerint a Transgaz szakembereinek előrejelzése alapján a hidegebb időszakban is elegendő gáz áll rendelkezésre, és nincs jele annak, hogy Románia kimerítené készleteit vagy tárolói tartalékait.\n\n• **A tárolók töltöttsége** December 9-én a romániai gáztárolók körülbelül 74 százalékon álltak. Három nappal korábban a kormány még mintegy 77 százalékos töltöttséget jelzett; az akkori uniós átlag 62 százalék volt. A fogyasztás a hőmérséklet csökkenésével nőtt, a készletek pedig alacsonyabbak voltak az előző évinél.\n\n• **A lakossági árak nem emelkednek várhatóan** A miniszter a háztartásoknál, köztük a távfűtésre kapcsolt fogyasztóknál sem látott közeli gázáremelési kockázatot. Az árváltozások nagyobb nyomást gyakorolnak az ipari felhasználókra.\n\n• **Energetikai egyeztetés a héten** Bușoi a hétre, várhatóan csütörtökre hívott össze megbeszélést, amelyen a villamosenergia- és a földgázellátás helyzetét tekintik át. A korábban bejelentett rendszeres egyeztetéseken a Transelectrica és a Transgaz szakértői is részt vesznek.\n\n• **A drágulás lehetséges okai** Bușoi az uniós energiaárakra ható tényezők között a földgáz magas árát és a Hormuzi-szoros lezárását nevezte meg. A magas energiaköltségeket továbbra is jelentős kihívásnak tartja.\n\n• **Támogatás és új termelőkapacitások** A kormány megduplázta a sérülékeny fogyasztóknak szánt téli villanyszámla-támogatást, és gyorsítaná az új energiatermelő kapacitások bekapcsolását.\n\n• **Árfelügyelet és fogyasztóvédelem** A miniszter napi kapcsolatot tervez az ANRE-vel és a Versenytanáccsal az árak, illetve az előírások betartásának követésére. Korábban azt mondta, hogy nem talált piaci spekulációra utaló bizonyítékot, miközben január 1-jétől egyes fogyasztók kilowattóránként 2 lejnél magasabb ajánlatokat kaptak. Felvetette azt is, hogy a legalább két hónapra leállított atomreaktorok hozzájárulhattak az áremelkedéshez; célként jelölte meg az indokolatlan nyereség és a tisztességtelenül továbbhárított költségek visszaszorítását.",
+  "title_ro": "Bușoi: stocurile de gaze ale României acoperă necesarul de iarnă",
+  "lead_ro": "Ministrul Energiei, Cristian Bușoi, a declarat că, potrivit estimărilor specialiștilor Transgaz, România nu riscă să își epuizeze rezervele de gaze în perioada rece. El nu anticipează o scumpire a gazelor pentru populație în viitorul apropiat, însă nivelul stocurilor și costurile suportate de industrie rămân subiecte de urmărit.",
+  "content_ro": "• **Aprovizionarea pentru iarnă este asigurată** Bușoi a afirmat că evaluările experților Transgaz indică suficiente gaze pentru perioada cu temperaturi scăzute și că nu există semne privind epuizarea rezervelor sau a stocurilor din depozite.\n\n• **Gradul de umplere a depozitelor** La 9 decembrie, depozitele de gaze din România erau ocupate în proporție de aproximativ 74%. Cu trei zile înainte, Guvernul raportase circa 77%, în timp ce media Uniunii Europene era de 62%. Consumul a crescut odată cu scăderea temperaturilor, iar rezervele erau sub nivelul din anul precedent.\n\n• **Nu se preconizează scumpiri pentru populație** Ministrul nu a indicat un risc iminent de creștere a prețurilor la gaze pentru gospodării, inclusiv pentru cele racordate la sistemele centralizate de încălzire. Presiunea prețurilor este mai mare pentru consumatorii industriali.\n\n• **Discuții despre energie în această săptămână** Bușoi a anunțat o reuniune pentru această săptămână, cel mai probabil joi, în care vor fi analizate sectorul electricității și cel al gazelor naturale. La întâlnirile periodice anunțate anterior urmează să participe și specialiști de la Transelectrica și Transgaz.\n\n• **Factori care pot influența scumpirile** Printre cauzele prețurilor ridicate la energie în UE, Bușoi a menționat costul mare al gazelor și închiderea Strâmtorii Hormuz. El consideră că nivelul ridicat al costurilor energetice rămâne o provocare importantă.\n\n• **Ajutoare și noi capacități de producție** Guvernul a dublat sprijinul acordat pe timpul iernii la plata facturilor de electricitate pentru consumatorii vulnerabili și urmărește accelerarea punerii în funcțiune a unor noi capacități de producție.\n\n• **Monitorizarea prețurilor și protecția consumatorilor** Ministrul intenționează să țină legătura zilnic cu ANRE și Consiliul Concurenței pentru a urmări evoluția prețurilor și respectarea regulilor. Anterior, el a spus că nu identificase dovezi de speculă pe piață, deși, de la 1 ianuarie, unii consumatori au primit oferte de peste 2 lei pe kilowatt-oră. Bușoi a menționat și posibilitatea ca oprirea unor reactoare nucleare pentru cel puțin două luni să fi contribuit la scumpiri și a indicat drept obiective limitarea profiturilor nejustificate și a costurilor transferate incorect către consumatori."
+ },
+ {
+  "group_id": "group_42b09f21c9",
+  "tags": [
+   "romania",
+   "bulgaria",
+   "giurgiu",
+   "dunai-hid"
+  ],
+  "category": "Általános",
+  "image": "https://www.g4media.ro/wp-content/uploads/2026/10/INSTANT_4_COTROCENI_VICTORIA_014_INQUAM_Photos_Octav_Ganea-scaled.jpg",
+  "is_synthesized": true,
+  "sources_count": 7,
+  "sources": [
+   {
+    "source": "G4Media",
+    "title": "Prim-ministrul român Luca Niculescu se întâlnește luni cu premierul Bulgariei, Rumen Radev",
+    "link": "https://www.g4media.ro/prim-ministrul-roman-luca-niculescu-se-intalneste-luni-cu-premierul-bulgariei-rumen-radev.html"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Luca Niculescu se întâlnește luni cu premierul Bulgariei, în cadrul unei vizite de lucru la Giurgiu și Ruse",
+    "link": "https://www.mediafax.ro/politic/luca-niculescu-se-intalneste-luni-cu-premierul-bulgariei-in-cadrul-unei-vizite-de-lucru-la-giurgiu-si-ruse-23859130"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Luca Niculescu se întâlnește luni cu premierul Bulgariei. Ce subiecte vor aborda cei doi oficiali",
+    "link": "https://stirileprotv.ro/stiri/international/luca-niculescu-se-intalneste-luni-cu-premierul-bulgariei-ce-subiecte-vor-aborda-cei-doi-oficiali.html"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Luca Niculescu se întâlnește astăzi cu omologul său bulgar, Rumen Radev. Întrevederi la Giurgiu şi Ruse",
+    "link": "https://www.mediafax.ro/politic/luca-niculescu-se-intalneste-astazi-cu-omologul-sau-bulgar-rumen-radev-intrevederi-la-giurgiu-si-ruse-23859366"
+   },
+   {
+    "source": "News.ro",
+    "title": "Premierul Luca Niculescu se întâlneşte luni cu omologul său bulgar, Rumen Radev / Cei doi şefi de Guvern vor avea întrevederi la Giurgiu şi Ruse şi vor susţine o conferinţă de presă comună",
+    "link": "https://www.news.ro/politic-intern/premierul-luca-niculescu-se-intalneste-luni-cu-omologul-sau-bulgar-rumen-radev-cei-doi-sefi-de-guvern-vor-avea-intrevederi-la-giurgiu-si-ruse-si-vor-sustine-o-conferinta-de-presa-comuna-1922401514002026120623053102"
+   },
+   {
+    "source": "Digi24",
+    "title": "Premierul Luca Niculescu s-a întâlnit la Giurgiu cu omologul său bulgar, Rumen Radev",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/premierul-luca-niculescu-s-a-intalnit-la-giurgiu-cu-omologul-sau-bulgar-rumen-radev-4078845"
+   },
+   {
+    "source": "Adevărul",
+    "title": "Premierii României și Bulgariei, întâlnire de o parte și de alta a Dunării. Ce se află pe agenda discuțiilor dintre Luca Niculescu și Rumen Radev",
+    "link": "https://adevarul.ro/politica/premierii-romaniei-si-bulgariei-intalnire-de-o-2578812.html"
+   }
+  ],
+  "published_at": 1797251766,
+  "title_hu": "Niculescu és Radev a dunai közlekedési kapcsolatokról tárgyalt",
+  "lead_hu": "Luca Niculescu román és Rumen Radev bolgár kormányfő december 14-én Giurgiuban, majd Ruszéban találkozott. A megbeszéléseken a közlekedési összeköttetések, a gazdasági kapcsolatok és a fekete-tengeri biztonság is napirendre került; a giurgiui megyei tanács elnöke egy új Duna-híd ügyét is felvetette.",
+  "content_hu": "• **Giurgiui program** Niculescu 11 órakor a megyei tanács épületében parlamenti képviselőkkel és helyi tisztségviselőkkel egyeztetett. Radevet 11:45-kor fogadta a városházán, ahol a két kormányfő szűkebb körű találkozója után 12:20-tól a hivatalos küldöttségek munkalunch keretében tárgyaltak.\n\n• **A tárgyalások témái** A felek a két ország közlekedési kapcsolatainak fejlesztéséről, a gazdasági együttműködés erősítéséről és a fekete-tengeri biztonságról egyeztettek.\n\n• **Román küldöttség és helyi résztvevők** Niculescut Ștefan-Ovidiu Popa közlekedési és infrastrukturális miniszter, Alexandru Stoica fejlesztési miniszter, Clara Staicu külügyi államtitkár, valamint a miniszterelnöki hivatal és a helyi hatóságok képviselői kísérték. Az eseményen jelen volt többek között Adrian Anghelescu polgármester, Ionel Muscalu alpolgármester, giurgiui parlamenti képviselők és Ion Ghimpeţeanu prefektus is.\n\n• **Új Duna-híd és autópályák** Toma Petcu, a Giurgiu megyei tanács elnöke arra kérte Niculescut, hogy bolgár partnerével is vesse fel egy második Duna-híd megépítését. Azt is szorgalmazta, hogy gyorsítsák fel a Bukarest–Giurgiu autópálya terveit, és oldják fel a Bukarest–Alexandria autópálya finanszírozási kötelezettségvállalásainak akadályait; az utóbbi útvonal közel 60 százaléka Giurgiu megyén haladna át.\n\n• **Hristo Botev emlékműve** A két kormányfő 13:30-kor koszorút helyezett el a giurgiui kikötőkapitányságnál található, a bolgár költőnek és forradalmárnak emléket állító tábláknál.\n\n• **Ruszéi tárgyalások és sajtótájékoztató** A delegációk 14:15-től a Ruszéi Regionális Történeti Múzeumban folytatták a megbeszéléseket. Niculescu és Radev 15:05-kor közös sajtótájékoztatót tartott, amely után Gabriela Dimitrova, a várnai N. Vaptsarov Tengerészeti Akadémia, valamint Ioan Radu Dumitru, a bukaresti Közgazdaságtudományi Akadémia hallgatója is beszédet mondott.\n\n• **Előzmény** A találkozóra kevesebb mint két héttel azután került sor, hogy Iliana Iotova bolgár államfő december 2-án Bukarestbe látogatott. Akkor a román–bolgár együttműködésről, a NATO- és EU-egyeztetésről, valamint a fekete-tengeri tengeri biztonsági központ mielőbbi működéséről is szó esett.",
+  "title_ro": "Niculescu și Radev au discutat despre legăturile de transport peste Dunăre",
+  "lead_ro": "Premierii Luca Niculescu și Rumen Radev s-au întâlnit pe 14 decembrie la Giurgiu, apoi la Ruse. Pe agenda discuțiilor s-au aflat transporturile, relațiile economice și securitatea la Marea Neagră, iar președintele Consiliului Județean Giurgiu a propus abordarea unui nou pod peste Dunăre.",
+  "content_ro": "• **Programul de la Giurgiu** Luca Niculescu a discutat de la ora 11.00 cu parlamentari și reprezentanți ai administrației locale, la sediul Consiliului Județean. La ora 11.45 l-a primit pe Rumen Radev la Primărie, unde întrevederea restrânsă a fost urmată, de la 12.20, de un dejun de lucru cu delegațiile oficiale.\n\n• **Temele întâlnirii** Cei doi premieri au abordat dezvoltarea conexiunilor de transport dintre țări, intensificarea relațiilor economice și securitatea la Marea Neagră.\n\n• **Delegația română și participanții locali** Din echipa română au făcut parte ministrul Transporturilor și Infrastructurii, Ștefan-Ovidiu Popa, ministrul Dezvoltării, Alexandru Stoica, secretarul de stat în MAE Clara Staicu, precum și reprezentanți ai Cancelariei Prim-Ministrului și ai autorităților locale. La eveniment au fost prezenți, între alții, primarul Adrian Anghelescu, viceprimarul Ionel Muscalu, parlamentari de Giurgiu și prefectul Ion Ghimpețeanu.\n\n• **Un nou pod și proiecte de autostradă** Toma Petcu, președintele Consiliului Județean Giurgiu, i-a cerut lui Niculescu să discute cu omologul bulgar despre construirea unui al doilea pod peste Dunăre. El a susținut și accelerarea proiectului autostrăzii București–Giurgiu, precum și deblocarea angajamentelor de finanțare pentru autostrada București–Alexandria, al cărei traseu ar urma să traverseze județul în proporție de aproape 60%.\n\n• **Omagiu adus lui Hristo Botev** La ora 13.30, cei doi premieri au depus coroane la ansamblul de plăci memoriale de lângă Căpitănia Portului Giurgiu, dedicat poetului și revoluționarului bulgar.\n\n• **Discuții la Ruse și conferință de presă** Delegațiile au reluat discuțiile la ora 14.15, la Muzeul Regional de Istorie din Ruse. Niculescu și Radev au susținut o conferință de presă comună la 15.05, după care au vorbit Gabriela Dimitrova, studentă la Academia Navală „N. Vaptsarov” din Varna, și Ioan Radu Dumitru, student la Academia de Studii Economice din București.\n\n• **Contextul întâlnirii** Vizita a avut loc la mai puțin de două săptămâni după deplasarea la București, din 2 decembrie, a președintei Bulgariei, Iliana Iotova. Atunci au fost discutate cooperarea dintre România și Bulgaria, coordonarea în NATO și UE și operaționalizarea centrului de securitate maritimă de la Marea Neagră."
+ },
+ {
+  "group_id": "group_a2fbb47325",
+  "tags": [
+   "portugalia",
+   "romania",
+   "ukrajna",
+   "europai-biztonsag"
+  ],
+  "category": "Általános",
+  "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEzJTJGMzEyNDY1OV8zMTI0/NjU5XzIwMjYtMTItMTMtOTQzNy5qcGcm/aGFzaD1kNDdiZjI2ZDdkNjE3MzA0OWMyOWRkOWE5NWJjZDZkYw==.jpg",
+  "is_synthesized": true,
+  "sources_count": 19,
+  "sources": [
+   {
+    "source": "G4Media",
+    "title": "Președintele Nicușor Dan a anunțat că a invitat Portugalia să participe la viitorul hub de securitate de la Marea Neagră",
+    "link": "https://www.g4media.ro/presedintele-nicusor-dan-a-anuntat-ca-a-invitat-portugalia-sa-participe-la-viitorul-hub-de-securitate-de-la-marea-neagra.html"
+   },
+   {
+    "source": "Digi24",
+    "title": "România a invitat Portugalia să participe la hub-ul de securitate de la Marea Neagră. Președintele portughez, primit de Nicușor Dan",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/presedintele-portugaliei-ajunge-astazi-in-romania-discutii-la-cotroceni-si-vizita-la-trupele-aliate-de-la-caracal-4077275"
+   },
+   {
+    "source": "News.ro",
+    "title": "Preşedintele Nicuşor Dan, după discuţiile cu preşedintele Portugaliei: Am vorbit de viitorul hub de securitate la Marea Neagră şi am transmis invitaţia de participare a părţii portugheze în acest hub, cu experienţa maritimă pe care o au",
+    "link": "https://www.news.ro/politic-intern/presedintele-nicusor-dan-dupa-discutiile-presedintele-portugaliei-vorbit-viitorul-hub-securitate-marea-neagra-transmis-invitatia-participare-partii-portugheze-acest-hub-experienta-maritima-au-1922403813252026121823052806"
+   },
+   {
+    "source": "Maszol",
+    "title": "Portugália besegít a tervezett fekete-tengeri biztonsági központ munkájában",
+    "link": "https://maszol.ro/belfold/Portugalia-besegit-a-tervezett-fekete-tengeri-biztonsagi-kozpont-munkajaban"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Președintele Portugaliei, la București: Trupele noastre de la Caracal sunt aici pentru a apăra pacea",
+    "link": "https://www.mediafax.ro/politic/presedintele-portugaliei-la-bucuresti-trupele-noastre-de-la-caracal-sunt-aici-pentru-a-apara-pacea-23859195"
+   },
+   {
+    "source": "Adevărul",
+    "title": "Premieră la Târgul de Crăciun din Craiova: președintele Portugaliei a vizitat orașul și a admirat Tărâmul Elfilor. Ce cadou a primit",
+    "link": "https://adevarul.ro/politica/premiera-la-targul-de-craciun-din-craiova-2578784.html"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Președintele Portugaliei, la Târgul de Crăciun din Craiova. De ce a oprit la standul Universității Craiova și ce cadouri a primit?",
+    "link": "https://www.mediafax.ro/politic/presedintele-portugaliei-la-targul-de-craciun-din-craiova-de-ce-a-oprit-la-standul-universitatii-craiova-si-ce-cadouri-a-primit-23859269"
+   },
+   {
+    "source": "News.ro",
+    "title": "Lia Olguţa Vasilescu: Preşedintele Portugaliei a vizitat Craiova, astăzi. A mers, împreună cu toată delegaţia care îl însoţeşte, în cel mai frumos Târg de Crăciun din Europa",
+    "link": "https://www.news.ro/politic-intern/lia-olguta-vasilescu-presedintele-portugaliei-a-vizitat-craiova-astazi-a-mers-impreuna-cu-toata-delegatia-care-il-insoteste-in-cel-mai-frumos-targ-de-craciun-din-europa-1922402413072026122223053247"
+   },
+   {
+    "source": "G4Media",
+    "title": "FOTO Președintele Portugaliei a mers la târgul de Crăciun din Craiova. El e în drum spre Caracal, unde va vizita luni baza în care staționează militari portughezi",
+    "link": "https://www.g4media.ro/foto-presedintele-portugaliei-a-mers-la-targul-de-craciun-din-craiova-el-e-in-drum-spre-caracal-unde-va-vizita-luni-baza-in-care-stationeaza-militari-portughezi.html"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "Preşedintele Portugaliei, în vizită la Târgul de Crăciun de la Craiova. Lia Olguţa Vasilescu: „Ne-am simțit foarte onorați”",
+    "link": "https://hotnews.ro/presedintele-portugaliei-in-vizita-la-targul-de-craciun-de-la-craiova-lia-olguta-vasilescu-ne-am-simtit-foarte-onorati-2431000"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Primul președinte care a vizitat Târgul de Crăciun din Craiova. Ce cadou a primit",
+    "link": "https://stirileprotv.ro/stiri/politic/presedintele-portugaliei-a-vizitat-targul-de-craciun-din-craiova-este-prima-vizita-a-unui-sef-de-stat.html"
+   },
+   {
+    "source": "GSP - Gazeta Sporturilor",
+    "title": "Invitat de gală la Târgul de Crăciun: șeful țării l-a făcut pe Coelho să zâmbească, apoi a primit medalia de campion la Craiova",
+    "link": "https://www.gsp.ro/fotbal/liga-1/invitat-surpriza-la-targul-de-craciun-presedintele-tarii-a-primit-medalia-de-campion-la-craiova-1008913.html"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Președintele Portugaliei, la Caracal: Am dorit să vin la Caracal de Crăciun pentru a vă transmite o îmbrățișare / Cel mai mare contingent militar portughez desfășurat vreodată",
+    "link": "https://www.mediafax.ro/politic/presedintele-portugaliei-la-caracal-am-dorit-sa-vin-la-caracal-de-craciun-pentru-a-va-transmite-o-imbratisare-cel-mai-mare-contingent-militar-portughez-desfasurat-vreodata-23859463"
+   },
+   {
+    "source": "Digi24",
+    "title": "Preşedintele Portugaliei a vizitat Târgul de Crăciun de la Craiova",
+    "link": "https://www.digi24.ro/stiri/presedintele-portugaliei-a-vizitat-targul-de-craciun-de-la-craiova-4077967"
+   },
+   {
+    "source": "News.ro",
+    "title": "Preşedintele Portugaliei: Portugalia şi România se află la extremităţi geografice opuse ale Uniunii Europene, însă sunt apropiate prin rădăcinile lor culturale, prin valorile democratice şi prin voinţa de a construi o Europă mai puternică, mai sigură şi",
+    "link": "https://www.news.ro/externe/presedintele-portugaliei-portugalia-romania-afla-extremitati-geografice-opuse-uniunii-europene-insa-apropiate-radacinile-culturale-valorile-democratice-vointa-construi-europa-puternica-sigura-unita-1922403914482026121123054127"
+   },
+   {
+    "source": "RFI România",
+    "title": "Preşedintele Portugaliei: Războiul din Ucraina pune în dificultate întreaga Europă",
+    "link": "https://www.rfi.fr/ro/rom%C3%A2nia/20261214-pre%C5%9Fedintele-portugaliei-r%C4%83zboiul-din-ucraina-pune-%C3%AEn-dificultate-%C3%AEntreaga-europ%C4%83"
+   },
+   {
+    "source": "Săptămâna Financiară",
+    "title": "Președintele Portugaliei, la Caracal: militarii portughezi formează cel mai mare contingent al țării desfășurat vreodată",
+    "link": "https://www.sfin.ro/contingent-militar-portughez/"
+   },
+   {
+    "source": "Maszol",
+    "title": "A portugál elnök Caracalban: az ukrajnai háború egész Európát komoly kihívások elé állítja",
+    "link": "https://maszol.ro/belfold/A-portugal-elnok-Caracalban-az-ukrajnai-haboru-egesz-Europat-komoly-kihivasok-ele-allitja"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "Preşedintele Portugaliei, la Caracal: „În apărarea păcii, nu există clasa I sau clasa a II-a de cetăţeni europeni”",
+    "link": "https://hotnews.ro/presedintele-portugaliei-la-caracal-in-apararea-pacii-nu-exista-clasa-i-sau-clasa-a-ii-a-de-cetateni-europeni-2431531"
+   }
+  ],
+  "published_at": 1797251760,
+  "title_hu": "Seguro: Európa közös felelőssége a béke és a biztonság védelme",
+  "lead_hu": "António José Martins Seguro portugál elnök december 13-án Craiovában járt, másnap pedig Nicușor Dan román államfővel felkereste a caracali Olt 1. Kiképzőzászlóaljat. A katonáknál az ukrajnai háború egész Európát érintő hatásáról, a közös biztonsági felelősségről és a romániai portugál katonák szolgálatáról beszélt.",
+  "content_hu": "• **Craiovai látogatás:** Seguro december 13-án, a bukaresti tárgyalásokat követően érkezett Craiovába. Bejegyzést tett a város vendégkönyvébe, majd Lia Olguța Vasilescu polgármesterrel felkereste a karácsonyi vásárt. Vasilescu közlése szerint korábban nem látogatott el államfő a rendezvényre.\n\n• **Ajándékok a klubtól:** Az Universitatea Craiova képviselői mezt, sálat és bajnoki érmet adtak át a portugál elnöknek. Az ajándékokat Filipe Coelho edző, Mário Felgueiras sportigazgató, valamint Samuel Teles és João Lameira játékos nyújtotta át. A klub küldöttsége már a repülőtéren is fogadta Seguro-t.\n\n• **Látogatás Caracalban:** December 14-én Seguro és Nicușor Dan a caracali Olt 1. Kiképzőzászlóaljhoz látogatott, ahol román, portugál és észak-macedón katonák szolgálnak. A portugál elnököt katonai tiszteletadással fogadták; a zenekar a két ország himnuszát és a román hadsereg fogadódalát játszotta. Seguro románul köszöntötte a katonákat, majd karácsonyi jókívánságait fejezte ki nekik és családtagjaiknak.\n\n• **A portugál egység szerepe:** Seguro szerint a Romániában állomásozó kontingens Portugália eddigi legnagyobb külföldön szolgáló katonai egysége. Elnökként és a fegyveres erők főparancsnokaként ez volt az első alkalom, hogy külföldön állomásozó portugál katonákat keresett fel. A katonák mellett az otthon maradt hozzátartozók – köztük a házastársak, a szülők és a gyermekek – áldozatvállalását is méltatta.\n\n• **Közös európai biztonság:** Seguro a portugál katonák romániai jelenlétét a két ország barátsága, közös gyökerei és szövetségesi elkötelezettsége kifejezésének nevezte. Úgy fogalmazott, hogy a földrajzi távolság nem mérsékli a szolidaritást, és a béke védelme nem függ földrajzi határoktól. Szerinte az európai biztonság közös felelősség, ezért nincs első- és másodosztályú európai polgár; Románia biztonsága Portugália számára is fontos, a kelet-európaiak szabadsága pedig ugyanolyan értékes, mint a dél-európaiaké. A katonáknál az emberi jogok, az ENSZ Alapokmánya és a nemzetközi jog tiszteletének fontosságát is hangsúlyozta.\n\n• **Ukrajna és a NATO:** A két államfő megerősítette Ukrajna támogatását, és annak biztonságát az európai biztonság részeként tárgyalta. Seguro az ukrajnai háborút olyan konfliktusként jellemezte, amely nemcsak Romániát érinti, hanem egész Európát komoly kihívás elé állítja. Szóba került a NATO keleti szárnyának védelme és a tervezett fekete-tengeri biztonsági központ is; Dan portugál részvételt javasolt a központ munkájában.\n\n• **Kétoldalú kapcsolatok és oktatás:** A bukaresti egyeztetéseken gazdasági, kulturális és felsőoktatási együttműködésről, valamint a Portugáliában élő román közösségről is tárgyaltak. Dan köszönetet mondott Portugália támogatásáért, amelyet a marosvásárhelyi orvosi egyetem portugáliai kihelyezett tagozata kapott. Seguro román–portugál kétnyelvű oktatás bevezetését vetette fel, Dan pedig támogatta az elképzelést.\n\n• **Uniós kérdések:** A felek áttekintették az Európai Unió következő többéves költségvetését, a kohéziót, a versenyképességet és a biztonságot. Megvitatták a keleti és atlanti térségek szerepét, a technológiai hátrányban lévő tagállamok vállalatainak európai értékláncokba kapcsolását, Moldova uniós csatlakozását, valamint az ENSZ-en belüli együttműködést.",
+  "title_ro": "Seguro: apărarea păcii și securitatea Europei sunt responsabilități comune",
+  "lead_ro": "Președintele portughez António José Martins Seguro a vizitat Craiova pe 13 decembrie, iar în ziua următoare a mers împreună cu președintele român Nicușor Dan la Batalionul 1 Instrucție „Olt” din Caracal. El a vorbit despre impactul războiului din Ucraina asupra întregii Europe, despre responsabilitatea comună pentru securitate și despre misiunea militarilor portughezi din România.",
+  "content_ro": "• **Vizita la Craiova:** Seguro a ajuns la Craiova pe 13 decembrie, după întrevederile de la București. A semnat în cartea de onoare a orașului, apoi a vizitat târgul de Crăciun alături de primarul Lia Olguța Vasilescu. Potrivit edilului, niciun șef de stat nu mai vizitase anterior evenimentul.\n\n• **Daruri de la club:** Reprezentanții Universității Craiova i-au oferit președintelui portughez un tricou, un fular și o medalie de campion. Darurile au fost înmânate de antrenorul Filipe Coelho, directorul sportiv Mário Felgueiras și jucătorii Samuel Teles și João Lameira. Delegația clubului îl întâmpinase pe Seguro și la aeroport.\n\n• **Vizita de la Caracal:** Pe 14 decembrie, Seguro și Nicușor Dan au mers la Batalionul 1 Instrucție „Olt”, unde sunt dislocați militari români, portughezi și nord-macedoneni. Președintele portughez a fost primit cu onoruri militare, iar fanfara a interpretat imnurile celor două țări și marșul de întâmpinare al armatei române. Seguro i-a salutat pe militari în limba română și le-a transmis urări de Crăciun lor și familiilor acestora.\n\n• **Misiunea contingentului portughez:** Potrivit lui Seguro, contingentul aflat în România este cea mai mare unitate militară trimisă de Portugalia în străinătate. A fost prima vizită a președintelui la militari portughezi dislocați în afara țării, în calitatea sa de șef al statului și comandant suprem al forțelor armate. El a apreciat și contribuția rudelor rămase acasă, inclusiv a soților, părinților și copiilor militarilor.\n\n• **Securitate europeană comună:** Seguro a descris prezența militarilor portughezi în România drept o expresie a prieteniei dintre cele două țări, a rădăcinilor comune și a angajamentului față de aliați. În opinia sa, distanța geografică nu diminuează solidaritatea, iar apărarea păcii nu este limitată de granițe. Securitatea Europei este o responsabilitate comună, a spus el, iar cetățenii europeni nu pot fi împărțiți în categorii de rang diferit. Siguranța României contează și pentru Portugalia, iar libertatea oamenilor din estul Europei are aceeași valoare ca libertatea celor din sud. Președintele a subliniat și importanța respectării drepturilor omului, a Cartei ONU și a dreptului internațional.\n\n• **Ucraina și NATO:** Cei doi președinți au reafirmat sprijinul pentru Ucraina și au discutat securitatea acesteia ca parte a securității europene. Seguro a spus că războiul din Ucraina nu afectează doar România, ci reprezintă o provocare serioasă pentru întregul continent. Pe agendă s-au aflat și apărarea flancului estic al NATO și proiectul unui centru de securitate la Marea Neagră; Dan a propus participarea Portugaliei la activitatea acestuia.\n\n• **Relații bilaterale și educație:** Discuțiile de la București au vizat cooperarea economică, culturală și universitară, precum și comunitatea românească din Portugalia. Dan a mulțumit pentru sprijinul acordat de Portugalia filialei din această țară a universității de medicină din Târgu Mureș. Seguro a propus introducerea educației bilingve româno-portugheze, idee susținută de Dan.\n\n• **Dosare europene:** Cei doi lideri au analizat viitorul buget multianual al Uniunii Europene, coeziunea, competitivitatea și securitatea. Au discutat rolul regiunilor estice și atlantice, conectarea firmelor din statele cu decalaje tehnologice la lanțurile valorice europene, aderarea Republicii Moldova la UE și cooperarea în cadrul ONU."
+ },
+ {
+  "group_id": "group_ddcdafdc20",
+  "tags": [
+   "duna",
+   "serbia",
+   "levegominoseg",
+   "formaldehid",
+   "vizminoseg"
+  ],
+  "category": "Általános",
+  "image": "https://maszol.ro/resized/2026_December/13/cikk_duna_viz_roman_vizugy_fb.jpg",
+  "is_synthesized": true,
+  "sources_count": 11,
+  "sources": [
+   {
+    "source": "Maszol",
+    "title": "Szerbiai robbanások: Folyamatosan ellenőrzik Romániában a levegő és a Duna vizének minőségét",
+    "link": "https://maszol.ro/belfold/Szerbiai-robbanasok-Folyamatosan-ellenorzik-Romaniaban-a-levego-es-a-Duna-vizenek-minoseget"
+   },
+   {
+    "source": "Digi24",
+    "title": "Ultimele informații de la Ministerul Mediului privind calitatea aerului şi a apei Dunării după explozia din Serbia",
+    "link": "https://www.digi24.ro/stiri/actualitate/ministerul-mediului-noi-informatii-privind-calitatea-aerului-si-a-apei-dunarii-dupa-explozia-din-serbia-si-bulgaria-face-monitorizari-4077323"
+   },
+   {
+    "source": "Adevărul",
+    "title": "Ce au descoperit specialiștii în apa Dunării, după exploziile din Serbia. Primele rezultate ale analizelor făcute la intrarea fluviului în România",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/ce-au-descoperit-specialistii-in-apa-dunarii-dupa-2578681.html"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Exploziile din Serbia. Ministerul Mediului anunță rezultatele măsurătorilor privind calitatea aerului și a apei Dunării în România",
+    "link": "https://www.mediafax.ro/social/exploziile-din-serbia-ministerul-mediului-anunta-rezultatele-masuratorilor-privind-calitatea-aerului-si-a-apei-dunarii-in-romania-23859120"
+   },
+   {
+    "source": "G4Media",
+    "title": "Calitatea aerului şi a apei Dunării, monitorizată după exploziile din Serbia: primele analize nu indică semne de poluare",
+    "link": "https://www.g4media.ro/calitatea-aerului-si-a-apei-dunarii-monitorizata-dupa-exploziile-din-serbia-primele-analize-nu-indica-semne-de-poluare.html"
+   },
+   {
+    "source": "Mediatica.ro",
+    "title": "Nem mutattak ki rendkívüli szennyezést a Dunában a szerbiai robbanások után",
+    "link": "https://www.mediatica.ro/radio-koko-hirek/nem-mutattak-ki-rendkivuli-szennyezest-a-dunaban-a-szerbiai-robbanasok-utan"
+   },
+   {
+    "source": "News.ro",
+    "title": "EXPLOZII ÎN SERBIA - Concentraţie de formaldehidă peste limita admisă în apropierea uzinei din Barič. Autorităţile recomandă populaţiei să ţină ferestrele închise. Mortalitate piscicolă ridicată în râul Sava",
+    "link": "https://www.news.ro/externe/explozii-serbia-concentratie-formaldehida-peste-limita-admisa-apropierea-uzinei-baric-autoritatile-recomanda-populatiei-tina-ferestrele-inchise-mortalitate-piscicola-ridicata-raul-sava-1922401114082026120323053483"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Ministerul Mediului monitorizează situația după incidentele industriale din Serbia. Ce arată măsurătorile privind calitatea aerului și analizele apei Dunării la intrarea în România",
+    "link": "https://www.mediafax.ro/social/ministerul-mediului-monitorizeaza-situatia-dupa-incidentele-industriale-din-serbia-ce-arata-masuratorile-privind-calitatea-aerului-si-analizele-apei-dunarii-la-intrarea-in-romania-23859529"
+   },
+   {
+    "source": "News.ro",
+    "title": "ABA Jiu: Calitatea apei Dunării este monitorizată permanent la intrarea în România, iar primele analize nu indică semne de poluare accidentală / Probele sunt prelevate din 12 în 12 ore",
+    "link": "https://www.news.ro/social/aba-jiu-calitatea-apei-dunarii-este-monitorizata-permanent-la-intrarea-in-romania-iar-primele-analize-nu-indica-semne-de-poluare-accidentala-probele-sunt-prelevate-din-12-in-12-ore-1922402014242026121023054003"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Anunțul Ministerului Mediului după exploziile din Serbia. Analize privind apa și aerul din România",
+    "link": "https://stirileprotv.ro/stiri/actualitate/anuntul-ministerului-mediului-dupa-exploziile-din-serbia-analize-privind-apa-si-aerul-din-romania.html"
+   },
+   {
+    "source": "Adevărul",
+    "title": "Măsuri de urgență la graniță: România verifică din nou aerul și apa după exploziile din Serbia",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/masuri-de-urgenta-la-granita-romania-verifica-din-2578894.html"
+   }
+  ],
+  "published_at": 1797251654,
+  "title_hu": "Nem jeleztek veszélyt a romániai mérések a szerbiai robbanások után",
+  "lead_hu": "A romániai levegőmérő állomások továbbra sem mutatnak határérték-túllépést, a Dunából vett minták pedig nem utalnak rendkívüli szennyezésre. A hatóságok folytatják az ellenőrzést, miközben a szerbiai Mislođinban a megengedettnél magasabb formaldehidszintet mértek.",
+  "content_hu": "• **Romániai levegővizsgálatok:** A szerb határ közelében működő két romániai mérőállomás adatai a jogszabályi határokon belül maradtak; a méréseket folyamatosan figyelik. Natalia Intotero környezetvédelmi miniszter szerint az eddigi eredmények nem jeleznek romániai veszélyt, és változás esetén időben tájékoztatják a lakosságot.\n\n• **Szél- és időjárás-előrejelzés:** Barič térségében az előrejelzés szerint 11 és 20 óra között északnyugati szél fújt délkelet felé, óránként 10–20 kilométeres sebességgel, legfeljebb 30 kilométeres széllökésekkel. Ez nem kedvezett annak, hogy a füst közvetlenül Románia felé terjedjen; felhős időt és 1–3 milliméteres, átmeneti esőt is vártak.\n\n• **Dunai minták:** A Baziașnál december 13-án reggel fél nyolckor vett vízminta jól oxigénezett vizet mutatott, a fő fizikai-kémiai mutatók nem jeleztek aggodalomra okot adó eltérést. A mosószerek, fenolok és a vizsgált nehézfémek többségének mennyisége a laboratóriumi módszerek mérési határa alatt volt; az elemzések nem utaltak véletlen szennyezésre, és nem indokoltak vízhasználati korlátozást.\n\n• **Újabb vízellenőrzés:** A román vízügyi hatóságok reggelente, 7:30-tól vesznek mintát. December 14-én ugyancsak ebben az időpontban újabb mintavételt végeztek Baziașnál, az eredményeket későbbre várták. A december 12-i vizsgálatban megfelelő oxigénszintet, valamint a kőolajszármazékok, fenolok, cianidok és a legtöbb vizsgált nehézfém esetében a kimutatási határ alatti értékeket mértek.\n\n• **Hatósági együttműködés:** Románia a Duna-medencei véletlen szennyezések riasztási rendszerén keresztül Szerbiával és Bulgáriával is egyeztet, a víz- és levegővizsgálatok pedig a Baričban és Kragujevacban történt ipari incidensek után is folytatódnak.\n\n• **Formaldehid Mislođinban:** A belgrádi közegészségügyi intézet 24 órás mérési átlaga köbméterenként 121,1 mikrogramm volt, 21,1 százalékkal a megengedett érték fölött. A szakértők a Baričban működő fegyvergyár közelében történt robbanásokat és tüzet tartják a szennyezés valószínű okának; acroleint és benzolt Mislođinban nem mutattak ki.\n\n• **Lakossági óvintézkedések:** A helyieknek azt tanácsolták, hogy a formaldehidszint mérséklődéséig lehetőleg maradjanak bent, és tartsák zárva az ablakokat. A koncentráció átmeneti szem- és felső légúti irritációt válthat ki, főként az érzékenyebb embereknél.\n\n• **Ivóvíz és halpusztulás:** A belgrádi közüzemi hálózatból származó vizet ihatónak nyilvánították. Obrenovac vizsgált vízmintái megfeleltek az előírásoknak, de elővigyázatosságból a helyi víz fogyasztását és főzésre való használatát továbbra sem ajánlották. A Szávában tömeges halpusztulást észleltek, a tetemek eltávolítását megkezdték, a lakosokat pedig arra kérték, hogy halat szaküzletből vásároljanak.",
+  "title_ro": "Măsurătorile din România nu indică un pericol după exploziile din Serbia",
+  "lead_ro": "Stațiile românești de monitorizare a aerului nu au înregistrat depășiri ale limitelor legale, iar probele prelevate din Dunăre nu arată indicii de poluare accidentală. Verificările continuă, în timp ce la Mislođin, în Serbia, a fost măsurată o concentrație de formaldehidă peste nivelul admis.",
+  "content_ro": "• **Măsurători ale aerului în România:** Datele celor două stații aflate în apropierea graniței cu Serbia au rămas în limitele legale, iar autoritățile le urmăresc în continuare. Ministrul Mediului, Natalia Intotero, a declarat că rezultatele de până acum nu indică un pericol pentru România și că populația va fi informată dacă situația se modifică.\n\n• **Prognoza vântului și a vremii:** Pentru zona Barič, prognoza a indicat, între orele 11:00 și 20:00, vânt dinspre nord-vest spre sud-est, cu viteze de 10–20 km/h și rafale de cel mult 30 km/h. Direcția nu favoriza transportul direct al fumului spre România; erau așteptate cer înnorat și ploi trecătoare de 1–3 mm.\n\n• **Probe din Dunăre:** Mostra prelevată la Baziaș pe 13 decembrie, la ora 07:30, a indicat o apă bine oxigenată, fără abateri îngrijorătoare ale principalilor parametri fizico-chimici. Detergenții, fenolii și majoritatea metalelor grele analizate au avut valori sub limita de cuantificare a metodelor de laborator; rezultatele nu au semnalat o poluare accidentală și nici nu au impus restricții privind folosirea apei.\n\n• **O nouă verificare a apei:** Autoritățile române prelevează probe în fiecare dimineață, începând cu ora 07:30. O nouă recoltare a fost făcută la Baziaș pe 14 decembrie, la aceeași oră, iar rezultatele urmau să fie comunicate ulterior. Analizele din 12 decembrie au indicat un nivel adecvat de oxigen și valori sub limita de detecție pentru derivații petrolieri, fenoli, cianuri și majoritatea metalelor grele verificate.\n\n• **Cooperarea autorităților:** Prin sistemul de alertă pentru poluări accidentale din bazinul Dunării, România face schimb de informații cu Serbia și Bulgaria. Supravegherea apei și a aerului continuă după incidentele industriale din Barič și Kragujevac.\n\n• **Formaldehidă la Mislođin:** Media înregistrată pe 24 de ore de institutul de sănătate publică din Belgrad a fost de 121,1 micrograme pe metru cub, cu 21,1% peste limita admisă. Specialiștii consideră că exploziile și incendiul din apropierea fabricii de armament din Barič sunt cauza probabilă; la Mislođin nu au fost detectate acroleină sau benzen.\n\n• **Recomandări pentru locuitori:** Până la scăderea nivelului de formaldehidă, oamenilor din zonă li s-a recomandat să stea, pe cât posibil, în interior și să țină ferestrele închise. Concentrația măsurată poate provoca iritații trecătoare ale ochilor și căilor respiratorii superioare, mai ales persoanelor sensibile.\n\n• **Apa potabilă și mortalitatea piscicolă:** Apa din rețeaua publică a Belgradului a fost declarată potabilă. Probele analizate la Obrenovac au respectat normele, însă, ca măsură de precauție, apa locală nu era recomandată pentru băut sau gătit. În râul Sava a fost observată mortalitate piscicolă în masă, îndepărtarea peștilor morți a început, iar locuitorilor li s-a recomandat să cumpere pește din magazine specializate."
+ },
+ {
   "group_id": "group_6ce227a688",
   "tags": [
    "nyaradszereda",
@@ -201,58 +719,6 @@
   "title_ro": "Directorul fabricii din Barič spune că în apropiere au fost ridicate construcții fără respectarea distanțelor de siguranță",
   "lead_ro": "Stanoje Biočanin, directorul uzinei Prva Iskra, afirmă că a sesizat de-a lungul anilor autoritățile în legătură cu imobile construite în apropierea fabricii fără respectarea distanțelor de siguranță. El nu cunoaște cauza exploziilor, care au provocat 14 decese, și consideră că uzina ar trebui reconstruită într-un alt loc.",
   "content_ro": "• **Paisprezece persoane au murit:** Potrivit ministrului sârb de interne, Ivica Dačić, acesta este bilanțul exploziilor de la uzina Prva Iskra din Barič.\n\n• **Peste 700 de persoane au primit îngrijiri:** Datele ministerului sârb al sănătății arată că atât de mulți oameni au fost tratați în spitalele din Belgrad. Printre cei decedați s-a numărat și un pompier.\n\n• **Directorul spune că a semnalat construcțiile din apropiere:** Stanoje Biočanin a declarat pentru Kurir că, de-a lungul anilor, a informat autoritățile despre clădiri ridicate lângă uzină fără respectarea distanțelor de siguranță. El nu știe ce a declanșat exploziile și a lăsat stabilirea cauzei în sarcina anchetatorilor.\n\n• **Pentru reconstrucție ar fi necesar un alt amplasament:** Biočanin consideră că uzina trebuie refăcută într-o altă locație. Directorul a spus că se așteaptă să fie tras la răspundere pentru dezastru. Referindu-se la o declarație din 2018, când descrisese cele 20 de hectare ale amplasamentului din Barič drept insuficiente, el a admis că o suprafață mai mare ar fi oferit condiții mai sigure, dar nu a indicat lipsa spațiului drept cauză a tragediei. Potrivit lui, problema există în industria de apărare încă din perioada iugoslavă.\n\n• **Autoritățile iau în calcul și ipoteza sabotajului:** Ministrul interimar al apărării, Bratislav Gašić, a precizat că ancheta este în desfășurare și că în uzină se aflau puțini angajați în momentul exploziilor. Instituțiile vor clarifica împrejurările și eventualele responsabilități; procuratura din Belgrad urmează să înceapă cercetările după ce vor fi asigurate condițiile necesare.\n\n• **Exploziile au început înainte de zori, iar locuitorii au fost evacuați:** Prima deflagrație s-a produs în jurul orei locale 3:30, fiind urmată de altele. Mai multe locuințe din apropiere au fost avariate, iar oamenii au fost evacuați din cauza riscului unor noi explozii și a extinderii incendiului. Echipele de intervenție au verificat duminică 330 de locuințe și au anunțat că vor continua controalele.\n\n• **Paza obiectivelor militare a fost întărită:** Autoritățile sârbe au sporit măsurile de securitate la unitățile militare și la cele din industria de apărare. Ele au afirmat că dispun de suficiente resurse pentru tratarea răniților și că nu au solicitat ajutor medical din străinătate.\n\n• **Traian Băsescu a avansat ipoteza unui act intenționat:** Fostul președinte român a declarat într-o emisiune televizată că, în opinia sa, exploziile ar putea fi rezultatul unui sabotaj de amploare, nu al unei defecțiuni tehnice. El a invocat sistemele de prevenire a avariilor folosite în fabricile moderne.\n\n• **Băsescu a susținut paza militară a fabricilor de armament din România:** El a sprijinit propunerea fostului ministru al apărării Radu Miruță ca armata, nu firmele private, să asigure securitatea acestor unități. Băsescu a prezentat fondurile SAFE drept o oportunitate pentru industria românească de apărare și a spus că România ar putea redeveni exportator de armament.\n\n• **Un analist a menționat mai mulți posibili autori:** Sandu Mateiu a declarat pentru Digi24 că, dacă a fost vorba despre sabotaj, acesta ar putea implica persoane din interior, Rusia sau Ucraina. În opinia sa, Moscova ar putea fi deranjată de muniția sârbească ajunsă în Ucraina prin intermediari; Rusia i-a transmis Belgradului în iunie că se opune acestor livrări."
- },
- {
-  "group_id": "group_0b51e6cbac",
-  "tags": [
-   "cristian-busoi",
-   "energie",
-   "gaze-naturale",
-   "preturi-energie"
-  ],
-  "category": "Általános",
-  "image": "https://maszol.ro/resized/2026_December/13/cikk_energia_aram_villany_szeleromu_napelem_Adobe_Stock.jpg",
-  "is_synthesized": true,
-  "sources_count": 6,
-  "sources": [
-   {
-    "source": "Maszol",
-    "title": "Az ország energiaellátása biztosított, de minden lehetséges helyzetre fel kell készülnünk",
-    "link": "https://maszol.ro/belfold/Az-orszag-energiaellatasa-biztositott-de-minden-lehetseges-helyzetre-fel-kell-keszulnunk"
-   },
-   {
-    "source": "Digi24",
-    "title": "Comandament energetic săptămânal și capacități noi de producție. Anunțul lui Cristian Bușoi despre securitatea energetică a României",
-    "link": "https://www.digi24.ro/stiri/economie/energie/comandament-energetic-saptamanal-si-capacitati-noi-de-productie-anuntul-lui-cristian-busoi-despre-securitatea-energetica-a-romaniei-4077473"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Cristian Bușoi, noul ministru al Energiei, anunță convocarea săptămânală a Comandamentului energetic. Ce spune despre prețurile la electricitate și gaze",
-    "link": "https://www.mediafax.ro/politic/cristian-busoi-noul-ministru-al-energiei-anunta-convocarea-saptamanala-a-comandamentului-energetic-ce-spune-despre-preturile-la-electricitate-si-gaze-23859162"
-   },
-   {
-    "source": "Adevărul",
-    "title": "Cristian Bușoi, noul ministru al Energiei, despre facturile tot mai mari la electricitate: „Nu este de acceptat să se profite pe spinarea consumatorilor”",
-    "link": "https://adevarul.ro/politica/cristian-busoi-noul-ministru-al-energiei-despre-2578826.html"
-   },
-   {
-    "source": "Săptămâna Financiară",
-    "title": "Cristian Bușoi: România nu riscă să rămână fără gaze, iar prețurile pentru casnici nu sunt așteptate să crească",
-    "link": "https://www.sfin.ro/stocurile-gaze-naturale/"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Cristian Bușoi dă asigurări: România nu riscă rămână fără gaze naturale și să epuizeze stocurile",
-    "link": "https://www.mediafax.ro/stirile-zilei/cristian-busoi-da-asigurari-romania-nu-risca-ramana-fara-gaze-naturale-si-sa-epuizeze-stocurile-23859578"
-   }
-  ],
-  "published_at": 1797249271,
-  "title_hu": "Bușoi szerint biztosított Románia gázellátása, és nem várható drágulás a háztartásoknak",
-  "lead_hu": "Cristian Bușoi energiaügyi miniszter szerint Romániában a hideg idő ellenére sem fenyeget gázhiány, és a lakossági gázárak emelkedése sem valószínű. A tárcavezető a héten, várhatóan csütörtökön energetikai egyeztetést tart az áram- és gázellátás helyzetéről.",
-  "content_hu": "• **Biztonságos gázellátás** A Transgaz szakértői becslései szerint Romániában a hideg időszakban sem kell attól tartani, hogy elfogynak a gázkészletek; jelenleg ellátási zavarra utaló jel sincs.\n\n• **Lakossági árak** Bușoi nem számít a háztartási gázárak emelkedésére. A magas árak inkább az ipari fogyasztóknak jelentenek gondot, a lakossági és távfűtéses háztartások fűtésszámláival kapcsolatban pedig nem jelzett problémát.\n\n• **Energetikai egyeztetés** A miniszter a héten, valószínűleg csütörtökön hív össze energetikai operatív egyeztetést, amelyen a villamosenergia- és földgázszektor helyzetét is áttekintik. A korábban bejelentett heti megbeszéléseken a Transelectrica és a Transgaz szakemberei is részt vesznek.\n\n• **Az árak háttere** Bușoi az uniós energiapiaci drágulás fő okai között a földgáz magas árát és a Hormuzi-szoros lezárását említette. A miniszter a magas energiaárakat továbbra is fontos kihívásnak tartja.\n\n• **Támogatás és új kapacitások** A kormány megduplázta a téli villanyszámla-támogatást a sérülékeny fogyasztóknak, és gyorsítaná az új energiatermelő kapacitások üzembe helyezését.\n\n• **Árfigyelés és fogyasztóvédelem** Bușoi napi kapcsolatot tervez az ANRE-vel és a Versenytanáccsal az árak és a szabályok betartásának követésére. Korábbi közlése szerint még nem látott bizonyítékot piaci spekulációra, ugyanakkor január 1-jétől egyes fogyasztók kilowattóránként 2 lejnél drágább ajánlatokat kaptak. Azt is felvetette, hogy a legalább két hónapra leállított atomreaktorok hozzájárulhattak az árak emelkedéséhez; célként jelölte meg az indokolatlan nyereség és a tisztességtelenül áthárított költségek visszaszorítását.",
-  "title_ro": "Bușoi spune că aprovizionarea cu gaze a României este sigură și nu estimează scumpiri pentru populație",
-  "lead_ro": "Ministrul Energiei, Cristian Bușoi, afirmă că România nu se confruntă cu riscul unei penurii de gaze nici în condiții de frig și că prețurile pentru gospodării nu ar urma să crească. În această săptămână, cel mai probabil joi, va avea loc o reuniune de lucru privind situația energiei electrice și a gazelor.",
-  "content_ro": "• **Aprovizionare cu gaze** Potrivit evaluărilor specialiștilor Transgaz, temperaturile scăzute nu ar trebui să ducă la epuizarea rezervelor României, iar în prezent nu există indicii privind dificultăți de aprovizionare.\n\n• **Prețuri pentru populație** Bușoi nu prevede o creștere a tarifelor la gaze pentru consumatorii casnici. Presiunea prețurilor este mai accentuată pentru industrie, iar ministrul nu a semnalat probleme legate de facturile la încălzire ale gospodăriilor, inclusiv ale celor conectate la termoficare centralizată.\n\n• **Reuniune energetică** În cursul săptămânii, probabil joi, ministrul va convoca o întâlnire de lucru pentru analiza sectorului electric și a celui al gazelor. La consultările săptămânale anunțate anterior participă și specialiști de la Transelectrica și Transgaz.\n\n• **Cauzele scumpirilor** Bușoi a indicat prețul ridicat al gazelor și închiderea Strâmtorii Ormuz printre factorii care contribuie la scumpirea energiei în Uniunea Europeană. El a descris nivelul prețurilor drept o provocare importantă.\n\n• **Sprijin și capacități noi** Guvernul a dublat ajutorul pentru facturile la electricitate din timpul iernii destinat consumatorilor vulnerabili și urmărește accelerarea punerii în funcțiune a unor noi capacități de producție.\n\n• **Monitorizarea pieței** Bușoi intenționează să păstreze legătura zilnică cu ANRE și Consiliul Concurenței pentru urmărirea tarifelor și a respectării regulilor. Potrivit unei declarații anterioare, nu avea informații care să confirme speculații pe piață, deși unii consumatori au primit, de la 1 ianuarie, oferte de peste 2 lei pentru un kilowatt-oră. El a mai afirmat că oprirea unor reactoare nucleare pentru cel puțin două luni ar fi putut contribui la creșterea prețurilor și a susținut limitarea profiturilor nejustificate și a costurilor transferate abuziv către consumatori."
  },
  {
   "group_id": "group_2d5db99b22",
@@ -457,73 +923,6 @@
   "content_ro": "• **Victoria lui Dinamo:** Formația bucureșteană a învins-o pe FC Voluntari cu 2-0 în deplasare. Musi a stabilit scorul final în minutul 90 și marcase și în partida de campionat câștigată anterior împotriva Oțelului.\n\n• **Rolul lui Cîrjan și Musi:** Fostul portar Mircea Bornescu a apreciat că Dinamo a devenit mai incisivă după ce Cătălin Cîrjan și Musi au intrat simultan pe teren, în minutul 75. Căpitanul Cîrjan a fost rezervă în două meciuri consecutive, după o serie de patru înfrângeri ale echipei; în acele partide, Diogo Pinto a evoluat pe postul său.\n\n• **Criticile lui Bornescu:** Fostul portar a spus că Cîrjan ar avea nevoie de încurajare și sprijin și a susținut că Dinamo este mai puternică atunci când ambii jucători sunt pe teren.\n\n• **Scandări rasiste:** Suporterii lui Dinamo au scandat lozinci rasiste la adresa Rapidului în partida cu FC Voluntari. Daniel Pancu, antrenorul Rapidului, a condamnat aceste manifestări și a cerut reguli pentru gestionarea unor astfel de incidente.\n\n• **Lupta pentru clasament și următorul meci:** Musi consideră că Dinamo poate rămâne în cursa cu Universitatea Craiova până la finalul sezonului. Pe 20 decembrie, Dinamo va juca împotriva Rapidului; Musi se așteaptă la o prestație concentrată și speră să primească mai multe minute de joc."
  },
  {
-  "group_id": "group_4b9d0933e6",
-  "tags": [
-   "romania",
-   "austeritate",
-   "kozszfera",
-   "egeszsegugy"
-  ],
-  "category": "Politika",
-  "image": "https://www.g4media.ro/wp-content/uploads/2021/11/243446203_416554916503731_3052725918263997465_n-e1636627354822.jpg",
-  "is_synthesized": true,
-  "sources_count": 9,
-  "sources": [
-   {
-    "source": "Săptămâna Financiară",
-    "title": "Draftul ordonanței pentru 2027: salarii și angajări înghețate la stat, accize mai mari și taxe pe bănci și energie până în 2028",
-    "link": "https://www.sfin.ro/ordonanta-fiscal-bugetara-2027/"
-   },
-   {
-    "source": "G4Media",
-    "title": "EXCLUSIV Economedia: Salariile bugetarilor, pensiile speciale și angajările la stat rămân înghețate, accizele cresc, taxele speciale pe bănci și energie se prelungesc până în 2028, plățile restanțe către magistrați se eșalonează pe cinci ani – Draft al ordonanței trenuleț",
-    "link": "https://www.g4media.ro/exclusiv-economedia-salariile-bugetarilor-pensiile-speciale-si-angajarile-la-stat-raman-inghetate-accizele-cresc-taxele-speciale-pe-banci-si-energie-se-prelungesc-pana-in-2028-platile-restante-ca.html"
-   },
-   {
-    "source": "Digi24",
-    "title": "Ce măsuri pregătește Guvernul pentru bugetul de anul viitor: cum arată primul draft al Ordonanței „Trenuleț”",
-    "link": "https://www.digi24.ro/stiri/economie/ce-masuri-pregateste-guvernul-pentru-bugetul-de-anul-viitor-cum-arata-primul-draft-al-ordonantei-trenulet-4078007"
-   },
-   {
-    "source": "Transtelex",
-    "title": "Jövőre is befagyasztaná a közalkalmazottak bérét és a gyerekpénzt a kormány, tíz megüresedő állásból egyet lehetne betölteni",
-    "link": "https://transtelex.ro/penzcsinalok/2026/12/14/kozalkalmazottak-bere-allasok-gyerekpenz-megszoritasok-tervezet"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Bugetarii rămân cu salariile înghețate și în 2027, angajările la stat se suspendă, iar taxele pentru bănci și energie se prelungesc. Ce prevede ordonanța trenuleț",
-    "link": "https://www.mediafax.ro/economic/bugetarii-raman-cu-salariile-inghetate-si-in-2027-angajarile-la-stat-se-suspenda-iar-taxele-pentru-banci-si-energie-se-prelungesc-ce-prevede-ordonanta-trenulet-23859368"
-   },
-   {
-    "source": "Adevărul",
-    "title": "Guvernul îngheață salariile bugetarilor și angajările la stat, crește accizele și prelungește taxele pentru bănci și energie. Ce se întâmplă cu alocațiile pentru copii",
-    "link": "https://adevarul.ro/economie/guvernul-ingheata-salariile-bugetarilor-si-2578853.html"
-   },
-   {
-    "source": "ProTV Stiri",
-    "title": "Salarii și sporuri înghețate, angajări suspendate la stat. Măsurile pregătite de Guvern pentru 2027 în ordonanța-trenuleț",
-    "link": "https://stirileprotv.ro/stiri/politic/salarii-si-sporuri-inghetate-angajari-suspendate-la-stat-masurile-pregatite-de-guvern-pentru-2027-in-ordonanta-trenulet.html"
-   },
-   {
-    "source": "News.ro",
-    "title": "FSSR respinge integral proiectul unei ordonanţe de Guvern care ar viza îngheţarea salariilor, a alocaţiilor şi a pensiilor speciale în 2027, dar şi suspendarea angajărilor la stat/ Sindicaliştii cer retragerea proiectului şi creşteri salariale",
-    "link": "https://www.news.ro/social/fssr-respinge-integral-proiectul-unei-ordonante-guvern-ar-viza-inghetarea-salariilor-alocatiilor-pensiilor-speciale-2027-suspendarea-angajarilor-stat-sindicalistii-cer-retragerea-proiectului-1922403214092026121323054303"
-   },
-   {
-    "source": "Ebihoreanul (Nagyvárad/Bihar)",
-    "title": "Tot cu austeritate: Guvernul vrea să păstreze înghețarea salariilor bugetarilor, a alocațiilor pentru copii și a indemnizațiilor de handicap, precum și suspendarea angajărilor la stat",
-    "link": "https://www.ebihoreanul.ro/stiri/tot-cu-austeritate-guvernul-vrea-sa-pastreze-inghetarea-salariilor-bugetarilor-a-alocatiilor-pentru-copii-si-a-indemnizatiilor-de-handicap-precum-si-suspendarea-angajarilor-la-stat-207339.html"
-   }
-  ],
-  "published_at": 1797247929,
-  "title_hu": "A közszférabeli befagyasztások ellen tiltakozik a román egészségügyi szakszervezet",
-  "lead_hu": "Egy december 11-i romániai rendelettervezet 2027-ben is befagyasztaná a közalkalmazotti béreket és több juttatást, valamint korlátozná az állami felvételeket. A Romániai Egészségügyi Szolidaritás Szövetsége a tervezet visszavonását és a közegészségügyi dolgozók béremelését követeli.",
-  "content_hu": "• **Bérek és juttatások** A december 11-i munkaváltozat szerint 2027-ben a közalkalmazotti alapbérek, pótlékok és a tisztségviselők juttatásai a 2026. decemberi szinten maradnának, azonos munkakör és munkafeltételek esetén. A tervezet a különnyugdíjak, a gyermekek után járó támogatások és a fogyatékossági ellátások emelését sem irányozza elő.\n\n• **A szakszervezet tiltakozása** A Romániai Egészségügyi Szolidaritás Szövetsége (FSSR) elutasítja a javaslatot, visszavonását kéri, és 2027. január 1-jétől béremelést sürget az állami egészségügy valamennyi dolgozójának. A szervezet szerint az intézkedés több mint 200 ezer közegészségügyi alkalmazott jövedelmét érintené; a szakszervezet közlése szerint nem vonták be a tervezet egyeztetésébe. Az FSSR úgy látja, hogy az ágazat dolgozói így már a harmadik egymást követő évben maradnának béremelés nélkül.\n\n• **Felvételi korlátozások** A közintézményeknél 2027-ben főszabály szerint szünetelne a betöltetlen állások pályázati vagy vizsgás betöltése. Kivételek vonatkozhatnak az egyedi álláshelyekre, az uniós finanszírozású projektekhez szükséges munkakörökre, valamint egyes oktatási és egészségügyi állásokra. Indokolt esetben, a költségvetési keret betartásával, a január 1-je után megüresedő állások legfeljebb tíz százaléka tölthető be.\n\n• **Túlóra és kilépéskori juttatások** A túlórát elsősorban szabadidővel ellentételeznék, amelyet 90 napon belül kellene kiadni. A jutalmak és bónuszok folyósítása továbbra is szünetelne; a nyugdíjba vonuláskor vagy a közszolgálati jogviszony megszűnésekor járó támogatásokat főszabály szerint nem fizetnék ki. A 2027-ben ki nem vett szabadság pénzbeli megváltása sem járna azoknak, akik távoznak a közintézménytől.\n\n• **Üdülési utalványok** Az utalvány értéke 800 lej maradna, és csak a legfeljebb havi nettó 6000 lejt kereső közalkalmazottak kaphatnák meg. A korábban említett 6500 lejes jogosultsági határ nem szerepel a munkaváltozatban.\n\n• **Adók és nyugdíjak** A tervezet jövedékiadó-emelésekkel számol, és 2028-ig meghosszabbítaná a bankokra, illetve az energiaipari vállalatokra kivetett többletadókat. A meghatározott értékhatár feletti nyugdíjak egészségügyi hozzájárulását 2027 után is fenntartanák. A bíráknak jogerős ítéletek alapján járó elmaradásokat öt év alatt, részletekben fizetnék ki.\n\n• **Minimumadó és költségvetési célok** A dokumentum nem tartalmazza a forgalomarányos minimumadó eltörlését, bár a források szerint a kivezetést 2027-től tervezik. Románia a GDP-arányos költségvetési hiányt a 2024-es 7,9 százalékról 2031-re 3 százalék alá, a közkiadások arányát pedig 41,9-ről 35,9 százalékra mérsékelné.\n\n• **A javaslat státusza** A december 11-i szöveg még munkaváltozat, ezért a kormány elé kerüléséig módosulhat.",
-  "title_ro": "Sindicatul din sănătate contestă înghețarea veniturilor din sectorul public",
-  "lead_ro": "Un proiect de ordonanță datat 11 decembrie ar menține în 2027 salariile bugetarilor și mai multe beneficii la nivelul din decembrie 2026 și ar limita angajările la stat. Federația „Solidaritatea Sanitară” din România cere retragerea proiectului și majorări salariale pentru angajații din sănătatea publică.",
-  "content_ro": "• **Salarii și beneficii** Varianta de lucru din 11 decembrie prevede menținerea în 2027 a salariilor de bază, sporurilor și indemnizațiilor demnitarilor la nivelul din decembrie 2026, pentru aceeași funcție și aceleași condiții de muncă. Proiectul nu prevede majorarea pensiilor speciale, a alocațiilor pentru copii și a indemnizațiilor de handicap.\n\n• **Reacția sindicatului** Federația „Solidaritatea Sanitară” din România (FSSR) respinge proiectul, solicită retragerea lui și cere majorări salariale de la 1 ianuarie 2027 pentru toți angajații din sistemul public de sănătate. Potrivit organizației, măsurile ar afecta veniturile a peste 200.000 de angajați din sănătatea publică, iar federația afirmă că nu a fost consultată în privința proiectului. FSSR susține că personalul din acest sector ar ajunge astfel la al treilea an consecutiv fără majorări salariale.\n\n• **Restricții la angajare** În 2027, ocuparea prin concurs sau examen a posturilor vacante din instituțiile publice ar fi suspendată, ca regulă generală. Pot exista excepții pentru posturile unice, cele necesare proiectelor finanțate din fonduri europene și unele posturi din educație și sănătate. În cazuri justificate și cu respectarea bugetului, ar putea fi ocupate cel mult 10% dintre posturile devenite vacante după 1 ianuarie.\n\n• **Ore suplimentare și drepturi la plecare** Orele suplimentare ar urma să fie compensate în principal prin timp liber acordat în cel mult 90 de zile. Plata premiilor și bonusurilor ar rămâne suspendată, iar ajutoarele acordate la pensionare sau la încetarea raporturilor de muncă nu s-ar plăti, de regulă. Angajații care pleacă din instituțiile publice nu ar primi bani pentru concediul neefectuat în 2027.\n\n• **Vouchere de vacanță** Valoarea voucherului ar rămâne de 800 de lei, iar beneficiarii ar fi angajații publici cu venituri nete lunare de cel mult 6.000 de lei. În varianta de lucru nu apare pragul de 6.500 de lei menționat anterior.\n\n• **Taxe și pensii** Proiectul prevede majorări ale accizelor și prelungirea până în 2028 a taxelor suplimentare aplicate băncilor și companiilor din energie. Contribuția de sănătate pentru pensiile care depășesc pragul stabilit ar continua și după 2027. Restanțele datorate magistraților în baza unor hotărâri definitive ar fi achitate eșalonat, pe o perioadă de cinci ani.\n\n• **Impozitul minim și obiectivele bugetare** Documentul nu prevede eliminarea impozitului minim pe cifra de afaceri, deși sursele indică intenția de a-l elimina începând din 2027. România urmărește reducerea deficitului bugetar de la 7,9% din PIB în 2024 la sub 3% în 2031 și scăderea ponderii cheltuielilor publice de la 41,9% la 35,9% din PIB.\n\n• **Stadiul proiectului** Textul din 11 decembrie este o variantă de lucru și poate fi modificat înainte de a ajunge pe masa Guvernului."
- },
- {
   "group_id": "group_fcbabd942a",
   "tags": [
    "aston-martin",
@@ -627,180 +1026,6 @@
   "title_ro": "Trump vrea acorduri comerciale și o declarație comună la summitul G20",
   "lead_ro": "Liderii G20 se reunesc în 14–15 decembrie la Trump National Doral, în Florida, unde vor participa Donald Trump și Xi Jinping. Președintele american urmărește încheierea unor acorduri comerciale și obținerea unei declarații despre competitivitate și energie, în timp ce războiul din Ucraina rămâne un punct de tensiune.",
   "content_ro": "• **Locul și data reuniunii:** Summitul are loc în 14–15 decembrie la Trump National Doral, în apropiere de Miami. Statele Unite găzduiesc reuniunea G20 pentru prima dată din 2009, iar la locație au fost impuse măsuri stricte de securitate.\n\n• **Miza întâlnirii:** Donald Trump și Xi Jinping au lipsit de la reuniunea din 2025, organizată la Johannesburg, astfel că ediția din acest an atrage mai multă atenție. Prezența liderilor importanți nu garantează însă rezultate majore, iar șansele unor acorduri internaționale ample rămân limitate.\n\n• **Declarație comună și energie:** Trump urmărește adoptarea, în ultima zi, a unui document comun care să susțină competitivitatea și investițiile în surse de energie considerate fiabile. Statele Unite și aliații occidentali au poziții diferite privind combustibilii fosili și energiile regenerabile.\n\n• **Discuții comerciale:** Reprezentantul american pentru comerț a anunțat mai multe negocieri bilaterale și posibile acorduri, inclusiv întâlniri cu Xi Jinping și Recep Tayyip Erdogan. Washingtonul intenționează să semneze și un acord cu Vietnamul, în cadrul căruia acesta ar elimina taxele vamale pentru produsele industriale americane.\n\n• **Poziția politică a lui Trump:** Înfrângerea republicanilor la alegerile intermediare a redus spațiul de manevră intern al președintelui, iar o majoritate democrată în Congres este în perspectivă. Întâlnirea cu Xi Jinping ar putea fi a patra lor întrevedere față în față din acest an.\n\n• **Ucraina și Rusia:** Vladimir Putin participă prin videoconferință, iar Rusia este reprezentată și de Serghei Lavrov; Volodimir Zelenski nu a fost invitat. Trump a justificat anterior decizia prin faptul că Ucraina nu este membră G20 și a spus că l-ar invita pe liderul ucrainean la încheierea războiului. Înaintea summitului, Zelenski a afirmat că Trump nu ar susține victoria Ucrainei, deoarece aceasta ar însemna înfrângerea Rusiei. Andy Burnham a anunțat că va rămâne în sală pentru a-i cere direct lui Putin să oprească războiul; mai mulți lideri se opun presiunilor asupra Kievului pentru cedarea unor teritorii.\n\n• **Alte teme și participanți:** Pe lângă războiul din Ucraina, agenda cuprinde conflictul din Iran, comerțul și inteligența artificială. Mai multe state membre critică impredictibilitatea tarifelor americane și amenințările Statelor Unite legate de NATO; a stârnit reacții negative și ideea transformării Canadei într-un stat american. Printre participanți se numără Luiz Inácio Lula da Silva și Claudia Sheinbaum, iar sosirea lui Emmanuel Macron era așteptată. Uzbekistanul și Kazahstanul au fost invitate pentru prima dată.\n\n• **Evenimente conexe:** La manifestările asociate summitului participă Shakira, Ronaldinho și reprezentanți ai tehnologiei și mediului de afaceri. Trump organizează o cină pentru liderii invitați la reședința sa din Mar-a-Lago."
- },
- {
-  "group_id": "group_ddcdafdc20",
-  "tags": [
-   "duna",
-   "formaldehid",
-   "szerbia",
-   "legszennyezes"
-  ],
-  "category": "Általános",
-  "image": "https://maszol.ro/resized/2026_December/13/cikk_duna_viz_roman_vizugy_fb.jpg",
-  "is_synthesized": true,
-  "sources_count": 9,
-  "sources": [
-   {
-    "source": "Maszol",
-    "title": "Szerbiai robbanások: Folyamatosan ellenőrzik Romániában a levegő és a Duna vizének minőségét",
-    "link": "https://maszol.ro/belfold/Szerbiai-robbanasok-Folyamatosan-ellenorzik-Romaniaban-a-levego-es-a-Duna-vizenek-minoseget"
-   },
-   {
-    "source": "Digi24",
-    "title": "Ultimele informații de la Ministerul Mediului privind calitatea aerului şi a apei Dunării după explozia din Serbia",
-    "link": "https://www.digi24.ro/stiri/actualitate/ministerul-mediului-noi-informatii-privind-calitatea-aerului-si-a-apei-dunarii-dupa-explozia-din-serbia-si-bulgaria-face-monitorizari-4077323"
-   },
-   {
-    "source": "Adevărul",
-    "title": "Ce au descoperit specialiștii în apa Dunării, după exploziile din Serbia. Primele rezultate ale analizelor făcute la intrarea fluviului în România",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/ce-au-descoperit-specialistii-in-apa-dunarii-dupa-2578681.html"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Exploziile din Serbia. Ministerul Mediului anunță rezultatele măsurătorilor privind calitatea aerului și a apei Dunării în România",
-    "link": "https://www.mediafax.ro/social/exploziile-din-serbia-ministerul-mediului-anunta-rezultatele-masuratorilor-privind-calitatea-aerului-si-a-apei-dunarii-in-romania-23859120"
-   },
-   {
-    "source": "G4Media",
-    "title": "Calitatea aerului şi a apei Dunării, monitorizată după exploziile din Serbia: primele analize nu indică semne de poluare",
-    "link": "https://www.g4media.ro/calitatea-aerului-si-a-apei-dunarii-monitorizata-dupa-exploziile-din-serbia-primele-analize-nu-indica-semne-de-poluare.html"
-   },
-   {
-    "source": "Mediatica.ro",
-    "title": "Nem mutattak ki rendkívüli szennyezést a Dunában a szerbiai robbanások után",
-    "link": "https://www.mediatica.ro/radio-koko-hirek/nem-mutattak-ki-rendkivuli-szennyezest-a-dunaban-a-szerbiai-robbanasok-utan"
-   },
-   {
-    "source": "News.ro",
-    "title": "EXPLOZII ÎN SERBIA - Concentraţie de formaldehidă peste limita admisă în apropierea uzinei din Barič. Autorităţile recomandă populaţiei să ţină ferestrele închise. Mortalitate piscicolă ridicată în râul Sava",
-    "link": "https://www.news.ro/externe/explozii-serbia-concentratie-formaldehida-peste-limita-admisa-apropierea-uzinei-baric-autoritatile-recomanda-populatiei-tina-ferestrele-inchise-mortalitate-piscicola-ridicata-raul-sava-1922401114082026120323053483"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Ministerul Mediului monitorizează situația după incidentele industriale din Serbia. Ce arată măsurătorile privind calitatea aerului și analizele apei Dunării la intrarea în România",
-    "link": "https://www.mediafax.ro/social/ministerul-mediului-monitorizeaza-situatia-dupa-incidentele-industriale-din-serbia-ce-arata-masuratorile-privind-calitatea-aerului-si-analizele-apei-dunarii-la-intrarea-in-romania-23859529"
-   },
-   {
-    "source": "News.ro",
-    "title": "ABA Jiu: Calitatea apei Dunării este monitorizată permanent la intrarea în România, iar primele analize nu indică semne de poluare accidentală / Probele sunt prelevate din 12 în 12 ore",
-    "link": "https://www.news.ro/social/aba-jiu-calitatea-apei-dunarii-este-monitorizata-permanent-la-intrarea-in-romania-iar-primele-analize-nu-indica-semne-de-poluare-accidentala-probele-sunt-prelevate-din-12-in-12-ore-1922402014242026121023054003"
-   }
-  ],
-  "published_at": 1797245930,
-  "title_hu": "Formaldehidet mértek a szerbiai robbanás közelében, a Dunánál folytatódik az ellenőrzés",
-  "lead_hu": "A román hatóságok friss vizsgálatai nem mutattak ki rendkívüli szennyezést a Dunában, és a határ menti levegőmérő állomások sem jeleztek határérték-túllépést. Szerbiában Mislođinban a megengedettnél magasabb formaldehid-koncentrációt mértek a bariči robbanások és tűz után; a Szávában halpusztulást észleltek.",
-  "content_hu": "• **Romániai levegőmérések:** A szerb határ közelében működő két romániai állomás adatai a megengedett értékeken belül maradtak, és valós időben követik őket. A Barič térségére vonatkozó előrejelzés szerint az északnyugati szél délkelet felé fújt volna, óránként 10–20 kilométeres sebességgel, legfeljebb 30 kilométeres széllökésekkel; ez az irány nem kedvezett annak, hogy a füst közvetlenül Románia felé jusson.\n\n• **Dunai mintavétel:** A Báziásnál december 12-én vett mintákban megfelelő oxigénellátottságot mértek, a kőolajszármazékok, fenolok, cianidok és a legtöbb vizsgált nehézfém mennyisége pedig a mérési módszerek kimutatási határa alatt maradt. A december 13-i minták elemzése sem jelzett véletlen szennyezést; a mintavételt 12 óránként végzik, és a közölt eredmények nem tesznek szükségessé vízhasználati korlátozást.\n\n• **Folyamatos hatósági egyeztetés:** Románia a Duna-medencei véletlen szennyezésekre szolgáló riasztórendszeren keresztül Szerbiával és Bulgáriával is információt cserél, miközben folytatja a víz és a levegő ellenőrzését. A vizsgálatokat a Baričban és Kragujevacban történt ipari incidensek miatt erősítették meg.\n\n• **Formaldehid Mislođinban:** A Belgrád melletti közegészségügyi intézet 24 órás átlaga köbméterenként 121,1 mikrogramm volt, ami 21,1 százalékkal meghaladta a megengedett szintet. A szakértők a Baričban működő fegyvergyár közelében történt robbanásokat és tüzet tartják a szennyezés valószínű okának; Mislođinban acroleint és benzolt nem mutattak ki.\n\n• **Lakossági óvintézkedések:** A környéken élőknek azt javasolták, hogy a formaldehidszint csökkenéséig lehetőleg maradjanak zárt térben, és tartsák becsukva az ablakokat. A mért érték az érzékenyebb embereknél átmeneti szem- és felső légúti irritációt okozhat.\n\n• **Ivóvíz és halpusztulás:** A belgrádi közüzemi hálózat vizét ihatónak minősítették. Obrenovac vizsgált mintái megfeleltek az előírásoknak, de a helyi vizet elővigyázatosságból továbbra sem ajánlották ivásra vagy főzésre. A Szávában tömeges halpusztulást észleltek; a lakosságot arra kérték, hogy halat csak szaküzletből vásároljon, a haltetemek eltávolítása pedig megkezdődött.",
-  "title_ro": "Formaldehidă peste limita admisă în apropierea exploziei din Serbia; monitorizarea Dunării continuă",
-  "lead_ro": "Analizele recente ale autorităților române nu au indicat poluare accidentală în Dunăre, iar stațiile de la graniță nu au raportat depășiri ale limitelor pentru poluanții măsurați. În Mislođin, Serbia, a fost înregistrată o concentrație de formaldehidă peste nivelul admis după exploziile și incendiul din zona Barič; în râul Sava a fost observată mortalitate piscicolă.",
-  "content_ro": "• **Măsurătorile aerului în România:** Datele celor două stații românești din apropierea graniței cu Serbia s-au încadrat în limitele legale și sunt urmărite în timp real. Prognoza pentru zona Barič indica un vânt dinspre nord-vest către sud-est, cu viteze de 10–20 km/h și rafale de până la 30 km/h; direcția nu favoriza transportul direct al fumului spre România.\n\n• **Probe de apă din Dunăre:** În mostrele recoltate la Baziaș pe 12 decembrie, apa avea o oxigenare bună, iar produsele petroliere, fenolii, cianurile și majoritatea metalelor grele analizate se situau sub pragurile de cuantificare ale metodelor. Analizele probelor din 13 decembrie nu au evidențiat poluare accidentală; recoltarea se face o dată la 12 ore, iar rezultatele comunicate nu impun restricții privind folosirea apei.\n\n• **Supraveghere și cooperare:** România continuă verificarea apei și a aerului și face schimb de informații cu Serbia și Bulgaria prin sistemul de alertă pentru poluări accidentale din bazinul Dunării. Monitorizarea a fost intensificată după incidentele industriale din Barič și Kragujevac.\n\n• **Formaldehidă în Mislođin:** Media măsurată pe 24 de ore de institutul de sănătate publică din apropiere de Belgrad a fost de 121,1 micrograme pe metru cub, cu 21,1% peste nivelul admis. Specialiștii consideră că exploziile și incendiul din vecinătatea fabricii de armament din Barič sunt cauza probabilă; în Mislođin nu au fost depistate acroleină sau benzen.\n\n• **Recomandări pentru populație:** Locuitorilor din zonă li s-a recomandat să stea, pe cât posibil, în interior și să țină ferestrele închise până la scăderea concentrației de formaldehidă. Nivelul măsurat poate provoca iritații temporare ale ochilor și căilor respiratorii superioare la persoanele sensibile.\n\n• **Apă potabilă și pești morți:** Apa din rețeaua publică a Belgradului a fost declarată potabilă. Deși probele analizate în Obrenovac au respectat normele, autoritățile au continuat să nu recomande folosirea apei locale pentru băut sau gătit, ca măsură de precauție. În Sava a fost constatată mortalitate piscicolă însemnată; oamenii au fost sfătuiți să cumpere pește doar din magazine specializate, iar îndepărtarea peștilor morți a început."
- },
- {
-  "group_id": "group_a2fbb47325",
-  "tags": [
-   "portugalia",
-   "romania",
-   "nato",
-   "ukrajna"
-  ],
-  "category": "Általános",
-  "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEzJTJGMzEyNDY1OV8zMTI0/NjU5XzIwMjYtMTItMTMtOTQzNy5qcGcm/aGFzaD1kNDdiZjI2ZDdkNjE3MzA0OWMyOWRkOWE5NWJjZDZkYw==.jpg",
-  "is_synthesized": true,
-  "sources_count": 17,
-  "sources": [
-   {
-    "source": "G4Media",
-    "title": "Președintele Nicușor Dan a anunțat că a invitat Portugalia să participe la viitorul hub de securitate de la Marea Neagră",
-    "link": "https://www.g4media.ro/presedintele-nicusor-dan-a-anuntat-ca-a-invitat-portugalia-sa-participe-la-viitorul-hub-de-securitate-de-la-marea-neagra.html"
-   },
-   {
-    "source": "Digi24",
-    "title": "România a invitat Portugalia să participe la hub-ul de securitate de la Marea Neagră. Președintele portughez, primit de Nicușor Dan",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/presedintele-portugaliei-ajunge-astazi-in-romania-discutii-la-cotroceni-si-vizita-la-trupele-aliate-de-la-caracal-4077275"
-   },
-   {
-    "source": "News.ro",
-    "title": "Preşedintele Nicuşor Dan, după discuţiile cu preşedintele Portugaliei: Am vorbit de viitorul hub de securitate la Marea Neagră şi am transmis invitaţia de participare a părţii portugheze în acest hub, cu experienţa maritimă pe care o au",
-    "link": "https://www.news.ro/politic-intern/presedintele-nicusor-dan-dupa-discutiile-presedintele-portugaliei-vorbit-viitorul-hub-securitate-marea-neagra-transmis-invitatia-participare-partii-portugheze-acest-hub-experienta-maritima-au-1922403813252026121823052806"
-   },
-   {
-    "source": "Maszol",
-    "title": "Portugália besegít a tervezett fekete-tengeri biztonsági központ munkájában",
-    "link": "https://maszol.ro/belfold/Portugalia-besegit-a-tervezett-fekete-tengeri-biztonsagi-kozpont-munkajaban"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Președintele Portugaliei, la București: Trupele noastre de la Caracal sunt aici pentru a apăra pacea",
-    "link": "https://www.mediafax.ro/politic/presedintele-portugaliei-la-bucuresti-trupele-noastre-de-la-caracal-sunt-aici-pentru-a-apara-pacea-23859195"
-   },
-   {
-    "source": "Adevărul",
-    "title": "Premieră la Târgul de Crăciun din Craiova: președintele Portugaliei a vizitat orașul și a admirat Tărâmul Elfilor. Ce cadou a primit",
-    "link": "https://adevarul.ro/politica/premiera-la-targul-de-craciun-din-craiova-2578784.html"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Președintele Portugaliei, la Târgul de Crăciun din Craiova. De ce a oprit la standul Universității Craiova și ce cadouri a primit?",
-    "link": "https://www.mediafax.ro/politic/presedintele-portugaliei-la-targul-de-craciun-din-craiova-de-ce-a-oprit-la-standul-universitatii-craiova-si-ce-cadouri-a-primit-23859269"
-   },
-   {
-    "source": "News.ro",
-    "title": "Lia Olguţa Vasilescu: Preşedintele Portugaliei a vizitat Craiova, astăzi. A mers, împreună cu toată delegaţia care îl însoţeşte, în cel mai frumos Târg de Crăciun din Europa",
-    "link": "https://www.news.ro/politic-intern/lia-olguta-vasilescu-presedintele-portugaliei-a-vizitat-craiova-astazi-a-mers-impreuna-cu-toata-delegatia-care-il-insoteste-in-cel-mai-frumos-targ-de-craciun-din-europa-1922402413072026122223053247"
-   },
-   {
-    "source": "G4Media",
-    "title": "FOTO Președintele Portugaliei a mers la târgul de Crăciun din Craiova. El e în drum spre Caracal, unde va vizita luni baza în care staționează militari portughezi",
-    "link": "https://www.g4media.ro/foto-presedintele-portugaliei-a-mers-la-targul-de-craciun-din-craiova-el-e-in-drum-spre-caracal-unde-va-vizita-luni-baza-in-care-stationeaza-militari-portughezi.html"
-   },
-   {
-    "source": "HotNews.ro",
-    "title": "Preşedintele Portugaliei, în vizită la Târgul de Crăciun de la Craiova. Lia Olguţa Vasilescu: „Ne-am simțit foarte onorați”",
-    "link": "https://hotnews.ro/presedintele-portugaliei-in-vizita-la-targul-de-craciun-de-la-craiova-lia-olguta-vasilescu-ne-am-simtit-foarte-onorati-2431000"
-   },
-   {
-    "source": "ProTV Stiri",
-    "title": "Primul președinte care a vizitat Târgul de Crăciun din Craiova. Ce cadou a primit",
-    "link": "https://stirileprotv.ro/stiri/politic/presedintele-portugaliei-a-vizitat-targul-de-craciun-din-craiova-este-prima-vizita-a-unui-sef-de-stat.html"
-   },
-   {
-    "source": "GSP - Gazeta Sporturilor",
-    "title": "Invitat de gală la Târgul de Crăciun: șeful țării l-a făcut pe Coelho să zâmbească, apoi a primit medalia de campion la Craiova",
-    "link": "https://www.gsp.ro/fotbal/liga-1/invitat-surpriza-la-targul-de-craciun-presedintele-tarii-a-primit-medalia-de-campion-la-craiova-1008913.html"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Președintele Portugaliei, la Caracal: Am dorit să vin la Caracal de Crăciun pentru a vă transmite o îmbrățișare / Cel mai mare contingent militar portughez desfășurat vreodată",
-    "link": "https://www.mediafax.ro/politic/presedintele-portugaliei-la-caracal-am-dorit-sa-vin-la-caracal-de-craciun-pentru-a-va-transmite-o-imbratisare-cel-mai-mare-contingent-militar-portughez-desfasurat-vreodata-23859463"
-   },
-   {
-    "source": "Digi24",
-    "title": "Preşedintele Portugaliei a vizitat Târgul de Crăciun de la Craiova",
-    "link": "https://www.digi24.ro/stiri/presedintele-portugaliei-a-vizitat-targul-de-craciun-de-la-craiova-4077967"
-   },
-   {
-    "source": "News.ro",
-    "title": "Preşedintele Portugaliei: Portugalia şi România se află la extremităţi geografice opuse ale Uniunii Europene, însă sunt apropiate prin rădăcinile lor culturale, prin valorile democratice şi prin voinţa de a construi o Europă mai puternică, mai sigură şi",
-    "link": "https://www.news.ro/externe/presedintele-portugaliei-portugalia-romania-afla-extremitati-geografice-opuse-uniunii-europene-insa-apropiate-radacinile-culturale-valorile-democratice-vointa-construi-europa-puternica-sigura-unita-1922403914482026121123054127"
-   },
-   {
-    "source": "RFI România",
-    "title": "Preşedintele Portugaliei: Războiul din Ucraina pune în dificultate întreaga Europă",
-    "link": "https://www.rfi.fr/ro/rom%C3%A2nia/20261214-pre%C5%9Fedintele-portugaliei-r%C4%83zboiul-din-ucraina-pune-%C3%AEn-dificultate-%C3%AEntreaga-europ%C4%83"
-   },
-   {
-    "source": "Săptămâna Financiară",
-    "title": "Președintele Portugaliei, la Caracal: militarii portughezi formează cel mai mare contingent al țării desfășurat vreodată",
-    "link": "https://www.sfin.ro/contingent-militar-portughez/"
-   }
-  ],
-  "published_at": 1797244497,
-  "title_hu": "A portugál elnök Craiovában és a caracali katonai bázison járt",
-  "lead_hu": "António José Martins Seguro december 13-án Craiovába látogatott, másnap pedig Nicușor Dan román elnökkel felkereste a caracali Olt 1. Kiképzőzászlóaljat. A portugál államfő a katonáknak köszönetet mondott, és arról beszélt, hogy Románia biztonsága Portugáliáétól sem választható el.",
-  "content_hu": "• **Craiovai látogatás:** Seguro december 13-án, a bukaresti egyeztetések után érkezett Craiovába. Bejegyzést tett a város vendégkönyvébe, majd Lia Olguța Vasilescu polgármester kíséretében megnézte a karácsonyi vásárt. A polgármester szerint korábban nem járt államfő a rendezvényen.\n\n• **Ajándékok az Universitatea Craiovától:** A klub képviselői mezt, sálat és bajnoki érmet adtak át a portugál elnöknek. Az ajándékokat Filipe Coelho edző, Mário Felgueiras sportigazgató, valamint Samuel Teles és João Lameira játékos nyújtotta át; a klub küldöttsége már a repülőtéren is fogadta Seguro-t.\n\n• **Látogatás a caracali bázison:** December 14-én Seguro és Nicușor Dan az Olt 1. Kiképzőzászlóaljhoz látogatott, ahol román, portugál és észak-macedón katonák szolgálnak. A portugál elnököt katonai tiszteletadással fogadták, a zenekar pedig a két ország himnuszát és a román hadsereg fogadódalát játszotta. Seguro románul üdvözölte a katonákat, majd karácsonyi jókívánságot mondott nekik.\n\n• **A portugál katonák szerepe:** Seguro közlése szerint a Romániában állomásozó portugál egység országa eddigi legnagyobb külföldre vezényelt katonai kontingense. Ez volt az elnök első látogatása külföldi katonai alakulatnál államfőként és a portugál védelmi erők főparancsnokaként. A karácsonyi látogatással a katonák szolgálatát és a távollétükben őket váró családtagok támogatását is elismerte.\n\n• **Közös biztonsági felelősség:** Seguro a romániai portugál katonai jelenlétet a két ország baráti kapcsolatának és szövetségesi elkötelezettségének jeleként értékelte. Hangsúlyozta, hogy Románia biztonsága Portugália számára is fontos, és a katonai jelenlét célja a háború továbbterjedésének megakadályozása. A portugál és a román társadalmat földrajzi távolságuk ellenére közös kulturális gyökerek, demokratikus értékek és egy erősebb, biztonságosabb, egységesebb Európa célja kapcsolja össze; Seguro szerint a kelet- és dél-európai országok szabadsága egyaránt fontos.\n\n• **Ukrajna és a NATO:** A két államfő megerősítette Ukrajna támogatását, és annak biztonságát az európai biztonság részeként tárgyalta. Seguro az ukrajnai háborút egész Európát érintő kihívásként értékelte. Szóba került a NATO keleti szárnyának védelme és a tervezett fekete-tengeri biztonsági központ is; Dan portugál részvételt javasolt a munkájában.\n\n• **Kétoldalú kapcsolatok és oktatás:** A bukaresti megbeszéléseken a gazdasági, kulturális és felsőoktatási együttműködés, valamint a Portugáliában élő román közösség is napirendre került. Dan megköszönte Portugália támogatását a marosvásárhelyi orvosi egyetem portugáliai kihelyezett tagozatához. Seguro román–portugál kétnyelvű oktatás bevezetését vetette fel, amit Dan támogatott.\n\n• **Európai ügyek:** A felek áttekintették az EU következő többéves költségvetését, a kohéziót, a versenyképességet és a biztonságot. A keleti és atlanti térségek szerepe, a technológiai hátrányban lévő tagállamok vállalatainak európai értékláncokba kapcsolása, Moldova uniós csatlakozása és az ENSZ-en belüli együttműködés is szóba került.",
-  "title_ro": "Președintele Portugaliei a vizitat Craiova și unitatea militară de la Caracal",
-  "lead_ro": "António José Martins Seguro a vizitat Craiova pe 13 decembrie, iar a doua zi a mers, împreună cu președintele României, Nicușor Dan, la Batalionul 1 Instrucție „Olt” din Caracal. Liderul portughez le-a mulțumit militarilor și a subliniat că securitatea României este legată și de cea a Portugaliei.",
-  "content_ro": "• **Vizita la Craiova:** Seguro a ajuns în oraș pe 13 decembrie, după discuțiile de la București. A scris în cartea de onoare și a vizitat târgul de Crăciun alături de primarul Lia Olguța Vasilescu. Potrivit edilului, niciun alt șef de stat nu mai vizitase până atunci evenimentul.\n\n• **Daruri de la Universitatea Craiova:** Reprezentanții clubului i-au oferit președintelui portughez un tricou, un fular și o medalie de campion. Cadourile au fost înmânate de antrenorul Filipe Coelho, directorul sportiv Mário Felgueiras și jucătorii Samuel Teles și João Lameira; delegația clubului îl întâmpinase pe Seguro și la aeroportul din Craiova.\n\n• **Vizita la unitatea din Caracal:** Pe 14 decembrie, Seguro și Nicușor Dan au mers la Batalionul 1 Instrucție „Olt”, unde sunt prezenți militari români, portughezi și nord-macedoneni. Președintele Portugaliei a fost primit cu onoruri militare, iar fanfara a interpretat imnurile celor două țări și marșul de întâmpinare al Armatei Române. Seguro i-a salutat pe militari în limba română și le-a transmis urări de Crăciun.\n\n• **Rolul militarilor portughezi:** Potrivit lui Seguro, trupele portugheze dislocate în România reprezintă cel mai mare contingent militar trimis vreodată de țara sa în afara granițelor. A fost prima vizită a președintelui la o unitate militară străină de când ocupă funcția de șef al statului și comandant suprem al forțelor de apărare portugheze. Prin vizita din perioada sărbătorilor, el a recunoscut atât serviciul militarilor, cât și sprijinul familiilor care îi așteaptă acasă.\n\n• **Responsabilitate comună pentru securitate:** Seguro a prezentat prezența militară portugheză în România drept o expresie a relației de prietenie și a angajamentului față de aliați. El a spus că securitatea României contează și pentru Portugalia, iar desfășurarea trupelor urmărește să împiedice extinderea războiului. Deși se află la extremități geografice diferite ale Uniunii Europene, cele două țări au rădăcini culturale și valori democratice comune și urmăresc o Europă mai puternică, mai sigură și mai unită. Seguro a subliniat că libertatea statelor din estul și sudul Europei are aceeași importanță.\n\n• **Ucraina și NATO:** Cei doi președinți și-au reafirmat sprijinul pentru Ucraina și au discutat securitatea acesteia ca parte a securității europene. Seguro a descris războiul din Ucraina drept o provocare pentru întreaga Europă. Discuțiile au vizat și apărarea flancului estic al NATO, precum și centrul de securitate planificat la Marea Neagră; Dan a propus participarea Portugaliei la activitatea acestuia.\n\n• **Relații bilaterale și educație:** La București, cei doi lideri au discutat cooperarea economică, culturală și universitară, precum și comunitatea românească din Portugalia. Dan a mulțumit Portugaliei pentru sprijinul acordat filialei din Portugalia a universității de medicină din Târgu Mureș. Seguro a propus introducerea educației bilingve româno-portugheze, idee susținută de Dan.\n\n• **Dosare europene:** Cei doi oficiali au analizat viitorul buget multianual al UE, coeziunea, competitivitatea și securitatea. Au discutat și despre rolul regiunilor estice și atlantice, integrarea companiilor din statele cu decalaje tehnologice în lanțurile valorice europene, aderarea Republicii Moldova la UE și cooperarea în cadrul ONU."
  },
  {
   "group_id": "group_08c41ec27e",
@@ -1323,54 +1548,6 @@
   "content_ro": "• **Formele de sprijin** Fundația va acorda ajutor financiar, va organiza consiliere psihologică pentru părinți și copii și va contribui la reconstruirea unităților preșcolare avariate.\n\n• **Urmările exploziilor** Potrivit autorităților sârbe, 11 persoane au murit, iar 1.772 au solicitat asistență medicală. În Serbia au fost declarate trei zile de doliu național, între 13 și 15 decembrie.\n\n• **Ajutor pe termen lung** Fundația intenționează să sprijine familiile afectate și după încheierea intervențiilor de urgență. Lucrările de refacere vor începe când condițiile din zonă vor permite acest lucru."
  },
  {
-  "group_id": "group_554b247ca5",
-  "tags": [
-   "nicusor-dan",
-   "portugalia",
-   "nato",
-   "vedelmi-egyuttmukodes",
-   "fekete-tenger"
-  ],
-  "category": "Általános",
-  "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/screenshot-2499-e1797174517873-1200x737.png",
-  "is_synthesized": true,
-  "sources_count": 5,
-  "sources": [
-   {
-    "source": "ProTV Stiri",
-    "title": "Nicușor Dan l-a primit la Cotroceni pe președintele Portugaliei. Securitatea la Marea Neagră și Ucraina, pe agendă",
-    "link": "https://stirileprotv.ro/stiri/politic/nicusor-dan-il-primeste-la-cotroceni-pe-presedintele-portugaliei-securitatea-la-marea-neagra-si-ucraina-pe-agenda.html"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Președintele Portugaliei a ajuns la Cotroceni. Nicușor Dan îl primește pe António José Martins Seguro",
-    "link": "https://www.mediafax.ro/politic/presedintele-portugaliei-a-ajuns-la-cotroceni-nicusor-dan-il-primeste-pe-antonio-jose-martins-seguro-23859177"
-   },
-   {
-    "source": "Digi24",
-    "title": "Președintele Portugaliei a vizitat, alături de președintele Nicușor Dan, Batalionul 1 din Caracal",
-    "link": "https://www.digi24.ro/stiri/presedintele-portugaliei-a-vizitat-alaturi-de-presedintele-nicusor-dan-batalionul-1-din-caracal-4078171"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Nicușor Dan, în vizită la Batalionul 1 Instrucție „Olt”, alături de președintele Portugaliei: Solidaritatea se manifestă prin fapte concrete",
-    "link": "https://www.mediafax.ro/stirile-zilei/nicusor-dan-in-vizita-la-batalionul-1-instructie-olt-alaturi-de-presedintele-portugaliei-solidaritatea-se-manifesta-prin-fapte-concrete-23859470"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Nicușor Dan, după primele discuții cu președintele Portugaliei: O vizită de substanță",
-    "link": "https://www.mediafax.ro/social/nicusor-dan-dupa-primele-discutii-cu-presedintele-portugaliei-o-vizita-de-substanta-23859189"
-   }
-  ],
-  "published_at": 1797239040,
-  "title_hu": "Caracalban járt a román és a portugál elnök",
-  "lead_hu": "Nicușor Dan és António José Martins Seguro a caracali Olt 1. Kiképzőzászlóaljnál tett látogatást, ahol román, portugál és észak-macedón katonák szolgálnak. A két elnök a védelmi együttműködés mellett a Fekete-tenger biztonságáról, Ukrajna támogatásáról és a román–portugál kapcsolatok fejlesztéséről is tárgyalt.",
-  "content_hu": "• **Katonai látogatás Caracalban** Nicușor Dan és António José Martins Seguro felkereste az Olt 1. Kiképzőzászlóaljat. A román, portugál és észak-macedón katonáknak otthont adó alakulat a NATO délkeleti többnemzetiségű dandárjának része.\n\n• **Portugál katonák a keleti szárnyon** Caracalban mintegy 200 portugál katona működik együtt román társaival. Feladataik közé tartozik a közös kiképzés, az esetleges támadások elrettentése és a szövetséges terület védelme. Dan hangsúlyozta, hogy Románia teljesíti védelmi beruházási vállalásait, és dolgozik hadereje NATO-erőkkel való együttműködésének fejlesztésén.\n\n• **Fekete-tengeri biztonság és Ukrajna** A korábbi egyeztetésen a felek az ukrajnai háborúról és Ukrajna támogatásáról is beszéltek. Dan portugál részvételt javasolt a Fekete-tenger térségében tervezett biztonsági központ munkájában, amelyhez Portugália tengeri tapasztalata is hozzájárulhat. A tárgyalásokon szóba kerültek a térség kereskedelmi hajóit érő támadások, Moldova helyzete és a NATO keleti szárnyának védelme is.\n\n• **Gazdasági, kulturális és oktatási kapcsolatok** A két államfő a gazdasági együttműködés bővítésének lehetőségeiről, valamint kulturális és egyetemi ügyekről tárgyalt. Dan megköszönte a portugál hatóságok hozzájárulását ahhoz, hogy a Marosvásárhelyi Orvosi és Gyógyszerészeti Egyetem Portugáliában tagozatot nyisson. A román közösség portugáliai beilleszkedése szintén napirendre került.",
-  "title_ro": "Președinții României și Portugaliei au vizitat Caracalul",
-  "lead_ro": "Nicușor Dan și António José Martins Seguro au vizitat Batalionul 1 Instrucție „Olt” din Caracal, unde sunt staționați militari români, portughezi și nord-macedoneni. Cei doi președinți au discutat despre cooperarea în domeniul apărării, securitatea la Marea Neagră, sprijinul pentru Ucraina și dezvoltarea relațiilor bilaterale.",
-  "content_ro": "• **Vizită militară la Caracal** Nicușor Dan și António José Martins Seguro au mers la Batalionul 1 Instrucție „Olt”. Unitatea găzduiește militari români, portughezi și nord-macedoneni și face parte din Brigada Multinațională Sud-Est a NATO.\n\n• **Militari portughezi pe flancul estic** Aproximativ 200 de militari portughezi desfășoară activități la Caracal împreună cu militari români. Misiunile lor includ instruirea comună, descurajarea unor eventuale agresiuni și apărarea teritoriului aliat. Dan a afirmat că România își respectă angajamentele privind investițiile în apărare și continuă să urmărească interoperabilitatea forțelor sale cu cele aliate.\n\n• **Securitatea Mării Negre și Ucraina** În cadrul discuțiilor anterioare, cei doi oficiali au abordat războiul din Ucraina și sprijinul acordat acestei țări. Dan a propus participarea Portugaliei la activitatea viitorului hub de securitate din regiunea Mării Negre, unde experiența maritimă portugheză ar putea fi valorificată. Au fost discutate și atacurile asupra navelor comerciale din zonă, situația Republicii Moldova și apărarea flancului estic al NATO.\n\n• **Legături economice, culturale și academice** Președinții au analizat posibilitățile de extindere a cooperării economice și au discutat teme culturale și universitare. Dan a mulțumit autorităților portugheze pentru acordul privind deschiderea în Portugalia a unei secții a Universității de Medicină și Farmacie din Târgu Mureș. Integrarea comunității românești în societatea portugheză a fost, de asemenea, abordată."
- },
- {
   "group_id": "group_475b2b43bc",
   "tags": [
    "donald-trump",
@@ -1861,53 +2038,6 @@
   "content_ro": "• **Propunerea lui Fritz:** Liderul USR a spus că, dacă PSD prezintă o hotărâre oficială care dovedește condamnarea invocată, cinci membri ai USR își vor dona trotinetele pentru o cauză aleasă de social-democrați.\n\n• **Dacă nu există documentul:** Fritz i-a cerut lui Grindeanu să convingă cinci membri PSD să doneze ceasuri de lux pentru o cauză aleasă de el și să nu mai repete afirmația.\n\n• **Contextul disputei:** Schimbul de replici are loc pe fondul conflictului politic legat de legea care a dus la pierderea mandatului de primar al Timișoarei de către Dominic Fritz. PSD a afirmat că acesta a fost condamnat definitiv într-un caz de conflict de interese, afirmație contestată de USR."
  },
  {
-  "group_id": "group_42b09f21c9",
-  "tags": [
-   "romania",
-   "bulgaria",
-   "giurgiu",
-   "ruse"
-  ],
-  "category": "Általános",
-  "image": "https://www.g4media.ro/wp-content/uploads/2026/10/INSTANT_4_COTROCENI_VICTORIA_014_INQUAM_Photos_Octav_Ganea-scaled.jpg",
-  "is_synthesized": true,
-  "sources_count": 5,
-  "sources": [
-   {
-    "source": "G4Media",
-    "title": "Prim-ministrul român Luca Niculescu se întâlnește luni cu premierul Bulgariei, Rumen Radev",
-    "link": "https://www.g4media.ro/prim-ministrul-roman-luca-niculescu-se-intalneste-luni-cu-premierul-bulgariei-rumen-radev.html"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Luca Niculescu se întâlnește luni cu premierul Bulgariei, în cadrul unei vizite de lucru la Giurgiu și Ruse",
-    "link": "https://www.mediafax.ro/politic/luca-niculescu-se-intalneste-luni-cu-premierul-bulgariei-in-cadrul-unei-vizite-de-lucru-la-giurgiu-si-ruse-23859130"
-   },
-   {
-    "source": "ProTV Stiri",
-    "title": "Luca Niculescu se întâlnește luni cu premierul Bulgariei. Ce subiecte vor aborda cei doi oficiali",
-    "link": "https://stirileprotv.ro/stiri/international/luca-niculescu-se-intalneste-luni-cu-premierul-bulgariei-ce-subiecte-vor-aborda-cei-doi-oficiali.html"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Luca Niculescu se întâlnește astăzi cu omologul său bulgar, Rumen Radev. Întrevederi la Giurgiu şi Ruse",
-    "link": "https://www.mediafax.ro/politic/luca-niculescu-se-intalneste-astazi-cu-omologul-sau-bulgar-rumen-radev-intrevederi-la-giurgiu-si-ruse-23859366"
-   },
-   {
-    "source": "News.ro",
-    "title": "Premierul Luca Niculescu se întâlneşte luni cu omologul său bulgar, Rumen Radev / Cei doi şefi de Guvern vor avea întrevederi la Giurgiu şi Ruse şi vor susţine o conferinţă de presă comună",
-    "link": "https://www.news.ro/politic-intern/premierul-luca-niculescu-se-intalneste-luni-cu-omologul-sau-bulgar-rumen-radev-cei-doi-sefi-de-guvern-vor-avea-intrevederi-la-giurgiu-si-ruse-si-vor-sustine-o-conferinta-de-presa-comuna-1922401514002026120623053102"
-   }
-  ],
-  "published_at": 1797226661,
-  "title_hu": "Niculescu és Radev Giurgiuban, majd Ruszéban tárgyal",
-  "lead_hu": "Luca Niculescu román és Rumen Radev bolgár miniszterelnök hétfőn Giurgiuban, majd Ruszéban találkozik. A programban helyi egyeztetés, kétoldalú tárgyalások, megemlékezés és közös sajtótájékoztató is szerepel.",
-  "content_hu": "• **Giurgiui program** Niculescu 11 órakor a megyei tanács épületében parlamenti képviselőkkel és helyi tisztségviselőkkel egyeztet. Radev bolgár miniszterelnököt 11:45-kor fogadja a városházán.\n\n• **Kétoldalú tárgyalások** A két kormányfő négyszemközti megbeszélése után, 12:20-tól a hivatalos delegációk is tárgyalnak egy munkalunch keretében.\n\n• **Román résztvevők** A küldöttség tagja Ștefan-Ovidiu Popa közlekedési és infrastrukturális miniszter, Alexandru Stoica fejlesztési miniszter és Clara Staicu külügyi államtitkár, valamint a miniszterelnöki hivatal és a helyi hatóságok képviselői.\n\n• **Hristo Botev-emlékhely** A két miniszterelnök 13:30-kor koszorút helyez el a giurgiui kikötőkapitányságnál található emléktábláknál.\n\n• **Ruszéi egyeztetés és sajtótájékoztató** A delegációk 14:15-től a Ruszéi Regionális Történeti Múzeumban folytatják a tárgyalásokat. Niculescu és Radev 15:05-kor közös sajtótájékoztatót tart; ezt két hallgató, Gabriela Dimitrova és Ioan Radu Dumitru beszéde követi.\n\n• **Előzmény** A találkozóra kevesebb mint két héttel azután kerül sor, hogy Iliana Iotova bolgár államfő december 2-án Bukarestben járt. A látogatáson a román és bolgár együttműködésről, a NATO- és EU-egyeztetésről, valamint a fekete-tengeri tengeri biztonsági központ mielőbbi működésbe állításáról is szó esett.",
-  "title_ro": "Niculescu și Radev discută la Giurgiu și Ruse",
-  "lead_ro": "Premierul român Luca Niculescu și omologul său bulgar, Rumen Radev, se întâlnesc luni la Giurgiu și apoi la Ruse. Programul cuprinde consultări locale, discuții bilaterale, un moment comemorativ și o conferință de presă comună.",
-  "content_ro": "• **Programul de la Giurgiu** La ora 11:00, Niculescu discută cu parlamentari și reprezentanți ai autorităților locale la sediul Consiliului Județean. Premierul bulgar Rumen Radev este primit la Primăria Giurgiu la ora 11:45.\n\n• **Discuțiile bilaterale** După o întrevedere între cei doi premieri, de la 12:20 delegațiile oficiale poartă discuții în cadrul unui dejun de lucru.\n\n• **Delegația României** Din aceasta fac parte ministrul Transporturilor și Infrastructurii, Ștefan-Ovidiu Popa, ministrul Dezvoltării, Alexandru Stoica, secretarul de stat Clara Staicu, precum și reprezentanți ai Cancelariei premierului și ai autorităților locale.\n\n• **Comemorarea lui Hristo Botev** La ora 13:30, cei doi premieri depun coroane la ansamblul memorial de lângă Căpitănia Portului Giurgiu.\n\n• **Întrevederea de la Ruse și conferința de presă** De la 14:15, delegațiile continuă discuțiile la Muzeul Regional de Istorie din Ruse. Niculescu și Radev susțin o conferință de presă comună la ora 15:05, urmată de alocuțiunile studenților Gabriela Dimitrova și Ioan Radu Dumitru.\n\n• **Context** Întâlnirea are loc la mai puțin de două săptămâni după vizita președintei Bulgariei, Iliana Iotova, la București, pe 2 decembrie. Atunci au fost abordate cooperarea româno-bulgară, coordonarea în NATO și UE și operaționalizarea cât mai rapidă a unui hub de securitate maritimă la Marea Neagră."
- },
- {
   "group_id": "group_9ac1ac6fbb",
   "tags": [
    "traian-basescu",
@@ -2067,53 +2197,6 @@
   "title_ro": "Florin Manole nu îl consideră pe Nicușor Dan un președinte intruziv",
   "lead_ro": "Ministrul Muncii, Florin Manole, a afirmat că Nicușor Dan nu intervine nejustificat în activitatea guvernului. El a spus că instituțiile trebuie să colaboreze potrivit Constituției și a respins posibilitatea ca președintele să candideze la funcția supremă din partea PSD.",
   "content_ro": "• **Manole nu vede o intervenție prezidențială nejustificată:** Ministrul a spus că Nicușor Dan nu se implică excesiv în activitatea guvernamentală și că instituțiile au obligația constituțională de a coopera.\n\n• **A abordat și obiectivele bugetare:** Manole a indicat că respectarea țintei de deficit pentru anii următori și reducerea cheltuielilor sunt importante, dar a avertizat că efortul consolidării bugetare nu ar trebui pus din nou pe seama pensionarilor.\n\n• **A respins scenariul unei candidaturi susținute de PSD:** Potrivit ministrului, nici partidul, nici Nicușor Dan nu au luat în calcul această posibilitate."
- },
- {
-  "group_id": "group_1264a32b4a",
-  "tags": [
-   "nyugdijemeles",
-   "romania",
-   "koltsegvetes",
-   "florin-manole"
-  ],
-  "category": "Politika",
-  "image": "http://i0.1616.ro/media/2/2701/33605/23053122/1/id146903-inquam-photos-sabin-cirstoveanu.jpg?width=800",
-  "is_synthesized": true,
-  "sources_count": 5,
-  "sources": [
-   {
-    "source": "Digi24",
-    "title": "Florin Manole spune că nu a primit oficial nicio alternativă la indexarea cu 7,3% a pensiilor: Cu asta începem bugetul, nu e o surpriză",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/florin-manole-spune-ca-nu-a-primit-oficial-nicio-alternativa-la-indexarea-cu-73-a-pensiilor-cu-asta-incepem-bugetul-nu-e-o-surpriza-4077735"
-   },
-   {
-    "source": "News.ro",
-    "title": "Băsescu: După părerea mea, indexarea se va da. 7,3% la pensionari. Nu cred că reuşim să producem un buget credibil, care să ne ducă la reducerea deficitului la 5% din PIB. Odată luată decizia indexării pensiilor, acest 5% nu mai poate fi atins",
-    "link": "https://www.news.ro/politic-intern/basescu-dupa-parerea-mea-indexarea-da-7-3-pensionari-cred-reusim-producem-buget-credibil-ne-duca-reducerea-deficitului-5-pib-odata-luata-decizia-indexarii-pensiilor-acest-5-atins-1922403013332026122123053122"
-   },
-   {
-    "source": "News.ro",
-    "title": "Băsescu: După părerea mea, indexarea se va da, 7,3% la pensionari. Nu cred că reuşim să producem un buget credibil, care să ne ducă la reducerea deficitului la 5% din PIB. Odată luată decizia indexării pensiilor, acest 5% nu mai poate fi atins",
-    "link": "https://www.news.ro/politic-intern/basescu-dupa-parerea-mea-indexarea-da-7-3-pensionari-cred-reusim-producem-buget-credibil-ne-duca-reducerea-deficitului-5-pib-odata-luata-decizia-indexarii-pensiilor-acest-5-atins-1922403013002026122123053122"
-   },
-   {
-    "source": "HotNews.ro",
-    "title": "Florin Manole insistă ca pensiile să fie indexate cu 7,3% de la 1 ianuarie 2027: „Vom începe bugetul cu această chestiune”",
-    "link": "https://hotnews.ro/florin-manole-insista-ca-pensiile-sa-fie-indexate-cu-73-de-la-1-ianuarie-2027-vom-incepe-bugetul-cu-aceasta-chestiune-2430948"
-   },
-   {
-    "source": "HotNews.ro",
-    "title": "De ce spune Băsescu că pensiile vor fi majorate, dar „e o situație dificilă”: „Nu avem resurse în buget”",
-    "link": "https://hotnews.ro/de-ce-spune-basescu-ca-pensiile-vor-fi-majorate-dar-e-o-situatie-dificila-nu-avem-resurse-in-buget-2430937"
-   }
-  ],
-  "published_at": 1797194492,
-  "title_hu": "Romániában 7,3 százalékos nyugdíjemeléssel tervezik kezdeni a 2027-es költségvetést",
-  "lead_hu": "Florin Manole munkaügyi miniszter továbbra is a nyugdíjak 2027. január 1-jétől tervezett, 7,3 százalékos emelését támogatja, és azt mondta, tárcájához nem érkezett más megoldásra vonatkozó hivatalos javaslat. Traian Băsescu szerint az indexálás hitelből valósulhat meg, és veszélybe sodorhatja az 5 százalékos GDP-arányos hiánycélt.",
-  "content_hu": "• **A 2027-es költségvetés kiindulópontja** Florin Manole a nyugdíjak január 1-jétől esedékes, 7,3 százalékos emelését támogatja. Közlése szerint a munkaügyi minisztériumba nem jutott el hivatalos alternatív javaslat, és az emelés költségét a költségvetés tervezésének kezdetétől figyelembe veszik.\n\n• **Egyeztetés a pénzügyi tárcával** Manole elmondása szerint a munkaügyi és a pénzügyminisztérium szakértői két alkalommal tárgyaltak az intézkedés költségvetési hatásáról. A miniszter Alexandru Nazare pénzügyminiszterrel folytatott megbeszéléseit nem tartja konfliktusosnak, ugyanakkor szerinte a nyugdíjbefagyasztás nem lehet a költségvetési kiigazítás harmadik egymást követő évi eszköze.\n\n• **Băsescu a hiánycélról és a finanszírozásról** Traian Băsescu arra számít, hogy megtörténik a 7,3 százalékos indexálás, de szerinte azt kölcsönből kell finanszírozni, mert nincs rá elegendő költségvetési forrás. Úgy véli, az emelés mellett nem lesz elérhető az 5 százalékos GDP-arányos hiánycél.\n\n• **Băsescu korábbi gazdaságpolitikai bírálata** A volt államfő hibásnak tartotta, hogy az előző kormány adó- és illetékemelésekkel növelte az állami bevételeket. Véleménye szerint hatékonyabb lett volna az állami kiadások csökkentése, amely szerinte nem terhelte volna közvetlenül a gazdaságot.\n\n• **A PSD álláspontja** Sorin Grindeanu, a PSD elnöke azt mondta, hogy rendelkezésre áll a nyugdíjemeléshez szükséges pénz, és a törvény szerinti indexálást támogatja. A közlése szerint a katonai nyugdíjakra is kiterjedne az emelés.",
-  "title_ro": "România vrea să înceapă bugetul pentru 2027 cu indexarea pensiilor cu 7,3%",
-  "lead_ro": "Ministrul Muncii, Florin Manole, susține majorarea pensiilor cu 7,3% de la 1 ianuarie 2027 și afirmă că ministerul său nu a primit o propunere oficială alternativă. Traian Băsescu consideră că indexarea ar putea fi finanțată prin împrumuturi și ar împiedica atingerea țintei de deficit de 5% din PIB.",
-  "content_ro": "• **Punctul de plecare pentru bugetul din 2027** Florin Manole susține creșterea pensiilor cu 7,3% începând cu 1 ianuarie. Potrivit ministrului, la Ministerul Muncii nu a fost înregistrată o propunere oficială diferită, iar cheltuiala aferentă va fi luată în calcul de la începutul elaborării bugetului.\n\n• **Discuțiile cu Ministerul Finanțelor** Manole a spus că specialiștii celor două ministere au avut două întâlniri despre efectele bugetare ale majorării. El nu consideră că discuțiile cu ministrul Finanțelor, Alexandru Nazare, sunt conflictuale, dar susține că înghețarea pensiilor nu ar trebui să fie folosită pentru al treilea an consecutiv ca măsură de consolidare bugetară.\n\n• **Opinia lui Băsescu despre deficit și finanțare** Traian Băsescu se așteaptă ca indexarea de 7,3% să fie aplicată, însă estimează că aceasta va fi susținută din împrumuturi, din cauza lipsei resurselor bugetare. În opinia sa, majorarea ar face imposibilă atingerea unui deficit de 5% din PIB.\n\n• **Critica fostului președinte la adresa politicii fiscale anterioare** Băsescu a considerat greșită creșterea veniturilor statului prin majorarea taxelor și impozitelor de către guvernul precedent. El a spus că reducerea cheltuielilor publice ar fi fost o opțiune mai eficientă și nu ar fi afectat direct economia.\n\n• **Poziția PSD** Sorin Grindeanu, liderul PSD, a declarat că există bani pentru indexare și că partidul susține aplicarea majorării prevăzute de lege. Potrivit acestuia, măsura ar include și pensiile militare."
  },
  {
   "group_id": "group_d947559e13",
