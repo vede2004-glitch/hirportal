@@ -14634,17 +14634,17 @@
   },
   "group_6582672aab": {
    "d": "2026-12-15",
-   "s": "csokkent-az-opus-bevetele-es-nyeresege-az-elso-kilenc-honapban-2026-12-15-07-51-19",
-   "t": 1797321079,
-   "h": "Csökkent az Opus bevétele és nyeresége az első kilenc hónapban",
+   "s": "csokkent-az-opus-arbevetele-es-nyeresege-az-elso-kilenc-honapban-2026-12-15-12-55-46",
+   "t": 1797339346,
+   "h": "Csökkent az Opus árbevétele és nyeresége az első kilenc hónapban",
    "c": "Gazdaság",
    "g": [
     "opus-global",
-    "meszaros-lorinc",
-    "penzugyi-jelentes",
-    "vallalati-eredmenyek"
+    "cegeredmeny",
+    "epitoipar",
+    "energetika"
    ],
-   "n": 2
+   "n": 3
   },
   "group_fda742508e": {
    "d": "2026-12-15",
@@ -14704,17 +14704,17 @@
   },
   "group_49866c0a0c": {
    "d": "2026-12-15",
-   "s": "ot-forinttal-olcsobb-lett-a-gazolaj-a-benzin-ara-nem-valtozott-2026-12-15-08-45-00",
-   "t": 1797324300,
-   "h": "Öt forinttal olcsóbb lett a gázolaj, a benzin ára nem változott",
+   "s": "ot-forinttal-csokkent-a-gazolaj-ara-salgotarjanban-talaltak-a-legolcsobbat-2026-12-15-12-22-51",
+   "t": 1797337371,
+   "h": "Öt forinttal csökkent a gázolaj ára, Salgótarjánban találták a legolcsóbbat",
    "c": "Gazdaság",
    "g": [
-    "uzemanyagar",
+    "uzemanyagarak",
     "gazolaj",
     "benzin",
-    "tankolas"
+    "salgotarjan"
    ],
-   "n": 3
+   "n": 5
   },
   "group_4196b040a4": {
    "d": "2026-12-15",
@@ -14760,17 +14760,17 @@
   },
   "group_3cfdf27d7f": {
    "d": "2026-12-15",
-   "s": "sulyos-serultet-vittek-el-az-ujpesti-gazrobbanas-helyszinerol-2026-12-15-10-42-00",
-   "t": 1797331320,
-   "h": "Súlyos sérültet vittek el az újpesti gázrobbanás helyszínéről",
+   "s": "hetvenot-lakot-erintett-az-ujpesti-gazrobbanas-2026-12-15-12-45-00",
+   "t": 1797338700,
+   "h": "Hetvenöt lakót érintett az újpesti gázrobbanás",
    "c": "Általános",
    "g": [
     "ujpest",
     "gazrobbanas",
-    "epuletkar",
-    "kitelepites"
+    "katasztrofavedelem",
+    "tarsashaz"
    ],
-   "n": 7
+   "n": 9
   },
   "group_70651e8c53": {
    "d": "2026-12-15",
@@ -14915,17 +14915,17 @@
   },
   "group_53d96f9b0e": {
    "d": "2026-12-15",
-   "s": "alaptalannak-bizonyult-az-aszodi-iskolat-ero-fenyegetes-2026-12-15-10-30-01",
-   "t": 1797330601,
-   "h": "Alaptalannak bizonyult az aszódi iskolát érő fenyegetés",
+   "s": "aszodi-iskolakat-fenyegettek-meg-tobb-telepules-intezmenyeit-is-atvizsgaltak-2026-12-15-12-43-00",
+   "t": 1797338580,
+   "h": "Aszódi iskolákat fenyegettek meg, több település intézményeit is átvizsgálták",
    "c": "Általános",
    "g": [
     "aszod",
-    "rendorseg",
+    "iskolai-fenyegetes",
     "tek",
-    "iskolai-fenyegetes"
+    "rendori-intezkedes"
    ],
-   "n": 8
+   "n": 11
   },
   "group_5d6ac35958": {
    "d": "2026-12-15",
@@ -15303,6 +15303,244 @@
     "probauzem",
     "etcs",
     "vasut"
+   ],
+   "n": 2
+  },
+  "group_f6c7872f41": {
+   "d": "2026-12-15",
+   "s": "valtozatlanul-5-5-szazalekon-tartotta-az-alapkamatot-az-mnb-2026-12-15-13-02-40",
+   "t": 1797339760,
+   "h": "Változatlanul 5,5 százalékon tartotta az alapkamatot az MNB",
+   "c": "Gazdaság",
+   "g": [
+    "mnb",
+    "alapkamat",
+    "kamatdontes",
+    "inflacio"
+   ],
+   "n": 2
+  },
+  "group_3be6257fcf": {
+   "d": "2026-12-15",
+   "s": "az-mnb-ellenorzeset-alakitana-at-a-kormany-az-ekb-szereperol-vita-van-2026-12-15-12-55-35",
+   "t": 1797339335,
+   "h": "Az MNB ellenőrzését alakítaná át a kormány, az EKB szerepéről vita van",
+   "c": "Politika",
+   "g": [
+    "mnb",
+    "jegybanktorveny",
+    "ekb",
+    "karman-andras"
+   ],
+   "n": 2
+  },
+  "group_495220692f": {
+   "d": "2026-12-15",
+   "s": "uj-ios-frissites-erkezett-funkciok-es-legalabb-125-biztonsagi-javitas-2026-12-15-12-41-11",
+   "t": 1797338471,
+   "h": "Új iOS-frissítés érkezett: funkciók és legalább 125 biztonsági javítás",
+   "c": "Általános",
+   "g": [
+    "apple",
+    "ios",
+    "iphone",
+    "biztonsagi-frissites"
+   ],
+   "n": 2
+  },
+  "group_eef88c2cd7": {
+   "d": "2026-12-15",
+   "s": "latogatasi-tilalmat-vezet-be-a-csikszeredai-korhaz-2026-12-15-13-06-42",
+   "t": 1797340002,
+   "h": "Látogatási tilalmat vezet be a csíkszeredai kórház",
+   "c": "Általános",
+   "g": [
+    "csikszereda",
+    "korhaz",
+    "beteglatogatas",
+    "leguti-fertozesek"
+   ],
+   "n": 2
+  },
+  "group_17da3d289e": {
+   "d": "2026-12-15",
+   "s": "december-22-en-megszunik-az-arc-asztali-bongeszo-2026-12-15-13-06-40",
+   "t": 1797340000,
+   "h": "December 22-én megszűnik az Arc asztali böngésző",
+   "c": "Általános",
+   "g": [
+    "arc-bongeszo",
+    "bongeszo",
+    "adatmentes",
+    "dia"
+   ],
+   "n": 2
+  },
+  "group_0061e2f092": {
+   "d": "2026-12-15",
+   "s": "negy-lehetseges-unios-jovot-vazol-egy-kiszivargott-jelentes-2026-12-15-12-59-45",
+   "t": 1797339585,
+   "h": "Négy lehetséges uniós jövőt vázol egy kiszivárgott jelentés",
+   "c": "Politika",
+   "g": [
+    "europai-unio",
+    "europai-parlament",
+    "brusszel",
+    "jovo-forgatokonyvek"
+   ],
+   "n": 2
+  },
+  "group_1bb7209ed6": {
+   "d": "2026-12-15",
+   "s": "kozos-eljaras-keszul-az-iskolakat-ero-fenyegetesek-kezelesere-2026-12-15-12-53-00",
+   "t": 1797339180,
+   "h": "Közös eljárás készül az iskolákat érő fenyegetések kezelésére",
+   "c": "Politika",
+   "g": [
+    "iskolai-fenyegetes",
+    "aszod",
+    "oktatas",
+    "belugy"
+   ],
+   "n": 2
+  },
+  "group_7ada1bb6ff": {
+   "d": "2026-12-15",
+   "s": "a-szerbiai-gyarrobbanas-nyoman-felmerult-az-orosz-szabotazs-lehetosege-2026-12-15-12-43-48",
+   "t": 1797338628,
+   "h": "A szerbiai gyárrobbanás nyomán felmerült az orosz szabotázs lehetősége",
+   "c": "Politika",
+   "g": [
+    "szerbia",
+    "prva-iskra",
+    "orosz-ukran-haboru",
+    "szabotazs"
+   ],
+   "n": 2
+  },
+  "group_e5f7bb5f79": {
+   "d": "2026-12-15",
+   "s": "eles-hangu-interjuban-vitazott-takacs-peter-a-kossuth-radio-musorvezetojevel-2026-12-15-12-42-45",
+   "t": 1797338565,
+   "h": "Éles hangú interjúban vitázott Takács Péter a Kossuth Rádió műsorvezetőjével",
+   "c": "Politika",
+   "g": [
+    "takacs-peter",
+    "egeszsegugy",
+    "kozmedia",
+    "kossuth-radio"
+   ],
+   "n": 2
+  },
+  "group_210c8a2a0a": {
+   "d": "2026-12-15",
+   "s": "erosodik-a-koronavirus-terjedese-magyarorszagon-2026-12-15-12-34-00",
+   "t": 1797338040,
+   "h": "Erősödik a koronavírus terjedése Magyarországon",
+   "c": "Általános",
+   "g": [
+    "koronavirus",
+    "covid-19",
+    "jarvanyugy",
+    "leguti-fertozes"
+   ],
+   "n": 2
+  },
+  "group_2700b4ec17": {
+   "d": "2026-12-15",
+   "s": "hangos-vita-alakult-ki-magyar-peter-es-panyi-miklos-kozott-a-parlamentben-2026-12-15-12-30-59",
+   "t": 1797337859,
+   "h": "Hangos vita alakult ki Magyar Péter és Panyi Miklós között a Parlamentben",
+   "c": "Politika",
+   "g": [
+    "magyar-peter",
+    "panyi-miklos",
+    "parlament",
+    "politikai-vita"
+   ],
+   "n": 2
+  },
+  "group_46695b5854": {
+   "d": "2026-12-15",
+   "s": "takats-tamas-szerint-az-alkotoi-szabadsag-felelosseggel-jar-2026-12-15-12-30-18",
+   "t": 1797337818,
+   "h": "Takáts Tamás szerint az alkotói szabadság felelősséggel jár",
+   "c": "Kultúra",
+   "g": [
+    "takats-tamas",
+    "kozbeszed",
+    "muveszi-szabadsag",
+    "dalszovegek"
+   ],
+   "n": 2
+  },
+  "group_549f56c431": {
+   "d": "2026-12-15",
+   "s": "tanukihallgatasokat-inditvanyoztak-bango-sandor-ugyeben-2026-12-15-12-27-00",
+   "t": 1797337620,
+   "h": "Tanúkihallgatásokat indítványoztak Bangó Sándor ügyében",
+   "c": "Politika",
+   "g": [
+    "zsolti-bacsi-ugy",
+    "bango-sandor",
+    "magyar-peter",
+    "feljelentes"
+   ],
+   "n": 2
+  },
+  "group_4e0f63f198": {
+   "d": "2026-12-15",
+   "s": "tobb-moderna-vakcinat-szerez-be-az-allam-2026-12-15-12-18-00",
+   "t": 1797337080,
+   "h": "Több Moderna-vakcinát szerez be az állam",
+   "c": "Általános",
+   "g": [
+    "covid-19",
+    "vakcina",
+    "moderna",
+    "egeszsegugy"
+   ],
+   "n": 2
+  },
+  "group_c46c1eb0b1": {
+   "d": "2026-12-15",
+   "s": "tudogyogyaszokat-gyanusitanak-egy-segedeszkoz-forgalmazo-termekeinek-elonyben-reszesitesevel-2026-12-15-12-09-02",
+   "t": 1797336542,
+   "h": "Tüdőgyógyászokat gyanúsítanak egy segédeszköz-forgalmazó termékeinek előnyben részesítésével",
+   "c": "Általános",
+   "g": [
+    "vesztegetes",
+    "tudogyogyaszok",
+    "gyogyaszati-segedeszkozok",
+    "rendorsegi-nyomozas"
+   ],
+   "n": 2
+  },
+  "group_50a1bd2914": {
+   "d": "2026-12-15",
+   "s": "millios-osszegekbe-kerult-az-etel-es-italellatas-meszarosek-magangepein-2026-12-15-12-09-01",
+   "t": 1797336541,
+   "h": "Milliós összegekbe került az étel- és italellátás Mészárosék magángépein",
+   "c": "Gazdaság",
+   "g": [
+    "meszaros-lorinc",
+    "magangep",
+    "fedelzeti-ellatas",
+    "luxus"
+   ],
+   "n": 2
+  },
+  "group_787ebb65e5": {
+   "d": "2026-12-15",
+   "s": "a-balaton-vizhianya-a-turizmus-beveteleit-is-visszavetette-2026-12-15-12-06-51",
+   "t": 1797336411,
+   "h": "A Balaton vízhiánya a turizmus bevételeit is visszavetette",
+   "c": "Gazdaság",
+   "g": [
+    "balaton",
+    "vizhiany",
+    "turizmus",
+    "horgaszat"
    ],
    "n": 2
   }
@@ -17244,6 +17482,27 @@
   "puzser-robert-nem-vallalta-a-tv2-felkereset-2026-12-15-11-24-20": "group_426d334109",
   "lezarult-a-kozmedia-atalakitasanak-elso-szakasza-2026-12-15-11-13-30": "group_7c3c6b081b",
   "2028-ban-fordulhatnak-lefele-a-memoriachiparak-2026-12-15-11-12-40": "group_d272cb8db5",
-  "egyhetes-probauzem-indult-a-budapest-belgrad-vasutvonalon-2026-12-15-11-00-00": "group_5fe93a8e5d"
+  "egyhetes-probauzem-indult-a-budapest-belgrad-vasutvonalon-2026-12-15-11-00-00": "group_5fe93a8e5d",
+  "aszodi-iskolakat-fenyegettek-meg-tobb-telepules-intezmenyeit-is-atvizsgaltak-2026-12-15-12-43-00": "group_53d96f9b0e",
+  "hetvenot-lakot-erintett-az-ujpesti-gazrobbanas-2026-12-15-12-45-00": "group_3cfdf27d7f",
+  "ot-forinttal-csokkent-a-gazolaj-ara-salgotarjanban-talaltak-a-legolcsobbat-2026-12-15-12-22-51": "group_49866c0a0c",
+  "csokkent-az-opus-arbevetele-es-nyeresege-az-elso-kilenc-honapban-2026-12-15-12-55-46": "group_6582672aab",
+  "valtozatlanul-5-5-szazalekon-tartotta-az-alapkamatot-az-mnb-2026-12-15-13-02-40": "group_f6c7872f41",
+  "az-mnb-ellenorzeset-alakitana-at-a-kormany-az-ekb-szereperol-vita-van-2026-12-15-12-55-35": "group_3be6257fcf",
+  "uj-ios-frissites-erkezett-funkciok-es-legalabb-125-biztonsagi-javitas-2026-12-15-12-41-11": "group_495220692f",
+  "latogatasi-tilalmat-vezet-be-a-csikszeredai-korhaz-2026-12-15-13-06-42": "group_eef88c2cd7",
+  "december-22-en-megszunik-az-arc-asztali-bongeszo-2026-12-15-13-06-40": "group_17da3d289e",
+  "negy-lehetseges-unios-jovot-vazol-egy-kiszivargott-jelentes-2026-12-15-12-59-45": "group_0061e2f092",
+  "kozos-eljaras-keszul-az-iskolakat-ero-fenyegetesek-kezelesere-2026-12-15-12-53-00": "group_1bb7209ed6",
+  "a-szerbiai-gyarrobbanas-nyoman-felmerult-az-orosz-szabotazs-lehetosege-2026-12-15-12-43-48": "group_7ada1bb6ff",
+  "eles-hangu-interjuban-vitazott-takacs-peter-a-kossuth-radio-musorvezetojevel-2026-12-15-12-42-45": "group_e5f7bb5f79",
+  "erosodik-a-koronavirus-terjedese-magyarorszagon-2026-12-15-12-34-00": "group_210c8a2a0a",
+  "hangos-vita-alakult-ki-magyar-peter-es-panyi-miklos-kozott-a-parlamentben-2026-12-15-12-30-59": "group_2700b4ec17",
+  "takats-tamas-szerint-az-alkotoi-szabadsag-felelosseggel-jar-2026-12-15-12-30-18": "group_46695b5854",
+  "tanukihallgatasokat-inditvanyoztak-bango-sandor-ugyeben-2026-12-15-12-27-00": "group_549f56c431",
+  "tobb-moderna-vakcinat-szerez-be-az-allam-2026-12-15-12-18-00": "group_4e0f63f198",
+  "tudogyogyaszokat-gyanusitanak-egy-segedeszkoz-forgalmazo-termekeinek-elonyben-reszesitesevel-2026-12-15-12-09-02": "group_c46c1eb0b1",
+  "millios-osszegekbe-kerult-az-etel-es-italellatas-meszarosek-magangepein-2026-12-15-12-09-01": "group_50a1bd2914",
+  "a-balaton-vizhianya-a-turizmus-beveteleit-is-visszavetette-2026-12-15-12-06-51": "group_787ebb65e5"
  }
 }
