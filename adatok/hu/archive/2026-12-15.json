@@ -1,16 +1,393 @@
 [
  {
+  "group_id": "group_b38bb9a69e",
+  "tags": [
+   "warren-buffett",
+   "berkshire-hathaway",
+   "orokseg",
+   "jotekonysag"
+  ],
+  "category": "Gazdaság",
+  "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-492444098-877770.jpg",
+  "is_synthesized": true,
+  "sources_count": 4,
+  "sources": [
+   {
+    "source": "Telex - Belföld",
+    "title": "Fejenként 100 ezer dollárt hagyott a befektetési cégének székházában dolgozókra Warren Buffett amerikai milliárdos",
+    "link": "https://telex.hu/gazdasag/2026/12/15/warren-buffett-vegrendelet-berkshire-hathaway-dolgozok-orokles"
+   },
+   {
+    "source": "Portfolio - Befektetés",
+    "title": "Napvilágra került Warren Buffett végrendelete: kiderült, kik öröklik a legendás befektető gigantikus vagyonát",
+    "link": "https://www.portfolio.hu/befektetes/20261215/napvilagra-kerult-warren-buffett-vegrendelete-kiderult-kik-oroklik-a-legendas-befekteto-gigantikus-vagyonat-883662"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Előkerült Warren Buffett végrendelete, valakinek egyetlen cent sem jutott",
+    "link": "https://index.hu/kulfold/2026/12/15/warren-buffett-vegrendelet-alapitvany-adomany/"
+   },
+   {
+    "source": "HVG - Gazdaság",
+    "title": "Vagyona töredékét hagyta a családjára Warren Buffett, több tucat munkatársa is örökölt pénzt",
+    "link": "https://hvg.hu/gazdasag/20261215_warren-buffett-vegrendelet"
+   }
+  ],
+  "published_at": 1797350640,
+  "title_hu": "Buffett családja és munkatársai is részesülnek a végrendeletéből",
+  "lead_hu": "Warren Buffett felesége 100 millió, három gyermeke pedig fejenként 20 millió dollárt örököl. A Berkshire Hathaway omahai központjának több dolgozója és egy 28 fős kedvezményezetti kör is pénzhez jut, miközben vagyonának döntő részét jótékony célokra szánja.",
+  "content_hu": "• **A család öröksége** Buffett feleségére 100 millió dollárt, három gyermekére pedig egyenként 20 millió dollárt hagyott.\n\n• **Az omahai munkatársak** A Berkshire Hathaway központjának körülbelül két tucat dolgozója legalább 100 ezer dollárt kaphat, ha legalább hat hónapja a vállalatnál dolgozik. Debbie Bosanek korábbi asszisztens öröksége 3 millió, Marc Hamburg volt pénzügyi igazgatóé 2 millió dollár.\n\n• **Biztonsági alap 28 embernek** Buffett 20 millió dolláros vagyonkezelői alapot hozott létre, amely sürgős egészségügyi kiadások vagy súlyos pénzügyi nehézségek esetén nyújthat segítséget. A kedvezményezettek között családtagok, Becky Quick újságíró, Carol Loomis korábbi újságíró, Sharon Osberg bridzspartner, valamint Buffett személyi edzője és egyik szomszédja is szerepel; utóbbi kettő 100-100 ezer dollárt kap.\n\n• **A vagyon nagy része jótékony célokra jut** Buffett terve szerint a vagyonának 99 százalékát kitevő, több mint 153 milliárd dollár értékű Berkshire-részvényeket gyermekei a következő nyolc évben jótékony szervezeteknek adják. A végrendelet utolsó változata 2024 júliusában készült."
+ },
+ {
+  "group_id": "group_3cfdf27d7f",
+  "tags": [
+   "ujpest",
+   "robbanas",
+   "lakhatatlansag",
+   "katasztrofavedelem"
+  ],
+  "category": "Általános",
+  "image": "https://s.24.hu/app/uploads/2026/12/central-0803252762-80-1024x576.jpg",
+  "is_synthesized": true,
+  "sources_count": 12,
+  "sources": [
+   {
+    "source": "Telex - Belföld",
+    "title": "Robbanás történt egy újpesti lakásban",
+    "link": "https://telex.hu/belfold/2026/12/15/robbanas-tortent-egy-ujpesti-lakasban"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Robbanás történt egy újpesti lakásban",
+    "link": "https://24.hu/belfold/2026/12/15/ujpest-robbanas-tuzeset/"
+   },
+   {
+    "source": "444.hu",
+    "title": "Robbanás történt egy újpesti lakásban",
+    "link": "https://444.hu/2026/12/15/robbanas-tortent-egy-ujpesti-lakasban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "HVG - Itthon",
+    "title": "Robbanás történt egy újpesti lakásban",
+    "link": "https://hvg.hu/itthon/20261215_robbanas-ujpesti-lakas"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Robbanás történt Újpesten",
+    "link": "https://index.hu/belfold/2026/12/15/robbanas-lakas-ujpest-katasztrofavedelem-tuzolto/"
+   },
+   {
+    "source": "Magyar Hang",
+    "title": "Három épületet ürítenek ki Újpesten, miután robbanás történt egy lakásban",
+    "link": "https://hang.hu/belfold/harom-epuletet-uritenek-ki-ujpesten-miutan-robbanas-tortent-egy-lakasban-194659"
+   },
+   {
+    "source": "Vadhajtások",
+    "title": "Robbanás történt egy újpesti lakásban, három épületet kiürítenek",
+    "link": "https://www.vadhajtasok.hu/2026/12/15/robbanas-tortent-egy-ujpesti-lakasban-harom-epuletet-kiuritenek"
+   },
+   {
+    "source": "Bors",
+    "title": "Robbanás rázta meg Újpestet, épületeket ürítettek ki",
+    "link": "https://borsonline.origo.hu/kek-hirek/2026/12/robbanas-ujpest-epulet-kiurites"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Akkora robbanás volt egy budapesti társasházban, hogy a környező épületek is megrongálódtak",
+    "link": "https://www.portfolio.hu/gazdasag/20261215/akkora-robbanas-volt-egy-budapesti-tarsashazban-hogy-a-kornyezo-epuletek-is-megrongalodtak-883770"
+   },
+   {
+    "source": "HVG - Itthon",
+    "title": "Közveszély okozása miatt indított eljárást a rendőrség az újpesti robbanás ügyében",
+    "link": "https://hvg.hu/itthon/20261215_ujpest-gazrobbanas-tarsashaz-rendorseg-eljaras-kozveszely-okozas"
+   },
+   {
+    "source": "Magyar Hang",
+    "title": "Magára robbanthatta lakását az újpesti férfi",
+    "link": "https://hang.hu/belfold/magara-robbanthatta-lakasat-az-ujpesti-ferfi-194666"
+   },
+   {
+    "source": "HVG - Itthon",
+    "title": "Újpesti robbanás: kilenc lakás lakhatatlanná vált",
+    "link": "https://hvg.hu/itthon/20261215_ujpesti-robbanas-kilenc-lakas-valt-lakhatatlanna-katasztrofavedelem"
+   }
+  ],
+  "published_at": 1797350154,
+  "title_hu": "Kilenc újpesti lakás vált lakhatatlanná a robbanás után",
+  "lead_hu": "A katasztrófavédelem végső összesítése szerint 124 lakásban 191 embert érintett az újpesti robbanás. Kilenc lakás használhatatlanná vált, az ott élő 22 ember elhelyezéséről már gondoskodtak.",
+  "content_hu": "• **Nyomozás indult a robbanás miatt** A Budapesti Rendőr-főkapitányság közveszély okozásának gyanújával vizsgálja a József Attila utcai esetet. A detonáció kedd délelőtt, egy társasház első emeleti lakásában történt.\n\n• **Három épület rongálódott meg** A robbanás kidöntötte az érintett ház falát, a szemben lévő épület ablakai betörtek, egy harmadik ingatlanban pedig további károk keletkeztek. Mindhárom épületet kiürítették és lezárták.\n\n• **Kilenc lakás lakhatatlanná vált** A katasztrófavédelem végleges adatai alapján 124 lakásban összesen 191 embert érintett a történtek következménye. A lakhatatlanná nyilvánított lakásokban 22-en éltek.\n\n• **Tűzoltók vizsgálták át az épületeket** A helyszíni munkák lezárultával a tűzoltók mindhárom megrongálódott házat ellenőrizték, a tetőszerkezet felméréséhez drónt is bevetettek. A korábbi kutatás során a törmelék alatt nem találtak embert.\n\n• **Megoldották az érintettek elhelyezését** A kilenc lakhatatlanná vált lakás 22 lakójának szállást biztosítottak; egy önkormányzati helyen tartózkodó ember elhelyezéséről is az önkormányzat gondoskodik. Az önkormányzat korábban tornatermet és kulturális központot is megnyitott az otthonukat elhagyni kényszerülők előtt."
+ },
+ {
+  "group_id": "group_47bc1a1891",
+  "tags": [
+   "schmidt-maria",
+   "toth-ildiko",
+   "rtl",
+   "magyar-media"
+  ],
+  "category": "Politika",
+  "image": "https://s.24.hu/app/uploads/2026/12/central-1137094904-e1797326604880-1024x575.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "ATV",
+    "title": "„Van egy kormánypárti propagandista nő…” – Schmidt Mária hergeléssel vádolja Tóth Ildikót",
+    "link": "https://www.atv.hu/belfold/20261215/schmidt-maria-toth-ildiko-allitasok/"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Schmidt Mária: Meddig eteti még a nagyérdeműt a hülyeségeivel Tóth Ildikó?",
+    "link": "https://24.hu/elet-stilus/2026/12/15/schmidt-maria-toth-ildiko-rtl/"
+   }
+  ],
+  "published_at": 1797349560,
+  "title_hu": "Schmidt Mária bírálta Tóth Ildikót és az RTL-t",
+  "lead_hu": "Schmidt Mária keddi bejegyzésében Tóth Ildikót és az RTL-t is bírálta. Azt kifogásolta, hogy szerinte a média kellő ellenőrzés nélkül ad teret Tóth állításainak.",
+  "content_hu": "• **Schmidt bejegyzése** A Terror Háza Múzeum főigazgatója kormánypárti propagandistának nevezte Tóth Ildikót, és azt állította, hogy az RTL kritikátlanul mutatja be őt a nyilvánosságban.\n\n• **A médiának címzett bírálat** Schmidt azt kérte számon az újságírókon, miért nem érdeklődnek Tóth üzleti hátteréről és jövedelmének forrásáról.\n\n• **Az ügyészségi információkról szóló állítás** Tóth korábban azt mondta, hogy egy NER-es oligarcha hazatéréséről és ügyészségi vallomásáról vannak információi. Schmidt szerint, ha Tóth bizalmas adatokat kapott a hatóságtól, felmerülhet a hivatali visszaélés gyanúja; ha nem, akkor rágalmazás miatt merülhet fel felelőssége.\n\n• **Tóth korábbi közlése** Tóth arról is beszélt, hogy három hónappal korábban hatóságok keresték meg a NER elitjének életmódjáról összeállított kép- és videóarchívuma miatt, és titoktartás mellett segít nekik ruhák, illetve helyszínek azonosításában."
+ },
+ {
+  "group_id": "group_27edc46caf",
+  "tags": [
+   "aranykonvoj",
+   "ugyeszseg",
+   "fejes-peter",
+   "orban-viktor"
+  ],
+  "category": "Politika",
+  "image": "https://assets.telex.hu/images/20261215/1797337455-temp-jcfn6lls1699bgbjpgb_cimlap-normal.jpg",
+  "is_synthesized": true,
+  "sources_count": 4,
+  "sources": [
+   {
+    "source": "HVG - Itthon",
+    "title": "Fejes Péter az aranykonvojügyről: A belső vizsgálat nem tárt fel politikai befolyásolást, csupán szakmai hibákat",
+    "link": "https://hvg.hu/itthon/20261215_fejes-peter-legfobb-ugyesz-aranykonvoj-furcht-pal-polt-peter"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Az új legfőbb ügyész szerint nem Polt Péter dobta vissza a politikailag érzékeny ügyekben született feljelentéseket",
+    "link": "https://telex.hu/belfold/2026/12/15/legfobb-ugyesz-elios-ugy-polt-peter-aranykonvoj-ugy"
+   },
+   {
+    "source": "Vadhajtások",
+    "title": "Megszólalt a legfőbb ügyész: nem tárt fel politikai befolyásolást a belső vizsgálat az aranykonvojügyben",
+    "link": "https://www.vadhajtasok.hu/2026/12/15/megszolalt-a-legfobb-ugyesz-nem-tart-fel-politikai-befolyasolast-a-belso-vizsgalat-az-aranykonvojugyben"
+   },
+   {
+    "source": "Magyar Nemzet",
+    "title": "Megszólalt az új legfőbb ügyész: nem tárt fel politikai befolyásolást a belső vizsgálat az aranykonvojügyben",
+    "link": "https://magyarnemzet.hu/belfold/2026/12/megszolalt-az-uj-legfobb-ugyesz-nem-tart-fel-politikai-befolyasolast-a-belso-vizsgalat-az-aranykonvojugyben?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1797349496,
+  "title_hu": "Aranykonvojügy: szakmai mulasztásokat talált az ügyészségi vizsgálat",
+  "lead_hu": "Fejes Péter legfőbb ügyész szerint a november 30-án lezárt belső ellenőrzés szakmai mulasztásokat állapított meg, politikai befolyásra utaló bizonyítékot azonban nem tárt fel. Az ügy előzményeit és a hatósági intézkedéseket tovább vizsgálják; Orbán Viktort a tájékoztatásig nem hallgatták meg.",
+  "content_hu": "• **A belső vizsgálat eredménye** A Legfőbb Ügyészség november 30-án befejezett ellenőrzése szakmai hibákat talált az ügy kezelésében, politikai beavatkozásra viszont nem lelt bizonyítékot.\n\n• **A meghallgatások és az ügy előzményei** Fejes közlése szerint az eljárás körülményeit és a hatósági lépéseket is vizsgálják. Mindenkit meghallgatnak, akinek érdemi információja lehet, politikai tisztségétől függetlenül; Orbán Viktort addig nem kérdezték ki, de későbbi meghallgatását nem zárta ki. Az előzmények feltárását nehezíti, hogy egyes érintettek nem működnek együtt.\n\n• **A pénzszállítók feltartóztatása** A TEK március 5-én két, Ausztriából Ukrajnába tartó páncélozott járművet állított meg, és hét ukrán állampolgárt fogott el. A járművekben 40 millió dollár, 35 millió euró és 9 kilogramm arany volt; az intézkedések miatt később jogtalan fogvatartás gyanújával indult nyomozás, amelynek októberi tájékoztatás szerint öt gyanúsítottja volt.\n\n• **Fürcht Pál fegyelmi ügye és állításai** A Központi Nyomozó Főügyészség korábbi vezetőjét Fejes tájékoztatása szerint fegyelmi vétségek miatt sújtották hivatalvesztéssel, az eljárás részleteit azonban nem ismertette. Fürcht korábban politikai hátteret tulajdonított az ügynek, és azt állította, hogy Orbán Viktor adott utasítást a pénzszállítók elfogására; Orbán ezt tagadta.\n\n• **Korábbi ügyek felülvizsgálata** Az ügyészség több korábban lezárt büntetőeljárást is újraértékel, és két ügyben már elrendelte a nyomozás folytatását. Fejes szerint, ha az aranykonvojügy alapjául szolgáló feljelentésről kiderülne, hogy nem volt megfelelő alapja, felmerülhet a hatóság félrevezetésének vagy a hamis vádnak a gyanúja."
+ },
+ {
+  "group_id": "group_e079975bfe",
+  "tags": [
+   "egeszsegugy",
+   "verellatas",
+   "tamogatas",
+   "feljelentes",
+   "takacs-peter"
+  ],
+  "category": "Politika",
+  "image": "https://assets.telex.hu/images/20261215/1797349137-temp-o6ro3p78g2adbgedkha_cimlap-normal.jpg",
+  "is_synthesized": true,
+  "sources_count": 8,
+  "sources": [
+   {
+    "source": "Magyar Hang",
+    "title": "Hegedűs Zsolt miniszter feljelentette Takács Pétert",
+    "link": "https://hang.hu/belfold/hegedus-zsolt-miniszter-feljelentette-takacs-petert-194667"
+   },
+   {
+    "source": "444.hu",
+    "title": "Porschéra és marketingre is jutott a véradásra szánt 200 millióból, Hegedűs Zsolt feljelentést tett Takács Péter ellen",
+    "link": "https://444.hu/2026/12/15/porschera-es-marketingre-is-jutott-a-veradasra-szant-200-milliobol-hegedus-zsolt-feljelentest-tett-takacs-peter-ellen?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Porsche és több tízmilliós marketingkiadás a vérszállítási támogatásból – feljelentést tett Hegedűs Zsolt",
+    "link": "https://www.portfolio.hu/gazdasag/20261215/porsche-es-tobb-tizmillios-marketingkiadas-a-verszallitasi-tamogatasbol-feljelentest-tett-hegedus-zsolt-883814"
+   },
+   {
+    "source": "HVG - Itthon",
+    "title": "Porschét vettek a vérszállításra kapott 200 milliós támogatásból, Hegedűs Zsolt feljelentette Takács Pétert",
+    "link": "https://hvg.hu/itthon/20261215_hegedus-zsolt-takacs-peter-feljelentes-orszagos-verellato-szolgalat-koltsegvetesi-csalas-porsche"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Hegedűs Zsolt feljelentést tett Takács Péter ellen, mivel a Magyar Mentőszolgálat Alapítvány a támogatásból Porschét vett",
+    "link": "https://telex.hu/belfold/2026/12/15/hegedus-zsolt-feljelentes-takacs-peter-magyar-mentoszolgalat-alapitvany-porsche-pesty-laszlo-huth-gergely"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Porschét is elszámolt korábban a Magyar Mentőszolgálat Alapítvány a vérszállításra kapott támogatásból",
+    "link": "https://24.hu/belfold/2026/12/15/porschet-is-elszamolt-korabban-a-magyar-mentoszolgalat-alapitvany-a-verszallitasra-kapott-tamogatasbol/"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Takács Péter: Nem Porschét vett a mentőalapítvány a támogatásból, hanem Skodákat a Porsche Hungáriától",
+    "link": "https://telex.hu/belfold/2026/12/15/takacs-peter-nem-porschet-vett-a-mentoalapitvany-a-tamogatasbol-hanem-skodakat-a-porsche-hungariatol"
+   },
+   {
+    "source": "HVG - Itthon",
+    "title": "Takács Péter szerint szánalmas Hegedűs Zsolt feljelentése: nem Porschét, hanem Skodát vettek a vérszállításra kapott támogatásból",
+    "link": "https://hvg.hu/itthon/20261215_takacs-peter-hegedus-zsolt-feljelentes-porsche-skoda-verszallitasra-kapott-tamogatas"
+   }
+  ],
+  "published_at": 1797349318,
+  "title_hu": "Skodákról beszél Takács Péter a vérszállítási támogatás ügyében",
+  "lead_hu": "Hegedűs Zsolt egészségügyi miniszter feljelentést tett Takács Péter volt államtitkár és ismeretlen személyek ellen egy 2021-es, 200 millió forintos támogatás felhasználása miatt. Takács vitatja a Porschéról szóló állítást: elmondása szerint a támogatásból a Porsche Hungáriától Skodákat szereztek be.",
+  "content_hu": "• **A feljelentés** Hegedűs Zsolt a NAV Bűnügyi Főigazgatóságához fordult különösen nagy vagyoni hátrányt okozó hűtlen kezelés és költségvetési csalás gyanújával. Az eljárást Takács Péter volt egészségügyi államtitkárral és ismeretlen tettesekkel kapcsolatban kezdeményezte.\n\n• **A támogatás célja** Az Emberi Erőforrások Minisztériuma 2021-ben 200 millió forintot juttatott a Magyar Mentőszolgálat Alapítványnak az Országos Vérellátó Szolgálat sürgősségi vér- és vérkészítmény-szállítására, valamint egy mobil véradó állomás biztosítására. A támogatói okirat a pénz felhasználását a mellékelt költségtervhez kötötte.\n\n• **Az elszámolás hiányosságai** A tárca 2026. februári összesítése 114 252 733 forintnyi olyan kiadást jelölt meg, amelynek felhasználását az alapítvány nem támasztotta alá megfelelően. Egyes tételeknél nem volt bizonylat, más esetekben pedig nem igazolták a támogatási céllal való kapcsolatot. A közlés az Állami Számvevőszék korábbi ellenőrzéseinek szabálytalanság-megállapításait is felidézte.\n\n• **A járművek körüli vita** A minisztériumi tájékoztatás egy Porsche elszámolását említette, és egy rendszámában kitakart Porsche fényképét is közzétette. Takács Péter ezzel szemben azt állította, hogy vérszállításra nem Porschét, hanem a Porsche Hungáriától vásárolt Skodákat használtak; szerinte ő maga is elfogadhatatlannak tartotta volna a Porsche megvásárlását.\n\n• **Takács álláspontja** A volt államtitkár azt mondta, hogy a támogatási szerződés megkötése nem az ő államtitkárságának idején történt, az alapítvány kurátoraival pedig nem találkozott. Közlése szerint az elszámolást csak részben fogadták el.\n\n• **Marketing- és tanácsadási kiadások** Az alapítvány 2021 februárjában hat nap alatt 39 726 300 forintot fizetett a Visual Factory Kft.-nek marketingre és képzésre, noha a költségterv marketingre 14,6 millió forintot tartalmazott. A Gerilla PresS Kft. közel 15 millió forintot kapott stratégiaalkotásra és annak végrehajtására; bevonásához az alapítvány előzetesen nem kért támogatói engedélyt."
+ },
+ {
+  "group_id": "group_11d0b83876",
+  "tags": [
+   "magyar-szovetseg",
+   "szlovakia",
+   "magyar-iskolak",
+   "oktatas"
+  ],
+  "category": "Politika",
+  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/78530a7a-04ac-454b-ad5e-cdfb63e933d5.jpg",
+  "is_synthesized": true,
+  "sources_count": 3,
+  "sources": [
+   {
+    "source": "HVG - Itthon",
+    "title": "Veszélyezteti a magyar iskolákat a szlovák oktatási törvény, az államfőhöz fordul a Magyar Szövetség",
+    "link": "https://hvg.hu/itthon/20261215_szlovak-oktatasi-torveny-magyar-iskolak-peticio-allamfo-veto"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "A kötelező osztálylétszám bevezetése miatt veszélybe kerültek a szlovákiai magyar tannyelvű iskolák",
+    "link": "https://telex.hu/kulfold/2026/12/15/szlovakia-magyar-szovetseg-iskolak-nemzetisegi-oktatas-peticio"
+   },
+   {
+    "source": "444.hu",
+    "title": "A magyar iskolák felét veszélyezteti a szlovák oktatási törvény, 15 ezer aláírással kéri az államfő vétóját a Magyar Szövetség",
+    "link": "https://444.hu/2026/12/15/a-magyar-iskolak-felet-veszelyezteti-a-szlovak-oktatasi-torveny-15-ezer-alairassal-keri-az-allamfo-vetojat-a-magyar-szovetseg?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   }
+  ],
+  "published_at": 1797348882,
+  "title_hu": "Vétót kér a Magyar Szövetség a szlovák oktatási törvényre",
+  "lead_hu": "A Magyar Szövetség arra kéri Peter Pellegrini szlovák államfőt, hogy ne írja alá az oktatási törvény módosítását. A párt szerint az új osztálylétszám-előírások számos magyar tannyelvű iskola működését veszélyeztetik.",
+  "content_hu": "• **Vétót kér a Magyar Szövetség** Gubík László pártelnök kedden adta át az államfőnek címzett beadványt és a magyar iskolák védelmében összegyűjtött mintegy 14 600 aláírást. A szervezet úgy véli, a december 8-án elfogadott módosítás visszalépést jelent a kisebbségi jogok terén.\n\n• **Sok magyar iskola érintett lehet** A párt számítása szerint a 222 magyar tannyelvű általános iskola közül 102 nem tudná teljesíteni az új követelményeket; ez több mint 7600 tanulót érinthet.\n\n• **Emelkednek az előírt létszámok** A módosítás az általános iskolákra egységesen kiterjeszti a minimális osztálylétszámot: az alsó tagozaton 15, a felső tagozaton 18 fő az általános határ. A nemzetiségi iskolák legfeljebb háromfős kedvezményt kapnak, így esetükben 12, illetve 15 tanuló a minimum.\n\n• **A párt külön garanciákat szeretne** A Magyar Szövetség azt javasolja, hogy a nemzetiségi alapiskolák számára törvény rögzítsen alacsonyabb létszámhatárt. Az államfőnek a jogszabály kézhezvételétől számítva 15 napja van arra, hogy megvétózza és újratárgyalásra visszaküldje azt a parlamentnek."
+ },
+ {
+  "group_id": "group_de742148ec",
+  "tags": [
+   "mnb-ugy",
+   "stofa-gyorgy",
+   "somlai-balint",
+   "vagyonzarolas"
+  ],
+  "category": "Politika",
+  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/cd32ace7-55d4-49da-bc1c-21643019d2ed.jpg",
+  "is_synthesized": true,
+  "sources_count": 4,
+  "sources": [
+   {
+    "source": "HVG - Gazdaság",
+    "title": "Stofa György és Somlai Bálint több cégénél is bemutatták, mit vett zár alá a hatóság",
+    "link": "https://hvg.hu/gazdasag/20261215_stofa-gyorgy-somlai-balint-cegek-vagyon-zarolas"
+   },
+   {
+    "source": "444.hu",
+    "title": "Stofa György és Somlai Bálint nyilvános dokumentumban árulták el, mit foglalt le náluk a hatóság",
+    "link": "https://444.hu/2026/12/15/stofa-gyorgy-es-somlai-balint-nyilvanos-dokumentumban-arultak-el-mit-foglalt-le-naluk-a-hatosag?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Stofa György és Somlai Bálint cégei árulták el, mit foglalt le náluk a hatóság",
+    "link": "https://index.hu/kulfold/2026/12/15/stofa-gyorgy-somlai-balint-matolcsy-adam-mnb-ugy/"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Stofa György és Somlai Bálint több cége is közzétette a beszámolóját, ezekből kiderül, mit vett zár alá a hatóság",
+    "link": "https://telex.hu/gazdasag/2026/12/15/stofa-gyorgy-somlai-balint-mnb-ugy-cegek-beszamolo-vagyon-zarolas"
+   }
+  ],
+  "published_at": 1797348540,
+  "title_hu": "Több tízmilliárd forintnyi vagyont érinthetett a zárolás négy cégnél",
+  "lead_hu": "A késve nyilvánosságra került vállalati beszámolók szerint az MNB-ügy nyomozásában négy, Stofa Györgyhöz és Somlai Bálinthoz köthető társaságnál zároltak jelentős értékű vagyonelemeket. A cégeknél érintett vagyon becsült értéke legalább több tízmilliárd forint lehet; az ügy egészében a hatóságok 91,8 milliárd forintnyi pénzt és értékpapírt foglaltak le vagy helyeztek zár alá.",
+  "content_hu": "• **Négy érintett társaság** A Somlai Invest Zrt., a Safe Faktor Kft., a Raw Development Kft. és a SRES Zrt. beszámolóiban is feltüntették a hatósági vagyonzárolást.\n\n• **Több tízmilliárd forintnyi vagyon** A nyilvános céges adatok alapján a négy társaságnál érintett vagyonelemek értéke óvatos becsléssel is elérheti ezt a nagyságrendet.\n\n• **A teljes ügyben 91,8 milliárd forint** A nyomozás során összesen ennyi pénzt és értékpapírt foglaltak le vagy zároltak. A vizsgálat 97 magánszemélyre, 36 cégre és 11 magántőkealapra terjedt ki; négy magánszemély bankszámlájáról 506 millió forintot vettek el.\n\n• **Késve közzétett beszámolók** A társaságok éves dokumentumai a május végi benyújtási határidő után, hónapokkal később kerültek nyilvánosságra.\n\n• **Stofát Moszkvában fogták el** A beszámolókról szóló híradás szerint a kiadatásáról az igazságügyi hatóságok döntenek.\n\n• **A zár alá vétel nem jelent bűnösséget** Az intézkedés a vagyonelemek megőrzését szolgálja a nyomozás alatt, és önmagában nem állapít meg büntetőjogi felelősséget."
+ },
+ {
+  "group_id": "group_1ceabe1de6",
+  "tags": [
+   "stofa-gyorgy",
+   "kiadatasi-eljaras",
+   "oroszorszag",
+   "magyarorszag"
+  ],
+  "category": "Általános",
+  "image": "https://assets.telex.hu/images/20261215/1797346599-temp-mddm6e68b8o93khgemk_cimlap-normal.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Akár évekig is elhúzódhat Stofa György kiadatása, megszólalt az igazságügyi tárca",
+    "link": "https://www.portfolio.hu/gazdasag/20261215/akar-evekig-is-elhuzodhat-stofa-gyorgy-kiadatasa-megszolalt-az-igazsagugyi-tarca-883860"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Akár évekig is elhúzódhat Stofa György kiadatási eljárása az igazságügyi tárca szerint",
+    "link": "https://telex.hu/belfold/2026/12/15/akar-evekig-is-elhuzodhat-stofa-gyorgy-kiadatasi-eljarasa-az-igazsagugyi-tarca-szerint"
+   }
+  ],
+  "published_at": 1797348240,
+  "title_hu": "Hónapokig vagy évekig is tarthat Stofa György kiadatása",
+  "lead_hu": "A magyar hatóságok december 10-én továbbították Oroszországnak Stofa György kiadatási kérelmét, miután előző nap Moszkvában elfogták. Az orosz joghatóság dönt a kiadatásról, amelynek időtartamára a vonatkozó egyezmény nem állapít meg határidőt.",
+  "content_hu": "• **A kérelem továbbítása** A magyar hatóságok 2026. december 10-én elektronikusan, majd diplomáciai úton is eljuttatták Stofa György kiadatási kérelmét az orosz Legfőbb Ügyészséghez.\n\n• **A határidők** A kiadatási kérelem benyújtására az elfogástól számítva 18 nap áll rendelkezésre, amely 40 napra hosszabbítható. A magyar igazságügyi tárca a kiadatási letartóztatás 40 napos meghosszabbítását is kezdeményezte.\n\n• **Az eljárás hossza** A kiadatási egyezmény nem szab meg határidőt az eljárás lezárására, ezért az hónapokig vagy akár évekig is tarthat.\n\n• **A döntés és a hazaszállítás** A kiadatásról az orosz Legfőbb Ügyész dönt. Jóváhagyás esetén Stofa Györgyöt a magyar rendőrség szállítja haza.\n\n• **Az elfogás** Az orosz hatóságok december 9-én fogták el Stofát Moszkvában."
+ },
+ {
+  "group_id": "group_b148110e51",
+  "tags": [
+   "dubaj",
+   "legi-taxi",
+   "joby-aviation",
+   "kozlekedes"
+  ],
+  "category": "Általános",
+  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/88211161-322f-458a-bf03-418ab1cfa59d.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Index - Címlap",
+    "title": "Felszállt az első légi taxi Dubajban, itt a személyszállítás jövője",
+    "link": "https://index.hu/techtud/2026/12/15/dubaj-repulo-taxi-probajarat-egyesult-arab-emirsegek/"
+   },
+   {
+    "source": "HVG - Tudomány & Tech",
+    "title": "Indul a repülő taxis szolgáltatás Dubajban, videón a próbajárat",
+    "link": "https://hvg.hu/tudomany/20261215_joby-repulo-auto-legitaxi-dubaj-teszt-video"
+   }
+  ],
+  "published_at": 1797347880,
+  "title_hu": "Sikeres próbarepülést hajtott végre Dubajban a Joby légi taxija",
+  "lead_hu": "Hétfőn teljesítette első próbarepülését a Joby Aviation elektromos légitaxija Dubajban. A kereskedelmi szolgáltatás a tervek szerint 2027 második negyedévében indulhat a DXB repülőtér és a Dubai Marina között.",
+  "content_hu": "• **Próbarepülés Dubajban** A Joby Aviation S4 típusú légi járműve hétfőn hajtotta végre első tesztrepülését.\n\n• **Tervezett útvonal** A szolgáltatás kezdetben a város központi repülőterét, a DXB-t kötné össze a Dubai Marina városrésszel. További állomásokat is terveznek a Pálma-szigeten és a belvárosban.\n\n• **Indulás 2027-ben** A kereskedelmi járatok elindítását 2027 második negyedévére ütemezték.\n\n• **A jármű képességei** Az S4 függőlegesen száll fel, legfeljebb 450 kilogramm terhet vihet, és akár 320 kilométer/órás sebességre is képes.\n\n• **Kapcsolódás a közlekedési hálózathoz** Az RTA Dubai a légi taxikat a tömegközlekedési és mikromobilitási rendszerhez kapcsolná, többek között buszokkal, elektromos rollerekkel és kerékpárokkal."
+ },
+ {
   "group_id": "group_fbd63806e9",
   "tags": [
    "europai-parlament",
-   "magyarorszag",
    "jogallamisag",
-   "hetes-cikkely"
+   "magyarorszag",
+   "hetedik-cikk"
   ],
   "category": "Politika",
   "image": "https://assets.telex.hu/images/20261215/1797332706-temp-v2pv3k0esuu95omnhfa_cimlap-normal.jpg",
   "is_synthesized": true,
-  "sources_count": 11,
+  "sources_count": 13,
   "sources": [
    {
     "source": "Világgazdaság",
@@ -66,12 +443,80 @@
     "source": "Telex - Belföld",
     "title": "A Fidesz–KDNP nemmel szavazott a magyar jogállamisági eljárás befejezését kérő állásfoglalásra, a DK és a Mi Hazánk tartózkodott",
     "link": "https://telex.hu/kulfold/2026/12/15/eu-europai-parlament-hetedik-cikk-tisza-part-fidesz-kdnp-dk-mi-hazank"
+   },
+   {
+    "source": "ATV",
+    "title": "Magyar Péter: lekerült az ország a szégyenpadról, megszavazta az EP a jogállamisági eljárás lezárását",
+    "link": "https://www.atv.hu/belfold/20261215/magyar-ep-jogallamisagi-lezaras/"
+   },
+   {
+    "source": "Transtelex",
+    "title": "A Fidesz–KDNP nemmel szavazott a magyar jogállamisági eljárás befejezését kérő állásfoglalásra, a DK és a Mi Hazánk tartózkodott",
+    "link": "https://transtelex.ro/kulfold/2026/12/15/eu-europai-parlament-hetedik-cikk-tisza-part-fidesz-kdnp-dk-mi-hazank"
    }
   ],
-  "published_at": 1797347065,
-  "title_hu": "Az EP a Magyarország elleni hetes cikk szerinti eljárás lezárását javasolja",
-  "lead_hu": "Az Európai Parlament kedden arra kérte az uniós tagállamok kormányait képviselő Tanácsot, hogy zárja le a Magyarországgal szemben 2018-ban indított eljárást. Az állásfoglalás 293 igen, 178 nem és 166 tartózkodás mellett ment át; a végső döntést a Tanácsnak kell meghoznia.",
-  "content_hu": "• **A szavazás eredménye** Az EP strasbourgi plenáris ülésén 293 képviselő támogatta az állásfoglalást, 178-an ellene voksoltak, 166-an pedig tartózkodtak. A javaslatot az Európai Néppárt, a liberálisok és a Zöldek terjesztették elő közösen.\n\n• **A magyar képviselők szavazatai** A Tisza Párt képviselői igennel szavaztak, a Fidesz–KDNP politikusai ellenezték a szöveget, a DK és a Mi Hazánk képviselői pedig tartózkodtak.\n\n• **Az eljárás háttere** A 2018-ban kezdeményezett, hetes cikk szerinti eljárás az uniós alapértékek sérelmének kockázata miatt indult. Az EP szerint a 2026 áprilisi választás után hivatalba lépett kormány reformjai jelentősen módosították az akkori helyzetet.\n\n• **Az EP által üdvözölt változások** A képviselők pozitívan értékelték Magyarország csatlakozását az Európai Ügyészséghez, a Szuverenitásvédelmi Hivatal megszüntetését, a közmédia átalakítását, valamint a Pride-hoz kapcsolódó büntetőeljárások visszavonását. Azt is támogatták, hogy az ország az ICC tagja maradjon.\n\n• **További feladatok és ellenőrzés** Az állásfoglalás szerint a demokratikus visszalépés következményeinek felszámolása időt igényel, ezért az EP továbbra is szoros figyelemmel kísérné a fejleményeket. A képviselők a reformok folytatását, az uniós jog és az uniós bírósági ítéletek betartását, valamint az alkotmányos változtatások széles körű egyeztetését szorgalmazták.\n\n• **A döntés jogi hatása** Az EP állásfoglalása önmagában nem szünteti meg az eljárást, és nem ró közvetlen kötelezettséget Magyarországra. A lezárásról az Európai Unió Tanácsának kell döntenie."
+  "published_at": 1797347760,
+  "title_hu": "Az EP a magyar jogállamisági eljárás lezárását kéri",
+  "lead_hu": "Az Európai Parlament kedden arra kérte a tagállami kormányokat képviselő Tanácsot, hogy fejezze be a Magyarországgal szemben 2018-ban indított hetes cikk szerinti eljárást. Az állásfoglalás 293 igen, 178 nem és 166 tartózkodás mellett született meg; Magyar Péter miniszterelnök az eredményt úgy értékelte, hogy Magyarország lekerült a szégyenpadról.",
+  "content_hu": "• **A szavazás eredménye** A strasbourgi plenáris ülésen 293 képviselő támogatta az állásfoglalást, 178-an ellene szavaztak, 166-an pedig tartózkodtak. A végül elfogadott szöveget az Európai Néppárt, a liberálisok és a Zöldek képviselői terjesztették elő.\n\n• **A magyar képviselők szavazatai** A Tisza Párt képviselői igennel voksoltak, a Fidesz–KDNP politikusai nemmel szavaztak, a DK és a Mi Hazánk képviselői pedig tartózkodtak.\n\n• **Az eljárás háttere** Az EP 2018-ban kezdeményezte az eljárást többek között az alkotmányos és választási rendszerrel, az igazságszolgáltatás és más intézmények függetlenségével, valamint korrupciós és összeférhetetlenségi ügyekkel kapcsolatos aggályok miatt. Az EP szerint a 2026 áprilisi választás után hivatalba lépett kormány reformjai jelentősen módosították az akkori helyzetet.\n\n• **Az EP által üdvözölt változások** A képviselők pozitívan értékelték Magyarország csatlakozását az Európai Ügyészséghez, a Szuverenitásvédelmi Hivatal megszüntetését, a közmédia átalakítását, valamint a Pride-hoz kapcsolódó büntetőeljárások visszavonását. Azt is támogatták, hogy az ország az ICC tagja maradjon.\n\n• **További feladatok és ellenőrzés** Az állásfoglalás szerint a demokratikus visszalépés következményeinek felszámolása időt igényel, ezért az EP továbbra is figyelemmel kísérné a fejleményeket. A képviselők a reformok folytatását, az uniós jog és a bírósági ítéletek betartását, valamint az alkotmányos változtatások széles körű egyeztetését szorgalmazták. Lakos Eszter, a Tisza delegációvezetője szerint a szöveg reformokra ösztönöz, Dobrev Klára DK-s delegációvezető pedig úgy értékelte, hogy a demokratikus jogállam helyreállítása még nem teljes.\n\n• **A döntés jogi hatása** Az EP állásfoglalása nem zárja le önmagában az eljárást, és nem keletkeztet közvetlen kötelezettséget Magyarország számára. A lezárásról az Európai Unió Tanácsának kell döntenie.\n\n• **Magyar Péter reakciója** A miniszterelnök az EP döntését úgy kommentálta, hogy Magyarország lekerült a szégyenpadról."
+ },
+ {
+  "group_id": "group_c27a23458f",
+  "tags": [
+   "veszprem",
+   "mobil-wc",
+   "feszulet",
+   "veszpremi-var"
+  ],
+  "category": "Általános",
+  "image": "https://cdn.veol.hu/2026/12/JV1G_MrZ6YevNtdn82jm5zKD45n-qqw0XgtBnLjDEM8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12ZW9sL2ltYWdlcy8yMDI2LzEyLzE1LzkzMzgzZWE3MWNiZWIzNzU4MTJlYWMwODM4MWE0NDQ0OTg2Y2YwMTc3MmRjYjQyYjk3YTkzMjFmNjY2YzFlMjQ.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Magyar Nemzet",
+    "title": "Mobilvécéket állítottak a veszprémi vár feszülete elé",
+    "link": "https://magyarnemzet.hu/belfold/2026/12/mobilveceket-allitottak-a-veszpremi-var-feszulete-ele?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "VEOL (Veszprém)",
+    "title": "Mobil WC-k a feszület előtt – így ért véget a veszprémi vár szokatlan története (galéria)",
+    "link": "https://www.veol.hu/helyi-kozelet/2026/12/mobil-wc-veszpremi-varban-feszulet-elott?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1797347524,
+  "title_hu": "Elszállították a mobilvécéket a veszprémi vár feszülete elől",
+  "lead_hu": "Két mobilvécét helyeztek el a veszprémi várban álló feszület előtt. A szürke és kék illemhelyet hétfő estére elszállították a helyszínről.",
+  "content_hu": "• **A feszület előtt álltak** A közösségi médiában közzétett fényképen egy szürke és egy kék mobilvécé látható a veszprémi vár feszülete előtt.\n\n• **Hétfő estére elvitték őket** A két mobilvécét aznap estére eltávolították a feszület előtti területről."
+ },
+ {
+  "group_id": "group_6fe9c553f3",
+  "tags": [
+   "takacs-peter",
+   "hegedus-zsolt",
+   "egeszsegugy",
+   "feljelentes"
+  ],
+  "category": "Politika",
+  "image": "https://vadhajtasok.b-cdn.net/photos/shares/takacs-1764833813.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Index - Címlap",
+    "title": "Takács Péter tagadja Hegedűs Zsolt vádjait, állítása szerint nem kötött megállapodást az alapítvánnyal",
+    "link": "https://index.hu/belfold/2026/12/15/takacs-peter-hegedus-zsolt-verszallitas-porsche-skoda/"
+   },
+   {
+    "source": "Vadhajtások",
+    "title": "Hegedűs Zsolt hazudott, szó sincs Porsche-ról: Takács Péter tételesen cáfolta a vádakat",
+    "link": "https://www.vadhajtasok.hu/2026/12/15/hegedus-zsolt-hazudott-szo-sincs-porsche-rol-a-takacs-peter-tetelesen-cafolta-a-vadakat"
+   }
+  ],
+  "published_at": 1797347400,
+  "title_hu": "Takács Péter vitatja az egészségügyi támogatás elszámolásával kapcsolatos vádakat",
+  "lead_hu": "Takács Péter volt egészségügyi államtitkár közösségi oldalán reagált Hegedűs Zsolt miniszter feljelentésére. Azt állítja, hogy az általa elrendelt vizsgálat szerint a vérszállításhoz nem Porsche, hanem Skoda járműveket szereztek be.",
+  "content_hu": "• **Feljelentés** Hegedűs Zsolt egészségügyi miniszter a NAV Bűnügyi Főigazgatóságán tett feljelentést Takács Péter volt államtitkár és ismeretlen személyek ellen, hűtlen kezelés és költségvetési csalás gyanúja miatt.\n\n• **A támogatás vizsgálata** Takács közlése szerint a támogatási megállapodást nem az ő államtitkári időszakában kötötték. A szakmai beszámoló hiányosságai miatt a Belügyminisztérium ellenőrző szolgálatát kérte fel a tényállás tisztázására.\n\n• **Járműbeszerzés** Takács azt írta, hogy a vizsgálat megállapítása szerint a vérszállításhoz a Porsche Hungáriától Skodákat vásároltak, nem Porschét.\n\n• **Elszámolás** A volt államtitkár szerint az ellenőrzés eredménye alapján csak részben fogadta el az alapítvány elszámolását, és állítása szerint annak kurátoraival nem találkozott."
  },
  {
   "group_id": "group_8598aa0e45",
@@ -430,35 +875,6 @@
   "content_hu": "• **A stratégia társadalmi egyeztetése** A BKK nyilvánosságra hozta a kétkötetes tervezetet, amelyhez 2027. január 10-ig várják a javaslatokat.\n\n• **21 intézkedési javaslat** A több mint kétszáz oldalas dokumentum infrastrukturális, technológiai, szolgáltatási és szabályozási változtatásokat vázol fel a fővárosi áruszállítás fejlesztésére.\n\n• **Rakodóhelyek és logisztikai pontok** A javaslatok között foglalható rakodóhelyek, digitális megoldások és belvárosi mikroHUB-ok kialakítása is szerepel. A cél a közlekedési és környezeti terhelés mérséklése."
  },
  {
-  "group_id": "group_27edc46caf",
-  "tags": [
-   "aranykonvoj-ugy",
-   "fejes-peter",
-   "ugyeszseg",
-   "orban-viktor"
-  ],
-  "category": "Politika",
-  "image": "https://assets.telex.hu/images/20261215/1797337455-temp-jcfn6lls1699bgbjpgb_cimlap-normal.jpg",
-  "is_synthesized": true,
-  "sources_count": 2,
-  "sources": [
-   {
-    "source": "HVG - Itthon",
-    "title": "Fejes Péter az aranykonvojügyről: A belső vizsgálat nem tárt fel politikai befolyásolást, csupán szakmai hibákat",
-    "link": "https://hvg.hu/itthon/20261215_fejes-peter-legfobb-ugyesz-aranykonvoj-furcht-pal-polt-peter"
-   },
-   {
-    "source": "Telex - Belföld",
-    "title": "Az új legfőbb ügyész szerint nem Polt Péter dobta vissza a politikailag érzékeny ügyekben született feljelentéseket",
-    "link": "https://telex.hu/belfold/2026/12/15/legfobb-ugyesz-elios-ugy-polt-peter-aranykonvoj-ugy"
-   }
-  ],
-  "published_at": 1797344427,
-  "title_hu": "Fejes Péter: szakmai hibákat talált az aranykonvojügy belső vizsgálata",
-  "lead_hu": "Fejes Péter legfőbb ügyész közlése szerint a november 30-án lezárt belső vizsgálat szakmai hibákat állapított meg, politikai befolyásolásra azonban nem talált bizonyítékot. Orbán Viktort a tájékoztatás időpontjáig nem hallgatták meg, de ez később még megtörténhet.",
-  "content_hu": "• **A belső vizsgálat eredménye** A Legfőbb Ügyészségen lezárt ellenőrzés szerint a feljelentés kezelése nem volt kellően körültekintő, és eljárási hibák történtek. Politikai beavatkozást nem tártak fel.\n\n• **Az érintettek meghallgatása** Fejes Péter azt mondta, az ügyben minden olyan személyt meghallgatnak, akinek érdemi információja lehet, korábbi politikai tisztségétől függetlenül. Orbán Viktort addig még nem kérdezték ki.\n\n• **A nyomozás iránya** A hatóságok az ügy kezdetét is vizsgálják. Fejes szerint, ha kiderülne, hogy az eljárás alapjául szolgáló feljelentésnek nem volt megfelelő alapja, felmerülhet a hatóság félrevezetésének vagy a hamis vádnak a gyanúja."
- },
- {
   "group_id": "group_360c0577ec",
   "tags": [
    "nagyszeben",
@@ -526,84 +942,6 @@
   "title_hu": "Változatlan kamat mellett gyengült a forint",
   "lead_hu": "A Magyar Nemzeti Bank Monetáris Tanácsa 5,5 százalékon tartotta az alapkamatot, a döntés után pedig gyengült a forint. Az euró jegyzése megközelítette a 369 forintot, a dolláré pedig 343–344 forint körül alakult.",
   "content_hu": "• **Változatlan alapkamat** Az MNB Monetáris Tanácsa az év utolsó kamatdöntő ülésén 5,5 százalékon hagyta az irányadó rátát.\n\n• **Gyengülő forint** A döntés napján az euró árfolyama megközelítette a 369 forintot, a dolláré pedig 343–344 forint körül mozgott.\n\n• **Régiós devizák** A forint a lengyel zlotyval és a cseh koronával szemben is veszített az értékéből."
- },
- {
-  "group_id": "group_de742148ec",
-  "tags": [
-   "mnb-ugy",
-   "vagyonzarolas",
-   "stofa-gyorgy",
-   "somlai-balint"
-  ],
-  "category": "Politika",
-  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/cd32ace7-55d4-49da-bc1c-21643019d2ed.jpg",
-  "is_synthesized": true,
-  "sources_count": 2,
-  "sources": [
-   {
-    "source": "HVG - Gazdaság",
-    "title": "Stofa György és Somlai Bálint több cégénél is bemutatták, mit vett zár alá a hatóság",
-    "link": "https://hvg.hu/gazdasag/20261215_stofa-gyorgy-somlai-balint-cegek-vagyon-zarolas"
-   },
-   {
-    "source": "444.hu",
-    "title": "Stofa György és Somlai Bálint nyilvános dokumentumban árulták el, mit foglalt le náluk a hatóság",
-    "link": "https://444.hu/2026/12/15/stofa-gyorgy-es-somlai-balint-nyilvanos-dokumentumban-arultak-el-mit-foglalt-le-naluk-a-hatosag?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   }
-  ],
-  "published_at": 1797343331,
-  "title_hu": "Több tízmilliárd forintnyi vagyont zároltak négy, Stofához és Somlaihoz kötődő cégnél",
-  "lead_hu": "A késve közzétett éves beszámolók szerint az MNB-alapítványok ügyében folyó nyomozás során négy, Stofa György és Somlai Bálint érdekeltségébe tartozó cégnél foglaltak le vagyonelemeket. A dokumentumok alapján az érintett vagyon értéke legalább több tízmilliárd forint lehet.",
-  "content_hu": "• **Négy érintett cég** A Somlai Invest Zrt., a Safe Faktor Kft., a Raw Development Kft. és az SRES Zrt. beszámolóiban is szerepel, hogy a hatóság vagyonelemeket vett zár alá.\n\n• **Több tízmilliárd forint** A közzétett adatok alapján az érintett vagyon értéke a legóvatosabb becslés szerint is több tízmilliárd forint lehet.\n\n• **Késve benyújtott beszámolók** A cégek éves dokumentumai a május 31-i határidő után, hónapokkal később váltak nyilvánossá.\n\n• **A zárolás nem jelent bűnösséget** Az intézkedés célja, hogy a vizsgálat idején a vagyont ne lehessen eladni vagy másra átruházni; a hatósági eljárás önmagában nem állapít meg büntetőjogi felelősséget."
- },
- {
-  "group_id": "group_e079975bfe",
-  "tags": [
-   "hegedus-zsolt",
-   "takacs-peter",
-   "kozpenz",
-   "tamogatas-elszamolas"
-  ],
-  "category": "Politika",
-  "image": "",
-  "is_synthesized": true,
-  "sources_count": 6,
-  "sources": [
-   {
-    "source": "Magyar Hang",
-    "title": "Hegedűs Zsolt miniszter feljelentette Takács Pétert",
-    "link": "https://hang.hu/belfold/hegedus-zsolt-miniszter-feljelentette-takacs-petert-194667"
-   },
-   {
-    "source": "444.hu",
-    "title": "Porschéra és marketingre is jutott a véradásra szánt 200 millióból, Hegedűs Zsolt feljelentést tett Takács Péter ellen",
-    "link": "https://444.hu/2026/12/15/porschera-es-marketingre-is-jutott-a-veradasra-szant-200-milliobol-hegedus-zsolt-feljelentest-tett-takacs-peter-ellen?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   },
-   {
-    "source": "Portfolio - Gazdaság",
-    "title": "Porsche és több tízmilliós marketingkiadás a vérszállítási támogatásból – feljelentést tett Hegedűs Zsolt",
-    "link": "https://www.portfolio.hu/gazdasag/20261215/porsche-es-tobb-tizmillios-marketingkiadas-a-verszallitasi-tamogatasbol-feljelentest-tett-hegedus-zsolt-883814"
-   },
-   {
-    "source": "HVG - Itthon",
-    "title": "Porschét vettek a vérszállításra kapott 200 milliós támogatásból, Hegedűs Zsolt feljelentette Takács Pétert",
-    "link": "https://hvg.hu/itthon/20261215_hegedus-zsolt-takacs-peter-feljelentes-orszagos-verellato-szolgalat-koltsegvetesi-csalas-porsche"
-   },
-   {
-    "source": "Telex - Belföld",
-    "title": "Hegedűs Zsolt feljelentést tett Takács Péter ellen, mivel a Magyar Mentőszolgálat Alapítvány a támogatásból Porschét vett",
-    "link": "https://telex.hu/belfold/2026/12/15/hegedus-zsolt-feljelentes-takacs-peter-magyar-mentoszolgalat-alapitvany-porsche-pesty-laszlo-huth-gergely"
-   },
-   {
-    "source": "24.hu - Legfrissebb",
-    "title": "Porschét is elszámolt korábban a Magyar Mentőszolgálat Alapítvány a vérszállításra kapott támogatásból",
-    "link": "https://24.hu/belfold/2026/12/15/porschet-is-elszamolt-korabban-a-magyar-mentoszolgalat-alapitvany-a-verszallitasra-kapott-tamogatasbol/"
-   }
-  ],
-  "published_at": 1797342360,
-  "title_hu": "Feljelentést tett Hegedűs Zsolt a vérszállításra szánt támogatás ügyében",
-  "lead_hu": "Hegedűs Zsolt egészségügyi miniszter feljelentést tett Takács Péter volt államtitkár és ismeretlen tettesek ellen. Az ügy egy 2021-ben nyújtott, 200 millió forintos támogatás elszámolásával kapcsolatos.",
-  "content_hu": "• **A feljelentés** Hegedűs Zsolt a NAV Bűnügyi Főigazgatóságához fordult különösen nagy vagyoni hátrányt okozó hűtlen kezelés és költségvetési csalás gyanúja miatt. A feljelentés Takács Péter volt egészségügyi államtitkárt és ismeretlen tetteseket érinti.\n\n• **A támogatás célja** Az Emberi Erőforrások Minisztériuma 2021-ben 200 millió forintot adott a Magyar Mentőszolgálat Alapítványnak sürgősségi vérszállításra és egy mobil véradó állomás biztosítására.\n\n• **A kifogásolt elszámolás** A minisztériumi főosztály 2026. februári összefoglalója szerint az alapítvány 114 252 733 forint felhasználását nem igazolta megfelelően; egyes kiadások bizonylatai hiányoztak, másokról pedig nem támasztották alá, hogy a támogatás célját szolgálták.\n\n• **A vitatott tételek** Az elszámolásban egy Porsche megvásárlása is szerepelt, de az ellenőrzés nem tudta megállapítani, hogyan kapcsolódott az autó a támogatott tevékenységhez. Az alapítvány 2021 februárjában hat nap alatt 39 726 300 forintot fizetett a Visual Factory Kft.-nek marketingre és képzésre, miközben a költségterv marketingcélra 14,6 millió forintot irányzott elő.\n\n• **További kifizetés** A Gerilla PresS Kft. közel 15 millió forintot kapott stratégiaalkotásra és megvalósításra; a cég bevonásához az alapítvány nem kért előzetes engedélyt a támogatótól."
  },
  {
   "group_id": "group_98cf585810",
@@ -775,80 +1113,6 @@
   "title_hu": "Robert Kagan szerint nőhetett egy NATO-tagállam elleni orosz támadás kockázata",
   "lead_hu": "Robert Kagan, a Brookings Intézet munkatársa a The Atlanticben megjelent elemzésében arra figyelmeztetett, hogy Oroszország már egy Európa elleni háború lehetőségét is mérlegelheti. Az elemző szerint a NATO-tagországokat érintő kockázatot a gyakoribb szabotázsakciók és más, Oroszországnak tulajdonított incidensek is növelik.",
   "content_hu": "• **Kagan értékelése** Az elemző szerint Moszkva ismét számításba veheti az Európa elleni háborút, miközben az orosz kormányzat is egyre többet beszél erről a lehetőségről.\n\n• **Incidensek Európában** Kagan a gyilkossági kísérletek, a szabotázsakciók és az állítólag eltévedt drónok gyakoribbá válását emelte ki; ezek szerinte súlyos következményekkel járhatnak.\n\n• **Amerikai aggodalom** Az elemzés szerint Donald Trump és kormányzata attól tart, hogy orosz támadás érhet egy NATO-tagállamot. Trump közben arra kérte a szövetségeseket, hogy kerüljék az Oroszországgal való konfrontációt."
- },
- {
-  "group_id": "group_3cfdf27d7f",
-  "tags": [
-   "ujpest",
-   "gazrobbanas",
-   "rendorseg",
-   "kozveszelyokozas"
-  ],
-  "category": "Általános",
-  "image": "https://s.24.hu/app/uploads/2026/12/central-0803252762-80-1024x576.jpg",
-  "is_synthesized": true,
-  "sources_count": 11,
-  "sources": [
-   {
-    "source": "Telex - Belföld",
-    "title": "Robbanás történt egy újpesti lakásban",
-    "link": "https://telex.hu/belfold/2026/12/15/robbanas-tortent-egy-ujpesti-lakasban"
-   },
-   {
-    "source": "24.hu - Legfrissebb",
-    "title": "Robbanás történt egy újpesti lakásban",
-    "link": "https://24.hu/belfold/2026/12/15/ujpest-robbanas-tuzeset/"
-   },
-   {
-    "source": "444.hu",
-    "title": "Robbanás történt egy újpesti lakásban",
-    "link": "https://444.hu/2026/12/15/robbanas-tortent-egy-ujpesti-lakasban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   },
-   {
-    "source": "HVG - Itthon",
-    "title": "Robbanás történt egy újpesti lakásban",
-    "link": "https://hvg.hu/itthon/20261215_robbanas-ujpesti-lakas"
-   },
-   {
-    "source": "Index - Címlap",
-    "title": "Robbanás történt Újpesten",
-    "link": "https://index.hu/belfold/2026/12/15/robbanas-lakas-ujpest-katasztrofavedelem-tuzolto/"
-   },
-   {
-    "source": "Magyar Hang",
-    "title": "Három épületet ürítenek ki Újpesten, miután robbanás történt egy lakásban",
-    "link": "https://hang.hu/belfold/harom-epuletet-uritenek-ki-ujpesten-miutan-robbanas-tortent-egy-lakasban-194659"
-   },
-   {
-    "source": "Vadhajtások",
-    "title": "Robbanás történt egy újpesti lakásban, három épületet kiürítenek",
-    "link": "https://www.vadhajtasok.hu/2026/12/15/robbanas-tortent-egy-ujpesti-lakasban-harom-epuletet-kiuritenek"
-   },
-   {
-    "source": "Bors",
-    "title": "Robbanás rázta meg Újpestet, épületeket ürítettek ki",
-    "link": "https://borsonline.origo.hu/kek-hirek/2026/12/robbanas-ujpest-epulet-kiurites"
-   },
-   {
-    "source": "Portfolio - Gazdaság",
-    "title": "Akkora robbanás volt egy budapesti társasházban, hogy a környező épületek is megrongálódtak",
-    "link": "https://www.portfolio.hu/gazdasag/20261215/akkora-robbanas-volt-egy-budapesti-tarsashazban-hogy-a-kornyezo-epuletek-is-megrongalodtak-883770"
-   },
-   {
-    "source": "HVG - Itthon",
-    "title": "Közveszély okozása miatt indított eljárást a rendőrség az újpesti robbanás ügyében",
-    "link": "https://hvg.hu/itthon/20261215_ujpest-gazrobbanas-tarsashaz-rendorseg-eljaras-kozveszely-okozas"
-   },
-   {
-    "source": "Magyar Hang",
-    "title": "Magára robbanthatta lakását az újpesti férfi",
-    "link": "https://hang.hu/belfold/magara-robbanthatta-lakasat-az-ujpesti-ferfi-194666"
-   }
-  ],
-  "published_at": 1797341344,
-  "title_hu": "Közveszély okozásának gyanúja miatt nyomoznak az újpesti robbanás ügyében",
-  "lead_hu": "Közveszély okozásának gyanújával indított eljárást a rendőrség a kedd reggeli újpesti gázrobbanás miatt. A detonációban egy férfi kórházba került, két másik embert pedig a helyszínen láttak el; az eset 75 lakót érintett.",
-  "content_hu": "• **A rendőrség nyomozást indított** A BRFK közlése szerint közveszély okozásának gyanúját vizsgálják. A hatóság úgy tudja, hogy egy férfi idézte elő a József Attila utcai robbanást reggel 9 óra 20 perc körül.\n\n• **Három embert láttak el** A férfit mentő vitte kórházba, a helyszínen pedig további két ember kapott ellátást. A korábbi önkormányzati tájékoztatás szerint a kórházba szállított férfi súlyosan megsérült.\n\n• **Három épületben keletkeztek károk** A detonáció kidöntötte az érintett lakás főfalát, a szemben lévő ház ablakai betörtek, egy harmadik ingatlanban is rongálódás történt. A tíz lépcsőházban található 56 lakás 75 lakóját érintette az eset.\n\n• **A romokat átvizsgálták, az épületeket lezárták** A tűzoltók és a mentőkutyás szolgálat keresése sem talált embert a törmelék alatt. A három épületet kiürítették, lezárták, állapotuk felméréséhez statikust hívtak; a rendőrök a lakhatatlanná vált ingatlanokat biztosítják, amíg a lakókat vissza nem engedik.\n\n• **Ideiglenes szállást biztosítottak** Az önkormányzat tornatermet nyitott meg az otthonukból távozóknak, néhány lakót pedig az Újpesti Kulturális Központban helyeztek el. A lakók rendőri ellenőrzés után, tűzoltói kísérettel és védőfelszerelésben, rövid időre visszatérhettek a szükséges holmijaikért."
  },
  {
   "group_id": "group_4f22339f36",
@@ -2462,35 +2726,6 @@
   "title_hu": "Eltűnt a daganat Reviczky Gábor hangszáláról",
   "lead_hu": "Reviczky Gábor hangszálán a 33 sugárkezelés után már nem mutatható ki daganat. A színművész hangképzési gyakorlatokkal dolgozik a hangja helyreállításán, és már visszatért a színpadra.",
   "content_hu": "• **A kezelés eredménye** Reviczky Gábor a Blikknek arról számolt be, hogy a 33 sugárkezelés után jelenleg nincs daganat a hangszálán.\n\n• **Hangképzési gyakorlatok** A májusi műtétet követően a színésznek újra kell fejlesztenie a hangját; ebben kórházi specialista segíti heti rendszerességgel.\n\n• **Visszatérés és szinkronmunka** Reviczky már játszott a Képzelt beteg című előadásban, de a Menyemre ütök című filmben nem ő szinkronizálta Robert De Nirót, mert a feladat megterhelte volna a hangját."
- },
- {
-  "group_id": "group_b38bb9a69e",
-  "tags": [
-   "warren-buffett",
-   "berkshire-hathaway",
-   "orokseg",
-   "jotekonysag"
-  ],
-  "category": "Gazdaság",
-  "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-492444098-877770.jpg",
-  "is_synthesized": true,
-  "sources_count": 2,
-  "sources": [
-   {
-    "source": "Telex - Belföld",
-    "title": "Fejenként 100 ezer dollárt hagyott a befektetési cégének székházában dolgozókra Warren Buffett amerikai milliárdos",
-    "link": "https://telex.hu/gazdasag/2026/12/15/warren-buffett-vegrendelet-berkshire-hathaway-dolgozok-orokles"
-   },
-   {
-    "source": "Portfolio - Befektetés",
-    "title": "Napvilágra került Warren Buffett végrendelete: kiderült, kik öröklik a legendás befektető gigantikus vagyonát",
-    "link": "https://www.portfolio.hu/befektetes/20261215/napvilagra-kerult-warren-buffett-vegrendelete-kiderult-kik-oroklik-a-legendas-befekteto-gigantikus-vagyonat-883662"
-   }
-  ],
-  "published_at": 1797324843,
-  "title_hu": "Warren Buffett omahai dolgozói is részesülnek a hagyatékából",
-  "lead_hu": "Warren Buffett végrendelete alapján a Berkshire Hathaway omahai központjának több munkatársa is örökséghez jut. A legalább fél éve a vállalatnál dolgozó alkalmazottak fejenként legalább 100 ezer dollárt kaphatnak.",
-  "content_hu": "• **Alkalmazotti örökség** A Berkshire Hathaway omahai központjának körülbelül két tucat munkatársa részesülhet a hagyatékból; a legalább hat hónapja ott dolgozók fejenként legalább 100 ezer dollárra jogosultak.\n\n• **Kiemelt munkatársak** Debbie Bosanek asszisztens 3 millió dollárt, Marc Hamburg pénzügyi igazgató pedig 2 millió dollárt örököl.\n\n• **A vagyon nagy része jótékony célra jut** Buffett korábban vállalta, hogy vagyonának 99 százalékát jótékonysági célokra ajánlja fel. A fennmaradó rész elosztásáról gyermekei gondoskodnak."
  },
  {
   "group_id": "group_c2300d87d9",
