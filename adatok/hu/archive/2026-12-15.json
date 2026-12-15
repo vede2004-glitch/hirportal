@@ -1,55 +1,287 @@
 [
  {
-  "group_id": "group_b38bb9a69e",
+  "group_id": "group_fbd63806e9",
   "tags": [
-   "warren-buffett",
-   "berkshire-hathaway",
-   "orokseg",
-   "jotekonysag"
+   "europai-parlament",
+   "jogallamisag",
+   "magyarorszag",
+   "fidesz"
+  ],
+  "category": "Politika",
+  "image": "https://assets.telex.hu/images/20261215/1797332706-temp-v2pv3k0esuu95omnhfa_cimlap-normal.jpg",
+  "is_synthesized": true,
+  "sources_count": 15,
+  "sources": [
+   {
+    "source": "Világgazdaság",
+    "title": "Az EP kezdeményezi a Magyarországgal szemben indított 7-es cikk szerinti eljárás lezárását",
+    "link": "https://www.vg.hu/kozelet/2026/12/7-es-cikk-szerinti-eljaras-lezaras-europai-parlament?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Az Európai Parlament kéri a Magyarországgal szembeni „hetedik cikkes” eljárás megszüntetését",
+    "link": "https://24.hu/kulfold/2026/12/15/eurpai-parlament-hetes-cikk-eljaras-megszuntetes/"
+   },
+   {
+    "source": "Vadhajtások",
+    "title": "Megszavazták: a magyar jogállamisági eljárás befejezését kéri az Európai Parlament",
+    "link": "https://www.vadhajtasok.hu/2026/12/15/megszavaztak-a-magyar-jogallamisagi-eljaras-befejezeset-keri-az-europai-parlament"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "A magyarországi jogállamisági eljárás lezárását kéri az Európai Parlament",
+    "link": "https://index.hu/kulfold/2026/12/15/europai-parlament-magyarorszag-hetes-cikk-szerinti-eljaras-szavazas/"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Megszavazták: a magyar jogállamisági eljárás befejezését kéri az Európai Parlament",
+    "link": "https://telex.hu/kulfold/2026/12/15/eu-europai-parlament-hetedik-cikk-eljaras-allasfoglalas-jogallamisag"
+   },
+   {
+    "source": "444.hu",
+    "title": "„Lekerült rólunk a billog” – az EP a Magyarország elleni jogállamisági eljárás felfüggesztése mellett szavazott",
+    "link": "https://444.hu/2026/12/15/lekerult-rolunk-a-billog-az-ep-a-magyarorszag-elleni-jogallamisagi-eljaras-felfuggesztese-mellett-szavazott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "HVG - Itthon",
+    "title": "Magyar Péter: Lekerültünk a szégyenpadról",
+    "link": "https://hvg.hu/itthon/20261215_magyar-peter-7-es-cikk-jogallamisag-europai-parlament"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "European Parliament calls for terminating rule-of-law procedure against Hungary",
+    "link": "https://telex.hu/english/2026/12/15/european-parliament-calls-for-terminating-rule-of-law-procedure-against-hungary"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Történelmi döntés született: nyolc év után zárják le a Magyarországgal szembeni eljárást",
+    "link": "https://www.portfolio.hu/gazdasag/20261215/tortenelmi-dontes-szuletett-nyolc-ev-utan-zarjak-le-a-magyarorszaggal-szembeni-eljarast-883842"
+   },
+   {
+    "source": "Magyar Hang",
+    "title": "Az EP támogatta a 7-es cikkelyes eljárás megszüntetését, a Fidesz nemmel voksolt",
+    "link": "https://hang.hu/kulfold/az-ep-tamogatta-a-7-es-cikkelyes-eljaras-megszunteteset-a-fidesz-nemmel-voksolt-194671"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "A Fidesz–KDNP nemmel szavazott a magyar jogállamisági eljárás befejezését kérő állásfoglalásra, a DK és a Mi Hazánk tartózkodott",
+    "link": "https://telex.hu/kulfold/2026/12/15/eu-europai-parlament-hetedik-cikk-tisza-part-fidesz-kdnp-dk-mi-hazank"
+   },
+   {
+    "source": "ATV",
+    "title": "Magyar Péter: lekerült az ország a szégyenpadról, megszavazta az EP a jogállamisági eljárás lezárását",
+    "link": "https://www.atv.hu/belfold/20261215/magyar-ep-jogallamisagi-lezaras/"
+   },
+   {
+    "source": "Transtelex",
+    "title": "A Fidesz–KDNP nemmel szavazott a magyar jogállamisági eljárás befejezését kérő állásfoglalásra, a DK és a Mi Hazánk tartózkodott",
+    "link": "https://transtelex.ro/kulfold/2026/12/15/eu-europai-parlament-hetedik-cikk-tisza-part-fidesz-kdnp-dk-mi-hazank"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Magyar Péter szerint a Fidesz szánalmas, a DK és a Mi Hazánk pedig velük egy brancs",
+    "link": "https://telex.hu/kulfold/2026/12/15/magyar-peter-tisza-part-hetes-cikkely-eljaras-fidesz-dk-mi-hazank-kritika"
+   },
+   {
+    "source": "Hír TV",
+    "title": "Jogállamisági eljárás: lezárást kér az EP, de miért szavazott nemmel a Fidesz?",
+    "link": "https://hirtv.origo.hu/hirtvkulfold/2026/12/jogallamisagi-eljaras-ep-lezaras-fidesz-szavazas"
+   }
+  ],
+  "published_at": 1797354091,
+  "title_hu": "Az EP a hetes cikk szerinti eljárás lezárását kezdeményezte",
+  "lead_hu": "Az Európai Parlament 293 igen, 178 nem és 166 tartózkodás mellett arra kérte az uniós tagállamok kormányait képviselő Tanácsot, hogy zárja le a Magyarországgal szemben 2018-ban indított eljárást. A szavazás után Magyar Péter bírálta a Fidesz–KDNP nem szavazatát, a DK és a Mi Hazánk tartózkodását pedig szintén kifogásolta.",
+  "content_hu": "• **A szavazás eredménye** A strasbourgi plenáris ülésen 293 képviselő támogatta az állásfoglalást, 178-an ellene voksoltak, 166-an pedig tartózkodtak. A végül elfogadott szöveget az Európai Néppárt, a liberálisok és a Zöldek képviselői nyújtották be.\n\n• **A magyar pártok álláspontja** A Tisza Párt képviselői igennel szavaztak, a Fidesz–KDNP képviselői elutasították az indítványt, a DK és a Mi Hazánk politikusai pedig tartózkodtak. Magyar Péter azt vetette a Fidesz szemére, hogy miközben korábban a lezárást sürgette, most nem támogatta az állásfoglalást; a kormányfő a másik két párt tartózkodását is bírálta. A Fidesz–KDNP a szövegben szereplő további elvárásokat kifogásolta.\n\n• **A javaslat tartalma** A Patrióták az eljárás feltételek nélküli megszüntetése mellett foglaltak állást. Az elfogadott szöveg ezzel szemben reformokat szorgalmazott többek között a választási rendszerben, az alkotmánybírák és a legfőbb ügyész kiválasztásában, valamint a média területén.\n\n• **Az eljárás háttere és további lépések** Az EP 2018-ban kezdeményezte a hetes cikk szerinti eljárást az alkotmányos és választási rendszerrel, az intézmények függetlenségével, továbbá korrupciós és összeférhetetlenségi kérdésekkel kapcsolatos aggályok miatt. A parlamenti állásfoglalás önmagában nem szünteti meg az eljárást: a lezárásról a Tanács dönthet. Az EP a demokratikus intézményrendszerrel kapcsolatos reformok folytatását, az uniós jog és a bírósági döntések betartását, valamint az alkotmányos változtatások széles körű egyeztetését is sürgette.\n\n• **Az EP által üdvözölt változások** A képviselők pozitívan értékelték Magyarország csatlakozását az Európai Ügyészséghez, a Szuverenitásvédelmi Hivatal megszüntetését, a közmédia átalakítását és a Pride-hoz kapcsolódó büntetőeljárások visszavonását. Azt is támogatták, hogy Magyarország az ICC tagja maradjon, és jelezték, hogy továbbra is figyelemmel kísérnék a helyzetet.\n\n• **Magyar Péter reakciója** A miniszterelnök üdvözölte a fejleményt, és felidézte, hogy diplomatként 2018-ban részt vett az eljárást elindító jelentés vitáján. A mostani szavazás után a Fidesz döntését és a DK, illetve a Mi Hazánk álláspontját is bírálta."
+ },
+ {
+  "group_id": "group_49866c0a0c",
+  "tags": [
+   "uzemanyagar",
+   "benzin",
+   "gazolaj",
+   "heves-varmegye",
+   "nograd-varmegye"
   ],
   "category": "Gazdaság",
-  "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-492444098-877770.jpg",
+  "image": "https://pcdn.hu/articles/images-xl/b/e/n/benzinkut-381128.jpg",
+  "is_synthesized": true,
+  "sources_count": 6,
+  "sources": [
+   {
+    "source": "BAON (Bács-Kiskun)",
+    "title": "Újabb 5 forinttal csökkent az egyik üzemanyag ára, mutatjuk, ki jár jobban!",
+    "link": "https://www.baon.hu/helyi-kozelet/2026/12/uzemanyag-atlagar-csokkenes-bacs-kiskun?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Délmagyar (Csongrád)",
+    "title": "Újabb árváltozás a benzinkutakon: a dízelesek ismét örülhetnek",
+    "link": "https://www.delmagyar.hu/helyi-kozelet/2026/12/uzemanyag-benzin-gazolaj-csongrad-csanad-arak?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Megjött a bejelentés: így változik a benzin és a dízel ára!",
+    "link": "https://www.portfolio.hu/gazdasag/20261215/megjott-a-bejelentes-igy-valtozik-a-benzin-es-a-dizel-ara-883694"
+   },
+   {
+    "source": "NOOL (Nógrád)",
+    "title": "Így változott az üzemanyag ára, mutatjuk, hol a legolcsóbb Nógrádban",
+    "link": "https://www.nool.hu/helyi-gazdasag/2026/12/uzemanyagarak-nograd-hol-tankolhatunk-legolcsobban?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Érezhetően csökkent a gázolaj ára",
+    "link": "https://24.hu/fn/gazdasag/2026/12/15/benzin-gazolaj-arvaltozas-december-15/"
+   },
+   {
+    "source": "HEOL (Heves)",
+    "title": "Változott az üzemanyag ára, mutatjuk a legolcsóbb kutakat Hevesben",
+    "link": "https://www.heol.hu/helyi-gazdasag/2026/12/uzemanyagarak-heves-legolcsobb-benzinkut?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1797353981,
+  "title_hu": "Öt forinttal csökkent a gázolaj ára, Hevesben és Nógrádban is találtak kedvező árakat",
+  "lead_hu": "December 15-én a 95-ös benzin országos átlagára változatlan maradt, a gázolajé viszont öt forinttal mérséklődött a szombati adathoz képest. Hevesben Egerben, Nógrádban Salgótarjánban kínálták a legolcsóbb benzint, a dízel pedig Gyöngyösön, illetve Salgótarjánban volt a legkedvezőbb árú.",
+  "content_hu": "• **Változatlan benzinár** kedden a 95-ös üzemanyag országos átlagára nem változott.\n\n• **Öt forinttal olcsóbb gázolaj** a dízel literenkénti országos átlagára ennyivel csökkent a szombati értékhez viszonyítva; az előző napokban szintén lefelé mozdult.\n\n• **82 forintos árkülönbség** a közölt országos átlagárak szerint ennyivel került többe literenként a gázolaj a 95-ös benzinnél.\n\n• **Salgótarjánban volt a legolcsóbb a benzin Nógrádban** a Holtankoljak adatai szerint az OMV Rákóczi úti töltőállomásán 579 forintba került egy liter.\n\n• **Salgótarjánban a dízel ára is kedvező volt Nógrádban** az Orlen Rákóczi úti kútjánál 661 forintért lehetett tankolni literenként.\n\n• **Egerben találták a legolcsóbb benzint Hevesben** a december 15-i adatok szerint az EGERERDŐ Zrt. Tárkányi úti állomásán 575 forint volt a literár.\n\n• **Gyöngyösön kínálták a legolcsóbb gázolajat Hevesben** a Mobil Petrol Budapesti úti kútján egy liter 659,9 forintba került."
+ },
+ {
+  "group_id": "group_7141949b49",
+  "tags": [
+   "okovacs-szilveszter",
+   "magyar-allami-operahaz",
+   "operahaz",
+   "leepites"
+  ],
+  "category": "Kultúra",
+  "image": "https://s.24.hu/app/uploads/2026/12/central-1140534195-e1797335377976-1024x577.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Index - Címlap",
+    "title": "Ókovács Szilveszter: Januártól fájdalmas leépítésekkel indul a tatárjárás az Operában",
+    "link": "https://index.hu/kultur/2026/12/15/okovacs-szilveszter-magyar-allami-operahaz-interju-foigazgato-jovo/"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Ókovács Szilveszter az Operában induló „tatárjárásról”: Szegény nézők, végül úgyis rajtuk csattan az ostor",
+    "link": "https://24.hu/kultura/2026/12/15/okovacs-szilveszter-operahaz-leepitesek/"
+   }
+  ],
+  "published_at": 1797353700,
+  "title_hu": "Ókovács Szilveszter leépítésektől tart az Operaházban",
+  "lead_hu": "A novemberben menesztett Ókovács Szilveszter szerint az Operaház működését januártól létszámcsökkentések és a programkínálat szűkülése nehezítheti. A volt főigazgató vitatja az elbocsátása alapjául szolgáló vizsgálat megállapításait, és jogi útra terelte az ügyet.",
+  "content_hu": "• **Ókovács vitatja az elbocsátását** – A Magyar Állami Operaház korábbi főigazgatója szerint a munkaviszonyának megszüntetéséhez vezető jelentés állításai megalapozatlanok; az ügyben jogi lépéseket tett.\n\n• **Januártól megszorításokra számít** – Ókovács arra számít, hogy az intézményben leépítések következnek, és kevesebb előadás, illetve program valósulhat meg.\n\n• **Aggódik az intézmény működéséért** – A volt vezető az Operaház és az Eiffel Műhelyház állapotát, a fejlesztéseket, valamint a nemzetközi kapcsolatok és a támogatás alakulását is aggasztónak nevezte.\n\n• **A nézőkre is hatással lehetnek a változások** – Ókovács szerint a programkínálat visszaesésének következményeit végül a közönség érezheti meg."
+ },
+ {
+  "group_id": "group_52e9d012b0",
+  "tags": [
+   "jfk-repuloter",
+   "el-al",
+   "endeavor-air",
+   "repulobaleset"
+  ],
+  "category": "Általános",
+  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/18b4f4dc-a9ed-424d-a63c-61823370934a.jpg",
+  "is_synthesized": true,
+  "sources_count": 8,
+  "sources": [
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Sürű volt a köd, összeütközött két utasszállító repülőgép az Egyesült Államokban",
+    "link": "https://www.portfolio.hu/gazdasag/20261215/suru-volt-a-kod-osszeutkozott-ket-utasszallito-repulogep-az-egyesult-allamokban-883830"
+   },
+   {
+    "source": "HVG - Világ",
+    "title": "Két repülőgép a farkával összeütközött a JFK repülőtéren",
+    "link": "https://hvg.hu/tudomany/20261215_apro-baleset-tortent-a-jfk-repuloteren-osszeutkozott-a-foldon-ket-gep-hatso-resze"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Összeütközött két utasszállító a New York-i repülőtéren, három ember megsérült",
+    "link": "https://index.hu/kulfold/2026/12/15/new-york-john-f-kennedy-repuloter-baleset-serultek/"
+   },
+   {
+    "source": "BAMA (Baranya)",
+    "title": "Összeütközött két utasszállító gép a repülőtéren, többen megsérültek + videó",
+    "link": "https://www.bama.hu/orszag-vilag/2026/12/repulogep-repuloter-baleset-mento-delta-karacsony?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "TEOL (Tolna)",
+    "title": "Összeütközött két utasszállító gép a repülőtéren, többen megsérültek + videó",
+    "link": "https://www.teol.hu/orszag-vilag/2026/12/repulogep-repuloter-baleset-mento-delta-karacsony?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "VEOL (Veszprém)",
+    "title": "Összeütközött két utasszállító gép a repülőtéren, többen megsérültek + videó",
+    "link": "https://www.veol.hu/orszag-vilag/2026/12/repulogep-repuloter-baleset-mento-delta-karacsony?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "HAON (Hajdú-Bihar)",
+    "title": "Összeütközött két utasszállító gép a repülőtéren, többen megsérültek + videó",
+    "link": "https://www.haon.hu/orszag-vilag/2026/12/repulogep-repuloter-baleset-mento-delta-karacsony?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Kisalföld (Győr)",
+    "title": "Összeütközött két utasszállító gép a repülőtéren, többen megsérültek + videó",
+    "link": "https://www.kisalfold.hu/orszag-vilag/2026/12/repulogep-repuloter-baleset-mento-delta-karacsony?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1797353520,
+  "title_hu": "Két utasszállító farokrésze ütközött össze a JFK repülőtéren",
+  "lead_hu": "Kedden, éjfél után két repülőgép hátsó része összeért a New York-i John F. Kennedy repülőtéren. A két járaton összesen 310 utas volt, közülük hárman könnyű sérüléseket szenvedtek, de nem kértek orvosi ellátást.",
+  "content_hu": "• **A földön történt az ütközés** – A Tel-Avivba tartó El Al Boeing 787-esét a kaputól hátratolták, amikor összeért a Buffalo felé tartó, Endeavor Air által üzemeltetett Delta Connection CRJ-900-asával.\n\n• **Éjfél után történt a baleset** – A repülésfigyelő adatai alapján a Delta-gép helyi idő szerint 23:54-kor indult el a kaputól, majd mintegy 13 perccel később megállt. A pilóta ezt követően jelezte a légiforgalmi irányításnak az ütközést.\n\n• **Hárman könnyű sérüléseket szenvedtek** – A két gépen összesen 310 utas tartózkodott. A három sérült nem kért orvosi ellátást.\n\n• **Az El Al járatát törölték** – Az utasokat mindkét repülőgépről leszállították, és visszavitték a terminálhoz. Az El Al másik járatot ígért az utasainak, a repülőtér működése pedig visszatért a megszokott rendhez.\n\n• **Vizsgálat indult** – Az amerikai Szövetségi Légügyi Hivatal (FAA) vizsgálja az eset körülményeit. Az ütközés pontos oka egyelőre nem ismert."
+ },
+ {
+  "group_id": "group_49f5590795",
+  "tags": [
+   "oroszorszag",
+   "ukrajna",
+   "hadifoglyok",
+   "fogolycsere"
+  ],
+  "category": "Politika",
+  "image": "https://s.24.hu/app/uploads/2026/12/images-1-1.jpg",
   "is_synthesized": true,
   "sources_count": 4,
   "sources": [
    {
+    "source": "Magyar Hang",
+    "title": "Megkezdte a háború eddigi legnagyobb fogolycseréjét Ukrajna és Oroszország",
+    "link": "https://hang.hu/kulfold/megkezdte-a-haboru-eddigi-legnagyobb-fogolycserejet-ukrajna-es-oroszorszag-194673"
+   },
+   {
+    "source": "444.hu",
+    "title": "Oroszország és Ukrajna megkezdte a háború eddigi legnagyobb fogolycseréjét",
+    "link": "https://444.hu/2026/12/15/oroszorszag-es-ukrajna-megkezdte-a-haboru-eddigi-legnagyobb-fogolycserejet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
     "source": "Telex - Belföld",
-    "title": "Fejenként 100 ezer dollárt hagyott a befektetési cégének székházában dolgozókra Warren Buffett amerikai milliárdos",
-    "link": "https://telex.hu/gazdasag/2026/12/15/warren-buffett-vegrendelet-berkshire-hathaway-dolgozok-orokles"
+    "title": "500-500 hadifoglyot cserélt ki Oroszország és Ukrajna",
+    "link": "https://telex.hu/kulfold/2026/12/15/oroszorszag-ukrajna-500-hadifoglyot-cserel-ki-a-belarusz-ukran-hataron"
    },
    {
-    "source": "Portfolio - Befektetés",
-    "title": "Napvilágra került Warren Buffett végrendelete: kiderült, kik öröklik a legendás befektető gigantikus vagyonát",
-    "link": "https://www.portfolio.hu/befektetes/20261215/napvilagra-kerult-warren-buffett-vegrendelete-kiderult-kik-oroklik-a-legendas-befekteto-gigantikus-vagyonat-883662"
-   },
-   {
-    "source": "Index - Címlap",
-    "title": "Előkerült Warren Buffett végrendelete, valakinek egyetlen cent sem jutott",
-    "link": "https://index.hu/kulfold/2026/12/15/warren-buffett-vegrendelet-alapitvany-adomany/"
-   },
-   {
-    "source": "HVG - Gazdaság",
-    "title": "Vagyona töredékét hagyta a családjára Warren Buffett, több tucat munkatársa is örökölt pénzt",
-    "link": "https://hvg.hu/gazdasag/20261215_warren-buffett-vegrendelet"
+    "source": "24.hu - Legfrissebb",
+    "title": "Több ezres létszámú ukrán-orosz fogolycsere készül a fehérorosz határon",
+    "link": "https://24.hu/kulfold/2026/12/15/fogoly-csere-ukrajna-oroszorszag/"
    }
   ],
-  "published_at": 1797350640,
-  "title_hu": "Buffett családja és munkatársai is részesülnek a végrendeletéből",
-  "lead_hu": "Warren Buffett felesége 100 millió, három gyermeke pedig fejenként 20 millió dollárt örököl. A Berkshire Hathaway omahai központjának több dolgozója és egy 28 fős kedvezményezetti kör is pénzhez jut, miközben vagyonának döntő részét jótékony célokra szánja.",
-  "content_hu": "• **A család öröksége** Buffett feleségére 100 millió dollárt, három gyermekére pedig egyenként 20 millió dollárt hagyott.\n\n• **Az omahai munkatársak** A Berkshire Hathaway központjának körülbelül két tucat dolgozója legalább 100 ezer dollárt kaphat, ha legalább hat hónapja a vállalatnál dolgozik. Debbie Bosanek korábbi asszisztens öröksége 3 millió, Marc Hamburg volt pénzügyi igazgatóé 2 millió dollár.\n\n• **Biztonsági alap 28 embernek** Buffett 20 millió dolláros vagyonkezelői alapot hozott létre, amely sürgős egészségügyi kiadások vagy súlyos pénzügyi nehézségek esetén nyújthat segítséget. A kedvezményezettek között családtagok, Becky Quick újságíró, Carol Loomis korábbi újságíró, Sharon Osberg bridzspartner, valamint Buffett személyi edzője és egyik szomszédja is szerepel; utóbbi kettő 100-100 ezer dollárt kap.\n\n• **A vagyon nagy része jótékony célokra jut** Buffett terve szerint a vagyonának 99 százalékát kitevő, több mint 153 milliárd dollár értékű Berkshire-részvényeket gyermekei a következő nyolc évben jótékony szervezeteknek adják. A végrendelet utolsó változata 2024 júliusában készült."
+  "published_at": 1797352740,
+  "title_hu": "500-500 hadifoglyot adott át egymásnak Oroszország és Ukrajna",
+  "lead_hu": "Oroszország és Ukrajna megkezdte a háború eddigi legnagyobb fogolycseréjét: az első szakaszban mindkét fél 500 embert engedett szabadon. A kétnapos folyamatban további átadásokra is sor kerülhet.",
+  "content_hu": "• **Az első szakaszban 1000 ember térhetett haza**: a felek 500-500 hadifoglyot cseréltek ki a belarusz–ukrán határnál.\n\n• **A művelet két napra terjed ki**: a következő átadási szakaszt szerdára tervezték, a teljes csere során hazatérők végleges számát későbbre ígérték.\n\n• **A kiszabadultak között betegek és sebesültek is vannak**: Volodimir Zelenszkij közlése szerint olyan katonák is hazatértek, akiket 2022 óta tartottak fogva.\n\n• **Nemzetközi közvetítők segítették a megállapodást**: az orosz védelmi minisztérium az Egyesült Államok és az Egyesült Arab Emírségek szerepét emelte ki. A csere helyszínére mindkét oldalról 11-11 autóbusz érkezett."
  },
  {
   "group_id": "group_3cfdf27d7f",
   "tags": [
    "ujpest",
-   "robbanas",
-   "lakhatatlansag",
-   "katasztrofavedelem"
+   "gazrobbanas",
+   "katasztrofavedelem",
+   "lakhatatlanna-valt-lakasok"
   ],
   "category": "Általános",
   "image": "https://s.24.hu/app/uploads/2026/12/central-0803252762-80-1024x576.jpg",
   "is_synthesized": true,
-  "sources_count": 12,
+  "sources_count": 14,
   "sources": [
    {
     "source": "Telex - Belföld",
@@ -110,12 +342,148 @@
     "source": "HVG - Itthon",
     "title": "Újpesti robbanás: kilenc lakás lakhatatlanná vált",
     "link": "https://hvg.hu/itthon/20261215_ujpesti-robbanas-kilenc-lakas-valt-lakhatatlanna-katasztrofavedelem"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Megszólalt a katasztrófavédelem újpesti gázrobbanásról, kilenc lakás vált lakhatatlanná",
+    "link": "https://index.hu/belfold/2026/12/15/ujpest-robbanas-baleset-lakas-katasztrofavedelem/"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Katasztrófavédelem: kilenc lakás vált lakhatatlanná az újpesti robbanásban",
+    "link": "https://24.hu/belfold/2026/12/15/kilenc-lakas-lakhatatlan-ujpest-robbanas/"
    }
   ],
-  "published_at": 1797350154,
-  "title_hu": "Kilenc újpesti lakás vált lakhatatlanná a robbanás után",
-  "lead_hu": "A katasztrófavédelem végső összesítése szerint 124 lakásban 191 embert érintett az újpesti robbanás. Kilenc lakás használhatatlanná vált, az ott élő 22 ember elhelyezéséről már gondoskodtak.",
-  "content_hu": "• **Nyomozás indult a robbanás miatt** A Budapesti Rendőr-főkapitányság közveszély okozásának gyanújával vizsgálja a József Attila utcai esetet. A detonáció kedd délelőtt, egy társasház első emeleti lakásában történt.\n\n• **Három épület rongálódott meg** A robbanás kidöntötte az érintett ház falát, a szemben lévő épület ablakai betörtek, egy harmadik ingatlanban pedig további károk keletkeztek. Mindhárom épületet kiürítették és lezárták.\n\n• **Kilenc lakás lakhatatlanná vált** A katasztrófavédelem végleges adatai alapján 124 lakásban összesen 191 embert érintett a történtek következménye. A lakhatatlanná nyilvánított lakásokban 22-en éltek.\n\n• **Tűzoltók vizsgálták át az épületeket** A helyszíni munkák lezárultával a tűzoltók mindhárom megrongálódott házat ellenőrizték, a tetőszerkezet felméréséhez drónt is bevetettek. A korábbi kutatás során a törmelék alatt nem találtak embert.\n\n• **Megoldották az érintettek elhelyezését** A kilenc lakhatatlanná vált lakás 22 lakójának szállást biztosítottak; egy önkormányzati helyen tartózkodó ember elhelyezéséről is az önkormányzat gondoskodik. Az önkormányzat korábban tornatermet és kulturális központot is megnyitott az otthonukat elhagyni kényszerülők előtt."
+  "published_at": 1797351480,
+  "title_hu": "Újpesti robbanás: kilenc lakás vált lakhatatlanná",
+  "lead_hu": "A keddi újpesti gázrobbanás után kilenc lakást nyilvánítottak lakhatatlannak; a végleges felmérés 124 lakásban élő 191 embert érintett. A rendőrség szerint egy 50 éves férfi okozta a detonációt, őt életveszélyes állapotban vitték kórházba.",
+  "content_hu": "• **Nyomozás indult a robbanás ügyében** A Budapesti Rendőr-főkapitányság közveszély okozásának gyanújával folytat eljárást a József Attila utcai eset miatt. A robbanás kedden, reggel fél tíz körül történt egy társasház első emeleti lakásában.\n\n• **Egy 50 éves férfi okozta a detonációt** A rendőrség tájékoztatása szerint a férfit életveszélyes állapotban szállították kórházba. A mentők a helyszínen még két embert láttak el.\n\n• **Három épületben keletkeztek károk** A robbanás következtében az érintett ház fala kidőlt, a szemközti épület ablakai betörtek, egy harmadik ingatlan is megrongálódott. Mindhárom épületet kiürítették és lezárták, a romok között nem találtak embert.\n\n• **Kilenc lakás használhatatlanná vált** A statikusi vizsgálat és az összesítés alapján 124 lakásban összesen 191 embert érintettek a történtek. A lakhatatlanná nyilvánított otthonokban 22-en éltek.\n\n• **A tűzoltók átvizsgálták a megrongálódott házakat** A helyszíni munkák végén mindhárom épületet ellenőrizték, a tetőszerkezet állapotának felmérésére drónt is bevetettek.\n\n• **Gondoskodtak az érintettek elhelyezéséről** A kilenc lakás 22 lakójának szállást biztosítottak, egy önkormányzati helyen tartózkodó ember elhelyezését pedig a kerület intézi. Az otthonukat elhagyni kényszerülőknek tornatermet is megnyitottak.\n\n• **Rövid időre visszatérhettek a lakók a holmijaikért** A legszükségesebb tárgyakért egyenként, tűzoltói kísérettel és védőfelszerelésben mehettek be, rendőri ellenőrzés mellett, alkalmanként öt percre."
+ },
+ {
+  "group_id": "group_1211b37929",
+  "tags": [
+   "kunmadaras",
+   "rendortamadas",
+   "szegedi-itelotabla",
+   "birosagi-ugy"
+  ],
+  "category": "Általános",
+  "image": "https://cdn.szoljon.hu/2026/12/O9VuJb53PsCrBJfFEszvcFzOpnGKD5-bjrsopiLE55Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zem9sam9uL2ltYWdlcy8yMDI2LzEyLzE1LzM0ZWE5NmMyOTc5NjQ1NTBjMzMzYjAwNjgyOTYwZjA3ZDE1ODBiYTc4ZGUwMjI1NTVhOThkYmQ4YjFhMjQ3NDA.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "SZOLJON (Szolnok)",
+    "title": "Féltéglával és baltával rontott a rendőrökre, nem enyhítenének a büntetésén",
+    "link": "https://www.szoljon.hu/helyi-kek-hirek/2026/12/kunmadarasi-rendortamadas-itelet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Délmagyar (Csongrád)",
+    "title": "Féltéglát dobott a rendőrnő felé, majd baltával indult a járőröknek",
+    "link": "https://www.delmagyar.hu/helyi-kek-hirek/2026/12/bunugy-tamadas-rendorseg-szegedi-itelotabla?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1797351300,
+  "title_hu": "Másodfokon folytatódik a kunmadarasi rendőrtámadás ügye",
+  "lead_hu": "A Szegedi Fellebbviteli Főügyészség szerint nincs alapja a kunmadarasi rendőrtámadás miatt elítélt férfi és védője fellebbezésének. Az ügyben a Szegedi Ítélőtábla hozza meg a másodfokú döntést.",
+  "content_hu": "• **A támadás 2024. június 18-án történt** egy kunmadarasi családi háznál, ahová két rendőrt családi konfliktus miatt riasztottak. A férfi féltéglát dobott az egyik járőr felé, majd baltával közelített a rendőrökhöz és halálosan megfenyegette őket.\n\n• **A férfit első fokon tíz év fegyházra ítélték** hivatalos személy elleni erőszak és emberölés előkészülete miatt. A döntés kizárta a feltételes szabadság lehetőségét, emellett tíz évre eltiltotta a közügyek gyakorlásától.\n\n• **Az ügyészség az ítélet helybenhagyását indítványozta**, miután a vádlott és védője felmentést, illetve enyhébb büntetést kért. A másodfokú eljárás a Szegedi Ítélőtáblán folytatódik."
+ },
+ {
+  "group_id": "group_5af7c8a2bd",
+  "tags": [
+   "ujpest",
+   "gazrobbanas",
+   "budapest",
+   "tarsashaz"
+  ],
+  "category": "Általános",
+  "image": "https://s.24.hu/app/uploads/2026/12/adz_9764_kiemelt-1024x576.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Magyar Nemzet",
+    "title": "Egy 70 év körüli férfi robbanthatta magára a lakását Újpesten",
+    "link": "https://magyarnemzet.hu/belfold/2026/12/egy-70-ev-koruli-ferfi-robbanthatta-magara-a-lakasat-ujpesten?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Egy hetven körüli férfi robbantotta magára a lakást Újpesten, életveszélyben van – fotógaléria a helyszínről",
+    "link": "https://24.hu/belfold/2026/12/15/ujpest-robbanas-eletveszelyes-serult/"
+   }
+  ],
+  "published_at": 1797351276,
+  "title_hu": "Gázrobbanás rongált meg több társasházat Újpesten",
+  "lead_hu": "Kedd reggel gázrobbanás történt egy újpesti társasház lakásában, amelyben egy férfi életveszélyesen megsérült. A detonáció több épületben is károkat okozott, a rendőrség közveszély okozásának gyanúja miatt vizsgálja az esetet.",
+  "content_hu": "• **A robbanás helyszíne** A detonáció egy háromszintes társasház első emeletén, egy mintegy száz négyzetméteres lakásban történt.\n\n• **Sérültek** A lakásban történt robbanás után egy férfit súlyos, életveszélyes állapotban vittek kórházba; további két embert a helyszínen láttak el.\n\n• **Épületkárok** A robbanás több főfalat ledöntött, és a környező ingatlanokban is károkat okozott. Három társasházat érint az épületek állapotának statikai vizsgálata.\n\n• **Rendőrségi vizsgálat** A BRFK elsődleges adatai szerint egy férfi okozta a gázrobbanást a lakásában. A rendőrség közveszély okozásának bűntette miatt indított eljárást."
+ },
+ {
+  "group_id": "group_d2622010a5",
+  "tags": [
+   "fidesz",
+   "ahv-figyelo",
+   "magyar-peter",
+   "kozadatbazis"
+  ],
+  "category": "Politika",
+  "image": "https://cdn.magyarnemzet.hu/2026/12/LIfRqv6wOwNH3vqDClA4NVnhdww8lvKP60lwEfF6zIA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMTUvMWM1ZjBkZDA0OWY5MjQzYjljMjU2ODRkYTAxMTlkNDI2MDVmN2YzMzNkNGI0Y2M3YjU0N2U5Y2E1YTA4NDIwNA.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Vadhajtások",
+    "title": "Újabb információkkal bővült az ÁVH-figyelő",
+    "link": "https://www.vadhajtasok.hu/2026/12/15/ujabb-informaciokkal-bovult-az-avh-figyelo"
+   },
+   {
+    "source": "Magyar Nemzet",
+    "title": "Kormánytagok a listán: frissült az ÁVH-figyelő oldala",
+    "link": "https://magyarnemzet.hu/belfold/2026/12/kormanytagok-a-listan-frissult-az-avh-figyelo-oldala?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1797351102,
+  "title_hu": "Bővült a Fidesz ÁVH-figyelő adatbázisa",
+  "lead_hu": "Új nevekkel és részletesebb bejegyzésekkel frissült a Fidesz ÁVH-figyelő nevű online adatbázisa. A Miniszterelnökséghez kapcsolódóan december 14-i adatok is felkerültek a feljelentésekről és az azok nyomán indult nyomozásokról.",
+  "content_hu": "• **Frissítés** A Fidesz online adatbázisában új személyek jelentek meg, és több korábbi bejegyzés részletei is bővültek.\n\n• **Miniszterelnökség** Az oldalon december 14-i információk szerepelnek a feljelentésekről, valamint az ezek után megindult nyomozásokról.\n\n• **Parlamenti vita** Magyar Péter a Parlamentben bírálta az adatbázist, és azt állította, hogy a Fidesz listázza és fenyegeti a bűnüldözés, illetve az igazságszolgáltatás munkatársait."
+ },
+ {
+  "group_id": "group_b38bb9a69e",
+  "tags": [
+   "warren-buffett",
+   "berkshire-hathaway",
+   "orokseg",
+   "jotekonysag"
+  ],
+  "category": "Gazdaság",
+  "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-492444098-877770.jpg",
+  "is_synthesized": true,
+  "sources_count": 4,
+  "sources": [
+   {
+    "source": "Telex - Belföld",
+    "title": "Fejenként 100 ezer dollárt hagyott a befektetési cégének székházában dolgozókra Warren Buffett amerikai milliárdos",
+    "link": "https://telex.hu/gazdasag/2026/12/15/warren-buffett-vegrendelet-berkshire-hathaway-dolgozok-orokles"
+   },
+   {
+    "source": "Portfolio - Befektetés",
+    "title": "Napvilágra került Warren Buffett végrendelete: kiderült, kik öröklik a legendás befektető gigantikus vagyonát",
+    "link": "https://www.portfolio.hu/befektetes/20261215/napvilagra-kerult-warren-buffett-vegrendelete-kiderult-kik-oroklik-a-legendas-befekteto-gigantikus-vagyonat-883662"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Előkerült Warren Buffett végrendelete, valakinek egyetlen cent sem jutott",
+    "link": "https://index.hu/kulfold/2026/12/15/warren-buffett-vegrendelet-alapitvany-adomany/"
+   },
+   {
+    "source": "HVG - Gazdaság",
+    "title": "Vagyona töredékét hagyta a családjára Warren Buffett, több tucat munkatársa is örökölt pénzt",
+    "link": "https://hvg.hu/gazdasag/20261215_warren-buffett-vegrendelet"
+   }
+  ],
+  "published_at": 1797350640,
+  "title_hu": "Buffett családja és munkatársai is részesülnek a végrendeletéből",
+  "lead_hu": "Warren Buffett felesége 100 millió, három gyermeke pedig fejenként 20 millió dollárt örököl. A Berkshire Hathaway omahai központjának több dolgozója és egy 28 fős kedvezményezetti kör is pénzhez jut, miközben vagyonának döntő részét jótékony célokra szánja.",
+  "content_hu": "• **A család öröksége** Buffett feleségére 100 millió dollárt, három gyermekére pedig egyenként 20 millió dollárt hagyott.\n\n• **Az omahai munkatársak** A Berkshire Hathaway központjának körülbelül két tucat dolgozója legalább 100 ezer dollárt kaphat, ha legalább hat hónapja a vállalatnál dolgozik. Debbie Bosanek korábbi asszisztens öröksége 3 millió, Marc Hamburg volt pénzügyi igazgatóé 2 millió dollár.\n\n• **Biztonsági alap 28 embernek** Buffett 20 millió dolláros vagyonkezelői alapot hozott létre, amely sürgős egészségügyi kiadások vagy súlyos pénzügyi nehézségek esetén nyújthat segítséget. A kedvezményezettek között családtagok, Becky Quick újságíró, Carol Loomis korábbi újságíró, Sharon Osberg bridzspartner, valamint Buffett személyi edzője és egyik szomszédja is szerepel; utóbbi kettő 100-100 ezer dollárt kap.\n\n• **A vagyon nagy része jótékony célokra jut** Buffett terve szerint a vagyonának 99 százalékát kitevő, több mint 153 milliárd dollár értékű Berkshire-részvényeket gyermekei a következő nyolc évben jótékony szervezeteknek adják. A végrendelet utolsó változata 2024 júliusában készült."
  },
  {
   "group_id": "group_47bc1a1891",
@@ -375,90 +743,6 @@
   "title_hu": "Sikeres próbarepülést hajtott végre Dubajban a Joby légi taxija",
   "lead_hu": "Hétfőn teljesítette első próbarepülését a Joby Aviation elektromos légitaxija Dubajban. A kereskedelmi szolgáltatás a tervek szerint 2027 második negyedévében indulhat a DXB repülőtér és a Dubai Marina között.",
   "content_hu": "• **Próbarepülés Dubajban** A Joby Aviation S4 típusú légi járműve hétfőn hajtotta végre első tesztrepülését.\n\n• **Tervezett útvonal** A szolgáltatás kezdetben a város központi repülőterét, a DXB-t kötné össze a Dubai Marina városrésszel. További állomásokat is terveznek a Pálma-szigeten és a belvárosban.\n\n• **Indulás 2027-ben** A kereskedelmi járatok elindítását 2027 második negyedévére ütemezték.\n\n• **A jármű képességei** Az S4 függőlegesen száll fel, legfeljebb 450 kilogramm terhet vihet, és akár 320 kilométer/órás sebességre is képes.\n\n• **Kapcsolódás a közlekedési hálózathoz** Az RTA Dubai a légi taxikat a tömegközlekedési és mikromobilitási rendszerhez kapcsolná, többek között buszokkal, elektromos rollerekkel és kerékpárokkal."
- },
- {
-  "group_id": "group_fbd63806e9",
-  "tags": [
-   "europai-parlament",
-   "jogallamisag",
-   "magyarorszag",
-   "hetedik-cikk"
-  ],
-  "category": "Politika",
-  "image": "https://assets.telex.hu/images/20261215/1797332706-temp-v2pv3k0esuu95omnhfa_cimlap-normal.jpg",
-  "is_synthesized": true,
-  "sources_count": 13,
-  "sources": [
-   {
-    "source": "Világgazdaság",
-    "title": "Az EP kezdeményezi a Magyarországgal szemben indított 7-es cikk szerinti eljárás lezárását",
-    "link": "https://www.vg.hu/kozelet/2026/12/7-es-cikk-szerinti-eljaras-lezaras-europai-parlament?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "24.hu - Legfrissebb",
-    "title": "Az Európai Parlament kéri a Magyarországgal szembeni „hetedik cikkes” eljárás megszüntetését",
-    "link": "https://24.hu/kulfold/2026/12/15/eurpai-parlament-hetes-cikk-eljaras-megszuntetes/"
-   },
-   {
-    "source": "Vadhajtások",
-    "title": "Megszavazták: a magyar jogállamisági eljárás befejezését kéri az Európai Parlament",
-    "link": "https://www.vadhajtasok.hu/2026/12/15/megszavaztak-a-magyar-jogallamisagi-eljaras-befejezeset-keri-az-europai-parlament"
-   },
-   {
-    "source": "Index - Címlap",
-    "title": "A magyarországi jogállamisági eljárás lezárását kéri az Európai Parlament",
-    "link": "https://index.hu/kulfold/2026/12/15/europai-parlament-magyarorszag-hetes-cikk-szerinti-eljaras-szavazas/"
-   },
-   {
-    "source": "Telex - Belföld",
-    "title": "Megszavazták: a magyar jogállamisági eljárás befejezését kéri az Európai Parlament",
-    "link": "https://telex.hu/kulfold/2026/12/15/eu-europai-parlament-hetedik-cikk-eljaras-allasfoglalas-jogallamisag"
-   },
-   {
-    "source": "444.hu",
-    "title": "„Lekerült rólunk a billog” – az EP a Magyarország elleni jogállamisági eljárás felfüggesztése mellett szavazott",
-    "link": "https://444.hu/2026/12/15/lekerult-rolunk-a-billog-az-ep-a-magyarorszag-elleni-jogallamisagi-eljaras-felfuggesztese-mellett-szavazott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   },
-   {
-    "source": "HVG - Itthon",
-    "title": "Magyar Péter: Lekerültünk a szégyenpadról",
-    "link": "https://hvg.hu/itthon/20261215_magyar-peter-7-es-cikk-jogallamisag-europai-parlament"
-   },
-   {
-    "source": "Telex - Belföld",
-    "title": "European Parliament calls for terminating rule-of-law procedure against Hungary",
-    "link": "https://telex.hu/english/2026/12/15/european-parliament-calls-for-terminating-rule-of-law-procedure-against-hungary"
-   },
-   {
-    "source": "Portfolio - Gazdaság",
-    "title": "Történelmi döntés született: nyolc év után zárják le a Magyarországgal szembeni eljárást",
-    "link": "https://www.portfolio.hu/gazdasag/20261215/tortenelmi-dontes-szuletett-nyolc-ev-utan-zarjak-le-a-magyarorszaggal-szembeni-eljarast-883842"
-   },
-   {
-    "source": "Magyar Hang",
-    "title": "Az EP támogatta a 7-es cikkelyes eljárás megszüntetését, a Fidesz nemmel voksolt",
-    "link": "https://hang.hu/kulfold/az-ep-tamogatta-a-7-es-cikkelyes-eljaras-megszunteteset-a-fidesz-nemmel-voksolt-194671"
-   },
-   {
-    "source": "Telex - Belföld",
-    "title": "A Fidesz–KDNP nemmel szavazott a magyar jogállamisági eljárás befejezését kérő állásfoglalásra, a DK és a Mi Hazánk tartózkodott",
-    "link": "https://telex.hu/kulfold/2026/12/15/eu-europai-parlament-hetedik-cikk-tisza-part-fidesz-kdnp-dk-mi-hazank"
-   },
-   {
-    "source": "ATV",
-    "title": "Magyar Péter: lekerült az ország a szégyenpadról, megszavazta az EP a jogállamisági eljárás lezárását",
-    "link": "https://www.atv.hu/belfold/20261215/magyar-ep-jogallamisagi-lezaras/"
-   },
-   {
-    "source": "Transtelex",
-    "title": "A Fidesz–KDNP nemmel szavazott a magyar jogállamisági eljárás befejezését kérő állásfoglalásra, a DK és a Mi Hazánk tartózkodott",
-    "link": "https://transtelex.ro/kulfold/2026/12/15/eu-europai-parlament-hetedik-cikk-tisza-part-fidesz-kdnp-dk-mi-hazank"
-   }
-  ],
-  "published_at": 1797347760,
-  "title_hu": "Az EP a magyar jogállamisági eljárás lezárását kéri",
-  "lead_hu": "Az Európai Parlament kedden arra kérte a tagállami kormányokat képviselő Tanácsot, hogy fejezze be a Magyarországgal szemben 2018-ban indított hetes cikk szerinti eljárást. Az állásfoglalás 293 igen, 178 nem és 166 tartózkodás mellett született meg; Magyar Péter miniszterelnök az eredményt úgy értékelte, hogy Magyarország lekerült a szégyenpadról.",
-  "content_hu": "• **A szavazás eredménye** A strasbourgi plenáris ülésen 293 képviselő támogatta az állásfoglalást, 178-an ellene szavaztak, 166-an pedig tartózkodtak. A végül elfogadott szöveget az Európai Néppárt, a liberálisok és a Zöldek képviselői terjesztették elő.\n\n• **A magyar képviselők szavazatai** A Tisza Párt képviselői igennel voksoltak, a Fidesz–KDNP politikusai nemmel szavaztak, a DK és a Mi Hazánk képviselői pedig tartózkodtak.\n\n• **Az eljárás háttere** Az EP 2018-ban kezdeményezte az eljárást többek között az alkotmányos és választási rendszerrel, az igazságszolgáltatás és más intézmények függetlenségével, valamint korrupciós és összeférhetetlenségi ügyekkel kapcsolatos aggályok miatt. Az EP szerint a 2026 áprilisi választás után hivatalba lépett kormány reformjai jelentősen módosították az akkori helyzetet.\n\n• **Az EP által üdvözölt változások** A képviselők pozitívan értékelték Magyarország csatlakozását az Európai Ügyészséghez, a Szuverenitásvédelmi Hivatal megszüntetését, a közmédia átalakítását, valamint a Pride-hoz kapcsolódó büntetőeljárások visszavonását. Azt is támogatták, hogy az ország az ICC tagja maradjon.\n\n• **További feladatok és ellenőrzés** Az állásfoglalás szerint a demokratikus visszalépés következményeinek felszámolása időt igényel, ezért az EP továbbra is figyelemmel kísérné a fejleményeket. A képviselők a reformok folytatását, az uniós jog és a bírósági ítéletek betartását, valamint az alkotmányos változtatások széles körű egyeztetését szorgalmazták. Lakos Eszter, a Tisza delegációvezetője szerint a szöveg reformokra ösztönöz, Dobrev Klára DK-s delegációvezető pedig úgy értékelte, hogy a demokratikus jogállam helyreállítása még nem teljes.\n\n• **A döntés jogi hatása** Az EP állásfoglalása nem zárja le önmagában az eljárást, és nem keletkeztet közvetlen kötelezettséget Magyarország számára. A lezárásról az Európai Unió Tanácsának kell döntenie.\n\n• **Magyar Péter reakciója** A miniszterelnök az EP döntését úgy kommentálta, hogy Magyarország lekerült a szégyenpadról."
  },
  {
   "group_id": "group_c27a23458f",
@@ -737,35 +1021,6 @@
   "title_hu": "Az 1980-as évek Pécsére viszi nézőit az RTL új sorozata",
   "lead_hu": "Az RTL december 28-án, 18:45-kor indítja az Ígéret című napi sorozatát, amely az 1980-as évek Pécsén játszódik. A történet két fiatal tanár életének alakulását követi egy esküvőn tett ígéret után.",
   "content_hu": "• **A premier időpontja** Az első két részt december 28-án, 18:45-től sugározza az RTL, majd december 29-én és 30-án újabb egy-egy epizód következik. Januártól hétköznap esténként folytatódik a sorozat.\n\n• **A történet főszereplői** A Pécsett játszódó cselekmény középpontjában Zsófi és Misi áll, akiket Mosolygó Sára és Tóth Károly alakít. A két fiatal tanár sorsára egy baráti esküvőn elhangzó ígéret, valamint Tamás, a Reider Péter által játszott orvos is hatással lesz.\n\n• **A szereplőgárda** A sorozatban többek között Ónodi Eszter, Bacskó Tünde, Mészáros Béla, Dobos Evelin, Csobot Adél, Murányi Tünde, Gubík Ági, Józan László és Szalay Bence is feltűnik.\n\n• **A korszak megidézése** A történet több család életét kapcsolja össze, a korabeli díszletekkel, ruhákkal és tárgyakkal idézve fel az 1980-as évek Magyarországát."
- },
- {
-  "group_id": "group_52e9d012b0",
-  "tags": [
-   "jfk-repuloter",
-   "repulogep-baleset",
-   "el-al",
-   "new-york"
-  ],
-  "category": "Általános",
-  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/18b4f4dc-a9ed-424d-a63c-61823370934a.jpg",
-  "is_synthesized": true,
-  "sources_count": 2,
-  "sources": [
-   {
-    "source": "Portfolio - Gazdaság",
-    "title": "Sürű volt a köd, összeütközött két utasszállító repülőgép az Egyesült Államokban",
-    "link": "https://www.portfolio.hu/gazdasag/20261215/suru-volt-a-kod-osszeutkozott-ket-utasszallito-repulogep-az-egyesult-allamokban-883830"
-   },
-   {
-    "source": "HVG - Világ",
-    "title": "Két repülőgép a farkával összeütközött a JFK repülőtéren",
-    "link": "https://hvg.hu/tudomany/20261215_apro-baleset-tortent-a-jfk-repuloteren-osszeutkozott-a-foldon-ket-gep-hatso-resze"
-   }
-  ],
-  "published_at": 1797345480,
-  "title_hu": "Két utasszállító gép ütközött a JFK repülőtéren",
-  "lead_hu": "Két repülőgép farokrésze összeért a New York-i John F. Kennedy repülőtéren, miközben az egyik gépet a kaputól vontatták. A fedélzeteken összesen 310 utas tartózkodott, közülük hárman könnyebben megsérültek.",
-  "content_hu": "• **Az ütközés a földön történt** – A Tel-Avivba tartó El Al Boeing 787-esének farokrésze nekiért a Buffalóba induló, Endeavor Air által üzemeltetett CRJ-900-asnak a JFK repülőtéren.\n\n• **Hárman könnyebben megsérültek** – A két járaton összesen 310 utas volt; a sérültek állapota nem életveszélyes.\n\n• **Rossz látási viszonyok uralkodtak** – A baleset idején köd és eső nehezítette a tájékozódást. Az ütközés pontos okát egyelőre nem állapították meg.\n\n• **A járatokat törölték** – Az utasokat leszállították a gépekről, majd buszokkal visszavitték a terminálhoz. A repülőtér a történtek után is a megszokott rendben működött."
  },
  {
   "group_id": "group_30abfa12c7",
@@ -1524,50 +1779,6 @@
   "title_hu": "Tanúkihallgatásokat indítványoztak Bangó Sándor ügyében",
   "lead_hu": "Tényi István feljelentést tett a Zsolti bácsi-ügyben, és kérte a rendőrséget, hogy mérlegelje Magyar Péter, Magyar Márton és Juhász Péter meghallgatását. Beadványát Bangó Sándor interjújában elhangzott állításokra alapozta.",
   "content_hu": "• **Tényi István feljelentése** a Budapesti Rendőr-főkapitánysághoz érkezett; a beadvány csalás, kényszerítés és zsarolás gyanúját is felveti.\n\n• **A meghallgatás indítványozása** Magyar Péterre, Magyar Mártonra és Juhász Péterre vonatkozik. Tényi szerint Bangó Sándor interjújában egymásnak részben ellentmondó állítások hangzottak el, amelyek kivizsgálást indokolhatnak.\n\n• **Bangó állításai** szerint Magyar Márton négymillió forintot adott neki, amelyből kétmilliót nem kellett visszafizetnie az interjú elkészítéséért; később állítása szerint egy kölcsönre hivatkozva próbálták elhallgattatni. Ezeket az állításokat a hatósági eljárásban kell tisztázni."
- },
- {
-  "group_id": "group_49866c0a0c",
-  "tags": [
-   "uzemanyagarak",
-   "gazolaj",
-   "benzin",
-   "salgotarjan"
-  ],
-  "category": "Gazdaság",
-  "image": "https://pcdn.hu/articles/images-xl/b/e/n/benzinkut-381128.jpg",
-  "is_synthesized": true,
-  "sources_count": 5,
-  "sources": [
-   {
-    "source": "BAON (Bács-Kiskun)",
-    "title": "Újabb 5 forinttal csökkent az egyik üzemanyag ára, mutatjuk, ki jár jobban!",
-    "link": "https://www.baon.hu/helyi-kozelet/2026/12/uzemanyag-atlagar-csokkenes-bacs-kiskun?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "Délmagyar (Csongrád)",
-    "title": "Újabb árváltozás a benzinkutakon: a dízelesek ismét örülhetnek",
-    "link": "https://www.delmagyar.hu/helyi-kozelet/2026/12/uzemanyag-benzin-gazolaj-csongrad-csanad-arak?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "Portfolio - Gazdaság",
-    "title": "Megjött a bejelentés: így változik a benzin és a dízel ára!",
-    "link": "https://www.portfolio.hu/gazdasag/20261215/megjott-a-bejelentes-igy-valtozik-a-benzin-es-a-dizel-ara-883694"
-   },
-   {
-    "source": "NOOL (Nógrád)",
-    "title": "Így változott az üzemanyag ára, mutatjuk, hol a legolcsóbb Nógrádban",
-    "link": "https://www.nool.hu/helyi-gazdasag/2026/12/uzemanyagarak-nograd-hol-tankolhatunk-legolcsobban?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "24.hu - Legfrissebb",
-    "title": "Érezhetően csökkent a gázolaj ára",
-    "link": "https://24.hu/fn/gazdasag/2026/12/15/benzin-gazolaj-arvaltozas-december-15/"
-   }
-  ],
-  "published_at": 1797337371,
-  "title_hu": "Öt forinttal csökkent a gázolaj ára, Salgótarjánban találták a legolcsóbbat",
-  "lead_hu": "Kedden a 95-ös benzin országos átlagára nem változott, a gázolajé viszont literenként öt forinttal alacsonyabb lett a szombati értéknél. A Nógrád vármegyei árak közül a salgótarjáni kutak kínálták a legolcsóbb benzint és dízelt.",
-  "content_hu": "• **Változatlan benzinár**: kedden a 95-ös benzin országos átlagára nem módosult.\n\n• **Ötforintos dízelárcsökkenés**: a gázolaj literenkénti országos átlagára a szombati szinthez viszonyítva ennyivel mérséklődött; az elmúlt napokban is lefelé tartott.\n\n• **82 forintos különbség**: a közölt országos átlagárak alapján ennyivel került többe literenként a gázolaj a 95-ös benzinnél.\n\n• **Salgótarjánban volt a legolcsóbb a benzin Nógrádban**: a Holtankoljak adatai szerint az OMV Rákóczi úti kútján literenként 579 forintért árulták.\n\n• **A dízelből is Salgótarjánban kínálták a legkedvezőbb árat**: az Orlen Rákóczi úti töltőállomásán egy liter 661 forintba került."
  },
  {
   "group_id": "group_4e0f63f198",
