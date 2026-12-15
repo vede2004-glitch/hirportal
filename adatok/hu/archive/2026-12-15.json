@@ -1,5 +1,485 @@
 [
  {
+  "group_id": "group_f6c7872f41",
+  "tags": [
+   "mnb",
+   "alapkamat",
+   "forint",
+   "inflacio"
+  ],
+  "category": "Gazdaság",
+  "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1217242297-forint-bankjegy-kszpnz-magyar-nemzeti-bank-mnb-magyarorszg-pnz-pnz-839016.jpg",
+  "is_synthesized": true,
+  "sources_count": 6,
+  "sources": [
+   {
+    "source": "HVG - Gazdaság",
+    "title": "Az MNB megtartja a magas kamatot az év végére",
+    "link": "https://hvg.hu/gazdasag/20261215_alapkamat-kamatdontes-2027-december-mnb-monetaris-tanacs-inflacio"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Itt az MNB kamatdöntése!",
+    "link": "https://www.portfolio.hu/gazdasag/20261215/itt-az-mnb-kamatdontese-883802"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Döntött az MNB, hamarosan megszólal Varga Mihály",
+    "link": "https://www.portfolio.hu/gazdasag/20261215/dontott-az-mnb-hamarosan-megszolal-varga-mihaly-883806"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Ezúttal is változatlanul hagyta az alapkamatot a jegybank",
+    "link": "https://telex.hu/gazdasag/2026/12/15/kamatdontes-monetaris-tanacs-december-jegybanki-alapkamat"
+   },
+   {
+    "source": "Világgazdaság",
+    "title": "Infláció: mindjárt megszólal Varga Mihály – így drágul jövőre Magyarország, és ilyen kamat járhat majd",
+    "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/varga-mihaly-kamatdontes-sajtotajekoztato?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Döntött az MNB - Mit csinál a forint?",
+    "link": "https://www.portfolio.hu/gazdasag/20261215/dontott-az-mnb-mit-csinal-a-forint-883686"
+   }
+  ],
+  "published_at": 1797343440,
+  "title_hu": "Az év végéig 5,5 százalék marad az alapkamat",
+  "lead_hu": "A Magyar Nemzeti Bank Monetáris Tanácsa december 15-én nem változtatott az 5,5 százalékos alapkamaton, így ezen a szinten zárul 2026. A döntés megfelelt az elemzői várakozásoknak; a jegybank a forint árfolyamának ingadozását és az inflációs kockázatokat is figyelemmel kíséri.",
+  "content_hu": "• **Kamatdöntés:** December 15-én a Monetáris Tanács 5,5 százalékon hagyta az alapkamatot. A kamatfolyosó alsó széle 4,5, felső széle 6,5 százalék maradt.\n\n• **Novemberi szavazás:** Az előző ülésen a tízfős testületből heten a kamattartást, hárman pedig 25 bázispontos csökkentést támogattak. Az MNB legutóbb augusztusban, egyhangúlag mérsékelte az alapkamatot 25 bázisponttal.\n\n• **Jegybanki indoklás:** A hazai kockázati megítélés stabil maradt, miközben a globális pénzpiaci hangulat romlása mellett növekedett a forint árfolyamának ingadozása. A tanács adatvezérelt döntéshozatalt és a másodkörös inflációs hatások fokozott megfigyelését jelezte.\n\n• **Inflációs kilátások:** Az MNB előrejelzése szerint 2027 közepén az infláció átmenetileg elérheti a toleranciasáv felső határát. A jegybank várakozása alapján 2028 második felére, az átmeneti tényezők enyhülésével, 2,5 százalékra csökkenhet.\n\n• **Forintárfolyam:** A döntés napján a forint gyengült, az euró árfolyama a 369-es szint közelébe emelkedett."
+ },
+ {
+  "group_id": "group_ddc4da5b05",
+  "tags": [
+   "forint",
+   "mnb",
+   "kamatdontes",
+   "eur-arfolyam",
+   "devizapiac"
+  ],
+  "category": "Gazdaság",
+  "image": "https://pcdn.hu/articles/images-xl/e/u/r/eurusd-589162.jpg",
+  "is_synthesized": true,
+  "sources_count": 3,
+  "sources": [
+   {
+    "source": "Világgazdaság",
+    "title": "Döntött a jegybank, a forint azonnal gyengülni kezdett: a dollár és az euró is jelentősen drágul",
+    "link": "https://www.vg.hu/penz-es-tokepiac/2026/12/forint-mnb-kamatdontes-euro-dollar-arfolyam?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Kamatdöntésre vár a forint, miközben izmozik a dollár",
+    "link": "https://www.portfolio.hu/gazdasag/20261215/kamatdontesre-var-a-forint-mikozben-izmozik-a-dollar-883686"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Kamatdöntésre vár a forint, miközben a dollár 20 hónapos csúcson",
+    "link": "https://www.portfolio.hu/gazdasag/20261215/kamatdontesre-var-a-forint-mikozben-a-dollar-20-honapos-csucson-883686"
+   }
+  ],
+  "published_at": 1797343344,
+  "title_hu": "Változatlan kamat mellett gyengült a forint",
+  "lead_hu": "A Magyar Nemzeti Bank Monetáris Tanácsa 5,5 százalékon tartotta az alapkamatot, a döntés után pedig gyengült a forint. Az euró jegyzése megközelítette a 369 forintot, a dolláré pedig 343–344 forint körül alakult.",
+  "content_hu": "• **Változatlan alapkamat** Az MNB Monetáris Tanácsa az év utolsó kamatdöntő ülésén 5,5 százalékon hagyta az irányadó rátát.\n\n• **Gyengülő forint** A döntés napján az euró árfolyama megközelítette a 369 forintot, a dolláré pedig 343–344 forint körül mozgott.\n\n• **Régiós devizák** A forint a lengyel zlotyval és a cseh koronával szemben is veszített az értékéből."
+ },
+ {
+  "group_id": "group_de742148ec",
+  "tags": [
+   "mnb-ugy",
+   "vagyonzarolas",
+   "stofa-gyorgy",
+   "somlai-balint"
+  ],
+  "category": "Politika",
+  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/cd32ace7-55d4-49da-bc1c-21643019d2ed.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "HVG - Gazdaság",
+    "title": "Stofa György és Somlai Bálint több cégénél is bemutatták, mit vett zár alá a hatóság",
+    "link": "https://hvg.hu/gazdasag/20261215_stofa-gyorgy-somlai-balint-cegek-vagyon-zarolas"
+   },
+   {
+    "source": "444.hu",
+    "title": "Stofa György és Somlai Bálint nyilvános dokumentumban árulták el, mit foglalt le náluk a hatóság",
+    "link": "https://444.hu/2026/12/15/stofa-gyorgy-es-somlai-balint-nyilvanos-dokumentumban-arultak-el-mit-foglalt-le-naluk-a-hatosag?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   }
+  ],
+  "published_at": 1797343331,
+  "title_hu": "Több tízmilliárd forintnyi vagyont zároltak négy, Stofához és Somlaihoz kötődő cégnél",
+  "lead_hu": "A késve közzétett éves beszámolók szerint az MNB-alapítványok ügyében folyó nyomozás során négy, Stofa György és Somlai Bálint érdekeltségébe tartozó cégnél foglaltak le vagyonelemeket. A dokumentumok alapján az érintett vagyon értéke legalább több tízmilliárd forint lehet.",
+  "content_hu": "• **Négy érintett cég** A Somlai Invest Zrt., a Safe Faktor Kft., a Raw Development Kft. és az SRES Zrt. beszámolóiban is szerepel, hogy a hatóság vagyonelemeket vett zár alá.\n\n• **Több tízmilliárd forint** A közzétett adatok alapján az érintett vagyon értéke a legóvatosabb becslés szerint is több tízmilliárd forint lehet.\n\n• **Késve benyújtott beszámolók** A cégek éves dokumentumai a május 31-i határidő után, hónapokkal később váltak nyilvánossá.\n\n• **A zárolás nem jelent bűnösséget** Az intézkedés célja, hogy a vizsgálat idején a vagyont ne lehessen eladni vagy másra átruházni; a hatósági eljárás önmagában nem állapít meg büntetőjogi felelősséget."
+ },
+ {
+  "group_id": "group_fbd63806e9",
+  "tags": [
+   "europai-parlament",
+   "magyarorszag",
+   "hetes-cikkely",
+   "jogallamisag"
+  ],
+  "category": "Politika",
+  "image": "https://assets.telex.hu/images/20261215/1797332706-temp-v2pv3k0esuu95omnhfa_cimlap-normal.jpg",
+  "is_synthesized": true,
+  "sources_count": 5,
+  "sources": [
+   {
+    "source": "Világgazdaság",
+    "title": "Az EP kezdeményezi a Magyarországgal szemben indított 7-es cikk szerinti eljárás lezárását",
+    "link": "https://www.vg.hu/kozelet/2026/12/7-es-cikk-szerinti-eljaras-lezaras-europai-parlament?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Az Európai Parlament kéri a Magyarországgal szembeni „hetedik cikkes” eljárás megszüntetését",
+    "link": "https://24.hu/kulfold/2026/12/15/eurpai-parlament-hetes-cikk-eljaras-megszuntetes/"
+   },
+   {
+    "source": "Vadhajtások",
+    "title": "Megszavazták: a magyar jogállamisági eljárás befejezését kéri az Európai Parlament",
+    "link": "https://www.vadhajtasok.hu/2026/12/15/megszavaztak-a-magyar-jogallamisagi-eljaras-befejezeset-keri-az-europai-parlament"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "A magyarországi jogállamisági eljárás lezárását kéri az Európai Parlament",
+    "link": "https://index.hu/kulfold/2026/12/15/europai-parlament-magyarorszag-hetes-cikk-szerinti-eljaras-szavazas/"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Megszavazták: a magyar jogállamisági eljárás befejezését kéri az Európai Parlament",
+    "link": "https://telex.hu/kulfold/2026/12/15/eu-europai-parlament-hetedik-cikk-eljaras-allasfoglalas-jogallamisag"
+   }
+  ],
+  "published_at": 1797342461,
+  "title_hu": "Az Európai Parlament a Magyarország elleni hetes cikkelyes eljárás lezárását kéri",
+  "lead_hu": "Az Európai Parlament kedden elfogadott állásfoglalásában a Magyarországgal szemben 2018-ban elindított, hetedik cikk szerinti eljárás megszüntetését kezdeményezte. A javaslat 293 igen, 178 nem és 166 tartózkodás mellett kapott többséget.",
+  "content_hu": "• **A szavazás eredménye** Az állásfoglalást 293 képviselő támogatta, 178-an ellene szavaztak, 166-an pedig tartózkodtak.\n\n• **A kezdeményezés tartalma** Az EP a Magyarország ellen 2018-ban megindított, az uniós alapértékekkel kapcsolatos aggályok miatt indított hetedik cikk szerinti eljárás lezárását kéri.\n\n• **A javaslat támogatói** A többséget az Európai Néppárt, a liberális Renew Europe és a Zöldek közös indítványa szerezte meg.\n\n• **A döntés joghatása** Az elfogadott állásfoglalás önmagában nem zárja le az eljárást, és nincs közvetlen jogi következménye."
+ },
+ {
+  "group_id": "group_e079975bfe",
+  "tags": [
+   "hegedus-zsolt",
+   "takacs-peter",
+   "kozpenz",
+   "tamogatas-elszamolas"
+  ],
+  "category": "Politika",
+  "image": "",
+  "is_synthesized": true,
+  "sources_count": 6,
+  "sources": [
+   {
+    "source": "Magyar Hang",
+    "title": "Hegedűs Zsolt miniszter feljelentette Takács Pétert",
+    "link": "https://hang.hu/belfold/hegedus-zsolt-miniszter-feljelentette-takacs-petert-194667"
+   },
+   {
+    "source": "444.hu",
+    "title": "Porschéra és marketingre is jutott a véradásra szánt 200 millióból, Hegedűs Zsolt feljelentést tett Takács Péter ellen",
+    "link": "https://444.hu/2026/12/15/porschera-es-marketingre-is-jutott-a-veradasra-szant-200-milliobol-hegedus-zsolt-feljelentest-tett-takacs-peter-ellen?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Porsche és több tízmilliós marketingkiadás a vérszállítási támogatásból – feljelentést tett Hegedűs Zsolt",
+    "link": "https://www.portfolio.hu/gazdasag/20261215/porsche-es-tobb-tizmillios-marketingkiadas-a-verszallitasi-tamogatasbol-feljelentest-tett-hegedus-zsolt-883814"
+   },
+   {
+    "source": "HVG - Itthon",
+    "title": "Porschét vettek a vérszállításra kapott 200 milliós támogatásból, Hegedűs Zsolt feljelentette Takács Pétert",
+    "link": "https://hvg.hu/itthon/20261215_hegedus-zsolt-takacs-peter-feljelentes-orszagos-verellato-szolgalat-koltsegvetesi-csalas-porsche"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Hegedűs Zsolt feljelentést tett Takács Péter ellen, mivel a Magyar Mentőszolgálat Alapítvány a támogatásból Porschét vett",
+    "link": "https://telex.hu/belfold/2026/12/15/hegedus-zsolt-feljelentes-takacs-peter-magyar-mentoszolgalat-alapitvany-porsche-pesty-laszlo-huth-gergely"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Porschét is elszámolt korábban a Magyar Mentőszolgálat Alapítvány a vérszállításra kapott támogatásból",
+    "link": "https://24.hu/belfold/2026/12/15/porschet-is-elszamolt-korabban-a-magyar-mentoszolgalat-alapitvany-a-verszallitasra-kapott-tamogatasbol/"
+   }
+  ],
+  "published_at": 1797342360,
+  "title_hu": "Feljelentést tett Hegedűs Zsolt a vérszállításra szánt támogatás ügyében",
+  "lead_hu": "Hegedűs Zsolt egészségügyi miniszter feljelentést tett Takács Péter volt államtitkár és ismeretlen tettesek ellen. Az ügy egy 2021-ben nyújtott, 200 millió forintos támogatás elszámolásával kapcsolatos.",
+  "content_hu": "• **A feljelentés** Hegedűs Zsolt a NAV Bűnügyi Főigazgatóságához fordult különösen nagy vagyoni hátrányt okozó hűtlen kezelés és költségvetési csalás gyanúja miatt. A feljelentés Takács Péter volt egészségügyi államtitkárt és ismeretlen tetteseket érinti.\n\n• **A támogatás célja** Az Emberi Erőforrások Minisztériuma 2021-ben 200 millió forintot adott a Magyar Mentőszolgálat Alapítványnak sürgősségi vérszállításra és egy mobil véradó állomás biztosítására.\n\n• **A kifogásolt elszámolás** A minisztériumi főosztály 2026. februári összefoglalója szerint az alapítvány 114 252 733 forint felhasználását nem igazolta megfelelően; egyes kiadások bizonylatai hiányoztak, másokról pedig nem támasztották alá, hogy a támogatás célját szolgálták.\n\n• **A vitatott tételek** Az elszámolásban egy Porsche megvásárlása is szerepelt, de az ellenőrzés nem tudta megállapítani, hogyan kapcsolódott az autó a támogatott tevékenységhez. Az alapítvány 2021 februárjában hat nap alatt 39 726 300 forintot fizetett a Visual Factory Kft.-nek marketingre és képzésre, miközben a költségterv marketingcélra 14,6 millió forintot irányzott elő.\n\n• **További kifizetés** A Gerilla PresS Kft. közel 15 millió forintot kapott stratégiaalkotásra és megvalósításra; a cég bevonásához az alapítvány nem kért előzetes engedélyt a támogatótól."
+ },
+ {
+  "group_id": "group_98cf585810",
+  "tags": [
+   "nemzeti-sportugynokseg",
+   "szabo-jozsef-bence",
+   "sportletesitmenyek",
+   "belugyminiszterium"
+  ],
+  "category": "Sport",
+  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/88e94722-4f42-4ec8-86a8-2921d7eef38c.jpg",
+  "is_synthesized": true,
+  "sources_count": 3,
+  "sources": [
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "„Cél a 15 ezer milliárd forintnyi állami sportinfrastruktúra minél hatékonyabb és fenntartható működése” – megvan az NSÜ új vezérigazgatója",
+    "link": "https://24.hu/sport/2026/12/15/nsu-uj-elnok-vezerigazgato-szabo-jozsef-bence/"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Megvan a Nemzeti Sportügynökség új elnök-vezérigazgatója",
+    "link": "https://telex.hu/sport/2026/12/15/nemzeti-sportugynokseg-uj-vezerigazgato-szabo-jozsef-bence"
+   },
+   {
+    "source": "HVG - Gazdaság",
+    "title": "Megvan a Nemzeti Sportügynökség új vezetője",
+    "link": "https://hvg.hu/gazdasag/20261215_nemzeti-sportugynokseg-uj-vezeto-szabo-jozsef-bence"
+   }
+  ],
+  "published_at": 1797342000,
+  "title_hu": "Szabó József Bence vezeti 2027-től a Nemzeti Sportügynökséget",
+  "lead_hu": "Szabó József Bencét választották a Nemzeti Sportügynökség új elnök-vezérigazgatójának, megbízatása 2027. január 1-jén kezdődik. A kiválasztási eljárásra több mint negyvenen jelentkeztek.",
+  "content_hu": "• **Új vezető** Szabó József Bence irányítja majd a Nemzeti Sportügynökség Nonprofit Zrt.-t; a kinevezésről a Belügyminisztérium adott tájékoztatást.\n\n• **Kiválasztás** A pályázatra negyvennél több jelentkező érkezett, a több szakaszból álló folyamatban több mint két tucat jelöltet hallgattak meg.\n\n• **Szakmai háttér** Szabó 2024 júliusa óta a Magyar Jégkorong Szövetség főtitkára. Közgazdász végzettségű, és korábban többek között a BP-nél, a Morgan Stanleynél, a Grundfosnál, az AB InBevnél és a Kraft Foodsnál dolgozott.\n\n• **Feladatok** Az új vezetőtől az állami sportlétesítmények gazdaságos és fenntartható működtetését, valamint a szervezet folyamatainak felülvizsgálatát várják."
+ },
+ {
+  "group_id": "group_4a3f597a0c",
+  "tags": [
+   "szentkiralyi-alexandra",
+   "nagy-ervin",
+   "kulturalis-tamogatas",
+   "tarr-zoltan"
+  ],
+  "category": "Politika",
+  "image": "https://cdn.magyarnemzet.hu/2026/11/IcKSEcFowvP5pWK9SXG0yZb34TOCF_i4ehwzAaXQSYo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTEvMzAvNDBjZTRmMWYzOGJjYzE3YjNmMGQ0MTk0MGY0MWEzNDE2YmE3MjhmZGFmMDRiMzQxYjU1OTNjNzRlMGVmNDlhMQ.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Vadhajtások",
+    "title": "Szentkirályi Alexandra nem hagyja magát - továbbra is válaszokat vár Nagy Ervin botránya kapcsán",
+    "link": "https://www.vadhajtasok.hu/2026/12/15/szentkiralyi-alexandra-nem-hagyja-magat-tovabbra-is-valaszokat-var-nagy-ervin-botranya-kapcsan"
+   },
+   {
+    "source": "Világgazdaság",
+    "title": "Három hete hiába várja a válaszokat Szentkirályi Alexandra: Nagy Ervin pénzosztási botrányáról kérdezte a minisztert – Tarr Zoltán szerint az ügy nem is létezik",
+    "link": "https://www.vg.hu/kozelet/2026/12/szentkiralyi-alexandra-nagy-ervin-3-milliard-penzosztas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1797341946,
+  "title_hu": "Szentkirályi Alexandra továbbra is a hárommilliárdos kulturális támogatás részleteit kéri",
+  "lead_hu": "Szentkirályi Alexandra ismét választ kért Tarr Zoltántól a színházi és táncművészeti szervezeteknek szánt, közel hárommilliárd forintos támogatási keretről. A képviselő a kedvezményezettek, a döntés szakmai alapjai és a támogatási eljárás leállítását megelőző vizsgálat részleteire kíváncsi.",
+  "content_hu": "• **Megválaszolatlan kérdések** Szentkirályi Alexandra közlése szerint három hete vár tájékoztatást arról, mely szervezeteknek és mekkora összegeket terveztek juttatni, valamint milyen szakmai ajánlások alapján állították össze a kedvezményezettek körét.\n\n• **A vizsgálat részletei** A képviselő arra is rákérdezett, mit állapított meg a minisztériumi vizsgálat, amely után leállították a támogatási folyamatot. Szerinte a döntés nehéz helyzetbe hozhatja azokat a kulturális szervezeteket, amelyek az idei költségvetésükben már számoltak a pénzzel.\n\n• **Nagy Ervin meghallgatása** Szentkirályi felidézte, hogy a december 2-i bizottsági ülés napirendjén eredetileg szerepelt az államtitkár meghallgatása, de később levették azt. Nagy Ervin nem jelent meg az ülésen.\n\n• **A támogatási terv sorsa** A közel hárommilliárd forintos keretből nyílt pályázat nélkül támogattak volna színházi és táncművészeti szervezeteket. A programot leállították, a forrás visszakerül a költségvetésbe, 2027-ben pedig pályázatot terveznek kiírni."
+ },
+ {
+  "group_id": "group_53d96f9b0e",
+  "tags": [
+   "aszod",
+   "iskolai-fenyegetes",
+   "terrorelharitasi-kozpont",
+   "iskolabiztonsag"
+  ],
+  "category": "Politika",
+  "image": "https://assets.telex.hu/images/20261215/1797326112-temp-m592udl6jpneaegglfg_cimlap-normal.jpg",
+  "is_synthesized": true,
+  "sources_count": 12,
+  "sources": [
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Kivonult a TEK az aszódi iskolákhoz",
+    "link": "https://24.hu/belfold/2026/12/15/aszod-iskolak-tek-fenyegetes/"
+   },
+   {
+    "source": "NOOL (Nógrád)",
+    "title": "Rendőrök és a TEK jelent meg az iskoláknál, fegyveres fenyegetésről érkezett bejelentés",
+    "link": "https://www.nool.hu/helyi-kek-hirek/2026/12/fegyveres-fenyegetes-aszod-oktatasi-intezmeny?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "HVG - Itthon",
+    "title": "Aszódi iskolákhoz vonult ki a TEK és a rendőrség",
+    "link": "https://hvg.hu/itthon/20261215_aszod-iskola-rendorseg-akcio"
+   },
+   {
+    "source": "444.hu",
+    "title": "A rendőrség és a TEK is kivonult Aszódra",
+    "link": "https://444.hu/2026/12/15/a-rendorseg-es-a-tek-is-kivonult-aszodra?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Kivonult a rendőrség és a TEK Aszódra",
+    "link": "https://telex.hu/belfold/2026/12/15/aszod-tek-iskola-rendorseg-mentok"
+   },
+   {
+    "source": "HEOL (Heves)",
+    "title": "Rendőrök és TEK-esek lepték el az iskolákat - itt a rendőrség hivatalos válasza a fenyegetésről",
+    "link": "https://www.heol.hu/helyi-kek-hirek/2026/12/terrorfenyegetes-iskola-rendorseg-tek?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Vadhajtások",
+    "title": "Kivonult a rendőrség és a TEK Aszódra, iskolákat ért fegyveres fenyegetés",
+    "link": "https://www.vadhajtasok.hu/2026/12/15/kivonult-a-rendorseg-es-a-tek-aszodra-iskolakat-ert-fegyveres-fenyegetes"
+   },
+   {
+    "source": "HEOL (Heves)",
+    "title": "Több iskolánál is megjelent a TEK",
+    "link": "https://www.heol.hu/helyi-kek-hirek/2026/12/terrorfenyegetes-tek-aszod-iskola?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "ATV",
+    "title": "Magyar Péter és Pósfai Gábor is bejelentést tett a keddi iskolai fenyegetésről",
+    "link": "https://www.atv.hu/belfold/20261215/magyar-posfai-iskolai-fenyegetes/"
+   },
+   {
+    "source": "Bors",
+    "title": "Három aszódi iskolát fenyegettek meg, a TEK is kivonult",
+    "link": "https://borsonline.origo.hu/kek-hirek/2026/12/aszod-iskola-tek-fenyegetes"
+   },
+   {
+    "source": "Hír TV",
+    "title": "Fegyveres fenyegetés miatt vonult ki a rendőrség és a TEK az aszódi iskolákhoz",
+    "link": "https://hirtv.origo.hu/ahirtvkekhirei/2026/12/fegyveres-fenyegetes-miatt-vonult-ki-a-rendorseg-es-a-tek-az-aszodi-iskolakhoz"
+   },
+   {
+    "source": "BOON (Borsod)",
+    "title": "Kommandósok lepték el az iskolákat, erre már Magyar Péternek is reagálnia kellett + videó",
+    "link": "https://www.boon.hu/hazai-kek-hirek/2026/12/aszod-iskola-diak-rendorseg-tek-magyar-peter?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1797341886,
+  "title_hu": "Aszódi iskolákat fenyegették meg, a diákoknak melegedőbuszokat is biztosítottak",
+  "lead_hu": "December 15-én fenyegetés miatt rendőrök és a TEK vizsgáltak át több aszódi, valamint környékbeli iskolát. A bejelentés nem bizonyult valósnak; a tanulókat biztonságos helyre kísérték, a szülők értesítést kaptak, az el nem vitt diákok számára pedig melegedőbuszokat biztosítottak.",
+  "content_hu": "• **December 15-én több aszódi intézményt érintett a fenyegetés** Reggel egy oktatási intézménnyel kapcsolatban érkezett bejelentés. A rendőrség járőrei és a Terrorelhárítási Központ munkatársai a helyszínre vonultak.\n\n• **Három aszódi iskola neve is ismert** Az érintett intézmények között volt a Csengey Gusztáv Általános Iskola, az Aszódi Evangélikus Petőfi Gimnázium, Általános Iskola és Kollégium, valamint a Petőfi Sándor Műszaki Technikum, Gimnázium és Kollégium.\n\n• **A tanulókat biztonságos helyre kísérték** Az épületek átvizsgálása alatt a diákok és a pedagógusok biztonságos helyen tartózkodtak. A szülőket értesítették, és hazavihették gyermekeiket; azoknak, akikért nem tudtak azonnal eljönni, melegedőbuszokat biztosítottak.\n\n• **A környék más településein is intézkedtek** Sajtóbeszámolók szerint Kartal, Bag és Hévízgyörk iskolái is kaphattak angol nyelvű, külföldi telefonszámról érkező fenyegetést. A hírek hat-hét érintett oktatási intézményről szóltak.\n\n• **A hatóságok nem találtak valós veszélyre utaló körülményt** A rendőrség több környékbeli iskolát is átvizsgált. A fegyveres személyről szóló híresztelést nem erősítették meg, az ügyben pedig ismeretlen tettes ellen, terrorcselekmény elkövetésével fenyegetés gyanúja miatt indult büntetőeljárás.\n\n• **A kormány egységes eljárásrendet készítene** Magyar Péter miniszterelnök is reagált az esetre. Lannert Judit oktatási és gyermekügyi miniszter közlése szerint egyeztetett Pósfai Gábor belügyminiszterrel, és a két tárca közös eljárásrend kidolgozásáról állapodott meg az ilyen helyzetek kezelésére."
+ },
+ {
+  "group_id": "group_f7a36187cd",
+  "tags": [
+   "robert-kagan",
+   "oroszorszag",
+   "nato",
+   "europa-biztonsaga"
+  ],
+  "category": "Politika",
+  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4c4b370c-ee61-44ff-a1dd-9a97b7e3ed1a.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Index - Címlap",
+    "title": "Súlyos figyelmeztetést küldött egy amerikai elemző: Putyin már Európa ellen készülhet",
+    "link": "https://index.hu/kulfold/2026/12/15/robert-kagan-elemzes-oroszorszag-haboru-europa/"
+   },
+   {
+    "source": "HVG - Világ",
+    "title": "Amerikai elemző: Karnyújtásnyira lehet az orosz támadás egy NATO-ország ellen",
+    "link": "https://hvg.hu/360/20261215_lapszemle-atlantic-kagan-trump-putyin-europa-ukrajna-nato-haboru"
+   }
+  ],
+  "published_at": 1797341820,
+  "title_hu": "Robert Kagan szerint nőhetett egy NATO-tagállam elleni orosz támadás kockázata",
+  "lead_hu": "Robert Kagan, a Brookings Intézet munkatársa a The Atlanticben megjelent elemzésében arra figyelmeztetett, hogy Oroszország már egy Európa elleni háború lehetőségét is mérlegelheti. Az elemző szerint a NATO-tagországokat érintő kockázatot a gyakoribb szabotázsakciók és más, Oroszországnak tulajdonított incidensek is növelik.",
+  "content_hu": "• **Kagan értékelése** Az elemző szerint Moszkva ismét számításba veheti az Európa elleni háborút, miközben az orosz kormányzat is egyre többet beszél erről a lehetőségről.\n\n• **Incidensek Európában** Kagan a gyilkossági kísérletek, a szabotázsakciók és az állítólag eltévedt drónok gyakoribbá válását emelte ki; ezek szerinte súlyos következményekkel járhatnak.\n\n• **Amerikai aggodalom** Az elemzés szerint Donald Trump és kormányzata attól tart, hogy orosz támadás érhet egy NATO-tagállamot. Trump közben arra kérte a szövetségeseket, hogy kerüljék az Oroszországgal való konfrontációt."
+ },
+ {
+  "group_id": "group_3cfdf27d7f",
+  "tags": [
+   "ujpest",
+   "gazrobbanas",
+   "rendorseg",
+   "kozveszelyokozas"
+  ],
+  "category": "Általános",
+  "image": "https://s.24.hu/app/uploads/2026/12/central-0803252762-80-1024x576.jpg",
+  "is_synthesized": true,
+  "sources_count": 11,
+  "sources": [
+   {
+    "source": "Telex - Belföld",
+    "title": "Robbanás történt egy újpesti lakásban",
+    "link": "https://telex.hu/belfold/2026/12/15/robbanas-tortent-egy-ujpesti-lakasban"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Robbanás történt egy újpesti lakásban",
+    "link": "https://24.hu/belfold/2026/12/15/ujpest-robbanas-tuzeset/"
+   },
+   {
+    "source": "444.hu",
+    "title": "Robbanás történt egy újpesti lakásban",
+    "link": "https://444.hu/2026/12/15/robbanas-tortent-egy-ujpesti-lakasban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+   },
+   {
+    "source": "HVG - Itthon",
+    "title": "Robbanás történt egy újpesti lakásban",
+    "link": "https://hvg.hu/itthon/20261215_robbanas-ujpesti-lakas"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Robbanás történt Újpesten",
+    "link": "https://index.hu/belfold/2026/12/15/robbanas-lakas-ujpest-katasztrofavedelem-tuzolto/"
+   },
+   {
+    "source": "Magyar Hang",
+    "title": "Három épületet ürítenek ki Újpesten, miután robbanás történt egy lakásban",
+    "link": "https://hang.hu/belfold/harom-epuletet-uritenek-ki-ujpesten-miutan-robbanas-tortent-egy-lakasban-194659"
+   },
+   {
+    "source": "Vadhajtások",
+    "title": "Robbanás történt egy újpesti lakásban, három épületet kiürítenek",
+    "link": "https://www.vadhajtasok.hu/2026/12/15/robbanas-tortent-egy-ujpesti-lakasban-harom-epuletet-kiuritenek"
+   },
+   {
+    "source": "Bors",
+    "title": "Robbanás rázta meg Újpestet, épületeket ürítettek ki",
+    "link": "https://borsonline.origo.hu/kek-hirek/2026/12/robbanas-ujpest-epulet-kiurites"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Akkora robbanás volt egy budapesti társasházban, hogy a környező épületek is megrongálódtak",
+    "link": "https://www.portfolio.hu/gazdasag/20261215/akkora-robbanas-volt-egy-budapesti-tarsashazban-hogy-a-kornyezo-epuletek-is-megrongalodtak-883770"
+   },
+   {
+    "source": "HVG - Itthon",
+    "title": "Közveszély okozása miatt indított eljárást a rendőrség az újpesti robbanás ügyében",
+    "link": "https://hvg.hu/itthon/20261215_ujpest-gazrobbanas-tarsashaz-rendorseg-eljaras-kozveszely-okozas"
+   },
+   {
+    "source": "Magyar Hang",
+    "title": "Magára robbanthatta lakását az újpesti férfi",
+    "link": "https://hang.hu/belfold/magara-robbanthatta-lakasat-az-ujpesti-ferfi-194666"
+   }
+  ],
+  "published_at": 1797341344,
+  "title_hu": "Közveszély okozásának gyanúja miatt nyomoznak az újpesti robbanás ügyében",
+  "lead_hu": "Közveszély okozásának gyanújával indított eljárást a rendőrség a kedd reggeli újpesti gázrobbanás miatt. A detonációban egy férfi kórházba került, két másik embert pedig a helyszínen láttak el; az eset 75 lakót érintett.",
+  "content_hu": "• **A rendőrség nyomozást indított** A BRFK közlése szerint közveszély okozásának gyanúját vizsgálják. A hatóság úgy tudja, hogy egy férfi idézte elő a József Attila utcai robbanást reggel 9 óra 20 perc körül.\n\n• **Három embert láttak el** A férfit mentő vitte kórházba, a helyszínen pedig további két ember kapott ellátást. A korábbi önkormányzati tájékoztatás szerint a kórházba szállított férfi súlyosan megsérült.\n\n• **Három épületben keletkeztek károk** A detonáció kidöntötte az érintett lakás főfalát, a szemben lévő ház ablakai betörtek, egy harmadik ingatlanban is rongálódás történt. A tíz lépcsőházban található 56 lakás 75 lakóját érintette az eset.\n\n• **A romokat átvizsgálták, az épületeket lezárták** A tűzoltók és a mentőkutyás szolgálat keresése sem talált embert a törmelék alatt. A három épületet kiürítették, lezárták, állapotuk felméréséhez statikust hívtak; a rendőrök a lakhatatlanná vált ingatlanokat biztosítják, amíg a lakókat vissza nem engedik.\n\n• **Ideiglenes szállást biztosítottak** Az önkormányzat tornatermet nyitott meg az otthonukból távozóknak, néhány lakót pedig az Újpesti Kulturális Központban helyeztek el. A lakók rendőri ellenőrzés után, tűzoltói kísérettel és védőfelszerelésben, rövid időre visszatérhettek a szükséges holmijaikért."
+ },
+ {
+  "group_id": "group_4f22339f36",
+  "tags": [
+   "szerbia",
+   "uzemrobbanas",
+   "prva-iskra",
+   "baric"
+  ],
+  "category": "Általános",
+  "image": "https://kep.index.hu/1/0/7296/72962/729620/72962091_5374363_05013f743cdf7e9d3539d6572a340cf7_wm.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Magyar Nemzet",
+    "title": "„Amikor büszke és boldog voltam, akkor történt ez a tragédia” – megtörten nyilatkozott a felrobbant hadianyag gyár igazgatója",
+    "link": "https://magyarnemzet.hu/kulfold/2026/12/hadianyag-gyar-igazgato-robbanas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Szerbiai katasztrófa: megszólalt az üzem igazgatója, halott embernek nevezte magát",
+    "link": "https://index.hu/kulfold/2026/12/15/szerbia-hadiipar-robbanas-szabotazs-villamcsapas/"
+   }
+  ],
+  "published_at": 1797340677,
+  "title_hu": "A szerbiai gyárigazgató szerint villámcsapás vagy szabotázs okozhatta a robbanást",
+  "lead_hu": "A Barics közelében működő robbanóanyaggyár vezetője szerint külső behatás állhat a halálos baleset hátterében, de ezt a hatóságok még nem erősítették meg. A robbanásokban a hivatalos adatok szerint tizennégyen meghaltak, 1772-en megsérültek, három embert pedig továbbra is keresnek.",
+  "content_hu": "• **Lehetséges okok** Sztanoje Biocsanin vezérigazgató egy televíziós interjúban villámcsapást vagy szándékos beavatkozást nevezett meg lehetséges kiváltó okként. A hatóságok egyelőre nem állapították meg, mi idézte elő a robbanásokat, és szabotázst sem igazoltak.\n\n• **A vizsgálat** Az ügyben a szervezett bűnözés elleni ügyészség folytatja a nyomozást. Biocsanin szerint az üzem robbanóanyagait biztonságosan csomagolták és tárolták.\n\n• **Áldozatok és eltűntek** A szombati katasztrófa hivatalos mérlege tizennégy halott és 1772 sérült. Három indonéz állampolgárt még keresnek.\n\n• **Értékesítési állítások** A gyárvezető tagadta, hogy a vállalat Oroszországnak vagy Ukrajnának szállított volna robbanóanyagot, és azt mondta, egy ukrajnai szerződéssel rendelkező külföldi partner ajánlatát is visszautasította."
+ },
+ {
   "group_id": "group_eef88c2cd7",
   "tags": [
    "csikszereda",
@@ -56,35 +536,6 @@
   "title_hu": "December 22-én megszűnik az Arc asztali böngésző",
   "lead_hu": "A The Browser Company december 22-én leállítja az Arc Windowsra és macOS-re készült változatát. A felhasználók december 15-ig kérhetik adataik másolatát, illetve egyes információikat átvihetik a Dia böngészőbe.",
   "content_hu": "• **Leállás december 22-én** Az Arc asztali verziói ezen a napon válnak elérhetetlenné, és a hozzájuk kapcsolódó fiókszolgáltatások is megszűnnek.\n\n• **Adatmentési határidő december 15.** Az Arc használói eddig igényelhetik fiókadataik másolatát. Ez az export nem tartalmazza az eszközön tárolt böngészési előzményeket és jelszavakat.\n\n• **Átköltözés a Diába** A fejlesztő az Arc helyett a Dia böngészőre összpontosítja erőforrásait. A HVG beszámolója szerint bizonyos adatok, köztük a kitűzött lapok, a jelszavak és az előzmények is átvihetők oda.\n\n• **A mobilos változatok eltérő sorsa** Az iOS-es Arc alapvető böngészőként tovább működik, az androidos kiadást viszont eltávolítják a Play Áruházból; a korábban telepített alkalmazás használható marad."
- },
- {
-  "group_id": "group_f6c7872f41",
-  "tags": [
-   "mnb",
-   "alapkamat",
-   "kamatdontes",
-   "inflacio"
-  ],
-  "category": "Gazdaság",
-  "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1217242297-forint-bankjegy-kszpnz-magyar-nemzeti-bank-mnb-magyarorszg-pnz-pnz-839016.jpg",
-  "is_synthesized": true,
-  "sources_count": 2,
-  "sources": [
-   {
-    "source": "HVG - Gazdaság",
-    "title": "Az MNB megtartja a magas kamatot az év végére",
-    "link": "https://hvg.hu/gazdasag/20261215_alapkamat-kamatdontes-2027-december-mnb-monetaris-tanacs-inflacio"
-   },
-   {
-    "source": "Portfolio - Gazdaság",
-    "title": "Itt az MNB kamatdöntése!",
-    "link": "https://www.portfolio.hu/gazdasag/20261215/itt-az-mnb-kamatdontese-883802"
-   }
-  ],
-  "published_at": 1797339760,
-  "title_hu": "Változatlanul 5,5 százalékon tartotta az alapkamatot az MNB",
-  "lead_hu": "A Magyar Nemzeti Bank Monetáris Tanácsa december 15-én az alapkamat szinten tartásáról döntött, így az irányadó ráta továbbra is 5,5 százalék. A döntés összhangban volt az elemzői várakozások többségével.",
-  "content_hu": "• **Kamatdöntés:** Az MNB Monetáris Tanácsa december 15-én 5,5 százalékon hagyta az alapkamatot.\n\n• **Novemberi szavazás:** Az előző ülésen a tízfős testületből hárman a kamatcsökkentésre voksoltak.\n\n• **Infláció:** A novemberi éves infláció 2,2 százalék volt, ami a jegybank célja alatt maradt.\n\n• **Bizonytalanság:** A források a nemzetközi pénzpiaci környezetet és az árfolyam-ingadozásokat az óvatos monetáris politika indokai között említik."
  },
  {
   "group_id": "group_0061e2f092",
@@ -208,70 +659,6 @@
   "content_hu": "• **Egységes eljárásrend készül** Az Oktatási és Gyermekügyi Minisztérium a Belügyminisztériummal közösen adna útmutatást az intézményvezetőknek és a pedagógusoknak a hasonló helyzetek kezelésére.\n\n• **Aszódon telefonos fenyegetés érkezett** Kedd reggel egy iskola kapott fenyegetést; a rendőrök és a Terrorelhárítási Központ munkatársai a helyszínre vonultak, a diákokat és a dolgozókat biztonságos helyre kísérték.\n\n• **A bejelentés nem bizonyult valósnak** A rendőrség több környékbeli iskolát is ellenőrzött, és ismeretlen elkövető ellen büntetőeljárást indított terrorcselekmény elkövetésével fenyegetés gyanúja miatt."
  },
  {
-  "group_id": "group_3cfdf27d7f",
-  "tags": [
-   "ujpest",
-   "gazrobbanas",
-   "katasztrofavedelem",
-   "tarsashaz"
-  ],
-  "category": "Általános",
-  "image": "https://s.24.hu/app/uploads/2026/12/central-0803252762-80-1024x576.jpg",
-  "is_synthesized": true,
-  "sources_count": 9,
-  "sources": [
-   {
-    "source": "Telex - Belföld",
-    "title": "Robbanás történt egy újpesti lakásban",
-    "link": "https://telex.hu/belfold/2026/12/15/robbanas-tortent-egy-ujpesti-lakasban"
-   },
-   {
-    "source": "24.hu - Legfrissebb",
-    "title": "Robbanás történt egy újpesti lakásban",
-    "link": "https://24.hu/belfold/2026/12/15/ujpest-robbanas-tuzeset/"
-   },
-   {
-    "source": "444.hu",
-    "title": "Robbanás történt egy újpesti lakásban",
-    "link": "https://444.hu/2026/12/15/robbanas-tortent-egy-ujpesti-lakasban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   },
-   {
-    "source": "HVG - Itthon",
-    "title": "Robbanás történt egy újpesti lakásban",
-    "link": "https://hvg.hu/itthon/20261215_robbanas-ujpesti-lakas"
-   },
-   {
-    "source": "Index - Címlap",
-    "title": "Robbanás történt Újpesten",
-    "link": "https://index.hu/belfold/2026/12/15/robbanas-lakas-ujpest-katasztrofavedelem-tuzolto/"
-   },
-   {
-    "source": "Magyar Hang",
-    "title": "Három épületet ürítenek ki Újpesten, miután robbanás történt egy lakásban",
-    "link": "https://hang.hu/belfold/harom-epuletet-uritenek-ki-ujpesten-miutan-robbanas-tortent-egy-lakasban-194659"
-   },
-   {
-    "source": "Vadhajtások",
-    "title": "Robbanás történt egy újpesti lakásban, három épületet kiürítenek",
-    "link": "https://www.vadhajtasok.hu/2026/12/15/robbanas-tortent-egy-ujpesti-lakasban-harom-epuletet-kiuritenek"
-   },
-   {
-    "source": "Bors",
-    "title": "Robbanás rázta meg Újpestet, épületeket ürítettek ki",
-    "link": "https://borsonline.origo.hu/kek-hirek/2026/12/robbanas-ujpest-epulet-kiurites"
-   },
-   {
-    "source": "Portfolio - Gazdaság",
-    "title": "Akkora robbanás volt egy budapesti társasházban, hogy a környező épületek is megrongálódtak",
-    "link": "https://www.portfolio.hu/gazdasag/20261215/akkora-robbanas-volt-egy-budapesti-tarsashazban-hogy-a-kornyezo-epuletek-is-megrongalodtak-883770"
-   }
-  ],
-  "published_at": 1797338700,
-  "title_hu": "Hetvenöt lakót érintett az újpesti gázrobbanás",
-  "lead_hu": "Kedd délelőtt gázrobbanás történt egy újpesti, József Attila utcai lakásban, és egy ember súlyosan megsérült. A detonáció három épületet rongált meg; a történtek tíz lépcsőház 56 lakásának 75 lakóját érintették.",
-  "content_hu": "• **A robbanás következményei** A detonáció egy első emeleti lakásban történt, ahol leomlott a főfal. A szemközti ház ablakai betörtek, egy harmadik ingatlanban pedig szintén károk keletkeztek.\n\n• **A sérültek és a romok átvizsgálása** A tűzoltók egy embert vittek ki az épületből; az önkormányzat tájékoztatása szerint súlyos sérüléseket szenvedett. A tűzoltók eloltották a tüzet, majd átvizsgálták a törmeléket. A romok alatt nem találtak senkit, ezt a mentőkutyás keresés is megerősítette.\n\n• **Az érintettek száma és az épületek állapota** Az eset tíz lépcsőház 56 lakását és 75 lakót érintett. A három épületet kiürítették és lezárták, az állapotuk felméréséhez statikust hívtak. Drónnal is ellenőrizték a tetőt, amelyen nem találtak sérülést.\n\n• **Ideiglenes elhelyezés** Az otthonukat elhagyni kényszerülőknek az önkormányzat tornatermet nyitott meg; egyes lakókat átmenetileg az Újpesti Kulturális Központban helyeztek el.\n\n• **Rövid visszatérés a lakásokba** A lakók rendőrségi ellenőrzés után, tűzoltói kísérettel és védőfelszerelésben, egyenként öt percre térhettek vissza a legszükségesebb tárgyaikért."
- },
- {
   "group_id": "group_7ada1bb6ff",
   "tags": [
    "szerbia",
@@ -299,80 +686,6 @@
   "title_hu": "A szerbiai gyárrobbanás nyomán felmerült az orosz szabotázs lehetősége",
   "lead_hu": "A Baricsban működő Prva Iskra robbanásában legalább 14 ember meghalt, és több mint 1700-an megsérültek. A szerbiai hadiipari üzem ukrajnai lőszerszállításokhoz kapcsolódó szerepe miatt sajtóbeszámolókban felmerült a szabotázs gyanúja, de a szerb vezetés nem vádolta meg Oroszországot.",
   "content_hu": "• **Súlyos robbanás Baricsban** A Belgrád közelében található Prva Iskra üzemnél történt detonáció legalább 14 ember életét követelte, és több mint 1700 sérültről számoltak be. A gyár egyes részei és a környék épületei is megrongálódtak.\n\n• **Kapcsolat az ukrajnai fegyverszállításokkal** A Prva Iskra robbanóanyagokat gyárt, amelyek szerbiai lőszerüzemekbe kerülnek. A beszámolók szerint szerb eredetű hadianyag közvetítőkön keresztül Ukrajnába is eljutott; a The New York Times által ismertetett adatok alapján az ukrán beszerzési szervezet 2024-ben mintegy 13 millió dollár értékben vásárolt szerb rakétatüzérségi eszközöket.\n\n• **Nem bizonyított a szabotázs** A történtek egyesekben felvetették a külföldi beavatkozás lehetőségét, részben azért, mert Moszkva korábban legitim célpontként beszélt az ukrán hadsereget kiszolgáló európai üzemekről. A rendelkezésre álló beszámolók azonban nem közölnek bizonyítékot arra, hogy orosz szerep állna a robbanás mögött, és Szerbia sem vádolta meg Oroszországot."
- },
- {
-  "group_id": "group_53d96f9b0e",
-  "tags": [
-   "aszod",
-   "iskolai-fenyegetes",
-   "tek",
-   "rendori-intezkedes"
-  ],
-  "category": "Általános",
-  "image": "https://assets.telex.hu/images/20261215/1797326112-temp-m592udl6jpneaegglfg_cimlap-normal.jpg",
-  "is_synthesized": true,
-  "sources_count": 11,
-  "sources": [
-   {
-    "source": "24.hu - Legfrissebb",
-    "title": "Kivonult a TEK az aszódi iskolákhoz",
-    "link": "https://24.hu/belfold/2026/12/15/aszod-iskolak-tek-fenyegetes/"
-   },
-   {
-    "source": "NOOL (Nógrád)",
-    "title": "Rendőrök és a TEK jelent meg az iskoláknál, fegyveres fenyegetésről érkezett bejelentés",
-    "link": "https://www.nool.hu/helyi-kek-hirek/2026/12/fegyveres-fenyegetes-aszod-oktatasi-intezmeny?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "HVG - Itthon",
-    "title": "Aszódi iskolákhoz vonult ki a TEK és a rendőrség",
-    "link": "https://hvg.hu/itthon/20261215_aszod-iskola-rendorseg-akcio"
-   },
-   {
-    "source": "444.hu",
-    "title": "A rendőrség és a TEK is kivonult Aszódra",
-    "link": "https://444.hu/2026/12/15/a-rendorseg-es-a-tek-is-kivonult-aszodra?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-   },
-   {
-    "source": "Telex - Belföld",
-    "title": "Kivonult a rendőrség és a TEK Aszódra",
-    "link": "https://telex.hu/belfold/2026/12/15/aszod-tek-iskola-rendorseg-mentok"
-   },
-   {
-    "source": "HEOL (Heves)",
-    "title": "Rendőrök és TEK-esek lepték el az iskolákat - itt a rendőrség hivatalos válasza a fenyegetésről",
-    "link": "https://www.heol.hu/helyi-kek-hirek/2026/12/terrorfenyegetes-iskola-rendorseg-tek?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "Vadhajtások",
-    "title": "Kivonult a rendőrség és a TEK Aszódra, iskolákat ért fegyveres fenyegetés",
-    "link": "https://www.vadhajtasok.hu/2026/12/15/kivonult-a-rendorseg-es-a-tek-aszodra-iskolakat-ert-fegyveres-fenyegetes"
-   },
-   {
-    "source": "HEOL (Heves)",
-    "title": "Több iskolánál is megjelent a TEK",
-    "link": "https://www.heol.hu/helyi-kek-hirek/2026/12/terrorfenyegetes-tek-aszod-iskola?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "ATV",
-    "title": "Magyar Péter és Pósfai Gábor is bejelentést tett a keddi iskolai fenyegetésről",
-    "link": "https://www.atv.hu/belfold/20261215/magyar-posfai-iskolai-fenyegetes/"
-   },
-   {
-    "source": "Bors",
-    "title": "Három aszódi iskolát fenyegettek meg, a TEK is kivonult",
-    "link": "https://borsonline.origo.hu/kek-hirek/2026/12/aszod-iskola-tek-fenyegetes"
-   },
-   {
-    "source": "Hír TV",
-    "title": "Fegyveres fenyegetés miatt vonult ki a rendőrség és a TEK az aszódi iskolákhoz",
-    "link": "https://hirtv.origo.hu/ahirtvkekhirei/2026/12/fegyveres-fenyegetes-miatt-vonult-ki-a-rendorseg-es-a-tek-az-aszodi-iskolakhoz"
-   }
-  ],
-  "published_at": 1797338580,
-  "title_hu": "Aszódi iskolákat fenyegettek meg, több település intézményeit is átvizsgálták",
-  "lead_hu": "December 15-én három aszódi oktatási intézményhez rendőrök és a TEK vonult ki fenyegetés miatt. A hatóságok nem találtak valós veszélyre utaló körülményt; sajtóbeszámolók szerint más környékbeli települések iskolái is érintettek lehettek.",
-  "content_hu": "• **December 15-én három aszódi iskolát érintett a bejelentés** A Kartali Polgárőrség fegyveres fenyegetésről szóló jelzésről számolt be. A rendőrség és a Terrorelhárítási Központ munkatársai a helyszínre érkeztek, a miniszterelnök pedig megerősítette, hogy a fenyegetés nem volt valós.\n\n• **Három aszódi intézmény neve is ismert** A fenyegetés a Csengey Gusztáv Általános Iskolát, az Aszódi Evangélikus Petőfi Gimnázium, Általános Iskola és Kollégiumot, valamint a Petőfi Sándor Műszaki Technikum, Gimnázium és Kollégiumot érintette.\n\n• **Más településekről is érkeztek fenyegetésekről szóló hírek** Beszámolók szerint Kartal, Bag és Hévízgyörk iskolái külföldi telefonszámról kaptak fenyegetést. Az üzenetek angol nyelvűek voltak, és összesen hat-hét oktatási intézmény lehetett érintett.\n\n• **A rendőrség nem talált valós alapot a fenyegetésre** Több környékbeli iskolát is átvizsgáltak, a Pest Vármegyei Rendőr-főkapitányság pedig ismeretlen tettes ellen indított eljárást terrorcselekmény elkövetésével fenyegetés gyanúja miatt.\n\n• **Az egyik gimnázium tanulói a tantermekben várakoztak** Az Aszódi Evangélikus Gimnázium igazgatója a szülőknek küldött hangüzenetben azt közölte, hogy a rendőrök és a TEK az épületet vizsgálják, a diákok pedig tanáraikkal a termekben maradtak. A polgárőrség tájékoztatása szerint az első információk alapján senki sem sérült meg."
  },
  {
   "group_id": "group_e5f7bb5f79",
