@@ -1501,101 +1501,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_418e713cf6",
-    "tags": [
-      "nyugdij",
-      "romania",
-      "koltsegvetes",
-      "inflacio"
-    ],
-    "fingerprint": "ebdd56f92b3bae64b53349afba3fee39",
-    "synth_links": [
-      "https://adevarul.ro/economie/cresc-pensiile-de-la-1-ianuarie-2027-cu-cat-se-2579028.html",
-      "https://hotnews.ro/pensiile-cresc-cu-73-de-la-1-ianuarie-2027-anunta-ministrul-muncii-exemple-concrete-de-calcul-cat-vor-primi-in-plus-pensionarii-2432001",
-      "https://stirileprotv.ro/stiri/financiar/pensiile-de-stat-si-militare-ar-putea-creste-cu-7-3-in-2027-dupa-doi-ani-fara-indexare-ce-se-intampla-cu-cele-speciale.html",
-      "https://www.digi24.ro/stiri/actualitate/politica/anunt-oficial-de-la-guvern-constructia-bugetului-pentru-2027-are-in-vedere-majorarea-pensiilor-cu-73-4079711",
-      "https://www.digi24.ro/stiri/actualitate/politica/kelemen-hunor-spune-ca-si-salariile-bugetarilor-ar-trebui-majorate-cu-73-eu-nu-vad-stimularea-economiei-4079721",
-      "https://www.ebihoreanul.ro/stiri/pensiile-ar-urma-sa-creasca-cu-73-de-la-1-ianuarie-ministerul-muncii-a-publicat-proiectul-de-ordonanta-207367.html",
-      "https://www.g4media.ro/breaking-pensiile-cresc-de-la-1-ianuarie-2027-cu-rata-inflatiei-punctul-de-pensie-se-majoreaza-de-la-81-la-87-de-lei-prevede-un-proiect-de-ordonanta-de-urgenta-se-indexeaza-si-pensiile-mili.html",
-      "https://www.mediafax.ro/politic/kelemen-hunor-majorarea-pensiilor-este-prevazuta-de-lege-nu-reprezinta-un-cadou-al-guvernului-23859894",
-      "https://www.mediafax.ro/politic/mircea-abrudean-despre-majorarea-pensiilor-cu-73-nimic-concret-in-momentul-de-fata-critici-privind-salariile-bugetarilor-23859881",
-      "https://www.sfin.ro/indexarea-pensiilor-73-la-1-ianuarie/",
-      "https://www.zf.ro/eveniment/pensiile-ar-urma-sa-creasca-de-la-1-ianuarie-ministerul-muncii-propune-indexarea-pensiilor-cu-7-4-in-timp-ce-pensia-minima-ar-urma-sa-creasca-pana-la-1-375-de-lei-23304347"
-    ],
-    "category": "Erdély",
-    "image": "https://stirileprotv.ro/img/2026/12/14/104712/shutterstock-militari.jpg?fm=jpg&q=80&fit=crop&crop=6522%2C4350%2C0%2C0&w=1280",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 10,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Cresc pensiile de la 1 ianuarie 2027. Cu cât se majorează punctul de referință și indemnizația socială pentru pensionari",
-        "link": "https://adevarul.ro/economie/cresc-pensiile-de-la-1-ianuarie-2027-cu-cat-se-2579028.html"
-      },
-      {
-        "source": "G4Media",
-        "title": "BREAKING | Pensiile cresc de la 1 ianuarie 2027 cu rata inflației. Punctul de pensie se majorează de la 81 la 87 de lei, prevede un proiect de ordonanță de urgență / Se indexează și pensiile militare, cu excepția celor stabilite după 1 ianuarie 2025",
-        "link": "https://www.g4media.ro/breaking-pensiile-cresc-de-la-1-ianuarie-2027-cu-rata-inflatiei-punctul-de-pensie-se-majoreaza-de-la-81-la-87-de-lei-prevede-un-proiect-de-ordonanta-de-urgenta-se-indexeaza-si-pensiile-mili.html"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Pensiile cresc cu 7,3% de la 1 ianuarie 2027, anunță Ministrul Muncii. Exemple concrete de calcul: Cât vor primi în plus pensionarii",
-        "link": "https://hotnews.ro/pensiile-cresc-cu-73-de-la-1-ianuarie-2027-anunta-ministrul-muncii-exemple-concrete-de-calcul-cat-vor-primi-in-plus-pensionarii-2432001"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Ministerul Muncii propune indexarea pensiilor cu 7,3% de la 1 ianuarie. Proiectul include și pensiile militare",
-        "link": "https://www.sfin.ro/indexarea-pensiilor-73-la-1-ianuarie/"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "Pensiile ar urma să crească de la 1 ianuarie: Ministerul Muncii propune indexarea pensiilor cu 7,4%, în timp ce pensia minimă ar urma să crească până la 1.375 de lei",
-        "link": "https://www.zf.ro/eveniment/pensiile-ar-urma-sa-creasca-de-la-1-ianuarie-ministerul-muncii-propune-indexarea-pensiilor-cu-7-4-in-timp-ce-pensia-minima-ar-urma-sa-creasca-pana-la-1-375-de-lei-23304347"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Kelemen Hunor: Majorarea pensiilor este prevăzută de lege, nu reprezintă un cadou al Guvernului",
-        "link": "https://www.mediafax.ro/politic/kelemen-hunor-majorarea-pensiilor-este-prevazuta-de-lege-nu-reprezinta-un-cadou-al-guvernului-23859894"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Mircea Abrudean, despre majorarea pensiilor cu 7,3%: „Nimic concret în momentul de față”. Critici privind salariile bugetarilor",
-        "link": "https://www.mediafax.ro/politic/mircea-abrudean-despre-majorarea-pensiilor-cu-73-nimic-concret-in-momentul-de-fata-critici-privind-salariile-bugetarilor-23859881"
-      },
-      {
-        "source": "Ebihoreanul (Nagyvárad/Bihar)",
-        "title": "Pensiile ar urma să crească cu 7,3% de la 1 ianuarie. Ministerul Muncii a publicat proiectul de ordonanță",
-        "link": "https://www.ebihoreanul.ro/stiri/pensiile-ar-urma-sa-creasca-cu-73-de-la-1-ianuarie-ministerul-muncii-a-publicat-proiectul-de-ordonanta-207367.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Kelemen Hunor spune că și salariile bugetarilor ar trebui majorate cu 7,3%: „Eu nu văd stimularea economiei”",
-        "link": "https://www.digi24.ro/stiri/actualitate/politica/kelemen-hunor-spune-ca-si-salariile-bugetarilor-ar-trebui-majorate-cu-73-eu-nu-vad-stimularea-economiei-4079721"
-      },
-      {
-        "source": "Digi24",
-        "title": "Anunț oficial de la Guvern: Construcţia bugetului pentru 2027 are în vedere majorarea pensiilor cu 7,3%",
-        "link": "https://www.digi24.ro/stiri/actualitate/politica/anunt-oficial-de-la-guvern-constructia-bugetului-pentru-2027-are-in-vedere-majorarea-pensiilor-cu-73-4079711"
-      }
-    ],
-    "published_at": 1797283740,
-    "title_hu": "7,3 százalékkal nőhetnek a romániai nyugdíjak 2027-től",
-    "lead_hu": "A román munkaügyi minisztérium társadalmi vitára bocsátotta a nyugdíjemelésről szóló rendelettervezetet, amely 2027. január 1-jétől 7,3 százalékos növekedéssel számol. A kormány a jövő évi költségvetés tervezésében is figyelembe veszi az emelést; Kelemen Hunor szerint a közalkalmazotti béreket szintén az infláció mértékével kellene növelni.",
-    "content_hu": "• **A tervezet nyilvános vitán van:** A munkaügyi minisztérium hétfő este tette közzé a rendelettervezetet, amely még kormányzati elfogadásra vár. Florin Manole miniszter szerint az új nyugdíjszelvények előkészítése megkezdődött, és a kifizetések nem késnek.\n\n• **A tervezett emelés mértéke:** A nyugdíjak 2027. január 1-jétől 7,3 százalékkal emelkedhetnek, ami a 2025-ös átlagos inflációval egyezik meg. A nyugdíjszámítás referenciaértéke 81-ről 87 lejre nőne; ez a Ziarul Financiar számítása szerint 7,4 százalékos változás.\n\n• **A legalacsonyabb ellátások is nőnének:** A szociális nyugdíjminimum havi összege 1281-ről 1375 lejre emelkedne, vagyis 94 lejjel lenne magasabb. A tervezetben szereplő adatok alapján idén szeptemberben 850 368 ember, a romániai nyugdíjasok mintegy 18 százaléka kapta ezt a támogatást.\n\n• **A nyugdíjemelés jogszabályi háttere:** A nyugdíjtörvény az éves inflációhoz és a bruttó átlagbér reálnövekedéséhez köti a referenciaérték módosítását, meghatározott korlátok között. A mechanizmus alkalmazását 2027-ig elhalasztották; a referenciaérték és a minimumellátás 2025-ben és 2026-ban is a 2024-es szinten maradt.\n\n• **Katonai nyugdíjak:** A javaslat a szociális minimum mellett a katonai nyugdíjak egy részére is kiterjedne, beleértve a belügyi, hírszerzési és védelmi területen korábban dolgozók ellátását. A korábbi összefoglalóban jelzett kivétel szerint nem érintené a 2025. január 1. után megállapított, 2026. december 31-én már folyósított katonai nyugdíjakat.\n\n• **A költségvetés fő számai:** A kormány december 14-én kezdte meg a 2027-es költségvetési csomag előkészítéséről szóló tárgyalásokat, és a tervezésben szerepel a 7,3 százalékos nyugdíjnövelés. A kabinet 1,9 százalékos gazdasági növekedéssel és a GDP 5,3 százalékára csökkenő költségvetési hiánnyal számol.\n\n• **Kelemen Hunor a bérek emelését is szorgalmazza:** Az RMDSZ elnöke szerint a nyugdíjak növelése törvényi előírás, nem kormányzati ajándék. Úgy vélte, a közszférában dolgozók fizetését is 7,3 százalékkal kellett volna emelni, miközben a tervek szerint azok 2026-os szinten maradnak.\n\n• **Kelemen a gazdasági kockázatokra is figyelmeztetett:** Szerinte a bérek vásárlóerejének gyengülése a magas áfával és jövedéki adókkal együtt nem ösztönzi a gazdaságot, és az inflációt is táplálhatja. Azt is jelezte, hogy 2028-ban az államadósság kamatterhei meghaladhatják a kitűzött hiánycélt.\n\n• **A javaslat még nem végleges:** A rendelettervezet közel 14 milliárd lejjel terhelheti a 2027-es költségvetést. Mircea Abrudean korábban arra hívta fel a figyelmet, hogy még nem ismertek a költségvetés részletei és a nyugdíjemeléshez kapcsolódó konkrét intézkedések.",
-    "title_ro": "Pensiile din România ar putea crește cu 7,3% din 2027",
-    "lead_ro": "Ministerul Muncii a publicat pentru dezbatere proiectul care prevede majorarea pensiilor cu 7,3% de la 1 ianuarie 2027. Guvernul include creșterea în pregătirea bugetului pentru anul viitor, iar Kelemen Hunor susține că și salariile bugetarilor ar trebui ajustate cu rata inflației.",
-    "content_ro": "• **Proiectul a intrat în dezbatere publică:** Ministerul Muncii a publicat luni seară proiectul de ordonanță, care trebuie aprobat de Guvern. Florin Manole a spus că pregătirea noilor taloane a început și că plata pensiilor nu ar urma să fie întârziată.\n\n• **Majorarea propusă:** De la 1 ianuarie 2027, pensiile ar putea crește cu 7,3%, procent egal cu inflația medie din 2025. Valoarea punctului de referință ar urma să urce de la 81 la 87 de lei; potrivit calculelor Ziarului Financiar, diferența este de 7,4%.\n\n• **Crește și pensia minimă:** Indemnizația socială pentru pensionari ar urma să ajungă de la 1.281 la 1.375 de lei lunar, cu 94 de lei în plus. Datele din proiect arată că în septembrie 850.368 de persoane, aproximativ 18% dintre pensionarii României, primeau acest sprijin.\n\n• **Regula de indexare:** Legea leagă ajustarea anuală a valorii punctului de referință de inflația medie și de jumătate din creșterea reală a câștigului salarial mediu brut, în limitele prevăzute. Aplicarea mecanismului a fost amânată până în 2027, iar valorile punctului de referință și ale indemnizației sociale au rămas în 2025 și 2026 la nivelul din 2024.\n\n• **Pensii militare:** Propunerea ar viza, pe lângă indemnizația socială, și o parte dintre pensiile militare, inclusiv pe cele ale foștilor angajați din domeniile internelor, informațiilor și apărării. Excepția menționată în rezumatul anterior privește pensiile militare stabilite după 1 ianuarie 2025 și aflate deja în plată la 31 decembrie 2026.\n\n• **Estimările pentru bugetul din 2027:** Guvernul a început la 14 decembrie discuțiile privind pachetul bugetar pentru anul viitor și ia în calcul majorarea pensiilor cu 7,3%. Executivul estimează o creștere economică de 1,9% și un deficit bugetar de 5,3% din PIB.\n\n• **Kelemen Hunor cere ajustarea salariilor:** Liderul UDMR a afirmat că majorarea pensiilor este prevăzută de lege, nu un beneficiu oferit discreționar de Guvern. În opinia sa, salariile din sectorul public ar fi trebuit să crească tot cu 7,3%, deși planurile le mențin la nivelul din 2026.\n\n• **Avertismente privind economia:** Kelemen consideră că reducerea puterii de cumpărare, împreună cu TVA-ul și accizele ridicate, nu stimulează economia și poate alimenta inflația. El a mai atras atenția că în 2028 costurile dobânzilor la datorie ar putea depăși ținta de deficit.\n\n• **Măsurile nu sunt încă definitive:** Proiectul ar putea adăuga aproape 14 miliarde de lei la cheltuielile bugetare din 2027. Mircea Abrudean a semnalat anterior că bugetul nu este încă prezentat în detaliu și că nu sunt cunoscute măsurile concrete asociate creșterii pensiilor.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 113.0,
-    "top_rank": 13,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_c15b7ed442",
     "tags": [
       "momaia-alagut",
@@ -1691,7 +1596,7 @@
       "wiki_en": ""
     },
     "importance_score": 113.0,
-    "top_rank": 14,
+    "top_rank": 13,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1792,7 +1697,7 @@
       "wiki_en": "Meta Platforms"
     },
     "importance_score": 110.0,
-    "top_rank": 15,
+    "top_rank": 14,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1894,6 +1799,101 @@
       "wiki_en": "Gansu"
     },
     "importance_score": 110.0,
+    "top_rank": 15,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_418e713cf6",
+    "tags": [
+      "nyugdij",
+      "romania",
+      "koltsegvetes",
+      "inflacio"
+    ],
+    "fingerprint": "ebdd56f92b3bae64b53349afba3fee39",
+    "synth_links": [
+      "https://adevarul.ro/economie/cresc-pensiile-de-la-1-ianuarie-2027-cu-cat-se-2579028.html",
+      "https://hotnews.ro/pensiile-cresc-cu-73-de-la-1-ianuarie-2027-anunta-ministrul-muncii-exemple-concrete-de-calcul-cat-vor-primi-in-plus-pensionarii-2432001",
+      "https://stirileprotv.ro/stiri/financiar/pensiile-de-stat-si-militare-ar-putea-creste-cu-7-3-in-2027-dupa-doi-ani-fara-indexare-ce-se-intampla-cu-cele-speciale.html",
+      "https://www.digi24.ro/stiri/actualitate/politica/anunt-oficial-de-la-guvern-constructia-bugetului-pentru-2027-are-in-vedere-majorarea-pensiilor-cu-73-4079711",
+      "https://www.digi24.ro/stiri/actualitate/politica/kelemen-hunor-spune-ca-si-salariile-bugetarilor-ar-trebui-majorate-cu-73-eu-nu-vad-stimularea-economiei-4079721",
+      "https://www.ebihoreanul.ro/stiri/pensiile-ar-urma-sa-creasca-cu-73-de-la-1-ianuarie-ministerul-muncii-a-publicat-proiectul-de-ordonanta-207367.html",
+      "https://www.g4media.ro/breaking-pensiile-cresc-de-la-1-ianuarie-2027-cu-rata-inflatiei-punctul-de-pensie-se-majoreaza-de-la-81-la-87-de-lei-prevede-un-proiect-de-ordonanta-de-urgenta-se-indexeaza-si-pensiile-mili.html",
+      "https://www.mediafax.ro/politic/kelemen-hunor-majorarea-pensiilor-este-prevazuta-de-lege-nu-reprezinta-un-cadou-al-guvernului-23859894",
+      "https://www.mediafax.ro/politic/mircea-abrudean-despre-majorarea-pensiilor-cu-73-nimic-concret-in-momentul-de-fata-critici-privind-salariile-bugetarilor-23859881",
+      "https://www.sfin.ro/indexarea-pensiilor-73-la-1-ianuarie/",
+      "https://www.zf.ro/eveniment/pensiile-ar-urma-sa-creasca-de-la-1-ianuarie-ministerul-muncii-propune-indexarea-pensiilor-cu-7-4-in-timp-ce-pensia-minima-ar-urma-sa-creasca-pana-la-1-375-de-lei-23304347"
+    ],
+    "category": "Erdély",
+    "image": "https://stirileprotv.ro/img/2026/12/14/104712/shutterstock-militari.jpg?fm=jpg&q=80&fit=crop&crop=6522%2C4350%2C0%2C0&w=1280",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 10,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Cresc pensiile de la 1 ianuarie 2027. Cu cât se majorează punctul de referință și indemnizația socială pentru pensionari",
+        "link": "https://adevarul.ro/economie/cresc-pensiile-de-la-1-ianuarie-2027-cu-cat-se-2579028.html"
+      },
+      {
+        "source": "G4Media",
+        "title": "BREAKING | Pensiile cresc de la 1 ianuarie 2027 cu rata inflației. Punctul de pensie se majorează de la 81 la 87 de lei, prevede un proiect de ordonanță de urgență / Se indexează și pensiile militare, cu excepția celor stabilite după 1 ianuarie 2025",
+        "link": "https://www.g4media.ro/breaking-pensiile-cresc-de-la-1-ianuarie-2027-cu-rata-inflatiei-punctul-de-pensie-se-majoreaza-de-la-81-la-87-de-lei-prevede-un-proiect-de-ordonanta-de-urgenta-se-indexeaza-si-pensiile-mili.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Pensiile cresc cu 7,3% de la 1 ianuarie 2027, anunță Ministrul Muncii. Exemple concrete de calcul: Cât vor primi în plus pensionarii",
+        "link": "https://hotnews.ro/pensiile-cresc-cu-73-de-la-1-ianuarie-2027-anunta-ministrul-muncii-exemple-concrete-de-calcul-cat-vor-primi-in-plus-pensionarii-2432001"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Ministerul Muncii propune indexarea pensiilor cu 7,3% de la 1 ianuarie. Proiectul include și pensiile militare",
+        "link": "https://www.sfin.ro/indexarea-pensiilor-73-la-1-ianuarie/"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Pensiile ar urma să crească de la 1 ianuarie: Ministerul Muncii propune indexarea pensiilor cu 7,4%, în timp ce pensia minimă ar urma să crească până la 1.375 de lei",
+        "link": "https://www.zf.ro/eveniment/pensiile-ar-urma-sa-creasca-de-la-1-ianuarie-ministerul-muncii-propune-indexarea-pensiilor-cu-7-4-in-timp-ce-pensia-minima-ar-urma-sa-creasca-pana-la-1-375-de-lei-23304347"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Kelemen Hunor: Majorarea pensiilor este prevăzută de lege, nu reprezintă un cadou al Guvernului",
+        "link": "https://www.mediafax.ro/politic/kelemen-hunor-majorarea-pensiilor-este-prevazuta-de-lege-nu-reprezinta-un-cadou-al-guvernului-23859894"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Mircea Abrudean, despre majorarea pensiilor cu 7,3%: „Nimic concret în momentul de față”. Critici privind salariile bugetarilor",
+        "link": "https://www.mediafax.ro/politic/mircea-abrudean-despre-majorarea-pensiilor-cu-73-nimic-concret-in-momentul-de-fata-critici-privind-salariile-bugetarilor-23859881"
+      },
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Pensiile ar urma să crească cu 7,3% de la 1 ianuarie. Ministerul Muncii a publicat proiectul de ordonanță",
+        "link": "https://www.ebihoreanul.ro/stiri/pensiile-ar-urma-sa-creasca-cu-73-de-la-1-ianuarie-ministerul-muncii-a-publicat-proiectul-de-ordonanta-207367.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Kelemen Hunor spune că și salariile bugetarilor ar trebui majorate cu 7,3%: „Eu nu văd stimularea economiei”",
+        "link": "https://www.digi24.ro/stiri/actualitate/politica/kelemen-hunor-spune-ca-si-salariile-bugetarilor-ar-trebui-majorate-cu-73-eu-nu-vad-stimularea-economiei-4079721"
+      },
+      {
+        "source": "Digi24",
+        "title": "Anunț oficial de la Guvern: Construcţia bugetului pentru 2027 are în vedere majorarea pensiilor cu 7,3%",
+        "link": "https://www.digi24.ro/stiri/actualitate/politica/anunt-oficial-de-la-guvern-constructia-bugetului-pentru-2027-are-in-vedere-majorarea-pensiilor-cu-73-4079711"
+      }
+    ],
+    "published_at": 1797283740,
+    "title_hu": "7,3 százalékkal nőhetnek a romániai nyugdíjak 2027-től",
+    "lead_hu": "A román munkaügyi minisztérium társadalmi vitára bocsátotta a nyugdíjemelésről szóló rendelettervezetet, amely 2027. január 1-jétől 7,3 százalékos növekedéssel számol. A kormány a jövő évi költségvetés tervezésében is figyelembe veszi az emelést; Kelemen Hunor szerint a közalkalmazotti béreket szintén az infláció mértékével kellene növelni.",
+    "content_hu": "• **A tervezet nyilvános vitán van:** A munkaügyi minisztérium hétfő este tette közzé a rendelettervezetet, amely még kormányzati elfogadásra vár. Florin Manole miniszter szerint az új nyugdíjszelvények előkészítése megkezdődött, és a kifizetések nem késnek.\n\n• **A tervezett emelés mértéke:** A nyugdíjak 2027. január 1-jétől 7,3 százalékkal emelkedhetnek, ami a 2025-ös átlagos inflációval egyezik meg. A nyugdíjszámítás referenciaértéke 81-ről 87 lejre nőne; ez a Ziarul Financiar számítása szerint 7,4 százalékos változás.\n\n• **A legalacsonyabb ellátások is nőnének:** A szociális nyugdíjminimum havi összege 1281-ről 1375 lejre emelkedne, vagyis 94 lejjel lenne magasabb. A tervezetben szereplő adatok alapján idén szeptemberben 850 368 ember, a romániai nyugdíjasok mintegy 18 százaléka kapta ezt a támogatást.\n\n• **A nyugdíjemelés jogszabályi háttere:** A nyugdíjtörvény az éves inflációhoz és a bruttó átlagbér reálnövekedéséhez köti a referenciaérték módosítását, meghatározott korlátok között. A mechanizmus alkalmazását 2027-ig elhalasztották; a referenciaérték és a minimumellátás 2025-ben és 2026-ban is a 2024-es szinten maradt.\n\n• **Katonai nyugdíjak:** A javaslat a szociális minimum mellett a katonai nyugdíjak egy részére is kiterjedne, beleértve a belügyi, hírszerzési és védelmi területen korábban dolgozók ellátását. A korábbi összefoglalóban jelzett kivétel szerint nem érintené a 2025. január 1. után megállapított, 2026. december 31-én már folyósított katonai nyugdíjakat.\n\n• **A költségvetés fő számai:** A kormány december 14-én kezdte meg a 2027-es költségvetési csomag előkészítéséről szóló tárgyalásokat, és a tervezésben szerepel a 7,3 százalékos nyugdíjnövelés. A kabinet 1,9 százalékos gazdasági növekedéssel és a GDP 5,3 százalékára csökkenő költségvetési hiánnyal számol.\n\n• **Kelemen Hunor a bérek emelését is szorgalmazza:** Az RMDSZ elnöke szerint a nyugdíjak növelése törvényi előírás, nem kormányzati ajándék. Úgy vélte, a közszférában dolgozók fizetését is 7,3 százalékkal kellett volna emelni, miközben a tervek szerint azok 2026-os szinten maradnak.\n\n• **Kelemen a gazdasági kockázatokra is figyelmeztetett:** Szerinte a bérek vásárlóerejének gyengülése a magas áfával és jövedéki adókkal együtt nem ösztönzi a gazdaságot, és az inflációt is táplálhatja. Azt is jelezte, hogy 2028-ban az államadósság kamatterhei meghaladhatják a kitűzött hiánycélt.\n\n• **A javaslat még nem végleges:** A rendelettervezet közel 14 milliárd lejjel terhelheti a 2027-es költségvetést. Mircea Abrudean korábban arra hívta fel a figyelmet, hogy még nem ismertek a költségvetés részletei és a nyugdíjemeléshez kapcsolódó konkrét intézkedések.",
+    "title_ro": "Pensiile din România ar putea crește cu 7,3% din 2027",
+    "lead_ro": "Ministerul Muncii a publicat pentru dezbatere proiectul care prevede majorarea pensiilor cu 7,3% de la 1 ianuarie 2027. Guvernul include creșterea în pregătirea bugetului pentru anul viitor, iar Kelemen Hunor susține că și salariile bugetarilor ar trebui ajustate cu rata inflației.",
+    "content_ro": "• **Proiectul a intrat în dezbatere publică:** Ministerul Muncii a publicat luni seară proiectul de ordonanță, care trebuie aprobat de Guvern. Florin Manole a spus că pregătirea noilor taloane a început și că plata pensiilor nu ar urma să fie întârziată.\n\n• **Majorarea propusă:** De la 1 ianuarie 2027, pensiile ar putea crește cu 7,3%, procent egal cu inflația medie din 2025. Valoarea punctului de referință ar urma să urce de la 81 la 87 de lei; potrivit calculelor Ziarului Financiar, diferența este de 7,4%.\n\n• **Crește și pensia minimă:** Indemnizația socială pentru pensionari ar urma să ajungă de la 1.281 la 1.375 de lei lunar, cu 94 de lei în plus. Datele din proiect arată că în septembrie 850.368 de persoane, aproximativ 18% dintre pensionarii României, primeau acest sprijin.\n\n• **Regula de indexare:** Legea leagă ajustarea anuală a valorii punctului de referință de inflația medie și de jumătate din creșterea reală a câștigului salarial mediu brut, în limitele prevăzute. Aplicarea mecanismului a fost amânată până în 2027, iar valorile punctului de referință și ale indemnizației sociale au rămas în 2025 și 2026 la nivelul din 2024.\n\n• **Pensii militare:** Propunerea ar viza, pe lângă indemnizația socială, și o parte dintre pensiile militare, inclusiv pe cele ale foștilor angajați din domeniile internelor, informațiilor și apărării. Excepția menționată în rezumatul anterior privește pensiile militare stabilite după 1 ianuarie 2025 și aflate deja în plată la 31 decembrie 2026.\n\n• **Estimările pentru bugetul din 2027:** Guvernul a început la 14 decembrie discuțiile privind pachetul bugetar pentru anul viitor și ia în calcul majorarea pensiilor cu 7,3%. Executivul estimează o creștere economică de 1,9% și un deficit bugetar de 5,3% din PIB.\n\n• **Kelemen Hunor cere ajustarea salariilor:** Liderul UDMR a afirmat că majorarea pensiilor este prevăzută de lege, nu un beneficiu oferit discreționar de Guvern. În opinia sa, salariile din sectorul public ar fi trebuit să crească tot cu 7,3%, deși planurile le mențin la nivelul din 2026.\n\n• **Avertismente privind economia:** Kelemen consideră că reducerea puterii de cumpărare, împreună cu TVA-ul și accizele ridicate, nu stimulează economia și poate alimenta inflația. El a mai atras atenția că în 2028 costurile dobânzilor la datorie ar putea depăși ținta de deficit.\n\n• **Măsurile nu sunt încă definitive:** Proiectul ar putea adăuga aproape 14 miliarde de lei la cheltuielile bugetare din 2027. Mircea Abrudean a semnalat anterior că bugetul nu este încă prezentat în detaliu și că nu sunt cunoscute măsurile concrete asociate creșterii pensiilor.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 108.0,
     "top_rank": 16,
     "is_top_hero": false,
     "is_top_list": true
@@ -1995,100 +1995,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_87141b8341",
-    "tags": [
-      "donald-trump",
-      "g20-csucs",
-      "kereskedelem",
-      "ukrajna",
-      "kina"
-    ],
-    "fingerprint": "2210574bffbda99f0dc9d31fabb1d0ed",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/sua/liderii-lumii-au-ajuns-la-miami-pentru-summitul-2578734.html",
-      "https://adevarul.ro/stiri-externe/sua/summitul-g20-noua-teme-de-urmarit-la-reuniunea-2578901.html",
-      "https://hotnews.ro/cine-a-stricat-pacea-lui-trump-de-la-miami-summit-g20-in-florida-dupa-doi-ani-de-presiune-americana-asupra-ucrainei-2430888",
-      "https://stirileprotv.ro/stiri/international/trump-incantat-sa-gazduiasca-g20-in-casa-alba-a-sudului-vor-fi-prezenti-liderii-tuturor-tarilor.html",
-      "https://www.digi24.ro/stiri/externe/fragilizat-trump-se-uita-spre-summitul-g20-din-florida-in-cautarea-unei-victorii-asteptari-de-la-reuniunea-liderilor-lumii-reuters-4077943",
-      "https://www.news.ro/externe/reuters-fragilizat-trump-uita-spre-summitul-g20-florida-cautarea-unei-victorii-asteptat-reuniunea-unde-presedintii-american-chinez-vor-intalni-fata-fata-patra-oara-acest-an-1922401014002026120823053424",
-      "https://www.news.ro/externe/trump-gazduieste-summitul-g20-in-florida-in-conditii-de-masuri-stricte-de-securitate-1922402614002026120623053563",
-      "https://www.rfi.fr/ro/interna%C5%A3ional/20261214-donald-trump-a-trecut-de-partea-%C3%AEntunecat%C4%83-a-for%C8%9Bei-%C3%AEn-dosarul-ucrainean-invitat-rfi",
-      "https://www.sfin.ro/summitul-g20-florida/"
-    ],
-    "category": "Általános",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/10386/23303246/1/hepta-9229327.jpg?width=700",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 10,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "„Ascultați-l pe Trump, zâmbiți și plecați“. Liderii lumii au ajuns la Miami pentru summitul G20, fără așteptări mari de la întâlnire",
-        "link": "https://adevarul.ro/stiri-externe/sua/liderii-lumii-au-ajuns-la-miami-pentru-summitul-2578734.html"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "„Mergi, ascultă-l pe Trump, zâmbeşte, pleacă”. Summitul G20 de la resortul de golf al preşedintelui american: Shakira, Ronaldinho, o cină „fără scenariu” cu Xi Jinping şi umbra scandalului Nvidia",
-        "link": "https://www.zf.ro/eveniment/mergi-asculta-l-pe-trump-zambeste-pleaca-summitul-g20-de-la-resortul-de-golf-al-presedintelui-american-shakira-ronaldinho-o-cina-fara-scenariu-cu-xi-jinping-si-umbra-scandalului-nvidia-23303246"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Cine a stricat pacea lui Trump de la Miami? Summit G20 în Florida după doi ani de presiune americană asupra Ucrainei",
-        "link": "https://hotnews.ro/cine-a-stricat-pacea-lui-trump-de-la-miami-summit-g20-in-florida-dupa-doi-ani-de-presiune-americana-asupra-ucrainei-2430888"
-      },
-      {
-        "source": "News.ro",
-        "title": "Trump găzduieşte summitul G20 în Florida, în condiţii de măsuri stricte de securitate",
-        "link": "https://www.news.ro/externe/trump-gazduieste-summitul-g20-in-florida-in-conditii-de-masuri-stricte-de-securitate-1922402614002026120623053563"
-      },
-      {
-        "source": "Digi24",
-        "title": "Fragilizat, Trump se uită spre summitul G20 din Florida în căutarea unei victorii. Așteptări de la reuniunea liderilor lumii (Reuters)",
-        "link": "https://www.digi24.ro/stiri/externe/fragilizat-trump-se-uita-spre-summitul-g20-din-florida-in-cautarea-unei-victorii-asteptari-de-la-reuniunea-liderilor-lumii-reuters-4077943"
-      },
-      {
-        "source": "News.ro",
-        "title": "Reuters: Fragilizat, Trump se uită spre summitul G20 din Florida în căutarea unei victorii. Ce este de aşteptat de la reuniunea unde preşedinţii american şi chinez se vor întâlni faţă în faţă pentru a patra oară în acest an",
-        "link": "https://www.news.ro/externe/reuters-fragilizat-trump-uita-spre-summitul-g20-florida-cautarea-unei-victorii-asteptat-reuniunea-unde-presedintii-american-chinez-vor-intalni-fata-fata-patra-oara-acest-an-1922401014002026120823053424"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Summitul G20: nouă teme de urmărit la reuniunea liderilor mondiali de la Miami",
-        "link": "https://adevarul.ro/stiri-externe/sua/summitul-g20-noua-teme-de-urmarit-la-reuniunea-2578901.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Trump, încântat să găzduiască G20 în „Casa Albă a Sudului”. „Vor fi prezenți liderii tuturor țărilor”",
-        "link": "https://stirileprotv.ro/stiri/international/trump-incantat-sa-gazduiasca-g20-in-casa-alba-a-sudului-vor-fi-prezenti-liderii-tuturor-tarilor.html"
-      },
-      {
-        "source": "RFI România",
-        "title": "\"Donald Trump a trecut de partea întunecată a forței în dosarul ucrainean\" (invitat RFI)",
-        "link": "https://www.rfi.fr/ro/interna%C5%A3ional/20261214-donald-trump-a-trecut-de-partea-%C3%AEntunecat%C4%83-a-for%C8%9Bei-%C3%AEn-dosarul-ucrainean-invitat-rfi"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Trump găzduiește summitul G20 la proprietățile sale din Florida. Xi Jinping este invitat, Putin participă online",
-        "link": "https://www.sfin.ro/summitul-g20-florida/"
-      }
-    ],
-    "published_at": 1797265792,
-    "title_hu": "Trump kereskedelmi egyezségeket és közös nyilatkozatot vár a G20-csúcstól",
-    "lead_hu": "Megkezdődött a G20 vezetőinek találkozója a Miami melletti Trump National Doralban, fokozott biztonsági készültség mellett. Donald Trump kereskedelmi megállapodásokat és a versenyképességről, valamint az energiaellátásról szóló közös nyilatkozatot szeretne, miközben a résztvevők az ukrajnai háborúról és a közel-keleti konfliktusról is tárgyalnak.",
-    "content_hu": "• **Helyszín és napirend:** December 14–15-én a Miami közelében fekvő Trump National Doralban tartják a csúcsot, amelynek idejére megerősítették a biztonsági intézkedéseket. Az Egyesült Államok 2009 óta először ad otthont a G20-találkozónak; a témák között a globális kereskedelem, az ukrajnai háború és a közel-keleti konfliktus is szerepel.\n\n• **Trump céljai:** Az amerikai elnök a világ vezetőivel fenntartott jó kapcsolatait is igyekszik hangsúlyozni, noha az amerikai vámok miatt több országgal feszült a viszony. Újságíróknak arról beszélt, hogy a találkozón a béke nagyobb hangsúlyt kap, mint a háború.\n\n• **Közös nyilatkozat és energia:** Trump a zárónapra olyan közös dokumentumot szeretne, amely támogatja a versenyképességet és a megbízhatónak tekintett energiaforrásokba irányuló beruházásokat. Az amerikai és nyugati álláspontok között vita van a fosszilis energiahordozók és a megújuló energia szerepéről.\n\n• **Kereskedelmi egyeztetések:** Az amerikai kereskedelmi képviselő több kétoldalú tárgyalást és megállapodást helyezett kilátásba, köztük Hszi Csin-pinggel és Recep Tayyip Erdogannal. Washington vietnámi kereskedelmi egyezményt is aláírna, amelynek részeként Vietnam eltörölné az amerikai ipari termékek vámját. Hszi meghívását a kínai szerepet firtató Nvidia-ügy körüli kérdések is kísérik.\n\n• **Trump politikai helyzete és részvétel:** A félidős választásokon elszenvedett republikánus vereség szűkítette az elnök belpolitikai mozgásterét, és demokrata irányítású kongresszusi többség kialakulása várható. Hszi Csin-pinggel az idei negyedik személyes találkozója jöhet létre; a kínai elnök meghívást kapott, Vlagyimir Putyin pedig videókapcsolaton keresztül vesz részt.\n\n• **Ukrajna és Oroszország:** Oroszországot Szergej Lavrov is képviseli, Volodimir Zelenszkij viszont nem kapott meghívást. Trump korábban Ukrajna G20-tagságának hiányával indokolta a döntést, és azt mondta, a háború lezárásakor hívná meg az ukrán elnököt. Zelenszkij a csúcs előtt úgy vélte, Trump nem támogatná Ukrajna győzelmét, mert az Oroszország vereségét jelentené. Andy Burnham bejelentette, hogy a teremben maradva közvetlenül szólítja fel Putyint a háború befejezésére; több vezető ellenzi, hogy Kijevet területek átadására kényszerítsék.\n\n• **További viták és résztvevők:** A napirenden a kereskedelem és a mesterséges intelligencia is szerepel. Több tagállam bírálja az amerikai vámok kiszámíthatatlanságát és az Egyesült Államok NATO-val kapcsolatos fenyegetéseit; Kanada amerikai állammá alakításának felvetése is ellenérzéseket váltott ki. A résztvevők között van Luiz Inácio Lula da Silva és Claudia Sheinbaum, Emmanuel Macron érkezését is várták, Üzbegisztán és Kazahsztán pedig először kapott meghívást.\n\n• **Kísérőprogram:** A csúcshoz kapcsolódó rendezvényeken Shakira, Ronaldinho, valamint technológiai és üzleti szereplők is megjelennek. Trump a vendégvezetők számára a Mar-a-Lago-i rezidenciáján tart vacsorát.",
-    "title_ro": "Trump vrea acorduri comerciale și o declarație comună la summitul G20",
-    "lead_ro": "Reuniunea liderilor G20 a început la Trump National Doral, lângă Miami, în condiții de securitate sporite. Donald Trump urmărește încheierea unor acorduri comerciale și adoptarea unei declarații despre competitivitate și energie, iar agenda include războiul din Ucraina și conflictul din Orientul Mijlociu.",
-    "content_ro": "• **Locul și agenda:** Summitul are loc în 14 și 15 decembrie la Trump National Doral, în apropiere de Miami, unde măsurile de securitate au fost intensificate. Statele Unite găzduiesc reuniunea G20 pentru prima dată din 2009; discuțiile vizează comerțul global, războiul din Ucraina și conflictul din Orientul Mijlociu.\n\n• **Obiectivele lui Trump:** Președintele american încearcă să scoată în evidență relațiile sale cu liderii lumii, deși taxele vamale americane au generat tensiuni cu mai multe state. În declarațiile făcute presei, el a indicat că pacea va avea o pondere mai mare decât războiul în discuțiile summitului.\n\n• **Declarație comună și energie:** Trump dorește un document comun pentru ultima zi, care să susțină competitivitatea și investițiile în surse de energie considerate fiabile. Statele Unite și partenerii occidentali nu au aceeași poziție privind rolul combustibililor fosili și al energiei regenerabile.\n\n• **Discuții comerciale:** Reprezentantul comercial al SUA a anunțat mai multe negocieri bilaterale și posibile acorduri, inclusiv cu Xi Jinping și Recep Tayyip Erdogan. Washingtonul intenționează să semneze și un acord comercial cu Vietnamul, care ar elimina taxele vietnameze pentru produsele industriale americane. Invitația adresată lui Xi vine pe fondul întrebărilor despre rolul Chinei în cazul Nvidia.\n\n• **Poziția politică a lui Trump și participarea:** Înfrângerea republicanilor la alegerile de la jumătatea mandatului a redus marja de acțiune internă a președintelui, iar democrații sunt așteptați să obțină majoritatea în Congres. O întâlnire cu Xi Jinping ar putea fi a patra dintre cei doi lideri în acest an; președintele chinez a fost invitat, iar Vladimir Putin participă prin videoconferință.\n\n• **Ucraina și Rusia:** Rusia este reprezentată și de Serghei Lavrov, în timp ce Volodimir Zelenski nu a fost invitat. Trump a justificat anterior decizia prin faptul că Ucraina nu este membră G20 și a spus că l-ar invita pe liderul ucrainean după încheierea războiului. Înaintea summitului, Zelenski a afirmat că Trump nu ar susține victoria Ucrainei, deoarece aceasta ar însemna înfrângerea Rusiei. Andy Burnham a anunțat că îi va cere direct lui Putin, rămânând în sală, să pună capăt războiului; mai mulți lideri se opun obligării Kievului să cedeze teritorii.\n\n• **Alte dispute și participanți:** Comerțul și inteligența artificială se află, de asemenea, pe agendă. Mai multe state critică imprevizibilitatea taxelor americane și amenințările SUA legate de NATO; ideea transformării Canadei într-un stat american a stârnit și ea nemulțumiri. Printre participanți se numără Luiz Inácio Lula da Silva și Claudia Sheinbaum, sosirea lui Emmanuel Macron era așteptată, iar Uzbekistanul și Kazahstanul au primit pentru prima dată invitație.\n\n• **Programul conex:** La evenimentele asociate summitului participă Shakira, Ronaldinho, precum și reprezentanți ai tehnologiei și ai mediului de afaceri. Trump organizează pentru liderii invitați o cină la reședința sa din Mar-a-Lago.",
-    "kep_kereses": {
-      "wiki": "Donald Trump",
-      "wiki_en": "Donald Trump"
-    },
-    "importance_score": 108.0,
-    "top_rank": 18,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_7ec64f32b6",
     "tags": [
       "elisabeta-bostan",
@@ -2179,7 +2085,7 @@
       "wiki_en": "Elisabeta Bostan"
     },
     "importance_score": 100.0,
-    "top_rank": 19,
+    "top_rank": 18,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2273,7 +2179,7 @@
       "kulcsszavak": "football match stadium"
     },
     "importance_score": 100.0,
-    "top_rank": 20,
+    "top_rank": 19,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2363,7 +2269,7 @@
       "kulcsszavak": "arms factory security"
     },
     "importance_score": 90.0,
-    "top_rank": 21,
+    "top_rank": 20,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2453,7 +2359,7 @@
       "wiki_en": "Cristian Bușoi"
     },
     "importance_score": 90.0,
-    "top_rank": 22,
+    "top_rank": 21,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2551,7 +2457,7 @@
       "wiki_en": "Russia"
     },
     "importance_score": 85.0,
-    "top_rank": 23,
+    "top_rank": 22,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2631,7 +2537,7 @@
     "lead_ro": "Protocolul de asociere pentru extinderea spre vest a Magistralei 3 din București a fost semnat la 14 decembrie 2026. Planurile vizează 11,36 kilometri de linie nouă și opt stații, iar următorul pas este elaborarea studiului de fezabilitate.",
     "content_ro": "• **Sunt analizate trei trasee noi:** segmentul dintre stația Păcii și Linia de Centură Vest ar putea avea 3,7 kilometri și patru stații subterane. Ramura Preciziei–Chiajna ar urma să măsoare 3,3 kilometri și să aibă două stații supraterane, pentru zona Militari Residence și Complexul Comercial Militari. Pe traseul Preciziei–Cartierul Latin, din Bragadiru, sunt prevăzute alte două stații supraterane, pe o lungime de 4,36 kilometri.\n\n• **Acordul a fost semnat pe 14 decembrie:** la semnare au participat Paul Moldovan, primarul Sectorului 6, ministrul Transporturilor, Ștefan-Ovidiu Popa, Mariana Miclăuș, directorul general al Metrorex, și Ciprian Ciucu, primarul general al Bucureștiului.\n\n• **Urmează studiul de fezabilitate:** Metrorex va coordona pregătirea documentației și va conduce asocierea. Extinderea este inclusă în strategia de dezvoltare a metroului bucureștean pentru perioada 2016–2030, iar ramurile spre Chiajna și Cartierul Latin au fost adăugate planurilor în 2021.\n\n• **Proiectul urmărește îmbunătățirea legăturilor de transport:** planurile vizează o conexiune mai bună la metrou pentru locuitorii din vestul Bucureștiului și din localitățile apropiate, precum și reducerea aglomerației rutiere. Primarul general a susținut dezvoltarea transportului public și cooperarea cu localitățile din jur.\n\n• **Detaliile investiției nu au fost prezentate:** nu sunt cunoscute costul proiectului, sursele de finanțare a construcției sau calendarul lucrărilor.",
     "importance_score": 83.0,
-    "top_rank": 24,
+    "top_rank": 23,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2713,7 +2619,7 @@
       "wiki_en": "Ministry of Defence (Russia)"
     },
     "importance_score": 83.0,
-    "top_rank": 25,
+    "top_rank": 24,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2796,7 +2702,7 @@
       "kulcsszavak": "energy infrastructure winter electricity"
     },
     "importance_score": 80.0,
-    "top_rank": 26,
+    "top_rank": 25,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2878,7 +2784,7 @@
       "kulcsszavak": "election ballot"
     },
     "importance_score": 80.0,
-    "top_rank": 27,
+    "top_rank": 26,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2952,7 +2858,7 @@
       "kulcsszavak": "Romania Bulgaria diplomacy"
     },
     "importance_score": 75.0,
-    "top_rank": 28,
+    "top_rank": 27,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3028,7 +2934,7 @@
       "wiki_en": ""
     },
     "importance_score": 73.0,
-    "top_rank": 29,
+    "top_rank": 28,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3106,7 +3012,7 @@
       "wiki_en": ""
     },
     "importance_score": 70.0,
-    "top_rank": 30,
+    "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3182,7 +3088,7 @@
       "wiki_en": "Sibiu"
     },
     "importance_score": 70.0,
-    "top_rank": 31,
+    "top_rank": 30,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3259,7 +3165,7 @@
       "kulcsszavak": "military meeting, NATO troops"
     },
     "importance_score": 70.0,
-    "top_rank": 32,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3335,7 +3241,7 @@
       "wiki_en": ""
     },
     "importance_score": 70.0,
-    "top_rank": 33,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3412,7 +3318,7 @@
       "kulcsszavak": "EU foreign ministers meeting"
     },
     "importance_score": 70.0,
-    "top_rank": 34,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3489,7 +3395,7 @@
       "wiki_en": "Serbia"
     },
     "importance_score": 70.0,
-    "top_rank": 35,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3565,7 +3471,7 @@
       "kulcsszavak": "district heating plant"
     },
     "importance_score": 70.0,
-    "top_rank": 36,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3635,7 +3541,7 @@
       "wiki_en": ""
     },
     "importance_score": 68.0,
-    "top_rank": 37,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3705,7 +3611,7 @@
       "wiki_en": "Frédéric Vasseur"
     },
     "importance_score": 65.0,
-    "top_rank": 38,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3775,7 +3681,7 @@
       "kulcsszavak": "industrial explosion factory"
     },
     "importance_score": 65.0,
-    "top_rank": 39,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3839,7 +3745,7 @@
       "wiki_en": ""
     },
     "importance_score": 63.0,
-    "top_rank": 40,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3911,7 +3817,7 @@
       "wiki_en": "G20"
     },
     "importance_score": 63.0,
-    "top_rank": 41,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3981,7 +3887,7 @@
       "wiki_en": "Claudiu Manda"
     },
     "importance_score": 63.0,
-    "top_rank": 42,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4051,7 +3957,7 @@
       "wiki_en": ""
     },
     "importance_score": 63.0,
-    "top_rank": 43,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4125,7 +4031,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 63.0,
-    "top_rank": 44,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4195,7 +4101,7 @@
       "wiki_en": ""
     },
     "importance_score": 63.0,
-    "top_rank": 45,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4264,8 +4170,8 @@
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 63.0,
-    "top_rank": 46,
+    "importance_score": 60.0,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4336,7 +4242,7 @@
       "wiki_en": ""
     },
     "importance_score": 60.0,
-    "top_rank": 47,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4406,7 +4312,7 @@
       "wiki_en": ""
     },
     "importance_score": 60.0,
-    "top_rank": 48,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4472,7 +4378,7 @@
       "wiki_en": "Kelemen Hunor"
     },
     "importance_score": 58.0,
-    "top_rank": 49,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4537,7 +4443,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 58.0,
-    "top_rank": 50,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4604,7 +4510,7 @@
       "wiki_en": ""
     },
     "importance_score": 58.0,
-    "top_rank": 51,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4659,7 +4565,7 @@
     "lead_ro": "Exploziile din 12 decembrie au distrus aproape în totalitate fabrica Prva Iskra-Namenska din Serbia, cu posibile efecte asupra producției de muniție și a livrărilor indirecte către Ucraina. După incident, Polonia va consolida protecția Nitro-Chem, descrisă drept singurul producător important de TNT din Europa, în afara Rusiei.",
     "content_ro": "• **Urmările exploziei** Fabrica Prva Iskra-Namenska din Barič, localitate aflată la aproximativ 20 de kilometri sud-vest de Belgrad, a fost lovită de explozii la 12 decembrie 2026. La 13 decembrie, bilanțul era de 14 morți și peste 240 de răniți grav, iar aproape 1.800 de persoane solicitaseră îngrijiri medicale; au fost avariate și sute de locuințe din zonă.\n\n• **Evacuarea localității și ancheta** Complexul industrial a fost aproape complet distrus, iar cei peste 6.000 de locuitori ai localității Barič au fost evacuați. Revenirea lor va fi posibilă după confirmarea dispariției pericolului. Procurorii din Serbia cercetează ipoteze precum eroarea umană, o defecțiune tehnică și sabotajul; suspiciunile privind această ultimă variantă nu reprezintă o dovadă a unei intervenții externe, iar implicarea Rusiei nu a fost demonstrată. Autoritățile au declarat trei zile de doliu național.\n\n• **Efecte posibile asupra aprovizionării cu muniție** Prva Iskra producea substanțe explozive utilizate în industria de apărare. Materiale fabricate acolo au fost folosite și pentru muniții ajunse în Ucraina prin intermediul unor state terțe. Oprirea uzinei poate afecta atât producția de muniție din Serbia, cât și livrările indirecte legate de Ucraina.\n\n• **Poziția Nitro-Chem și măsurile poloneze** După scoaterea din funcțiune a fabricii sârbe, Nitro-Chem, companie de stat din Bydgoszcz, a rămas singurul producător important de TNT din Europa, cu excepția Rusiei. Potrivit relatării, fabrica acoperă aproximativ 90% din cererea Statelor Unite. Ministrul polonez responsabil de patrimoniul statului a anunțat pregătirea unor noi recomandări de securitate pentru PGZ, grupul care coordonează Nitro-Chem; un viceministru al apărării a semnalat și riscul de sabotaj la adresa companiilor din industria de apărare.",
     "importance_score": 55.0,
-    "top_rank": 52,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4723,7 +4629,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 53,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4787,7 +4693,7 @@
       "wiki_en": "Ursula von der Leyen"
     },
     "importance_score": 55.0,
-    "top_rank": 54,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4851,7 +4757,7 @@
       "wiki_en": "Gadi Eisenkot"
     },
     "importance_score": 55.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4910,7 +4816,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 53.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4974,7 +4880,7 @@
       "wiki_en": "European Commission"
     },
     "importance_score": 53.0,
-    "top_rank": 57,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5038,7 +4944,7 @@
       "wiki_en": "Ilie Bolojan"
     },
     "importance_score": 53.0,
-    "top_rank": 58,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5103,7 +5009,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 53.0,
-    "top_rank": 59,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5167,7 +5073,7 @@
       "wiki_en": ""
     },
     "importance_score": 50.0,
-    "top_rank": 60,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5232,7 +5138,7 @@
       "wiki_en": "Mihai Chirica"
     },
     "importance_score": 50.0,
-    "top_rank": 61,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5296,7 +5202,7 @@
       "wiki_en": ""
     },
     "importance_score": 50.0,
-    "top_rank": 62,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5361,7 +5267,7 @@
       "wiki_en": "Prva Iskra"
     },
     "importance_score": 50.0,
-    "top_rank": 63,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5427,7 +5333,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 50.0,
-    "top_rank": 64,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5493,7 +5399,7 @@
       "kulcsszavak": "Ukraine peace talks"
     },
     "importance_score": 50.0,
-    "top_rank": 65,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5557,7 +5463,7 @@
       "wiki_en": "Ivanka Trump"
     },
     "importance_score": 50.0,
-    "top_rank": 66,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5621,7 +5527,7 @@
       "kulcsszavak": "police investigation, emergency responders"
     },
     "importance_score": 50.0,
-    "top_rank": 67,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5679,7 +5585,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 48.0,
-    "top_rank": 68,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5737,7 +5643,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 48.0,
-    "top_rank": 69,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5795,7 +5701,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 70,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5853,7 +5759,7 @@
       "wiki_en": "Kirill Dmitriev"
     },
     "importance_score": 45.0,
-    "top_rank": 71,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5911,7 +5817,7 @@
       "wiki_en": "Aston Martin in Formula One"
     },
     "importance_score": 45.0,
-    "top_rank": 72,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5970,7 +5876,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 73,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6028,7 +5934,7 @@
       "wiki_en": "South Korea"
     },
     "importance_score": 45.0,
-    "top_rank": 74,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6082,7 +5988,7 @@
     "lead_ro": "Ministrul Energiei, Cristian Bușoi, a declarat că aprovizionarea României cu energie în sezonul rece este sigură, însă autoritățile trebuie să fie pregătite pentru orice scenariu. Prețurile ridicate la electricitate și gaze nu au o soluție rapidă, iar Guvernul a dublat deja sprijinul pentru factura de electricitate acordat consumatorilor vulnerabili pe timpul iernii.",
     "content_ro": "• **Aprovizionarea pentru iarnă** Bușoi a spus că prioritatea este asigurarea electricității și a gazelor necesare populației. În prezent, securitatea energetică a României este asigurată, dar autoritățile trebuie să se pregătească pentru mai multe scenarii.\n\n• **Consultări săptămânale** Ministrul va convoca în fiecare săptămână Comandamentul energetic. La discuții vor participa specialiștii Dispecerului Energetic Național al Transelectrica și reprezentanții Transgaz.\n\n• **Prețurile ridicate la energie** Bușoi a descris costul mare al electricității și gazelor drept cea mai dificilă provocare a mandatului său și a afirmat că nu există o măsură imediată care să rezolve problema. Guvernul a dublat deja ajutorul pentru factura de electricitate destinat consumatorilor vulnerabili în timpul iernii; potrivit ministrului, alte măsuri pot reduce povara asupra populației și industriei.\n\n• **Factor internațional** Bușoi a afirmat că redeschiderea Strâmtorii Ormuz ar putea îmbunătăți semnificativ situația internațională, însă evoluția acesteia nu depinde de România.\n\n• **Depunerea jurământului** Cristian Bușoi a depus jurământul de ministru al Energiei la Palatul Cotroceni.",
     "importance_score": 45.0,
-    "top_rank": 75,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6141,7 +6047,7 @@
       "wiki_en": "Traian Băsescu"
     },
     "importance_score": 45.0,
-    "top_rank": 76,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6199,7 +6105,7 @@
       "wiki_en": "European Central Bank"
     },
     "importance_score": 43.0,
-    "top_rank": 77,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6257,7 +6163,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 78,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6315,7 +6221,7 @@
       "wiki_en": "Poiana Brașov"
     },
     "importance_score": 43.0,
-    "top_rank": 79,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6373,7 +6279,7 @@
       "wiki_en": "Denis Alibec"
     },
     "importance_score": 43.0,
-    "top_rank": 80,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6431,7 +6337,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 81,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6489,7 +6395,7 @@
       "wiki_en": "NASA"
     },
     "importance_score": 43.0,
-    "top_rank": 82,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6547,7 +6453,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 83,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6604,8 +6510,8 @@
       "wiki": "Dordrecht",
       "wiki_en": "Dordrecht"
     },
-    "importance_score": 43.0,
-    "top_rank": 84,
+    "importance_score": 40.0,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6663,7 +6569,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 85,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6721,7 +6627,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 86,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6779,7 +6685,7 @@
       "wiki_en": "European Parliament"
     },
     "importance_score": 40.0,
-    "top_rank": 87,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6837,7 +6743,7 @@
       "wiki_en": "Etihad Airways"
     },
     "importance_score": 40.0,
-    "top_rank": 88,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6895,7 +6801,7 @@
       "wiki_en": "Vrancea County"
     },
     "importance_score": 40.0,
-    "top_rank": 89,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6953,7 +6859,7 @@
       "wiki_en": "Real Madrid CF"
     },
     "importance_score": 40.0,
-    "top_rank": 90,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7005,7 +6911,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 38.0,
-    "top_rank": 91,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7059,6 +6965,36 @@
       "wiki_en": "Danube"
     },
     "importance_score": 38.0,
+    "top_rank": 91,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_432a594f5e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/summit-g20-miami-1200x800.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Trump organizează o cină de gală pentru liderii G20 la Mar-a-Lago. Xi Jinping a ajuns întârziere și a fost întâmpinat personal de președintele SUA",
+        "link": "https://www.mediafax.ro/externe/trump-organizeaza-o-cina-de-gala-pentru-liderii-g20-la-mar-a-lago-xi-jinping-a-ajuns-intarziere-si-a-fost-intampinat-personal-de-presedintele-sua-23859983"
+      },
+      {
+        "source": "News.ro",
+        "title": "Trump îi laudă pe liderii prezenţi la cina G20 de la Mar-a-Lago, dar adaugă că pe unii nu îi respectă „nici măcar un pic”",
+        "link": "https://www.news.ro/externe/trump-ii-lauda-pe-liderii-prezenti-la-cina-g20-de-la-mar-a-lago-dar-adauga-ca-pe-unii-nu-ii-respecta-nici-macar-un-pic-1922402315232026120523055784"
+      }
+    ],
+    "published_at": 1797304189,
+    "title_hu": "Trump organizează o cină de gală pentru liderii G20 la Mar-a-Lago. Xi Jinping a ajuns întârziere și a fost întâmpinat personal de președintele SUA",
+    "lead_hu": "Donald Trump a găzduit marți liderii participanți la summitul G20 la reședința sa din Mar-a-Lago, Florida, pentru o cină de gală organizată după prima zi de discuții oficiale....",
+    "content_hu": "Donald Trump a găzduit marți liderii participanți la summitul G20 la reședința sa din Mar-a-Lago, Florida, pentru o cină de gală organizată după prima zi de discuții oficiale.",
+    "importance_score": 35.0,
     "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
@@ -14083,25 +14019,25 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_432a594f5e",
+    "group_id": "group_0792853193",
     "tags": [
       "altalanos"
     ],
     "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/summit-g20-miami-1200x800.jpg",
+    "image": "http://i0.1616.ro/media/2/2701/33613/23055306/1/asml.png?width=800",
     "is_synthesized": false,
     "sources_count": 1,
     "sources": [
       {
-        "source": "Mediafax",
-        "title": "Trump organizează o cină de gală pentru liderii G20 la Mar-a-Lago. Xi Jinping a ajuns întârziere și a fost întâmpinat personal de președintele SUA",
-        "link": "https://www.mediafax.ro/externe/trump-organizeaza-o-cina-de-gala-pentru-liderii-g20-la-mar-a-lago-xi-jinping-a-ajuns-intarziere-si-a-fost-intampinat-personal-de-presedintele-sua-23859983"
+        "source": "News.ro",
+        "title": "Ţările de Jos vor contesta la G20 restricţiile americane care vizează ASML, companie esenţială pentru producţia cipurilor Nvidia",
+        "link": "https://www.news.ro/economic/tarile-de-jos-vor-contesta-la-g20-restrictiile-americane-care-vizeaza-asml-companie-esentiala-pentru-productia-cipurilor-nvidia-1922402915002026120523055306"
       }
     ],
-    "published_at": 1797304189,
-    "title_hu": "Trump organizează o cină de gală pentru liderii G20 la Mar-a-Lago. Xi Jinping a ajuns întârziere și a fost întâmpinat personal de președintele SUA",
-    "lead_hu": "Donald Trump a găzduit marți liderii participanți la summitul G20 la reședința sa din Mar-a-Lago, Florida, pentru o cină de gală organizată după prima zi de discuții oficiale....",
-    "content_hu": "Donald Trump a găzduit marți liderii participanți la summitul G20 la reședința sa din Mar-a-Lago, Florida, pentru o cină de gală organizată după prima zi de discuții oficiale.",
+    "published_at": 1797305340,
+    "title_hu": "Ţările de Jos vor contesta la G20 restricţiile americane care vizează ASML, companie esenţială pentru producţia cipurilor Nvidia",
+    "lead_hu": "Premierul olandez Rob Jetten intenţionează să discute cu preşedintele american Donald Trump, la summitul G20 din această săptămână, din Florida, despre un proiect legislativ american care ameninţă afa...",
+    "content_hu": "Premierul olandez Rob Jetten intenţionează să discute cu preşedintele american Donald Trump, la summitul G20 din această săptămână, din Florida, despre un proiect legislativ american care ameninţă afacerile din China ale ASML, companie ale cărei echipamente sunt indispensabile pentru producţia cipurilor avansate de inteligenţă artificială proiectate de Nvidia, relatează CNBC.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -34548,6 +34484,100 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_87141b8341",
+    "tags": [
+      "donald-trump",
+      "g20-csucs",
+      "kereskedelem",
+      "ukrajna",
+      "kina"
+    ],
+    "fingerprint": "2210574bffbda99f0dc9d31fabb1d0ed",
+    "synth_links": [
+      "https://adevarul.ro/stiri-externe/sua/liderii-lumii-au-ajuns-la-miami-pentru-summitul-2578734.html",
+      "https://adevarul.ro/stiri-externe/sua/summitul-g20-noua-teme-de-urmarit-la-reuniunea-2578901.html",
+      "https://hotnews.ro/cine-a-stricat-pacea-lui-trump-de-la-miami-summit-g20-in-florida-dupa-doi-ani-de-presiune-americana-asupra-ucrainei-2430888",
+      "https://stirileprotv.ro/stiri/international/trump-incantat-sa-gazduiasca-g20-in-casa-alba-a-sudului-vor-fi-prezenti-liderii-tuturor-tarilor.html",
+      "https://www.digi24.ro/stiri/externe/fragilizat-trump-se-uita-spre-summitul-g20-din-florida-in-cautarea-unei-victorii-asteptari-de-la-reuniunea-liderilor-lumii-reuters-4077943",
+      "https://www.news.ro/externe/reuters-fragilizat-trump-uita-spre-summitul-g20-florida-cautarea-unei-victorii-asteptat-reuniunea-unde-presedintii-american-chinez-vor-intalni-fata-fata-patra-oara-acest-an-1922401014002026120823053424",
+      "https://www.news.ro/externe/trump-gazduieste-summitul-g20-in-florida-in-conditii-de-masuri-stricte-de-securitate-1922402614002026120623053563",
+      "https://www.rfi.fr/ro/interna%C5%A3ional/20261214-donald-trump-a-trecut-de-partea-%C3%AEntunecat%C4%83-a-for%C8%9Bei-%C3%AEn-dosarul-ucrainean-invitat-rfi",
+      "https://www.sfin.ro/summitul-g20-florida/"
+    ],
+    "category": "Általános",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/10386/23303246/1/hepta-9229327.jpg?width=700",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 10,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "„Ascultați-l pe Trump, zâmbiți și plecați“. Liderii lumii au ajuns la Miami pentru summitul G20, fără așteptări mari de la întâlnire",
+        "link": "https://adevarul.ro/stiri-externe/sua/liderii-lumii-au-ajuns-la-miami-pentru-summitul-2578734.html"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "„Mergi, ascultă-l pe Trump, zâmbeşte, pleacă”. Summitul G20 de la resortul de golf al preşedintelui american: Shakira, Ronaldinho, o cină „fără scenariu” cu Xi Jinping şi umbra scandalului Nvidia",
+        "link": "https://www.zf.ro/eveniment/mergi-asculta-l-pe-trump-zambeste-pleaca-summitul-g20-de-la-resortul-de-golf-al-presedintelui-american-shakira-ronaldinho-o-cina-fara-scenariu-cu-xi-jinping-si-umbra-scandalului-nvidia-23303246"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Cine a stricat pacea lui Trump de la Miami? Summit G20 în Florida după doi ani de presiune americană asupra Ucrainei",
+        "link": "https://hotnews.ro/cine-a-stricat-pacea-lui-trump-de-la-miami-summit-g20-in-florida-dupa-doi-ani-de-presiune-americana-asupra-ucrainei-2430888"
+      },
+      {
+        "source": "News.ro",
+        "title": "Trump găzduieşte summitul G20 în Florida, în condiţii de măsuri stricte de securitate",
+        "link": "https://www.news.ro/externe/trump-gazduieste-summitul-g20-in-florida-in-conditii-de-masuri-stricte-de-securitate-1922402614002026120623053563"
+      },
+      {
+        "source": "Digi24",
+        "title": "Fragilizat, Trump se uită spre summitul G20 din Florida în căutarea unei victorii. Așteptări de la reuniunea liderilor lumii (Reuters)",
+        "link": "https://www.digi24.ro/stiri/externe/fragilizat-trump-se-uita-spre-summitul-g20-din-florida-in-cautarea-unei-victorii-asteptari-de-la-reuniunea-liderilor-lumii-reuters-4077943"
+      },
+      {
+        "source": "News.ro",
+        "title": "Reuters: Fragilizat, Trump se uită spre summitul G20 din Florida în căutarea unei victorii. Ce este de aşteptat de la reuniunea unde preşedinţii american şi chinez se vor întâlni faţă în faţă pentru a patra oară în acest an",
+        "link": "https://www.news.ro/externe/reuters-fragilizat-trump-uita-spre-summitul-g20-florida-cautarea-unei-victorii-asteptat-reuniunea-unde-presedintii-american-chinez-vor-intalni-fata-fata-patra-oara-acest-an-1922401014002026120823053424"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Summitul G20: nouă teme de urmărit la reuniunea liderilor mondiali de la Miami",
+        "link": "https://adevarul.ro/stiri-externe/sua/summitul-g20-noua-teme-de-urmarit-la-reuniunea-2578901.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Trump, încântat să găzduiască G20 în „Casa Albă a Sudului”. „Vor fi prezenți liderii tuturor țărilor”",
+        "link": "https://stirileprotv.ro/stiri/international/trump-incantat-sa-gazduiasca-g20-in-casa-alba-a-sudului-vor-fi-prezenti-liderii-tuturor-tarilor.html"
+      },
+      {
+        "source": "RFI România",
+        "title": "\"Donald Trump a trecut de partea întunecată a forței în dosarul ucrainean\" (invitat RFI)",
+        "link": "https://www.rfi.fr/ro/interna%C5%A3ional/20261214-donald-trump-a-trecut-de-partea-%C3%AEntunecat%C4%83-a-for%C8%9Bei-%C3%AEn-dosarul-ucrainean-invitat-rfi"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Trump găzduiește summitul G20 la proprietățile sale din Florida. Xi Jinping este invitat, Putin participă online",
+        "link": "https://www.sfin.ro/summitul-g20-florida/"
+      }
+    ],
+    "published_at": 1797265792,
+    "title_hu": "Trump kereskedelmi egyezségeket és közös nyilatkozatot vár a G20-csúcstól",
+    "lead_hu": "Megkezdődött a G20 vezetőinek találkozója a Miami melletti Trump National Doralban, fokozott biztonsági készültség mellett. Donald Trump kereskedelmi megállapodásokat és a versenyképességről, valamint az energiaellátásról szóló közös nyilatkozatot szeretne, miközben a résztvevők az ukrajnai háborúról és a közel-keleti konfliktusról is tárgyalnak.",
+    "content_hu": "• **Helyszín és napirend:** December 14–15-én a Miami közelében fekvő Trump National Doralban tartják a csúcsot, amelynek idejére megerősítették a biztonsági intézkedéseket. Az Egyesült Államok 2009 óta először ad otthont a G20-találkozónak; a témák között a globális kereskedelem, az ukrajnai háború és a közel-keleti konfliktus is szerepel.\n\n• **Trump céljai:** Az amerikai elnök a világ vezetőivel fenntartott jó kapcsolatait is igyekszik hangsúlyozni, noha az amerikai vámok miatt több országgal feszült a viszony. Újságíróknak arról beszélt, hogy a találkozón a béke nagyobb hangsúlyt kap, mint a háború.\n\n• **Közös nyilatkozat és energia:** Trump a zárónapra olyan közös dokumentumot szeretne, amely támogatja a versenyképességet és a megbízhatónak tekintett energiaforrásokba irányuló beruházásokat. Az amerikai és nyugati álláspontok között vita van a fosszilis energiahordozók és a megújuló energia szerepéről.\n\n• **Kereskedelmi egyeztetések:** Az amerikai kereskedelmi képviselő több kétoldalú tárgyalást és megállapodást helyezett kilátásba, köztük Hszi Csin-pinggel és Recep Tayyip Erdogannal. Washington vietnámi kereskedelmi egyezményt is aláírna, amelynek részeként Vietnam eltörölné az amerikai ipari termékek vámját. Hszi meghívását a kínai szerepet firtató Nvidia-ügy körüli kérdések is kísérik.\n\n• **Trump politikai helyzete és részvétel:** A félidős választásokon elszenvedett republikánus vereség szűkítette az elnök belpolitikai mozgásterét, és demokrata irányítású kongresszusi többség kialakulása várható. Hszi Csin-pinggel az idei negyedik személyes találkozója jöhet létre; a kínai elnök meghívást kapott, Vlagyimir Putyin pedig videókapcsolaton keresztül vesz részt.\n\n• **Ukrajna és Oroszország:** Oroszországot Szergej Lavrov is képviseli, Volodimir Zelenszkij viszont nem kapott meghívást. Trump korábban Ukrajna G20-tagságának hiányával indokolta a döntést, és azt mondta, a háború lezárásakor hívná meg az ukrán elnököt. Zelenszkij a csúcs előtt úgy vélte, Trump nem támogatná Ukrajna győzelmét, mert az Oroszország vereségét jelentené. Andy Burnham bejelentette, hogy a teremben maradva közvetlenül szólítja fel Putyint a háború befejezésére; több vezető ellenzi, hogy Kijevet területek átadására kényszerítsék.\n\n• **További viták és résztvevők:** A napirenden a kereskedelem és a mesterséges intelligencia is szerepel. Több tagállam bírálja az amerikai vámok kiszámíthatatlanságát és az Egyesült Államok NATO-val kapcsolatos fenyegetéseit; Kanada amerikai állammá alakításának felvetése is ellenérzéseket váltott ki. A résztvevők között van Luiz Inácio Lula da Silva és Claudia Sheinbaum, Emmanuel Macron érkezését is várták, Üzbegisztán és Kazahsztán pedig először kapott meghívást.\n\n• **Kísérőprogram:** A csúcshoz kapcsolódó rendezvényeken Shakira, Ronaldinho, valamint technológiai és üzleti szereplők is megjelennek. Trump a vendégvezetők számára a Mar-a-Lago-i rezidenciáján tart vacsorát.",
+    "title_ro": "Trump vrea acorduri comerciale și o declarație comună la summitul G20",
+    "lead_ro": "Reuniunea liderilor G20 a început la Trump National Doral, lângă Miami, în condiții de securitate sporite. Donald Trump urmărește încheierea unor acorduri comerciale și adoptarea unei declarații despre competitivitate și energie, iar agenda include războiul din Ucraina și conflictul din Orientul Mijlociu.",
+    "content_ro": "• **Locul și agenda:** Summitul are loc în 14 și 15 decembrie la Trump National Doral, în apropiere de Miami, unde măsurile de securitate au fost intensificate. Statele Unite găzduiesc reuniunea G20 pentru prima dată din 2009; discuțiile vizează comerțul global, războiul din Ucraina și conflictul din Orientul Mijlociu.\n\n• **Obiectivele lui Trump:** Președintele american încearcă să scoată în evidență relațiile sale cu liderii lumii, deși taxele vamale americane au generat tensiuni cu mai multe state. În declarațiile făcute presei, el a indicat că pacea va avea o pondere mai mare decât războiul în discuțiile summitului.\n\n• **Declarație comună și energie:** Trump dorește un document comun pentru ultima zi, care să susțină competitivitatea și investițiile în surse de energie considerate fiabile. Statele Unite și partenerii occidentali nu au aceeași poziție privind rolul combustibililor fosili și al energiei regenerabile.\n\n• **Discuții comerciale:** Reprezentantul comercial al SUA a anunțat mai multe negocieri bilaterale și posibile acorduri, inclusiv cu Xi Jinping și Recep Tayyip Erdogan. Washingtonul intenționează să semneze și un acord comercial cu Vietnamul, care ar elimina taxele vietnameze pentru produsele industriale americane. Invitația adresată lui Xi vine pe fondul întrebărilor despre rolul Chinei în cazul Nvidia.\n\n• **Poziția politică a lui Trump și participarea:** Înfrângerea republicanilor la alegerile de la jumătatea mandatului a redus marja de acțiune internă a președintelui, iar democrații sunt așteptați să obțină majoritatea în Congres. O întâlnire cu Xi Jinping ar putea fi a patra dintre cei doi lideri în acest an; președintele chinez a fost invitat, iar Vladimir Putin participă prin videoconferință.\n\n• **Ucraina și Rusia:** Rusia este reprezentată și de Serghei Lavrov, în timp ce Volodimir Zelenski nu a fost invitat. Trump a justificat anterior decizia prin faptul că Ucraina nu este membră G20 și a spus că l-ar invita pe liderul ucrainean după încheierea războiului. Înaintea summitului, Zelenski a afirmat că Trump nu ar susține victoria Ucrainei, deoarece aceasta ar însemna înfrângerea Rusiei. Andy Burnham a anunțat că îi va cere direct lui Putin, rămânând în sală, să pună capăt războiului; mai mulți lideri se opun obligării Kievului să cedeze teritorii.\n\n• **Alte dispute și participanți:** Comerțul și inteligența artificială se află, de asemenea, pe agendă. Mai multe state critică imprevizibilitatea taxelor americane și amenințările SUA legate de NATO; ideea transformării Canadei într-un stat american a stârnit și ea nemulțumiri. Printre participanți se numără Luiz Inácio Lula da Silva și Claudia Sheinbaum, sosirea lui Emmanuel Macron era așteptată, iar Uzbekistanul și Kazahstanul au primit pentru prima dată invitație.\n\n• **Programul conex:** La evenimentele asociate summitului participă Shakira, Ronaldinho, precum și reprezentanți ai tehnologiei și ai mediului de afaceri. Trump organizează pentru liderii invitați o cină la reședința sa din Mar-a-Lago.",
+    "kep_kereses": {
+      "wiki": "Donald Trump",
+      "wiki_en": "Donald Trump"
+    },
+    "importance_score": 108.0,
+    "top_rank": 250,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_89c118edd2",
     "tags": [
       "canotaj",
@@ -34589,7 +34619,7 @@
       "wiki_en": "Simona Radiș"
     },
     "importance_score": 23.0,
-    "top_rank": 250,
+    "top_rank": 251,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -34635,7 +34665,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 251,
+    "top_rank": 252,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -34681,7 +34711,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 252,
+    "top_rank": 253,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -34727,7 +34757,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 253,
+    "top_rank": 254,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -34773,7 +34803,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 254,
+    "top_rank": 255,
     "is_top_hero": false,
     "is_top_list": true
   },
