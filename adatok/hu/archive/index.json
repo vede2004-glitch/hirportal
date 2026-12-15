@@ -14069,17 +14069,16 @@
   },
   "group_1a982664b5": {
    "d": "2026-12-14",
-   "s": "felhos-huvos-ido-varhato-kedden-tobb-magyarorszagi-tersegben-2026-12-14-17-30-00",
-   "t": 1797269400,
-   "h": "Felhős, hűvös idő várható kedden több magyarországi térségben",
+   "s": "felhos-ido-es-helyenkent-eso-havas-eso-johet-kedden-2026-12-15-05-03-00",
+   "t": 1797310980,
+   "h": "Felhős idő és helyenként eső, havas eső jöhet kedden",
    "c": "Általános",
    "g": [
     "idojaras",
-    "hungaromet",
-    "bekes-varmegye",
-    "jasz-nagykun-szolnok"
+    "magyarorszag",
+    "elorejelzes"
    ],
-   "n": 2
+   "n": 4
   },
   "group_a5276b7165": {
    "d": "2026-12-14",
@@ -14345,6 +14344,20 @@
     "fogyasztovedelem",
     "online-vasarlas",
     "elallasi-jog"
+   ],
+   "n": 2
+  },
+  "group_563715f7d1": {
+   "d": "2026-12-15",
+   "s": "ot-magyar-telepulesen-igazoltak-a-korisronto-karcsudiszbogarat-2026-12-15-05-00-00",
+   "t": 1797310800,
+   "h": "Öt magyar településen igazolták a kőrisrontó karcsúdíszbogarat",
+   "c": "Általános",
+   "g": [
+    "korisronto-karcsudiszbogar",
+    "nebih",
+    "karanten",
+    "erdovedelem"
    ],
    "n": 2
   }
@@ -16188,6 +16201,8 @@
   "mikor-kerheto-vissza-a-karacsonyi-ajandek-ara-2026-12-15-03-04-00": "group_39778ca8bf",
   "a-danok-legyozese-utan-norvegiara-keszul-a-magyar-kezilabda-valogatott-2026-12-15-03-50-00": "group_527f6fe101",
   "igy-alakul-a-tesco-uzleteinek-nyitvatartasa-az-unnepek-alatt-2026-12-15-04-05-00": "group_a72b8e0781",
-  "elfogadtak-a-2027-es-koltsegvetest-jelentos-adobevetel-novekedessel-2026-12-15-04-00-00": "group_5fbd472a01"
+  "elfogadtak-a-2027-es-koltsegvetest-jelentos-adobevetel-novekedessel-2026-12-15-04-00-00": "group_5fbd472a01",
+  "felhos-ido-es-helyenkent-eso-havas-eso-johet-kedden-2026-12-15-05-03-00": "group_1a982664b5",
+  "ot-magyar-telepulesen-igazoltak-a-korisronto-karcsudiszbogarat-2026-12-15-05-00-00": "group_563715f7d1"
  }
 }
