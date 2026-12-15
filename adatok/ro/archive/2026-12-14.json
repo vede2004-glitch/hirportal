@@ -1,5 +1,530 @@
 [
  {
+  "group_id": "group_418e713cf6",
+  "tags": [
+   "pensii-romania",
+   "indexare-pensii",
+   "indemnizatie-sociala",
+   "buget-romania"
+  ],
+  "category": "Általános",
+  "image": "https://stirileprotv.ro/img/2026/12/14/104712/shutterstock-militari.jpg?fm=jpg&q=80&fit=crop&crop=6522%2C4350%2C0%2C0&w=1280",
+  "is_synthesized": true,
+  "sources_count": 15,
+  "sources": [
+   {
+    "source": "Adevărul",
+    "title": "Cresc pensiile de la 1 ianuarie 2027. Cu cât se majorează punctul de referință și indemnizația socială pentru pensionari",
+    "link": "https://adevarul.ro/economie/cresc-pensiile-de-la-1-ianuarie-2027-cu-cat-se-2579028.html"
+   },
+   {
+    "source": "G4Media",
+    "title": "BREAKING | Pensiile cresc de la 1 ianuarie 2027 cu rata inflației. Punctul de pensie se majorează de la 81 la 87 de lei, prevede un proiect de ordonanță de urgență / Se indexează și pensiile militare, cu excepția celor stabilite după 1 ianuarie 2025",
+    "link": "https://www.g4media.ro/breaking-pensiile-cresc-de-la-1-ianuarie-2027-cu-rata-inflatiei-punctul-de-pensie-se-majoreaza-de-la-81-la-87-de-lei-prevede-un-proiect-de-ordonanta-de-urgenta-se-indexeaza-si-pensiile-mili.html"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "Pensiile cresc cu 7,3% de la 1 ianuarie 2027, anunță Ministrul Muncii. Exemple concrete de calcul: Cât vor primi în plus pensionarii",
+    "link": "https://hotnews.ro/pensiile-cresc-cu-73-de-la-1-ianuarie-2027-anunta-ministrul-muncii-exemple-concrete-de-calcul-cat-vor-primi-in-plus-pensionarii-2432001"
+   },
+   {
+    "source": "Săptămâna Financiară",
+    "title": "Ministerul Muncii propune indexarea pensiilor cu 7,3% de la 1 ianuarie. Proiectul include și pensiile militare",
+    "link": "https://www.sfin.ro/indexarea-pensiilor-73-la-1-ianuarie/"
+   },
+   {
+    "source": "Ziarul Financiar",
+    "title": "Pensiile ar urma să crească de la 1 ianuarie: Ministerul Muncii propune indexarea pensiilor cu 7,4%, în timp ce pensia minimă ar urma să crească până la 1.375 de lei",
+    "link": "https://www.zf.ro/eveniment/pensiile-ar-urma-sa-creasca-de-la-1-ianuarie-ministerul-muncii-propune-indexarea-pensiilor-cu-7-4-in-timp-ce-pensia-minima-ar-urma-sa-creasca-pana-la-1-375-de-lei-23304347"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Kelemen Hunor: Majorarea pensiilor este prevăzută de lege, nu reprezintă un cadou al Guvernului",
+    "link": "https://www.mediafax.ro/politic/kelemen-hunor-majorarea-pensiilor-este-prevazuta-de-lege-nu-reprezinta-un-cadou-al-guvernului-23859894"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Mircea Abrudean, despre majorarea pensiilor cu 7,3%: „Nimic concret în momentul de față”. Critici privind salariile bugetarilor",
+    "link": "https://www.mediafax.ro/politic/mircea-abrudean-despre-majorarea-pensiilor-cu-73-nimic-concret-in-momentul-de-fata-critici-privind-salariile-bugetarilor-23859881"
+   },
+   {
+    "source": "Ebihoreanul (Nagyvárad/Bihar)",
+    "title": "Pensiile ar urma să crească cu 7,3% de la 1 ianuarie. Ministerul Muncii a publicat proiectul de ordonanță",
+    "link": "https://www.ebihoreanul.ro/stiri/pensiile-ar-urma-sa-creasca-cu-73-de-la-1-ianuarie-ministerul-muncii-a-publicat-proiectul-de-ordonanta-207367.html"
+   },
+   {
+    "source": "Digi24",
+    "title": "Kelemen Hunor spune că și salariile bugetarilor ar trebui majorate cu 7,3%: „Eu nu văd stimularea economiei”",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/kelemen-hunor-spune-ca-si-salariile-bugetarilor-ar-trebui-majorate-cu-73-eu-nu-vad-stimularea-economiei-4079721"
+   },
+   {
+    "source": "Digi24",
+    "title": "Anunț oficial de la Guvern: Construcţia bugetului pentru 2027 are în vedere majorarea pensiilor cu 7,3%",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/anunt-oficial-de-la-guvern-constructia-bugetului-pentru-2027-are-in-vedere-majorarea-pensiilor-cu-73-4079711"
+   },
+   {
+    "source": "RFI România",
+    "title": "Troc bugetar: cresc pensiile, salariile la stat rămân neschimbate",
+    "link": "https://www.rfi.fr/ro/podcasturi/economia-real%C4%83/20261215-troc-bugetar-cresc-pensiile-salariile-la-stat-r%C4%83m%C3%A2n-neschimbate"
+   },
+   {
+    "source": "Săptămâna Financiară",
+    "title": "Pensiile publice, sociale și militare ar urma să crească cu 7,3% de la 1 ianuarie 2027",
+    "link": "https://www.sfin.ro/cresterea-pensiilor-2027/"
+   },
+   {
+    "source": "Digi24",
+    "title": "Cât ar putea fi indemnizațiile în 2027. Cine ar primi aceleași sume și ce plăți s-ar amâna până la 1 ianuarie 2028",
+    "link": "https://www.digi24.ro/stiri/actualitate/social/cat-ar-putea-fi-indemnizatiile-in-2027-cine-ar-primi-aceleasi-sume-si-ce-plati-s-ar-amana-pana-la-1-ianuarie-2028-4080095"
+   },
+   {
+    "source": "Săptămâna Financiară",
+    "title": "Pensii 2027: 87 lei punctul, 1.375 lei pragul minim. Cât ar intra efectiv pe card",
+    "link": "https://www.sfin.ro/pensii-2027-majorare-simulare-calcul-2/"
+   },
+   {
+    "source": "Maszol",
+    "title": "Kelemen Hunor: A közalkalmazottak fizetését is emelni kellett volna",
+    "link": "https://maszol.ro/gazdasag/Kelemen-Hunor-A-kozalkalmazottak-fizeteset-is-emelni-kellett-volna"
+   }
+  ],
+  "published_at": 1797325363,
+  "title_hu": "Nyugdíjemelés és több ellátás befagyasztása szerepel a román tervekben",
+  "lead_hu": "A román munkaügyi minisztérium 2027. január 1-jétől 7,3 százalékos nyugdíjemeléssel számoló rendelettervezetet tett közzé. A javaslat a szociális minimumot is növelné, miközben több más juttatás összege a 2026. decemberi szinten maradhatna.",
+  "content_hu": "• **A tervezet még nem végleges:** A munkaügyi minisztérium december 14-én hozta nyilvánosságra a javaslatot, amely társadalmi egyeztetés alatt áll. A rendelkezések alkalmazásának kezdetét a kormány által elfogadott, hivatalosan kihirdetett változat rögzíti.\n\n• **2027 elejétől 7,3 százalékkal nőhetnek a nyugdíjak:** A tervezett emelés a 2025-ös inflációhoz igazodik. A nyugdíjpont referenciaértéke 81-ről 87 lejre emelkedne; a hatlejes változás tényleges hatása az egyes nyugdíjasok pontszámától függ.\n\n• **A garantált minimum 1375 lejre nőhet:** A szociális nyugdíjellátás összege a jelenlegi 1281 lejről emelkedne. Egy 14 ponttal rendelkező nyugdíjas esetében a pontok alapján számított összeg 1218 lej lenne, ezért a minimumellátásra jogosultaknak a tervezet elfogadása esetén 1375 lejre egészítenék ki a kifizetést.\n\n• **Több más juttatás a 2026. decemberi szinten maradhat:** A tervezet befagyasztaná az I. fokozatú rokkantsági nyugdíjasok kísérői támogatását, a súlyos látássérült felnőttek segítőjének járó összeget, valamint a túlélő házastárs havi támogatását. Ugyanez vonatkozna a családi pótlékra és egyes külön törvényekben rögzített juttatásokra is. Az I. fokozatú rokkantsági nyugdíjhoz kapcsolódó kísérői támogatás összege a javaslat alapján havi 2163 lej maradna.\n\n• **Kelemen Hunor szerint a közalkalmazotti béreket is emelni kellene:** Az RMDSZ elnöke 7,3 százalékos béremelést tartana indokoltnak, és úgy véli, hogy a fizetések 2026-os szinten tartása hozzájárulhat az inflációhoz. Kelemen szerint a nyugdíjemelés a jelenlegi költségvetési keretek között megvalósítható.",
+  "title_ro": "România propune majorarea pensiilor și menținerea unor indemnizații la nivelul din 2026",
+  "lead_ro": "Un proiect al Ministerului Muncii prevede majorarea pensiilor cu 7,3% de la 1 ianuarie 2027 și creșterea indemnizației sociale pentru pensionari. În același timp, mai multe ajutoare ar putea rămâne la nivelul din decembrie 2026.",
+  "content_ro": "• **Proiectul nu este încă definitiv:** Ministerul Muncii a publicat propunerea pe 14 decembrie, iar aceasta se află în consultare publică. Forma adoptată de Guvern și publicată oficial va preciza când se aplică măsurile.\n\n• **Pensiile ar putea crește cu 7,3% de la începutul lui 2027:** Majorarea propusă ține cont de inflația din 2025. Valoarea punctului de referință ar urma să crească de la 81 la 87 de lei, iar efectul asupra fiecărei pensii depinde de numărul de puncte acumulat.\n\n• **Indemnizația socială ar ajunge la 1.375 de lei:** Proiectul propune majorarea acesteia de la 1.281 de lei. Pentru o persoană cu 14 puncte, calculul pensiei ar da 1.218 lei; dacă măsura va fi adoptată, suma ar urma să fie completată până la pragul de 1.375 de lei.\n\n• **Mai multe ajutoare ar rămâne la nivelul din decembrie 2026:** Măsura ar viza indemnizația de însoțitor pentru pensionarii de invaliditate de gradul I, sprijinul pentru însoțitor al adulților cu handicap vizual grav și ajutorul lunar pentru soțul supraviețuitor. Propunerea ar include și alocațiile de stat pentru copii, precum și anumite drepturi prevăzute de legi speciale. Indemnizația de însoțitor asociată invalidității de gradul I ar rămâne la 2.163 de lei pe lună.\n\n• **Kelemen Hunor susține majorarea salariilor bugetarilor:** Președintele UDMR consideră justificată o indexare salarială de 7,3% și spune că menținerea veniturilor la nivelul din 2026 poate alimenta inflația. Potrivit acestuia, majorarea pensiilor este posibilă în limitele bugetare actuale."
+ },
+ {
+  "group_id": "group_9b11251e5f",
+  "tags": [
+   "duna",
+   "vizminoseg",
+   "szerbia",
+   "kornyezetvedelem"
+  ],
+  "category": "Általános",
+  "image": "https://stirileprotv.ro/img/2026/12/14/170846/vlcsnap-2026-12-14-19h08m35s849.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
+  "is_synthesized": true,
+  "sources_count": 6,
+  "sources": [
+   {
+    "source": "G4Media",
+    "title": "Apele Române: Risc redus de poluare a Dunării în România după exploziile din Serbia / Nu se impun restricții",
+    "link": "https://www.g4media.ro/apele-romane-risc-redus-de-poluare-a-dunarii-in-romania-dupa-exploziile-din-serbia-nu-se-impun-restrictii.html"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "Ce arată analizele privind calitatea apei Dunării, după accidentele industriale din Serbia",
+    "link": "https://hotnews.ro/ce-arata-analizele-privind-calitatea-apei-dunarii-dupa-accidentele-industriale-din-serbia-2432072"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Apele Române: Nu există semne de poluare a Dunării după accidentele industriale din Serbia",
+    "link": "https://stirileprotv.ro/stiri/actualitate/apele-romane-nu-exista-semne-de-poluare-a-dunarii-dupa-accidentele-industriale-din-serbia.html"
+   },
+   {
+    "source": "Săptămâna Financiară",
+    "title": "Analizele de la Baziaș nu indică poluare după exploziile din Serbia; monitorizarea continuă la frontieră",
+    "link": "https://www.sfin.ro/analize-apa-bazias-explozii-serbia/"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Ministerul Mediului continuă să monitorizeze situația după incidentele industriale din Serbia: Ce arată analizele probelor de la Baziaș",
+    "link": "https://www.mediafax.ro/social/ministerul-mediului-continua-sa-monitorizeze-situatia-dupa-incidentele-industriale-din-serbia-ce-arata-analizele-probelor-de-la-bazias-23860080"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Pulberile arse din explozii au ajuns în aer și în râul Sava, plin de pești morți. Avertismentul Serbiei",
+    "link": "https://stirileprotv.ro/stiri/international/pulberile-arse-din-explozii-au-ajuns-in-aer-si-in-raul-sava-plin-de-pesti-morti-avertismentul-serbiei.html"
+   }
+  ],
+  "published_at": 1797325267,
+  "title_hu": "Nem jeleztek szennyezést a Duna romániai határszakaszán",
+  "lead_hu": "A Baziașnál vett minták és a határ menti levegőmérések nem mutattak ki ipari szennyezést a szerbiai robbanásokkal összefüggésben. A román hatóságok folytatják a sűrített ellenőrzést, de egyelőre nem tartják szükségesnek a vízhasználat korlátozását.",
+  "content_hu": "• **December 12. óta figyelik a folyót:** Az Apele Române a Baziașnál, a Duna romániai belépési pontján ellenőrzi a vízminőséget a szerbiai ipari balesetek után.\n\n• **12 óránként vesznek mintát:** December 14-től a korábbi napi ellenőrzés helyett fél naponta vizsgálják a vizet a Jiu és a Bánság vízgyűjtő-igazgatóságainak közreműködésével.\n\n• **A levegőmérések sem mutattak határérték-túllépést:** A romániai megfigyelőállomások december 14-én és december 15-én reggel sem jeleztek rendellenes értékeket.\n\n• **A Baziașnál mért víz jól oxigenizált:** A hétfői mintában az oldott oxigén 12,2 mg/l, az oxigéntelítettség 96,14 százalék, a pH 8,18, a vezetőképesség 422 μS/cm volt. A kémiai oxigénigény december 12-éhez viszonyítva mintegy 34 százalékkal esett.\n\n• **Több vizsgált anyag értéke a laboratóriumi kimutatási határ alatt maradt:** A kadmium, az ólom, a nikkel, a cink, a króm és a fenol koncentrációja nem érte el a mérési módszerek számszerűsíthető szintjét. A szerves szén és az összes nitrogén változását még ellenőrzik, de az eddigi adatok nem kötik ezeket a szerbiai eseményekhez.\n\n• **Romániában nem rendeltek el vízhasználati korlátozást:** A Baziașnál mért, másodpercenként körülbelül 2700 köbméteres vízhozam naponta több mint 233 millió köbméternek felel meg. A hatósági értékelés szerint a jelenlegi eredmények nem indokolnak korlátozást.\n\n• **Szerbiában óvatosságra intették a helyieket:** A Barič környéki robbanás után arra figyelmeztették a lakosokat, hogy ne igyanak csapvizet, és kerüljék a szabadtéri tartózkodást; a szerbiai beszámoló a Száva vizében elpusztult halakról is szólt. A román hatóságok közben a Barič térségében várható széljárást is követik: december 15-én estig gyenge vagy mérsékelt, 10–15 km/órás széllökéseket jeleztek, később pedig délkeleti, Románia felé közvetlenül nem kedvező irányú szelet vártak.\n\n• **Nemzetközi adatcsere is zajlik:** Románia Szerbiával és Bulgáriával oszt meg információkat a Duna-medencei véletlen szennyezésekre szolgáló riasztási rendszeren keresztül. A Duna Védelmére Létrehozott Nemzetközi Bizottság titkársága szintén figyelemmel kíséri a helyzetet.",
+  "title_ro": "Monitorizările nu indică poluare pe sectorul românesc al Dunării",
+  "lead_ro": "Probele prelevate la Baziaș și măsurătorile aerului de la graniță nu au semnalat poluare industrială asociată exploziilor din Serbia. Autoritățile române continuă verificările mai dese, dar nu consideră necesare restricții privind folosirea apei.",
+  "content_ro": "• **Dunărea este urmărită din 12 decembrie:** Apele Române verifică apa la Baziaș, punctul de intrare a fluviului în România, după incidentele industriale din Serbia.\n\n• **Prelevările se fac la intervale de 12 ore:** Din 14 decembrie, probele sunt recoltate de două ori pe zi, cu participarea administrațiilor bazinale Jiu și Banat, în locul verificării zilnice anterioare.\n\n• **Măsurătorile aerului nu au arătat depășiri:** Stațiile românești de monitorizare nu au înregistrat valori peste limite nici pe 14 decembrie, nici în dimineața zilei de 15 decembrie.\n\n• **Apa de la Baziaș este bine oxigenată:** În proba de luni, oxigenul dizolvat a fost de 12,2 mg/l, saturația de oxigen de 96,14%, pH-ul de 8,18, iar conductivitatea de 422 μS/cm. Față de 12 decembrie, consumul chimic de oxigen s-a redus cu aproximativ 34%.\n\n• **Mai mulți poluanți au rămas sub pragul de cuantificare:** Cadmiul, plumbul, nichelul, zincul, cromul și fenolii nu au atins nivelurile cuantificabile prin metodele de laborator. Variațiile carbonului organic și ale azotului total sunt încă verificate, însă datele disponibile nu le leagă de incidentele din Serbia.\n\n• **România nu a impus restricții privind utilizarea apei:** Debitul măsurat la Baziaș, de aproximativ 2.700 de metri cubi pe secundă, înseamnă peste 233 de milioane de metri cubi pe zi. Evaluarea autorităților nu indică, deocamdată, necesitatea unor limitări.\n\n• **Locuitorii din Serbia au fost avertizați să fie precauți:** După explozia din zona Barič, oamenilor li s-a recomandat să nu bea apă de la robinet și să evite ieșirile în aer liber; relatarea din Serbia a menționat și pești morți în râul Sava. Autoritățile române urmăresc și prognoza vântului din zona Barič: până în seara de 15 decembrie erau estimate rafale de 10–15 km/h, iar ulterior era prognozat vânt din sud-est, fără direcție directă spre România.\n\n• **Are loc și un schimb internațional de informații:** România comunică cu Serbia și Bulgaria prin sistemul de avertizare pentru poluări accidentale din bazinul Dunării. Secretariatul Comisiei Internaționale pentru Protecția Fluviului Dunărea urmărește, de asemenea, situația."
+ },
+ {
+  "group_id": "group_38f0008fb2",
+  "tags": [
+   "g20",
+   "ukrajna",
+   "oroszorszag",
+   "donald-trump"
+  ],
+  "category": "Általános",
+  "image": "http://i0.1616.ro/media/2/2701/33639/23055024/1/g20-miami-trump-national-doral-reut-lef.jpg?width=800",
+  "is_synthesized": true,
+  "sources_count": 10,
+  "sources": [
+   {
+    "source": "Adevărul",
+    "title": "A început Summitul G20 în Florida. Serghei Lavrov, absent de la fotografia de grup",
+    "link": "https://adevarul.ro/stiri-externe/in-lume/a-inceput-summitul-g20-in-florida-serghei-lavrov-2579049.html"
+   },
+   {
+    "source": "News.ro",
+    "title": "Summitul G20 de la terenul de golf Trump National Doral începe cu o fotografoe de familie fără Lavorv",
+    "link": "https://www.news.ro/externe/summitul-g20-de-la-terenul-de-golf-trump-national-doral-incepe-cu-o-fotografoe-de-familie-fara-lavorv-1922402614002026121823055024"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "Trump deschide cu fast, pe terenul de golf, summitul G20 de la Miami. Fără Lavrov la fotografia de grup inaugurală",
+    "link": "https://hotnews.ro/trump-deschide-cu-fast-pe-terenul-de-golf-summitul-g20-de-la-miami-fara-lavrov-la-fotografia-de-grup-inaugurala-2431996"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Summitul G20 a început la Miami, pe fondul tensiunilor privind Ucraina. Premierul britanic îl va confrunta direct pe Putin",
+    "link": "https://stirileprotv.ro/stiri/international/summitul-g20-a-inceput-la-miami-pe-fondul-tensiunilor-privind-ucraina-premierul-britanic-il-va-confrunta-direct-pe-putin.html"
+   },
+   {
+    "source": "Ziarul Financiar",
+    "title": "Europa de Est are pentru prima dată un reprezentant la summitul G20: Polonia, prin preşedintele Karol Nawrocki, invitat de Donald Trump la Miami. Liderul polonez s-a dus în America însoţit de mai mulţi antreprenori locali",
+    "link": "https://www.zf.ro/business-international/europa-est-prima-data-reprezentant-summitul-g20-polonia-presedintele-karol-nawrocki-invitat-donald-trump-miami-liderul-polonez-s-dus-america-insotit-multi-antreprenori-locali-23304518"
+   },
+   {
+    "source": "Ziarul Financiar",
+    "title": "A început summitul G20 de la Miami, care se desfăşoară pe terenul de golf al lui Trump. Preşedintele SUA, flancat de Erdogan şi Xi Jinping",
+    "link": "https://www.zf.ro/business-international/a-inceput-summitul-g20-de-la-miami-care-se-desfasoara-pe-terenul-de-golf-al-lui-trump-presedintele-sua-flancat-de-erdogan-si-xi-jinping-23304483"
+   },
+   {
+    "source": "Săptămâna Financiară",
+    "title": "La G20, SUA și Europa adoptă poziții diferite privind Ucraina: Trump cere implicarea ambelor părți, iar europenii îl critică pe Putin",
+    "link": "https://www.sfin.ro/sua-europa-ucraina/"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Summitul G20 scoate la iveală divergențele dintre SUA și Europa privind Ucraina, în timp ce liderii europeni îl confruntă pe Putin",
+    "link": "https://www.mediafax.ro/externe/summitul-g20-scoate-la-iveala-divergentele-dintre-sua-si-europa-privind-ucraina-in-timp-ce-liderii-europeni-il-confrunta-pe-putin-23860010"
+   },
+   {
+    "source": "Digi24",
+    "title": "Putin a participat la summitul G20 prin videoconferință. Apoi, fantoma sa a bântuit întâlnirea liderilor lumii (NYT)",
+    "link": "https://www.digi24.ro/stiri/externe/putin-a-participat-la-summitul-g20-prin-videoconferinta-apoi-fantoma-sa-a-bantuit-intalnirea-liderilor-lumii-nyt-4080087"
+   },
+   {
+    "source": "G4Media",
+    "title": "Summitul G20 evidențiază divergențele dintre SUA și Europa privind războiul din Ucraina",
+    "link": "https://www.g4media.ro/summitul-g20-evidentiaza-divergentele-dintre-sua-si-europa-privind-razboiul-din-ucraina.html"
+   }
+  ],
+  "published_at": 1797324654,
+  "title_hu": "A G20-csúcson élesen eltértek az amerikai és az európai álláspontok Ukrajnáról",
+  "lead_hu": "A december 14-én, a Miami közelében tartott G20-találkozón Donald Trump szerint Oroszországnak és Ukrajnának egyaránt tennie kell a háború lezárásáért. Több európai vezető Moszkvát tette felelőssé a harcok folytatásáért, és az ukrán támogatás fenntartását sürgette.",
+  "content_hu": "• **Trump mindkét felet a rendezésre szólította fel** Az amerikai elnök úgy vélte, Oroszországnak és Ukrajnának is részt kell vállalnia a háború lezárásában. Szerinte a felek közel lehetnek a megállapodáshoz, de nem ismertetett konkrét előrelépést.\n\n• **Putyin 2019 óta először vett részt G20-csúcson** Az orosz elnök Moszkvából, videókapcsolaton keresztül jelentkezett be. Bírálta a nyugati szankciókat, tagadta, hogy Oroszország inváziót indított volna, és az ukrajnai választások békemegállapodás előtti megtartását szorgalmazta. Beszélt a mesterséges intelligencia kockázatairól is; a Digi24 által idézett beszámoló több mint 600 ezer orosz halottról tett említést.\n\n• **Európai vezetők bírálták Moszkvát és az ukrán támogatás folytatását ígérték** Többen Putyint szólították fel a harcok leállítására, miközben az Egyesült Államok elnöke Volodimir Zelenszkijt is a megoldáskeresésre ösztönözte. Mark Carney kanadai miniszterelnök igazságtalannak és törvénytelennek nevezte az Ukrajna elleni orosz háborút. Zelenszkijt Trump nem hívta meg az ülésre.\n\n• **Burnham szerint Putyin képes megállítani a háborút** Andy Burnham brit miniszterelnök felidézte, hogy Zelenszkij korábban többször is tűzszünetet javasolt. Burnham állítása szerint az orosz veszteségek száma az előző két hónapban elérte a 120 ezret, miközben Oroszország idén csak csekély területi nyereséget ért el.\n\n• **Macron és von der Leyen is Putyint bírálta** Emmanuel Macron a nyugati korlátozások feloldását a háború befejezéséhez kötötte. Ursula von der Leyen az orosz elnököt nevezte meg a konfliktus elindítójaként.\n\n• **Merz Lavrovot és Putyin távozását is szóvá tette** Friedrich Merz német kancellár bírálta Szergej Lavrov orosz külügyminisztert, és úgy értékelte, hogy Putyin időt próbált nyerni azzal, hogy a többi résztvevő válaszai előtt bontotta a videókapcsolatot.\n\n• **Lengyelország elnöke is részt vett a találkozón** Karol Nawrocki Trump meghívására, lengyel vállalkozók kíséretében érkezett a kétnapos csúcsra. Oroszországot Lavrov képviselte, aki nem szerepelt a nyitó csoportképen.\n\n• **Trump golfklubjában tartották a csúcsot** A G20-találkozó helyszíne a Miami melletti Trump National Doral volt. Trump Hszi Csin-pinget és Recep Tayyip Erdoğant a golfpályán fogadta; a komplexum területén egy felemelt öklű, aranyszínű Trump-szobor is állt.",
+  "title_ro": "Summitul G20 a scos la iveală diferențele dintre SUA și Europa privind Ucraina",
+  "lead_ro": "La reuniunea G20 din 14 decembrie, desfășurată în apropiere de Miami, Donald Trump a susținut că atât Rusia, cât și Ucraina trebuie să contribuie la încheierea războiului. Mai mulți lideri europeni au atribuit Moscovei responsabilitatea pentru continuarea luptelor și au pledat pentru menținerea sprijinului acordat Ucrainei.",
+  "content_ro": "• **Trump a cerut implicarea ambelor părți în găsirea unei soluții** Președintele american a spus că atât Rusia, cât și Ucraina trebuie să participe la încheierea războiului. El a apreciat că părțile ar putea fi aproape de un acord, fără să prezinte progrese concrete.\n\n• **Putin a participat la un summit G20 pentru prima dată din 2019** Președintele rus s-a conectat prin videoconferință de la Moscova. A criticat sancțiunile occidentale, a negat că Rusia ar fi lansat o invazie și a cerut organizarea unor alegeri în Ucraina înaintea unui acord de pace. A menționat și riscurile inteligenței artificiale; relatarea citată de Digi24 a făcut referire la peste 600.000 de ruși morți.\n\n• **Liderii europeni au criticat Moscova și au promis continuarea sprijinului pentru Ucraina** Mai mulți participanți i-au cerut lui Putin să oprească luptele, în timp ce Trump l-a îndemnat și pe Volodimir Zelenski să contribuie la găsirea unei soluții. Premierul canadian Mark Carney a caracterizat războiul Rusiei împotriva Ucrainei drept nedrept și ilegal. Trump nu l-a invitat pe Zelenski la sesiune.\n\n• **Burnham a susținut că Putin poate opri războiul** Premierul britanic Andy Burnham a amintit că Zelenski propusese în repetate rânduri un armistițiu. Potrivit afirmației lui Burnham, pierderile rusești au ajuns la 120.000 în ultimele două luni, în timp ce câștigurile teritoriale ale Rusiei din acest an au fost reduse.\n\n• **Macron și von der Leyen l-au criticat, la rândul lor, pe Putin** Emmanuel Macron a legat ridicarea restricțiilor occidentale de încheierea războiului. Ursula von der Leyen l-a indicat pe președintele rus drept inițiator al conflictului.\n\n• **Merz a criticat atât plecarea lui Putin, cât și poziția lui Lavrov** Cancelarul german Friedrich Merz l-a criticat pe ministrul rus de externe Serghei Lavrov și a apreciat că Putin a încercat să câștige timp întrerupând legătura video înainte de a asculta răspunsurile celorlalți participanți.\n\n• **La reuniune a participat și președintele Poloniei** Karol Nawrocki a venit la summitul de două zile la invitația lui Trump, însoțit de antreprenori polonezi. Rusia a fost reprezentată de Lavrov, care nu a apărut în fotografia de grup de la începutul reuniunii.\n\n• **Summitul a avut loc la clubul de golf al lui Trump** Reuniunea G20 s-a desfășurat la Trump National Doral, în apropiere de Miami. Trump i-a primit pe Xi Jinping și Recep Tayyip Erdoğan pe terenul de golf; în incinta complexului se afla și o statuie aurie a președintelui american, cu pumnul ridicat."
+ },
+ {
+  "group_id": "group_eab4e1ce9c",
+  "tags": [
+   "orosz-ukran-haboru",
+   "g20",
+   "vladimir-putyin",
+   "donald-trump",
+   "ukrajna"
+  ],
+  "category": "Általános",
+  "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNzAwMl8zMTI3/MDAyX3ZvbG9kaW1pci16ZWxlbnNraS1w/cm9maW1lZGlhLmpwZyZoYXNoPTFmMmVm/ZjRjYzFiNjllMDZhNzcwMGM2MzFjMjViZDBm.jpg",
+  "is_synthesized": true,
+  "sources_count": 23,
+  "sources": [
+   {
+    "source": "News.ro",
+    "title": "Von der Leyen îl întreabă pe Putin, la G20 în Florida, de ce nu pune capăt ”azi” Războiului din Ucraina şi-l acuză că se opune păcii în Ucraina",
+    "link": "https://www.news.ro/externe/von-der-leyen-il-intreaba-pe-putin-la-g20-in-florida-de-ce-nu-pune-capat-azi-razboiului-din-ucraina-si-l-acuza-ca-se-opune-pacii-in-ucraina-1922405814172026122023055214"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Liderii europeni îi cer lui Putin să negocieze încheierea războiului. Merz acuză Moscova că încearcă să evite negocierile",
+    "link": "https://stirileprotv.ro/stiri/international/liderii-europeni-ii-cer-lui-putin-sa-negocieze-incheierea-razboiului-merz-acuza-moscova-ca-incearca-sa-evite-negocierile.html"
+   },
+   {
+    "source": "RFI România",
+    "title": "Premierul britanic i-a cerut lui Putin, la summitul G20, să oprească Războiul ”ilegal” din Ucraina ”acum”",
+    "link": "https://www.rfi.fr/ro/interna%C5%A3ional/20261214-premierul-britanic-i-a-cerut-lui-putin-la-summitul-g20-s%C4%83-opreasc%C4%83-r%C4%83zboiul-ilegal-din-ucraina-acum"
+   },
+   {
+    "source": "News.ro",
+    "title": "Meloni îi cere lui Putin, la G20, ”să vină în sfârşit la masa negocierilor” pentru ca ”să pună capăt” Războiului din Ucraina. ”Chiar a fost o invazie”, îi replică ea",
+    "link": "https://www.news.ro/externe/meloni-ii-cere-lui-putin-la-g20-sa-vina-in-sfarsit-la-masa-negocierilor-pentru-ca-sa-puna-capat-razboiului-din-ucraina-chiar-a-fost-o-invazie-ii-replica-ea-1922405014212026122023055208"
+   },
+   {
+    "source": "News.ro",
+    "title": "Burnham îi cere lui Putin, la G20, să oprească Războiul ”ilegal” din Ucraina ”acum”. Putin îşi apără ofensiva, de la Valdai. ”Nu este vorba despre o invazie”, ci despre respectarea ”drepturilor legitime ale popoarelor care îşi exercită dreptul la autoapăr",
+    "link": "https://www.news.ro/externe/burnham-ii-cere-putin-g20-opreasca-razboiul-ilegal-ucraina-acum-putin-isi-apara-ofensiva-valdai-vorba-invazie-ci-respectarea-drepturilor-legitime-popoarelor-isi-exercita-dreptul-autoaparare-1922404414132026121923055119"
+   },
+   {
+    "source": "News.ro",
+    "title": "Macron îi cere lui Putin să pună capăt Războiului din Ucraina, dacă vrea să fie ridicate sancţiunile impuse Rusiei. El sugerează ca armistiţiile de sărbători ”să devină un armistiţiu”",
+    "link": "https://www.news.ro/externe/macron-ii-cere-lui-putin-sa-puna-capat-razboiului-din-ucraina-daca-vrea-sa-fie-ridicate-sanctiunile-impuse-rusiei-el-sugereaza-ca-armistitiile-de-sarbatori-sa-devina-un-armistitiu-1922400314282026122223055318"
+   },
+   {
+    "source": "Digi24",
+    "title": "Prima reacție a Ucrainei după ce Putin a spus că nu a invadat-o",
+    "link": "https://www.digi24.ro/stiri/externe/prima-reactie-a-ucrainei-dupa-ce-putin-a-spus-ca-nu-a-invadat-o-4079611"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "Putin neagă, la summitul G20, că a invadat Ucraina. Ce „drepturi legitime” a invocat",
+    "link": "https://hotnews.ro/putin-neaga-la-summitul-g20-ca-a-invadat-ucraina-invoca-drepturile-legitime-la-autodeterminare-2432103"
+   },
+   {
+    "source": "News.ro",
+    "title": "Dacă Ucraina este pregătită pentru pace, autorităţile ucrainene trebuie să-şi confirme legitimitatea, a cerut Putin la G20, de la Valdai - Tass",
+    "link": "https://www.news.ro/externe/daca-ucraina-este-pregatita-pentru-pace-autoritatile-ucrainene-trebuie-sa-si-confirme-legitimitatea-a-cerut-putin-la-g20-de-la-valdai-tass-1922404814452026122123055284"
+   },
+   {
+    "source": "News.ro",
+    "title": "Zelenski le mulţumeşte liderilor G20 care i-au ”răspuns” lui Putin, în Florida, şi au susţinut Ucraina",
+    "link": "https://www.news.ro/externe/zelenski-le-multumeste-liderilor-g20-care-i-au-raspuns-lui-putin-in-florida-si-au-sustinut-ucraina-1922403914122026122223055464"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Cum justifică Vladimir Putin războiul din Ucraina în fața liderilor la summitul G20: „E consacrat în dreptul internațional”",
+    "link": "https://stirileprotv.ro/stiri/international/cum-justifica-vladimir-putin-razboiul-din-ucraina-in-fata-liderilor-la-summitul-g20-e-consacrat-in-dreptul-international.html"
+   },
+   {
+    "source": "G4Media",
+    "title": "Confruntare la summitul G20 de la Miami / Putin susține că nu a invadat Ucraina, Meloni îi răspunde: „A avut loc o invazie pe care continuăm să o condamnăm. Suntem de partea Ucrainei”",
+    "link": "https://www.g4media.ro/confruntare-la-summitul-g20-de-la-miami-putin-sustine-ca-nu-a-invadat-ucraina-meloni-ii-raspunde-a-avut-loc-o-invazie-pe-care-continuam-sa-o-condamnam-suntem-de-partea-ucrainei.html"
+   },
+   {
+    "source": "Adevărul",
+    "title": "Putin a vorbit la summitul G20. Condiție pusă pentru un acord de pace cu Ucraina: „Actuala conducere trebuie să-și confirme legitimitatea”",
+    "link": "https://adevarul.ro/stiri-externe/rusia/putin-a-vorbit-la-summitul-g20-conditie-pusa-2579104.html"
+   },
+   {
+    "source": "News.ro",
+    "title": "Sîbiga denunţă ”minciunile” lui Putin la G20 în Florida. ”Cu cât mai mult este normalizat acest criminal, cu atât devine mai arogant”",
+    "link": "https://www.news.ro/externe/sibiga-denunta-minciunile-lui-putin-la-g20-in-florida-cu-cat-mai-mult-este-normalizat-acest-criminal-cu-atat-devine-mai-arogant-1922401314092026122223055404"
+   },
+   {
+    "source": "News.ro",
+    "title": "Macron îi cere lui Putin să pună capăt Războiului din Ucraina, dacă vrea să fie ridicate sancţiunile impuse Rusiei. El sugerează ca armistiţiile de sărbători ”să devină un armistiţiu”",
+    "link": "https://www.news.ro/externe/macron-ii-cere-lui-putin-sa-puna-capat-razboiului-din-ucraina-daca-vrea-sa-fie-ridicate-sanctiunile-impuse-rusiei-el-sugereaza-ca-armistitiile-de-sarbatori-sa-devina-un-armistitiu-1922400314002026122223055318"
+   },
+   {
+    "source": "Digi24",
+    "title": "Mesajul lui Zelenski pentru liderii G20 care i-au „răspuns” lui Putin, în Florida",
+    "link": "https://www.digi24.ro/stiri/externe/mesajul-lui-zelenski-pentru-liderii-g20-care-i-au-raspuns-lui-putin-in-florida-4079751"
+   },
+   {
+    "source": "News.ro",
+    "title": "Zelenski le mulţumeşte liderilor G20 care i-au ”răspuns” lui Putin, în Florida, şi au susţinut Ucraina",
+    "link": "https://www.news.ro/externe/zelenski-le-multumeste-liderilor-g20-care-i-au-raspuns-lui-putin-in-florida-si-au-sustinut-ucraina-1922403914002026122223055464"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Putin neagă invadarea Ucrainei și a impus noi condiții de pace la summitul G20: Fără acest lucru, nu se poate”",
+    "link": "https://stirileprotv.ro/stiri/international/putin-neaga-invadarea-ucrainei-si-a-impus-noi-conditii-de-pace-la-summitul-g20-fara-acest-lucru-nu-se-poate.html"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Zelenski, reacție în timpul summitului G20: „Doar presiunea asupra Rusiei poate pune capăt războiului”. Ce i-a transmis lui Putin",
+    "link": "https://www.mediafax.ro/externe/zelenski-reactie-in-timpul-summitului-g20-doar-presiunea-asupra-rusiei-poate-pune-capat-razboiului-ce-i-a-transmis-lui-putin-23859962"
+   },
+   {
+    "source": "Maszol",
+    "title": "A G20-csúcson Putyint sürgették a háború befejezésére, Trump azonban Zelenszkij felelősségét is hangsúlyozta",
+    "link": "https://maszol.ro/kulfold/A-G20-csucson-Putyint-surgettek-a-haboru-befejezesere-Trump-azonban-Zelenszkij-felelosseget-is-hangsulyozta"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Cum l-au confruntat, în sfârșit, liderii Europei pe Putin la summitul G20. Merz a fost cel mai dur",
+    "link": "https://stirileprotv.ro/stiri/international/cum-l-au-confruntat-in-sfarsit-liderii-europei-pe-putin-la-summitul-g20-merz-a-fost-cel-mai-dur.html"
+   },
+   {
+    "source": "Digi24",
+    "title": "Ce a spus Trump la G20 despre cererile lui Zelenski privind încetarea războiului. Impresia cu care au rămas oficialii europeni (WP)",
+    "link": "https://www.digi24.ro/stiri/externe/sua/ce-a-spus-trump-la-g20-despre-cererile-lui-zelenski-privind-incetarea-razboiului-impresia-cu-care-au-ramas-oficialii-europeni-wp-4080021"
+   },
+   {
+    "source": "Transtelex",
+    "title": "Putyin a G20-as csúcson a világ vezetői előtt védte be az ukrajnai háborúját",
+    "link": "https://transtelex.ro/kulfold/2026/12/14/ukrajna-haboru-putyin-g20-gyules-megvedese"
+   }
+  ],
+  "published_at": 1797324617,
+  "title_hu": "Putyin védte háborúját, Trump Zelenszkij követeléseit bírálta a G20-on",
+  "lead_hu": "A miami G20-csúcson több vezető Vlagyimir Putyint tette felelőssé az ukrajnai háború folytatásáért, az orosz elnök viszont önrendelkezési érvekkel indokolta Moszkva fellépését. Donald Trump egy zárt ebéden túl radikálisnak nevezte Volodimir Zelenszkij háborúlezárási követeléseit, majd nyilvánosan azt mondta, mindkét fél közreműködése szükséges.",
+  "content_hu": "• **Európai vezetők Putyint sürgették a háború lezárására** Andy Burnham szerint az orosz elnök képes lenne véget vetni a vérontásnak és tartós fegyverszünetet elérni. Ursula von der Leyen Putyint nevezte a béke akadályának, Mark Carney a területi integritás és a politikai függetlenség tiszteletére emlékeztetett, Giorgia Meloni pedig a konfliktus világgazdaságra és békére gyakorolt súlyos hatásairól beszélt.\n\n• **Merz és Macron is a harcok befejezését sürgette** Friedrich Merz 2027 elejéig várná a háború lezárását, és az orosz katonai veszteségekre is kitért. Emmanuel Macron a szankciók feloldását a háború végéhez kötötte, és a konfliktust a Krím 2014-es annektálásáig vezette vissza.\n\n• **Putyin önrendelkezési érvekkel védte Oroszország fellépését** Az orosz elnök tagadta, hogy invázió történt volna, és az érintett országok önrendelkezési jogára hivatkozott. A békeszerződés előtt az ukrán hatóságok legitimitásának megerősítését, a korábbi összefoglaló szerint pedig az ukrán alkotmánybíróság legitimitásának tisztázását is követelte.\n\n• **Putyin videón csatlakozott, Zelenszkijt nem hívták meg** Az orosz elnök 2019 óta először vett részt G20-as vezetői csúcson, ezúttal videókapcsolaton; Oroszországot személyesen Szergej Lavrov külügyminiszter képviselte. A program módosítása után Putyin hatodikként szólalt fel, és még azelőtt befejezte beszédét, hogy a résztvevők reagálhattak volna.\n\n• **Trump zárt körben túl radikálisnak nevezte Zelenszkij követeléseit** Egy diplomata beszámolója szerint az európai tisztviselők úgy érzékelték, hogy az amerikai elnök inkább az ukrán vezetőt, nem pedig Oroszországot állította be a béke fő akadályaként. Trump nem részletezte, mely követeléseket tartotta túlzónak; később azt mondta, a háború lezárásához mindkét fél részvétele szükséges, és Zelenszkij beleegyezésére is szükség van.\n\n• **Trump az európai vezetők Putyinhoz való eltérő viszonyáról is beszélt** Friedrich Merz kancellárt nem nevezte Putyin tisztelőjének, miközben azt mondta, az európai politikusok között eltérőek az orosz és az ukrán vezető megítélésével kapcsolatos álláspontok.",
+  "title_ro": "Putin și-a apărat războiul, iar Trump a criticat cererile lui Zelenski la G20",
+  "lead_ro": "La summitul G20 de la Miami, mai mulți lideri l-au considerat pe Vladimir Putin responsabil pentru continuarea războiului din Ucraina, în timp ce președintele rus a invocat dreptul la autodeterminare pentru a justifica acțiunile Moscovei. Donald Trump a calificat, la un prânz privat, cererile lui Volodimir Zelenski pentru încheierea conflictului drept prea radicale, afirmând ulterior că sunt necesare contribuția ambelor părți.",
+  "content_ro": "• **Lideri europeni i-au cerut lui Putin să încheie războiul** Andy Burnham a spus că președintele rus ar putea opri vărsarea de sânge și obține un armistițiu durabil. Ursula von der Leyen l-a descris pe Putin drept un obstacol în calea păcii, Mark Carney a invocat respectarea integrității teritoriale și a independenței politice, iar Giorgia Meloni a evidențiat efectele grave ale conflictului asupra economiei mondiale și păcii.\n\n• **Merz și Macron au cerut, de asemenea, oprirea luptelor** Friedrich Merz a indicat începutul anului 2027 drept termen până la care ar trebui să se încheie războiul și a menționat pierderile militare rusești. Emmanuel Macron a legat ridicarea sancțiunilor de încheierea conflictului și a făcut trimitere la anexarea Crimeei din 2014.\n\n• **Putin a justificat acțiunile Rusiei prin dreptul la autodeterminare** Președintele rus a negat că ar fi avut loc o invazie și a invocat dreptul la autodeterminare al țărilor implicate. Înaintea unui acord de pace, a cerut reconfirmarea legitimității autorităților ucrainene; potrivit rezumatului anterior, a solicitat și clarificarea legitimității Curții Constituționale a Ucrainei.\n\n• **Putin a participat prin videoconferință, iar Zelenski nu a fost invitat** Liderul rus a luat parte pentru prima oară din 2019 la un summit al liderilor G20, de această dată de la distanță; Rusia a fost reprezentată la fața locului de ministrul de externe Serghei Lavrov. După modificarea programului, Putin a vorbit al șaselea și și-a încheiat intervenția înainte ca ceilalți participanți să-i poată răspunde.\n\n• **Trump a numit prea radicale cererile lui Zelenski, într-o discuție privată** Potrivit relatării unui diplomat, oficialii europeni au avut impresia că președintele american îl prezenta pe liderul ucrainean, nu Rusia, drept principalul obstacol în calea păcii. Trump nu a precizat la ce cereri se referea; ulterior a spus că încheierea războiului depinde de ambele părți și necesită acordul lui Zelenski.\n\n• **Trump a vorbit și despre diferențele de poziție dintre liderii europeni** El a afirmat că Friedrich Merz nu este un admirator al lui Putin și că politicienii europeni au opinii diferite despre liderii rus și ucrainean."
+ },
+ {
+  "group_id": "group_4f24457efc",
+  "tags": [
+   "nagyszeben",
+   "iskola",
+   "tanar",
+   "diak"
+  ],
+  "category": "Erdély",
+  "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjExJTJGMjk1NTI0OV8yOTU1/MjQ5X21hc2luYS1wb2xpdGllLmpwZyZo/YXNoPTY5NWZkY2E4M2ExZDc5NjVjZmQwOGYxZmU2YTUzMjlh.jpg",
+  "is_synthesized": true,
+  "sources_count": 11,
+  "sources": [
+   {
+    "source": "News.ro",
+    "title": "Incident grav la un colegiu din Sibiu/ O elevă a turnat alcool sanitar pe o profesoară şi a încercat să-i dea foc cu o brichetă pentru grătar/ Eleva a fost imobilizată de către doi colegi",
+    "link": "https://www.news.ro/eveniment/incident-grav-la-un-colegiu-din-sibiu-o-eleva-a-turnat-alcool-sanitar-pe-o-profesoara-si-a-incercat-sa-i-dea-foc-cu-o-bricheta-pentru-gratar-eleva-a-fost-imobilizata-de-catre-doi-colegi-1922405314002026121523054704"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Incident șocant în Sibiu. O elevă ar fi turnat spirt pe o profesoară și ar fi încercat să îi dea foc",
+    "link": "https://www.mediafax.ro/stirile-zilei/incident-socant-in-sibiu-o-eleva-ar-fi-turnat-spirt-pe-o-profesoara-si-ar-fi-incercat-sa-ii-dea-foc-23859663"
+   },
+   {
+    "source": "Digi24",
+    "title": "Incident grav la un liceu din Sibiu. O elevă și-ar fi stropit profesoara cu spirt și ar fi încercat să-i dea foc",
+    "link": "https://www.digi24.ro/stiri/actualitate/incident-grav-la-un-liceu-din-sibiu-o-eleva-si-ar-fi-stropit-profesoara-cu-spirt-si-ar-fi-incercat-sa-i-dea-foc-4078947"
+   },
+   {
+    "source": "Adevărul",
+    "title": "Incident șocant într-o școală din Sibiu: O elevă și-ar fi stropit profesoara cu spirt și ar fi încercat să-i dea foc",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/incident-socant-intr-o-scoala-din-sibiu-o-eleva-2578983.html"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "O elevă de la un colegiu din Sibiu a încercat să incendieze o profesoară",
+    "link": "https://hotnews.ro/o-eleva-de-la-un-colegiu-din-sibiu-a-incercat-sa-incendieze-o-profesoara-2431751"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Incident șocant într-o școală din Sibiu. O elevă ar fi turnat spirt peste o profesoară, apoi a încercat să o incendieze",
+    "link": "https://stirileprotv.ro/stiri/actualitate/incident-socant-intr-o-scoala-din-sibiu-o-eleva-ar-fi-turnat-spirt-peste-o-profesoara-apoi-a-incercat-sa-o-incendieze.html"
+   },
+   {
+    "source": "G4Media",
+    "title": "O elevă de la Colegiul „Gheorghe Lazăr” din Sibiu a turnat spirt pe o profesoară și a încercat să îi dea foc / Doi colegi au imobilizat-o înainte să aprindă flacăra / „Un acces de furie”",
+    "link": "https://www.g4media.ro/o-eleva-de-la-colegiul-gheorghe-lazar-din-sibiu-a-turnat-spirt-pe-o-profesoara-si-a-incercat-sa-ii-dea-foc-doi-colegi-au-imobilizat-o-inainte-sa-aprinda-flacara-un-acces.html"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Ce pedeapsă riscă eleva care a încercat să incendieze o profesoară după ce a stropit-o cu spirt, la un colegiu din Sibiu",
+    "link": "https://stirileprotv.ro/stiri/actualitate/ce-pedeapsa-risca-eleva-care-a-incercat-sa-incendieze-o-profesoara-dupa-ce-a-stropit-o-cu-spirt-la-un-colegiu-din-sibiu.html"
+   },
+   {
+    "source": "Maszol",
+    "title": "Fel akarta gyújtani a tanárát egy szebeni diáklány",
+    "link": "https://maszol.ro/belfold/Fel-akarta-gyujtani-a-tanarat-egy-szebeni-diaklany"
+   },
+   {
+    "source": "Ebihoreanul (Nagyvárad/Bihar)",
+    "title": "O elevă din Sibiu a încercat să-și incendieze profesoara de chimie, doi colegi au reușit s-o oprească",
+    "link": "https://www.ebihoreanul.ro/stiri/o-eleva-din-sibiu-a-incercat-sa-si-incendieze-profesoara-de-chimie-doi-colegi-au-reusit-s-o-opreasca-207371.html"
+   },
+   {
+    "source": "Adevărul",
+    "title": "Eleva de 19 ani care a vrut să dea foc unei profesoare avea rezultate bune la învățătură. Directoarea liceului: „Un copil care nu absentează”",
+    "link": "https://adevarul.ro/stiri-locale/sibiu/eleva-de-19-ani-care-a-vrut-sa-dea-foc-unei-2579148.html"
+   }
+  ],
+  "published_at": 1797324420,
+  "title_hu": "Gyilkossági kísérletként vizsgálják a nagyszebeni tanár elleni támadást",
+  "lead_hu": "Egy 19 éves diáklány fertőtlenítő alkohollal öntötte le 60 éves kémiatanárát a nagyszebeni Gheorghe Lazăr Nemzeti Kollégiumban, majd megpróbálta meggyújtani. Két diák közbelépett; a rendőrség szerint a történtek felvetik a gyilkossági kísérlet gyanúját.",
+  "content_hu": "• **Az eset részletei** December 14-én, körülbelül 12:10-kor a diáklány a tanár után lépett be a terembe, és fertőtlenítő alkohollal öntötte le. A szer a tanárnő szemébe is jutott; két, az első sorokban ülő diák lefogta a lányt, mielőtt tüzet gyújthatott volna.\n\n• **Rendőrségi vizsgálat** A rendőrség az esetet gyilkossági kísérletként is vizsgálja, mivel szerintük a cselekmény kimerítheti ennek a bűncselekménynek a tényállását. A rendőrség tájékoztatása szerint nem érkezett segélyhívás, az ellenőrzéseket pedig a sajtóhírek megjelenése után kezdték meg; az ügyészséghez is eljutott az eset.\n\n• **Eltérő tájékoztatás az értesítésről** Az iskola igazgatója azt közölte, hogy a történtek után értesítették a tanfelügyelőséget és a rendőrséget. A tanfelügyelőség korábbi tájékoztatása szerint viszont az iskola nem jelentette az ügyet a rendőrségnek, mert senki sem sérült meg.\n\n• **A diáklány korábbi iskolai helyzete** Az igazgató szerint a 19 éves tanulónak korábban nem volt fegyelmi ügye, nem érkezett panasz rá, rendszeresen járt órákra és jó eredményeket ért el. A kollégium vezetése a történtek után biztonsági intézkedéseket tett, és saját vizsgálatot is indított.",
+  "title_ro": "Atacul asupra profesoarei din Sibiu este cercetat ca posibilă tentativă de omor",
+  "lead_ro": "O elevă de 19 ani a stropit-o cu alcool sanitar pe profesoara sa de chimie, în vârstă de 60 de ani, la Colegiul Național „Gheorghe Lazăr” din Sibiu, apoi a încercat să-i dea foc. Doi elevi au intervenit, iar polițiștii verifică dacă fapta poate fi încadrată ca tentativă de omor.",
+  "content_ro": "• **Detaliile incidentului** Pe 14 decembrie, în jurul orei 12:10, eleva a intrat în clasă după profesoară și a stropit-o cu alcool sanitar. Substanța a ajuns și în ochii cadrului didactic; doi elevi din primele bănci au imobilizat-o pe tânără înainte să poată aprinde focul.\n\n• **Cercetarea poliției** Polițiștii analizează cazul și din perspectiva unei posibile tentative de omor, considerând că fapta ar putea întruni elementele acestei infracțiuni. Potrivit IPJ, nu a fost înregistrat niciun apel la serviciul de urgență, iar verificările au început după apariția informațiilor în presă; cazul a ajuns și în atenția procurorilor.\n\n• **Relatări diferite despre sesizarea autorităților** Directoarea școlii a afirmat că unitatea a informat inspectoratul școlar și poliția după incident. Într-o informare anterioară, inspectoratul a spus că școala nu sesizase poliția, deoarece nu existau persoane rănite.\n\n• **Situația școlară a elevei** Conform directoarei, tânăra de 19 ani nu avusese incidente disciplinare, nu existaseră reclamații la adresa ei, participa la cursuri și obținea rezultate bune. Conducerea colegiului a luat măsuri de siguranță și a început o verificare internă."
+ },
+ {
+  "group_id": "group_55e59a3aef",
+  "tags": [
+   "kibertamadas",
+   "nasa",
+   "kiberbiztonsag",
+   "microsoft"
+  ],
+  "category": "Általános",
+  "image": "https://www.sfin.ro/wp-content/uploads/2026/12/8118086-mediafax_foto-dpa_hepta-1200x800-1-150x150.jpg",
+  "is_synthesized": true,
+  "sources_count": 5,
+  "sources": [
+   {
+    "source": "Săptămâna Financiară",
+    "title": "NASA și instituții strategice din SUA, printre victimele atacurilor care au exploatat o vulnerabilitate Microsoft IIS",
+    "link": "https://www.sfin.ro/vulnerabilitate-microsoft-iis/"
+   },
+   {
+    "source": "Mediafax",
+    "title": "NASA și instituții nucleare din SUA, vizate de un val de atacuri cibernetice cu AI. Hackerii au exploatat o vulnerabilitate Microsof",
+    "link": "https://www.mediafax.ro/externe/nasa-si-institutii-nucleare-din-sua-vizate-de-un-val-de-atacuri-cibernetice-cu-ai-hackerii-au-exploatat-o-vulnerabilitate-microsof-23859751"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "„Amploare și viteză fără precedent”. Val de atacuri cibernetice cu ajutorul AI asupra a zeci de instituții din SUA",
+    "link": "https://hotnews.ro/amploare-si-viteza-fara-precedent-val-de-atacuri-cibernetice-cu-ajutorul-ai-asupra-a-zeci-de-institutii-din-sua-2431607"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "Un nou atac cibernetic a vizat guvernul american la toate nivelurile sale, folosind AI: „Le permite să acționeze de până la 100 de ori mai rapid”",
+    "link": "https://hotnews.ro/un-nou-atac-cibernetic-a-vizat-guvernul-american-la-toate-nivelurile-sale-folosind-ai-le-permite-sa-actioneze-de-pana-la-100-de-ori-mai-rapid-2431481"
+   },
+   {
+    "source": "Digi24",
+    "title": "Breșă uriașă de securitate în SUA: NASA și alte 80 de agenții federale au fost atacate de hackeri cu ajutorul AI",
+    "link": "https://www.digi24.ro/stiri/externe/sua/bresa-uriasa-de-securitate-in-sua-nasa-si-alte-80-de-agentii-federale-au-fost-atacate-de-hackeri-cu-ajutorul-ai-4080081"
+   }
+  ],
+  "published_at": 1797323646,
+  "title_hu": "Microsoft-hibát kihasználó támadások értek amerikai közintézményeket",
+  "lead_hu": "Mintegy 80 amerikai szövetségi, állami és helyi intézmény kerülhetett célkeresztbe egy Microsoft IIS-hibát kihasználó kibertámadási hullámban. Biztonsági cégek több mint 300 lehetséges áldozattal számolnak; a Microsoft december 8-án és 10-én adott ki javításokat az érintett hibákra.",
+  "content_hu": "• **Az érintett szervezetek** A vizsgált adatok mintegy 80 amerikai szövetségi, állami és helyi intézményt érintenek. A felsorolásban a NASA, az Energiaügyi Minisztérium, az Amerikai Szabadalmi és Védjegyhivatal, a Nemzeti Parkszolgálat, szövetségi bíróságok, az Oak Ridge-i Nemzeti Laboratórium és a nevadai egykori atomkísérleti telep is szerepel.\n\n• **A támadások módszere** A hackerek a Microsoft Internet Information Services (IIS) nemrég azonosított sérülékenységét használták ki; ezt a szoftvert weboldalak és online szolgáltatások működtetésére alkalmazzák. A Microsoft december 8-án, majd 10-én is biztonsági javításokat tett közzé kritikus IIS-hibákra.\n\n• **A lehetséges áldozatok száma** A SocRadar és a Hudson Rock becslése szerint a két támadó tevékenysége több mint 300 szervezetet érinthetett. A feltárásban a SocRadar mellett a Hudson Rock és a brit Infrawatch is részt vett, miután a hackerek véletlenül hozzáférhetővé tették infrastruktúrájukat és műveleti naplóikat.\n\n• **A NASA-t érintő információk** A vizsgált feljegyzések alapján a támadók bejelentkezési adatokat és e-mail-fiókokhoz kötődő fájlokat szerezhettek meg a NASA rendszeréből. Az űrügynökség nem kívánt nyilatkozni az ügyről.\n\n• **Hatósági intézkedések** Az amerikai Energiaügyi Minisztérium a rendszerei védelmére és a gyanús tevékenység vizsgálatára is lépéseket tett. Kentucky illetékesei megerősítették, hogy az érintett szervert azonnal elkülönítették.\n\n• **A mesterséges intelligencia szerepe** Huzeyfe Onal, a SocRadar vezetője szerint a mesterséges intelligencia akár százszorosára is gyorsíthatja a támadók munkáját. A behatolások tényleges kiterjedése és következményei egyelőre nem ismertek.",
+  "title_ro": "Atacuri asupra unor instituții americane prin exploatarea unei vulnerabilități Microsoft",
+  "lead_ro": "Aproximativ 80 de instituții federale, statale și locale din SUA ar fi fost vizate într-o serie de atacuri care au exploatat o vulnerabilitate Microsoft IIS. Companii de securitate estimează că numărul organizațiilor potențial afectate depășește 300, iar Microsoft a publicat remedieri pe 8 și 10 decembrie.",
+  "content_ro": "• **Instituțiile vizate** Datele analizate indică aproximativ 80 de organizații publice federale, statale și locale din SUA. Printre acestea se numără NASA, Departamentul Energiei, Oficiul pentru Brevete și Mărci, Serviciul Parcurilor Naționale, instanțe federale, Laboratorul Național Oak Ridge și fostul poligon de teste nucleare din Nevada.\n\n• **Metoda folosită** Hackerii au exploatat o vulnerabilitate identificată recent în Microsoft Internet Information Services (IIS), software utilizat pentru găzduirea site-urilor și a serviciilor online. Microsoft a publicat remedieri pentru vulnerabilități critice IIS pe 8 și 10 decembrie.\n\n• **Numărul posibil de victime** SocRadar și Hudson Rock estimează că activitatea celor doi atacatori ar fi putut afecta peste 300 de organizații. SocRadar, Hudson Rock și compania britanică Infrawatch au identificat operațiunile după ce hackerii și-au expus accidental infrastructura și jurnalele de activitate.\n\n• **Date legate de NASA** Înregistrările analizate sugerează că atacatorii ar fi obținut date de autentificare și fișiere asociate unor conturi de e-mail din sistemele NASA. Agenția spațială nu a oferit un comentariu.\n\n• **Măsurile autorităților** Departamentul Energiei al SUA a luat măsuri pentru protejarea sistemelor și verificarea activității suspecte. Autoritățile din Kentucky au confirmat că serverul afectat a fost izolat imediat.\n\n• **Rolul inteligenței artificiale** Huzeyfe Onal, directorul SocRadar, a declarat că inteligența artificială ar putea spori de până la o sută de ori viteza de lucru a atacatorilor. Amploarea și efectele totale ale intruziunilor nu sunt încă stabilite."
+ },
+ {
+  "group_id": "group_7dc0c3171f",
+  "tags": [
+   "nyugdij",
+   "nyugdijemeles",
+   "sorin-grindeanu",
+   "romania"
+  ],
+  "category": "Általános",
+  "image": "https://www.mediafax.ro/wp-content/uploads/2026/09/8067735-mediafax_foto-alexandru_dobre-1024x683.jpg",
+  "is_synthesized": true,
+  "sources_count": 4,
+  "sources": [
+   {
+    "source": "News.ro",
+    "title": "Sorin Grindeanu: În această seară, a fost pusă în transparenţă ordonanţa care prevede indexarea pensiilor cu 7.3%. Valoarea punctului de referinţă va creşte la 87 de lei în 2027, exact cât prevede legea",
+    "link": "https://www.news.ro/politic-intern/sorin-grindeanu-in-aceasta-seara-a-fost-pusa-in-transparenta-ordonanta-care-prevede-indexarea-pensiilor-cu-7-3-valoarea-punctului-de-referinta-va-creste-la-87-de-lei-in-2027-exact-cat-prevede-legea-1922404814312026121823055070"
+   },
+   {
+    "source": "Mediafax",
+    "title": "„Am promis, ne-am luptat, am reușit!” – Grindeanu, despre majorarea pensiilor",
+    "link": "https://www.mediafax.ro/politic/am-promis-ne-am-luptat-am-reusit-grindeanu-despre-majorarea-pensiilor-23859810"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Cum motivează guvernul Luca Niculescu indexarea pensiilor după doi ani de înghețare. Argumentele din OUG",
+    "link": "https://stirileprotv.ro/stiri/politic/cum-motiveaza-guvernul-luca-niculescu-indexarea-pensiilor-dupa-doi-ani-de-inghetare-argumentele-din-oug.html"
+   },
+   {
+    "source": "Săptămâna Financiară",
+    "title": "Indexarea pensiilor cu 7,3%, inclusă în proiectul de ordonanță. Grindeanu: punctul de referință ajunge la 87 de lei în 2027",
+    "link": "https://www.sfin.ro/indexarea-pensiilor-73/"
+   }
+  ],
+  "published_at": 1797322976,
+  "title_hu": "2027-től 7,3 százalékkal emelkedhetnek a nyugdíjak",
+  "lead_hu": "A nyugdíjak 2027. január 1-jétől tervezett, 7,3 százalékos emeléséről szóló rendelettervezet átláthatósági eljárásra került. Sorin Grindeanu szerint a referenciaérték 87 lejre nőhet; az intézkedés a minimális és a katonai nyugdíjakat is érinti.",
+  "content_hu": "• **A tervezet átláthatósági eljárásra került:** Sorin Grindeanu PSD-elnök közlése szerint hétfő este nyilvánosságra hozták a nyugdíjak 2027. január 1-jétől tervezett, 7,3 százalékos indexálásáról szóló rendelettervezetet.\n\n• **A referenciaérték 87 lejre emelkedhet:** Grindeanu szerint 2027-ben ennyi lehet a törvényben meghatározott érték. Az emelés a minimális és a katonai nyugdíjakra is kiterjedne.\n\n• **A kormány a vásárlóerő csökkenésével indokolja az emelést:** A nyugdíjak és a nyugdíjasok szociális juttatása 2025-ben és 2026-ban a 2024-es szinten maradt. A referenciaérték 81 lej, a szociális juttatás 1281 lej volt; az árak és az alapvető kiadások növekedése csökkentette a nyugdíjasok vásárlóerejét.\n\n• **A kis jövedelmű idősek különösen érintettek:** Az indoklás a szegénység és a társadalmi kirekesztettség kockázatát emeli ki, különösen a nők és a vidéken élők körében. 2026 szeptemberében 850 368 ember, a nyugdíjasok mintegy 18 százaléka kapott szociális nyugdíjas-juttatást.\n\n• **Az intézkedés tartós emelésként szerepel:** Grindeanu a rendszeres indexálást az egyszeri, havi 100 lejes támogatástól különböző megoldásként jellemezte. A munkaügyi és a pénzügyi tárca együttműködött a tervezet kidolgozásában.",
+  "title_ro": "Pensiile ar putea crește cu 7,3% din 2027",
+  "lead_ro": "Proiectul de ordonanță privind indexarea pensiilor cu 7,3% de la 1 ianuarie 2027 a fost pus în transparență. Potrivit lui Sorin Grindeanu, punctul de referință ar urma să ajungă la 87 de lei, iar majorarea ar viza și pensiile minime și militare.",
+  "content_ro": "• **Proiectul a fost pus în transparență:** Sorin Grindeanu, liderul PSD, a anunțat luni seară publicarea proiectului de ordonanță care prevede indexarea pensiilor cu 7,3% de la 1 ianuarie 2027.\n\n• **Punctul de referință ar putea ajunge la 87 de lei:** Grindeanu a precizat că aceasta este valoarea prevăzută de lege pentru 2027. Majorarea ar urma să se aplice și pensiilor minime și militare.\n\n• **Guvernul invocă scăderea puterii de cumpărare:** Pensiile și indemnizația socială pentru pensionari au fost menținute în 2025 și 2026 la nivelul din 2024. Punctul de referință a rămas la 81 de lei, iar indemnizația socială la 1.281 de lei; creșterea prețurilor și a cheltuielilor de bază a redus puterea de cumpărare a pensionarilor.\n\n• **Persoanele vârstnice cu venituri mici sunt considerate mai vulnerabile:** Nota de fundamentare menționează riscul de sărăcie și excluziune socială, mai ales în cazul femeilor și al populației din mediul rural. În septembrie 2026, 850.368 de persoane, aproximativ 18% dintre pensionari, primeau indemnizația socială pentru pensionari.\n\n• **Măsura este prezentată ca o majorare permanentă:** Grindeanu a diferențiat indexarea de acordarea unui ajutor lunar de 100 de lei. Ministerele Muncii și Finanțelor au colaborat la elaborarea proiectului."
+ },
+ {
   "group_id": "group_71846704e5",
   "tags": [
    "eurobankjegy",
@@ -325,196 +850,6 @@
   "content_ro": "• **Golurile finalei:** Al-Sadd s-a impus luni seara cu 2-0 în fața lui Al-Rayyan. Jassem Gaber Abdulsallam a marcat în propria poartă în minutul 22, iar Yusuf Abdurisag a stabilit scorul în primul minut al prelungirilor primei reprize.\n\n• **Primul trofeu al lui Lucescu la Al-Sadd:** Numit la echipă în vara lui 2026, antrenorul român a câștigat prima competiție alături de clubul qatarez. El a descris victoria drept un moment deosebit pentru staff și jucători și a dedicat trofeul suporterilor.\n\n• **Un succes anterior în Qatar:** În sezonul 2012–2013, Lucescu a câștigat Cupa Ligii din Qatar ca antrenor al formației El Jaish.\n\n• **Al doilea titlu consecutiv și al zecelea în total:** Al-Sadd și-a apărat trofeul și a ajuns la zece victorii în Cupa Qatarului. Echipa își poate concentra acum eforturile asupra campionatului, unde Al-Rayyan este una dintre principalele contracandidate.\n\n• **Pregătirea pentru finală:** Lucescu a spus că echipa s-a pregătit temeinic și a anticipat dificultatea confruntării cu un adversar puternic."
  },
  {
-  "group_id": "group_38f0008fb2",
-  "tags": [
-   "g20",
-   "ukrajna",
-   "donald-trump",
-   "orosz-ukran-haboru"
-  ],
-  "category": "Általános",
-  "image": "http://i0.1616.ro/media/2/2701/33639/23055024/1/g20-miami-trump-national-doral-reut-lef.jpg?width=800",
-  "is_synthesized": true,
-  "sources_count": 8,
-  "sources": [
-   {
-    "source": "Adevărul",
-    "title": "A început Summitul G20 în Florida. Serghei Lavrov, absent de la fotografia de grup",
-    "link": "https://adevarul.ro/stiri-externe/in-lume/a-inceput-summitul-g20-in-florida-serghei-lavrov-2579049.html"
-   },
-   {
-    "source": "News.ro",
-    "title": "Summitul G20 de la terenul de golf Trump National Doral începe cu o fotografoe de familie fără Lavorv",
-    "link": "https://www.news.ro/externe/summitul-g20-de-la-terenul-de-golf-trump-national-doral-incepe-cu-o-fotografoe-de-familie-fara-lavorv-1922402614002026121823055024"
-   },
-   {
-    "source": "HotNews.ro",
-    "title": "Trump deschide cu fast, pe terenul de golf, summitul G20 de la Miami. Fără Lavrov la fotografia de grup inaugurală",
-    "link": "https://hotnews.ro/trump-deschide-cu-fast-pe-terenul-de-golf-summitul-g20-de-la-miami-fara-lavrov-la-fotografia-de-grup-inaugurala-2431996"
-   },
-   {
-    "source": "ProTV Stiri",
-    "title": "Summitul G20 a început la Miami, pe fondul tensiunilor privind Ucraina. Premierul britanic îl va confrunta direct pe Putin",
-    "link": "https://stirileprotv.ro/stiri/international/summitul-g20-a-inceput-la-miami-pe-fondul-tensiunilor-privind-ucraina-premierul-britanic-il-va-confrunta-direct-pe-putin.html"
-   },
-   {
-    "source": "Ziarul Financiar",
-    "title": "Europa de Est are pentru prima dată un reprezentant la summitul G20: Polonia, prin preşedintele Karol Nawrocki, invitat de Donald Trump la Miami. Liderul polonez s-a dus în America însoţit de mai mulţi antreprenori locali",
-    "link": "https://www.zf.ro/business-international/europa-est-prima-data-reprezentant-summitul-g20-polonia-presedintele-karol-nawrocki-invitat-donald-trump-miami-liderul-polonez-s-dus-america-insotit-multi-antreprenori-locali-23304518"
-   },
-   {
-    "source": "Ziarul Financiar",
-    "title": "A început summitul G20 de la Miami, care se desfăşoară pe terenul de golf al lui Trump. Preşedintele SUA, flancat de Erdogan şi Xi Jinping",
-    "link": "https://www.zf.ro/business-international/a-inceput-summitul-g20-de-la-miami-care-se-desfasoara-pe-terenul-de-golf-al-lui-trump-presedintele-sua-flancat-de-erdogan-si-xi-jinping-23304483"
-   },
-   {
-    "source": "Săptămâna Financiară",
-    "title": "La G20, SUA și Europa adoptă poziții diferite privind Ucraina: Trump cere implicarea ambelor părți, iar europenii îl critică pe Putin",
-    "link": "https://www.sfin.ro/sua-europa-ucraina/"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Summitul G20 scoate la iveală divergențele dintre SUA și Europa privind Ucraina, în timp ce liderii europeni îl confruntă pe Putin",
-    "link": "https://www.mediafax.ro/externe/summitul-g20-scoate-la-iveala-divergentele-dintre-sua-si-europa-privind-ucraina-in-timp-ce-liderii-europeni-il-confrunta-pe-putin-23860010"
-   }
-  ],
-  "published_at": 1797318294,
-  "title_hu": "Eltérő amerikai és európai álláspontok rajzolódtak ki a G20-csúcson Ukrajnáról",
-  "lead_hu": "A december 14-én, a Miami melletti Trump National Doralban kezdődő G20-találkozón Donald Trump szerint Oroszországnak és Ukrajnának is tennie kell a háború lezárásáért. Több európai vezető ezzel szemben Vlagyimir Putyint szólította fel a harcok befejezésére, és elutasította az orosz elnök érveit.",
-  "content_hu": "• **A háború lezárásáról eltérő vélemények hangzottak el** Donald Trump úgy vélte, Moszkvának és Kijevnek egyaránt részt kell vállalnia a konfliktus lezárásában. Azt állította, hogy a felek közel állhatnak a megállapodáshoz, de részleteket nem közölt az esetleges előrelépésről.\n\n• **Putyin videón vett részt a találkozón** Az orosz elnök december 14-én, Moszkvából kapcsolódott be. Bírálta a nyugati szankciókat, tagadta, hogy Oroszország inváziót indított volna, és azt mondta, Ukrajnában még a békemegállapodás előtt választást kell tartani.\n\n• **Több európai vezető Putyint tette felelőssé** Andy Burnham brit miniszterelnök az ukrajnai támogatás folytatásáról beszélt, és felidézte, hogy Volodimir Zelenszkij többször is tűzszünetet javasolt. Burnham szerint jelenleg Putyin képes megállítani a harcokat. Azt is állította, hogy az orosz veszteségek száma az előző két hónapban elérte a 120 ezret, miközben Oroszország idén csak csekély területi nyereséget szerzett.\n\n• **Macron és von der Leyen is bírálta az orosz elnököt** Emmanuel Macron szerint a nyugati korlátozások feloldása attól függ, hogy Oroszország befejezi-e a háborút. Ursula von der Leyen közvetlenül Putyint nevezte meg a konfliktus elindítójaként.\n\n• **Merz Lavrovot és Putyin távozását is szóvá tette** Friedrich Merz német kancellár bírálta Szergej Lavrov orosz külügyminisztert, és úgy értékelte, hogy Putyin időt próbál nyerni azzal, hogy a többi résztvevő válaszainak meghallgatása nélkül bontotta a videókapcsolatot.\n\n• **A találkozón Lengyelország elnöke is jelen volt** Karol Nawrocki Donald Trump meghívására érkezett a kétnapos csúcsra, lengyel vállalkozók kíséretében. Szergej Lavrov képviselte Oroszországot, de nem állt be a nyitó csoportképhez.\n\n• **A házigazda golfklubja adott otthont a csúcsnak** A G20-találkozót a Miami közelében fekvő Trump National Doral golfkomplexumban rendezték meg. Hszi Csin-pinget és Recep Tayyip Erdoğant Trump a golfpályán fogadta; a klub területén egy aranyszínű, felemelt öklű Trump-szobor is látható volt.",
-  "title_ro": "Poziții diferite ale SUA și Europei privind Ucraina, la summitul G20",
-  "lead_ro": "La reuniunea G20 începută pe 14 decembrie la Trump National Doral, lângă Miami, Donald Trump a susținut că atât Rusia, cât și Ucraina trebuie să contribuie la încheierea războiului. Mai mulți lideri europeni i-au cerut lui Vladimir Putin să oprească luptele și au respins argumentele președintelui rus.",
-  "content_ro": "• **Participanții au prezentat opinii diferite despre încheierea războiului** Donald Trump a afirmat că Moscova și Kievul trebuie să se implice deopotrivă în găsirea unei soluții. El a spus că părțile ar putea fi aproape de un acord, fără să ofere detalii despre un posibil progres.\n\n• **Putin a participat prin videoconferință** Președintele rus s-a conectat din Moscova pe 14 decembrie. A criticat sancțiunile occidentale, a negat că Rusia ar fi lansat o invazie și a susținut că Ucraina trebuie să organizeze alegeri înaintea unui acord de pace.\n\n• **Mai mulți lideri europeni l-au făcut responsabil pe Putin** Premierul britanic Andy Burnham a reafirmat sprijinul pentru Ucraina și a amintit că Volodimir Zelenski a propus de mai multe ori un armistițiu. Burnham a spus că Putin este cel care poate opri în prezent luptele. El a mai susținut că pierderile Rusiei din ultimele două luni au ajuns la 120.000 de morți și răniți, în timp ce câștigurile teritoriale din acest an au fost reduse.\n\n• **Macron și von der Leyen au criticat, la rândul lor, conducerea rusă** Emmanuel Macron a declarat că sancțiunile occidentale pot fi ridicate dacă Rusia pune capăt războiului. Ursula von der Leyen l-a indicat direct pe Putin drept inițiator al conflictului.\n\n• **Merz a criticat atât plecarea lui Putin, cât și prezența lui Lavrov** Cancelarul german Friedrich Merz l-a criticat pe ministrul rus de Externe, Serghei Lavrov, și a spus că Putin încearcă să câștige timp după ce a întrerupt legătura video fără să asculte răspunsurile celorlalți participanți.\n\n• **Președintele Poloniei a participat la reuniune** Karol Nawrocki a venit la summitul de două zile la invitația lui Donald Trump, însoțit de antreprenori polonezi. Rusia a fost reprezentată de Serghei Lavrov, care nu a participat la fotografia de grup de la începutul reuniunii.\n\n• **Summitul a avut loc la clubul de golf al gazdei** Reuniunea G20 s-a desfășurat la complexul Trump National Doral, în apropiere de Miami. Trump i-a întâmpinat pe Xi Jinping și Recep Tayyip Erdoğan pe terenul de golf; în incinta clubului se afla și o statuie aurie a lui Trump, cu pumnul ridicat."
- },
- {
-  "group_id": "group_eab4e1ce9c",
-  "tags": [
-   "putyin",
-   "zelenszkij",
-   "g20",
-   "ukrajna",
-   "orosz-ukran-haboru"
-  ],
-  "category": "Általános",
-  "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNzAwMl8zMTI3/MDAyX3ZvbG9kaW1pci16ZWxlbnNraS1w/cm9maW1lZGlhLmpwZyZoYXNoPTFmMmVm/ZjRjYzFiNjllMDZhNzcwMGM2MzFjMjViZDBm.jpg",
-  "is_synthesized": true,
-  "sources_count": 21,
-  "sources": [
-   {
-    "source": "News.ro",
-    "title": "Von der Leyen îl întreabă pe Putin, la G20 în Florida, de ce nu pune capăt ”azi” Războiului din Ucraina şi-l acuză că se opune păcii în Ucraina",
-    "link": "https://www.news.ro/externe/von-der-leyen-il-intreaba-pe-putin-la-g20-in-florida-de-ce-nu-pune-capat-azi-razboiului-din-ucraina-si-l-acuza-ca-se-opune-pacii-in-ucraina-1922405814172026122023055214"
-   },
-   {
-    "source": "ProTV Stiri",
-    "title": "Liderii europeni îi cer lui Putin să negocieze încheierea războiului. Merz acuză Moscova că încearcă să evite negocierile",
-    "link": "https://stirileprotv.ro/stiri/international/liderii-europeni-ii-cer-lui-putin-sa-negocieze-incheierea-razboiului-merz-acuza-moscova-ca-incearca-sa-evite-negocierile.html"
-   },
-   {
-    "source": "RFI România",
-    "title": "Premierul britanic i-a cerut lui Putin, la summitul G20, să oprească Războiul ”ilegal” din Ucraina ”acum”",
-    "link": "https://www.rfi.fr/ro/interna%C5%A3ional/20261214-premierul-britanic-i-a-cerut-lui-putin-la-summitul-g20-s%C4%83-opreasc%C4%83-r%C4%83zboiul-ilegal-din-ucraina-acum"
-   },
-   {
-    "source": "News.ro",
-    "title": "Meloni îi cere lui Putin, la G20, ”să vină în sfârşit la masa negocierilor” pentru ca ”să pună capăt” Războiului din Ucraina. ”Chiar a fost o invazie”, îi replică ea",
-    "link": "https://www.news.ro/externe/meloni-ii-cere-lui-putin-la-g20-sa-vina-in-sfarsit-la-masa-negocierilor-pentru-ca-sa-puna-capat-razboiului-din-ucraina-chiar-a-fost-o-invazie-ii-replica-ea-1922405014212026122023055208"
-   },
-   {
-    "source": "News.ro",
-    "title": "Burnham îi cere lui Putin, la G20, să oprească Războiul ”ilegal” din Ucraina ”acum”. Putin îşi apără ofensiva, de la Valdai. ”Nu este vorba despre o invazie”, ci despre respectarea ”drepturilor legitime ale popoarelor care îşi exercită dreptul la autoapăr",
-    "link": "https://www.news.ro/externe/burnham-ii-cere-putin-g20-opreasca-razboiul-ilegal-ucraina-acum-putin-isi-apara-ofensiva-valdai-vorba-invazie-ci-respectarea-drepturilor-legitime-popoarelor-isi-exercita-dreptul-autoaparare-1922404414132026121923055119"
-   },
-   {
-    "source": "News.ro",
-    "title": "Macron îi cere lui Putin să pună capăt Războiului din Ucraina, dacă vrea să fie ridicate sancţiunile impuse Rusiei. El sugerează ca armistiţiile de sărbători ”să devină un armistiţiu”",
-    "link": "https://www.news.ro/externe/macron-ii-cere-lui-putin-sa-puna-capat-razboiului-din-ucraina-daca-vrea-sa-fie-ridicate-sanctiunile-impuse-rusiei-el-sugereaza-ca-armistitiile-de-sarbatori-sa-devina-un-armistitiu-1922400314282026122223055318"
-   },
-   {
-    "source": "Digi24",
-    "title": "Prima reacție a Ucrainei după ce Putin a spus că nu a invadat-o",
-    "link": "https://www.digi24.ro/stiri/externe/prima-reactie-a-ucrainei-dupa-ce-putin-a-spus-ca-nu-a-invadat-o-4079611"
-   },
-   {
-    "source": "HotNews.ro",
-    "title": "Putin neagă, la summitul G20, că a invadat Ucraina. Ce „drepturi legitime” a invocat",
-    "link": "https://hotnews.ro/putin-neaga-la-summitul-g20-ca-a-invadat-ucraina-invoca-drepturile-legitime-la-autodeterminare-2432103"
-   },
-   {
-    "source": "News.ro",
-    "title": "Dacă Ucraina este pregătită pentru pace, autorităţile ucrainene trebuie să-şi confirme legitimitatea, a cerut Putin la G20, de la Valdai - Tass",
-    "link": "https://www.news.ro/externe/daca-ucraina-este-pregatita-pentru-pace-autoritatile-ucrainene-trebuie-sa-si-confirme-legitimitatea-a-cerut-putin-la-g20-de-la-valdai-tass-1922404814452026122123055284"
-   },
-   {
-    "source": "News.ro",
-    "title": "Zelenski le mulţumeşte liderilor G20 care i-au ”răspuns” lui Putin, în Florida, şi au susţinut Ucraina",
-    "link": "https://www.news.ro/externe/zelenski-le-multumeste-liderilor-g20-care-i-au-raspuns-lui-putin-in-florida-si-au-sustinut-ucraina-1922403914122026122223055464"
-   },
-   {
-    "source": "ProTV Stiri",
-    "title": "Cum justifică Vladimir Putin războiul din Ucraina în fața liderilor la summitul G20: „E consacrat în dreptul internațional”",
-    "link": "https://stirileprotv.ro/stiri/international/cum-justifica-vladimir-putin-razboiul-din-ucraina-in-fata-liderilor-la-summitul-g20-e-consacrat-in-dreptul-international.html"
-   },
-   {
-    "source": "G4Media",
-    "title": "Confruntare la summitul G20 de la Miami / Putin susține că nu a invadat Ucraina, Meloni îi răspunde: „A avut loc o invazie pe care continuăm să o condamnăm. Suntem de partea Ucrainei”",
-    "link": "https://www.g4media.ro/confruntare-la-summitul-g20-de-la-miami-putin-sustine-ca-nu-a-invadat-ucraina-meloni-ii-raspunde-a-avut-loc-o-invazie-pe-care-continuam-sa-o-condamnam-suntem-de-partea-ucrainei.html"
-   },
-   {
-    "source": "Adevărul",
-    "title": "Putin a vorbit la summitul G20. Condiție pusă pentru un acord de pace cu Ucraina: „Actuala conducere trebuie să-și confirme legitimitatea”",
-    "link": "https://adevarul.ro/stiri-externe/rusia/putin-a-vorbit-la-summitul-g20-conditie-pusa-2579104.html"
-   },
-   {
-    "source": "News.ro",
-    "title": "Sîbiga denunţă ”minciunile” lui Putin la G20 în Florida. ”Cu cât mai mult este normalizat acest criminal, cu atât devine mai arogant”",
-    "link": "https://www.news.ro/externe/sibiga-denunta-minciunile-lui-putin-la-g20-in-florida-cu-cat-mai-mult-este-normalizat-acest-criminal-cu-atat-devine-mai-arogant-1922401314092026122223055404"
-   },
-   {
-    "source": "News.ro",
-    "title": "Macron îi cere lui Putin să pună capăt Războiului din Ucraina, dacă vrea să fie ridicate sancţiunile impuse Rusiei. El sugerează ca armistiţiile de sărbători ”să devină un armistiţiu”",
-    "link": "https://www.news.ro/externe/macron-ii-cere-lui-putin-sa-puna-capat-razboiului-din-ucraina-daca-vrea-sa-fie-ridicate-sanctiunile-impuse-rusiei-el-sugereaza-ca-armistitiile-de-sarbatori-sa-devina-un-armistitiu-1922400314002026122223055318"
-   },
-   {
-    "source": "Digi24",
-    "title": "Mesajul lui Zelenski pentru liderii G20 care i-au „răspuns” lui Putin, în Florida",
-    "link": "https://www.digi24.ro/stiri/externe/mesajul-lui-zelenski-pentru-liderii-g20-care-i-au-raspuns-lui-putin-in-florida-4079751"
-   },
-   {
-    "source": "News.ro",
-    "title": "Zelenski le mulţumeşte liderilor G20 care i-au ”răspuns” lui Putin, în Florida, şi au susţinut Ucraina",
-    "link": "https://www.news.ro/externe/zelenski-le-multumeste-liderilor-g20-care-i-au-raspuns-lui-putin-in-florida-si-au-sustinut-ucraina-1922403914002026122223055464"
-   },
-   {
-    "source": "ProTV Stiri",
-    "title": "Putin neagă invadarea Ucrainei și a impus noi condiții de pace la summitul G20: Fără acest lucru, nu se poate”",
-    "link": "https://stirileprotv.ro/stiri/international/putin-neaga-invadarea-ucrainei-si-a-impus-noi-conditii-de-pace-la-summitul-g20-fara-acest-lucru-nu-se-poate.html"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Zelenski, reacție în timpul summitului G20: „Doar presiunea asupra Rusiei poate pune capăt războiului”. Ce i-a transmis lui Putin",
-    "link": "https://www.mediafax.ro/externe/zelenski-reactie-in-timpul-summitului-g20-doar-presiunea-asupra-rusiei-poate-pune-capat-razboiului-ce-i-a-transmis-lui-putin-23859962"
-   },
-   {
-    "source": "Maszol",
-    "title": "A G20-csúcson Putyint sürgették a háború befejezésére, Trump azonban Zelenszkij felelősségét is hangsúlyozta",
-    "link": "https://maszol.ro/kulfold/A-G20-csucson-Putyint-surgettek-a-haboru-befejezesere-Trump-azonban-Zelenszkij-felelosseget-is-hangsulyozta"
-   },
-   {
-    "source": "ProTV Stiri",
-    "title": "Cum l-au confruntat, în sfârșit, liderii Europei pe Putin la summitul G20. Merz a fost cel mai dur",
-    "link": "https://stirileprotv.ro/stiri/international/cum-l-au-confruntat-in-sfarsit-liderii-europei-pe-putin-la-summitul-g20-merz-a-fost-cel-mai-dur.html"
-   }
-  ],
-  "published_at": 1797317880,
-  "title_hu": "Európai vezetők sürgették Putyint a háború lezárására a G20-csúcson",
-  "lead_hu": "A miami G20-találkozón több európai vezető is arra szólította fel Vlagyimir Putyint, hogy vessen véget az ukrajnai háborúnak. Donald Trump ezzel szemben azt hangsúlyozta, hogy a tűzszünethez Volodimir Zelenszkij beleegyezésére is szükség van.",
-  "content_hu": "• **Európai vezetők bírálták Moszkvát** Andy Burnham brit vezető szerint Putyin képes lenne megállítani a vérontást és tartós fegyvernyugvást teremteni. Mark Carney kanadai miniszterelnök az ENSZ Alapokmányában rögzített területi integritás és politikai függetlenség tiszteletére emlékeztetett, Giorgia Meloni olasz kormányfő pedig a világgazdaságot és a békét sújtó legsúlyosabb csapások egyikének nevezte az inváziót.\n\n• **Merz és Macron is a háború befejezésére szólított fel** Friedrich Merz német kancellár 2027 elejéig várná a harcok lezárását, és az orosz katonai veszteségekre is felhívta a figyelmet. Emmanuel Macron francia elnök szerint a szankciók feloldásához vezető út a háború befejezése; a konfliktust a Krím 2014-es orosz annektálásáig visszanyúló agresszióként írta le.\n\n• **Von der Leyen Putyint tette felelőssé a béke akadályozásáért** Az Európai Bizottság elnöke az orosz elnököt nevezte a béke útjában álló félnek, és arra emlékeztetett, hogy Oroszország kezdte a háborút, amelyet bármikor leállíthatna.\n\n• **Trump szerint Zelenszkij beleegyezése is kell** Az amerikai elnök nem osztotta azt az álláspontot, hogy a háború lezárása kizárólag Putyin döntésén múlik. Úgy vélte, az ukrán elnöknek is el kell fogadnia a tűzszüneti megállapodást.\n\n• **Putyin a program módosítása után hatodikként szólalt fel** Az orosz elnök videókapcsolaton vett részt a csúcson, és a beszámoló szerint még azelőtt befejezte felszólalását, hogy a többi résztvevő reagálhatott volna az állításaira. Zelenszkijt nem hívták meg a találkozóra; Putyin a békemegállapodás előtt az ukrán alkotmánybíróság legitimitásának tisztázását is követelte.",
-  "title_ro": "Liderii europeni i-au cerut lui Putin să încheie războiul la summitul G20",
-  "lead_ro": "La reuniunea G20 de la Miami, mai mulți lideri europeni i-au cerut lui Vladimir Putin să pună capăt războiului din Ucraina. Donald Trump a susținut, în schimb, că pentru un armistițiu este nevoie și de acordul lui Volodimir Zelenski.",
-  "content_ro": "• **Liderii europeni au criticat Moscova** Andy Burnham, liderul britanic, a afirmat că Putin poate opri vărsarea de sânge și poate asigura un armistițiu durabil. Premierul canadian Mark Carney a invocat principiile Cartei ONU privind integritatea teritorială și independența politică, iar șefa guvernului italian, Giorgia Meloni, a descris invazia drept una dintre cele mai grave lovituri date economiei mondiale și păcii.\n\n• **Merz și Macron au cerut încheierea războiului** Cancelarul german Friedrich Merz a cerut oprirea luptelor până la începutul anului 2027 și a atras atenția asupra pierderilor militare rusești. Președintele francez Emmanuel Macron a spus că ridicarea sancțiunilor presupune încetarea războiului și a descris conflictul ca pe o agresiune care datează de la anexarea Crimeei de către Rusia, în 2014.\n\n• **Von der Leyen l-a indicat pe Putin drept obstacol în calea păcii** Președinta Comisiei Europene l-a prezentat pe liderul rus drept partea care împiedică pacea și a amintit că Rusia a început războiul, pe care îl poate opri oricând.\n\n• **Trump a spus că este necesar și acordul lui Zelenski** Președintele american nu a susținut ideea că oprirea războiului depinde doar de decizia lui Putin. În opinia sa, și președintele ucrainean trebuie să accepte un acord de încetare a focului.\n\n• **Putin a vorbit al șaselea, după schimbarea programului** Președintele rus a participat la summit prin videoconferință și, potrivit relatărilor, și-a încheiat intervenția înainte ca ceilalți participanți să poată răspunde afirmațiilor sale. Zelenski nu a fost invitat la reuniune; Putin a cerut și clarificarea legitimității Curții Constituționale a Ucrainei înaintea unui acord de pace."
- },
- {
   "group_id": "group_30d3f172c1",
   "tags": [
    "romania",
@@ -705,73 +1040,6 @@
   "title_ro": "Trump spune că Turcia ar putea renunța la sistemele S-400 și cumpăra avioane F-35",
   "lead_ro": "Donald Trump a afirmat că Ankara a acceptat să respecte cerințele americane privind sistemele rusești S-400. Președintele SUA a spus că Turcia dorește să cumpere un număr mare de avioane F-35, iar discuțiile dintre cele două țări continuă.",
   "content_ro": "• **Negocieri în desfășurare** Trump a declarat, în marja summitului G20 din Florida, că Turcia vrea să achiziționeze multe avioane F-35 și că discuțiile bilaterale continuă. El nu a precizat către ce țară ar putea fi transferate sistemele S-400.\n\n• **Ankara urmărește revenirea în programul F-35** Potrivit președinției turce, Recep Tayyip Erdogan a salutat progresele negocierilor privind revenirea țării în program. Relatări de presă din iulie au indicat că Turcia ar putea transfera sistemele rusești unui stat terț.\n\n• **Urmările achiziției din 2019** Turcia a cumpărat sistemele S-400 din Rusia în 2019. Ca urmare, Statele Unite au impus sancțiuni și au exclus Ankara din programul F-35, iar Congresul american a interzis vânzarea avioanelor către Turcia cât timp aceasta deține sistemele.\n\n• **Preocupări de securitate americane** Washingtonul consideră că prezența sistemelor S-400 poate pune în pericol securitatea avioanelor de luptă fabricate în SUA."
- },
- {
-  "group_id": "group_4f24457efc",
-  "tags": [
-   "nagyszeben",
-   "iskolai-eroszak",
-   "gheorghe-lazar-kollegium",
-   "rendorsegi-vizsgalat"
-  ],
-  "category": "Általános",
-  "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjExJTJGMjk1NTI0OV8yOTU1/MjQ5X21hc2luYS1wb2xpdGllLmpwZyZo/YXNoPTY5NWZkY2E4M2ExZDc5NjVjZmQwOGYxZmU2YTUzMjlh.jpg",
-  "is_synthesized": true,
-  "sources_count": 9,
-  "sources": [
-   {
-    "source": "News.ro",
-    "title": "Incident grav la un colegiu din Sibiu/ O elevă a turnat alcool sanitar pe o profesoară şi a încercat să-i dea foc cu o brichetă pentru grătar/ Eleva a fost imobilizată de către doi colegi",
-    "link": "https://www.news.ro/eveniment/incident-grav-la-un-colegiu-din-sibiu-o-eleva-a-turnat-alcool-sanitar-pe-o-profesoara-si-a-incercat-sa-i-dea-foc-cu-o-bricheta-pentru-gratar-eleva-a-fost-imobilizata-de-catre-doi-colegi-1922405314002026121523054704"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Incident șocant în Sibiu. O elevă ar fi turnat spirt pe o profesoară și ar fi încercat să îi dea foc",
-    "link": "https://www.mediafax.ro/stirile-zilei/incident-socant-in-sibiu-o-eleva-ar-fi-turnat-spirt-pe-o-profesoara-si-ar-fi-incercat-sa-ii-dea-foc-23859663"
-   },
-   {
-    "source": "Digi24",
-    "title": "Incident grav la un liceu din Sibiu. O elevă și-ar fi stropit profesoara cu spirt și ar fi încercat să-i dea foc",
-    "link": "https://www.digi24.ro/stiri/actualitate/incident-grav-la-un-liceu-din-sibiu-o-eleva-si-ar-fi-stropit-profesoara-cu-spirt-si-ar-fi-incercat-sa-i-dea-foc-4078947"
-   },
-   {
-    "source": "Adevărul",
-    "title": "Incident șocant într-o școală din Sibiu: O elevă și-ar fi stropit profesoara cu spirt și ar fi încercat să-i dea foc",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/incident-socant-intr-o-scoala-din-sibiu-o-eleva-2578983.html"
-   },
-   {
-    "source": "HotNews.ro",
-    "title": "O elevă de la un colegiu din Sibiu a încercat să incendieze o profesoară",
-    "link": "https://hotnews.ro/o-eleva-de-la-un-colegiu-din-sibiu-a-incercat-sa-incendieze-o-profesoara-2431751"
-   },
-   {
-    "source": "ProTV Stiri",
-    "title": "Incident șocant într-o școală din Sibiu. O elevă ar fi turnat spirt peste o profesoară, apoi a încercat să o incendieze",
-    "link": "https://stirileprotv.ro/stiri/actualitate/incident-socant-intr-o-scoala-din-sibiu-o-eleva-ar-fi-turnat-spirt-peste-o-profesoara-apoi-a-incercat-sa-o-incendieze.html"
-   },
-   {
-    "source": "G4Media",
-    "title": "O elevă de la Colegiul „Gheorghe Lazăr” din Sibiu a turnat spirt pe o profesoară și a încercat să îi dea foc / Doi colegi au imobilizat-o înainte să aprindă flacăra / „Un acces de furie”",
-    "link": "https://www.g4media.ro/o-eleva-de-la-colegiul-gheorghe-lazar-din-sibiu-a-turnat-spirt-pe-o-profesoara-si-a-incercat-sa-ii-dea-foc-doi-colegi-au-imobilizat-o-inainte-sa-aprinda-flacara-un-acces.html"
-   },
-   {
-    "source": "ProTV Stiri",
-    "title": "Ce pedeapsă riscă eleva care a încercat să incendieze o profesoară după ce a stropit-o cu spirt, la un colegiu din Sibiu",
-    "link": "https://stirileprotv.ro/stiri/actualitate/ce-pedeapsa-risca-eleva-care-a-incercat-sa-incendieze-o-profesoara-dupa-ce-a-stropit-o-cu-spirt-la-un-colegiu-din-sibiu.html"
-   },
-   {
-    "source": "Maszol",
-    "title": "Fel akarta gyújtani a tanárát egy szebeni diáklány",
-    "link": "https://maszol.ro/belfold/Fel-akarta-gyujtani-a-tanarat-egy-szebeni-diaklany"
-   }
-  ],
-  "published_at": 1797313157,
-  "title_hu": "Fertőtlenítő alkohollal öntötte le tanárát egy 19 éves diáklány Nagyszebenben",
-  "lead_hu": "Ügyészségi és iskolai vizsgálat is indult, miután egy 19 éves diáklány fertőtlenítő alkohollal öntötte le a kémiaórát tartó tanárát a nagyszebeni Gheorghe Lazăr Nemzeti Kollégiumban, majd öngyújtót vett elő. Két diák megállította, mielőtt tüzet gyújthatott volna.",
-  "content_hu": "• **Az eset körülményei** December 14-én, a kémiaóra kezdetén a 12. osztályos, 19 éves diáklány fertőtlenítő alkohollal öntötte le a 60 éves tanárnő ruháját, majd öngyújtót vett elő. A pedagógus az ablak felé húzódott, két diák pedig közbelépett és megállította a lányt, így nem keletkezett tűz.\n\n• **Rendőrségi és ügyészségi eljárás** A rendőrség meghallgatta a diáklányt és a tanárnőt, az ügy pedig a Szeben megyei törvényszék melletti ügyészség figyelmébe került. A tanfelügyelőség tájékoztatása szerint az iskola nem értesítette a rendőrséget, mivel nem történt személyi sérülés; a rendőrség ugyanakkor hivatalból vizsgálja az esetet.\n\n• **Iskolai vizsgálat és megelőzés** A kollégium vezetése saját vizsgálatot indított, és közlése szerint az eset után azonnal megtette a szükséges biztonsági lépéseket. Az iskola tájékoztatása alapján a diáklány jó tanulmányi eredményeket ért el, és korábban nem volt érintett hasonló ügyben. A megyei tanfelügyelőség a megelőzés, a tanácsadás és a családokkal folytatott rendszeres párbeszéd erősítését szorgalmazta.",
-  "title_ro": "O elevă de 19 ani și-a stropit profesoara cu alcool sanitar, la Sibiu",
-  "lead_ro": "Procurorii și conducerea școlii au început verificări după ce o elevă de 19 ani a stropit cu alcool sanitar profesoara de chimie de la Colegiul Național „Gheorghe Lazăr” din Sibiu și a scos o brichetă. Doi elevi au intervenit înainte ca fata să poată aprinde ceva.",
-  "content_ro": "• **Împrejurările incidentului** Pe 14 decembrie, la începutul orei de chimie, eleva de clasa a XII-a, în vârstă de 19 ani, a stropit cu alcool sanitar hainele profesoarei de 60 de ani, apoi a scos o brichetă. Profesoara s-a retras spre fereastră, iar doi elevi au intervenit și au oprit-o pe tânără, astfel că nu a izbucnit niciun foc.\n\n• **Verificări ale poliției și procurorilor** Polițiștii au audiat eleva și profesoara, iar cazul a ajuns în atenția Parchetului de pe lângă Tribunalul Sibiu. Potrivit Inspectoratului Școlar, școala nu a anunțat poliția, deoarece nu au existat persoane rănite; poliția desfășoară însă verificări din oficiu.\n\n• **Ancheta școlii și prevenirea** Conducerea colegiului a început propria anchetă și a anunțat că a luat imediat măsurile de siguranță necesare. Potrivit reprezentanților școlii, eleva avea rezultate bune la învățătură și nu mai fusese implicată în incidente de acest fel. Inspectoratul Școlar Județean a cerut consolidarea prevenirii, a consilierii și a dialogului constant cu familiile."
  },
  {
   "group_id": "group_a80a5fb268",
@@ -1073,89 +1341,6 @@
   "title_ro": "Noi detalii despre parlamentarii excluși din grupurile PNL",
   "lead_ro": "Pe 14 decembrie, Partidul Național Liberal a exclus din grupurile parlamentare 11 deputați și doi senatori. Alături de cele două senatoare sancționate anterior, măsura a vizat 15 politicieni; Andrei Teslariu spune că a aflat din presă despre decizie, iar Hubert Thuma îl acuză pe Ilie Bolojan că apropie partidul de modelul USR.",
   "content_ro": "• **Excluderile din 14 decembrie** Din grupul PNL de la Camera Deputaților au fost îndepărtați Alexandru Andrei, Mihai Culeafă, Lucian Bode, Alina Gorghiu, Ion Iordache, Aneta Matei, Ciprian Pandea, George Scarlat, Răzvan Prișcă, Ionuț Stroe și Andrei Teslariu. Din grupul senatorial au fost excluși Mihail Veștea și Sorin Cîmpeanu, iar grupul deputaților liberali a rămas cu 44 de membri.\n\n• **Sancțiunile anterioare și justificarea PNL** Nicoleta Pauliuc și Monica Anisie fuseseră excluse din grupul senatorial pe 25 noiembrie, astfel că măsurile au vizat în total 15 politicieni. Conducerea PNL a motivat deciziile prin voturile date de aceștia împotriva poziției grupului, uneori în aceeași direcție cu PSD. Ilie Bolojan le ceruse anterior criticilor să renunțe la procesele intentate conducerii partidului.\n\n• **Relatarea lui Teslariu** Andrei Teslariu a intrat în Parlament în 2024 pe listele POT, iar în mai 2025 s-a alăturat grupului PNL și partidului. El a spus că nu a participat la ședința în care s-a decis excluderea și că a aflat despre aceasta din presă; a fost scos și din grupurile de WhatsApp. În opinia sa, sancțiunea a venit după ce nu a urmat linia partidului la voturile parlamentare.\n\n• **Disputa privind voturile** Teslariu a amintit că a susținut eliminarea contribuției de sănătate pentru mamele aflate în concediu de creștere a copilului și pentru veteranii de război. Proiectul fusese depus și susținut de PSD, iar la acel vot liberalii și-au retras cartelele din console. El a mai susținut că parlamentarii care au votat diferit de poziția PNL la învestirea Guvernului Niculescu nu au fost sancționați în același fel. Teslariu l-a indicat pe Ilie Bolojan drept inițiator al excluderii, deși liderul partidului nu a participat la ședință.\n\n• **Criticile lui Thuma** Hubert Thuma, președintele Consiliului Județean Ilfov, a afirmat că Bolojan ar orienta PNL într-o direcție mai apropiată de modelul politic al USR. Thuma a criticat promovarea unor persoane intrate recent în partid și îndepărtarea unor membri cu vechime. El a interpretat excluderile drept o încercare de a înlătura vocile critice și a spus că măsurile doar amână un congres privind conducerea partidului.\n\n• **Mandatele și apartenența la partid** Cei 15 politicieni au anunțat că nu părăsesc PNL și își păstrează mandatele parlamentare. Ei își vor continua activitatea în afara grupurilor liberale, ca neafiliați. Cei excluși susțin că Bolojan ar urmări o listă electorală comună PNL-USR cu o distribuție egală a candidaților și că deciziile au dus la apariția a două grupuri PNL în Parlament."
- },
- {
-  "group_id": "group_418e713cf6",
-  "tags": [
-   "romania",
-   "nyugdij",
-   "nyugdijemeles",
-   "koltsegvetes",
-   "kozszfera"
-  ],
-  "category": "Általános",
-  "image": "https://stirileprotv.ro/img/2026/12/14/104712/shutterstock-militari.jpg?fm=jpg&q=80&fit=crop&crop=6522%2C4350%2C0%2C0&w=1280",
-  "is_synthesized": true,
-  "sources_count": 12,
-  "sources": [
-   {
-    "source": "Adevărul",
-    "title": "Cresc pensiile de la 1 ianuarie 2027. Cu cât se majorează punctul de referință și indemnizația socială pentru pensionari",
-    "link": "https://adevarul.ro/economie/cresc-pensiile-de-la-1-ianuarie-2027-cu-cat-se-2579028.html"
-   },
-   {
-    "source": "G4Media",
-    "title": "BREAKING | Pensiile cresc de la 1 ianuarie 2027 cu rata inflației. Punctul de pensie se majorează de la 81 la 87 de lei, prevede un proiect de ordonanță de urgență / Se indexează și pensiile militare, cu excepția celor stabilite după 1 ianuarie 2025",
-    "link": "https://www.g4media.ro/breaking-pensiile-cresc-de-la-1-ianuarie-2027-cu-rata-inflatiei-punctul-de-pensie-se-majoreaza-de-la-81-la-87-de-lei-prevede-un-proiect-de-ordonanta-de-urgenta-se-indexeaza-si-pensiile-mili.html"
-   },
-   {
-    "source": "HotNews.ro",
-    "title": "Pensiile cresc cu 7,3% de la 1 ianuarie 2027, anunță Ministrul Muncii. Exemple concrete de calcul: Cât vor primi în plus pensionarii",
-    "link": "https://hotnews.ro/pensiile-cresc-cu-73-de-la-1-ianuarie-2027-anunta-ministrul-muncii-exemple-concrete-de-calcul-cat-vor-primi-in-plus-pensionarii-2432001"
-   },
-   {
-    "source": "Săptămâna Financiară",
-    "title": "Ministerul Muncii propune indexarea pensiilor cu 7,3% de la 1 ianuarie. Proiectul include și pensiile militare",
-    "link": "https://www.sfin.ro/indexarea-pensiilor-73-la-1-ianuarie/"
-   },
-   {
-    "source": "Ziarul Financiar",
-    "title": "Pensiile ar urma să crească de la 1 ianuarie: Ministerul Muncii propune indexarea pensiilor cu 7,4%, în timp ce pensia minimă ar urma să crească până la 1.375 de lei",
-    "link": "https://www.zf.ro/eveniment/pensiile-ar-urma-sa-creasca-de-la-1-ianuarie-ministerul-muncii-propune-indexarea-pensiilor-cu-7-4-in-timp-ce-pensia-minima-ar-urma-sa-creasca-pana-la-1-375-de-lei-23304347"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Kelemen Hunor: Majorarea pensiilor este prevăzută de lege, nu reprezintă un cadou al Guvernului",
-    "link": "https://www.mediafax.ro/politic/kelemen-hunor-majorarea-pensiilor-este-prevazuta-de-lege-nu-reprezinta-un-cadou-al-guvernului-23859894"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Mircea Abrudean, despre majorarea pensiilor cu 7,3%: „Nimic concret în momentul de față”. Critici privind salariile bugetarilor",
-    "link": "https://www.mediafax.ro/politic/mircea-abrudean-despre-majorarea-pensiilor-cu-73-nimic-concret-in-momentul-de-fata-critici-privind-salariile-bugetarilor-23859881"
-   },
-   {
-    "source": "Ebihoreanul (Nagyvárad/Bihar)",
-    "title": "Pensiile ar urma să crească cu 7,3% de la 1 ianuarie. Ministerul Muncii a publicat proiectul de ordonanță",
-    "link": "https://www.ebihoreanul.ro/stiri/pensiile-ar-urma-sa-creasca-cu-73-de-la-1-ianuarie-ministerul-muncii-a-publicat-proiectul-de-ordonanta-207367.html"
-   },
-   {
-    "source": "Digi24",
-    "title": "Kelemen Hunor spune că și salariile bugetarilor ar trebui majorate cu 7,3%: „Eu nu văd stimularea economiei”",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/kelemen-hunor-spune-ca-si-salariile-bugetarilor-ar-trebui-majorate-cu-73-eu-nu-vad-stimularea-economiei-4079721"
-   },
-   {
-    "source": "Digi24",
-    "title": "Anunț oficial de la Guvern: Construcţia bugetului pentru 2027 are în vedere majorarea pensiilor cu 7,3%",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/anunt-oficial-de-la-guvern-constructia-bugetului-pentru-2027-are-in-vedere-majorarea-pensiilor-cu-73-4079711"
-   },
-   {
-    "source": "RFI România",
-    "title": "Troc bugetar: cresc pensiile, salariile la stat rămân neschimbate",
-    "link": "https://www.rfi.fr/ro/podcasturi/economia-real%C4%83/20261215-troc-bugetar-cresc-pensiile-salariile-la-stat-r%C4%83m%C3%A2n-neschimbate"
-   },
-   {
-    "source": "Săptămâna Financiară",
-    "title": "Pensiile publice, sociale și militare ar urma să crească cu 7,3% de la 1 ianuarie 2027",
-    "link": "https://www.sfin.ro/cresterea-pensiilor-2027/"
-   }
-  ],
-  "published_at": 1797310107,
-  "title_hu": "7,3 százalékos nyugdíjemelést terveznek Romániában 2027-re",
-  "lead_hu": "A román kormány 2027-es költségvetésének tervezése 7,3 százalékos nyugdíjemeléssel számol, a munkaügyi minisztérium rendelettervezete pedig társadalmi vitán van. A nyugdíjak növelése mellett a közalkalmazotti bérek befagyasztását tervezik; a költségvetési szabályokról és az emelésről még egyeztetnek.",
-  "content_hu": "• **A tervezet társadalmi vitán van:** A munkaügyi minisztérium közzétette a nyugdíjemelésről szóló rendelettervezetet, amely elfogadásra vár. Florin Manole munkaügyi miniszter a nyugdíjpénztárral is egyeztetett az új nyugdíjszelvények előkészítéséről, és azt közölte, hogy a kifizetések nem késnek.\n\n• **2027. január 1-jétől 7,3 százalékos emelést terveznek:** A növelés a 2025-ös átlagos inflációhoz igazodna, és a köznyugdíjakat, a szociális minimumellátást, valamint a katonai nyugdíjakat is érintené. A nyugdíjszámítás referenciaértéke 81-ről 87 lejre változna; a Ziarul Financiar számítása szerint ez 7,4 százalékos emelkedés.\n\n• **A minimumellátás is növekedne:** A szociális nyugdíjminimum havi összege 1281 lejről 1375 lejre emelkedhet, ami 94 lejes különbség. A tervezet adatai szerint szeptemberben 850 368 ember, a romániai nyugdíjasok hozzávetőleg 18 százaléka részesült ilyen ellátásban.\n\n• **A nyugdíjemelés jogszabályi alapja az infláció és a bérnövekedés:** A törvény ezekhez a mutatókhoz köti a referenciaérték módosítását, meghatározott korlátokkal. A szabály alkalmazását 2027-ig elhalasztották, ezért a referenciaérték és a minimumellátás 2025-ben és 2026-ban a 2024-es szinten maradt.\n\n• **A katonai ellátások egy részére is vonatkozna a változás:** A javaslat a belügyi, hírszerzési és védelmi területen korábban dolgozók bizonyos nyugdíjait is érintené. Kivételt képeznének a 2025. január 1-je után megállapított, 2026. december 31-én már folyósított katonai nyugdíjak.\n\n• **A közszférában a bérek befagyasztásával számolnak:** A 2027-es költségvetési plafonokról szóló javaslat a személyi kiadásoknál az idei szinttel azonos keretet határozna meg. A közalkalmazotti bérek változatlanul hagyása a nyilvánosságban megjelent úgynevezett „vonat” rendelettervezetben is szerepel; Luca Niculescu miniszterelnök jelezte, hogy annak egyes elemei módosulhatnak a végleges változatig.\n\n• **A költségvetési tervezés december 14-én indult:** A kormány 1,9 százalékos gazdasági növekedéssel és a GDP 5,3 százalékára mérséklődő hiánnyal számol. A költségvetés kialakításához a bevételek és kiadások részleteit még meg kell határozni.\n\n• **Az emelés közel 14 milliárd lej többletkiadást jelenthet:** Kelemen Hunor RMDSZ-elnök szerint a nyugdíjak növelése törvényi kötelezettség, és a közalkalmazotti fizetéseknek is az inflációval kellett volna emelkedniük. Azt is felvetette, hogy a gyengülő vásárlóerő, az adóterhek és az államadósság kamatai gazdasági kockázatot jelenthetnek.",
-  "title_ro": "România ia în calcul o creștere a pensiilor cu 7,3% în 2027",
-  "lead_ro": "Planificarea bugetului României pentru 2027 include o majorare a pensiilor cu 7,3%, iar proiectul de ordonanță al Ministerului Muncii se află în dezbatere publică. În paralel, cheltuielile cu salariile din sectorul public ar urma să rămână la nivelul actual, în timp ce discuțiile bugetare continuă.",
-  "content_ro": "• **Proiectul de majorare este în dezbatere publică:** Ministerul Muncii a publicat proiectul de ordonanță, care mai trebuie aprobat. Ministrul Florin Manole a discutat cu reprezentanții Casei Naționale de Pensii despre pregătirea noilor taloane și a transmis că plata pensiilor nu va întârzia.\n\n• **Majorarea de 7,3% ar urma să se aplice de la 1 ianuarie 2027:** Creșterea este raportată la inflația medie din 2025 și ar viza pensiile publice, indemnizația socială minimă și pensiile militare. Valoarea de referință folosită la calcul ar crește de la 81 la 87 de lei; potrivit unei estimări a Ziarului Financiar, diferența este de 7,4%.\n\n• **Indemnizația socială minimă ar crește și ea:** Suma lunară ar urma să urce de la 1.281 la 1.375 de lei, cu 94 de lei. Datele din proiect arată că în septembrie 850.368 de persoane, aproximativ 18% dintre pensionarii din România, primeau acest sprijin.\n\n• **Formula de indexare ține cont de inflație și de evoluția salariilor:** Legea leagă modificarea valorii de referință de acești indicatori, în anumite limite. Aplicarea mecanismului a fost amânată până în 2027, iar valoarea de referință și indemnizația minimă au rămas în 2025 și 2026 la nivelul din 2024.\n\n• **Unele pensii militare ar intra, de asemenea, sub incidența măsurii:** Propunerea ar include anumite pensii ale foștilor angajați din domeniile ordinii publice, informațiilor și apărării. Ar fi exceptate pensiile militare stabilite după 1 ianuarie 2025 și aflate deja în plată la 31 decembrie 2026.\n\n• **Salariile din sectorul public ar rămâne înghețate:** Proiectul privind plafoanele bugetare pentru 2027 ar menține cheltuielile de personal la nivelul din acest an. Înghețarea salariilor apare și într-un proiect de ordonanță prezentat în spațiul public, iar premierul Luca Niculescu a spus că unele prevederi s-ar putea schimba până la forma finală.\n\n• **Discuțiile pentru buget au început pe 14 decembrie:** Guvernul ia în calcul o creștere economică de 1,9% și un deficit bugetar de 5,3% din PIB. Detaliile privind veniturile și cheltuielile urmează să fie stabilite.\n\n• **Majorarea ar putea adăuga aproape 14 miliarde de lei la cheltuieli:** Kelemen Hunor, liderul UDMR, a afirmat că indexarea pensiilor este prevăzută de lege și a susținut că salariile angajaților publici ar fi trebuit majorate tot cu rata inflației. El a semnalat și riscuri economice legate de scăderea puterii de cumpărare, taxare și costurile dobânzilor datoriei publice."
  },
  {
   "group_id": "group_58061d3343",
@@ -2129,44 +2314,6 @@
   "title_ro": "Horoscop pentru 15 decembrie: răbdarea și dialogul pot ajuta",
   "lead_ro": "Horoscoapele pentru 15 decembrie pun accentul pe comunicarea calmă și pe răbdare. Una dintre previziuni le recomandă Racilor să amâne solicitarea unei majorări salariale, în timp ce Gemenii s-ar putea confrunta cu un conflict de scurtă durată în dragoste.",
   "content_ro": "• **Comunicarea răbdătoare este în prim-plan** – Previziunile pentru 15 decembrie arată că dialogul calm poate ajuta la gestionarea tensiunilor din relații, iar echilibrul emoțional poate conta în situațiile de la serviciu.\n\n• **Deciziile financiare nu trebuie grăbite** – Unul dintre horoscoape le recomandă Racilor să amâne solicitarea unei majorări salariale. Cealaltă previziune atrage atenția asupra chestiunilor practice și a siguranței financiare.\n\n• **Gemenii se pot confrunta cu o tensiune trecătoare în dragoste** – O remarcă făcută în glumă poate provoca un conflict în cuplu, însă horoscopul indică faptul că neînțelegerea s-ar putea risipi curând."
- },
- {
-  "group_id": "group_9b11251e5f",
-  "tags": [
-   "duna",
-   "vizminoseg",
-   "romania",
-   "szerbia",
-   "kornyezetvedelem"
-  ],
-  "category": "Általános",
-  "image": "https://stirileprotv.ro/img/2026/12/14/170846/vlcsnap-2026-12-14-19h08m35s849.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
-  "is_synthesized": true,
-  "sources_count": 3,
-  "sources": [
-   {
-    "source": "G4Media",
-    "title": "Apele Române: Risc redus de poluare a Dunării în România după exploziile din Serbia / Nu se impun restricții",
-    "link": "https://www.g4media.ro/apele-romane-risc-redus-de-poluare-a-dunarii-in-romania-dupa-exploziile-din-serbia-nu-se-impun-restrictii.html"
-   },
-   {
-    "source": "HotNews.ro",
-    "title": "Ce arată analizele privind calitatea apei Dunării, după accidentele industriale din Serbia",
-    "link": "https://hotnews.ro/ce-arata-analizele-privind-calitatea-apei-dunarii-dupa-accidentele-industriale-din-serbia-2432072"
-   },
-   {
-    "source": "ProTV Stiri",
-    "title": "Apele Române: Nu există semne de poluare a Dunării după accidentele industriale din Serbia",
-    "link": "https://stirileprotv.ro/stiri/actualitate/apele-romane-nu-exista-semne-de-poluare-a-dunarii-dupa-accidentele-industriale-din-serbia.html"
-   }
-  ],
-  "published_at": 1797277013,
-  "title_hu": "Alacsony a Duna romániai szakaszát érintő szennyezési kockázat",
-  "lead_hu": "A román vízügyi hatóságok szerint jelenleg csekély annak esélye, hogy a szerbiai ipari balesetek jelentősen rontsák a Duna romániai szakaszának vízminőségét. A vizsgálatok alapján nem indokolt vízhasználati korlátozás bevezetése.",
-  "content_hu": "• **December 12. óta tart a megfigyelés:** Az Apele Române a Baziașnál lévő mérési ponton követi a Duna vízminőségét a szerbiai, Baricnál és Kragujevacnál történt ipari balesetek miatt.\n\n• **Sűrűbben vesznek mintát:** Hétfőtől 24 helyett 12 óránként ellenőrzik a vizet megelőző intézkedésként.\n\n• **Kedvező értékeket mértek:** A hétfői mintákban az oldott oxigén 12,2 mg/l, az oxigéntelítettség 96,14 százalék, a pH 8,18, a vezetőképesség pedig 422 μS/cm volt. A kémiai oxigénigény december 12-éhez képest mintegy 34 százalékkal csökkent.\n\n• **Egyes szennyezőanyagok szintje a kimutathatósági határ alatt maradt:** A kadmium, az ólom, a nikkel, a cink, a króm és a fenol esetében ilyen eredményeket közöltek. A szerves szén és az összes nitrogén értékeinek változását még vizsgálják, és egyelőre nincs bizonyíték arra, hogy ezek a szerbiai balesetekhez köthetők.\n\n• **Nem rendeltek el korlátozást:** A Baziașnál mért, másodpercenként mintegy 2700 köbméteres vízhozam naponta több mint 233 millió köbméter vizet jelent; a hatóság szerint a rendelkezésre álló adatok alacsony kockázatot mutatnak.",
-  "title_ro": "Risc redus de poluare a Dunării pe sectorul românesc",
-  "lead_ro": "Autoritățile române din domeniul apelor consideră că, în prezent, este redus riscul ca accidentele industriale din Serbia să afecteze semnificativ calitatea Dunării în România. Analizele disponibile nu indică necesitatea unor restricții privind folosirea apei.",
-  "content_ro": "• **Monitorizarea a început pe 12 decembrie:** Apele Române urmăresc calitatea apei Dunării la punctul de măsurare Baziaș, în contextul accidentelor industriale produse în Serbia, la Baric și Kragujevac.\n\n• **Prelevarea probelor are loc mai des:** Începând de luni, apa este verificată preventiv la intervale de 12 ore, față de 24 de ore anterior.\n\n• **Măsurătorile au indicat valori favorabile:** În probele recoltate luni, oxigenul dizolvat a fost de 12,2 mg/l, saturația în oxigen de 96,14%, pH-ul de 8,18, iar conductivitatea de 422 μS/cm. Consumul chimic de oxigen a scăzut cu aproximativ 34% față de 12 decembrie.\n\n• **Unele substanțe au rămas sub limita de cuantificare:** Acesta este rezultatul comunicat pentru cadmiu, plumb, nichel, zinc, crom și fenoli. Variațiile carbonului organic și ale azotului total sunt încă verificate, iar până acum nu există dovezi că ar avea legătură cu accidentele din Serbia.\n\n• **Nu au fost impuse restricții:** Debitul măsurat la Baziaș este de aproximativ 2.700 de metri cubi pe secundă, ceea ce înseamnă peste 233 de milioane de metri cubi de apă pe zi. Potrivit autorităților, datele disponibile indică un risc redus."
  },
  {
   "group_id": "group_58a84a7244",
@@ -3341,38 +3488,6 @@
   "content_ro": "• **Persoanele și unitatea vizate** UE a inclus pe lista de sancțiuni unitatea Shahid Kaveh și trei iranieni asociați acesteia: Reza Lashgariani, prezentat drept conducătorul unității, Reza Salarvand și Mahdi Lashgariani. Măsurile prevăd blocarea activelor, interdicția de intrare și de tranzitare a teritoriului UE, precum și restricții asupra tranzacțiilor financiare.\n\n• **Atacurile din Franța** În octombrie, sistemele de refrigerare din peste 700 de supermarketuri franceze au fost vizate de atacuri informatice. Temperatura unor echipamente a ajuns la 50 de grade Celsius, iar incidentele au dus la distrugerea unor alimente în valoare de mai multe milioane de euro. Procuratura din Paris a deschis o anchetă.\n\n• **Incidente raportate și în alte țări europene** La începutul lunii noiembrie au fost semnalate cazuri similare în cel puțin alte unsprezece state europene. Atacurile au afectat aproximativ 40 de magazine Delhaize din Belgia și Luxemburg; au fost raportate incidente și în Suedia, Irlanda, Țările de Jos, Estonia și Finlanda, iar lanțuri alimentare din România au menționat, de asemenea, intruziuni similare.\n\n• **Franța a atribuit atacurile Iranului** Potrivit Parisului, unitatea Shahid Kaveh, asociată Corpului Gardienilor Revoluției, a fost responsabilă de atacuri, însă Teheranul a respins acuzația ca nefondată. În noiembrie, ministrul francez de externe a prezentat dovezi omologilor din UE, iar Jean-Noël Barrot a salutat sancțiunile.\n\n• **Alte ținte și urmări** Conform UE, operațiunile cibernetice au vizat și mici centrale hidroelectrice și au fost asociate cu cel puțin 15 incendii."
  },
  {
-  "group_id": "group_7dc0c3171f",
-  "tags": [
-   "sorin-grindeanu",
-   "nyugdijemeles",
-   "romania",
-   "nyugdijak"
-  ],
-  "category": "Politika",
-  "image": "https://www.mediafax.ro/wp-content/uploads/2026/09/8067735-mediafax_foto-alexandru_dobre-1024x683.jpg",
-  "is_synthesized": true,
-  "sources_count": 2,
-  "sources": [
-   {
-    "source": "News.ro",
-    "title": "Sorin Grindeanu: În această seară, a fost pusă în transparenţă ordonanţa care prevede indexarea pensiilor cu 7.3%. Valoarea punctului de referinţă va creşte la 87 de lei în 2027, exact cât prevede legea",
-    "link": "https://www.news.ro/politic-intern/sorin-grindeanu-in-aceasta-seara-a-fost-pusa-in-transparenta-ordonanta-care-prevede-indexarea-pensiilor-cu-7-3-valoarea-punctului-de-referinta-va-creste-la-87-de-lei-in-2027-exact-cat-prevede-legea-1922404814312026121823055070"
-   },
-   {
-    "source": "Mediafax",
-    "title": "„Am promis, ne-am luptat, am reușit!” – Grindeanu, despre majorarea pensiilor",
-    "link": "https://www.mediafax.ro/politic/am-promis-ne-am-luptat-am-reusit-grindeanu-despre-majorarea-pensiilor-23859810"
-   }
-  ],
-  "published_at": 1797266911,
-  "title_hu": "7,3 százalékos nyugdíjemelésről szóló rendelet került nyilvánosságra",
-  "lead_hu": "Sorin Grindeanu PSD-elnök közlése szerint hétfő este átláthatósági eljárásra bocsátották a nyugdíjak 7,3 százalékos indexálásáról szóló rendeletet. A referenciaérték 2027-ben 87 lejre emelkedhet, és a közlés szerint a katonai, valamint a minimálnyugdíjak is nőnek.",
-  "content_hu": "• **A rendelettervezet nyilvánosságra került:** Sorin Grindeanu hétfő este jelentette be, hogy átláthatósági eljárásra bocsátották a nyugdíjak 7,3 százalékos indexálását előíró rendeletet.\n\n• **A referenciaérték 2027-ben 87 lej lehet:** Grindeanu szerint ez az összeg megfelel a törvényben rögzített értéknek.\n\n• **Több nyugdíjtípus is emelkedhet:** A PSD elnöke a katonai és a minimálnyugdíjak növekedéséről is beszámolt.",
-  "title_ro": "Ordonanța privind indexarea pensiilor cu 7,3% a fost pusă în transparență",
-  "lead_ro": "Președintele PSD, Sorin Grindeanu, a anunțat că ordonanța privind indexarea pensiilor cu 7,3% a fost pusă în transparență luni seară. Potrivit acestuia, valoarea punctului de referință ar urma să ajungă la 87 de lei în 2027, iar pensiile militare și cele minime ar urma, de asemenea, să crească.",
-  "content_ro": "• **Proiectul de ordonanță a fost făcut public:** Sorin Grindeanu a anunțat luni seară că a fost pusă în transparență ordonanța care prevede indexarea pensiilor cu 7,3%.\n\n• **Punctul de referință ar urma să ajungă la 87 de lei în 2027:** Grindeanu a precizat că valoarea este cea stabilită prin lege.\n\n• **Ar putea crește mai multe tipuri de pensii:** Liderul PSD a menționat majorări atât pentru pensiile militare, cât și pentru pensia minimă."
- },
- {
   "group_id": "group_076901b2b4",
   "tags": [
    "ukrajna",
@@ -3640,48 +3755,6 @@
   "title_ro": "Dragoș Neamu, numit manager interimar al Muzeului Național „George Enescu”",
   "lead_ro": "Ministerul Culturii l-a desemnat pe Dragoș Neamu la conducerea interimară a Muzeului Național „George Enescu”. Specialistul, cu peste două decenii de experiență în management cultural și muzeologie, va ocupa funcția timp de 90 de zile.",
   "content_ro": "• **Numire interimară** Dragoș Neamu preia conducerea Muzeului Național „George Enescu”, funcție ocupată anterior de Bogdan Tănăsescu.\n\n• **Mandat de 90 de zile** Potrivit anunțului Ministerului Culturii, numirea este valabilă pentru trei luni.\n\n• **Experiență profesională** Neamu are peste două decenii de activitate în management cultural și muzeologie. Din 2009 coordonează Noaptea Muzeelor, iar din 2023 și Noaptea Muzeelor la Sate."
- },
- {
-  "group_id": "group_55e59a3aef",
-  "tags": [
-   "kibertamadas",
-   "nasa",
-   "microsoft-iis",
-   "mesterseges-intelligencia"
-  ],
-  "category": "Általános",
-  "image": "https://www.sfin.ro/wp-content/uploads/2026/12/8118086-mediafax_foto-dpa_hepta-1200x800-1-150x150.jpg",
-  "is_synthesized": true,
-  "sources_count": 4,
-  "sources": [
-   {
-    "source": "Săptămâna Financiară",
-    "title": "NASA și instituții strategice din SUA, printre victimele atacurilor care au exploatat o vulnerabilitate Microsoft IIS",
-    "link": "https://www.sfin.ro/vulnerabilitate-microsoft-iis/"
-   },
-   {
-    "source": "Mediafax",
-    "title": "NASA și instituții nucleare din SUA, vizate de un val de atacuri cibernetice cu AI. Hackerii au exploatat o vulnerabilitate Microsof",
-    "link": "https://www.mediafax.ro/externe/nasa-si-institutii-nucleare-din-sua-vizate-de-un-val-de-atacuri-cibernetice-cu-ai-hackerii-au-exploatat-o-vulnerabilitate-microsof-23859751"
-   },
-   {
-    "source": "HotNews.ro",
-    "title": "„Amploare și viteză fără precedent”. Val de atacuri cibernetice cu ajutorul AI asupra a zeci de instituții din SUA",
-    "link": "https://hotnews.ro/amploare-si-viteza-fara-precedent-val-de-atacuri-cibernetice-cu-ajutorul-ai-asupra-a-zeci-de-institutii-din-sua-2431607"
-   },
-   {
-    "source": "HotNews.ro",
-    "title": "Un nou atac cibernetic a vizat guvernul american la toate nivelurile sale, folosind AI: „Le permite să acționeze de până la 100 de ori mai rapid”",
-    "link": "https://hotnews.ro/un-nou-atac-cibernetic-a-vizat-guvernul-american-la-toate-nivelurile-sale-folosind-ai-le-permite-sa-actioneze-de-pana-la-100-de-ori-mai-rapid-2431481"
-   }
-  ],
-  "published_at": 1797264269,
-  "title_hu": "Amerikai intézményeket érintő kibertámadásokhoz használtak ki egy Microsoft-hibát",
-  "lead_hu": "Körülbelül 80 amerikai szövetségi, állami és helyi intézményt azonosítottak egy Microsoft IIS-sérülékenységet kihasználó támadások lehetséges célpontjaként. A biztonsági cégek becslése szerint az érintettek száma meghaladhatja a 300-at, a támadások egyes lépéseit pedig mesterséges intelligencia gyorsíthatta fel.",
-  "content_hu": "• **Az érintett intézmények köre** A Reuters által vizsgált adatokban mintegy 80 amerikai szövetségi, állami és helyi szervezet szerepelt. Köztük volt a NASA, az Energiaügyi Minisztérium, az Amerikai Szabadalmi és Védjegyhivatal, valamint a Nemzeti Parkszolgálat.\n\n• **A sérülékenység** A támadók a Microsoft Internet Information Services (IIS) egyik nemrég feltárt biztonsági hibáját használták ki. Az IIS weboldalak és más online szolgáltatások működtetésére szolgál.\n\n• **A lehetséges áldozatok száma** A SocRadar és a Hudson Rock becslése több mint 300 potenciális áldozatra utal. A listán további kormányzati szervek, köztük egészségügyi és környezetvédelmi intézmények is szerepelhetnek.\n\n• **A feltárás körülményei** A SocRadar, a Hudson Rock és az Infrawatch azután észlelte a támadásokat, hogy az akciókban részt vevő két hacker véletlenül nyilvánossá tette az adatait az interneten.\n\n• **A NASA-t érintő adatok** A Reuters által elemzett információk arra utalnak, hogy a támadók bejelentkezési adatokat és e-mail-fiókokhoz kapcsolódó fájlokat is megszerezhettek a NASA rendszeréből.\n\n• **Az amerikai hatóságok reakciója** Az Energiaügyi Minisztérium közölte, hogy vizsgálja a gyanús tevékenységet, és intézkedett informatikai rendszerei védelméről. Kentucky hatóságai rosszindulatú aktivitást észleltek, majd elkülönítették az érintett szervert.\n\n• **A mesterséges intelligencia szerepe** Huzeyfe Onal, a SocRadar vezetője szerint a mesterséges intelligencia akár százszorosára növelheti a támadók munkatempóját. A behatolások súlyosságát és teljes kiterjedését egyelőre nem állapították meg.",
-  "title_ro": "Atacuri asupra unor instituții americane au exploatat o vulnerabilitate Microsoft",
-  "lead_ro": "Aproximativ 80 de instituții federale, statale și locale din SUA au fost identificate drept posibile ținte ale unor atacuri care au folosit o vulnerabilitate Microsoft IIS. Companiile de securitate estimează că numărul potențialelor victime ar putea depăși 300, iar inteligența artificială ar fi accelerat unele etape ale operațiunilor.",
-  "content_ro": "• **Instituțiile vizate** Datele analizate de Reuters includ aproximativ 80 de organizații federale, statale și locale din SUA. Printre acestea se numără NASA, Departamentul Energiei, Oficiul pentru Brevete și Mărci și Serviciul Parcurilor Naționale.\n\n• **Vulnerabilitatea exploatată** Atacatorii au folosit o problemă de securitate dezvăluită recent în Microsoft Internet Information Services (IIS), tehnologie utilizată pentru funcționarea site-urilor web și a altor servicii online.\n\n• **Numărul posibil de victime** SocRadar și Hudson Rock estimează că peste 300 de organizații ar putea fi afectate. Printre posibilele ținte se află și alte instituții publice, inclusiv din domeniile sănătății și protecției mediului.\n\n• **Cum au fost descoperite atacurile** SocRadar, Hudson Rock și Infrawatch au identificat activitatea după ce doi hackeri implicați în operațiuni și-au făcut publice accidental datele pe internet.\n\n• **Datele asociate NASA** Informațiile examinate de Reuters sugerează că atacatorii ar fi obținut date de autentificare și fișiere asociate unor căsuțe de e-mail din sistemele NASA.\n\n• **Răspunsul autorităților** Departamentul Energiei a anunțat că analizează activitatea suspectă și a luat măsuri pentru protejarea sistemelor informatice. Autoritățile din Kentucky au detectat activitate malițioasă și au izolat serverul afectat.\n\n• **Rolul inteligenței artificiale** Huzeyfe Onal, directorul SocRadar, a afirmat că inteligența artificială le-ar putea permite atacatorilor să lucreze de până la 100 de ori mai rapid. Gravitatea și amploarea totală a intruziunilor nu sunt încă stabilite."
  },
  {
   "group_id": "group_b9182571e0",
