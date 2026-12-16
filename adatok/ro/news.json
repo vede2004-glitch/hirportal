@@ -6059,11 +6059,6 @@
     "title_ro": "CCR a declarat neconstituționale două articole din legea privind protejarea monumentelor istorice",
     "lead_ro": "Curtea Constituțională a României a admis în unanimitate sesizarea președintelui Nicușor Dan și a invalidat două articole din legea referitoare la protejarea monumentelor istorice. Judecătorii au considerat că modificările privind avizarea unor lucrări au fost adoptate fără dezbaterea ambelor Camere ale Parlamentului.",
     "content_ro": "• **Hotărârea:** Curtea Constituțională a declarat neconstituționale articolele I și II din legea de aprobare a Ordonanței Guvernului nr. 43/2024, după ce a acceptat sesizarea lui Nicușor Dan.\n\n• **Lucrările vizate:** Prevederile contestate eliminau, în unele situații, obligația obținerii avizelor pentru întreținerea curentă a monumentelor istorice și pentru intervenții asupra finisajelor exterioare.\n\n• **Diferența dintre Camere:** Senatul a aprobat ordonanța fără modificări, aceasta urmărind simplificarea procedurii de emitere a avizelor. Ulterior, Camera Deputaților a eliminat necesitatea unor aprobări din partea Ministerului Culturii sau a structurilor sale teritoriale.\n\n• **Motivul constituțional:** CCR a apreciat că amendamentele Camerei Deputaților au schimbat substanțial soluțiile legislative, fără ca Senatul să le fi analizat. În opinia judecătorilor, procedura a încălcat principiul bicameralismului.\n\n• **Următorul pas:** Parlamentul trebuie să reexamineze prevederile declarate neconstituționale și să le adapteze hotărârii Curții.",
-    "kep_kereses": {
-      "wiki": "Románia Alkotmánybírósága",
-      "wiki_en": "Constitutional Court of Romania",
-      "probak": 2
-    },
     "importance_score": 45.0,
     "top_rank": 70,
     "is_top_hero": false,
@@ -6160,53 +6155,38 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_17a60f48bb",
+    "group_id": "group_b21cd73efc",
     "tags": [
-      "avrigi-csalas",
-      "loverboy-modszer",
-      "csalas",
-      "szeben-megye"
-    ],
-    "fingerprint": "f1aa6ba2f62e17721d70e8cf9b2c1f3e",
-    "synth_links": [
-      "https://stirileprotv.ro/stiri/actualitate/o-femeie-de-65-de-ani-a-ramas-fara-110-000-de-euro-dupa-ce-s-a-atasat-de-un-barbat-care-i-a-cerut-bani-in-transe.html",
-      "https://www.digi24.ro/stiri/actualitate/justitie/o-femeie-de-65-de-ani-inselata-cu-peste-110-000-de-euro-prin-metoda-loverboy-cum-au-incercat-escrocii-sa-obtina-si-mai-multi-bani-4082483",
-      "https://www.digi24.ro/stiri/actualitate/o-femeie-de-65-de-ani-inselata-cu-peste-110-000-de-euro-prin-metoda-loverboy-cum-au-incercat-escrocii-sa-obtina-si-mai-multi-bani-4082483",
-      "https://www.g4media.ro/femeie-de-65-de-ani-din-avrig-inselata-prin-metoda-loverboy-cu-110-000-de-euro-un-barbat-de-39-de-ani-a-fost-retinut.html"
+      "altalanos"
     ],
     "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2026/10/28/144610/politie-viol.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
-    "is_synthesized": true,
-    "rejected": false,
+    "image": "https://www.g4media.ro/wp-content/uploads/2025/03/dreamstime_m_65521260.jpg",
+    "is_synthesized": false,
     "sources_count": 3,
     "sources": [
       {
-        "source": "ProTV Stiri",
-        "title": "O femeie de 65 de ani a rămas fără 110.000 de euro după ce s-a atașat de un bărbat care i-a cerut bani în tranșe",
-        "link": "https://stirileprotv.ro/stiri/actualitate/o-femeie-de-65-de-ani-a-ramas-fara-110-000-de-euro-dupa-ce-s-a-atasat-de-un-barbat-care-i-a-cerut-bani-in-transe.html"
+        "source": "G4Media",
+        "title": "Tarife majorate în cele mai populare muzee şi obiective culturale din Italia / 25 de euro pentru a admira ”Cina cea de Taină”, fresca lui Leonardo da Vinci din Milano",
+        "link": "https://www.g4media.ro/tarife-majorate-in-cele-mai-populare-muzee-si-obiective-culturale-din-italia-25-de-euro-pentru-a-admira-cina-cea-de-taina-fresca-lui-leonardo-da-vinci-din-milano.html"
       },
       {
         "source": "Digi24",
-        "title": "O femeie de 65 de ani, înșelată cu peste 110.000 de euro prin metoda „Loverboy”. Cum au încercat escrocii să obțină și mai mulți bani",
-        "link": "https://www.digi24.ro/stiri/actualitate/o-femeie-de-65-de-ani-inselata-cu-peste-110-000-de-euro-prin-metoda-loverboy-cum-au-incercat-escrocii-sa-obtina-si-mai-multi-bani-4082483"
+        "title": "Italia scumpește biletele de intrare la obiectivele istorice. Cât va costa să vizitezi Pompeii",
+        "link": "https://www.digi24.ro/stiri/externe/italia-scumpeste-biletele-de-intrare-la-obiectivele-istorice-cat-va-costa-sa-vizitezi-pompeii-4082839"
       },
       {
-        "source": "G4Media",
-        "title": "Femeie de 65 de ani din Avrig, înşelată prin metoda „Loverboy” cu 110.000 de euro / Un bărbat de 39 de ani a fost reţinut",
-        "link": "https://www.g4media.ro/femeie-de-65-de-ani-din-avrig-inselata-prin-metoda-loverboy-cu-110-000-de-euro-un-barbat-de-39-de-ani-a-fost-retinut.html"
+        "source": "ProTV Stiri",
+        "title": "Italia scumpeşte biletele la cele mai cunoscute obiective turistice. Cât vor plăti vizitatorii la Pompeii",
+        "link": "https://stirileprotv.ro/stiri/travel/italia-scumpeste-biletele-la-cele-mai-cunoscute-obiective-turistice-cat-vor-plati-vizitatorii-la-pompeii.html"
       }
     ],
-    "published_at": 1797427100,
-    "title_hu": "Több mint 110 ezer eurót csaltak ki egy avrig-i nőtől",
-    "lead_hu": "Egy 65 éves, avrig-i nő több mint 110 ezer eurót veszíthetett el egy érzelmi kapcsolatnak álcázott csalásban. A gyanú szerint az elkövetők később további 171 ezer eurót is megpróbáltak megszerezni tőle; az ügyben egy 39 éves férfit őrizetbe vettek.",
-    "content_hu": "• **A csalás időszaka:** A rendőrség szerint 2026 májusa és novembere között egy férfi hamis személyazonossággal és háttérrel közeledett a 65 éves nőhöz, majd pénzt kért tőle állítólagos anyagi gondokra hivatkozva.\n\n• **Az átadott összegek:** A nő 17 banki átutalást hajtott végre, és egy közvetítőnek 350 ezer lejt adott át. A hatóságok szerint összesen több mint 110 ezer euróval károsították meg.\n\n• **Újabb pénzkérés:** A nő december 9-én tett bejelentést. December 13-án az érintettek a rendőrség közlése szerint további 171 ezer eurót próbáltak kérni tőle, amelyet közvetítővel vetettek volna át.\n\n• **Őrizetbe vétel:** A rendőrök tetten értek egy 39 éves, Dâmbovița megyéből származó férfit. A gyanúsítottat 24 órára őrizetbe vették, az ügyben csalásban való bűnrészesség gyanújával folytatódik a nyomozás.",
-    "title_ro": "O femeie din Avrig ar fi fost înșelată cu peste 110.000 de euro",
-    "lead_ro": "O femeie de 65 de ani din Avrig ar fi pierdut peste 110.000 de euro într-o înșelăciune bazată pe simularea unei relații sentimentale. Suspecții ar fi încercat apoi să obțină de la ea încă 171.000 de euro, iar un bărbat de 39 de ani a fost reținut în acest caz.",
-    "content_ro": "• **Perioada în care ar fi avut loc înșelăciunea:** Poliția susține că, între mai și noiembrie 2026, un bărbat ar fi folosit o identitate și o situație personală false pentru a se apropia de femeie, apoi i-ar fi cerut bani invocând dificultăți financiare.\n\n• **Sumele remise:** Femeia a făcut 17 transferuri bancare și a dat unui intermediar 350.000 de lei. Potrivit autorităților, prejudiciul depășește 110.000 de euro.\n\n• **O nouă solicitare de bani:** Femeia a sesizat poliția pe 9 decembrie. Conform autorităților, pe 13 decembrie s-ar fi încercat obținerea a încă 171.000 de euro, suma urmând să fie preluată de un intermediar.\n\n• **Reținerea suspectului:** Polițiștii au prins în flagrant un bărbat de 39 de ani din județul Dâmbovița. Acesta a fost reținut pentru 24 de ore, iar ancheta continuă sub suspiciunea de complicitate la înșelăciune.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": "Avrig"
-    },
+    "published_at": 1797435596,
+    "title_hu": "Tarife majorate în cele mai populare muzee şi obiective culturale din Italia / 25 de euro pentru a admira ”Cina cea de Taină”, fresca lui Leonardo da Vinci din Milano",
+    "lead_hu": "Italia majorează preţul biletelor de intrare la unele dintre cele mai populare muzee şi obiective culturale, a anunţat miercuri Ministerul Culturii, potrivit agenției de știri DPA, citate de Agerpres.…",
+    "content_hu": "Italia majorează preţul biletelor de intrare la unele dintre cele mai populare muzee şi obiective culturale, a anunţat miercuri Ministerul Culturii, potrivit agenției de știri DPA, citate de Agerpres. Preţurile biletelor au crescut semnificativ pentru unele dintre cele mai cunoscute atracţii. Spre exemplu tariful de acces pentru a admira ”Cina cea de Taină”, fresca lui […] © G4Media.ro.",
+    "title_ro": "Tarife majorate în cele mai populare muzee şi obiective culturale din Italia / 25 de euro pentru a admira ”Cina cea de Taină”, fresca lui Leonardo da Vinci din Milano",
+    "lead_ro": "Italia majorează preţul biletelor de intrare la unele dintre cele mai populare muzee şi obiective culturale, a anunţat miercuri Ministerul Culturii, potrivit agenției de știri DPA, citate de Agerpres.…",
+    "content_ro": "Italia majorează preţul biletelor de intrare la unele dintre cele mai populare muzee şi obiective culturale, a anunţat miercuri Ministerul Culturii, potrivit agenției de știri DPA, citate de Agerpres. Preţurile biletelor au crescut semnificativ pentru unele dintre cele mai cunoscute atracţii. Spre exemplu tariful de acces pentru a admira ”Cina cea de Taină”, fresca lui […] © G4Media.ro.",
     "importance_score": 45.0,
     "top_rank": 73,
     "is_top_hero": false,
@@ -7531,6 +7511,59 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_17a60f48bb",
+    "tags": [
+      "avrigi-csalas",
+      "loverboy-modszer",
+      "csalas",
+      "szeben-megye"
+    ],
+    "fingerprint": "f1aa6ba2f62e17721d70e8cf9b2c1f3e",
+    "synth_links": [
+      "https://stirileprotv.ro/stiri/actualitate/o-femeie-de-65-de-ani-a-ramas-fara-110-000-de-euro-dupa-ce-s-a-atasat-de-un-barbat-care-i-a-cerut-bani-in-transe.html",
+      "https://www.digi24.ro/stiri/actualitate/justitie/o-femeie-de-65-de-ani-inselata-cu-peste-110-000-de-euro-prin-metoda-loverboy-cum-au-incercat-escrocii-sa-obtina-si-mai-multi-bani-4082483",
+      "https://www.digi24.ro/stiri/actualitate/o-femeie-de-65-de-ani-inselata-cu-peste-110-000-de-euro-prin-metoda-loverboy-cum-au-incercat-escrocii-sa-obtina-si-mai-multi-bani-4082483",
+      "https://www.g4media.ro/femeie-de-65-de-ani-din-avrig-inselata-prin-metoda-loverboy-cu-110-000-de-euro-un-barbat-de-39-de-ani-a-fost-retinut.html"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/10/28/144610/politie-viol.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "O femeie de 65 de ani a rămas fără 110.000 de euro după ce s-a atașat de un bărbat care i-a cerut bani în tranșe",
+        "link": "https://stirileprotv.ro/stiri/actualitate/o-femeie-de-65-de-ani-a-ramas-fara-110-000-de-euro-dupa-ce-s-a-atasat-de-un-barbat-care-i-a-cerut-bani-in-transe.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "O femeie de 65 de ani, înșelată cu peste 110.000 de euro prin metoda „Loverboy”. Cum au încercat escrocii să obțină și mai mulți bani",
+        "link": "https://www.digi24.ro/stiri/actualitate/o-femeie-de-65-de-ani-inselata-cu-peste-110-000-de-euro-prin-metoda-loverboy-cum-au-incercat-escrocii-sa-obtina-si-mai-multi-bani-4082483"
+      },
+      {
+        "source": "G4Media",
+        "title": "Femeie de 65 de ani din Avrig, înşelată prin metoda „Loverboy” cu 110.000 de euro / Un bărbat de 39 de ani a fost reţinut",
+        "link": "https://www.g4media.ro/femeie-de-65-de-ani-din-avrig-inselata-prin-metoda-loverboy-cu-110-000-de-euro-un-barbat-de-39-de-ani-a-fost-retinut.html"
+      }
+    ],
+    "published_at": 1797427100,
+    "title_hu": "Több mint 110 ezer eurót csaltak ki egy avrig-i nőtől",
+    "lead_hu": "Egy 65 éves, avrig-i nő több mint 110 ezer eurót veszíthetett el egy érzelmi kapcsolatnak álcázott csalásban. A gyanú szerint az elkövetők később további 171 ezer eurót is megpróbáltak megszerezni tőle; az ügyben egy 39 éves férfit őrizetbe vettek.",
+    "content_hu": "• **A csalás időszaka:** A rendőrség szerint 2026 májusa és novembere között egy férfi hamis személyazonossággal és háttérrel közeledett a 65 éves nőhöz, majd pénzt kért tőle állítólagos anyagi gondokra hivatkozva.\n\n• **Az átadott összegek:** A nő 17 banki átutalást hajtott végre, és egy közvetítőnek 350 ezer lejt adott át. A hatóságok szerint összesen több mint 110 ezer euróval károsították meg.\n\n• **Újabb pénzkérés:** A nő december 9-én tett bejelentést. December 13-án az érintettek a rendőrség közlése szerint további 171 ezer eurót próbáltak kérni tőle, amelyet közvetítővel vetettek volna át.\n\n• **Őrizetbe vétel:** A rendőrök tetten értek egy 39 éves, Dâmbovița megyéből származó férfit. A gyanúsítottat 24 órára őrizetbe vették, az ügyben csalásban való bűnrészesség gyanújával folytatódik a nyomozás.",
+    "title_ro": "O femeie din Avrig ar fi fost înșelată cu peste 110.000 de euro",
+    "lead_ro": "O femeie de 65 de ani din Avrig ar fi pierdut peste 110.000 de euro într-o înșelăciune bazată pe simularea unei relații sentimentale. Suspecții ar fi încercat apoi să obțină de la ea încă 171.000 de euro, iar un bărbat de 39 de ani a fost reținut în acest caz.",
+    "content_ro": "• **Perioada în care ar fi avut loc înșelăciunea:** Poliția susține că, între mai și noiembrie 2026, un bărbat ar fi folosit o identitate și o situație personală false pentru a se apropia de femeie, apoi i-ar fi cerut bani invocând dificultăți financiare.\n\n• **Sumele remise:** Femeia a făcut 17 transferuri bancare și a dat unui intermediar 350.000 de lei. Potrivit autorităților, prejudiciul depășește 110.000 de euro.\n\n• **O nouă solicitare de bani:** Femeia a sesizat poliția pe 9 decembrie. Conform autorităților, pe 13 decembrie s-ar fi încercat obținerea a încă 171.000 de euro, suma urmând să fie preluată de un intermediar.\n\n• **Reținerea suspectului:** Polițiștii au prins în flagrant un bărbat de 39 de ani din județul Dâmbovița. Acesta a fost reținut pentru 24 de ore, iar ancheta continuă sub suspiciunea de complicitate la înșelăciune.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": "Avrig"
+    },
+    "importance_score": 38.0,
+    "top_rank": 98,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_c6f7b99841",
     "tags": [
       "romania",
@@ -7578,7 +7611,7 @@
       "wiki_en": "Senate of Romania"
     },
     "importance_score": 38.0,
-    "top_rank": 98,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7631,7 +7664,7 @@
       "wiki_en": "BBC"
     },
     "importance_score": 38.0,
-    "top_rank": 99,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7683,59 +7716,6 @@
     "kep_kereses": {
       "wiki": "Konstanca",
       "wiki_en": "Constanța"
-    },
-    "importance_score": 38.0,
-    "top_rank": 100,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_15fcc02ee8",
-    "tags": [
-      "moszkva",
-      "legvedelem",
-      "s-400",
-      "innopraktika"
-    ],
-    "fingerprint": "b6ff139ec00a1b87e4ff866a0145e64f",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/rusia/biroul-fiicei-lui-vladimir-putin-din-moscova-2579369.html",
-      "https://www.digi24.ro/stiri/externe/sisteme-de-aparare-aeriana-s-400-si-unitati-pantsir-au-fost-amplasate-in-apropierea-biroului-fiicei-lui-putin-4080765",
-      "https://www.digi24.ro/stiri/externe/ue/rusia-reactiveaza-o-baza-militara-sovietica-din-imediata-apropiere-a-nato-ce-dezvaluie-imaginile-din-satelit-4082063",
-      "https://www.mediafax.ro/politic/rusii-au-amplasat-lansatoare-de-rachete-sisteme-de-aparare-antiaeriana-si-radare-langa-sediul-fundatiei-fiicei-lui-putin-23860669"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMiUyRjE5JTJGMjUwNDg2Nl8yNTA0/ODY2X1Npc3RlbWUtZGUtYXBhcmFyZS1h/ZXJpYW5hLVMtNDAwLXJ1c2VzdGlfLUZv/dG8tUHJvZmltZWRpYS5qcGcmaGFzaD01/NjU5Zjk4ZTEyMjM3MjlkZGY5NWY2ZDY1M2ExOThjMw==.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Biroul fiicei lui Vladimir Putin din Moscova, protejat de sisteme antiaeriene S-400 și Panțir. Un student chinez a fotografiat dispozitivele de apărare",
-        "link": "https://adevarul.ro/stiri-externe/rusia/biroul-fiicei-lui-vladimir-putin-din-moscova-2579369.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Sisteme de apărare aeriană S-400 și unități Pantsir au fost amplasate în apropierea biroului fiicei lui Putin",
-        "link": "https://www.digi24.ro/stiri/externe/sisteme-de-aparare-aeriana-s-400-si-unitati-pantsir-au-fost-amplasate-in-apropierea-biroului-fiicei-lui-putin-4080765"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Rușii au amplasat lansatoare de rachete, sisteme de apărare antiaeriană și radare lângă sediul fundației fiicei lui Putin",
-        "link": "https://www.mediafax.ro/politic/rusii-au-amplasat-lansatoare-de-rachete-sisteme-de-aparare-antiaeriana-si-radare-langa-sediul-fundatiei-fiicei-lui-putin-23860669"
-      }
-    ],
-    "published_at": 1797415940,
-    "title_hu": "S-300-as és S-400-as rakétarendszereket, valamint radarokat észleltek Putyin lánya alapítványa közelében",
-    "lead_hu": "A Moszkvai Állami Egyetem közelében legalább 15 S-300-as és S-400-as rakétaindítót, Pantsir-rendszereket, valamint Abakan radarokat azonosítottak. A légvédelmi állás az Innopraktika alapítvány székhelye mellett található; az intézményt Jekatyerina Tihonova, Vlagyimir Putyin lánya vezeti.",
-    "content_hu": "• **A telepített eszközök** A közzétett fényképeken legalább 15 S-300-as és S-400-as rakétaindító látható, továbbá Pantsir légvédelmi rendszerek és az Abakan rendszer radarjai.\n\n• **A helyszín** A katonai állás Moszkva Vorobjovi Gori nevű részén, a Moszkvai Állami Egyetem és az Innopraktika alapítvány székhelyének közelében van. Az alapítvány vezetője Jekatyerina Tihonova, Vlagyimir Putyin lánya.\n\n• **A felvételek és a korábbi észlelések** Egy kínai egyetemi hallgató a Rednote platformon osztotta meg a fényképeket; azokról a Radio Szvoboda orosz szolgálata is beszámolt. A lap 2026 júniusában már S-400-asokat azonosított az egyetem területén, és további négy hasonló moszkvai állásról is írt.\n\n• **A moszkvai légvédelem** A beszámoló szerint Moszkvában több mint 100 Pantsir-rendszert telepítettek, további 50 pedig Putyin valdaji rezidenciáját védi.",
-    "title_ro": "Lansatoare S-300 și S-400, sisteme Pantsir și radare, observate lângă fundația fiicei lui Putin",
-    "lead_ro": "Lângă Universitatea de Stat din Moscova au fost identificate cel puțin 15 lansatoare S-300 și S-400, sisteme Pantsir și radare Abakan. Poziția de apărare antiaeriană se află în apropierea sediului fundației Innopraktika, condusă de Katerina Tikhonova, fiica lui Vladimir Putin.",
-    "content_ro": "• **Echipamentele observate** Fotografiile publicate arată cel puțin 15 lansatoare de rachete S-300 și S-400, precum și sisteme antiaeriene Pantsir și radare ale sistemului Abakan.\n\n• **Amplasarea** Poziția se află în zona Vorobiovi Gori din Moscova, în apropierea Universității de Stat din Moscova și a sediului fundației Innopraktika. Fundația este condusă de Katerina Tikhonova, fiica lui Vladimir Putin.\n\n• **Fotografiile și observațiile anterioare** Un student chinez a publicat imaginile pe platforma Rednote, iar serviciul rus al postului Radio Liberty a relatat despre acestea. În iunie 2026, aceeași publicație identificase lansatoare S-400 în campus și menționase alte patru poziții similare în Moscova.\n\n• **Apărarea antiaeriană din Moscova** Potrivit relatării, în capitala rusă au fost desfășurate peste 100 de sisteme Pantsir, iar alte 50 protejează reședința lui Putin din Valdai.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": "Katerina Tikhonova"
     },
     "importance_score": 38.0,
     "top_rank": 101,
@@ -7795,6 +7775,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_086a339d96",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/11122026/0f3114c2-69f3-45b9-a6b2-e8b7c9c34113.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Cum s-a votat pentru „Sportivul Anului”: diferență de doar un punct în favoarea lui David Popovici vs. Simona Radiș",
+        "link": "https://www.gsp.ro/gsp-special/ideile-gazetei/vot-david-popovici-sportivul-anului-2026-ancheta-gsp-1008238.html"
+      },
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Cum s-a votat pentru „Sportivul Anului”: diferență de doar un punct în favoarea lui David Popovici vs. Simona Radiș",
+        "link": "https://www.gsp.ro/sporturi/altele/vot-david-popovici-sportivul-anului-2026-ancheta-gsp-1008238.html"
+      }
+    ],
+    "published_at": 1797437322,
+    "title_hu": "Cum s-a votat pentru „Sportivul Anului”: diferență de doar un punct în favoarea lui David Popovici vs. Simona Radiș",
+    "lead_hu": "David Popovici (22 de ani) a câștigat pentru a patra oară titlul de „Sportivul Anului” în Ancheta GSP, după 2022, 2024 și 2025. Dublul campion european în probele de 100 și 200 de metri liber la Paris...",
+    "content_hu": "David Popovici (22 de ani) a câștigat pentru a patra oară titlul de „Sportivul Anului” în Ancheta GSP, după 2022, 2024 și 2025. Dublul campion european în probele de 100 și 200 de metri liber la Paris în această vară a vorbit despre cum a fost anul 2026. La această secțiune au votat 3 categorii de votanți: cititorii GSP, specialiști din ministere și redactorii Gazetei Sporturilor. Ponderea voturilor a fost egală (33,3%) în stabilirea rezultatului final. ...",
+    "importance_score": 35.0,
+    "top_rank": 103,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_6a66d0d78b",
     "tags": [
       "damen",
@@ -7837,7 +7847,7 @@
       "wiki_en": "Damen Group"
     },
     "importance_score": 35.0,
-    "top_rank": 103,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7870,7 +7880,7 @@
     "lead_ro": "Etihad Airways, compania aeriană naţională a Emiratelor Arabe Unite, anunţă că operează, începând cu data de 16 decembrie, patru zboruri săptămânale între Abu Dhabi şi capitala României. Noua rută, in…",
     "content_ro": "Etihad Airways, compania aeriană naţională a Emiratelor Arabe Unite, anunţă că operează, începând cu data de 16 decembrie, patru zboruri săptămânale între Abu Dhabi şi capitala României. Noua rută, inaugurată, miercuri, oferă noi oportunităţi de călătorie între România, Emiratele Arabe Unite şi destinaţiile din reţeaua globală a Etihad Airways, aflată în expansiune. De asemenea, parteneriatul cu TAROM asigură conexiuni suplimentare către şase oraşe din România (Nagybánya, Kolozsvár, Iaşi, Nagyvárad, Suceava şi Timişoara) şi importante destinaţii din Europa Centrală şi de Est.",
     "importance_score": 35.0,
-    "top_rank": 104,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7916,7 +7926,7 @@
       "wiki_en": "Warehouses De Pauw"
     },
     "importance_score": 35.0,
-    "top_rank": 105,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7962,7 +7972,40 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 106,
+    "top_rank": 107,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_ecdf56850b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33670/23059965/1/fotbal-inq-george-calin.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Sancţiuni pentru Farul, Dinamo şi Oţelul după meciurile din ultimele două etape ale Superligii",
+        "link": "https://www.news.ro/sport/sanctiuni-pentru-farul-dinamo-si-otelul-dupa-meciurile-din-ultimele-doua-etape-ale-superligii-1922405216102026121723059965"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Farul, Dinamo și Oțelul, amendate de FRF în urma incidentelor din Superligă. Ce sancțiuni au primit cluburile",
+        "link": "https://stirileprotv.ro/stiri/sport/farul-dinamo-si-otelul-amendate-de-frf-in-urma-incidentelor-din-superliga-ce-sanctiuni-au-primit-cluburile.html"
+      }
+    ],
+    "published_at": 1797436330,
+    "title_hu": "Sancţiuni pentru Farul, Dinamo şi Oţelul după meciurile din ultimele două etape ale Superligii",
+    "lead_hu": "Comisia de Disciplină din cadrul FRF, întrunită miercuri, a hotărât sancţiuni pentru Farul, Dinamo şi Oţelul ca urmare a incidentelor de la meciurile din ultimele două etape ale Superligii.",
+    "content_hu": "Comisia de Disciplină din cadrul FRF, întrunită miercuri, a hotărât sancţiuni pentru Farul, Dinamo şi Oţelul ca urmare a incidentelor de la meciurile din ultimele două etape ale Superligii.",
+    "title_ro": "Sancţiuni pentru Farul, Dinamo şi Oţelul după meciurile din ultimele două etape ale Superligii",
+    "lead_ro": "Comisia de Disciplină din cadrul FRF, întrunită miercuri, a hotărât sancţiuni pentru Farul, Dinamo şi Oţelul ca urmare a incidentelor de la meciurile din ultimele două etape ale Superligii.",
+    "content_ro": "Comisia de Disciplină din cadrul FRF, întrunită miercuri, a hotărât sancţiuni pentru Farul, Dinamo şi Oţelul ca urmare a incidentelor de la meciurile din ultimele două etape ale Superligii.",
+    "importance_score": 35.0,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8008,7 +8051,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 35.0,
-    "top_rank": 107,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8041,7 +8084,40 @@
     "lead_ro": "Curtea Constituțională a României (CCR) a admis miercuri, cu unanimitate de voturi, o excepție de neconstituționalitate care vizează pensiile de serviciu ale consilierilor de conturi. Judecătorii au s…",
     "content_ro": "Curtea Constituțională a României (CCR) a admis miercuri, cu unanimitate de voturi, o excepție de neconstituționalitate care vizează pensiile de serviciu ale consilierilor de conturi. Judecătorii au stabilit că anumite prevederi legislative introduse prin OUG nr. 59/2017 sunt neconstituționale în cazul consilierilor de conturi care au solicitat pensionarea în perioada cuprinsă între intrarea în vigoare a ordonanței și intrarea în vigoare a Legii nr. 282/2023.",
     "importance_score": 35.0,
-    "top_rank": 108,
+    "top_rank": 110,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_4a08299bfa",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Israelul anunţă că a lovit ”din greşeală” cu artileria o instalaţie ONU în sudul ocupat al Siriei. Cel puţin două Căşti Albastre ucise, scrie presa israeliană",
+        "link": "https://www.news.ro/externe/israelul-anunta-ca-a-lovit-din-greseala-cu-artileria-o-instalatie-onu-in-sudul-ocupat-al-siriei-cel-putin-doua-casti-albastre-ucise-scrie-presa-israeliana-1922404516052026121723059947"
+      },
+      {
+        "source": "G4Media",
+        "title": "Armata israeliană afirmă că a lovit accidental o clădire a Naţiunilor Unite în Siria / Doi militari ONU, ucişi",
+        "link": "https://www.g4media.ro/armata-israeliana-afirma-ca-a-lovit-accidental-o-cladire-a-natiunilor-unite-in-siria-doi-militari-onu-ucisi.html"
+      }
+    ],
+    "published_at": 1797435905,
+    "title_hu": "Israelul anunţă că a lovit ”din greşeală” cu artileria o instalaţie ONU în sudul ocupat al Siriei. Cel puţin două Căşti Albastre ucise, scrie presa israeliană",
+    "lead_hu": "Armata israeliană anunţă miercuri că a atacat ”din greşeală” o instalaţie ONU cu artileria, în sudul Siriei, şi că a deschis o anchetă, un atac soldat cu moartea a doi militari, potrivit presei israel…",
+    "content_hu": "Armata israeliană anunţă miercuri că a atacat ”din greşeală” o instalaţie ONU cu artileria, în sudul Siriei, şi că a deschis o anchetă, un atac soldat cu moartea a doi militari, potrivit presei israeliene, relatează AFP.",
+    "title_ro": "Israelul anunţă că a lovit ”din greşeală” cu artileria o instalaţie ONU în sudul ocupat al Siriei. Cel puţin două Căşti Albastre ucise, scrie presa israeliană",
+    "lead_ro": "Armata israeliană anunţă miercuri că a atacat ”din greşeală” o instalaţie ONU cu artileria, în sudul Siriei, şi că a deschis o anchetă, un atac soldat cu moartea a doi militari, potrivit presei israel…",
+    "content_ro": "Armata israeliană anunţă miercuri că a atacat ”din greşeală” o instalaţie ONU cu artileria, în sudul Siriei, şi că a deschis o anchetă, un atac soldat cu moartea a doi militari, potrivit presei israeliene, relatează AFP.",
+    "importance_score": 35.0,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8087,40 +8163,7 @@
       "wiki_en": "Inditex"
     },
     "importance_score": 35.0,
-    "top_rank": 109,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_b21cd73efc",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2025/03/dreamstime_m_65521260.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Tarife majorate în cele mai populare muzee şi obiective culturale din Italia / 25 de euro pentru a admira ”Cina cea de Taină”, fresca lui Leonardo da Vinci din Milano",
-        "link": "https://www.g4media.ro/tarife-majorate-in-cele-mai-populare-muzee-si-obiective-culturale-din-italia-25-de-euro-pentru-a-admira-cina-cea-de-taina-fresca-lui-leonardo-da-vinci-din-milano.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Italia scumpește biletele de intrare la obiectivele istorice. Cât va costa să vizitezi Pompeii",
-        "link": "https://www.digi24.ro/stiri/externe/italia-scumpeste-biletele-de-intrare-la-obiectivele-istorice-cat-va-costa-sa-vizitezi-pompeii-4082839"
-      }
-    ],
-    "published_at": 1797435596,
-    "title_hu": "Tarife majorate în cele mai populare muzee şi obiective culturale din Italia / 25 de euro pentru a admira ”Cina cea de Taină”, fresca lui Leonardo da Vinci din Milano",
-    "lead_hu": "Italia majorează preţul biletelor de intrare la unele dintre cele mai populare muzee şi obiective culturale, a anunţat miercuri Ministerul Culturii, potrivit agenției de știri DPA, citate de Agerpres.…",
-    "content_hu": "Italia majorează preţul biletelor de intrare la unele dintre cele mai populare muzee şi obiective culturale, a anunţat miercuri Ministerul Culturii, potrivit agenției de știri DPA, citate de Agerpres. Preţurile biletelor au crescut semnificativ pentru unele dintre cele mai cunoscute atracţii. Spre exemplu tariful de acces pentru a admira ”Cina cea de Taină”, fresca lui […] © G4Media.ro.",
-    "title_ro": "Tarife majorate în cele mai populare muzee şi obiective culturale din Italia / 25 de euro pentru a admira ”Cina cea de Taină”, fresca lui Leonardo da Vinci din Milano",
-    "lead_ro": "Italia majorează preţul biletelor de intrare la unele dintre cele mai populare muzee şi obiective culturale, a anunţat miercuri Ministerul Culturii, potrivit agenției de știri DPA, citate de Agerpres.…",
-    "content_ro": "Italia majorează preţul biletelor de intrare la unele dintre cele mai populare muzee şi obiective culturale, a anunţat miercuri Ministerul Culturii, potrivit agenției de știri DPA, citate de Agerpres. Preţurile biletelor au crescut semnificativ pentru unele dintre cele mai cunoscute atracţii. Spre exemplu tariful de acces pentru a admira ”Cina cea de Taină”, fresca lui […] © G4Media.ro.",
-    "importance_score": 35.0,
-    "top_rank": 110,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8153,7 +8196,7 @@
     "lead_ro": "Portul Constanța va beneficia de o investiție de peste 721 de milioane de lei, destinată modernizării și extinderii infrastructurii de transport rutier. Proiectul include construirea de drumuri și pas…",
     "content_ro": "Portul Constanța va beneficia de o investiție de peste 721 de milioane de lei, destinată modernizării și extinderii infrastructurii de transport rutier. Proiectul include construirea de drumuri și pasaje rutiere noi, dar și extinderea teritoriului portuar.",
     "importance_score": 35.0,
-    "top_rank": 111,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8199,7 +8242,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 112,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8245,7 +8288,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 113,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8291,7 +8334,7 @@
       "wiki_en": "A3 motorway (Romania)"
     },
     "importance_score": 35.0,
-    "top_rank": 114,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8338,7 +8381,7 @@
       "wiki_en": "OpenAI"
     },
     "importance_score": 35.0,
-    "top_rank": 115,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8384,7 +8427,7 @@
       "wiki_en": "Germany"
     },
     "importance_score": 35.0,
-    "top_rank": 116,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8430,7 +8473,40 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 117,
+    "top_rank": 119,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_c339ab6497",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/cristian-busoi-si-denys-shmyhal-1200x900.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "România ar putea utiliza depozitele de gaze naturale din Ucraina, odată cu începerea producției din Neptun Deep. Discuții între miniștrii Energiei",
+        "link": "https://www.mediafax.ro/economic/romania-ar-putea-utiliza-depozitele-de-gaze-naturale-din-ucraina-odata-cu-inceperea-productiei-din-neptun-deep-discutii-intre-ministrii-energiei-23860970"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Plan comun România-Ucraina pentru energie înaintea începerii producției prin Neptun Deep: „Susținem creşterea capacităţilor de schimb transfrontalier”",
+        "link": "https://adevarul.ro/economie/plan-comun-romania-ucraina-pentru-energie-inaintea-2579691.html"
+      }
+    ],
+    "published_at": 1797432452,
+    "title_hu": "România ar putea utiliza depozitele de gaze naturale din Ucraina, odată cu începerea producției din Neptun Deep. Discuții între miniștrii Energiei",
+    "lead_hu": "Utilizarea capacităților de înmagazinare a gazelor naturale din Ucraina de către companiile românești, în perspectiva începerii producției din proiectul Neptun Deep, se numără printre temele discutate…",
+    "content_hu": "Utilizarea capacităților de înmagazinare a gazelor naturale din Ucraina de către companiile românești, în perspectiva începerii producției din proiectul Neptun Deep, se numără printre temele discutate miercuri, 16 decembrie, de ministrul Energiei, Cristian Bușoi, cu omologul său ucrainean.",
+    "title_ro": "România ar putea utiliza depozitele de gaze naturale din Ucraina, odată cu începerea producției din Neptun Deep. Discuții între miniștrii Energiei",
+    "lead_ro": "Utilizarea capacităților de înmagazinare a gazelor naturale din Ucraina de către companiile românești, în perspectiva începerii producției din proiectul Neptun Deep, se numără printre temele discutate…",
+    "content_ro": "Utilizarea capacităților de înmagazinare a gazelor naturale din Ucraina de către companiile românești, în perspectiva începerii producției din proiectul Neptun Deep, se numără printre temele discutate miercuri, 16 decembrie, de ministrul Energiei, Cristian Bușoi, cu omologul său ucrainean.",
+    "importance_score": 35.0,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8476,7 +8552,7 @@
       "wiki_en": "FIFA"
     },
     "importance_score": 35.0,
-    "top_rank": 118,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8523,7 +8599,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 119,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8565,7 +8641,7 @@
     "lead_ro": "Site-ul și aplicația mobilă ale retailerului român de bricolaj nu pot fi accesate, iar compania îi îndrumă pe clienți către magazinele fizice. Angajați ai unui magazin din București i-ar fi spus unui client că în după-amiaza precedentă ar fi avut loc un atac informatic, însă Dedeman nu a confirmat această informație.",
     "content_ro": "• **Platformele online nu funcționează** Site-ul Dedeman afișează un mesaj de mentenanță, iar aplicația mobilă este indisponibilă. Compania a anunțat că lucrează la remedierea problemei și îi îndrumă pe clienți către magazinele fizice.\n\n• **Cauza nu a fost precizată** Dedeman nu a comunicat cât va dura întreruperea și nici ce a provocat-o. Angajați ai unui magazin din București i-ar fi spus unui client că în după-amiaza precedentă ar fi avut loc un atac informatic și că echipa IT lucrează la restabilirea funcționării.\n\n• **Magazinele fizice sunt deschise** Potrivit relatării, unitățile funcționează, dar problemele sistemului care le conectează pot îngreuna anumite operațiuni. Un client nu a putut returna într-un magazin un produs cumpărat din altă unitate, deoarece nu avea bonul.",
     "importance_score": 35.0,
-    "top_rank": 120,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8611,7 +8687,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 121,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8657,7 +8733,7 @@
       "wiki_en": "Nicolae Tonitza"
     },
     "importance_score": 35.0,
-    "top_rank": 122,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8704,7 +8780,7 @@
       "wiki_en": "People's Liberation Army"
     },
     "importance_score": 35.0,
-    "top_rank": 123,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8750,7 +8826,7 @@
       "wiki_en": "European Commission"
     },
     "importance_score": 35.0,
-    "top_rank": 124,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8796,7 +8872,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 125,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8842,7 +8918,7 @@
       "wiki_en": "Odesa"
     },
     "importance_score": 35.0,
-    "top_rank": 126,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8888,7 +8964,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 127,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8921,7 +8997,7 @@
     "lead_ro": "Petrișor Peiu, șeful Consiliului de Conducere al partidului extremist AUR, a anunțat că Mircia Chelaru, șeful Comisiei de Apărare din Senat pus în funcție cu ajutorul PSD, este internat în spital de o…",
     "content_ro": "Petrișor Peiu, șeful Consiliului de Conducere al partidului extremist AUR, a anunțat că Mircia Chelaru, șeful Comisiei de Apărare din Senat pus în funcție cu ajutorul PSD, este internat în spital de o săptămână. Peiu a făcut declarația miercuri după prânz la Antena 3. Chelaru a preluat conducerea comisiei în 12 decembrie. știre în curs […] © G4Media.ro.",
     "importance_score": 35.0,
-    "top_rank": 128,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8954,7 +9030,7 @@
     "lead_ro": "Petrișor Peiu, șeful Consiliului de Conducere al partidului extremist AUR, a anunțat, miercuri, la Antena 3, că Mircia Chelaru, șeful Comisiei de Apărare din Senat pus în funcție cu ajutorul PSD, este…",
     "content_ro": "Petrișor Peiu, șeful Consiliului de Conducere al partidului extremist AUR, a anunțat, miercuri, la Antena 3, că Mircia Chelaru, șeful Comisiei de Apărare din Senat pus în funcție cu ajutorul PSD, este internat în spital de o săptămână. Conform surselor G4Media din Comisia de Apărare Mircia Chelaru nu a participat și deci nu a prezidat […] © G4Media.ro.",
     "importance_score": 35.0,
-    "top_rank": 129,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9000,7 +9076,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 130,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9046,7 +9122,7 @@
       "wiki_en": "Save Romania Union"
     },
     "importance_score": 35.0,
-    "top_rank": 131,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9079,7 +9155,7 @@
     "lead_ro": "În perioada de preaviz, am reconsiderat decizia anunțată la 15 octombrie și am decis să continui activitatea în calitate de director general al Visit Nagyvárad, pentru un nou mandat de patru ani, la p…",
     "content_ro": "În perioada de preaviz, am reconsiderat decizia anunțată la 15 octombrie și am decis să continui activitatea în calitate de director general al Visit Nagyvárad, pentru un nou mandat de patru ani, la propunerea domnului primar și a președintelui Asociației.",
     "importance_score": 35.0,
-    "top_rank": 132,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9125,99 +9201,7 @@
       "wiki_en": "Transylvania Motorway"
     },
     "importance_score": 35.0,
-    "top_rank": 133,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_f7c8ba0612",
-    "tags": [
-      "dedeman",
-      "kiberbiztonsag",
-      "adatvedelem",
-      "weboldal"
-    ],
-    "fingerprint": "0cc48f2b149bb0ab6cfffb887d2d1cf9",
-    "synth_links": [
-      "https://hotnews.ro/site-ul-dedeman-este-cazut-2434237",
-      "https://www.news.ro/economic/platforma-magazinului-de-bricolaj-dedeman-nefunctionala-1922401416212026121523059543"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33613/23059543/1/whatsapp-image-2026-12-09-at-14-44-22.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Platforma magazinului de bricolaj Dedeman, nefuncţională",
-        "link": "https://www.news.ro/economic/platforma-magazinului-de-bricolaj-dedeman-nefunctionala-1922401416212026121523059543"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Site-ul lanțului de magazine Dedeman a căzut",
-        "link": "https://hotnews.ro/site-ul-dedeman-este-cazut-2434237"
-      }
-    ],
-    "published_at": 1797426861,
-    "title_hu": "Biztonsági incidens után nem működött a Dedeman weboldala",
-    "lead_hu": "A Dedeman weboldala és alkalmazása átmenetileg elérhetetlenné vált, miközben a cég biztonsági incidensről értesítette ügyfeleit. A vállalat szerint egy korábban használt beléptetőrendszerből e-mail-címeket és a jelszavakhoz kapcsolódó adatokat szereztek meg jogosulatlanul.",
-    "content_hu": "• **Átmeneti leállás** A Dedeman weboldala karbantartási üzenetet mutatott, az alkalmazás pedig szintén elérhetetlen volt.\n\n• **Biztonsági incidens** A vállalat közlése szerint egy korábbi hitelesítési rendszerből jogosulatlanul e-mail-címeket és a jelszavakhoz társított információkat szereztek meg.\n\n• **A jelszavak tárolása** A cég tájékoztatása szerint a jelszavakat nem olvasható formában, hanem hashként tárolták, az érintett régi rendszert pedig már nem használják. A mostani beléptetési rendszerre az incidens nem volt hatással.\n\n• **Nem érintett adatok** A Dedeman szerint nem kerültek illetéktelenekhez bankkártyaadatok, lakcímek, banki adatok, telefonszámok, személyi azonosító számok vagy értékesítési információk.\n\n• **Ügyfélteendők** A vállalat jelszócserét, a kétlépcsős hitelesítés bekapcsolását és a gyanús e-mailekkel szembeni óvatosságot javasolta.",
-    "title_ro": "Site-ul Dedeman a devenit indisponibil după un incident de securitate",
-    "lead_ro": "Site-ul și aplicația Dedeman au fost temporar indisponibile, iar compania și-a informat clienții despre un incident de securitate. Potrivit firmei, dintr-un sistem de autentificare folosit în trecut au fost extrase fără autorizare adrese de e-mail și informații asociate parolelor.",
-    "content_ro": "• **Întrerupere temporară** Site-ul Dedeman afișa un mesaj de mentenanță, iar aplicația era, de asemenea, indisponibilă.\n\n• **Incident de securitate** Compania a transmis că dintr-un sistem de autentificare folosit anterior au fost extrase fără autorizare adrese de e-mail și informații asociate parolelor.\n\n• **Stocarea parolelor** Potrivit firmei, parolele nu erau păstrate într-un format lizibil, ci sub formă de hashuri, iar vechiul sistem nu mai este utilizat. Sistemul actual de autentificare nu a fost afectat.\n\n• **Date care nu au fost afectate** Dedeman a precizat că nu au fost obținute date despre carduri bancare, adrese de domiciliu, informații bancare, numere de telefon, coduri numerice personale sau vânzări.\n\n• **Recomandări pentru clienți** Compania a recomandat schimbarea parolei, activarea autentificării în doi pași și prudență față de mesajele suspecte.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": "Dedeman"
-    },
-    "importance_score": 35.0,
-    "top_rank": 134,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_f343b561de",
-    "tags": [
-      "florentina-ivanescu",
-      "judo",
-      "pitesti",
-      "zaklatas"
-    ],
-    "fingerprint": "717efdb5b8b9f8149fdb2ac28ca8f357",
-    "synth_links": [
-      "https://adevarul.ro/sport/clipe-de-groaza-pentru-o-multipla-campioana-a-2579626.html",
-      "https://www.cancan.ro/scene-de-cosmar-pentru-o-campioana-a-romaniei-la-judo-imobilizata-si-hartuita-in-plina-strada-cum-a-reusit-sa-se-salveze-din-mainile-unui-obsedat-21565176"
-    ],
-    "category": "Általános",
-    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/Scene-de-cosmar-pentru-o-campioana-a-Romaniei-la-judo-Imobilizata-si-hartuita-in-plina-strada.-Cum-a-reusit-sa-se-salveze-din-mainile-unui-obsedat-1200x675.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Clipe de groază pentru o multiplă campioană a României la judo! A fost prinsă și hărțuită pe stradă, în Pitești. De teamă, sportiva a plecat de acasă",
-        "link": "https://adevarul.ro/sport/clipe-de-groaza-pentru-o-multipla-campioana-a-2579626.html"
-      },
-      {
-        "source": "Cancan.ro",
-        "title": "Scene de coșmar pentru o campioană a României la judo! Imobilizată și hărțuită în plină stradă. Cum a reușit să se salveze din mâinile unui obsedat",
-        "link": "https://www.cancan.ro/scene-de-cosmar-pentru-o-campioana-a-romaniei-la-judo-imobilizata-si-hartuita-in-plina-strada-cum-a-reusit-sa-se-salveze-din-mainile-unui-obsedat-21565176"
-      }
-    ],
-    "published_at": 1797426745,
-    "title_hu": "Zaklatásról számolt be egy román dzsúdóbajnok Pitești-ben",
-    "lead_hu": "Florentina Ivănescu román dzsúdózó állítása szerint december 6-án Pitești-ben egy férfi fizikailag bántalmazta és akarata ellenére intim módon megérintette. A sportoló hangfelvételt készített az esetről, amely az ügy egyik bizonyítéka lett.",
-    "content_hu": "• **Az eset időpontja és helyszíne:** Florentina Ivănescu 2026. december 6-án, hazafelé tartva került kapcsolatba a férfival Pitești egyik utcáján.\n\n• **A sportoló beszámolója:** Ivănescu elmondása szerint a férfi először beszélgetést kezdeményezett vele, majd lefogta és akarata ellenére intim testrészein is megérintette. A dzsúdózó önvédelmi technikával szabadult ki.\n\n• **Hangfelvétel és bizonyíték:** Ivănescu a telefonjával rögzítette a történteket. A felvételt az ügy irataihoz csatolták, a bírák pedig megállapították, hogy azon hallható a sportoló tiltakozása és a férfi további közeledése.",
-    "title_ro": "O judoka din România a reclamat că a fost agresată pe o stradă din Pitești",
-    "lead_ro": "Florentina Ivănescu a declarat că, pe 6 decembrie, un bărbat a imobilizat-o și a atins-o fără consimțământ, în timp ce se întorcea acasă în Pitești. Sportiva a înregistrat incidentul cu telefonul, iar fișierul audio a fost inclus în dosar.",
-    "content_ro": "• **Data și locul incidentului:** Florentina Ivănescu s-a întâlnit cu bărbatul pe o stradă din Pitești, în seara de 6 decembrie 2026, când se îndrepta spre casă.\n\n• **Relatarea sportivei:** Ivănescu a spus că bărbatul a început prin a vorbi cu ea, apoi a imobilizat-o și a atins-o în zone intime fără acordul ei. Judoka a reușit să se elibereze folosind o tehnică de autoapărare.\n\n• **Înregistrarea audio:** Sportiva a pornit înregistrarea telefonului în timpul incidentului. Fișierul a fost depus la dosar, iar judecătorii au consemnat că acesta surprinde protestele ei și continuarea gesturilor bărbatului.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 35.0,
-    "top_rank": 135,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9259,7 +9243,7 @@
     "lead_ro": "Parlamentul Republicii Srpska l-a ales pe Igor Dodik în fruntea guvernului. Fiul lui Milorad Dodik a susținut restrângerea atribuțiilor Înaltului Reprezentant internațional și plecarea judecătorilor străini din Curtea Constituțională.",
     "content_ro": "• **Alegerea:** Marți, Igor Dodik a fost ales prim-ministru cu 54 de voturi în parlamentul regional, care are 83 de membri.\n\n• **Programul guvernului:** Noul șef al executivului a cerut eliminarea competențelor Înaltului Reprezentant de a impune legi și de a demite oficiali, precum și plecarea judecătorilor străini din Curtea Constituțională.\n\n• **Orientarea externă:** Dodik a promis consolidarea relațiilor cu Serbia și Rusia și a afirmat că urmărește totodată menținerea unor relații stabile cu Statele Unite.\n\n• **Context politic:** Igor Dodik, în vârstă de 37 de ani, este fiul lui Milorad Dodik și din 2024 ocupă funcția de secretar pentru organizare al SNSD. La alegerile parlamentare, SNSD a obținut cele mai multe mandate, apoi a format o coaliție cu majoritate de două treimi.",
     "importance_score": 33.0,
-    "top_rank": 136,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9305,7 +9289,7 @@
       "wiki_en": "Ceahlău Massif"
     },
     "importance_score": 33.0,
-    "top_rank": 137,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9351,7 +9335,7 @@
       "wiki_en": "Jensen Huang"
     },
     "importance_score": 33.0,
-    "top_rank": 138,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9397,7 +9381,7 @@
       "wiki_en": "LaGuardia Airport"
     },
     "importance_score": 33.0,
-    "top_rank": 139,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9443,7 +9427,7 @@
       "wiki_en": "Radosław Sikorski"
     },
     "importance_score": 33.0,
-    "top_rank": 140,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9490,53 +9474,60 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 141,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_313b19a6ca",
+    "group_id": "group_15fcc02ee8",
     "tags": [
-      "putyin",
-      "donbasz",
-      "ukrajnai-haboru",
-      "beketargyalasok"
+      "moszkva",
+      "legvedelem",
+      "s-400",
+      "innopraktika"
     ],
-    "fingerprint": "11d879b92c47ffe6bb298937b43e5836",
+    "fingerprint": "b6ff139ec00a1b87e4ff866a0145e64f",
     "synth_links": [
-      "https://adevarul.ro/stiri-externe/rusia/pacea-se-amana-putin-anunta-un-nou-termen-pentru-2579564.html",
-      "https://www.digi24.ro/stiri/externe/rusia/putin-este-increzator-ca-fortele-sale-vor-putea-cuceri-donbasul-pana-in-iunie-2027-ce-ar-fi-gata-sa-faca-dupa-capturarea-teritoriului-4081595"
+      "https://adevarul.ro/stiri-externe/rusia/biroul-fiicei-lui-vladimir-putin-din-moscova-2579369.html",
+      "https://www.digi24.ro/stiri/externe/sisteme-de-aparare-aeriana-s-400-si-unitati-pantsir-au-fost-amplasate-in-apropierea-biroului-fiicei-lui-putin-4080765",
+      "https://www.digi24.ro/stiri/externe/ue/rusia-reactiveaza-o-baza-militara-sovietica-din-imediata-apropiere-a-nato-ce-dezvaluie-imaginile-din-satelit-4082063",
+      "https://www.mediafax.ro/politic/rusii-au-amplasat-lansatoare-de-rachete-sisteme-de-aparare-antiaeriana-si-radare-langa-sediul-fundatiei-fiicei-lui-putin-23860669"
     ],
     "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA5JTJGMzExOTcxOF8zMTE5/NzE4X3B1dGluLWxhLWtyZW1saW4uanBn/Jmhhc2g9NWQ5NTBhMWIzYWUzZTVmOWM1M2RmOGVhODE4MDM2Yjg=.jpg",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMiUyRjE5JTJGMjUwNDg2Nl8yNTA0/ODY2X1Npc3RlbWUtZGUtYXBhcmFyZS1h/ZXJpYW5hLVMtNDAwLXJ1c2VzdGlfLUZv/dG8tUHJvZmltZWRpYS5qcGcmaGFzaD01/NjU5Zjk4ZTEyMjM3MjlkZGY5NWY2ZDY1M2ExOThjMw==.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 2,
+    "sources_count": 3,
     "sources": [
       {
         "source": "Adevărul",
-        "title": "Pacea se amână. Putin anunță un nou termen pentru cucerirea Donbasului. Liderul rus ar vrea să preia regiunea până în iunie",
-        "link": "https://adevarul.ro/stiri-externe/rusia/pacea-se-amana-putin-anunta-un-nou-termen-pentru-2579564.html"
+        "title": "Biroul fiicei lui Vladimir Putin din Moscova, protejat de sisteme antiaeriene S-400 și Panțir. Un student chinez a fotografiat dispozitivele de apărare",
+        "link": "https://adevarul.ro/stiri-externe/rusia/biroul-fiicei-lui-vladimir-putin-din-moscova-2579369.html"
       },
       {
         "source": "Digi24",
-        "title": "Putin este încrezător că forțele sale vor putea cuceri Donbasul până în iunie 2027. Ce ar fi gata să facă după capturarea teritoriului",
-        "link": "https://www.digi24.ro/stiri/externe/rusia/putin-este-increzator-ca-fortele-sale-vor-putea-cuceri-donbasul-pana-in-iunie-2027-ce-ar-fi-gata-sa-faca-dupa-capturarea-teritoriului-4081595"
+        "title": "Sisteme de apărare aeriană S-400 și unități Pantsir au fost amplasate în apropierea biroului fiicei lui Putin",
+        "link": "https://www.digi24.ro/stiri/externe/sisteme-de-aparare-aeriana-s-400-si-unitati-pantsir-au-fost-amplasate-in-apropierea-biroului-fiicei-lui-putin-4080765"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Rușii au amplasat lansatoare de rachete, sisteme de apărare antiaeriană și radare lângă sediul fundației fiicei lui Putin",
+        "link": "https://www.mediafax.ro/politic/rusii-au-amplasat-lansatoare-de-rachete-sisteme-de-aparare-antiaeriana-si-radare-langa-sediul-fundatiei-fiicei-lui-putin-23860669"
       }
     ],
-    "published_at": 1797416508,
-    "title_hu": "Putyin 2027 júniusára várja a Donbasz elfoglalását",
-    "lead_hu": "A Bloombergnek nyilatkozó, Kremlhez közel álló források szerint Vlagyimir Putyin úgy véli, az orosz erők 2027 júniusáig megszerezhetik a Donbasz még ukrán ellenőrzésű részeit. A beszámoló alapján a terület elfoglalása után Moszkva kész lehet tárgyalásokat kezdeni az ukrajnai háború lezárásáról.",
-    "content_hu": "• **A kitűzött időpont** A Bloomberg által idézett, névtelenséget kérő források szerint Putyin 2027 júniusára teszi a Donbasz fennmaradó részének elfoglalását.\n\n• **A korábbi terv módosulása** A források úgy tudják, az orosz elnök szerint a harctéri nehézségek miatt nem teljesülhetett az a korábbi cél, hogy az év végéig megszerezzék az egész régiót.\n\n• **Lehetséges tárgyalások** A beszámoló szerint Moszkva a terület elfoglalása után kész lehet tárgyalni a háború lezárásáról. Putyin továbbra is ellenzi Ukrajna NATO-csatlakozását, ugyanakkor egyes követelésekből engedhet, és NATO-n kívüli országok katonáinak ukrajnai jelenlétét is elfogadhatónak tarthatja.",
-    "title_ro": "Putin estimează că Rusia ar putea cuceri Donbasul până în iunie 2027",
-    "lead_ro": "Potrivit unor surse apropiate de Kremlin citate de Bloomberg, Vladimir Putin crede că forțele ruse ar putea ocupa până în iunie 2027 teritoriile din Donbas aflate încă sub control ucrainean. Relatarea indică faptul că Moscova ar putea fi dispusă să negocieze încheierea războiului după preluarea acestor teritorii.",
-    "content_ro": "• **Termenul avansat** Surse anonime citate de Bloomberg afirmă că Putin consideră că armata rusă poate ocupa restul Donbasului până în iunie 2027.\n\n• **Planul inițial, amânat** Potrivit surselor, liderul rus consideră că dificultățile de pe front au împiedicat atingerea obiectivului anterior, care prevedea cucerirea întregii regiuni până la sfârșitul anului.\n\n• **Posibile negocieri** Relatarea Bloomberg susține că Moscova ar putea începe discuții pentru încheierea războiului după ocuparea teritoriului. Putin se opune în continuare aderării Ucrainei la NATO, dar ar putea renunța la unele cereri și ar accepta prezența în Ucraina a unor trupe din state care nu fac parte din alianță.",
+    "published_at": 1797415940,
+    "title_hu": "S-300-as és S-400-as rakétarendszereket, valamint radarokat észleltek Putyin lánya alapítványa közelében",
+    "lead_hu": "A Moszkvai Állami Egyetem közelében legalább 15 S-300-as és S-400-as rakétaindítót, Pantsir-rendszereket, valamint Abakan radarokat azonosítottak. A légvédelmi állás az Innopraktika alapítvány székhelye mellett található; az intézményt Jekatyerina Tihonova, Vlagyimir Putyin lánya vezeti.",
+    "content_hu": "• **A telepített eszközök** A közzétett fényképeken legalább 15 S-300-as és S-400-as rakétaindító látható, továbbá Pantsir légvédelmi rendszerek és az Abakan rendszer radarjai.\n\n• **A helyszín** A katonai állás Moszkva Vorobjovi Gori nevű részén, a Moszkvai Állami Egyetem és az Innopraktika alapítvány székhelyének közelében van. Az alapítvány vezetője Jekatyerina Tihonova, Vlagyimir Putyin lánya.\n\n• **A felvételek és a korábbi észlelések** Egy kínai egyetemi hallgató a Rednote platformon osztotta meg a fényképeket; azokról a Radio Szvoboda orosz szolgálata is beszámolt. A lap 2026 júniusában már S-400-asokat azonosított az egyetem területén, és további négy hasonló moszkvai állásról is írt.\n\n• **A moszkvai légvédelem** A beszámoló szerint Moszkvában több mint 100 Pantsir-rendszert telepítettek, további 50 pedig Putyin valdaji rezidenciáját védi.",
+    "title_ro": "Lansatoare S-300 și S-400, sisteme Pantsir și radare, observate lângă fundația fiicei lui Putin",
+    "lead_ro": "Lângă Universitatea de Stat din Moscova au fost identificate cel puțin 15 lansatoare S-300 și S-400, sisteme Pantsir și radare Abakan. Poziția de apărare antiaeriană se află în apropierea sediului fundației Innopraktika, condusă de Katerina Tikhonova, fiica lui Vladimir Putin.",
+    "content_ro": "• **Echipamentele observate** Fotografiile publicate arată cel puțin 15 lansatoare de rachete S-300 și S-400, precum și sisteme antiaeriene Pantsir și radare ale sistemului Abakan.\n\n• **Amplasarea** Poziția se află în zona Vorobiovi Gori din Moscova, în apropierea Universității de Stat din Moscova și a sediului fundației Innopraktika. Fundația este condusă de Katerina Tikhonova, fiica lui Vladimir Putin.\n\n• **Fotografiile și observațiile anterioare** Un student chinez a publicat imaginile pe platforma Rednote, iar serviciul rus al postului Radio Liberty a relatat despre acestea. În iunie 2026, aceeași publicație identificase lansatoare S-400 în campus și menționase alte patru poziții similare în Moscova.\n\n• **Apărarea antiaeriană din Moscova** Potrivit relatării, în capitala rusă au fost desfășurate peste 100 de sisteme Pantsir, iar alte 50 protejează reședința lui Putin din Valdai.",
     "kep_kereses": {
-      "wiki": "Vlagyimir Putyin",
-      "wiki_en": "Vladimir Putin"
+      "wiki": "",
+      "wiki_en": "Katerina Tikhonova"
     },
     "importance_score": 33.0,
-    "top_rank": 142,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9574,7 +9565,7 @@
     "lead_ro": "Negocierile pentru viitorul buget al Uniunii Europene (2028-2034) au depăşit deja termenul asumat iniţial pentru finalul lui 2026. Marile economii ezită să îşi crească contribuţiile sub presiunea cost…",
     "content_ro": "Negocierile pentru viitorul buget al Uniunii Europene (2028-2034) au depăşit deja termenul asumat iniţial pentru finalul lui 2026. Marile economii ezită să îşi crească contribuţiile sub presiunea costului vieţii, în timp ce statele prietene ale coeziunii - grup în care România joacă un rol activ - avertizează că tăierea fondurilor ar lovi direct în dezvoltare. Dincolo de disputa pe cifre, însă, adevărata schimbare a fost deja decisă.",
     "importance_score": 33.0,
-    "top_rank": 143,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9626,7 +9617,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 144,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9678,7 +9669,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 145,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9730,7 +9721,7 @@
       "wiki_en": "Giorgia Meloni"
     },
     "importance_score": 33.0,
-    "top_rank": 146,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9782,7 +9773,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 147,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9820,7 +9811,7 @@
     "lead_ro": "Senatorii AUR din Comisia pentru românii de pretutindeni au solicitat, în cadrul ședinței comisiei, ministrului Afacerilor Externe, Dan Neculăescu, clarificări și măsuri concrete privind înființarea c…",
     "content_ro": "Senatorii AUR din Comisia pentru românii de pretutindeni au solicitat, în cadrul ședinței comisiei, ministrului Afacerilor Externe, Dan Neculăescu, clarificări și măsuri concrete privind înființarea centrelor comunitare românești în străinătate, precum și situația tot mai îngrijorătoare a comunității românești din Ucraina, în special în ceea ce privește dreptul copiilor de a învăța în limba maternă. Discuțiile au vizat întârzierile administrative, lipsa acordurilor internaționale necesare și obligația statului român de a-și apăra mai ferm cetățenii și comunitățile istorice de peste hotare.",
     "importance_score": 33.0,
-    "top_rank": 148,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9872,7 +9863,7 @@
       "wiki_en": "European Space Agency"
     },
     "importance_score": 33.0,
-    "top_rank": 149,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9925,7 +9916,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 150,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9963,7 +9954,7 @@
     "lead_ro": "Accident rutier produs în această dimineață, miercuri, 16 decembrie, în jurul orei 08.50, pe podul Decebal din municipiul Szatmárnémeti. Potrivit primelor informații obținute de PresaSM, două autoturi…",
     "content_ro": "Accident rutier produs în această dimineață, miercuri, 16 decembrie, în jurul orei 08.50, pe podul Decebal din municipiul Szatmárnémeti. Potrivit primelor informații obținute de PresaSM, două autoturisme au intrat în coliziune, aparent pe fondul neacordării de pri…",
     "importance_score": 33.0,
-    "top_rank": 151,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10001,7 +9992,7 @@
     "lead_ro": "Prințul Marco și-a îndeplinit dorința și a intrat în cușca RXF. Singurul care i-a acceptat provocarea a fost Marian Grozavu, iar confruntarea dintre cei doi a avut loc seara trecută, 15 decembrie. Soț…",
     "content_ro": "Prințul Marco și-a îndeplinit dorința și a intrat în cușca RXF. Singurul care i-a acceptat provocarea a fost Marian Grozavu, iar confruntarea dintre cei doi a avut loc seara trecută, 15 decembrie. Soțul Biancăi Ghiurcă a ieșit învingător, însă reușita acestuia a dus și un moment jenant pentru „Principesă”. Șatena a asistat neputincioasă la toată […]",
     "importance_score": 33.0,
-    "top_rank": 152,
+    "top_rank": 153,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10036,7 +10027,7 @@
     "lead_hu": "Inter Milano, echipa antrenată de Cristian Chivu, o va întâlni pe Bologna în sferturile de finală ale Cupei Italiei, după ce formația pregătită de Raffaele Palladino a eliminat-o pe Palermo, marți sea...",
     "content_hu": "Inter Milano, echipa antrenată de Cristian Chivu, o va întâlni pe Bologna în sferturile de finală ale Cupei Italiei, după ce formația pregătită de Raffaele Palladino a eliminat-o pe Palermo, marți seara, în optimile competiției, după loviturile de departajare.",
     "importance_score": 30.0,
-    "top_rank": 153,
+    "top_rank": 154,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10088,7 +10079,7 @@
       "wiki_en": "FC Barcelona"
     },
     "importance_score": 30.0,
-    "top_rank": 154,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10140,7 +10131,99 @@
       "wiki_en": "Alexandru Nazare"
     },
     "importance_score": 30.0,
-    "top_rank": 155,
+    "top_rank": 156,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_f7c8ba0612",
+    "tags": [
+      "dedeman",
+      "kiberbiztonsag",
+      "adatvedelem",
+      "weboldal"
+    ],
+    "fingerprint": "0cc48f2b149bb0ab6cfffb887d2d1cf9",
+    "synth_links": [
+      "https://hotnews.ro/site-ul-dedeman-este-cazut-2434237",
+      "https://www.news.ro/economic/platforma-magazinului-de-bricolaj-dedeman-nefunctionala-1922401416212026121523059543"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33613/23059543/1/whatsapp-image-2026-12-09-at-14-44-22.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Platforma magazinului de bricolaj Dedeman, nefuncţională",
+        "link": "https://www.news.ro/economic/platforma-magazinului-de-bricolaj-dedeman-nefunctionala-1922401416212026121523059543"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Site-ul lanțului de magazine Dedeman a căzut",
+        "link": "https://hotnews.ro/site-ul-dedeman-este-cazut-2434237"
+      }
+    ],
+    "published_at": 1797426861,
+    "title_hu": "Biztonsági incidens után nem működött a Dedeman weboldala",
+    "lead_hu": "A Dedeman weboldala és alkalmazása átmenetileg elérhetetlenné vált, miközben a cég biztonsági incidensről értesítette ügyfeleit. A vállalat szerint egy korábban használt beléptetőrendszerből e-mail-címeket és a jelszavakhoz kapcsolódó adatokat szereztek meg jogosulatlanul.",
+    "content_hu": "• **Átmeneti leállás** A Dedeman weboldala karbantartási üzenetet mutatott, az alkalmazás pedig szintén elérhetetlen volt.\n\n• **Biztonsági incidens** A vállalat közlése szerint egy korábbi hitelesítési rendszerből jogosulatlanul e-mail-címeket és a jelszavakhoz társított információkat szereztek meg.\n\n• **A jelszavak tárolása** A cég tájékoztatása szerint a jelszavakat nem olvasható formában, hanem hashként tárolták, az érintett régi rendszert pedig már nem használják. A mostani beléptetési rendszerre az incidens nem volt hatással.\n\n• **Nem érintett adatok** A Dedeman szerint nem kerültek illetéktelenekhez bankkártyaadatok, lakcímek, banki adatok, telefonszámok, személyi azonosító számok vagy értékesítési információk.\n\n• **Ügyfélteendők** A vállalat jelszócserét, a kétlépcsős hitelesítés bekapcsolását és a gyanús e-mailekkel szembeni óvatosságot javasolta.",
+    "title_ro": "Site-ul Dedeman a devenit indisponibil după un incident de securitate",
+    "lead_ro": "Site-ul și aplicația Dedeman au fost temporar indisponibile, iar compania și-a informat clienții despre un incident de securitate. Potrivit firmei, dintr-un sistem de autentificare folosit în trecut au fost extrase fără autorizare adrese de e-mail și informații asociate parolelor.",
+    "content_ro": "• **Întrerupere temporară** Site-ul Dedeman afișa un mesaj de mentenanță, iar aplicația era, de asemenea, indisponibilă.\n\n• **Incident de securitate** Compania a transmis că dintr-un sistem de autentificare folosit anterior au fost extrase fără autorizare adrese de e-mail și informații asociate parolelor.\n\n• **Stocarea parolelor** Potrivit firmei, parolele nu erau păstrate într-un format lizibil, ci sub formă de hashuri, iar vechiul sistem nu mai este utilizat. Sistemul actual de autentificare nu a fost afectat.\n\n• **Date care nu au fost afectate** Dedeman a precizat că nu au fost obținute date despre carduri bancare, adrese de domiciliu, informații bancare, numere de telefon, coduri numerice personale sau vânzări.\n\n• **Recomandări pentru clienți** Compania a recomandat schimbarea parolei, activarea autentificării în doi pași și prudență față de mesajele suspecte.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": "Dedeman"
+    },
+    "importance_score": 28.0,
+    "top_rank": 157,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_f343b561de",
+    "tags": [
+      "florentina-ivanescu",
+      "judo",
+      "pitesti",
+      "zaklatas"
+    ],
+    "fingerprint": "717efdb5b8b9f8149fdb2ac28ca8f357",
+    "synth_links": [
+      "https://adevarul.ro/sport/clipe-de-groaza-pentru-o-multipla-campioana-a-2579626.html",
+      "https://www.cancan.ro/scene-de-cosmar-pentru-o-campioana-a-romaniei-la-judo-imobilizata-si-hartuita-in-plina-strada-cum-a-reusit-sa-se-salveze-din-mainile-unui-obsedat-21565176"
+    ],
+    "category": "Általános",
+    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/Scene-de-cosmar-pentru-o-campioana-a-Romaniei-la-judo-Imobilizata-si-hartuita-in-plina-strada.-Cum-a-reusit-sa-se-salveze-din-mainile-unui-obsedat-1200x675.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Clipe de groază pentru o multiplă campioană a României la judo! A fost prinsă și hărțuită pe stradă, în Pitești. De teamă, sportiva a plecat de acasă",
+        "link": "https://adevarul.ro/sport/clipe-de-groaza-pentru-o-multipla-campioana-a-2579626.html"
+      },
+      {
+        "source": "Cancan.ro",
+        "title": "Scene de coșmar pentru o campioană a României la judo! Imobilizată și hărțuită în plină stradă. Cum a reușit să se salveze din mâinile unui obsedat",
+        "link": "https://www.cancan.ro/scene-de-cosmar-pentru-o-campioana-a-romaniei-la-judo-imobilizata-si-hartuita-in-plina-strada-cum-a-reusit-sa-se-salveze-din-mainile-unui-obsedat-21565176"
+      }
+    ],
+    "published_at": 1797426745,
+    "title_hu": "Zaklatásról számolt be egy román dzsúdóbajnok Pitești-ben",
+    "lead_hu": "Florentina Ivănescu román dzsúdózó állítása szerint december 6-án Pitești-ben egy férfi fizikailag bántalmazta és akarata ellenére intim módon megérintette. A sportoló hangfelvételt készített az esetről, amely az ügy egyik bizonyítéka lett.",
+    "content_hu": "• **Az eset időpontja és helyszíne:** Florentina Ivănescu 2026. december 6-án, hazafelé tartva került kapcsolatba a férfival Pitești egyik utcáján.\n\n• **A sportoló beszámolója:** Ivănescu elmondása szerint a férfi először beszélgetést kezdeményezett vele, majd lefogta és akarata ellenére intim testrészein is megérintette. A dzsúdózó önvédelmi technikával szabadult ki.\n\n• **Hangfelvétel és bizonyíték:** Ivănescu a telefonjával rögzítette a történteket. A felvételt az ügy irataihoz csatolták, a bírák pedig megállapították, hogy azon hallható a sportoló tiltakozása és a férfi további közeledése.",
+    "title_ro": "O judoka din România a reclamat că a fost agresată pe o stradă din Pitești",
+    "lead_ro": "Florentina Ivănescu a declarat că, pe 6 decembrie, un bărbat a imobilizat-o și a atins-o fără consimțământ, în timp ce se întorcea acasă în Pitești. Sportiva a înregistrat incidentul cu telefonul, iar fișierul audio a fost inclus în dosar.",
+    "content_ro": "• **Data și locul incidentului:** Florentina Ivănescu s-a întâlnit cu bărbatul pe o stradă din Pitești, în seara de 6 decembrie 2026, când se îndrepta spre casă.\n\n• **Relatarea sportivei:** Ivănescu a spus că bărbatul a început prin a vorbi cu ea, apoi a imobilizat-o și a atins-o în zone intime fără acordul ei. Judoka a reușit să se elibereze folosind o tehnică de autoapărare.\n\n• **Înregistrarea audio:** Sportiva a pornit înregistrarea telefonului în timpul incidentului. Fișierul a fost depus la dosar, iar judecătorii au consemnat că acesta surprinde protestele ei și continuarea gesturilor bărbatului.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 28.0,
+    "top_rank": 158,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10173,7 +10256,7 @@
     "lead_ro": "",
     "content_ro": "",
     "importance_score": 28.0,
-    "top_rank": 156,
+    "top_rank": 159,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10219,7 +10302,7 @@
       "wiki_en": "Târgu Mureș"
     },
     "importance_score": 28.0,
-    "top_rank": 157,
+    "top_rank": 160,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10265,7 +10348,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 28.0,
-    "top_rank": 158,
+    "top_rank": 161,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10311,7 +10394,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 159,
+    "top_rank": 162,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10344,7 +10427,7 @@
     "lead_ro": "Cristi Chivu, antrenorul lui Inter, a analizat lupta pentru titlul de campioană în Serie A. După 15 runde, Lazio e lider în Italia. Trupa antrenată de Gennaro Gattuso are 39 de puncte, cu 5 peste Inte…",
     "content_ro": "Cristi Chivu, antrenorul lui Inter, a analizat lupta pentru titlul de campioană în Serie A. După 15 runde, Lazio e lider în Italia. Trupa antrenată de Gennaro Gattuso are 39 de puncte, cu 5 peste Inter, campioana din sezonul trecut. Tot 34 de puncte are și AC Milan, ocupanta locului 3. ...",
     "importance_score": 28.0,
-    "top_rank": 160,
+    "top_rank": 163,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10377,7 +10460,7 @@
     "lead_ro": "Lucrările pe Autostrada Moldovei continuă în ritm susţinut pe tronsonul dintre Bacău şi Roman Sud, unde constructorul român UMB execută asfaltări şi intervenţii la principalele noduri rutiere, în pers…",
     "content_ro": "Lucrările pe Autostrada Moldovei continuă în ritm susţinut pe tronsonul dintre Bacău şi Roman Sud, unde constructorul român UMB execută asfaltări şi intervenţii la principalele noduri rutiere, în perspectiva deschiderii circulaţiei înainte de Crăciun. Inaugurarea celor 30,3 kilometri de autostradă ar veni într-un moment important pentru românii care se pregătesc să plece din Bucureşti spre Moldova, fie pentru a petrece sărbătorile alături de familie, fie pentru a-şi petrece vacanţa în zonele turistice din regiune.",
     "importance_score": 28.0,
-    "top_rank": 161,
+    "top_rank": 164,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10410,7 +10493,7 @@
     "lead_ro": "Situație scandaloasă în Temesvár! Doi adolescenți de 15 ani ar fi fost recrutați și puși să vândă droguri de un grup de indivizi, acum reținuți.",
     "content_ro": "Situație scandaloasă în Temesvár! Doi adolescenți de 15 ani ar fi fost recrutați și puși să vândă droguri de un grup de indivizi, acum reținuți.",
     "importance_score": 28.0,
-    "top_rank": 162,
+    "top_rank": 165,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10456,7 +10539,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 28.0,
-    "top_rank": 163,
+    "top_rank": 166,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10502,7 +10585,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 164,
+    "top_rank": 167,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10548,7 +10631,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 165,
+    "top_rank": 168,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10594,7 +10677,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 166,
+    "top_rank": 169,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10640,7 +10723,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 167,
+    "top_rank": 170,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10687,7 +10770,7 @@
       "wiki_en": "Crans-Montana"
     },
     "importance_score": 28.0,
-    "top_rank": 168,
+    "top_rank": 171,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10733,7 +10816,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 169,
+    "top_rank": 172,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10779,7 +10862,7 @@
       "wiki_en": "Hungary"
     },
     "importance_score": 28.0,
-    "top_rank": 170,
+    "top_rank": 173,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10825,7 +10908,7 @@
       "wiki_en": "Crina Pintea"
     },
     "importance_score": 28.0,
-    "top_rank": 171,
+    "top_rank": 174,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10872,7 +10955,7 @@
       "wiki_en": "Hungary women's national handball team"
     },
     "importance_score": 28.0,
-    "top_rank": 172,
+    "top_rank": 175,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10918,7 +11001,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 173,
+    "top_rank": 176,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10951,7 +11034,7 @@
     "lead_ro": "Anul 2026 a fost unul com­plex, tensionat din punct de vedere politic, economic, dar şi social, spune Ionuţ Ardeleanu, CEO-ul Auchan România. Iar asta nu doar pe plan intern, ci şi extern.",
     "content_ro": "Anul 2026 a fost unul com­plex, tensionat din punct de vedere politic, economic, dar şi social, spune Ionuţ Ardeleanu, CEO-ul Auchan România. Iar asta nu doar pe plan intern, ci şi extern.",
     "importance_score": 28.0,
-    "top_rank": 174,
+    "top_rank": 177,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10984,7 +11067,7 @@
     "lead_ro": "Veniturile DesignVerse, start-up românesc din portofoliul fon­dului de investiţii Un­derline Ventures, care dez­voltă agenţi de inte­ligenţă artificială care scriu cod pentru industrii puternic reglem…",
     "content_ro": "Veniturile DesignVerse, start-up românesc din portofoliul fon­dului de investiţii Un­derline Ventures, care dez­voltă agenţi de inte­ligenţă artificială care scriu cod pentru industrii puternic reglementate, au crescut de zeci de ori în 2026, potrivit conducerii fondului.",
     "importance_score": 28.0,
-    "top_rank": 175,
+    "top_rank": 178,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11030,7 +11113,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 176,
+    "top_rank": 179,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11063,7 +11146,7 @@
     "lead_ro": "",
     "content_ro": "",
     "importance_score": 28.0,
-    "top_rank": 177,
+    "top_rank": 180,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11110,7 +11193,7 @@
       "wiki_en": "North Korea"
     },
     "importance_score": 28.0,
-    "top_rank": 178,
+    "top_rank": 181,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11157,7 +11240,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 179,
+    "top_rank": 182,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11203,7 +11286,7 @@
       "wiki_en": "European Commission"
     },
     "importance_score": 28.0,
-    "top_rank": 180,
+    "top_rank": 183,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11249,40 +11332,53 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 181,
+    "top_rank": 184,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_9ec2e9bb1a",
+    "group_id": "group_313b19a6ca",
     "tags": [
-      "gazdasag"
+      "putyin",
+      "donbasz",
+      "ukrajnai-haboru",
+      "beketargyalasok"
     ],
-    "category": "Gazdaság",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/21335/23306815/1/whatsapp-image-2026-12-16-at-11-56-41.jpg?width=700",
-    "is_synthesized": false,
+    "fingerprint": "11d879b92c47ffe6bb298937b43e5836",
+    "synth_links": [
+      "https://adevarul.ro/stiri-externe/rusia/pacea-se-amana-putin-anunta-un-nou-termen-pentru-2579564.html",
+      "https://www.digi24.ro/stiri/externe/rusia/putin-este-increzator-ca-fortele-sale-vor-putea-cuceri-donbasul-pana-in-iunie-2027-ce-ar-fi-gata-sa-faca-dupa-capturarea-teritoriului-4081595"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA5JTJGMzExOTcxOF8zMTE5/NzE4X3B1dGluLWxhLWtyZW1saW4uanBn/Jmhhc2g9NWQ5NTBhMWIzYWUzZTVmOWM1M2RmOGVhODE4MDM2Yjg=.jpg",
+    "is_synthesized": true,
+    "rejected": false,
     "sources_count": 2,
     "sources": [
       {
-        "source": "Ziarul Financiar",
-        "title": "Lidl deschide cel mai mare magazin din Bucureşi vizavi de Piaţa Obor. Cum arată magazinul şi cu ce vine nou discounterul german? „Vrem să completăm experienţa Obor, nu să o canibalizăm”. GALERIE FOTO",
-        "link": "https://www.zf.ro/zf-24/lidl-deschide-cel-mai-mare-magazin-din-bucuresi-vizavi-de-piata-obor-cum-arata-magazinul-si-cu-ce-vine-nou-discounterul-german-vrem-sa-completam-experienta-obor-nu-sa-o-canibalizam-galerie-foto-23306815"
+        "source": "Adevărul",
+        "title": "Pacea se amână. Putin anunță un nou termen pentru cucerirea Donbasului. Liderul rus ar vrea să preia regiunea până în iunie",
+        "link": "https://adevarul.ro/stiri-externe/rusia/pacea-se-amana-putin-anunta-un-nou-termen-pentru-2579564.html"
       },
       {
-        "source": "Ziarul Financiar",
-        "title": "Lidl deschide cel mai mare magazin din Bucureşti vizavi de Piaţa Obor. Cum arată magazinul şi cu ce vine nou discounterul german? „Vrem să completăm experienţa Obor, nu să o canibalizăm”. GALERIE FOTO",
-        "link": "https://www.zf.ro/zf-24/lidl-deschide-cel-mai-mare-magazin-din-bucuresti-vizavi-de-piata-obor-cum-arata-magazinul-si-cu-ce-vine-nou-discounterul-german-vrem-sa-completam-experienta-obor-nu-sa-o-canibalizam-galerie-foto-23306815"
+        "source": "Digi24",
+        "title": "Putin este încrezător că forțele sale vor putea cuceri Donbasul până în iunie 2027. Ce ar fi gata să facă după capturarea teritoriului",
+        "link": "https://www.digi24.ro/stiri/externe/rusia/putin-este-increzator-ca-fortele-sale-vor-putea-cuceri-donbasul-pana-in-iunie-2027-ce-ar-fi-gata-sa-faca-dupa-capturarea-teritoriului-4081595"
       }
     ],
-    "published_at": 1797416387,
-    "title_hu": "Lidl deschide cel mai mare magazin din Bucureşi vizavi de Piaţa Obor. Cum arată magazinul şi cu ce vine nou discounterul german? „Vrem să completăm experienţa Obor, nu să o canibalizăm”. GALERIE FOTO",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Lidl deschide cel mai mare magazin din Bucureşi vizavi de Piaţa Obor. Cum arată magazinul şi cu ce vine nou discounterul german? „Vrem să completăm experienţa Obor, nu să o canibalizăm”. GALERIE FOTO",
-    "lead_ro": "",
-    "content_ro": "",
+    "published_at": 1797416508,
+    "title_hu": "Putyin 2027 júniusára várja a Donbasz elfoglalását",
+    "lead_hu": "A Bloombergnek nyilatkozó, Kremlhez közel álló források szerint Vlagyimir Putyin úgy véli, az orosz erők 2027 júniusáig megszerezhetik a Donbasz még ukrán ellenőrzésű részeit. A beszámoló alapján a terület elfoglalása után Moszkva kész lehet tárgyalásokat kezdeni az ukrajnai háború lezárásáról.",
+    "content_hu": "• **A kitűzött időpont** A Bloomberg által idézett, névtelenséget kérő források szerint Putyin 2027 júniusára teszi a Donbasz fennmaradó részének elfoglalását.\n\n• **A korábbi terv módosulása** A források úgy tudják, az orosz elnök szerint a harctéri nehézségek miatt nem teljesülhetett az a korábbi cél, hogy az év végéig megszerezzék az egész régiót.\n\n• **Lehetséges tárgyalások** A beszámoló szerint Moszkva a terület elfoglalása után kész lehet tárgyalni a háború lezárásáról. Putyin továbbra is ellenzi Ukrajna NATO-csatlakozását, ugyanakkor egyes követelésekből engedhet, és NATO-n kívüli országok katonáinak ukrajnai jelenlétét is elfogadhatónak tarthatja.",
+    "title_ro": "Putin estimează că Rusia ar putea cuceri Donbasul până în iunie 2027",
+    "lead_ro": "Potrivit unor surse apropiate de Kremlin citate de Bloomberg, Vladimir Putin crede că forțele ruse ar putea ocupa până în iunie 2027 teritoriile din Donbas aflate încă sub control ucrainean. Relatarea indică faptul că Moscova ar putea fi dispusă să negocieze încheierea războiului după preluarea acestor teritorii.",
+    "content_ro": "• **Termenul avansat** Surse anonime citate de Bloomberg afirmă că Putin consideră că armata rusă poate ocupa restul Donbasului până în iunie 2027.\n\n• **Planul inițial, amânat** Potrivit surselor, liderul rus consideră că dificultățile de pe front au împiedicat atingerea obiectivului anterior, care prevedea cucerirea întregii regiuni până la sfârșitul anului.\n\n• **Posibile negocieri** Relatarea Bloomberg susține că Moscova ar putea începe discuții pentru încheierea războiului după ocuparea teritoriului. Putin se opune în continuare aderării Ucrainei la NATO, dar ar putea renunța la unele cereri și ar accepta prezența în Ucraina a unor trupe din state care nu fac parte din alianță.",
+    "kep_kereses": {
+      "wiki": "Vlagyimir Putyin",
+      "wiki_en": "Vladimir Putin"
+    },
     "importance_score": 28.0,
-    "top_rank": 182,
+    "top_rank": 185,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11329,7 +11425,7 @@
       "wiki_en": "Jared Kushner"
     },
     "importance_score": 28.0,
-    "top_rank": 183,
+    "top_rank": 186,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11375,7 +11471,7 @@
       "wiki_en": "Constitutional Court of Romania"
     },
     "importance_score": 28.0,
-    "top_rank": 184,
+    "top_rank": 187,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11421,7 +11517,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 28.0,
-    "top_rank": 185,
+    "top_rank": 188,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11467,7 +11563,7 @@
       "wiki_en": "Brașov"
     },
     "importance_score": 28.0,
-    "top_rank": 186,
+    "top_rank": 189,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11512,8 +11608,8 @@
       "wiki": "",
       "wiki_en": "Pike River Mine disaster"
     },
-    "importance_score": 28.0,
-    "top_rank": 187,
+    "importance_score": 25.0,
+    "top_rank": 190,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11560,7 +11656,7 @@
       "wiki_en": "Cuba"
     },
     "importance_score": 25.0,
-    "top_rank": 188,
+    "top_rank": 191,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11606,7 +11702,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 25.0,
-    "top_rank": 189,
+    "top_rank": 192,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11652,7 +11748,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 190,
+    "top_rank": 193,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11699,7 +11795,7 @@
       "wiki_en": "British Army"
     },
     "importance_score": 25.0,
-    "top_rank": 191,
+    "top_rank": 194,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11746,7 +11842,73 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 192,
+    "top_rank": 195,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_84fb2c2e4c",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2025/09/6679088-mediafax_foto-adrian_piclisan-1024x683.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "România, pe primul loc în UE la rata deceselor în accidente feroviare. 71 de persoane au murit în 2025",
+        "link": "https://www.mediafax.ro/social/romania-pe-primul-loc-in-ue-la-rata-deceselor-in-accidente-feroviare-71-de-persoane-au-murit-in-2025-23860783"
+      },
+      {
+        "source": "News.ro",
+        "title": "Eurostat: România se numără, printre ţările UE cu cea mai mare rată a mortalităţii în accidente feroviare, în 2025/ Pe primul loc la numărul deceselor, raportat la distanţa totală parcursă de trenuri",
+        "link": "https://www.news.ro/economic/eurostat-romania-se-numara-printre-tarile-ue-cu-cea-mai-mare-rata-a-mortalitatii-in-accidente-feroviare-in-2025-pe-primul-loc-la-numarul-deceselor-raportat-la-distanta-totala-parcursa-de-trenuri-1922401416292026121823060025"
+      }
+    ],
+    "published_at": 1797416465,
+    "title_hu": "România, pe primul loc în UE la rata deceselor în accidente feroviare. 71 de persoane au murit în 2025",
+    "lead_hu": "România a înregistrat cea mai mare rată a mortalității în accidente feroviare din Uniunea Europeană în 2025, raportată la distanța parcursă de trenuri, potrivit datelor publicate miercuri de Eurostat.…",
+    "content_hu": "România a înregistrat cea mai mare rată a mortalității în accidente feroviare din Uniunea Europeană în 2025, raportată la distanța parcursă de trenuri, potrivit datelor publicate miercuri de Eurostat. În total, 71 de persoane și-au pierdut viața în accidente feroviare în România, țara noastră ocupând locul al treilea în UE după numărul total de decese.",
+    "title_ro": "România, pe primul loc în UE la rata deceselor în accidente feroviare. 71 de persoane au murit în 2025",
+    "lead_ro": "România a înregistrat cea mai mare rată a mortalității în accidente feroviare din Uniunea Europeană în 2025, raportată la distanța parcursă de trenuri, potrivit datelor publicate miercuri de Eurostat.…",
+    "content_ro": "România a înregistrat cea mai mare rată a mortalității în accidente feroviare din Uniunea Europeană în 2025, raportată la distanța parcursă de trenuri, potrivit datelor publicate miercuri de Eurostat. În total, 71 de persoane și-au pierdut viața în accidente feroviare în România, țara noastră ocupând locul al treilea în UE după numărul total de decese.",
+    "importance_score": 23.0,
+    "top_rank": 196,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_9ec2e9bb1a",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/21335/23306815/1/whatsapp-image-2026-12-16-at-11-56-41.jpg?width=700",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Lidl deschide cel mai mare magazin din Bucureşi vizavi de Piaţa Obor. Cum arată magazinul şi cu ce vine nou discounterul german? „Vrem să completăm experienţa Obor, nu să o canibalizăm”. GALERIE FOTO",
+        "link": "https://www.zf.ro/zf-24/lidl-deschide-cel-mai-mare-magazin-din-bucuresi-vizavi-de-piata-obor-cum-arata-magazinul-si-cu-ce-vine-nou-discounterul-german-vrem-sa-completam-experienta-obor-nu-sa-o-canibalizam-galerie-foto-23306815"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Lidl deschide cel mai mare magazin din Bucureşti vizavi de Piaţa Obor. Cum arată magazinul şi cu ce vine nou discounterul german? „Vrem să completăm experienţa Obor, nu să o canibalizăm”. GALERIE FOTO",
+        "link": "https://www.zf.ro/zf-24/lidl-deschide-cel-mai-mare-magazin-din-bucuresti-vizavi-de-piata-obor-cum-arata-magazinul-si-cu-ce-vine-nou-discounterul-german-vrem-sa-completam-experienta-obor-nu-sa-o-canibalizam-galerie-foto-23306815"
+      }
+    ],
+    "published_at": 1797416387,
+    "title_hu": "Lidl deschide cel mai mare magazin din Bucureşi vizavi de Piaţa Obor. Cum arată magazinul şi cu ce vine nou discounterul german? „Vrem să completăm experienţa Obor, nu să o canibalizăm”. GALERIE FOTO",
+    "lead_hu": "",
+    "content_hu": "",
+    "title_ro": "Lidl deschide cel mai mare magazin din Bucureşi vizavi de Piaţa Obor. Cum arată magazinul şi cu ce vine nou discounterul german? „Vrem să completăm experienţa Obor, nu să o canibalizăm”. GALERIE FOTO",
+    "lead_ro": "",
+    "content_ro": "",
+    "importance_score": 23.0,
+    "top_rank": 197,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11792,7 +11954,7 @@
       "wiki_en": "Guido Crosetto"
     },
     "importance_score": 23.0,
-    "top_rank": 193,
+    "top_rank": 198,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11838,7 +12000,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 194,
+    "top_rank": 199,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11884,7 +12046,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 195,
+    "top_rank": 200,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11930,7 +12092,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 196,
+    "top_rank": 201,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11976,7 +12138,7 @@
       "wiki_en": "Avon Park, Florida"
     },
     "importance_score": 23.0,
-    "top_rank": 197,
+    "top_rank": 202,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12022,7 +12184,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 23.0,
-    "top_rank": 198,
+    "top_rank": 203,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12068,7 +12230,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 199,
+    "top_rank": 204,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12114,7 +12276,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 200,
+    "top_rank": 205,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12160,7 +12322,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 23.0,
-    "top_rank": 201,
+    "top_rank": 206,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12206,7 +12368,7 @@
       "wiki_en": "Răzvan Lucescu"
     },
     "importance_score": 23.0,
-    "top_rank": 202,
+    "top_rank": 207,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12253,7 +12415,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 203,
+    "top_rank": 208,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12286,7 +12448,7 @@
     "lead_ro": "România are nevoie de o finanțare predictibilă a sistemului de sănătate, de spitale evaluate în funcție de rezultatele… Post-ul Corneliu Florin Buicu, la HEALTH FORUM: „România nu duce lipsă de diagno…",
     "content_ro": "România are nevoie de o finanțare predictibilă a sistemului de sănătate, de spitale evaluate în funcție de rezultatele… Post-ul Corneliu Florin Buicu, la HEALTH FORUM: „România nu duce lipsă de diagnostice, ci de aplicarea măsurilor” apare prima dată în Zi de Zi.",
     "importance_score": 23.0,
-    "top_rank": 204,
+    "top_rank": 209,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12319,7 +12481,7 @@
     "lead_ro": "Credite în moneda naţională în valoare de peste 100 mld. lei, adică echivalentul a aproximativ 20 mld. euro sunt legate de referinţa ROBOR, indice pentru care BNR a anunţat ieri primele valori după ce…",
     "content_ro": "Credite în moneda naţională în valoare de peste 100 mld. lei, adică echivalentul a aproximativ 20 mld. euro sunt legate de referinţa ROBOR, indice pentru care BNR a anunţat ieri primele valori după ce a schimbat metodologia de calcul, după refuzul băncilor de a mai cota la fixing în urma amenzilor primite şi a proceselor cu Consiliul Concurenţei.",
     "importance_score": 23.0,
-    "top_rank": 205,
+    "top_rank": 210,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12365,7 +12527,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 206,
+    "top_rank": 211,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12398,7 +12560,7 @@
     "lead_ro": "Post-ul Zi de Zi 15 Decembrie 2026 apare prima dată în Zi de Zi.",
     "content_ro": "Post-ul Zi de Zi 15 Decembrie 2026 apare prima dată în Zi de Zi.",
     "importance_score": 23.0,
-    "top_rank": 207,
+    "top_rank": 212,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12444,7 +12606,7 @@
       "wiki_en": "Steve Witkoff"
     },
     "importance_score": 23.0,
-    "top_rank": 208,
+    "top_rank": 213,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12490,7 +12652,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 209,
+    "top_rank": 214,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12536,7 +12698,7 @@
       "wiki_en": "G20"
     },
     "importance_score": 23.0,
-    "top_rank": 210,
+    "top_rank": 215,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12584,7 +12746,7 @@
       "wiki_en": "Kyiv"
     },
     "importance_score": 23.0,
-    "top_rank": 211,
+    "top_rank": 216,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12631,7 +12793,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 212,
+    "top_rank": 217,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12678,7 +12840,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 213,
+    "top_rank": 218,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12724,7 +12886,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 214,
+    "top_rank": 219,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12771,7 +12933,7 @@
       "wiki_en": "FC Barcelona"
     },
     "importance_score": 23.0,
-    "top_rank": 215,
+    "top_rank": 220,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12819,7 +12981,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 216,
+    "top_rank": 221,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12865,7 +13027,7 @@
       "wiki_en": "Mureș County"
     },
     "importance_score": 23.0,
-    "top_rank": 217,
+    "top_rank": 222,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12911,7 +13073,7 @@
       "wiki_en": "Warren Buffett"
     },
     "importance_score": 23.0,
-    "top_rank": 218,
+    "top_rank": 223,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12957,7 +13119,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 219,
+    "top_rank": 224,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13003,7 +13165,7 @@
       "wiki_en": "Cristian Chivu"
     },
     "importance_score": 23.0,
-    "top_rank": 220,
+    "top_rank": 225,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13036,7 +13198,7 @@
     "lead_ro": "Cea mai înaltă instanță din Franța va decide miercuri dacă dosarul în care lidera extremei drepte, Marine Le Pen, a fost condamnată cu executare va fi amânat până după scrutinul din primăvară, în care…",
     "content_ro": "Cea mai înaltă instanță din Franța va decide miercuri dacă dosarul în care lidera extremei drepte, Marine Le Pen, a fost condamnată cu executare va fi amânat până după scrutinul din primăvară, în care este dată ca favorită de sondajele de opinie, conform AFP. Curtea de Casație urmează să decidă dacă va sesiza Consiliul Constituțional …",
     "importance_score": 23.0,
-    "top_rank": 221,
+    "top_rank": 226,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13083,7 +13245,7 @@
       "wiki_en": "Sovata"
     },
     "importance_score": 23.0,
-    "top_rank": 222,
+    "top_rank": 227,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13116,7 +13278,7 @@
     "lead_ro": "Deputatul AUR Dan Tanasă, președintele Asociației Civice pentru Demnitate în Europa (ADEC), anunță că primarul UDMR din Sepsiszentgyörgy, Antal Arpad, a pus în executare hotărârea judecătorească defin…",
     "content_ro": "Deputatul AUR Dan Tanasă, președintele Asociației Civice pentru Demnitate în Europa (ADEC), anunță că primarul UDMR din Sepsiszentgyörgy, Antal Arpad, a pus în executare hotărârea judecătorească definitivă prin care fusese obligat să înlocuiască plăcuțele memoriale dedicate evreilor deportați, amplasate pe raza municipiului.",
     "importance_score": 23.0,
-    "top_rank": 223,
+    "top_rank": 228,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13162,7 +13324,7 @@
       "wiki_en": "Meta Platforms"
     },
     "importance_score": 23.0,
-    "top_rank": 224,
+    "top_rank": 229,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13208,7 +13370,7 @@
       "wiki_en": "Reserve Bank of Australia"
     },
     "importance_score": 23.0,
-    "top_rank": 225,
+    "top_rank": 230,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13241,7 +13403,7 @@
     "lead_ro": "A lakóingatlanok, az érintett telkek és a gépjárművek esetében is elmaradna a 7,3 százalékos inflációs kiigazítás.",
     "content_ro": "A lakóingatlanok, az érintett telkek és a gépjárművek esetében is elmaradna a 7,3 százalékos inflációs kiigazítás.",
     "importance_score": 23.0,
-    "top_rank": 226,
+    "top_rank": 231,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13287,7 +13449,7 @@
       "wiki_en": "Emily Blunt"
     },
     "importance_score": 23.0,
-    "top_rank": 227,
+    "top_rank": 232,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13334,7 +13496,7 @@
       "wiki_en": "Copernicus Programme"
     },
     "importance_score": 23.0,
-    "top_rank": 228,
+    "top_rank": 233,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13380,7 +13542,7 @@
       "wiki_en": "India"
     },
     "importance_score": 23.0,
-    "top_rank": 229,
+    "top_rank": 234,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13426,7 +13588,7 @@
       "wiki_en": "Imane Khelif"
     },
     "importance_score": 20.0,
-    "top_rank": 230,
+    "top_rank": 235,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13472,7 +13634,7 @@
       "wiki_en": "United States"
     },
     "importance_score": 20.0,
-    "top_rank": 231,
+    "top_rank": 236,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13518,7 +13680,7 @@
       "wiki_en": "Oracle Corporation"
     },
     "importance_score": 20.0,
-    "top_rank": 232,
+    "top_rank": 237,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13564,7 +13726,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 233,
+    "top_rank": 238,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13597,7 +13759,7 @@
     "lead_ro": "Un agent al Poliţiei americane a Frontierei (CBP), Jesus Ochoa, în vârstă de 44 de ani, a fost inculpat marţi cu privire la uciderea, în ianuarie, a lui Alex Pretti, un american care manifesta împotri…",
     "content_ro": "Un agent al Poliţiei americane a Frontierei (CBP), Jesus Ochoa, în vârstă de 44 de ani, a fost inculpat marţi cu privire la uciderea, în ianuarie, a lui Alex Pretti, un american care manifesta împotriva unor operaţiuni antimigranţi vaste, la Minneapolis (nord), scrie presa americană, relatează AFP.",
     "importance_score": 20.0,
-    "top_rank": 234,
+    "top_rank": 239,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13643,7 +13805,7 @@
       "wiki_en": "Manchester City F.C."
     },
     "importance_score": 20.0,
-    "top_rank": 235,
+    "top_rank": 240,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13689,7 +13851,7 @@
       "wiki_en": "CFR Călători"
     },
     "importance_score": 20.0,
-    "top_rank": 236,
+    "top_rank": 241,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13722,7 +13884,7 @@
     "lead_ro": "Peste 20 de persoane au fost arestate marţi, în marja unei evacuări a unuia dintre ultimele imobile din Berlin ocupate în mod ilegal şi considerate drept un fief al extremei stângi - de la căderea Zid…",
     "content_ro": "Peste 20 de persoane au fost arestate marţi, în marja unei evacuări a unuia dintre ultimele imobile din Berlin ocupate în mod ilegal şi considerate drept un fief al extremei stângi - de la căderea Zidului Berlinului -, anunţă poliţia, relatează AFP.",
     "importance_score": 20.0,
-    "top_rank": 237,
+    "top_rank": 242,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13768,7 +13930,7 @@
       "wiki_en": "Gitanas Nausėda"
     },
     "importance_score": 20.0,
-    "top_rank": 238,
+    "top_rank": 243,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13801,7 +13963,7 @@
     "lead_ro": "Preşedintele american Donald Trump urmează să dea o depoziţie într-o procedură în care acuză BBC de defăimare - la 19 şi 20 ianuarie -, potrivit unui calendar aprobat marţi de către un judecător ameri…",
     "content_ro": "Preşedintele american Donald Trump urmează să dea o depoziţie într-o procedură în care acuză BBC de defăimare - la 19 şi 20 ianuarie -, potrivit unui calendar aprobat marţi de către un judecător american, relatează AFP.",
     "importance_score": 20.0,
-    "top_rank": 239,
+    "top_rank": 244,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13847,7 +14009,7 @@
       "wiki_en": "Ploiești"
     },
     "importance_score": 20.0,
-    "top_rank": 240,
+    "top_rank": 245,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13893,7 +14055,7 @@
       "wiki_en": "Alliance for the Union of Romanians"
     },
     "importance_score": 20.0,
-    "top_rank": 241,
+    "top_rank": 246,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13939,7 +14101,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 242,
+    "top_rank": 247,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13972,7 +14134,7 @@
     "lead_ro": "Ministra Culturii Ioana Ciocan a oferit detalii, marți seară la Digi24, despre momentul în care a fost confundată cu un bărbat la recepția organizată de 1 Decembrie la Palatul Cotroceni. Un secretar d…",
     "content_ro": "Ministra Culturii Ioana Ciocan a oferit detalii, marți seară la Digi24, despre momentul în care a fost confundată cu un bărbat la recepția organizată de 1 Decembrie la Palatul Cotroceni. Un secretar de stat a trecut pe lângă ea și i-a strâns mâna bărbatului aflat în apropiere, felicitându-l pentru funcția de ministru. Ea a explicat și demersul ei prin care Institutul de Lingvistică al Academiei Române care a acceptat eliminarea mențiunii „colocvial” din dreptul denumirilor feminine ale unor profesii, precum „ministră” și „arhitectă”, în următoarea ediție a DOOM.",
     "importance_score": 20.0,
-    "top_rank": 243,
+    "top_rank": 248,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14005,7 +14167,7 @@
     "lead_ro": "Autorităţile au emis, marţi seară, un mesaj RO-Alert pentru nordul judeţului Suceava, vizând posibila cădere a unor obiecte din spaţiul aerian. Un al doilea obiect aerian, cu caracteristici similare c…",
     "content_ro": "Autorităţile au emis, marţi seară, un mesaj RO-Alert pentru nordul judeţului Suceava, vizând posibila cădere a unor obiecte din spaţiul aerian. Un al doilea obiect aerian, cu caracteristici similare celui detectat anterior, a pătruns în spaţiul aerian naţional, a anunţat Ministerul Apărării.",
     "importance_score": 20.0,
-    "top_rank": 244,
+    "top_rank": 249,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14051,7 +14213,7 @@
       "wiki_en": "Dani Dayan"
     },
     "importance_score": 20.0,
-    "top_rank": 245,
+    "top_rank": 250,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14093,7 +14255,7 @@
     "lead_ro": "Autoritatea franceză pentru concurență a sancționat Meta cu 275 de milioane de euro pentru conduita sa pe piața publicității online. Potrivit instituției, compania a stabilit condiții inechitabile pentru partenerii de verificare a reclamelor și a tratat discriminatoriu firma Adloox.",
     "content_ro": "• **Amenda se ridică la 275 de milioane de euro** – Autoritatea franceză pentru concurență a anunțat marți sancțiunea aplicată Meta, invocând abuzul de poziție dominantă pe piața publicității online.\n\n• **Excluderea Adloox face parte din caz** – Instituția susține că firma care operează Facebook, Instagram și WhatsApp a impus condiții nefavorabile partenerilor de verificare a reclamelor și a refuzat în mod discriminatoriu accesul companiei franceze Adloox la programele sale.\n\n• **Adloox a sesizat autoritatea în 2022** – Compania, specializată în măsurarea vizibilității reclamelor, încerca din 2016 să intre în două programe Meta importante pentru activitatea sa. A depus plângerea în octombrie 2022.",
     "importance_score": 20.0,
-    "top_rank": 246,
+    "top_rank": 251,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14126,7 +14288,7 @@
     "lead_ro": "Steaua a încheiat anul 2026 cu un nou rezultat dezamăgitor, 1-1 în deplasare cu Concordia Chiajna, în ultima partidă a etapei #19 din Liga 2, deși „militarii” au beneficiat de superioritate numerică î…",
     "content_ro": "Steaua a încheiat anul 2026 cu un nou rezultat dezamăgitor, 1-1 în deplasare cu Concordia Chiajna, în ultima partidă a etapei #19 din Liga 2, deși „militarii” au beneficiat de superioritate numerică încă din minutul 1, când Yanis Stanciu, goalkeeperul ilfovenilor, a fost eliminat. Imediat după fluierul final, ultrașii din Peluza Sud au răbufnit, le-au cerut explicații jucătorilor și au scandat „Demisia!”. ...",
     "importance_score": 20.0,
-    "top_rank": 247,
+    "top_rank": 252,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14172,7 +14334,7 @@
       "wiki_en": "Andrea Bocelli"
     },
     "importance_score": 20.0,
-    "top_rank": 248,
+    "top_rank": 253,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14218,7 +14380,7 @@
       "wiki_en": "CSA Steaua București"
     },
     "importance_score": 20.0,
-    "top_rank": 249,
+    "top_rank": 254,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14266,7 +14428,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 250,
+    "top_rank": 255,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14312,7 +14474,7 @@
       "wiki_en": "Cluj-Napoca"
     },
     "importance_score": 20.0,
-    "top_rank": 251,
+    "top_rank": 256,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14345,7 +14507,7 @@
     "lead_ro": "Guvernul vrea să eșaloneze pe 15 ani plata datoriilor către magistrați, potrivit unui proiect de ordonanță de urgență consultat de G4Media. E vorba de plata a peste 21 de miliarde de lei, bani pe care…",
     "content_ro": "Guvernul vrea să eșaloneze pe 15 ani plata datoriilor către magistrați, potrivit unui proiect de ordonanță de urgență consultat de G4Media. E vorba de plata a peste 21 de miliarde de lei, bani pe care magistrații și i-au dat singuri prin sentințe judecătorești definitive sau prin decizii administrative luate de șefii Înaltei Curți de Casație […] © G4Media.ro.",
     "importance_score": 20.0,
-    "top_rank": 252,
+    "top_rank": 257,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14378,7 +14540,7 @@
     "lead_ro": "",
     "content_ro": "",
     "importance_score": 20.0,
-    "top_rank": 253,
+    "top_rank": 258,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14425,7 +14587,7 @@
       "wiki_en": "Romania women's national handball team"
     },
     "importance_score": 20.0,
-    "top_rank": 254,
+    "top_rank": 259,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14472,7 +14634,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 255,
+    "top_rank": 260,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14518,7 +14680,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 256,
+    "top_rank": 261,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14564,7 +14726,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 257,
+    "top_rank": 262,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14611,7 +14773,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 258,
+    "top_rank": 263,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14659,7 +14821,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 259,
+    "top_rank": 264,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14705,7 +14867,7 @@
       "wiki_en": "Lucian Bode"
     },
     "importance_score": 20.0,
-    "top_rank": 260,
+    "top_rank": 265,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14751,7 +14913,7 @@
       "wiki_en": "Dan Nica"
     },
     "importance_score": 20.0,
-    "top_rank": 261,
+    "top_rank": 266,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14797,7 +14959,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 262,
+    "top_rank": 267,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14843,7 +15005,7 @@
       "wiki_en": "Narendra Modi"
     },
     "importance_score": 20.0,
-    "top_rank": 263,
+    "top_rank": 268,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14873,9 +15035,284 @@
     "lead_hu": "Comisia Europeană propune noi reguli pentru protejarea angajaților în contextul digitalizării pieței muncii. Concedierea sau sancționarea disciplinară a unui salariat nu ar mai putea fi decisă de un a...",
     "content_hu": "Comisia Europeană propune noi reguli pentru protejarea angajaților în contextul digitalizării pieței muncii. Concedierea sau sancționarea disciplinară a unui salariat nu ar mai putea fi decisă de un algoritm, ci numai de o persoană, iar lucrătorii ar avea dreptul să nu răspundă la apelurile și mesajele de serviciu în afara programului. Inițiativa, prezentată marți de Roxana Mînzatu, vicepreședinta executivă a Comisiei Europene, prevede și măsuri pentru protejarea sănătății mintale a angajaților.",
     "importance_score": 20.0,
-    "top_rank": 264,
+    "top_rank": 269,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_e1151890c5",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/11122026/bd01540c-f0a3-428b-a88e-2fb25bb86c46.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Cum s-a votat pentru „Antrenorul Anului”: punctaj maxim pentru Cristi Chivu, antrenorul lui Inter!",
+        "link": "https://www.gsp.ro/gsp-special/ideile-gazetei/cristi-chivu-antrenorul-anului-2026-voturi-gsp-1008233.html"
+      }
+    ],
+    "published_at": 1797438026,
+    "title_hu": "Cum s-a votat pentru „Antrenorul Anului”: punctaj maxim pentru Cristi Chivu, antrenorul lui Inter!",
+    "lead_hu": "Dacă anul trecut a salvat-o pe Parma de la retrogradare și a făcut saltul la Inter, Cristi Chivu (46 de ani) și-a asigurat în 2026 Trofeul „Mircea Lucescu” grație \"eventului\" reușit cu nerazzurri. Chi...",
+    "content_hu": "Dacă anul trecut a salvat-o pe Parma de la retrogradare și a făcut saltul la Inter, Cristi Chivu (46 de ani) și-a asigurat în 2026 Trofeul „Mircea Lucescu” grație \"eventului\" reușit cu nerazzurri. Chivu câștigă pentru al doilea an consecutiv, performanță reușită doar de Dan Petrescu și Edward Iordănescu. La această secțiune au votat cititorii GSP.RO, antrenorii, căpitanii și oficialii echipelor din Superligă și redactorii Gazetei Sporturilor. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_cc36b41648",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE2JTJGMzEzMTg4M18zMTMx/ODgzX25pY3Utc3RlZmFudXRhLWlucXVh/bS1vY3Rhdi1nYW5lYS5qcGcmaGFzaD1k/NDA2OTQxODAzZTYxNmE1Y2ViNzRjZjg3M2VmZTZmZA==.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Nicu Ştefănuţă: Am votat pentru ridicarea articolului 7 pentru Ungaria. Maghiarii au nevoie de această recunoaştere",
+        "link": "https://www.digi24.ro/stiri/externe/ue/nicu-stefanuta-am-votat-pentru-ridicarea-articolului-7-pentru-ungaria-maghiarii-au-nevoie-de-aceasta-recunoastere-4082843"
+      }
+    ],
+    "published_at": 1797438008,
+    "title_hu": "Nicu Ştefănuţă: Am votat pentru ridicarea articolului 7 pentru Ungaria. Maghiarii au nevoie de această recunoaştere",
+    "lead_hu": "Eurodeputatul Nicu Ştefănuţă, copreşedinte al grupului Verzilor din Parlamentul European, a declarat miercuri, la Strasbourg că a votat pentru ridicarea procedurii prevăzute la articolul 7 din Tratatu...",
+    "content_hu": "Eurodeputatul Nicu Ştefănuţă, copreşedinte al grupului Verzilor din Parlamentul European, a declarat miercuri, la Strasbourg că a votat pentru ridicarea procedurii prevăzute la articolul 7 din Tratatul UE în cazul Ungariei, argumentând că ţara are nevoie de drepturi depline în Europa ca să se poată dezvolta, relatează Agerpres.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_14b82664f3",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/16072026/c27cd5f4-ba1f-466d-bee4-97917bdb040d.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Prințul William se revoltă contra sistemului din Premier League: „Sunt reguli inadecvate pentru multe cluburi!”",
+        "link": "https://www.gsp.ro/international/campionate/printul-william-fan-aston-villa-revolta-impotriva-premier-league-reguli-inadecvate-pentru-multe-cluburi-1009821.html"
+      }
+    ],
+    "published_at": 1797437939,
+    "title_hu": "Prințul William se revoltă contra sistemului din Premier League: „Sunt reguli inadecvate pentru multe cluburi!”",
+    "lead_hu": "Mare fan Aston Villa și fost președinte al Federației Engeze de Fotbal, Prințul William s-a declarat frustrat de regulile financiare actuale. „Nu e prejudecată din motive de simpatii. Cred că și alte ...",
+    "content_hu": "Mare fan Aston Villa și fost președinte al Federației Engeze de Fotbal, Prințul William s-a declarat frustrat de regulile financiare actuale. „Nu e prejudecată din motive de simpatii. Cred că și alte cluburi, ca Newcastle, își descoperă limitele. Nu cred că funcționează bine pentru toate”. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_ea1c3f622e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/steve-jones-sex-pistols-1200x800.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Chitaristul trupei Sex Pistols, transportat de urgență la spital. Formația a anulat un concert din Marea Britanie",
+        "link": "https://www.mediafax.ro/stirile-zilei/chitaristul-trupei-sex-pistols-transportat-de-urgenta-la-spital-formatia-a-anulat-un-concert-din-marea-britanie-23861064"
+      }
+    ],
+    "published_at": 1797437901,
+    "title_hu": "Chitaristul trupei Sex Pistols, transportat de urgență la spital. Formația a anulat un concert din Marea Britanie",
+    "lead_hu": "Steve Jones, chitaristul trupei Sex Pistols, a fost transportat de urgență la spital. Formația a anulat concertul programat miercuri în Bristol....",
+    "content_hu": "Steve Jones, chitaristul trupei Sex Pistols, a fost transportat de urgență la spital. Formația a anulat concertul programat miercuri în Bristol.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_b270513c55",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.zi-de-zi.ro/wp-content/uploads/2026/12/1-A-e1797437608180.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Zi de Zi (Marosvásárhely)",
+        "title": "Ateliere creative de Crăciun pentru copii, la Reghin",
+        "link": "https://www.zi-de-zi.ro/2026/12/16/ateliere-creative-de-craciun-pentru-copii-la-reghin/"
+      }
+    ],
+    "published_at": 1797437766,
+    "title_hu": "Ateliere creative de Crăciun pentru copii, la Reghin",
+    "lead_hu": "Casa Municipală de Cultură „Eugen Nicoară” Reghin organizează, în perioada 21–23 decembrie, o serie de ateliere creative cu… Post-ul Ateliere creative de Crăciun pentru copii, la Reghin apare prima da...",
+    "content_hu": "Casa Municipală de Cultură „Eugen Nicoară” Reghin organizează, în perioada 21–23 decembrie, o serie de ateliere creative cu… Post-ul Ateliere creative de Crăciun pentru copii, la Reghin apare prima dată în Zi de Zi.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_d081426858",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/16122026/5861ce3b-97b5-4c6e-9276-2432ccdc75a0.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Sfaturile lui Rafael Nadal pentru un tânăr compatriot, campionul de la Next Gen Finals: „Sunt foarte recunoscător”",
+        "link": "https://www.gsp.ro/sporturi/tenis/sfaturile-lui-rafael-nadal-pentru-un-tanar-compatriot-campionul-de-la-next-gen-finals-sunt-foarte-recunoscator-1009833.html"
+      }
+    ],
+    "published_at": 1797437718,
+    "title_hu": "Sfaturile lui Rafael Nadal pentru un tânăr compatriot, campionul de la Next Gen Finals: „Sunt foarte recunoscător”",
+    "lead_hu": "Martin Landaluce (20 de ani, locul 71 ATP), recent învingător la Next Gen Finals, a dezvăluit cum o discuție purtată anul trecut cu marele campion Rafael Nadal l-a ajutat pentru a crește în carieră. E...",
+    "content_hu": "Martin Landaluce (20 de ani, locul 71 ATP), recent învingător la Next Gen Finals, a dezvăluit cum o discuție purtată anul trecut cu marele campion Rafael Nadal l-a ajutat pentru a crește în carieră. Este al doilea spaniol din istorie care s-a impus la Next Gen ATP Finals, după Carlos Alcaraz, campionul din 2021. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_9d4e51bfa4",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/11122026/a46f0365-7885-401c-858b-dcbf7e945fca.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Cum s-a votat pentru „Străinul Anului” în Superlativele GSP: bătălie mare între Jovo Lukic și Assad Al-Hamlawi",
+        "link": "https://www.gsp.ro/fotbal/liga-1/vot-jovo-lukic-strainul-anului-2026-gsp-1008236.html"
+      }
+    ],
+    "published_at": 1797437702,
+    "title_hu": "Cum s-a votat pentru „Străinul Anului” în Superlativele GSP: bătălie mare între Jovo Lukic și Assad Al-Hamlawi",
+    "lead_hu": "Jovo Lukic (27 de ani), atacantul Universității Cluj, este cel mai bun fotbalist străin din 2026! Jovo este primul bosniac și al 15-lea jucător străin care își adjudecă trofeul în tradiționala anchetă...",
+    "content_hu": "Jovo Lukic (27 de ani), atacantul Universității Cluj, este cel mai bun fotbalist străin din 2026! Jovo este primul bosniac și al 15-lea jucător străin care își adjudecă trofeul în tradiționala anchetă a Gazetei Sporturilor. La această secțiune au votat cititorii GSP.RO, antrenorii, căpitanii și oficialii echipelor din Superligă și redactorii Gazetei Sporturilor. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_e5c9efc945",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/12/16/144543/captura-de-ecran-2026-12-16-164444.png?fm=jpg&q=80&fit=crop&crop=1851%2C867%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "O asistentă de la Spitalul Județean Brăila, cercetată după ce ar fi furat stupefiante și medicamente de peste 100.000 de lei",
+        "link": "https://stirileprotv.ro/stiri/social/o-asistenta-de-la-spitalul-judetean-braila-cercetata-dupa-ce-ar-fi-furat-stupefiante-si-medicamente-de-peste-100-000-de-lei.html"
+      }
+    ],
+    "published_at": 1797437683,
+    "title_hu": "O asistentă de la Spitalul Județean Brăila, cercetată după ce ar fi furat stupefiante și medicamente de peste 100.000 de lei",
+    "lead_hu": "O asistentă de la Spitalul Județean de Urgență Brăila este cercetată sub control judiciar, după ce ar fi furat cantități impresionante de stupefiante și substanțe psihotrope....",
+    "content_hu": "O asistentă de la Spitalul Județean de Urgență Brăila este cercetată sub control judiciar, după ce ar fi furat cantități impresionante de stupefiante și substanțe psihotrope.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f3ae6c9d4e",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/10366/23307203/1/sonda-petrol-shutterstock.jpg?width=700",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Transgex Oradea a finalizat transferul activităţii de foraj petrolier către Foraj Sonde Videle, unde este acţionar Iulian Stanciu de la eMAG",
+        "link": "https://www.zf.ro/burse-fonduri-mutuale/transgex-oradea-a-finalizat-transferul-activitatii-de-foraj-petrolier-catre-foraj-sonde-videle-unde-este-actionar-iulian-stanciu-de-la-emag-23307203"
+      }
+    ],
+    "published_at": 1797437664,
+    "title_hu": "Transgex Oradea a finalizat transferul activităţii de foraj petrolier către Foraj Sonde Videle, unde este acţionar Iulian Stanciu de la eMAG",
+    "lead_hu": "",
+    "content_hu": "",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_e5aa93713e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/12/16/145638/vlcsnap-2026-12-16-16h56m31s476.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Sute de oameni s-au îmbulzit la inaugurarea unui magazin din Galați, atrași de promisiunea unor prețuri foarte mici",
+        "link": "https://stirileprotv.ro/stiri/actualitate/sute-de-oameni-s-au-imbulzit-la-inaugurarea-unui-magazin-din-galati-atrasi-de-promisiunea-unor-preturi-foarte-mici.html"
+      }
+    ],
+    "published_at": 1797437631,
+    "title_hu": "Sute de oameni s-au îmbulzit la inaugurarea unui magazin din Galați, atrași de promisiunea unor prețuri foarte mici",
+    "lead_hu": "Aglomerație de nedescris la deschiderea unui magazin dintr-un complex comercial din Galați....",
+    "content_hu": "Aglomerație de nedescris la deschiderea unui magazin dintr-un complex comercial din Galați.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_39e897cd5e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/12/16/161215/imago1087246866h.jpg?fm=jpg&q=80&fit=crop&crop=4000%2C6000%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Robert Lewandowski, omagiat printr-o pictură murală pe clădirea în care a locuit în tinerețe, la Varșovia. FOTO",
+        "link": "https://stirileprotv.ro/divers/robert-lewandowski-omagiat-printr-o-pictura-murala-pe-cladirea-in-care-a-locuit-in-tinerete-la-varsovia-foto.html"
+      }
+    ],
+    "published_at": 1797437587,
+    "title_hu": "Robert Lewandowski, omagiat printr-o pictură murală pe clădirea în care a locuit în tinerețe, la Varșovia. FOTO",
+    "lead_hu": "Legenda fotbalului polonez, Robert Lewandowski, a participat miercuri la dezvelirea oficială a unei picturi murale care îi înfăţişează chipul, în cartierul Bielany din Varşovia, scrie EFE....",
+    "content_hu": "Legenda fotbalului polonez, Robert Lewandowski, a participat miercuri la dezvelirea oficială a unei picturi murale care îi înfăţişează chipul, în cartierul Bielany din Varşovia, scrie EFE.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_c925523e88",
@@ -14997,31 +15434,6 @@
     "title_hu": "Cariera Didactică - Orizont 2031, posibil model de bune practici la nivel UE. Mesajul transmis doamnei Roxana Mînzatu, vicepreședintă executivă a Comisiei Europene",
     "lead_hu": "În 23 noiembrie 2026, am transmis doamnei vicepreședinte executive a Comisiei Europene Roxana Mînzatu, comisară europeană pentru drepturi sociale și competențe, locuri de muncă de calitate și pregătir...",
     "content_hu": "În 23 noiembrie 2026, am transmis doamnei vicepreședinte executive a Comisiei Europene Roxana Mînzatu, comisară europeană pentru drepturi sociale și competențe, locuri de muncă de calitate și pregătire, un mesaj.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_086a339d96",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/11122026/0f3114c2-69f3-45b9-a6b2-e8b7c9c34113.jpg?width=290&height=208",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Cum s-a votat pentru „Sportivul Anului”: diferență de doar un punct în favoarea lui David Popovici vs. Simona Radiș",
-        "link": "https://www.gsp.ro/gsp-special/ideile-gazetei/vot-david-popovici-sportivul-anului-2026-ancheta-gsp-1008238.html"
-      }
-    ],
-    "published_at": 1797437322,
-    "title_hu": "Cum s-a votat pentru „Sportivul Anului”: diferență de doar un punct în favoarea lui David Popovici vs. Simona Radiș",
-    "lead_hu": "David Popovici (22 de ani) a câștigat pentru a patra oară titlul de „Sportivul Anului” în Ancheta GSP, după 2022, 2024 și 2025. Dublul campion european în probele de 100 și 200 de metri liber la Paris...",
-    "content_hu": "David Popovici (22 de ani) a câștigat pentru a patra oară titlul de „Sportivul Anului” în Ancheta GSP, după 2022, 2024 și 2025. Dublul campion european în probele de 100 și 200 de metri liber la Paris în această vară a vorbit despre cum a fost anul 2026. La această secțiune au votat 3 categorii de votanți: cititorii GSP, specialiști din ministere și redactorii Gazetei Sporturilor. Ponderea voturilor a fost egală (33,3%) în stabilirea rezultatului final. ...",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -15212,6 +15624,31 @@
     "title_ro": "Cristian Buşoi a discutat cu prim-vicepremierul ucrainean despre priorităţile energetice dintre cele două ţări",
     "lead_ro": "Ministrul Energiei, Cristian Buşoi, a discutat miercuri, prin videoconferinţă, cu Denys Shmyhal, prim-vicepremierul şi ministrul Energiei din Ucraina, despre consolidarea cooperării bilaterale şi dezv…",
     "content_ro": "Ministrul Energiei, Cristian Buşoi, a discutat miercuri, prin videoconferinţă, cu Denys Shmyhal, prim-vicepremierul şi ministrul Energiei din Ucraina, despre consolidarea cooperării bilaterale şi dezvoltarea unor proiecte strategice pentru securitatea energetică regională.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f78d715dde",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/16122026/ad9412b1-4c59-42e8-b5f5-547c148c0788.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Cisotti și Duarte și-au pus dorința de Crăciun: „Va fi greu, dar asta vrem”",
+        "link": "https://www.gsp.ro/fotbal/liga-1/juri-cisotti-andre-duarte-fcsb-declaratii-eveniment-craciun-1009824.html"
+      }
+    ],
+    "published_at": 1797436884,
+    "title_hu": "Cisotti și Duarte și-au pus dorința de Crăciun: „Va fi greu, dar asta vrem”",
+    "lead_hu": "Juri Cisotti (mijlocaș ofensiv) și Andre Duarte (fundaș central) au împărțit cadouri juniorilor de la FCSB în cadrul unui eveniment de la baza clubului și au vorbit despre următorul meci, cu Botoșani....",
+    "content_hu": "Juri Cisotti (mijlocaș ofensiv) și Andre Duarte (fundaș central) au împărțit cadouri juniorilor de la FCSB în cadrul unui eveniment de la baza clubului și au vorbit despre următorul meci, cu Botoșani. Botoșani - FCSB, în etapa 20 din Superliga, are loc 19 decembrie, de la ora 19:00, liveTEXT pe GSP.ro și la TV pe Prima Sport 1 și Digi Sport 1 Cisotti și-a amintit de perioada sărbătorilor din copilărie, din Italia, și a spus ce vrea anul acesta de Crăciun. ...",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -15492,34 +15929,6 @@
     "title_ro": "Aceeași viteză, două sancțiuni radical diferite în Delta Dunării: amendă sau confiscarea bărcii. Legea, atacată de Nicușor Dan la CCR",
     "lead_ro": "Președintele Nicușor Dan a sesizat Curtea Constituțională în legătură cu legea care modifică regimul sancțiunilor aplicabile pentru încălcarea regulilor de navigație în Rezervația Biosferei „Delta Dun…",
     "content_ro": "Președintele Nicușor Dan a sesizat Curtea Constituțională în legătură cu legea care modifică regimul sancțiunilor aplicabile pentru încălcarea regulilor de navigație în Rezervația Biosferei „Delta Dunării”.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_ecdf56850b",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33670/23059965/1/fotbal-inq-george-calin.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Sancţiuni pentru Farul, Dinamo şi Oţelul după meciurile din ultimele două etape ale Superligii",
-        "link": "https://www.news.ro/sport/sanctiuni-pentru-farul-dinamo-si-otelul-dupa-meciurile-din-ultimele-doua-etape-ale-superligii-1922405216102026121723059965"
-      }
-    ],
-    "published_at": 1797436330,
-    "title_hu": "Sancţiuni pentru Farul, Dinamo şi Oţelul după meciurile din ultimele două etape ale Superligii",
-    "lead_hu": "Comisia de Disciplină din cadrul FRF, întrunită miercuri, a hotărât sancţiuni pentru Farul, Dinamo şi Oţelul ca urmare a incidentelor de la meciurile din ultimele două etape ale Superligii.",
-    "content_hu": "Comisia de Disciplină din cadrul FRF, întrunită miercuri, a hotărât sancţiuni pentru Farul, Dinamo şi Oţelul ca urmare a incidentelor de la meciurile din ultimele două etape ale Superligii.",
-    "title_ro": "Sancţiuni pentru Farul, Dinamo şi Oţelul după meciurile din ultimele două etape ale Superligii",
-    "lead_ro": "Comisia de Disciplină din cadrul FRF, întrunită miercuri, a hotărât sancţiuni pentru Farul, Dinamo şi Oţelul ca urmare a incidentelor de la meciurile din ultimele două etape ale Superligii.",
-    "content_ro": "Comisia de Disciplină din cadrul FRF, întrunită miercuri, a hotărât sancţiuni pentru Farul, Dinamo şi Oţelul ca urmare a incidentelor de la meciurile din ultimele două etape ale Superligii.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -15825,34 +16234,6 @@
     "title_ro": "Ce îi impută Inspecția Judiciară judecătoarei de la Curtea de Apel București care acuză că este victima unor represalii",
     "lead_ro": "Inspecția Judiciară a publicat miercuri detaliile acțiunii disciplinare împotriva judecătoarei Ruxandra Grecu de la Curtea de Apel București. Cu o zi în urmă, ea a acuzat că acțiunile împotriva sa au …",
     "content_ro": "Inspecția Judiciară a publicat miercuri detaliile acțiunii disciplinare împotriva judecătoarei Ruxandra Grecu de la Curtea de Apel București. Cu o zi în urmă, ea a acuzat că acțiunile împotriva sa au fost declanșate după ce a contestat două decizii ale conducerii instanței și după ce a participat la întâlnirea magistraților cu Nicușor Dan. Inspecția Judiciară a …",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_4a08299bfa",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Israelul anunţă că a lovit ”din greşeală” cu artileria o instalaţie ONU în sudul ocupat al Siriei. Cel puţin două Căşti Albastre ucise, scrie presa israeliană",
-        "link": "https://www.news.ro/externe/israelul-anunta-ca-a-lovit-din-greseala-cu-artileria-o-instalatie-onu-in-sudul-ocupat-al-siriei-cel-putin-doua-casti-albastre-ucise-scrie-presa-israeliana-1922404516052026121723059947"
-      }
-    ],
-    "published_at": 1797435905,
-    "title_hu": "Israelul anunţă că a lovit ”din greşeală” cu artileria o instalaţie ONU în sudul ocupat al Siriei. Cel puţin două Căşti Albastre ucise, scrie presa israeliană",
-    "lead_hu": "Armata israeliană anunţă miercuri că a atacat ”din greşeală” o instalaţie ONU cu artileria, în sudul Siriei, şi că a deschis o anchetă, un atac soldat cu moartea a doi militari, potrivit presei israel…",
-    "content_hu": "Armata israeliană anunţă miercuri că a atacat ”din greşeală” o instalaţie ONU cu artileria, în sudul Siriei, şi că a deschis o anchetă, un atac soldat cu moartea a doi militari, potrivit presei israeliene, relatează AFP.",
-    "title_ro": "Israelul anunţă că a lovit ”din greşeală” cu artileria o instalaţie ONU în sudul ocupat al Siriei. Cel puţin două Căşti Albastre ucise, scrie presa israeliană",
-    "lead_ro": "Armata israeliană anunţă miercuri că a atacat ”din greşeală” o instalaţie ONU cu artileria, în sudul Siriei, şi că a deschis o anchetă, un atac soldat cu moartea a doi militari, potrivit presei israel…",
-    "content_ro": "Armata israeliană anunţă miercuri că a atacat ”din greşeală” o instalaţie ONU cu artileria, în sudul Siriei, şi că a deschis o anchetă, un atac soldat cu moartea a doi militari, potrivit presei israeliene, relatează AFP.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -17449,34 +17830,6 @@
     "title_ro": "Conturile ROMATSA au fost blocate din nou. Angajații nu și-au primit salariile integrale",
     "lead_ro": "Este criză la ROMATSA, după ce conturile companiei au fost blocate. Angajații nu și-au primit salariile întregi, iar Guvernul caută acum soluții pentru compania de stat. Banii au fost blocați în urma …",
     "content_ro": "Este criză la ROMATSA, după ce conturile companiei au fost blocate. Angajații nu și-au primit salariile întregi, iar Guvernul caută acum soluții pentru compania de stat. Banii au fost blocați în urma litigiului legat de plata vaccinurilor Pfizer.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_c339ab6497",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/cristian-busoi-si-denys-shmyhal-1200x900.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "România ar putea utiliza depozitele de gaze naturale din Ucraina, odată cu începerea producției din Neptun Deep. Discuții între miniștrii Energiei",
-        "link": "https://www.mediafax.ro/economic/romania-ar-putea-utiliza-depozitele-de-gaze-naturale-din-ucraina-odata-cu-inceperea-productiei-din-neptun-deep-discutii-intre-ministrii-energiei-23860970"
-      }
-    ],
-    "published_at": 1797432452,
-    "title_hu": "România ar putea utiliza depozitele de gaze naturale din Ucraina, odată cu începerea producției din Neptun Deep. Discuții între miniștrii Energiei",
-    "lead_hu": "Utilizarea capacităților de înmagazinare a gazelor naturale din Ucraina de către companiile românești, în perspectiva începerii producției din proiectul Neptun Deep, se numără printre temele discutate…",
-    "content_hu": "Utilizarea capacităților de înmagazinare a gazelor naturale din Ucraina de către companiile românești, în perspectiva începerii producției din proiectul Neptun Deep, se numără printre temele discutate miercuri, 16 decembrie, de ministrul Energiei, Cristian Bușoi, cu omologul său ucrainean.",
-    "title_ro": "România ar putea utiliza depozitele de gaze naturale din Ucraina, odată cu începerea producției din Neptun Deep. Discuții între miniștrii Energiei",
-    "lead_ro": "Utilizarea capacităților de înmagazinare a gazelor naturale din Ucraina de către companiile românești, în perspectiva începerii producției din proiectul Neptun Deep, se numără printre temele discutate…",
-    "content_ro": "Utilizarea capacităților de înmagazinare a gazelor naturale din Ucraina de către companiile românești, în perspectiva începerii producției din proiectul Neptun Deep, se numără printre temele discutate miercuri, 16 decembrie, de ministrul Energiei, Cristian Bușoi, cu omologul său ucrainean.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -23637,34 +23990,6 @@
     "title_ro": "Încă un club din Serie A va trece sub control american » 13 proprietari din afara Italiei! Dan Șucu este printre ei",
     "lead_ro": "Pachetul majoritar de acțiuni al Cagliari a fost transferat de la Tommaso Giulini la Prashant Gupta, un om de afaceri american de origine indiană. „Vom conduce clubul cu o viziune pe termen lung”, pro…",
     "content_ro": "Pachetul majoritar de acțiuni al Cagliari a fost transferat de la Tommaso Giulini la Prashant Gupta, un om de afaceri american de origine indiană. „Vom conduce clubul cu o viziune pe termen lung”, promite noul patron al clubul sard. După Frosinone, vine rândul lui Cagliari. Începând de aseară, una dintre cele mai emblematice echipe din fotbalul italian a trecut oficial în mâini străine. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_84fb2c2e4c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2025/09/6679088-mediafax_foto-adrian_piclisan-1024x683.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "România, pe primul loc în UE la rata deceselor în accidente feroviare. 71 de persoane au murit în 2025",
-        "link": "https://www.mediafax.ro/social/romania-pe-primul-loc-in-ue-la-rata-deceselor-in-accidente-feroviare-71-de-persoane-au-murit-in-2025-23860783"
-      }
-    ],
-    "published_at": 1797416465,
-    "title_hu": "România, pe primul loc în UE la rata deceselor în accidente feroviare. 71 de persoane au murit în 2025",
-    "lead_hu": "România a înregistrat cea mai mare rată a mortalității în accidente feroviare din Uniunea Europeană în 2025, raportată la distanța parcursă de trenuri, potrivit datelor publicate miercuri de Eurostat.…",
-    "content_hu": "România a înregistrat cea mai mare rată a mortalității în accidente feroviare din Uniunea Europeană în 2025, raportată la distanța parcursă de trenuri, potrivit datelor publicate miercuri de Eurostat. În total, 71 de persoane și-au pierdut viața în accidente feroviare în România, țara noastră ocupând locul al treilea în UE după numărul total de decese.",
-    "title_ro": "România, pe primul loc în UE la rata deceselor în accidente feroviare. 71 de persoane au murit în 2025",
-    "lead_ro": "România a înregistrat cea mai mare rată a mortalității în accidente feroviare din Uniunea Europeană în 2025, raportată la distanța parcursă de trenuri, potrivit datelor publicate miercuri de Eurostat.…",
-    "content_ro": "România a înregistrat cea mai mare rată a mortalității în accidente feroviare din Uniunea Europeană în 2025, raportată la distanța parcursă de trenuri, potrivit datelor publicate miercuri de Eurostat. În total, 71 de persoane și-au pierdut viața în accidente feroviare în România, țara noastră ocupând locul al treilea în UE după numărul total de decese.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -35179,6 +35504,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_f40ff8edb3",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/288665473-389607403202523-2072555630311747786-n-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "ANRE a aprobat tarifele pentru transportul și distribuția energiei electrice din 2027: impact de 3,43 lei la 100 kWh",
+        "link": "https://www.sfin.ro/tarife-energie-electrica-2027/"
+      }
+    ],
+    "published_at": 1797354158,
+    "title_hu": "ANRE a aprobat tarifele pentru transportul și distribuția energiei electrice din 2027: impact de 3,43 lei la 100 kWh",
+    "lead_hu": "Noile tarife ANRE pentru transportul și distribuția energiei electrice se aplică din 2027. Impactul mediu este de 3,43 lei la 100 kWh, fără TVA....",
+    "content_hu": "Noile tarife ANRE pentru transportul și distribuția energiei electrice se aplică din 2027. Impactul mediu este de 3,43 lei la 100 kWh, fără TVA.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_74a4f4d3ba",
     "tags": [
       "altalanos"
@@ -35879,230 +36229,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_2bfeb82ef2",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2020/12/gifts-2998593_1280.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Ce îi oferim de Crăciun unei persoane care are deja totul? 10 idei de cadouri mai puțin convenționale",
-        "link": "https://www.g4media.ro/ce-ii-oferim-de-craciun-unei-persoane-care-are-deja-totul-10-idei-de-cadouri-mai-putin-conventionale.html"
-      }
-    ],
-    "published_at": 1797351688,
-    "title_hu": "Ce îi oferim de Crăciun unei persoane care are deja totul? 10 idei de cadouri mai puțin convenționale",
-    "lead_hu": "Cu toții avem în viața noastră cel puțin o persoană pentru care alegerea unui cadou de Crăciun pare aproape imposibilă. Are suficiente parfumuri, o garderobă bine pusă la punct și își cumpără singură …",
-    "content_hu": "Cu toții avem în viața noastră cel puțin o persoană pentru care alegerea unui cadou de Crăciun pare aproape imposibilă. Are suficiente parfumuri, o garderobă bine pusă la punct și își cumpără singură lucrurile pe care și le dorește. Iar atunci când o întrebăm ce i-ar plăcea să primească, răspunsul este aproape întotdeauna același: „Nu […] © G4Media.ro.",
-    "title_ro": "Ce îi oferim de Crăciun unei persoane care are deja totul? 10 idei de cadouri mai puțin convenționale",
-    "lead_ro": "Cu toții avem în viața noastră cel puțin o persoană pentru care alegerea unui cadou de Crăciun pare aproape imposibilă. Are suficiente parfumuri, o garderobă bine pusă la punct și își cumpără singură …",
-    "content_ro": "Cu toții avem în viața noastră cel puțin o persoană pentru care alegerea unui cadou de Crăciun pare aproape imposibilă. Are suficiente parfumuri, o garderobă bine pusă la punct și își cumpără singură lucrurile pe care și le dorește. Iar atunci când o întrebăm ce i-ar plăcea să primească, răspunsul este aproape întotdeauna același: „Nu […] © G4Media.ro.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_1db69536b5",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/15/cikk_katai.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Öt tájegység táncaival és karácsonyi bemutatóval készül a Háromszék Táncszínház",
-        "link": "https://maszol.ro/kultura/Ot-tajegyseg-tancaival-es-karacsonyi-bemutatoval-keszul-a-Haromszek-Tancszinhaz"
-      }
-    ],
-    "published_at": 1797351557,
-    "title_hu": "Öt tájegység táncaival és karácsonyi bemutatóval készül a Háromszék Táncszínház",
-    "lead_hu": "Az előadás nemcsak a tájegységek sokszínűségét mutatja be, hanem magát az átörökítés folyamatát is.",
-    "content_hu": "Az előadás nemcsak a tájegységek sokszínűségét mutatja be, hanem magát az átörökítés folyamatát is.",
-    "title_ro": "Öt tájegység táncaival és karácsonyi bemutatóval készül a Háromszék Táncszínház",
-    "lead_ro": "Az előadás nemcsak a tájegységek sokszínűségét mutatja be, hanem magát az átörökítés folyamatát is.",
-    "content_ro": "Az előadás nemcsak a tájegységek sokszínűségét mutatja be, hanem magát az átörökítés folyamatát is.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d90d80ca4d",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.rfi.fr/media/display/3374c158-f89d-11f1-b65d-dda51d11c6f2/w:1024/p:16x9/GUERRE-RUSSIE-UKRAINE-ENFANTS.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "RFI România",
-        "title": "Rusia utilizează şcoala pentru a şterge identitatea ucraineană, denunţă ONU",
-        "link": "https://www.rfi.fr/ro/fran%C5%A3a/20261215-rusia-utilizeaz%C4%83-%C5%9Fcoala-pentru-a-%C5%9Fterge-identitatea-ucrainean%C4%83-denun%C5%A3%C4%83-onu"
-      }
-    ],
-    "published_at": 1797351447,
-    "title_hu": "Rusia utilizează şcoala pentru a şterge identitatea ucraineană, denunţă ONU",
-    "lead_hu": "Noi acuzaţii sunt formulate împotriva Rusiei lui Vladimir Putin, în războiul dus împotriva Ucrainei. Rusia utilizează şcoala ca un instrument de rusificare în teritoriile ucrainene ocupate şi încearcă…",
-    "content_hu": "Noi acuzaţii sunt formulate împotriva Rusiei lui Vladimir Putin, în războiul dus împotriva Ucrainei. Rusia utilizează şcoala ca un instrument de rusificare în teritoriile ucrainene ocupate şi încearcă să şteargă identitatea a sute de mii de copii, încălcând dreptul internaţional. Acuzaţia a fost formulată de ONU, într-un raport publicat marţi.",
-    "title_ro": "Rusia utilizează şcoala pentru a şterge identitatea ucraineană, denunţă ONU",
-    "lead_ro": "Noi acuzaţii sunt formulate împotriva Rusiei lui Vladimir Putin, în războiul dus împotriva Ucrainei. Rusia utilizează şcoala ca un instrument de rusificare în teritoriile ucrainene ocupate şi încearcă…",
-    "content_ro": "Noi acuzaţii sunt formulate împotriva Rusiei lui Vladimir Putin, în războiul dus împotriva Ucrainei. Rusia utilizează şcoala ca un instrument de rusificare în teritoriile ucrainene ocupate şi încearcă să şteargă identitatea a sute de mii de copii, încălcând dreptul internaţional. Acuzaţia a fost formulată de ONU, într-un raport publicat marţi.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9c7ded302a",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/hepta_9044659-1-1024x657.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Trei cutremure în mai puțin de patru ore în zona seismică Vrancea. Ce magnitudini au avut seismele",
-        "link": "https://www.mediafax.ro/social/trei-cutremure-in-mai-putin-de-patru-ore-in-zona-seismica-vrancea-ce-magnitudini-au-avut-seismele-23860423"
-      }
-    ],
-    "published_at": 1797351410,
-    "title_hu": "Trei cutremure în mai puțin de patru ore în zona seismică Vrancea. Ce magnitudini au avut seismele",
-    "lead_hu": "Trei cutremure cu magnitudini cuprinse între 2,9 și 3,2 s-au produs marți, 15 decembrie 2026, în zona seismică Vrancea. Mișcările telurice au fost înregistrate într-un interval de mai puțin de patru o…",
-    "content_hu": "Trei cutremure cu magnitudini cuprinse între 2,9 și 3,2 s-au produs marți, 15 decembrie 2026, în zona seismică Vrancea. Mișcările telurice au fost înregistrate într-un interval de mai puțin de patru ore, epicentrele fiind localizate în județele Vrancea și Buzău.",
-    "title_ro": "Trei cutremure în mai puțin de patru ore în zona seismică Vrancea. Ce magnitudini au avut seismele",
-    "lead_ro": "Trei cutremure cu magnitudini cuprinse între 2,9 și 3,2 s-au produs marți, 15 decembrie 2026, în zona seismică Vrancea. Mișcările telurice au fost înregistrate într-un interval de mai puțin de patru o…",
-    "content_ro": "Trei cutremure cu magnitudini cuprinse între 2,9 și 3,2 s-au produs marți, 15 decembrie 2026, în zona seismică Vrancea. Mișcările telurice au fost înregistrate într-un interval de mai puțin de patru ore, epicentrele fiind localizate în județele Vrancea și Buzău.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_68af90b7be",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/10366/23305794/1/chess.jpg?width=700",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Acţiunile Transelectrica, lider de lichiditate la Bursa de Valori, cu indicele BET în uşoară urcare în şedinţa de marţi. Cele mai mari creşteri, la companiile de energie şi utilităţi",
-        "link": "https://www.zf.ro/burse-fonduri-mutuale/actiunile-transelectrica-lider-de-lichiditate-la-bursa-de-valori-cu-indicele-bet-in-usoara-urcare-in-sedinta-de-marti-cele-mai-mari-cresteri-la-companiile-de-energie-si-utilitati-23305794"
-      }
-    ],
-    "published_at": 1797351343,
-    "title_hu": "Acţiunile Transelectrica, lider de lichiditate la Bursa de Valori, cu indicele BET în uşoară urcare în şedinţa de marţi. Cele mai mari creşteri, la companiile de energie şi utilităţi",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Acţiunile Transelectrica, lider de lichiditate la Bursa de Valori, cu indicele BET în uşoară urcare în şedinţa de marţi. Cele mai mari creşteri, la companiile de energie şi utilităţi",
-    "lead_ro": "",
-    "content_ro": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_a0fcef0ee0",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8169158-mediafax_foto-alexandru_dobre-1-1200x800.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "„Nu putem face politici fără patronate și sindicate”. Florin Manole, despre un nou model economic bazat pe dezvoltarea economiei în baza serviciilor sociale",
-        "link": "https://www.mediafax.ro/stirile-zilei/nu-putem-face-politici-fara-patronate-si-sindicate-florin-manole-despre-un-nou-model-economic-bazat-pe-dezvoltarea-economiei-in-baza-serviciilor-sociale-23860415"
-      }
-    ],
-    "published_at": 1797351183,
-    "title_hu": "„Nu putem face politici fără patronate și sindicate”. Florin Manole, despre un nou model economic bazat pe dezvoltarea economiei în baza serviciilor sociale",
-    "lead_hu": "Ministrul Muncii, Florin Manole, a participat la evenimentul „Ziua Partenerilor”, unde a transmis că „partenerii sociali vor fi întotdeauna în proiectele Ministerului Muncii”. Manole menționează și un…",
-    "content_hu": "Ministrul Muncii, Florin Manole, a participat la evenimentul „Ziua Partenerilor”, unde a transmis că „partenerii sociali vor fi întotdeauna în proiectele Ministerului Muncii”. Manole menționează și un nou model economic, bazat pe dezvoltarea economiei în baza serviciilor sociale.",
-    "title_ro": "„Nu putem face politici fără patronate și sindicate”. Florin Manole, despre un nou model economic bazat pe dezvoltarea economiei în baza serviciilor sociale",
-    "lead_ro": "Ministrul Muncii, Florin Manole, a participat la evenimentul „Ziua Partenerilor”, unde a transmis că „partenerii sociali vor fi întotdeauna în proiectele Ministerului Muncii”. Manole menționează și un…",
-    "content_ro": "Ministrul Muncii, Florin Manole, a participat la evenimentul „Ziua Partenerilor”, unde a transmis că „partenerii sociali vor fi întotdeauna în proiectele Ministerului Muncii”. Manole menționează și un nou model economic, bazat pe dezvoltarea economiei în baza serviciilor sociale.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_125dbfe893",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.adh.reperio.news/image-3/3efd99cc-64be-45b4-9b1c-622b634b92e1/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Ce superstiții respectă vedetele de Revelion. Valentina Pelinel: „Niciodată nu am crezut în chestii de astea! ”",
-        "link": "https://adevarul.ro/showbiz/vedete/ce-superstitii-respecta-vedetele-de-revelion-2579394.html"
-      }
-    ],
-    "published_at": 1797351163,
-    "title_hu": "Ce superstiții respectă vedetele de Revelion. Valentina Pelinel: „Niciodată nu am crezut în chestii de astea! ”",
-    "lead_hu": "Noaptea de Revelion vine, pentru mulți, cu o serie de superstiții și tradiții despre care se spune că ar aduce noroc, bani și dragoste în anul care urmează.",
-    "content_hu": "Noaptea de Revelion vine, pentru mulți, cu o serie de superstiții și tradiții despre care se spune că ar aduce noroc, bani și dragoste în anul care urmează.",
-    "title_ro": "Ce superstiții respectă vedetele de Revelion. Valentina Pelinel: „Niciodată nu am crezut în chestii de astea! ”",
-    "lead_ro": "Noaptea de Revelion vine, pentru mulți, cu o serie de superstiții și tradiții despre care se spune că ar aduce noroc, bani și dragoste în anul care urmează.",
-    "content_ro": "Noaptea de Revelion vine, pentru mulți, cu o serie de superstiții și tradiții despre care se spune că ar aduce noroc, bani și dragoste în anul care urmează.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e2566d9b2b",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-b/b7981885-28a7-47c0-a589-6f94a7647e11/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Sturionii se întorc în Dunăre. România a populat apele cu peste 650.000 de pui",
-        "link": "https://adevarul.ro/stiri-interne/societate/sturionii-se-intorc-in-dunare-romania-a-populat-2579227.html"
-      }
-    ],
-    "published_at": 1797351125,
-    "title_hu": "Sturionii se întorc în Dunăre. România a populat apele cu peste 650.000 de pui",
-    "lead_hu": "Populațiile de sturioni din Dunăre dau semne de refacere, iar programele de repopulare continuă. În 2026, specialiștii au eliberat în fluviu 25.000 de puieți de nisetru.",
-    "content_hu": "Populațiile de sturioni din Dunăre dau semne de refacere, iar programele de repopulare continuă. În 2026, specialiștii au eliberat în fluviu 25.000 de puieți de nisetru.",
-    "title_ro": "Sturionii se întorc în Dunăre. România a populat apele cu peste 650.000 de pui",
-    "lead_ro": "Populațiile de sturioni din Dunăre dau semne de refacere, iar programele de repopulare continuă. În 2026, specialiștii au eliberat în fluviu 25.000 de puieți de nisetru.",
-    "content_ro": "Populațiile de sturioni din Dunăre dau semne de refacere, iar programele de repopulare continuă. În 2026, specialiștii au eliberat în fluviu 25.000 de puieți de nisetru.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_1c035cdb75",
     "tags": [
       "harry-herceg",
@@ -36156,7 +36282,7 @@
       "wiki_en": "Prince Harry, Duke of Sussex"
     },
     "importance_score": 55.0,
-    "top_rank": 265,
+    "top_rank": 270,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -36208,7 +36334,7 @@
       "wiki_en": "Constitutional Court of Romania"
     },
     "importance_score": 45.0,
-    "top_rank": 266,
+    "top_rank": 271,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -36254,7 +36380,7 @@
       "wiki_en": "Cristian Chivu"
     },
     "importance_score": 35.0,
-    "top_rank": 267,
+    "top_rank": 272,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -36300,7 +36426,7 @@
       "wiki_en": "Switzerland"
     },
     "importance_score": 35.0,
-    "top_rank": 268,
+    "top_rank": 273,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -37895,34 +38021,6 @@
     "title_ro": "Trump și Xi se întâlnesc la cină înainte de expirarea armistițiului comercial SUA-China",
     "lead_ro": "Trump și Xi discută informal înaintea expirării armistițiului comercial, pe fondul tensiunilor privind tarifele, cipurile și mineralele rare.",
     "content_ro": "Trump și Xi discută informal înaintea expirării armistițiului comercial, pe fondul tensiunilor privind tarifele, cipurile și mineralele rare.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_4822bd481d",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-d/d4535ee4-9b46-4964-9066-e5159fa9f8ff/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Au deschis o moștenire cu gust de Crăciun. O familie britanică a mâncat o budincă veche de 52 de ani. Cineva a vrut două porții",
-        "link": "https://adevarul.ro/stil-de-viata/magazin/au-deschis-o-mostenire-cu-gust-de-craciun-o-2579288.html"
-      }
-    ],
-    "published_at": 1797351098,
-    "title_hu": "Au deschis o moștenire cu gust de Crăciun. O familie britanică a mâncat o budincă veche de 52 de ani. Cineva a vrut două porții",
-    "lead_hu": "O familie din Marea Britanie s-a reunit pentru o degustare neobișnuită: o budincă de Crăciun pregătită cu 52 de ani în urmă.",
-    "content_hu": "O familie din Marea Britanie s-a reunit pentru o degustare neobișnuită: o budincă de Crăciun pregătită cu 52 de ani în urmă.",
-    "title_ro": "Au deschis o moștenire cu gust de Crăciun. O familie britanică a mâncat o budincă veche de 52 de ani. Cineva a vrut două porții",
-    "lead_ro": "O familie din Marea Britanie s-a reunit pentru o degustare neobișnuită: o budincă de Crăciun pregătită cu 52 de ani în urmă.",
-    "content_ro": "O familie din Marea Britanie s-a reunit pentru o degustare neobișnuită: o budincă de Crăciun pregătită cu 52 de ani în urmă.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
