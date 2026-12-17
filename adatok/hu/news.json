@@ -140,11 +140,6 @@
     "title_hu": "Börtönben hallgatta meg Matolcsy Györgyöt a parlamenti vizsgálóbizottság",
     "lead_hu": "December 17-én megkezdődött Matolcsy György meghallgatása a Maglódi úti büntetés-végrehajtási intézetben. A jegybanki ügyeket vizsgáló bizottság elnöke, Csőszi Attila fényképet tett közzé az eseményről; a meghallgatás nem volt élőben követhető.",
     "content_hu": "• **Megkezdődött a meghallgatás** A parlamenti vizsgálóbizottság december 17-én, csütörtökön a börtönben kérdezte Matolcsy György volt jegybankelnököt. Csőszi Attila bizottsági elnök fényképet osztott meg az ülésről, amelyen Matolcsy öltönyben látható.\n\n• **Tízoldalas nyilatkozatot készített Matolcsy** A volt jegybankelnök dokumentumot juttatott el a bizottsághoz, és azt kérte, hogy teljes terjedelmében hozzák nyilvánosságra. Ügyvédje szerint a letartóztatás idején érvényes kapcsolattartási korlátozás miatt Matolcsy nem tudta közvetlenül eljuttatni a sajtónak szánt közlendőjét.\n\n• **A jegybanki alapítványok vagyonáról is kérdezik** A testület azt vizsgálja, hogyan alakultak meg az alapítványok, kik döntöttek a vagyon felhasználásáról, és milyen szempontok vezették a befektetéseket. A Pallas Athéné-alapítványok Matolcsy elnöksége alatt több mint 266 milliárd forintot kaptak az MNB-től; vagyonkezelőjük az Optima Befektetési Zrt. volt.\n\n• **Nem közvetítették az ülést** A meghallgatás technikai okokból nem volt élőben követhető. Csőszi Attila az esemény után sajtótájékoztatót tartott.\n\n• **A friss fotón őszebbnek és soványabbnak tűnik** A nyilvánosságra került felvételen Matolcsy külseje a korábbi képekhez képest megváltozottnak látszik. A változás okáról nem közöltek információt.",
-    "kep_kereses": {
-      "wiki": "Matolcsy György",
-      "wiki_en": "György Matolcsy",
-      "probak": 2
-    },
     "importance_score": 175.0,
     "top_rank": 1,
     "is_top_hero": true,
@@ -797,6 +792,86 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_6a81802ad4",
+    "tags": [
+      "nmhh",
+      "med-tanacs",
+      "koltay-andras",
+      "feljelentes",
+      "jutalom"
+    ],
+    "fingerprint": "99deafdd51bc15acbb8f460c8f078f17",
+    "synth_links": [
+      "https://24.hu/fn/gazdasag/2026/12/17/feljelentest-tesz-koltay-andrasek-jutalmai-miatt-a-mediahatosag/",
+      "https://444.hu/2026/12/17/az-nmhh-feljelentest-tesz-az-elozo-vezetesnek-kiosztott-200-millios-jutalom-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "https://hang.hu/belfold/feljelentest-tesz-a-koltay-andras-vezette-mediatanacsnak-kifizetett-jutalmak-miatt-az-nmhh-194736",
+      "https://hvg.hu/itthon/20261217_feljelentes-koltay-andras-mediatanacs-jutalom-nmhh-hutlen-kezeles",
+      "https://index.hu/belfold/2026/12/17/koltay-andras-feljelentes-nmhh-mediatanacs-mta/",
+      "https://telex.hu/belfold/2026/12/17/hutlen-kezeles-feljelentes-nemzeti-media-es-hirkozlesi-hatosag",
+      "https://www.atv.hu/belfold/20261217/millio-mediatanacs-nmhh-feljelentes/",
+      "https://www.portfolio.hu/gazdasag/20261217/millios-jutalmakat-vettek-fel-a-meditanacs-korabbi-tagjai-feljelentest-tesz-az-nmhh-884254"
+    ],
+    "category": "Politika",
+    "image": "https://assets.telex.hu/images/20261217/1797494956-temp-qhfo6t1dfp8u7knodjl_cimlap-normal.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 8,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Feljelentést tesz az NMHH a Koltay András vezette Médiatanácsnak kifizetett csaknem 200 millió forintos jutalom miatt",
+        "link": "https://index.hu/belfold/2026/12/17/koltay-andras-feljelentes-nmhh-mediatanacs-mta/"
+      },
+      {
+        "source": "Magyar Hang",
+        "title": "Feljelentést tesz a Koltay András vezette Médiatanácsnak kifizetett jutalmak miatt az NMHH",
+        "link": "https://hang.hu/belfold/feljelentest-tesz-a-koltay-andras-vezette-mediatanacsnak-kifizetett-jutalmak-miatt-az-nmhh-194736"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Feljelentést tesz Koltay Andrásék jutalmai miatt a Médiahatóság",
+        "link": "https://24.hu/fn/gazdasag/2026/12/17/feljelentest-tesz-koltay-andrasek-jutalmai-miatt-a-mediahatosag/"
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "Feljelentést tesz a Koltay András vezette Médiatanácsnak kifizetett jutalmak miatt az NMHH",
+        "link": "https://hvg.hu/itthon/20261217_feljelentes-koltay-andras-mediatanacs-jutalom-nmhh-hutlen-kezeles"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Feljelentést tesz az NMHH a Koltay András vezette Médiatanácsnak kifizetett jutalmak miatt",
+        "link": "https://telex.hu/belfold/2026/12/17/hutlen-kezeles-feljelentes-nemzeti-media-es-hirkozlesi-hatosag"
+      },
+      {
+        "source": "ATV",
+        "title": "Feljelentést tesz az NMHH: közel 200 millió forintot osztott szét magának a volt médiatanács",
+        "link": "https://www.atv.hu/belfold/20261217/millio-mediatanacs-nmhh-feljelentes/"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Milliós jutalmakat vettek fel a Méditanács korábbi tagjai, feljelentést tesz az NMHH",
+        "link": "https://www.portfolio.hu/gazdasag/20261217/millios-jutalmakat-vettek-fel-a-meditanacs-korabbi-tagjai-feljelentest-tesz-az-nmhh-884254"
+      },
+      {
+        "source": "444.hu",
+        "title": "Az NMHH feljelentést tesz az előző vezetésnek kiosztott 200 milliós jutalom miatt",
+        "link": "https://444.hu/2026/12/17/az-nmhh-feljelentest-tesz-az-elozo-vezetesnek-kiosztott-200-millios-jutalom-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      }
+    ],
+    "published_at": 1797499260,
+    "title_hu": "Jutalmak miatt fordulhat a hatóság a nyomozókhoz",
+    "lead_hu": "A Nemzeti Média- és Hírközlési Hatóság hűtlen kezelés gyanúja miatt feljelentést tesz a korábbi Médiatanácsnak kifizetett jutalmak ügyében. A Koltay András vezette testület 2022 és 2026 között összesen 197 104 900 forintot kapott ilyen címen.",
+    "content_hu": "• **Feljelentés a jutalmak miatt:** Az NMHH pénzügyi átvilágítása alapján felmerült a hűtlen kezelés gyanúja; a hatóság közlése szerint a korábbi Médiatanács tagjai jogalap nélkül részesülhettek kifizetésekben.\n\n• **Évente két alkalommal fizettek:** A Koltay András vezette testület 2022 és 2026 között összesen 197 104 900 forint jutalmat kapott. A legutóbbi, tavasszal történt kifizetés 28,2 millió forint volt.\n\n• **Tartalékra hivatkoztak:** A jutalomról szóló döntést azzal indokolták, hogy a Médiatanács költségvetésében rendelkezésre állt a szükséges fedezet. Az NMHH álláspontja szerint a tartalék és a költségvetési maradvány csak jogszabályban meghatározott célokra fordítható.\n\n• **A hatóság vitatja a kifizetések jogszerűségét:** Az NMHH szerint a Médiatörvény a testület elnökének és tagjainak tiszteletdíjat, valamint költségtérítést tesz lehetővé, jutalmat nem; a hatóság szabályzatai sem adnak erre felhatalmazást. A negyedéves munkavégzés elismerésére hivatkozó indokot a hatóság nem tekinti a működést vagy a feladatellátást szolgáló célnak.\n\n• **Koltay András tagadta a jogsértést:** A korábbi elnök az MTI-nek azt mondta, hogy az ügyben nem történt törvénysértés.",
+    "kep_kereses": {
+      "wiki": "Koltay András",
+      "wiki_en": ""
+    },
+    "importance_score": 88.0,
+    "top_rank": 9,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_6c466aee65",
     "tags": [
       "iskolai-hianyzas",
@@ -861,13 +936,8 @@
     "title_hu": "Öt napig igazolhatják a szülők a gyermekek hiányzását az új próbarendszerben",
     "lead_hu": "2027 januárjában húsz tankerületben indul két hónapos teszt annak lehetőségéről, hogy enyhe, orvosi ellátást nem igénylő betegség esetén a szülők legfeljebb öt egymást követő tanítási napot igazoljanak gyermekük hiányzásából. A tervek szerint a 2027/2028-as tanév elején országosan is bevezethetik a rendszert, amely az óvodás és iskolás gyermekek családjainak, valamint az orvosoknak is kevesebb adminisztrációt jelenthet.",
     "content_hu": "• **Legfeljebb öt nap** Enyhe, orvosi beavatkozást nem igénylő betegség esetén a szülők alkalmanként maximum öt egymást követő tanítási napra igazolhatják gyermekük távollétét. A lehetőség nem növeli a hiányzásra felhasználható napok számát, az igazolásokat továbbra is ellenőrizhetik.\n\n• **Húsz tankerületben indul a próba** A kísérleti időszak 2027 januárjában kezdődik, és két hónapig tart; ezt követően értékelik a tapasztalatokat. Kedvező eredmények esetén a 2027/2028-as tanév kezdetétől minden tankerületben alkalmazhatják az új szabályt.\n\n• **Óvodások és iskolások hiányzása** A változtatás az óvodás és iskolás gyermekek enyhébb betegségek miatti távollétére vonatkozik. Kapronczai Balázs, az Oktatási és Gyermekügyi Minisztérium parlamenti államtitkára szerint az új rendszer nem ad további szabadnapokat a tanulóknak.\n\n• **Kevesebb orvosi adminisztráció** Porpáczy Krisztina, az Egészségügyi Minisztérium alapellátásért felelős államtitkára a családok és az orvosok terheinek mérséklését emelte ki. A szülőknek kevesebbszer kellhet kizárólag hiányzási igazolásért orvoshoz fordulniuk, miközben az egészségügyi dolgozók adminisztrációja is csökkenhet. A 2024-ben elindított, az EESZT-t és a KRÉTA-t összekötő digitális rendszer a tárca szerint nem mérsékelte érdemben ezt a terhet.\n\n• **A hiányzások jelzése gyermekvédelmi segítséget is támogathat** A gyakori vagy visszatérő óvodai és iskolai hiányzások hátterében szociális, pszichológiai vagy gyermekvédelmi nehézségek is állhatnak. Barna-Szabó Tímea, a Szociális és Családügyi Minisztérium parlamenti államtitkára szerint a jelzőmechanizmus segíthet az ilyen helyzetek felismerésében és a szükséges támogatás elérésében.\n\n• **Az igazolás nem bizonyítja a teljes gyógyulást** A hiányzás lezárására szolgáló dokumentum önmagában nem mutatja meg, hogy a gyermek teljesen felépült-e vagy már nem fertőző. Emiatt az enyhébb betegségeknél előírt orvosi igazolások szakmai indokoltságát is felülvizsgálják.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": "",
-      "probak": 2
-    },
     "importance_score": 85.0,
-    "top_rank": 9,
+    "top_rank": 10,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -942,7 +1012,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 83.0,
-    "top_rank": 10,
+    "top_rank": 11,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1015,7 +1085,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 78.0,
-    "top_rank": 11,
+    "top_rank": 12,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1095,7 +1165,7 @@
       "wiki_en": ""
     },
     "importance_score": 75.0,
-    "top_rank": 12,
+    "top_rank": 13,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1164,7 +1234,7 @@
     "lead_hu": "Csütörtök reggel nagy területen képződött köd, az északi országrészben különösen rosszak a látási viszonyok. Napközben délen és helyenként a keleti határ mentén javulhat az idő, miközben a fagyos vidékeken ónos szitálás is előfordulhat.",
     "content_hu": "• **Ködös reggel** Csütörtök hajnalra sokfelé köd alakult ki, főként északon korlátozottak a látási viszonyok. Az éjszakai minimum többnyire -2 és +5 fok között lehetett, a Dunántúlon ennél 1–2 fokkal magasabb értékek is előfordulhattak.\n\n• **Délen felszakadozhat a felhőzet** A déli megyékben, valamint helyenként a keleti határ közelében napközben fokozatosan ritkulhat a köd, és kisüthet a nap. Bács-Kiskun, Csongrád-Csanád és Békés egyes részein, illetve a Jászkunságban is lehetnek napos időszakok; máshol tartósan borult, párás maradhat az idő.\n\n• **Jelentős hőmérsékleti különbség** A ködös, borongós térségekben 0–5 fokos maximum várható, míg a naposabb helyeken 6–12 fokig emelkedhet a hőmérséklet. Békésben nagyjából 9, a Jászkunságban 5–6 fok körüli csúcsértékre számítanak.\n\n• **Csapadék és szél** Számottevő csapadék nem valószínű, de szitálás, a fagyos területeken pedig ónos szitálás is kialakulhat. A szél többnyire mérsékelt marad, délnyugaton időnként megerősödhet. Késő estére -1 és +7 fok közé csökkenhet a hőmérséklet.\n\n• **Meteorológiai riasztás** Az ATV beszámolója szerint a HungaroMet riasztást adott ki; Bács-Kiskun és Csongrád-Csanád megyére ugyanakkor csütörtökre nem jeleztek riasztást.",
     "importance_score": 73.0,
-    "top_rank": 13,
+    "top_rank": 14,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1227,7 +1297,7 @@
       "wiki_en": "Dávid Vitézy"
     },
     "importance_score": 70.0,
-    "top_rank": 14,
+    "top_rank": 15,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1301,7 +1371,7 @@
       "wiki_en": "European Commission"
     },
     "importance_score": 70.0,
-    "top_rank": 15,
+    "top_rank": 16,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1369,7 +1439,7 @@
       "wiki_en": ""
     },
     "importance_score": 68.0,
-    "top_rank": 16,
+    "top_rank": 17,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1431,7 +1501,7 @@
       "wiki_en": ""
     },
     "importance_score": 65.0,
-    "top_rank": 17,
+    "top_rank": 18,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1491,7 +1561,7 @@
       "wiki_en": "Volodymyr Zelenskyy"
     },
     "importance_score": 63.0,
-    "top_rank": 18,
+    "top_rank": 19,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1558,7 +1628,7 @@
       "wiki_en": ""
     },
     "importance_score": 63.0,
-    "top_rank": 19,
+    "top_rank": 20,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1638,7 +1708,7 @@
       "wiki_en": ""
     },
     "importance_score": 63.0,
-    "top_rank": 20,
+    "top_rank": 21,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1718,7 +1788,7 @@
       "wiki_en": ""
     },
     "importance_score": 60.0,
-    "top_rank": 21,
+    "top_rank": 22,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1797,7 +1867,7 @@
       "wiki_en": ""
     },
     "importance_score": 60.0,
-    "top_rank": 22,
+    "top_rank": 23,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1861,7 +1931,7 @@
     "lead_hu": "Magyar Péter bírálta Toroczkai Lászlót, amiért szerinte alkalmatlanul vezette a végrehajtási visszaéléseket vizsgáló bizottság ülését. Toroczkai azt állította, hogy Schadl Györgytől fontos információkat szerzett, és négy feljelentés is született a bizottsági munkához kapcsolódóan.",
     "content_hu": "• **A meghallgatás** A parlamenti vizsgálóbizottság szerdán Schadl Györgyöt és Völner Pál korábbi igazságügyi államtitkárt hallgatta meg; Schadl kérdezése több mint négy órán át tartott. Az ülést Toroczkai László, a Mi Hazánk elnöke vezette.\n\n• **Magyar Péter bírálata** A miniszterelnök két közösségi bejegyzésben is kifogásolta Toroczkai munkáját. Azt állította, hogy a bizottság vezetése nem megfelelő, és szerinte a Mi Hazánk nem tárja fel kellőképpen az ügyeket.\n\n• **Toroczkai válasza** A Mi Hazánk elnöke visszautasította a kritikát, és azt mondta, hogy Magyar még az ülés vége előtt támadta őt. Toroczkai szerint Schadl arról beszélt, hogy a páncélszekrényében egy korábbi kormányhoz közel álló ismert személyt érintő felvételeket őrzött, illetve hogy az ügyészség politikusokról szóló dokumentumokat töröltetett a telefonjáról.\n\n• **A bizottsági munka folytatása** Toroczkai közlése szerint a testület munkájához már négy feljelentés kapcsolódott, és egy héten belül elkészülhet az új, nonprofit végrehajtási rendszerről szóló jelentés. Ezeket az eredményeket a bizottság elnöke ismertette.\n\n• **További kritikák** Radnai Márk szintén elégedetlenségét fejezte ki a meghallgatás vezetésével kapcsolatban, Jámbor András volt országgyűlési képviselő pedig ugyancsak bírálta a bizottság munkáját.",
     "importance_score": 60.0,
-    "top_rank": 23,
+    "top_rank": 24,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1928,7 +1998,7 @@
       "wiki_en": "Budapest"
     },
     "importance_score": 60.0,
-    "top_rank": 24,
+    "top_rank": 25,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2008,7 +2078,7 @@
       "wiki_en": ""
     },
     "importance_score": 60.0,
-    "top_rank": 25,
+    "top_rank": 26,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2069,7 +2139,7 @@
       "wiki_en": ""
     },
     "importance_score": 58.0,
-    "top_rank": 26,
+    "top_rank": 27,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2130,7 +2200,7 @@
       "wiki_en": "György Matolcsy"
     },
     "importance_score": 58.0,
-    "top_rank": 27,
+    "top_rank": 28,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2191,7 +2261,7 @@
       "wiki_en": "McDonald's"
     },
     "importance_score": 58.0,
-    "top_rank": 28,
+    "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2246,7 +2316,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 29,
+    "top_rank": 30,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2301,7 +2371,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 30,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2356,7 +2426,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 31,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2411,7 +2481,7 @@
       "wiki_en": "FIFA"
     },
     "importance_score": 53.0,
-    "top_rank": 32,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2467,7 +2537,7 @@
     "lead_hu": "Kedd éjjel két ember elvitte a szombathelyi adventi élménypark egyik fenyőfáját a Fő térről, az esetet pedig rögzítette a köztéri kamerarendszer. A fa másnap ismét a téren volt; a szervezők a városrendészet munkáját köszönték meg.",
     "content_hu": "• **Kedd éjjel vitték el a fát:** Két ember elvitte a szombathelyi adventi élménypark egyik karácsonyfáját a Fő térről. A történteket a köztéri kamerák rögzítették.\n\n• **A szervezők még aznap éjszakára kérték a visszavitelét:** Kedd este nyilvános bejegyzésben szólították fel az érintetteket, hogy tegyék vissza a fenyőt. Azt is jelezték, hogy ennek elmaradása esetén hivatalos lépéseket tesznek.\n\n• **Másnapra ismét a téren állt a fenyő:** A szervezők szerdán arról számoltak be, hogy a fa visszakerült a Fő térre, és köszönetet mondtak a Szombathelyi Városrendészet munkatársainak. A visszavitel pontos körülményeiről nem közöltek részleteket.",
     "importance_score": 53.0,
-    "top_rank": 33,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2529,7 +2599,7 @@
       "wiki_en": ""
     },
     "importance_score": 50.0,
-    "top_rank": 34,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2583,7 +2653,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 35,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2637,7 +2707,7 @@
       "wiki_en": "Marcali"
     },
     "importance_score": 48.0,
-    "top_rank": 36,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2692,7 +2762,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 37,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2737,7 +2807,7 @@
     "lead_hu": "A Pécsi Tudományegyetem Sürgősségi Klinikájának 22 orvosából 19-en kollektív felmondást helyeztek kilátásba, ha nem javulnak a munkakörülményeik. Az orvosok a bérezés, a többletműszakok és az ellátás fenntarthatósága miatt kezdeményeztek egyeztetést.",
     "content_hu": "• **Tizenkilenc orvos jelezte a felmondás lehetőségét** a Pécsi Tudományegyetem Sürgősségi Klinikáján, amennyiben nem változnak a munkavégzés feltételei.\n\n• **Jelentős a terhelés az osztályon:** a beszámolók szerint naponta 160–180 beteget látnak el, a 22 orvosból pedig hatan dolgoznak teljes munkaidőben.\n\n• **A régiós orvoshiány vidéki műszakokat is jelent** a pécsi szakorvosoknak. A tervek szerint a Szigetvári és a Mohácsi Kórházban a korábbi havi öt helyett akár tizenegy műszakot is teljesíthetnek, változatlan díjazás mellett.\n\n• **Bérkülönbség feszíti a rendszert:** a közvetítő cégeken keresztül dolgozó orvosok óradíja elérheti a bruttó 30 ezer forintot, miközben a klinika alkalmazottai ennél jóval kevesebbet kapnak.\n\n• **Az orvosok béremelést és költségtérítést kérnek,** továbbá azt, hogy a többletmunkaórákat is kompenzálják. A PTE Klinikai Központ december 16-án megkapta az állásfoglalást, másnapra pedig személyes egyeztetést tervezett; közlése szerint a sürgősségi ellátás zavartalanul működik.",
     "importance_score": 45.0,
-    "top_rank": 38,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2786,7 +2856,7 @@
       "wiki_en": "Hungarian Development Bank"
     },
     "importance_score": 45.0,
-    "top_rank": 39,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2835,7 +2905,7 @@
       "wiki_en": "Kaposvár"
     },
     "importance_score": 45.0,
-    "top_rank": 40,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2892,7 +2962,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 41,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2948,7 +3018,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 42,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3004,7 +3074,7 @@
       "wiki_en": "Israel Defense Forces"
     },
     "importance_score": 43.0,
-    "top_rank": 43,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3047,7 +3117,7 @@
       "wiki_en": "Central Bank of Hungary"
     },
     "importance_score": 40.0,
-    "top_rank": 44,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3090,7 +3160,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 45,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3129,7 +3199,7 @@
     "lead_hu": "A parlament jövő hét hétfőjén és kedden rendkívüli ülést tart, amely várhatóan lezárja az idei plenáris munkát. A képviselők többek között törvénymódosításokról és bizottsági javaslatokról tárgyalnak, hétfőn pedig Magyar Péter miniszterelnök is felszólal.",
     "content_hu": "• **Hétfői program** Napirend előtti felszólalásokkal kezdődik az ülés, ezt interpellációk, kérdések és azonnali kérdések követik. A napirend előtt Magyar Péter miniszterelnök is beszédet mond.\n\n• **Törvényjavaslatok** A képviselők többek között rendészeti, sport-, oktatási, gyermekügyi, egészségügyi és állami vagyongazdálkodási tárgyú előterjesztéseket vitatnak meg.\n\n• **Keddi napirend** A házszabály, az Országgyűlés működése, a kulturális intézmények és a könyvpiac szabályozása is szerepel a tervezett témák között. Napirendre kerül a Nemzeti Média- és Hírközlési Hatóság 2027-es egységes költségvetése is.\n\n• **Lehetséges visszaküldött törvény** Ha a köztársasági elnök visszaküldi a sportszervezetek összeférhetetlenségéről szóló törvényt, a parlament megvitatja a kapcsolódó bizottsági jelentést és módosító javaslatot. A keddi ülés határozathozatalokkal zárul.",
     "importance_score": 40.0,
-    "top_rank": 46,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3172,7 +3242,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 47,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3202,7 +3272,37 @@
     "lead_hu": "Egy kis kreativitással változatos süteményesdoboz kerülhet az ünnepi asztalra, ráadásul nem kell hozzá sok tésztát gyúrni....",
     "content_hu": "Egy kis kreativitással változatos süteményesdoboz kerülhet az ünnepi asztalra, ráadásul nem kell hozzá sok tésztát gyúrni.",
     "importance_score": 40.0,
-    "top_rank": 48,
+    "top_rank": 49,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_0ca3c26508",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.kisalfold.hu/2026/12/fU6VWiO_D-yBc5E9pOJxhW56YBHR1PnicafT7lWWcnA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMTcvMzcyYjZjYjRkYzk1M2JkMzdjOTU5ZTk0MWM5MDNlZTc3M2E4ZmJkZGM4MjFjNDM4YmM3N2VmYzg5N2VlNDQ2Zg.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Kisalföld (Győr)",
+        "title": "Csúszással kezdődik az év utolsó győri közgyűlése - 32 napirendi pontot tárgyalhatnak a képviselők",
+        "link": "https://www.kisalfold.hu/helyi-kozelet/2026/12/csuszassal-kezdodik-az-ev-utolso-gyori-kozgyulese-32-napirendi-pontot-targyalhatnak-a-kepviselok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Délmagyar (Csongrád)",
+        "title": "Tizenkilenc ügyben tárgyalnak, fontos döntések előtt állnak a bordányi képviselők",
+        "link": "https://www.delmagyar.hu/helyi-kozelet/2026/12/bordanyi-kepviselo-testulet-kulteruleti-utak-ugyelet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797501433,
+    "title_hu": "Csúszással kezdődik az év utolsó győri közgyűlése - 32 napirendi pontot tárgyalhatnak a képviselők",
+    "lead_hu": "Fontos döntések várhatók.",
+    "content_hu": "Fontos döntések várhatók.",
+    "importance_score": 40.0,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3258,7 +3358,7 @@
       "wiki_en": "A3 motorway (Romania)"
     },
     "importance_score": 40.0,
-    "top_rank": 49,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3310,7 +3410,7 @@
     "lead_hu": "A 44 éves jegybanki igazgató a Covid-járvány idején kínai egészségügyi eszközök beszerzésében működött közre. Később egy, a Budapest–Belgrád-vasútvonal beruházásán dolgozó társaság igazgatóságának is tagja lett.",
     "content_hu": "• **Halála** Ifjabb Kovácsics Iván haláláról az Átlátszó számolt be; Varga Mihály jegybankelnök december 10-én a halálhírről és a temetésről is közzétett bejegyzést. Az 1982-ben született férfi halálának körülményeiről nem ismertettek részleteket.\n\n• **Járványügyi beszerzések** Kovácsics 2020-ban az Innovációs és Technológiai Minisztérium tanácsadójaként vett részt kínai egészségügyi eszközök beszerzésében. Orbán Viktor a repülőtéren fogadta az első nagyobb szállítmányt, amely 3 millió maszkot, 100 ezer tesztet és 86 lélegeztetőgépet tartalmazott.\n\n• **CECZ-megrendelések** A CECZ Közép-Európai Kft. 2020-ban 5,8 milliárd forint értékű állami megrendelést kapott; a cég stratégiai vezérigazgató-helyettese Kovácsics édesapja volt. A Semmelweis Egyetem a korábbi összefoglalóban szereplő információ szerint versenyeztetés nélkül kötött szerződéseket.\n\n• **Vizsgálatok és későbbi tisztség** Kovácsics a Budapest–Belgrád-vasútvonal beruházását végző társaság igazgatóságában is helyet kapott. Az egészségügyi beszerzések ügyében a NAV októberben intézkedett, a Nemzeti Nyomozó Iroda pedig hűtlen kezelés gyanújával folytat külön vizsgálatot.",
     "importance_score": 40.0,
-    "top_rank": 50,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3365,7 +3465,7 @@
       "wiki_en": "National parks of Hungary"
     },
     "importance_score": 40.0,
-    "top_rank": 51,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3410,7 +3510,37 @@
     "lead_hu": "Wolf Kati elárulta, hogy párja, Balázs tavaly nyáron kérte meg a kezét. Az énekesnő szerint a lánykérés meghitt, kettesben töltött pillanat volt.",
     "content_hu": "• **Tavaly nyári eljegyzés** Balázs egy magyarországi helyszínen, négyszemközt kérte meg Wolf Kati kezét.\n\n• **Meghitt lánykérés** Az énekesnő egy podcastműsorban beszélt az eseményről, és elmondta, örült annak, hogy nem járt látványos felhajtással.\n\n• **Családi örömhír** A pár az eljegyzés után telefonon osztotta meg a hírt gyermekeikkel, rokonaikkal és barátaikkal.\n\n• **Házasság és elköteleződés** Wolf Kati és Balázs is úgy gondolja, hogy a házasság fontos döntés, amely megerősítheti a kapcsolatukat. Mindketten túl vannak már egy váláson.",
     "importance_score": 38.0,
-    "top_rank": 52,
+    "top_rank": 54,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_c198204f19",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://www.youtube.com/embed/GZK4C2UZV4U",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "ATV",
+        "title": "Akár 150 ezer forint is elúszhat: az szja-visszatérítés megszerzésére már csak néhány nap maradt",
+        "link": "https://www.atv.hu/belfold/20261217/szja-visszaterites-befizetes-hatarido/"
+      },
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Már csak néhány napod maradt a 150 ezer forintos szja-visszatérítés megszerzésére",
+        "link": "https://www.portfolio.hu/befektetes/20261217/mar-csak-nehany-napod-maradt-a-150-ezer-forintos-szja-visszaterites-megszerzesere-884308"
+      }
+    ],
+    "published_at": 1797508980,
+    "title_hu": "Akár 150 ezer forint is elúszhat: az szja-visszatérítés megszerzésére már csak néhány nap maradt",
+    "lead_hu": "December 31-ig még van lehetőségük az önkéntes nyugdíj- és egészségpénztári tagoknak arra, hogy befizetéseikkel kihasználják az szja-visszatérítés lehetőségét. Aki még idén szeretne élni az adókedvezm…",
+    "content_hu": "December 31-ig még van lehetőségük az önkéntes nyugdíj- és egészségpénztári tagoknak arra, hogy befizetéseikkel kihasználják az szja-visszatérítés lehetőségét. Aki még idén szeretne élni az adókedvezménnyel, annak érdemes belehúznia, mert a befizetésnek az év utolsó banki munkanapjáig meg kell érkeznie a pénztári számlára.",
+    "importance_score": 35.0,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3440,7 +3570,7 @@
     "lead_hu": "A ByteDance szolgáltatásnak ráadásul alapjaiban változnia kell a határozat értelmében.",
     "content_hu": "A ByteDance szolgáltatásnak ráadásul alapjaiban változnia kell a határozat értelmében.",
     "importance_score": 35.0,
-    "top_rank": 53,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3470,7 +3600,7 @@
     "lead_hu": "„Nagyon nehezen indultunk, az első két mérkőzés nem úgy sikerült, ahogyan terveztük. Nem tudjuk The post „Készülünk pár meglepetésre: Vámos beáll a kapuba, Böde-Bíró pedig beállót fog játszani” – Golo…",
     "content_hu": "„Nagyon nehezen indultunk, az első két mérkőzés nem úgy sikerült, ahogyan terveztük. Nem tudjuk The post „Készülünk pár meglepetésre: Vámos beáll a kapuba, Böde-Bíró pedig beállót fog játszani” – Golovin Vlagyimir az Eb-elődöntő előtt first appeared on 24.hu.",
     "importance_score": 35.0,
-    "top_rank": 54,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3513,7 +3643,7 @@
       "wiki_en": "Vox (political party)"
     },
     "importance_score": 35.0,
-    "top_rank": 55,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3556,7 +3686,7 @@
       "wiki_en": "Nvidia"
     },
     "importance_score": 35.0,
-    "top_rank": 56,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3599,7 +3729,7 @@
       "wiki_en": "Eli Lilly and Company"
     },
     "importance_score": 35.0,
-    "top_rank": 57,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3642,7 +3772,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 58,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3685,7 +3815,7 @@
       "wiki_en": "University of Szeged"
     },
     "importance_score": 35.0,
-    "top_rank": 59,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3728,7 +3858,7 @@
       "wiki_en": "Hungarian State Opera"
     },
     "importance_score": 35.0,
-    "top_rank": 60,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3788,7 +3918,7 @@
       "wiki_en": "András Lánczi"
     },
     "importance_score": 35.0,
-    "top_rank": 61,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3831,7 +3961,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 62,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3874,7 +4004,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 63,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3917,7 +4047,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 64,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3960,7 +4090,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 65,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4003,7 +4133,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 66,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4046,7 +4176,7 @@
       "wiki_en": "Hungary"
     },
     "importance_score": 35.0,
-    "top_rank": 67,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4089,7 +4219,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 68,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4119,7 +4249,7 @@
     "lead_hu": "Több esethez riasztották a tűzoltókat.",
     "content_hu": "Több esethez riasztották a tűzoltókat.",
     "importance_score": 35.0,
-    "top_rank": 69,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4162,7 +4292,7 @@
       "wiki_en": "Yettel"
     },
     "importance_score": 35.0,
-    "top_rank": 70,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4205,7 +4335,7 @@
       "wiki_en": "Mihály Munkácsy"
     },
     "importance_score": 35.0,
-    "top_rank": 71,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4248,7 +4378,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 72,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4291,7 +4421,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 73,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4334,50 +4464,7 @@
       "wiki_en": "Sorin Grindeanu"
     },
     "importance_score": 35.0,
-    "top_rank": 74,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_3508bdb6d5",
-    "tags": [
-      "europai-parlament",
-      "hetes-cikkely",
-      "magyarorszag",
-      "jogallamisag"
-    ],
-    "fingerprint": "2313a07dec1f9f024cf0de53869cd8cf",
-    "synth_links": [
-      "https://magyarnemzet.hu/tollhegyen/2026/12/bovitik-a-kivansaglistat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.vadhajtasok.hu/2026/12/17/tegnap-magyarorszagot-hivatalosan-is-gyarmati-sorba-taszitottak"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.magyarnemzet.hu/2026/11/LXq-U73fiRWfq-tdLSjuCsHIu3vVvr3pk4i5MSR5fv0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTEvMjEvYzQyOWU3MzZmYjk4ZDBiYTc1MTQ3MmRjMzE0NGYxZjFmN2MwMzIxMzEzY2RhYWE0MTA0ZjJjYWE2ZjExMWE1OQ.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Vadhajtások",
-        "title": "Tegnap Magyarországot hivatalosan is gyarmati sorba taszították",
-        "link": "https://www.vadhajtasok.hu/2026/12/17/tegnap-magyarorszagot-hivatalosan-is-gyarmati-sorba-taszitottak"
-      },
-      {
-        "source": "Magyar Nemzet",
-        "title": "Bővítik a kívánságlistát",
-        "link": "https://magyarnemzet.hu/tollhegyen/2026/12/bovitik-a-kivansaglistat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797499005,
-    "title_hu": "Az Európai Parlament lezárná a hetes cikkely szerinti eljárást",
-    "lead_hu": "Az Európai Parlament kedden szavazott a Magyarországgal szemben indított, hetes cikkely szerinti eljárás lezárásáról, egy jogállamisági jelentés elfogadásával összefüggésben. Az eljárás lezárása önmagában nem jelenti az uniós források felszabadítását.",
-    "content_hu": "• **Az eljárás lezárása** Az Európai Parlament keddi szavazása a Magyarországgal szembeni, az uniós szerződés hetes cikkelye alapján indított eljárás befejezésére irányult.\n\n• **A jelentés tartalma** A kapcsolódó dokumentum többek között a migrációs politikát, a nemek közötti egyenlőséggel kapcsolatos ügyeket, Oroszországot és Ukrajna támogatását érintő elvárásokat sorol fel.\n\n• **Az uniós pénzek helyzete** Az eljárás lezárása nem oldja fel automatikusan a más jogcímen befagyasztott uniós forrásokat.",
-    "kep_kereses": {
-      "wiki": "Európai Parlament",
-      "wiki_en": "European Parliament"
-    },
-    "importance_score": 35.0,
-    "top_rank": 75,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4427,7 +4514,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 76,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4477,7 +4564,7 @@
       "wiki_en": "Dávid Vitézy"
     },
     "importance_score": 35.0,
-    "top_rank": 77,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4512,7 +4599,7 @@
     "lead_hu": "A tervezett Ukrajnának szánt rakétavédelmi rendszerhez az európai adófizetők is hozzájárulhatnak....",
     "content_hu": "A tervezett Ukrajnának szánt rakétavédelmi rendszerhez az európai adófizetők is hozzájárulhatnak.",
     "importance_score": 35.0,
-    "top_rank": 78,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4542,7 +4629,7 @@
     "lead_hu": "Parlamenti felelősségvállalással fogadtatná el a 2027-es állami költségvetést Luca Niculescu miniszterelnök, megkerülve ezzel a hagyományos parlamenti vitát.",
     "content_hu": "Parlamenti felelősségvállalással fogadtatná el a 2027-es állami költségvetést Luca Niculescu miniszterelnök, megkerülve ezzel a hagyományos parlamenti vitát.",
     "importance_score": 33.0,
-    "top_rank": 79,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4585,7 +4672,7 @@
       "wiki_en": "Government of Hungary"
     },
     "importance_score": 33.0,
-    "top_rank": 80,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4628,7 +4715,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 33.0,
-    "top_rank": 81,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4671,7 +4758,7 @@
       "wiki_en": "Marine Le Pen"
     },
     "importance_score": 33.0,
-    "top_rank": 82,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4701,7 +4788,7 @@
     "lead_hu": "A 22-es főúton történt halálos baleset részleteiről számoltak be a tűzoltó.",
     "content_hu": "A 22-es főúton történt halálos baleset részleteiről számoltak be a tűzoltó.",
     "importance_score": 33.0,
-    "top_rank": 83,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4752,7 +4839,7 @@
       "wiki_en": "Hungary women's national handball team"
     },
     "importance_score": 30.0,
-    "top_rank": 84,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4820,7 +4907,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 30.0,
-    "top_rank": 85,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4855,7 +4942,7 @@
     "lead_hu": "Zsolti bácsi-ügy: kölcsön, tagadás és új kérdések a Fidesztől.",
     "content_hu": "Zsolti bácsi-ügy: kölcsön, tagadás és új kérdések a Fidesztől.",
     "importance_score": 30.0,
-    "top_rank": 86,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4890,7 +4977,7 @@
     "lead_hu": "A Jókai Mór utcában oltják a lángokat a tűzoltók....",
     "content_hu": "A Jókai Mór utcában oltják a lángokat a tűzoltók.",
     "importance_score": 30.0,
-    "top_rank": 87,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4940,7 +5027,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 88,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4989,7 +5076,85 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 89,
+    "top_rank": 91,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_de752c761a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.heol.hu/2026/11/dVepc1Y4lOpuI8RSgrHSoVadxOo0tHCvAJPqZLUNzEQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzExLzAxL2M4YzZlMTQ2NmNmNWYxOTJiM2NmMzEyYTMxMjZkOGRlZGExMTkwNzlhYTBkMTUyYzZlMTUwYTc2Mjg2MTE2Njc.jpg",
+    "is_synthesized": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "Két vízsugár is kellett a lángoló teherautó oltásához Gyöngyösön",
+        "link": "https://www.heol.hu/helyi-kek-hirek/2026/12/tuz-kisteherauto-gyongyos?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "SONLINE (Somogy)",
+        "title": "Oldalára borult egy kamion Somogyban, tűzoltók vonultak a helyszínre",
+        "link": "https://www.sonline.hu/helyi-kek-hirek/2026/12/pusztakovacsi-kamionbaleset-felborult-kamion?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "NOOL (Nógrád)",
+        "title": "Villanyoszlopnak csapódott egy autó a salgótarjáni ipari parknál – mentők, tűzoltók a helyszínen!",
+        "link": "https://www.nool.hu/helyi-kek-hirek/2026/12/baleset-villanyoszlop-auto-salgotarjan-ipari-park?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797423770,
+    "title_hu": "Két vízsugár is kellett a lángoló teherautó oltásához Gyöngyösön",
+    "lead_hu": "Kigyulladt egy kisteherautó Gyöngyösön, a Püspöki utcában, a Rédei út közelében.",
+    "content_hu": "Kigyulladt egy kisteherautó Gyöngyösön, a Püspöki utcában, a Rédei út közelében.",
+    "importance_score": 30.0,
+    "top_rank": 92,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_3508bdb6d5",
+    "tags": [
+      "europai-parlament",
+      "hetes-cikkely",
+      "magyarorszag",
+      "jogallamisag"
+    ],
+    "fingerprint": "2313a07dec1f9f024cf0de53869cd8cf",
+    "synth_links": [
+      "https://magyarnemzet.hu/tollhegyen/2026/12/bovitik-a-kivansaglistat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.vadhajtasok.hu/2026/12/17/tegnap-magyarorszagot-hivatalosan-is-gyarmati-sorba-taszitottak"
+    ],
+    "category": "Politika",
+    "image": "https://cdn.magyarnemzet.hu/2026/11/LXq-U73fiRWfq-tdLSjuCsHIu3vVvr3pk4i5MSR5fv0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTEvMjEvYzQyOWU3MzZmYjk4ZDBiYTc1MTQ3MmRjMzE0NGYxZjFmN2MwMzIxMzEzY2RhYWE0MTA0ZjJjYWE2ZjExMWE1OQ.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Vadhajtások",
+        "title": "Tegnap Magyarországot hivatalosan is gyarmati sorba taszították",
+        "link": "https://www.vadhajtasok.hu/2026/12/17/tegnap-magyarorszagot-hivatalosan-is-gyarmati-sorba-taszitottak"
+      },
+      {
+        "source": "Magyar Nemzet",
+        "title": "Bővítik a kívánságlistát",
+        "link": "https://magyarnemzet.hu/tollhegyen/2026/12/bovitik-a-kivansaglistat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797499005,
+    "title_hu": "Az Európai Parlament lezárná a hetes cikkely szerinti eljárást",
+    "lead_hu": "Az Európai Parlament kedden szavazott a Magyarországgal szemben indított, hetes cikkely szerinti eljárás lezárásáról, egy jogállamisági jelentés elfogadásával összefüggésben. Az eljárás lezárása önmagában nem jelenti az uniós források felszabadítását.",
+    "content_hu": "• **Az eljárás lezárása** Az Európai Parlament keddi szavazása a Magyarországgal szembeni, az uniós szerződés hetes cikkelye alapján indított eljárás befejezésére irányult.\n\n• **A jelentés tartalma** A kapcsolódó dokumentum többek között a migrációs politikát, a nemek közötti egyenlőséggel kapcsolatos ügyeket, Oroszországot és Ukrajna támogatását érintő elvárásokat sorol fel.\n\n• **Az uniós pénzek helyzete** Az eljárás lezárása nem oldja fel automatikusan a más jogcímen befagyasztott uniós forrásokat.",
+    "kep_kereses": {
+      "wiki": "Európai Parlament",
+      "wiki_en": "European Parliament"
+    },
+    "importance_score": 28.0,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5028,7 +5193,7 @@
     "lead_hu": "A csíkszépvízi fogyatékkal élő felnőtteket gondozó otthon mind a 45 lakója karácsonyi meglepetésben részesült. Az ajándékokat a novemberi jótékonysági Katalin-bálon összegyűjtött támogatásból szerezték be.",
     "content_hu": "• **Mind a 45 lakó kapott ajándékot** a Csíkszépvízi Fogyatékkal Élő Felnőtteket Ápoló és Gondozó Otthonban; az ellátottak a hónap elején Mikulás-csomagokat, később karácsonyi meglepetéseket vehettek át.\n\n• **A támogatás a Katalin-bál bevételéből származott:** a novemberi rendezvényen 128 ezer lej gyűlt össze, amelyből 25 ezer lej értékű adomány jutott az otthonnak.\n\n• **Személyre szabott csomagokat állítottak össze** a Csíki Vállalkozók Egyesülete és Magyarország Csíkszeredai Főkonzulátusa közreműködésével; a lakók kívánságait, illetve az ápolók javaslatait is figyelembe vették.",
     "importance_score": 28.0,
-    "top_rank": 90,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5058,7 +5223,7 @@
     "lead_hu": "Szekszárdon jelenleg mérsékelt koncentrációban mutatható ki a koronavírusvírus örökítőanyaga",
     "content_hu": "Szekszárdon jelenleg mérsékelt koncentrációban mutatható ki a koronavírusvírus örökítőanyaga",
     "importance_score": 28.0,
-    "top_rank": 91,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5088,7 +5253,7 @@
     "lead_hu": "Ma 10 órakor jelenik meg a Magyar Nemzeti Bank negyedéves elemzése, az Inflációs jelentés. A gazdasági helyzetértékelést a jegybank szakértői sajtótájékoztatón is ismertetik, erről számolunk be.",
     "content_hu": "Ma 10 órakor jelenik meg a Magyar Nemzeti Bank negyedéves elemzése, az Inflációs jelentés. A gazdasági helyzetértékelést a jegybank szakértői sajtótájékoztatón is ismertetik, erről számolunk be.",
     "importance_score": 28.0,
-    "top_rank": 92,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5131,7 +5296,37 @@
       "wiki_en": "Sarolta Zalatnay"
     },
     "importance_score": 28.0,
-    "top_rank": 93,
+    "top_rank": 97,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_d95731f806",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.beol.hu/2026/12/0JYeeTDLIhStnGWSjwpb7Vv2C874VIfP8UnSaMgVk4c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzE2L2Y5NGM5Y2Y4MWUxMTczYTYxZDNhNWRlYjA5NDg1OTljM2Y3NjJmZDlhZjMwZTNmYTJiODljZjM3OTBjOGFhMGE.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "BEOL (Békés)",
+        "title": "Több településen is várják a véradókat Békésben az ünnepek előtt",
+        "link": "https://www.beol.hu/helyi-kozelet/2026/12/veradas-unnep-bekes-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Kisalföld (Győr)",
+        "title": "Mutatjuk, hol adhatunk vért a megyében karácsony előtt, és két ünnep között",
+        "link": "https://www.kisalfold.hu/helyi-kozelet/2026/12/mutatjuk-hol-adhatunk-vert-a-megyeben-karacsony-elott-es-ket-unnep-kozott?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797496800,
+    "title_hu": "Több településen is várják a véradókat Békésben az ünnepek előtt",
+    "lead_hu": "Egy apró segítség a szeretet ünnepén is életeket menthet.",
+    "content_hu": "Egy apró segítség a szeretet ünnepén is életeket menthet.",
+    "importance_score": 28.0,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5174,7 +5369,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 94,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5219,7 +5414,7 @@
       "wiki_en": "Dunaújváros"
     },
     "importance_score": 28.0,
-    "top_rank": 95,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5262,7 +5457,7 @@
       "wiki_en": "Evri"
     },
     "importance_score": 28.0,
-    "top_rank": 96,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5305,7 +5500,7 @@
       "wiki_en": "E.ON"
     },
     "importance_score": 28.0,
-    "top_rank": 97,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5348,7 +5543,7 @@
       "wiki_en": "Bratislav Gašić"
     },
     "importance_score": 28.0,
-    "top_rank": 98,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5391,7 +5586,7 @@
       "wiki_en": "Balmazújváros"
     },
     "importance_score": 28.0,
-    "top_rank": 99,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5434,7 +5629,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 100,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5477,7 +5672,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 101,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5520,7 +5715,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 102,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5580,7 +5775,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 103,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5623,7 +5818,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 104,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5666,7 +5861,7 @@
       "wiki_en": "United States Senate"
     },
     "importance_score": 28.0,
-    "top_rank": 105,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5708,7 +5903,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 106,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5751,50 +5946,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 107,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_6b1704416d",
-    "tags": [
-      "suru-kod",
-      "idojarasi-figyelmeztetes",
-      "kozlekedes",
-      "hungaromet"
-    ],
-    "fingerprint": "a5cfcadc4c8733c295215dcf22a88ece",
-    "synth_links": [
-      "https://www.kemma.hu/helyi-idojaras/2026/12/kozlekedes-suru-kod-idojaras-elorejelzes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.vaol.hu/helyi-idojaras/2026/12/suru-kod-idojaras-figyelmeztetes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.vaol.hu/2026/12/NaeSsKWsVcKQvpLMEUarZHz3pm0ZR5Z-sZ4_YwSH7U8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12YW9sL2ltYWdlcy8yMDI2LzEyLzE3LzNjNjUwZjY5ODE3OTdmNjkyMDkxZTAwZWJmNDc2NTU3MzdlMzBhYzA3ODEzMzgxZWEzMmIxNzc3MDUxYTAzNjc.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "KEMMA (Komárom)",
-        "title": "Figyelmeztetést adtak ki Komárom-Esztergom megyére a sűrű köd miatt – ennyivel csökken a látótávolság",
-        "link": "https://www.kemma.hu/helyi-idojaras/2026/12/kozlekedes-suru-kod-idojaras-elorejelzes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "VAOL (Vas)",
-        "title": "Sűrű köd béníthatja meg a közlekedést Vas megyében, figyelmeztetést adtak ki",
-        "link": "https://www.vaol.hu/helyi-idojaras/2026/12/suru-kod-idojaras-figyelmeztetes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797488432,
-    "title_hu": "Sűrű köd miatt adtak ki figyelmeztetést két megyében",
-    "lead_hu": "Komárom-Esztergom és Vas megyében elsőfokú figyelmeztetés van érvényben a tartós köd miatt. A látótávolság egyes helyeken néhány száz méterre csökkenhet, ami fokozott figyelmet igényel a közlekedőktől.",
-    "content_hu": "• **Két megye érintett** A HungaroMet Komárom-Esztergom és Vas vármegyére is elsőfokú, citromsárga figyelmeztetést adott ki a sűrű köd miatt.\n\n• **Korlátozott látótávolság** A köd több mint hat órán át is fennmaradhat, és helyenként néhány száz méterre szűkítheti a belátható távolságot.\n\n• **Óvatosság az utakon** A csökkent látási viszonyok miatt különösen reggel és este indokolt a körültekintő vezetés. Az autósoknak a sebesség mérséklése és a nagyobb követési távolság tartása ajánlott.\n\n• **Változékony hétvégi idő** A hétvége folyamán felhős és napos időszakok váltakozhatnak, helyenként kisebb eső vagy zápor is előfordulhat. Szombaton 3–15, vasárnap 4–15 fokos maximumokra számítanak országosan.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 28.0,
-    "top_rank": 108,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5837,7 +5989,7 @@
       "wiki_en": "Debrecen"
     },
     "importance_score": 28.0,
-    "top_rank": 109,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5880,7 +6032,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 110,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5923,7 +6075,7 @@
       "wiki_en": "Sébastien Lecornu"
     },
     "importance_score": 25.0,
-    "top_rank": 111,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5953,7 +6105,7 @@
     "lead_hu": "A baleset miatt félpályás útlezárásra kell számítani.",
     "content_hu": "A baleset miatt félpályás útlezárásra kell számítani.",
     "importance_score": 25.0,
-    "top_rank": 112,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5996,7 +6148,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 25.0,
-    "top_rank": 113,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6039,7 +6191,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 114,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6082,7 +6234,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 115,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6125,7 +6277,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 116,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6169,7 +6321,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 117,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6199,7 +6351,7 @@
     "lead_hu": "Sűrű köd nehezíti a közlekedést....",
     "content_hu": "Sűrű köd nehezíti a közlekedést.",
     "importance_score": 25.0,
-    "top_rank": 118,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6242,7 +6394,50 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 119,
+    "top_rank": 123,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_6b1704416d",
+    "tags": [
+      "suru-kod",
+      "idojarasi-figyelmeztetes",
+      "kozlekedes",
+      "hungaromet"
+    ],
+    "fingerprint": "a5cfcadc4c8733c295215dcf22a88ece",
+    "synth_links": [
+      "https://www.kemma.hu/helyi-idojaras/2026/12/kozlekedes-suru-kod-idojaras-elorejelzes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.vaol.hu/helyi-idojaras/2026/12/suru-kod-idojaras-figyelmeztetes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.vaol.hu/2026/12/NaeSsKWsVcKQvpLMEUarZHz3pm0ZR5Z-sZ4_YwSH7U8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12YW9sL2ltYWdlcy8yMDI2LzEyLzE3LzNjNjUwZjY5ODE3OTdmNjkyMDkxZTAwZWJmNDc2NTU3MzdlMzBhYzA3ODEzMzgxZWEzMmIxNzc3MDUxYTAzNjc.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "KEMMA (Komárom)",
+        "title": "Figyelmeztetést adtak ki Komárom-Esztergom megyére a sűrű köd miatt – ennyivel csökken a látótávolság",
+        "link": "https://www.kemma.hu/helyi-idojaras/2026/12/kozlekedes-suru-kod-idojaras-elorejelzes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "VAOL (Vas)",
+        "title": "Sűrű köd béníthatja meg a közlekedést Vas megyében, figyelmeztetést adtak ki",
+        "link": "https://www.vaol.hu/helyi-idojaras/2026/12/suru-kod-idojaras-figyelmeztetes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797488432,
+    "title_hu": "Sűrű köd miatt adtak ki figyelmeztetést két megyében",
+    "lead_hu": "Komárom-Esztergom és Vas megyében elsőfokú figyelmeztetés van érvényben a tartós köd miatt. A látótávolság egyes helyeken néhány száz méterre csökkenhet, ami fokozott figyelmet igényel a közlekedőktől.",
+    "content_hu": "• **Két megye érintett** A HungaroMet Komárom-Esztergom és Vas vármegyére is elsőfokú, citromsárga figyelmeztetést adott ki a sűrű köd miatt.\n\n• **Korlátozott látótávolság** A köd több mint hat órán át is fennmaradhat, és helyenként néhány száz méterre szűkítheti a belátható távolságot.\n\n• **Óvatosság az utakon** A csökkent látási viszonyok miatt különösen reggel és este indokolt a körültekintő vezetés. Az autósoknak a sebesség mérséklése és a nagyobb követési távolság tartása ajánlott.\n\n• **Változékony hétvégi idő** A hétvége folyamán felhős és napos időszakok váltakozhatnak, helyenként kisebb eső vagy zápor is előfordulhat. Szombaton 3–15, vasárnap 4–15 fokos maximumokra számítanak országosan.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 23.0,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6285,7 +6480,7 @@
       "wiki_en": "Győr-Moson-Sopron County"
     },
     "importance_score": 23.0,
-    "top_rank": 120,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6328,7 +6523,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 121,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6358,7 +6553,7 @@
     "lead_hu": "Erőszakos utassal szemben kellett intézkedni a Tiszai pályaudvaron.",
     "content_hu": "Erőszakos utassal szemben kellett intézkedni a Tiszai pályaudvaron.",
     "importance_score": 23.0,
-    "top_rank": 122,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6388,7 +6583,7 @@
     "lead_hu": "Tovább terjeszkedik Lengyelországban a Budapesti Értéktőzsdén is jegyzett Shopper Park Plus....",
     "content_hu": "Tovább terjeszkedik Lengyelországban a Budapesti Értéktőzsdén is jegyzett Shopper Park Plus.",
     "importance_score": 23.0,
-    "top_rank": 123,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6431,7 +6626,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 124,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6474,7 +6669,37 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 125,
+    "top_rank": 130,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_e8696b3f2f",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://s.24.hu/app/uploads/2026/12/afp__20260708__2285225792__v1__midres__usavbelgiumroundof16fifaworldcup2026-e1797454855451-1024x575.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "A belgák jogi úton kérnek elégtételt a focivébé igazságtalansága miatt",
+        "link": "https://24.hu/sport/foci/2026/12/17/foci-vb-2026-belga-szovetseg-fifa-folarin-balogun/"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Tovább kísértheti a FIFA-t a vb legnagyobb botránya, a belgák már a jogi lépéseken gondolkoznak",
+        "link": "https://index.hu/sport/futball/2026/12/17/folarin-balogun-belgium-fifa-vb-2026/"
+      }
+    ],
+    "published_at": 1797475688,
+    "title_hu": "A belgák jogi úton kérnek elégtételt a focivébé igazságtalansága miatt",
+    "lead_hu": "„Ez nem csupán a belga labdarúgás érdekeit érinti, hanem a nemzetközi labdarúgás egészét is.” The post A belgák jogi úton kérnek elégtételt a focivébé igazságtalansága miatt first appeared on 24.hu.",
+    "content_hu": "„Ez nem csupán a belga labdarúgás érdekeit érinti, hanem a nemzetközi labdarúgás egészét is.” The post A belgák jogi úton kérnek elégtételt a focivébé igazságtalansága miatt first appeared on 24.hu.",
+    "importance_score": 23.0,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6504,7 +6729,7 @@
     "lead_hu": "A gyerekek öröméből merít erőt idén karácsonykor Szigligeti Ivett. The post Szigligeti Ivett: „Nem várom idén a karácsonyt\" first appeared on nlc.",
     "content_hu": "A gyerekek öröméből merít erőt idén karácsonykor Szigligeti Ivett. The post Szigligeti Ivett: „Nem várom idén a karácsonyt\" first appeared on nlc.",
     "importance_score": 23.0,
-    "top_rank": 126,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6543,7 +6768,7 @@
     "lead_hu": "A Liverpool 4–2-es győzelemmel jutott tovább a Bournemouth ellen az angol Ligakupa negyeddöntőjéből. Szoboszlai Dominik a 66. percben lépett pályára, Kerkez Milos nem szerepelt a mérkőzéskeretben.",
     "content_hu": "• **Liverpooli győzelem** A hazai csapat 4–2-re nyert a Bournemouth ellen, így bejutott a Ligakupa elődöntőjébe.\n\n• **Gólszerzők** James McConnell a 36., Victor Munoz a 40. és az 50., Trey Nyoni pedig az 58. percben talált be a Liverpoolnak. A vendégeknél Bafode Diakite a 62., Amine Adli a 73. percben szerzett gólt.\n\n• **Magyar játékosok** Szoboszlai Dominik a 66. percben, Nyoni helyére állt be. Kerkez Milos nem került be a Liverpool mérkőzéskeretébe, a Bournemouth pedig sérülés miatt nem számíthatott Tóth Alexre.\n\n• **Folytatás** Az elődöntő párosítását sorsolással döntik el; a továbbjutás két mérkőzésen dől el januárban és februárban. A döntőt március 21-én rendezik a Wembley Stadionban.",
     "importance_score": 20.0,
-    "top_rank": 127,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6573,7 +6798,7 @@
     "lead_hu": "A chipgyártók vezetésével emelkednek az amerikai tőzsdék, a szektort a kínai export bővítéséhez fűzött remények és az Apple–Micron 8,5 milliárd dolláros megállapodása támogatja. Európában a gyenge kon…",
     "content_hu": "A chipgyártók vezetésével emelkednek az amerikai tőzsdék, a szektort a kínai export bővítéséhez fűzött remények és az Apple–Micron 8,5 milliárd dolláros megállapodása támogatja. Európában a gyenge konjunktúraadatok és a közelgő jegybanki kamatdöntések határozták meg a hangulatot, a magyar piacon pedig napközben a Richter és a Mol vezette az emelkedést. Közben az olaj ára közel 3 százalékkal megugrott a közel-keleti tankertámadások és az amerikai készletek váratlan csökkenésének hírére.",
     "importance_score": 20.0,
-    "top_rank": 128,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6616,7 +6841,7 @@
       "wiki_en": "Viktor Orbán"
     },
     "importance_score": 20.0,
-    "top_rank": 129,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6659,7 +6884,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 130,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6702,7 +6927,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 131,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6741,7 +6966,7 @@
     "lead_hu": "A Gazdasági Versenyhivatal 151,8 millió forint megfizetésére kötelezte a Master Good Kft.-t két reklámkampányával összefüggésben. A hatóság szerint a vállalat nem megfelelően alátámasztott környezeti, állatjóléti és piacelsőségi állításokat használt.",
     "content_hu": "• **A bírság oka** A GVH Versenytanácsa úgy ítélte meg, hogy a vállalat reklámjai megtéveszthették a vásárlókat, és befolyásolhatták döntéseiket.\n\n• **Az érintett kampányok** Az eljárás a 2023 elején, valamint 2024 májusában közzétett „Felelős gondolkodás” és „Az ég kék, a csirke Master Good” kampányokra terjedt ki. A hirdetések a csirkék tartási körülményeit kedvező színben mutatták be.\n\n• **A hatósági eljárás** A GVH 2024-ben indította meg a versenyfelügyeleti vizsgálatot a kisvárdai baromfihús-feldolgozóval és -forgalmazóval szemben. A Versenytanács szerint a kampányok állításai túl általánosak, illetve nem kellően megalapozottak voltak.\n\n• **A cég vállalásai** A Master Good elismerte a jogsértést, lemondott a jogorvoslatról, és megfelelési program kidolgozását, végrehajtását, valamint annak igazolását vállalta.",
     "importance_score": 20.0,
-    "top_rank": 132,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6784,7 +7009,7 @@
       "wiki_en": "Hungary women's national handball team"
     },
     "importance_score": 20.0,
-    "top_rank": 133,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6828,7 +7053,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 134,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6871,7 +7096,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 135,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6901,7 +7126,7 @@
     "lead_hu": "A Nyugdíjas Egyetem december 16-i előadán Szalainé Sándor Katalin énektanár, kórusvezető kalauzolja a résztvevőket az ünnepkör dalain keresztül.",
     "content_hu": "A Nyugdíjas Egyetem december 16-i előadán Szalainé Sándor Katalin énektanár, kórusvezető kalauzolja a résztvevőket az ünnepkör dalain keresztül.",
     "importance_score": 20.0,
-    "top_rank": 136,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6944,7 +7169,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 20.0,
-    "top_rank": 137,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6974,7 +7199,7 @@
     "lead_hu": "A kortárs magyar zene meghatározó alakja 83 éves volt.",
     "content_hu": "A kortárs magyar zene meghatározó alakja 83 éves volt.",
     "importance_score": 20.0,
-    "top_rank": 138,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7017,7 +7242,7 @@
       "wiki_en": "European Commission"
     },
     "importance_score": 20.0,
-    "top_rank": 139,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7060,7 +7285,7 @@
       "wiki_en": "Dávid Vitézy"
     },
     "importance_score": 20.0,
-    "top_rank": 140,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7103,7 +7328,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 141,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7146,7 +7371,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 142,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7176,7 +7401,7 @@
     "lead_hu": "Fadíszítés karácsonyi dalokra, feledékenység miatt évekre eldugott ajándék, Reszkessetek, betörők! helyett Igazából szerelem és az Unicum - így emlékeznek kollégáink a gyerekkoruk karácsonyára. Tradíc...",
     "content_hu": "Fadíszítés karácsonyi dalokra, feledékenység miatt évekre eldugott ajándék, Reszkessetek, betörők! helyett Igazából szerelem és az Unicum - így emlékeznek kollégáink a gyerekkoruk karácsonyára. Tradíciók, amiket tovább visznek továbbvisznek, és amiket újakra cseréltek. The post Nálatok is csilingel még a csengő ajándékozás előtt? first appeared on 24.hu.",
     "importance_score": 20.0,
-    "top_rank": 143,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7220,7 +7445,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 144,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7263,7 +7488,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 145,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7293,7 +7518,7 @@
     "lead_hu": "A diszkontlánc jelenleg több mint 220 áruházzal működik Magyarországon.",
     "content_hu": "A diszkontlánc jelenleg több mint 220 áruházzal működik Magyarországon.",
     "importance_score": 20.0,
-    "top_rank": 146,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7339,7 +7564,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 147,
+    "top_rank": 153,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7382,7 +7607,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 148,
+    "top_rank": 154,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7425,7 +7650,7 @@
       "wiki_en": "Andy Burnham"
     },
     "importance_score": 20.0,
-    "top_rank": 149,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7455,7 +7680,7 @@
     "lead_hu": "Újabb békési utcák aszfaltozása valósul meg. Kálmán Tibor polgármester ismertette a részleteket!",
     "content_hu": "Újabb békési utcák aszfaltozása valósul meg. Kálmán Tibor polgármester ismertette a részleteket!",
     "importance_score": 20.0,
-    "top_rank": 150,
+    "top_rank": 156,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7494,7 +7719,7 @@
     "lead_hu": "Lépfenével fertőzött vízilóhús elfogyasztása után öt ember meghalt a kenyai Kilifiben. A hatóságok szerint több mint 1400 ember kerülhetett kapcsolatba a kórokozóval.",
     "content_hu": "• **Öt halálos áldozat** A helyi hatóságok közlése szerint az elhullott víziló húsából evők közül öten életüket vesztették.\n\n• **Több mint 1400 érintett** Kilifiben 156 embernél jelentkeztek tünetek, közülük 23-at kórházban kezelnek. A víziló tetemét a Sabaki folyó közelében találták meg.\n\n• **Figyelmeztetést adtak ki** Az egészségügyi szervek azt kérik, hogy senki ne fogyasszon gyanús körülmények között elhullott vadállatból. A fertőzött hús hőkezelése vagy füstölése sem teszi azt biztonságossá.",
     "importance_score": 20.0,
-    "top_rank": 151,
+    "top_rank": 157,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7537,7 +7762,7 @@
       "wiki_en": "Odesa"
     },
     "importance_score": 20.0,
-    "top_rank": 152,
+    "top_rank": 158,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7580,7 +7805,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 153,
+    "top_rank": 159,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7623,39 +7848,334 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 154,
+    "top_rank": 160,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_de752c761a",
+    "group_id": "group_26be6b500c",
     "tags": [
       "altalanos"
     ],
     "category": "Általános",
-    "image": "https://cdn.heol.hu/2026/11/dVepc1Y4lOpuI8RSgrHSoVadxOo0tHCvAJPqZLUNzEQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzExLzAxL2M4YzZlMTQ2NmNmNWYxOTJiM2NmMzEyYTMxMjZkOGRlZGExMTkwNzlhYTBkMTUyYzZlMTUwYTc2Mjg2MTE2Njc.jpg",
+    "image": "https://s.24.hu/app/uploads/2026/12/kepernyokep-2026-12-17-131240-e1797509610326-1024x576.png",
     "is_synthesized": false,
-    "sources_count": 2,
+    "sources_count": 1,
     "sources": [
       {
-        "source": "HEOL (Heves)",
-        "title": "Két vízsugár is kellett a lángoló teherautó oltásához Gyöngyösön",
-        "link": "https://www.heol.hu/helyi-kek-hirek/2026/12/tuz-kisteherauto-gyongyos?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "SONLINE (Somogy)",
-        "title": "Oldalára borult egy kamion Somogyban, tűzoltók vonultak a helyszínre",
-        "link": "https://www.sonline.hu/helyi-kek-hirek/2026/12/pusztakovacsi-kamionbaleset-felborult-kamion?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+        "source": "24.hu - Legfrissebb",
+        "title": "„Újabb csontváz hullott ki a szekrényből” – DPK-s relikviák kerültek elő a Honvédelmi Minisztériumban",
+        "link": "https://24.hu/fn/gazdasag/2026/12/17/dpk-relikvia-honvedelmi-miniszterium-kurtos-laszlo/"
       }
     ],
-    "published_at": 1797423770,
-    "title_hu": "Két vízsugár is kellett a lángoló teherautó oltásához Gyöngyösön",
-    "lead_hu": "Kigyulladt egy kisteherautó Gyöngyösön, a Püspöki utcában, a Rédei út közelében.",
-    "content_hu": "Kigyulladt egy kisteherautó Gyöngyösön, a Püspöki utcában, a Rédei út közelében.",
-    "importance_score": 20.0,
-    "top_rank": 155,
+    "published_at": 1797509844,
+    "title_hu": "„Újabb csontváz hullott ki a szekrényből” – DPK-s relikviák kerültek elő a Honvédelmi Minisztériumban",
+    "lead_hu": "Kürtös László vizsgálatot sürget a tárgyak finanszírozása és tárolása miatt. The post „Újabb csontváz hullott ki a szekrényből” – DPK-s relikviák kerültek elő a Honvédelmi Minisztériumban first appear...",
+    "content_hu": "Kürtös László vizsgálatot sürget a tárgyak finanszírozása és tárolása miatt. The post „Újabb csontváz hullott ki a szekrényből” – DPK-s relikviák kerültek elő a Honvédelmi Minisztériumban first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
     "is_top_hero": false,
-    "is_top_list": true
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_3484b00e77",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://kep.index.hu/1/0/7298/72985/729851/72985189_5375951_f43339e3ab2e1abe4d41a293c8b1e97c_wm.png",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Meghalt Faludi Mihály",
+        "link": "https://index.hu/sport/kezilabda/2026/12/17/faludi-mihaly-halal-kezilabda-valogatott-szovetsegi-kapitany/"
+      }
+    ],
+    "published_at": 1797509820,
+    "title_hu": "Meghalt Faludi Mihály",
+    "lead_hu": "A férfi kézilabda-válogatott korábbi kapitánya 93 éves volt....",
+    "content_hu": "A férfi kézilabda-válogatott korábbi kapitánya 93 éves volt.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_6d73737843",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://cdn.hirtv.hu/2026/12/06CknilM3D4OHnRQjyyK6mVA1oQqIFBj18dBTd2PDAQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8xNy9mMjM2ODU5MTEzYTZjMGRhMjY0MTQ3MWU4MGIxYTA2ZmU2Y2NlNjU5NDQxNzM1NzUxMGRhODExOWE2OTQzN2E1.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Hír TV",
+        "title": "A Fidesz-frakció évzárója – kövesse nálunk élőben!",
+        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/a-fidesz-frakcio-evzaroja-kovesse-nalunk-eloben"
+      }
+    ],
+    "published_at": 1797509717,
+    "title_hu": "A Fidesz-frakció évzárója – kövesse nálunk élőben!",
+    "lead_hu": "Évzárót tart a Fidesz frakciója, az eseményt élőben közvetíti a HírTV, műsorunkban nemcsak a felszólalásokat követhetik nyomon, hanem szakértőkkel elemezzük az elhangzottakat....",
+    "content_hu": "Évzárót tart a Fidesz frakciója, az eseményt élőben közvetíti a HírTV, műsorunkban nemcsak a felszólalásokat követhetik nyomon, hanem szakértőkkel elemezzük az elhangzottakat.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_373281d853",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-2282254566-e1797509564414-1024x577.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Sétálóutcára hajtott, és majdnem gázolt a Tesla önvezető taxija",
+        "link": "https://24.hu/tech/2026/12/17/setaloutca-bicikliut-tesla-cybercab/"
+      }
+    ],
+    "published_at": 1797509656,
+    "title_hu": "Sétálóutcára hajtott, és majdnem gázolt a Tesla önvezető taxija",
+    "lead_hu": "A kormány és pedálok nélkül közlekedő önműködő taxikat pár napja vezették be Miamiban, és máris majdnem gázolt. Végül azonban egy biciklivel útját állták. The post Sétálóutcára hajtott, és majdnem gáz...",
+    "content_hu": "A kormány és pedálok nélkül közlekedő önműködő taxikat pár napja vezették be Miamiban, és máris majdnem gázolt. Végül azonban egy biciklivel útját állták. The post Sétálóutcára hajtott, és majdnem gázolt a Tesla önvezető taxija first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_4f86380d6e",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Narancs",
+        "title": "Figyelmeztető demonstrációt tartanak pénteken Mészáros Lőrinc bankjának dolgozói",
+        "link": "https://magyarnarancs.hu/gazdasag/figyelmezteto-demonstraciot-tartanak-penteken-meszaros-lorinc-bankjanak-dolgozoi-280912"
+      }
+    ],
+    "published_at": 1797509580,
+    "title_hu": "Figyelmeztető demonstrációt tartanak pénteken Mészáros Lőrinc bankjának dolgozói",
+    "lead_hu": "Az idén elmardó 13. havi bér és az elúszni látszó fizetésemelés miatt tiltakoznak....",
+    "content_hu": "Az idén elmardó 13. havi bér és az elúszni látszó fizetésemelés miatt tiltakoznak.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_23727855be",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://s.24.hu/app/uploads/2026/12/e3acef14-a353-45cb-8f6f-82e0a0392758-1024x576.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Az ATV-nél folytatja Hajdú Gábor, aki Magyar Péter kommentje után nem lett az M1 Híradó főszerkesztője",
+        "link": "https://24.hu/belfold/2026/12/17/hajdu-gabor-atv-kozmedia-magyar-peter-nem-hinnem-24extra/"
+      }
+    ],
+    "published_at": 1797509559,
+    "title_hu": "Az ATV-nél folytatja Hajdú Gábor, aki Magyar Péter kommentje után nem lett az M1 Híradó főszerkesztője",
+    "lead_hu": "„Nem hinném” – így reagált a kormányfő nyáron Hajdú Gábor közmédiás visszatérésére, amely végül valóban meghiúsult. Megkerestük az ATV-t arról érdeklődve, hogy a nyári történések adtak-e okot mérlegel...",
+    "content_hu": "„Nem hinném” – így reagált a kormányfő nyáron Hajdú Gábor közmédiás visszatérésére, amely végül valóban meghiúsult. Megkerestük az ATV-t arról érdeklődve, hogy a nyári történések adtak-e okot mérlegelésre, amikor Hajdú alkalmazása mellett döntöttek. The post Az ATV-nél folytatja Hajdú Gábor, aki Magyar Péter kommentje után nem lett az M1 Híradó főszerkesztője first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_0a0bca12b9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.zaol.hu/2026/12/5KBs8dNQi1f9M3JSeF4V2sMrT7IMIYA2HWuQrg7hsJA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC16YW9sL2ltYWdlcy8yMDI2LzEyLzE3LzdiNTQ3ZDc0OTkwZjNhMzg4YTQxMTI2NDRkYjEzZjQwZjU1ODExYWI1NzE0MDhkMjc5NDY2NjhhMTkzMzE4Zjk.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ZAOL (Zala)",
+        "title": "Transzferár nyilvántartás 2026: mit érdemes az évzárás előtt átnézni a NAV új tájékoztatói alapján?",
+        "link": "https://www.zaol.hu/erdekes/2026/12/transzferar-nyilvantartas-2026-tanacsadas-szakerto?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797509513,
+    "title_hu": "Transzferár nyilvántartás 2026: mit érdemes az évzárás előtt átnézni a NAV új tájékoztatói alapján?",
+    "lead_hu": "A 2026-os adóév az első, amelyre a 45/2025. (XII. 23.) NGM rendelet transzferár szabályait kötelezően alkalmazni kell....",
+    "content_hu": "A 2026-os adóév az első, amelyre a 45/2025. (XII. 23.) NGM rendelet transzferár szabályait kötelezően alkalmazni kell.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_4eea10a970",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/27795bd6-5326-437b-b6bc-bc0656c129c9.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HVG - Itthon",
+        "title": "5,5 millió forint fizetésére kötelezi a bíróság a Magyar Jelent, mert megsértették Perintfalvi Rita jóhírnévhez fűződő jogát",
+        "link": "https://hvg.hu/itthon/20261217_5-5-millio-forint-fizetesere-kotelezi-a-birosag-a-magyar-jelent-mert-megsertettek-perintfalvi-rita-johirnevhez-fuzodo-jogat"
+      }
+    ],
+    "published_at": 1797509508,
+    "title_hu": "5,5 millió forint fizetésére kötelezi a bíróság a Magyar Jelent, mert megsértették Perintfalvi Rita jóhírnévhez fűződő jogát",
+    "lead_hu": "A portál azt állította egy pornófelvétel szereplőjéről, hogy az maga a katolikus teológus....",
+    "content_hu": "A portál azt állította egy pornófelvétel szereplőjéről, hogy az maga a katolikus teológus.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_3b17e382ca",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "444.hu",
+        "title": "Befejezi tevékenységét a sürgősségi vérszállítást végző Vérlovagok",
+        "link": "https://444.hu/2026/12/17/befejezi-tevekenyseget-a-surgossegi-verszallitast-vegzo-verlovagok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      }
+    ],
+    "published_at": 1797509505,
+    "title_hu": "Befejezi tevékenységét a sürgősségi vérszállítást végző Vérlovagok",
+    "lead_hu": "Az önkéntesek azért döntöttek így, mert a fenntartó alapítványuk ellen tett feljelentés ellehetetleníti a biztonságos működésüket....",
+    "content_hu": "Az önkéntesek azért döntöttek így, mert a fenntartó alapítványuk ellen tett feljelentés ellehetetleníti a biztonságos működésüket.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_928c5a6d90",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.vg.hu/2026/12/5NdJa0C_ehWQ2gsqgcQwA2R0cIpV-hpLbzFp1hoWfNw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzE3L2E2MmMzZTQ4NTc5M2Q2OTVjMmFmNWZmM2QyZDg2MzNmOTU5YWVhODgyMzc1Y2JmMDNlYzQzOThkODY0Yjk2ODk.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Világgazdaság",
+        "title": "Egyre nagyobb a baj Győrben: elveszítheti legnagyobb sztárjait az ETO kézilabdacsapata – „már meghozták a döntésüket”",
+        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/gyor-eto-kezilabda-elveszitheti-sztarjait-hollandia?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797509470,
+    "title_hu": "Egyre nagyobb a baj Győrben: elveszítheti legnagyobb sztárjait az ETO kézilabdacsapata – „már meghozták a döntésüket”",
+    "lead_hu": "Sorban állnak a kérők a válságba került klub játékosaiért....",
+    "content_hu": "Sorban állnak a kérők a válságba került klub játékosaiért.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_adc37c08c1",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://maszol.ro/resized/2026_December/17/cikk_hajo_roman_haditengereszet_fb_(2).jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "A Fekete-tengeren nem lesz tűzszünet",
+        "link": "https://maszol.ro/kulfold/A-Fekete-tengeren-nem-lesz-tuzszunet"
+      }
+    ],
+    "published_at": 1797509460,
+    "title_hu": "A Fekete-tengeren nem lesz tűzszünet",
+    "lead_hu": "Orosz-ukrán ünnepi tűzszünetről született megegyezés december 31. és január 2. között, majd január 6. és 8. között....",
+    "content_hu": "Orosz-ukrán ünnepi tűzszünetről született megegyezés december 31. és január 2. között, majd január 6. és 8. között.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_704cee7c2e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.szon.hu/2026/12/xI-RgzbrevsKn1vbKwXdDbsgmRNeMqmfv4PFJDtshxQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zem9uL2ltYWdlcy8yMDI2LzEyLzE3LzY5MWEzYTI0MGEyNDI3NmJhZDJmNzE4MTlhODg2OGI3NjM5ZjRmZDkzNTUwZjM0NTZhZGNkM2MwYzE1Zjg5NWU.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "SZON (Szabolcs)",
+        "title": "Két új orvosi rendelő nyílhat Nyíregyházán – már azt is tudni, hol! (videóval)",
+        "link": "https://www.szon.hu/helyi-kozelet/2026/12/ket-orvosi-rendelo-nyiregyhaza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797509445,
+    "title_hu": "Két új orvosi rendelő nyílhat Nyíregyházán – már azt is tudni, hol! (videóval)",
+    "lead_hu": "Két új orvosi rendelővel gazdagodhat Nyíregyháza – mutatjuk a helyszínt!...",
+    "content_hu": "Két új orvosi rendelővel gazdagodhat Nyíregyháza – mutatjuk a helyszínt!",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_4b0de4cd63",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.veol.hu/2026/12/8hNxleAv82Od8UEwe1rQXlH_2fvZ9VbjBx19fNg5l48/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12ZW9sL2ltYWdlcy8yMDI2LzEyLzE3LzljNTUxMTY1NDdjM2NkMzgwOTc4NzhiNGFlZTFlYzc1YmNhN2NkNWRjOTI1OTRjZDI0ODhlMDNiZjNiMWZlNDM.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "VEOL (Veszprém)",
+        "title": "Rangos díjjal ismerték el Veszprém egyik különleges kulturális épületének tervezőit",
+        "link": "https://www.veol.hu/helyi-kozelet/2026/12/kaboca-babszinhaz-veszprem-pro-architectura-dij?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797509443,
+    "title_hu": "Rangos díjjal ismerték el Veszprém egyik különleges kulturális épületének tervezőit",
+    "lead_hu": "A bábszínház megújulása a veszprémi kulturális infrastruktúra fejlődésének is fontos állomása....",
+    "content_hu": "A bábszínház megújulása a veszprémi kulturális infrastruktúra fejlődésének is fontos állomása.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_3e685d5963",
@@ -7702,6 +8222,56 @@
     "title_hu": "Az előleget kifizették, a teljes összeg év végéig megérkezhet",
     "lead_hu": "",
     "content_hu": "",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_e707f68e89",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.boon.hu/2026/12/cAvUKkz6X-oSD7asRB2Yk30MZKsb7GUSHCkN4PhZ5Bo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib29uL2ltYWdlcy8yMDI2LzEyLzE3LzgzNzQxMDUwMDk2ZmNiNWJlNjQ2MDZmOTA5Mjk1OWZmMTVmZmIyNmRiNzBiYzk4MjEyNTQ3NjEwZjA3ZTMyYzc.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BOON (Borsod)",
+        "title": "Minden lakó felkészült? Átalakul a parkolási rend a Győri kapuban, még a táblákat is leszerelik",
+        "link": "https://www.boon.hu/helyi-kozelet/2026/12/parkolas-miskolc-barsony-janos-utca?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797509108,
+    "title_hu": "Minden lakó felkészült? Átalakul a parkolási rend a Győri kapuban, még a táblákat is leszerelik",
+    "lead_hu": "Nagy változás jön január 1-től....",
+    "content_hu": "Nagy változás jön január 1-től.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_7f4a4fac81",
+    "tags": [
+      "kultura"
+    ],
+    "category": "Kultúra",
+    "image": "https://cdn.sonline.hu/2026/12/kwPxHzaZIH8RDgES80sq34Jh6-AXLDhQ8AiLa5eL8d8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zb25saW5lL2ltYWdlcy8yMDI2LzEyLzE3LzEzNTRiZTFiMWQ3MGY2ZTY3MDdkYTU1NzU4OGYzYmEwZGI4ZjUwMzEyZDU1ZTRlM2U2ZWI3ZTE0ZDYxMWE0YjQ.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "SONLINE (Somogy)",
+        "title": "AI játékok a karácsonyfa alatt? – Nem biztos, hogy a 3 évesnek arra van szüksége",
+        "link": "https://www.sonline.hu/helyi-kozelet/2026/12/ai-jatek-karacsony-somogy-pedagogus-hatar?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797509105,
+    "title_hu": "AI játékok a karácsonyfa alatt? – Nem biztos, hogy a 3 évesnek arra van szüksége",
+    "lead_hu": "A mesterséges intelligenciával működő játékok helyett a mértékletes kütyüzés lehet a kulcs....",
+    "content_hu": "A mesterséges intelligenciával működő játékok helyett a mértékletes kütyüzés lehet a kulcs.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -7758,25 +8328,50 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_c198204f19",
+    "group_id": "group_90cf94f80b",
     "tags": [
-      "gazdasag"
+      "altalanos"
     ],
-    "category": "Gazdaság",
-    "image": "https://www.youtube.com/embed/GZK4C2UZV4U",
+    "category": "Általános",
+    "image": "https://cdn.bama.hu/2026/12/kvIH4kuv247RE-8O2YeT4kmTraDBnjhbq5Gs-3B3o0Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW1hL2ltYWdlcy8yMDI2LzEyLzE3L2U0OTU0NjRiNTQ2NzkzZWQxZWQwNGQ0ZDY4M2NhNDYwZTQ3ZmViOTgxMjBiMzkzMTI3YTJmOWRkOTU1YWM5NzU.jpg",
     "is_synthesized": false,
     "sources_count": 1,
     "sources": [
       {
-        "source": "ATV",
-        "title": "Akár 150 ezer forint is elúszhat: az szja-visszatérítés megszerzésére már csak néhány nap maradt",
-        "link": "https://www.atv.hu/belfold/20261217/szja-visszaterites-befizetes-hatarido/"
+        "source": "BAMA (Baranya)",
+        "title": "Jelentősen változik a pécsi buszmenetrend, erre készüljenek az utasok az ünnepek alatt",
+        "link": "https://www.bama.hu/helyi-kozelet/2026/12/pecs-tuke-busz-unnepi-menetrend-karacsony-szilveszter?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
       }
     ],
-    "published_at": 1797508980,
-    "title_hu": "Akár 150 ezer forint is elúszhat: az szja-visszatérítés megszerzésére már csak néhány nap maradt",
-    "lead_hu": "December 31-ig még van lehetőségük az önkéntes nyugdíj- és egészségpénztári tagoknak arra, hogy befizetéseikkel kihasználják az szja-visszatérítés lehetőségét. Aki még idén szeretne élni az adókedvezm…",
-    "content_hu": "December 31-ig még van lehetőségük az önkéntes nyugdíj- és egészségpénztári tagoknak arra, hogy befizetéseikkel kihasználják az szja-visszatérítés lehetőségét. Aki még idén szeretne élni az adókedvezménnyel, annak érdemes belehúznia, mert a befizetésnek az év utolsó banki munkanapjáig meg kell érkeznie a pénztári számlára.",
+    "published_at": 1797509100,
+    "title_hu": "Jelentősen változik a pécsi buszmenetrend, erre készüljenek az utasok az ünnepek alatt",
+    "lead_hu": "December 19-től változik a pécsi buszok menetrendje, mutatjuk a legfontosabb tudnivalókat....",
+    "content_hu": "December 19-től változik a pécsi buszok menetrendje, mutatjuk a legfontosabb tudnivalókat.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_b210ea1962",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.teol.hu/2026/12/_V7BcmmQvCeUq4IqGEYUBQZ-UCjq7HKI88pPMyMw8rE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC10ZW9sL2ltYWdlcy8yMDI2LzEyLzE3LzM5MjRhNzkzODQ1Njg1MmY1YWExNWE1ZDRiNjQ3MTFlMzI1MDgwOTgyYTA3OTA0NWRiMzVhMzZjNjNiN2I0NTg.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "TEOL (Tolna)",
+        "title": "Nyolcvanéves vízvezetékek, elavult szennyvíztelep: hatalmas munka vár Szekszárdra (GALÉRIA)",
+        "link": "https://www.teol.hu/helyi-kozelet/2026/12/kornyezetvedelmi-program-szekszard-fejlesztesek?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797509100,
+    "title_hu": "Nyolcvanéves vízvezetékek, elavult szennyvíztelep: hatalmas munka vár Szekszárdra (GALÉRIA)",
+    "lead_hu": "Elfogadták Szekszárd környezetvédelmi programját és klímastratégiáját a közgyűlésen....",
+    "content_hu": "Elfogadták Szekszárd környezetvédelmi programját és klímastratégiáját a közgyűlésen.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -7802,6 +8397,56 @@
     "title_hu": "Kétórás limit, éjszakai korlátozás jön az Instagramra, Facebookra",
     "lead_hu": "A Meta az augusztus végén zárult gigaper után most bejelentette, milyen változtatásokat eszközöl a Facebookon és az Instagramon a fiatalok mentális egészsége védelme érdekében.",
     "content_hu": "A Meta az augusztus végén zárult gigaper után most bejelentette, milyen változtatásokat eszközöl a Facebookon és az Instagramon a fiatalok mentális egészsége védelme érdekében.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_c49cb4fc27",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Tízmilliószoros napok 2027-ben: ezt a 4 dátumot jegyezd fel a naptáradba",
+        "link": "https://nlc.hu/horoszkop/20261217/tizmillioszoros-nap-2027/dyt1m04"
+      }
+    ],
+    "published_at": 1797508980,
+    "title_hu": "Tízmilliószoros napok 2027-ben: ezt a 4 dátumot jegyezd fel a naptáradba",
+    "lead_hu": "A tibeti buddhista hagyomány szerint évente négy olyan nap van, amikor gondolataink és tetteink hatása megsokszorozódik. Mutatjuk, mikor lesznek a tízmilliószoros napok 2027-ben, és hogyan érdemes fel...",
+    "content_hu": "A tibeti buddhista hagyomány szerint évente négy olyan nap van, amikor gondolataink és tetteink hatása megsokszorozódik. Mutatjuk, mikor lesznek a tízmilliószoros napok 2027-ben, és hogyan érdemes felkészülni rájuk. The post Tízmilliószoros napok 2027-ben: ezt a 4 dátumot jegyezd fel a naptáradba first appeared on nlc.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_8a93621fd8",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.zaol.hu/2026/12/kDFRzcSSmZkKi8hG5DfY44EzMydbdAZwXHIknfSD1Gw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC16YW9sL2ltYWdlcy8yMDI2LzEyLzE3LzNmMDQ4OTQ2MjQzN2I1YmVkY2Q2ZGRiOGRjOTcwOWRmNDdhZTIzMWU0NDAxM2NiZjA3YTA1ZmIwNzliNzdlMTQ.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ZAOL (Zala)",
+        "title": "Betegmozgatásban kérték a tűzoltók segítségét Zalában",
+        "link": "https://www.zaol.hu/helyi-kek-hirek/2026/12/betegmozgatasban-kertek-a-tuzoltok-segitseget-zalaban?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797508910,
+    "title_hu": "Betegmozgatásban kérték a tűzoltók segítségét Zalában",
+    "lead_hu": "Vonyarcvashegyen volt szükség a segítségre....",
+    "content_hu": "Vonyarcvashegyen volt szükség a segítségre.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -7877,6 +8522,31 @@
     "title_hu": "Eins, zwei, Polizei",
     "lead_hu": "Ahol nem számíthatunk a rendőrök segítségére, mert nincsenek annyian, hogy hívásunkra kijöjjenek, ott nincs közbiztonság.",
     "content_hu": "Ahol nem számíthatunk a rendőrök segítségére, mert nincsenek annyian, hogy hívásunkra kijöjjenek, ott nincs közbiztonság.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_862802d1ea",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.duol.hu/2026/12/-ce70OvGBMMNyzLewyXh5UlTFPQ53ZHnk1hEd7BeG8M/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1kdW9sL2ltYWdlcy8yMDI2LzEyLzE3L2M0ZTY1YzAxZjYxNzAyYzk2NjRlMmQ4ZmVlMDk5MjY2ODBhNGYwZWUzNjUzNDc4ZWU0YzA0M2IyMzliMTgzOWM.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "DUOL (Dunaújváros)",
+        "title": "Összefogott a város, különleges ajándékot kaptak az óvodások",
+        "link": "https://www.duol.hu/helyi-kozelet/2026/12/snoezelen-szoba-dunaujvarosi-ovoda-atadas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797508800,
+    "title_hu": "Összefogott a város, különleges ajándékot kaptak az óvodások",
+    "lead_hu": "Új snoezelen szobát adtak át a Római városrészi tagóvodában....",
+    "content_hu": "Új snoezelen szobát adtak át a Római városrészi tagóvodában.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8133,6 +8803,56 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_4c125c0688",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.baon.hu/2026/12/7FXiPMRG89_y06dz3WmuvOGRg_wjHKnPTlQXdg6atHE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW9uL2ltYWdlcy8yMDI2LzEyLzE3LzNhZGJiZjZiODQ3NmJlMTczN2Y4MDQwNTlmZWE1YzY4NjIwYzk5ODJkY2YxZjVlYmZiNDQxNWJiNTU3N2ExNjY.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BAON (Bács-Kiskun)",
+        "title": "Több évtizedes szakmai munka előtt hajtottak fejet Baján, elismerésekkel indult az év utolsó közgyűlése + fotók",
+        "link": "https://www.baon.hu/helyi-kozelet/2026/12/elismeres-eletpalya-kozgyules-baja?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797508402,
+    "title_hu": "Több évtizedes szakmai munka előtt hajtottak fejet Baján, elismerésekkel indult az év utolsó közgyűlése + fotók",
+    "lead_hu": "Két példaértékű életpálya előtt tisztelegtek....",
+    "content_hu": "Két példaértékű életpálya előtt tisztelegtek.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_7def8d24e2",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.kisalfold.hu/2026/12/m5Nt8OLDL-S8oUa0qYjyncN9gRE4_OLbGxiqfR9S7to/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMTcvMDQ1ZWY4ZDBkMDhhNTAyNGI3ODUxMGUyYTcyYTk2ZWY1NGQ4Y2YwODNiOGQ5YjhhYzg4YzQ0OTE3NWMwNjgwYw.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Kisalföld (Győr)",
+        "title": "Bejelentésre készül az Audi ETO",
+        "link": "https://www.kisalfold.hu/helyi-sport/2026/12/audi-eto-rendkivuli-sajtotajekoztato?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797508313,
+    "title_hu": "Bejelentésre készül az Audi ETO",
+    "lead_hu": "Rendkívüli sajtótjákoztatót tartanak a válságban lévő női kézilabdacsapatnál....",
+    "content_hu": "Rendkívüli sajtótjákoztatót tartanak a válságban lévő női kézilabdacsapatnál.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_5648fc2b09",
     "tags": [
       "altalanos"
@@ -8252,6 +8972,56 @@
     "title_hu": "Nagyot álmodik a sakkelnök: a nyári olimpiára vinné a sportágat",
     "lead_hu": "Bár a NOB már rég elismerte a nemzetközi szövetséget, a sakk soha nem volt hivatalos olimpiai sportág. The post Nagyot álmodik a sakkelnök: a nyári olimpiára vinné a sportágat first appeared on 24.hu.",
     "content_hu": "Bár a NOB már rég elismerte a nemzetközi szövetséget, a sakk soha nem volt hivatalos olimpiai sportág. The post Nagyot álmodik a sakkelnök: a nyári olimpiára vinné a sportágat first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_c7af7c6fdb",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.kisalfold.hu/2026/12/yGyhEuX0IArjaNMOUTJkJ8ezO_qBshKHLrE1iRMBFug/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMTcvMGYzOGNmNjAwNDdiMjYzZDMyYWQ4ZTdkZTcxNDMzYTY2YTdiY2VjMmY4YjNjOGJkOWYzN2M2NThhMzRmZGUyYQ.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Kisalföld (Győr)",
+        "title": "Szemeteszsákok sorakoznak a 81-es főút mellett – Megszólalt a Magyar Közút, kiderült, mi történik a hulladékkal",
+        "link": "https://www.kisalfold.hu/helyi-kozelet/2026/12/szemeteszsakok-sorakoznak-a-81-es-fout-mellett-megszolalt-a-magyar-kozut-kiderult-mi-tortenik-a-hulladekkal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797507814,
+    "title_hu": "Szemeteszsákok sorakoznak a 81-es főút mellett – Megszólalt a Magyar Közút, kiderült, mi történik a hulladékkal",
+    "lead_hu": "Nagyméretű szemeteszsákok jelentek meg a 81-es főút Töltéstava környéki szakaszán, utánajártunk miért....",
+    "content_hu": "Nagyméretű szemeteszsákok jelentek meg a 81-es főút Töltéstava környéki szakaszán, utánajártunk miért.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_96ec01d513",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.haon.hu/2026/12/OUgHgBigi0umXrZ0IiL8_kgrHWCQ9fCxOt_CV4UUZDI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oYW9uL2ltYWdlcy8yMDI2LzEyLzE2LzA1NDI0OGU4NTc0NWIwODJiMmVkNDVkODE0YzE5MTIwZWQ3Nzg3ODI4ZmEwOGU5ZTQ4ZDNlMTllMDViZGVhYWE.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HAON (Hajdú-Bihar)",
+        "title": "Döntött a debreceni közgyűlés: 23 milliárdos hitelkeret a DKV-nak, 70 milliós plusz a jégcsarnoknak",
+        "link": "https://www.haon.hu/helyi-kozelet/2026/12/debrecen-kozgyules-dkv-jegcsarnok-felugyelobizottsag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797507786,
+    "title_hu": "Döntött a debreceni közgyűlés: 23 milliárdos hitelkeret a DKV-nak, 70 milliós plusz a jégcsarnoknak",
+    "lead_hu": "A debreceni közgyűlés december 17-én elfogadta az önkormányzati cégek működését érintő előterjesztést...",
+    "content_hu": "A debreceni közgyűlés december 17-én elfogadta az önkormányzati cégek működését érintő előterjesztést",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -11358,31 +12128,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_0ca3c26508",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.kisalfold.hu/2026/12/fU6VWiO_D-yBc5E9pOJxhW56YBHR1PnicafT7lWWcnA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMTcvMzcyYjZjYjRkYzk1M2JkMzdjOTU5ZTk0MWM5MDNlZTc3M2E4ZmJkZGM4MjFjNDM4YmM3N2VmYzg5N2VlNDQ2Zg.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Kisalföld (Győr)",
-        "title": "Csúszással kezdődik az év utolsó győri közgyűlése - 32 napirendi pontot tárgyalhatnak a képviselők",
-        "link": "https://www.kisalfold.hu/helyi-kozelet/2026/12/csuszassal-kezdodik-az-ev-utolso-gyori-kozgyulese-32-napirendi-pontot-targyalhatnak-a-kepviselok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797501433,
-    "title_hu": "Csúszással kezdődik az év utolsó győri közgyűlése - 32 napirendi pontot tárgyalhatnak a képviselők",
-    "lead_hu": "Fontos döntések várhatók.",
-    "content_hu": "Fontos döntések várhatók.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_4bc2496d6c",
     "tags": [
       "altalanos"
@@ -13302,31 +14047,6 @@
     "title_hu": "Szabálykövető sofőrök, barátságos díjszabás",
     "lead_hu": "A napokban múlt egy éve, hogy elindították a fizetéses parkolási rendszert Gyergyószentmiklóson. Komolyabb problémák nélkül működik azóta, a gyergyóiak eddig viszonylag szabálykövetőnek bizonyultak.",
     "content_hu": "A napokban múlt egy éve, hogy elindították a fizetéses parkolási rendszert Gyergyószentmiklóson. Komolyabb problémák nélkül működik azóta, a gyergyóiak eddig viszonylag szabálykövetőnek bizonyultak.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d95731f806",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.beol.hu/2026/12/0JYeeTDLIhStnGWSjwpb7Vv2C874VIfP8UnSaMgVk4c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzE2L2Y5NGM5Y2Y4MWUxMTczYTYxZDNhNWRlYjA5NDg1OTljM2Y3NjJmZDlhZjMwZTNmYTJiODljZjM3OTBjOGFhMGE.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "BEOL (Békés)",
-        "title": "Több településen is várják a véradókat Békésben az ünnepek előtt",
-        "link": "https://www.beol.hu/helyi-kozelet/2026/12/veradas-unnep-bekes-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797496800,
-    "title_hu": "Több településen is várják a véradókat Békésben az ünnepek előtt",
-    "lead_hu": "Egy apró segítség a szeretet ünnepén is életeket menthet.",
-    "content_hu": "Egy apró segítség a szeretet ünnepén is életeket menthet.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -19058,31 +19778,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_e8696b3f2f",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://s.24.hu/app/uploads/2026/12/afp__20260708__2285225792__v1__midres__usavbelgiumroundof16fifaworldcup2026-e1797454855451-1024x575.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "A belgák jogi úton kérnek elégtételt a focivébé igazságtalansága miatt",
-        "link": "https://24.hu/sport/foci/2026/12/17/foci-vb-2026-belga-szovetseg-fifa-folarin-balogun/"
-      }
-    ],
-    "published_at": 1797475688,
-    "title_hu": "A belgák jogi úton kérnek elégtételt a focivébé igazságtalansága miatt",
-    "lead_hu": "„Ez nem csupán a belga labdarúgás érdekeit érinti, hanem a nemzetközi labdarúgás egészét is.” The post A belgák jogi úton kérnek elégtételt a focivébé igazságtalansága miatt first appeared on 24.hu.",
-    "content_hu": "„Ez nem csupán a belga labdarúgás érdekeit érinti, hanem a nemzetközi labdarúgás egészét is.” The post A belgák jogi úton kérnek elégtételt a focivébé igazságtalansága miatt first appeared on 24.hu.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_8803e6aa9b",
     "tags": [
       "altalanos"
@@ -21402,6 +22097,31 @@
     "title_hu": "Fa helyett fém az erdőben? – A Bakonyban is konténerek menthetik meg kedvenceinket + képek",
     "lead_hu": "A bakonyi kilátókat is fémkilátókra kellene lecserélni? Szép lehet az újrahasznosított megoldás?",
     "content_hu": "A bakonyi kilátókat is fémkilátókra kellene lecserélni? Szép lehet az újrahasznosított megoldás?",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_abb44d08c9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.baon.hu/2026/12/qwLKCS_tnwziCkVIwMJ3Pi4YVEsE-Jl2z4NxI_gzA5M/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW9uL2ltYWdlcy8yMDI2LzEyLzE2LzJjZGM1NTNiYmZmZTg1MjZmNmE2YjczYmFlOTgxNmYzNDljZjg0YjEzMTYzYWMxZWFhMDI0NmRjNzcyZTY4YzE.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BAON (Bács-Kiskun)",
+        "title": "Több mint egy tonna szeretet: közel 170 család karácsonyát teszik szebbé a halasi máltaisok",
+        "link": "https://www.baon.hu/helyi-kozelet/2026/12/adomanygyujtes-maltai-szeretetszolgalat-kiskunhalas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797445800,
+    "title_hu": "Több mint egy tonna szeretet: közel 170 család karácsonyát teszik szebbé a halasi máltaisok",
+    "lead_hu": "Rengeteg adományt gyűjtöttek hat nap alatt....",
+    "content_hu": "Rengeteg adományt gyűjtöttek hat nap alatt.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -29008,361 +29728,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_45105ceb84",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261216/1797421421-temp-6lcu8s1kfjrv5migjkj_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Az elmúlt évszázadokénál is jelentősebb vulkáni működés kezdetén állhat Hawaii",
-        "link": "https://telex.hu/techtud/2026/12/16/uj-kitoresi-korszak-a-hawaii-kilauea-vulkanon"
-      }
-    ],
-    "published_at": 1797423633,
-    "title_hu": "Az elmúlt évszázadokénál is jelentősebb vulkáni működés kezdetén állhat Hawaii",
-    "lead_hu": "A Kilauea jelenlegi kitöréssorozata történelmi léptékben is rendkívüli, ilyen intenzív vulkáni működésre 1823 óta, azaz a részletesen dokumentált időszakban nem volt példa.",
-    "content_hu": "A Kilauea jelenlegi kitöréssorozata történelmi léptékben is rendkívüli, ilyen intenzív vulkáni működésre 1823 óta, azaz a részletesen dokumentált időszakban nem volt példa.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e3deaccccc",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.feol.hu/2026/12/RcPixWd3-xN5uAF3J39irQVrIMdcGwsoUzkrKvATVzE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1mZW9sL2ltYWdlcy8yMDI2LzEyLzE2LzMxMDVmZjFmMmE0OTg1MTY2YzRjNTRjZmYwY2U3MmM3ODM0MTFlMzZhYjRiMzhkNGY1ZWQ4NzMyZjBmN2VmZmQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "FEOL (Fejér)",
-        "title": "Megelégelték a kimaradó szemétállítást, új cég veszi át a feladatot ebben a Fejér megyei városban",
-        "link": "https://www.feol.hu/helyi-kozelet/2026/12/hulladekszallitas-ercsiben-uj-szolgaltato-2027?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797423600,
-    "title_hu": "Megelégelték a kimaradó szemétállítást, új cég veszi át a feladatot ebben a Fejér megyei városban",
-    "lead_hu": "Januártól a Dunanett nonprofit KFt. szállítja el a hulladékot Ercsiben.",
-    "content_hu": "Januártól a Dunanett nonprofit KFt. szállítja el a hulladékot Ercsiben.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9e4171eec5",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.vg.hu/2026/11/D95ng-IstiqN0Ybpy6MJb8HU8UVasn1oWJLgccl1egA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzExLzI1LzI5MGUxYTA3NTc3ZmM5ZGNlNzhjNDg4ZTU0YWZhN2ZkMTRjMmY3MWQ1ZmM0ZGExNTU5YjljN2FlNWIyMzIyYjM.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Világgazdaság",
-        "title": "Bányajáradék: 117 milliárd forintot fizet vissza a kormány az építőipari nagyvállalatoknak - szavazott az Országgyűlés",
-        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/banyajaradek-117-milliardot-fizet-vissza-a-kormany?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797423591,
-    "title_hu": "Bányajáradék: 117 milliárd forintot fizet vissza a kormány az építőipari nagyvállalatoknak - szavazott az Országgyűlés",
-    "lead_hu": "Az Európai Unió Bíróságának ítélete nyomán kell visszafizetni a bányajáradékot.",
-    "content_hu": "Az Európai Unió Bíróságának ítélete nyomán kell visszafizetni a bányajáradékot.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_a231f7697f",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.24.hu/app/uploads/2026/12/d_noe20260408029-1-1024x576.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Stipsicz András: A magyar kutatók újra koncentrálhatnak csak a tudományra",
-        "link": "https://24.hu/tudomany/2026/12/16/magyar-tudomanyos-akademia-kutatohalozat-megszavaztak/"
-      }
-    ],
-    "published_at": 1797423589,
-    "title_hu": "Stipsicz András: A magyar kutatók újra koncentrálhatnak csak a tudományra",
-    "lead_hu": "A HUN-REN elnöke szerint a kutatóhálózat átalakításának köszönhetően a magyar tudomány visszakerülhet a nemzetközi élvonalba. The post Stipsicz András: A magyar kutatók újra koncentrálhatnak csak a tu…",
-    "content_hu": "A HUN-REN elnöke szerint a kutatóhálózat átalakításának köszönhetően a magyar tudomány visszakerülhet a nemzetközi élvonalba. The post Stipsicz András: A magyar kutatók újra koncentrálhatnak csak a tudományra first appeared on 24.hu.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_5a34c4b0cb",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Wladár Sándor: Meggyőződésünk, hogy a nyíltvízi úszás ott lesz a 2032-es olimpiai programban",
-        "link": "https://index.hu/sport/uszas/2026/12/16/nyilt-vizi-uszas-2032-brisbane-olimpia-wladar-sandor/"
-      }
-    ],
-    "published_at": 1797423540,
-    "title_hu": "Wladár Sándor: Meggyőződésünk, hogy a nyíltvízi úszás ott lesz a 2032-es olimpiai programban",
-    "lead_hu": "A MÚSZ elnöke: Nem jó érzés azzal szembesülni, hogy kérdőjeles lett a sportág helyzete.",
-    "content_hu": "A MÚSZ elnöke: Nem jó érzés azzal szembesülni, hogy kérdőjeles lett a sportág helyzete.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_86ffb8ff92",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.magyarnemzet.hu/2026/12/1fAgURb_1xYSe0TWObf8xzSmegddjHSLOs3B49hWdm0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMTYvNzllMzBmYmViMDM2MTdlYWRmMGQyMzQwYzYxMzkxMGNhOWVkNmEyZmU4N2E4ODIwMTg1NGJkNDBhMDNiZTE5OQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "Terrorhálózatra bukkantak a svéd rendőrök: drogügyből lett nemzetközi fenyegetés",
-        "link": "https://magyarnemzet.hu/kulfold/2026/12/terrorhalozatra-bukkantak-a-sved-rendorok-drogugybol-lett-nemzetkozi-fenyegetes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797423526,
-    "title_hu": "Terrorhálózatra bukkantak a svéd rendőrök: drogügyből lett nemzetközi fenyegetés",
-    "lead_hu": "Akár Irán is állhat a feltételezett fegyveres csoport mögött.",
-    "content_hu": "Akár Irán is állhat a feltételezett fegyveres csoport mögött.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_754f7e470c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "444.hu",
-        "title": "Várkonyi Andrea lánya Mészáros Lőrincről: Nagyokat beszélgetünk, ellát tanácsokkal, és ő is örömmel veszi a meglátásaimat, a friss, fiatal energiáimat",
-        "link": "https://444.hu/2026/12/16/varkonyi-andrea-lanya-meszaros-lorincrol-nagyokat-beszelgetunk-ellat-tanacsokkal-es-o-is-orommel-veszi-a-meglatasaimat-a-friss-fiatal-energiaimat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      }
-    ],
-    "published_at": 1797423444,
-    "title_hu": "Várkonyi Andrea lánya Mészáros Lőrincről: Nagyokat beszélgetünk, ellát tanácsokkal, és ő is örömmel veszi a meglátásaimat, a friss, fiatal energiáimat",
-    "lead_hu": "„Nekem Lőrinc elsőre szimpatikus volt.”",
-    "content_hu": "„Nekem Lőrinc elsőre szimpatikus volt.”",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_c546a8b2d1",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.vg.hu/2026/10/kn-R-UQqxP2Z8H7HRcwJYNWha4cTL-Bhd30DIiLqENc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEwLzE1Lzc1ZjQzYmU4ZmEzMzcwZGRhNmE3YTllNTJiMzQ0Y2UwZmMwOTRmN2RmY2UyNTg0MGQ0ZTkzMmM0OTI3MWIxMWU.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Világgazdaság",
-        "title": "Megszavazták az önkormányzatokat érintő iparűzésiadó-elvonást – 2027-ben is fizetniük kell",
-        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/iparuzesi-ado-elvonast-2027-ben-is-fizetniuk-kell?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797423415,
-    "title_hu": "Megszavazták az önkormányzatokat érintő iparűzésiadó-elvonást – 2027-ben is fizetniük kell",
-    "lead_hu": "Az Alkotmánybíróság határozott a költségvetési törvény módosításáról.",
-    "content_hu": "Az Alkotmánybíróság határozott a költségvetési törvény módosításáról.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_ba2cefb024",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.youtube.com/embed/atlkeDveG5I",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ATV",
-        "title": "Utolsó figyelmeztetés a rollereseknek: januártól életbe lépnek a szigorú KRESZ-szabályok, és a biztosítást is sokan elfelejtik",
-        "link": "https://www.atv.hu/egyeb/20261216/roller-januar-szabalyok-kresz/"
-      }
-    ],
-    "published_at": 1797423229,
-    "title_hu": "Utolsó figyelmeztetés a rollereseknek: januártól életbe lépnek a szigorú KRESZ-szabályok, és a biztosítást is sokan elfelejtik",
-    "lead_hu": "Január 1-jétől korhatár, bukósisak és jogosítvány is kellhet az elektromos rollerekhez, miközben a kötelező biztosítás is rengeteg tulajdonosnál hiányzik.",
-    "content_hu": "Január 1-jétől korhatár, bukósisak és jogosítvány is kellhet az elektromos rollerekhez, miközben a kötelező biztosítás is rengeteg tulajdonosnál hiányzik.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_ac4ee7467d",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "444.hu",
-        "title": "Túlóra a törvénygyárban: Európai Ügyészség, dohánykoncessziók, kutatóhálózat, lakástakarékpénztár, egészségügyi bértábla",
-        "link": "https://444.hu/2026/12/16/tulora-a-torvenygyarban-europai-ugyeszseg-dohanykoncessziok-kutatohalozat-lakastakarekpenztar-egeszsegugyi-bertabla?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      }
-    ],
-    "published_at": 1797423118,
-    "title_hu": "Túlóra a törvénygyárban: Európai Ügyészség, dohánykoncessziók, kutatóhálózat, lakástakarékpénztár, egészségügyi bértábla",
-    "lead_hu": "A sok új határozat mellett az állami vagyon védelméről szóló törvényt újra megszavazták, miután az Ab visszadobta.",
-    "content_hu": "A sok új határozat mellett az állami vagyon védelméről szóló törvényt újra megszavazták, miután az Ab visszadobta.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_998eec4972",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "„Engem is evett a szégyen” – Ivák Bence gyerekkori szexuális bántalmazás túlélőjeként alapítványt hozott létre, hogy másoknak már ne kelljen egyedül megküzdeniük",
-        "link": "https://nlc.hu/csalad/20261216/hateves-volt-amikor-elkezdodott-a-bantalmazas-ma-mas-tuleloknek-segit-ivak-bence/cb1twr8"
-      }
-    ],
-    "published_at": 1797423091,
-    "title_hu": "„Engem is evett a szégyen” – Ivák Bence gyerekkori szexuális bántalmazás túlélőjeként alapítványt hozott létre, hogy másoknak már ne kelljen egyedül megküzdeniük",
-    "lead_hu": "Ha gyerekkori szexuális bántalmazásról hallunk, sokan rögtön egy idegen férfira gondolunk, aki a játszótér környékén próbál közel férkőzni a gyerekekhez. A valóság azonban egészen más: az esetek több …",
-    "content_hu": "Ha gyerekkori szexuális bántalmazásról hallunk, sokan rögtön egy idegen férfira gondolunk, aki a játszótér környékén próbál közel férkőzni a gyerekekhez. A valóság azonban egészen más: az esetek több mint 90 százalékában olyan ember az elkövető, akit a gyermek ismer, és akiben megbízik. A hallgatás, a szégyen és a tévhitek pedig sokszor még felnőttkorban is megnehezítik a történtek feldolgozását. The post „Engem is evett a szégyen” – Ivák Bence gyerekkori szexuális bántalmazás túlélőjeként alapítványt hozott létre, hogy másoknak már ne kelljen egyedül megküzdeniük first appeared on nlc.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_6a81802ad4",
-    "tags": [
-      "nmhh",
-      "med-tanacs",
-      "koltay-andras",
-      "feljelentes",
-      "jutalom"
-    ],
-    "fingerprint": "99deafdd51bc15acbb8f460c8f078f17",
-    "synth_links": [
-      "https://24.hu/fn/gazdasag/2026/12/17/feljelentest-tesz-koltay-andrasek-jutalmai-miatt-a-mediahatosag/",
-      "https://444.hu/2026/12/17/az-nmhh-feljelentest-tesz-az-elozo-vezetesnek-kiosztott-200-millios-jutalom-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "https://hang.hu/belfold/feljelentest-tesz-a-koltay-andras-vezette-mediatanacsnak-kifizetett-jutalmak-miatt-az-nmhh-194736",
-      "https://hvg.hu/itthon/20261217_feljelentes-koltay-andras-mediatanacs-jutalom-nmhh-hutlen-kezeles",
-      "https://index.hu/belfold/2026/12/17/koltay-andras-feljelentes-nmhh-mediatanacs-mta/",
-      "https://telex.hu/belfold/2026/12/17/hutlen-kezeles-feljelentes-nemzeti-media-es-hirkozlesi-hatosag",
-      "https://www.atv.hu/belfold/20261217/millio-mediatanacs-nmhh-feljelentes/",
-      "https://www.portfolio.hu/gazdasag/20261217/millios-jutalmakat-vettek-fel-a-meditanacs-korabbi-tagjai-feljelentest-tesz-az-nmhh-884254"
-    ],
-    "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261217/1797494956-temp-qhfo6t1dfp8u7knodjl_cimlap-normal.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 8,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Feljelentést tesz az NMHH a Koltay András vezette Médiatanácsnak kifizetett csaknem 200 millió forintos jutalom miatt",
-        "link": "https://index.hu/belfold/2026/12/17/koltay-andras-feljelentes-nmhh-mediatanacs-mta/"
-      },
-      {
-        "source": "Magyar Hang",
-        "title": "Feljelentést tesz a Koltay András vezette Médiatanácsnak kifizetett jutalmak miatt az NMHH",
-        "link": "https://hang.hu/belfold/feljelentest-tesz-a-koltay-andras-vezette-mediatanacsnak-kifizetett-jutalmak-miatt-az-nmhh-194736"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Feljelentést tesz Koltay Andrásék jutalmai miatt a Médiahatóság",
-        "link": "https://24.hu/fn/gazdasag/2026/12/17/feljelentest-tesz-koltay-andrasek-jutalmai-miatt-a-mediahatosag/"
-      },
-      {
-        "source": "HVG - Itthon",
-        "title": "Feljelentést tesz a Koltay András vezette Médiatanácsnak kifizetett jutalmak miatt az NMHH",
-        "link": "https://hvg.hu/itthon/20261217_feljelentes-koltay-andras-mediatanacs-jutalom-nmhh-hutlen-kezeles"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Feljelentést tesz az NMHH a Koltay András vezette Médiatanácsnak kifizetett jutalmak miatt",
-        "link": "https://telex.hu/belfold/2026/12/17/hutlen-kezeles-feljelentes-nemzeti-media-es-hirkozlesi-hatosag"
-      },
-      {
-        "source": "ATV",
-        "title": "Feljelentést tesz az NMHH: közel 200 millió forintot osztott szét magának a volt médiatanács",
-        "link": "https://www.atv.hu/belfold/20261217/millio-mediatanacs-nmhh-feljelentes/"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Milliós jutalmakat vettek fel a Méditanács korábbi tagjai, feljelentést tesz az NMHH",
-        "link": "https://www.portfolio.hu/gazdasag/20261217/millios-jutalmakat-vettek-fel-a-meditanacs-korabbi-tagjai-feljelentest-tesz-az-nmhh-884254"
-      },
-      {
-        "source": "444.hu",
-        "title": "Az NMHH feljelentést tesz az előző vezetésnek kiosztott 200 milliós jutalom miatt",
-        "link": "https://444.hu/2026/12/17/az-nmhh-feljelentest-tesz-az-elozo-vezetesnek-kiosztott-200-millios-jutalom-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      }
-    ],
-    "published_at": 1797499260,
-    "title_hu": "Jutalmak miatt fordulhat a hatóság a nyomozókhoz",
-    "lead_hu": "A Nemzeti Média- és Hírközlési Hatóság hűtlen kezelés gyanúja miatt feljelentést tesz a korábbi Médiatanácsnak kifizetett jutalmak ügyében. A Koltay András vezette testület 2022 és 2026 között összesen 197 104 900 forintot kapott ilyen címen.",
-    "content_hu": "• **Feljelentés a jutalmak miatt:** Az NMHH pénzügyi átvilágítása alapján felmerült a hűtlen kezelés gyanúja; a hatóság közlése szerint a korábbi Médiatanács tagjai jogalap nélkül részesülhettek kifizetésekben.\n\n• **Évente két alkalommal fizettek:** A Koltay András vezette testület 2022 és 2026 között összesen 197 104 900 forint jutalmat kapott. A legutóbbi, tavasszal történt kifizetés 28,2 millió forint volt.\n\n• **Tartalékra hivatkoztak:** A jutalomról szóló döntést azzal indokolták, hogy a Médiatanács költségvetésében rendelkezésre állt a szükséges fedezet. Az NMHH álláspontja szerint a tartalék és a költségvetési maradvány csak jogszabályban meghatározott célokra fordítható.\n\n• **A hatóság vitatja a kifizetések jogszerűségét:** Az NMHH szerint a Médiatörvény a testület elnökének és tagjainak tiszteletdíjat, valamint költségtérítést tesz lehetővé, jutalmat nem; a hatóság szabályzatai sem adnak erre felhatalmazást. A negyedéves munkavégzés elismerésére hivatkozó indokot a hatóság nem tekinti a működést vagy a feladatellátást szolgáló célnak.\n\n• **Koltay András tagadta a jogsértést:** A korábbi elnök az MTI-nek azt mondta, hogy az ügyben nem történt törvénysértés.",
-    "kep_kereses": {
-      "wiki": "Koltay András",
-      "wiki_en": ""
-    },
-    "importance_score": 95.0,
-    "top_rank": 156,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_100280223f",
     "tags": [
       "balaton",
@@ -29401,7 +29766,7 @@
       "wiki_en": "Lake Balaton"
     },
     "importance_score": 35.0,
-    "top_rank": 157,
+    "top_rank": 161,
     "is_top_hero": false,
     "is_top_list": true
   },
