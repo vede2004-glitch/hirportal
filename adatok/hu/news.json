@@ -2062,7 +2062,7 @@
     "title_hu": "Átalakul a GVH vezetése 2027 januárjától",
     "lead_hu": "Az Országgyűlés elfogadta a Gazdasági Versenyhivatal vezetését érintő törvénymódosítást. A szabályozás alapján 2027. január 1-jén megszűnik Rigó Csaba Balázs elnök és Tóth András elnökhelyettes megbízatása, a hivatalt pedig háromtagú elnökség irányítja majd.",
     "content_hu": "• **Parlamenti döntés** A képviselők 140 igen és 52 nem szavazattal, tartózkodás nélkül fogadták el a módosítást.\n\n• **Vezetőváltás** A jogszabály hatálybalépésekor megszűnik Rigó Csaba Balázs GVH-elnök és Tóth András, a Versenytanácsot vezető elnökhelyettes megbízatása.\n\n• **Új irányítási forma** A Gazdasági Versenyhivatalt a jövőben háromtagú elnökség vezeti.\n\n• **Kinevezési feltételek** Az új szabályok szerint a GVH elnökének és elnökhelyettesének jogi vagy közgazdasági diplomával, legalább tíz év szakmai gyakorlattal, ezen belül legalább öt év releváns GVH-tapasztalattal kell rendelkeznie. A megelőző hat év párttagsága, párttisztsége vagy egyes politikai tisztségek betöltése kizáró ok lehet.\n\n• **A megbízatás időtartama** Az elnöki és elnökhelyettesi kinevezés hat évre szól, és azonos tisztségre nem újítható meg; hasonló rendelkezések vonatkoznak a Versenytanács tagjaira is. A változás hatálybalépéséhez az államfő aláírása szükséges.",
-    "importance_score": 63.0,
+    "importance_score": 60.0,
     "top_rank": 24,
     "is_top_hero": false,
     "is_top_list": true
@@ -3453,45 +3453,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_c06e340b24",
-    "tags": [
-      "mesterseges-intelligencia",
-      "biologiai-eletkor",
-      "egeszsegugyi-adatok",
-      "hun-ren"
-    ],
-    "fingerprint": "ebc2200a8b1be32a45d33095f8c9b013",
-    "synth_links": [
-      "https://hvg.hu/tudomany/20261216_magyar-kutatok-mesterseges-intelligencia-biologiai-eletkor-meghatarozasa",
-      "https://raketa.hu/ai-semmelweiss-hunren-biologiai-eletkor-becsles/"
-    ],
-    "category": "Általános",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/dcafadbf-3d20-4cee-a1b3-abd555649754.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Rakéta.hu",
-        "title": "Közel 10 millió magyar adatából tanult az AI, mely képes megbecsülni a biológiai életkort",
-        "link": "https://raketa.hu/ai-semmelweiss-hunren-biologiai-eletkor-becsles/"
-      },
-      {
-        "source": "HVG - Tudomány & Tech",
-        "title": "9,5 millió magyar adatai segítik az AI-t a biológiai életkor megbecsülésében",
-        "link": "https://hvg.hu/tudomany/20261216_magyar-kutatok-mesterseges-intelligencia-biologiai-eletkor-meghatarozasa"
-      }
-    ],
-    "published_at": 1797455195,
-    "title_hu": "Egészségügyi adatok alapján becsüli a biológiai életkort egy magyar AI-modell",
-    "lead_hu": "Az EHR-AGE nevű modell elektronikus egészségügyi nyilvántartások diagnózisaiból következtet a biológiai életkorra. Betanításához mintegy 9,5 millió ember 2010 és 2021 közötti, anonimizált kórtörténeti adatait használták fel.",
-    "content_hu": "• **Az adatok forrása** A HUN-REN és a Semmelweis Egyetem kutatói a NEAK által biztosított, anonimizált egészségügyi nyilvántartásokból dolgoztak. Az adatokhoz kizárólag a Semmelweis Egyetem kijelölt kutatóhelyén, szigorú biztonsági feltételek mellett fértek hozzá.\n\n• **A modell működése** Az EHR-AGE az elektronikus egészségügyi nyilvántartások diagnózisait használja a biológiai életkor becslésére. A vizsgálat során az előző három évben rögzített diagnózisok alapján próbálták meghatározni az életkort.\n\n• **A becslés pontossága** A modell becslése és a tényleges életkor között átlagosan 7,78 év volt az eltérés.\n\n• **Lehetséges jelentőség** A becsült és a tényleges életkor különbsége összefüggést mutatott a halálozási kockázattal. A módszer később a személyre szabott orvoslást és a betegségek megelőzését is támogathatja.",
-    "importance_score": 35.0,
-    "top_rank": 50,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_7803e43f2a",
     "tags": [
       "zelenszkij",
@@ -3536,7 +3497,7 @@
       "wiki_en": "Volodymyr Zelenskyy"
     },
     "importance_score": 35.0,
-    "top_rank": 51,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3579,7 +3540,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 52,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3622,7 +3583,7 @@
       "wiki_en": "Sébastien Lecornu"
     },
     "importance_score": 33.0,
-    "top_rank": 53,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3665,7 +3626,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 33.0,
-    "top_rank": 54,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3708,7 +3669,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3751,7 +3712,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3819,7 +3780,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 33.0,
-    "top_rank": 57,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3869,7 +3830,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 58,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3918,7 +3879,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 59,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3967,7 +3928,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 60,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4016,7 +3977,7 @@
       "wiki_en": "European Parliament"
     },
     "importance_score": 30.0,
-    "top_rank": 61,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4069,7 +4030,7 @@
       "wiki_en": "Fidesz"
     },
     "importance_score": 30.0,
-    "top_rank": 62,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4118,6 +4079,45 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
+    "top_rank": 62,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_c06e340b24",
+    "tags": [
+      "mesterseges-intelligencia",
+      "biologiai-eletkor",
+      "egeszsegugyi-adatok",
+      "hun-ren"
+    ],
+    "fingerprint": "ebc2200a8b1be32a45d33095f8c9b013",
+    "synth_links": [
+      "https://hvg.hu/tudomany/20261216_magyar-kutatok-mesterseges-intelligencia-biologiai-eletkor-meghatarozasa",
+      "https://raketa.hu/ai-semmelweiss-hunren-biologiai-eletkor-becsles/"
+    ],
+    "category": "Általános",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/dcafadbf-3d20-4cee-a1b3-abd555649754.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Rakéta.hu",
+        "title": "Közel 10 millió magyar adatából tanult az AI, mely képes megbecsülni a biológiai életkort",
+        "link": "https://raketa.hu/ai-semmelweiss-hunren-biologiai-eletkor-becsles/"
+      },
+      {
+        "source": "HVG - Tudomány & Tech",
+        "title": "9,5 millió magyar adatai segítik az AI-t a biológiai életkor megbecsülésében",
+        "link": "https://hvg.hu/tudomany/20261216_magyar-kutatok-mesterseges-intelligencia-biologiai-eletkor-meghatarozasa"
+      }
+    ],
+    "published_at": 1797455195,
+    "title_hu": "Egészségügyi adatok alapján becsüli a biológiai életkort egy magyar AI-modell",
+    "lead_hu": "Az EHR-AGE nevű modell elektronikus egészségügyi nyilvántartások diagnózisaiból következtet a biológiai életkorra. Betanításához mintegy 9,5 millió ember 2010 és 2021 közötti, anonimizált kórtörténeti adatait használták fel.",
+    "content_hu": "• **Az adatok forrása** A HUN-REN és a Semmelweis Egyetem kutatói a NEAK által biztosított, anonimizált egészségügyi nyilvántartásokból dolgoztak. Az adatokhoz kizárólag a Semmelweis Egyetem kijelölt kutatóhelyén, szigorú biztonsági feltételek mellett fértek hozzá.\n\n• **A modell működése** Az EHR-AGE az elektronikus egészségügyi nyilvántartások diagnózisait használja a biológiai életkor becslésére. A vizsgálat során az előző három évben rögzített diagnózisok alapján próbálták meghatározni az életkort.\n\n• **A becslés pontossága** A modell becslése és a tényleges életkor között átlagosan 7,78 év volt az eltérés.\n\n• **Lehetséges jelentőség** A becsült és a tényleges életkor különbsége összefüggést mutatott a halálozási kockázattal. A módszer később a személyre szabott orvoslást és a betegségek megelőzését is támogathatja.",
+    "importance_score": 28.0,
     "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
@@ -4420,45 +4420,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_549fe770f1",
-    "tags": [
-      "wikipedia",
-      "mesterseges-intelligencia",
-      "wikimedia-alapitvany",
-      "hardverkltsegek"
-    ],
-    "fingerprint": "b4f01e259682712ce313c4b789be7d5a",
-    "synth_links": [
-      "https://hvg.hu/tudomany/20261216_wikipedia-mesterseges-intelligencia-hardverkoltsegek-novekedese",
-      "https://www.hwsw.hu/hirek/71323/wikipedia-wikimedia-foundation-koltsegek-hardver-ai-forgalom-bot-traffic.html"
-    ],
-    "category": "Általános",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/e5ff5acd-f08d-42cb-80c2-07dc281c415b.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "HVG - Tudomány & Tech",
-        "title": "Minden irányból tépázza az AI a Wikipédiát, már az üzemeltetési költségek is kilőttek",
-        "link": "https://hvg.hu/tudomany/20261216_wikipedia-mesterseges-intelligencia-hardverkoltsegek-novekedese"
-      },
-      {
-        "source": "HWSW",
-        "title": "Komoly kihívásokkal néz szembe a Wikipedia az AI-nak köszönhetően",
-        "link": "https://www.hwsw.hu/hirek/71323/wikipedia-wikimedia-foundation-koltsegek-hardver-ai-forgalom-bot-traffic.html"
-      }
-    ],
-    "published_at": 1797444180,
-    "title_hu": "Az AI-boom a Wikipédia működését is megdrágítja",
-    "lead_hu": "A Wikimedia Alapítvány éves hardverköltsége a korábbi 4–5 millió dollárról 13 millióra emelkedett. Az AI-adatközpontok miatt kialakult alkatrészhiány és a Wikipédiát pásztázó botok növekvő forgalma egyaránt terheli az enciklopédia működését.",
-    "content_hu": "• **Megugrottak a hardverköltségek:** A Wikimedia Alapítvány éves kiadása ezen a területen 4–5 millió dollárról 13 millió dollárra nőtt, részben az AI-infrastruktúra építése nyomán kialakult komponenshiány miatt.\n\n• **Saját szerverpark működteti a szolgáltatást:** Az alapítvány mintegy 2500 szerveren üzemelteti projektjeit, köztük a Wikipédiát. A beszerzések átütemezésével és új beszállítók keresésével próbálja kezelni a drágulást.\n\n• **A botok növelik a forgalmat:** A Wikipédiát rendszeresen pásztázó automatizált programok miatt a szervezetnek a hálózati sávszélességre is többet kell fordítania, és az AI-szolgáltatókkal is egyeztet.",
-    "importance_score": 28.0,
-    "top_rank": 71,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_a9b1bc5962",
     "tags": [
       "gazdasagi-versenyhivatal",
@@ -4497,7 +4458,7 @@
       "wiki_en": "Hungarian Competition Authority"
     },
     "importance_score": 28.0,
-    "top_rank": 72,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4540,7 +4501,7 @@
       "wiki_en": "Józsefváros"
     },
     "importance_score": 28.0,
-    "top_rank": 73,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4583,7 +4544,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 74,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4613,7 +4574,7 @@
     "lead_hu": "A tervezett Ukrajnának szánt rakétavédelmi rendszerhez az európai adófizetők is hozzájárulhatnak....",
     "content_hu": "A tervezett Ukrajnának szánt rakétavédelmi rendszerhez az európai adófizetők is hozzájárulhatnak.",
     "importance_score": 28.0,
-    "top_rank": 75,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4657,7 +4618,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 76,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4700,7 +4661,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 77,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4743,7 +4704,7 @@
       "wiki_en": "Marcali"
     },
     "importance_score": 28.0,
-    "top_rank": 78,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4786,7 +4747,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 79,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4829,7 +4790,7 @@
       "wiki_en": "Péter Magyar (politician)"
     },
     "importance_score": 28.0,
-    "top_rank": 80,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4873,7 +4834,7 @@
       "wiki_en": "National Media and Infocommunications Authority"
     },
     "importance_score": 28.0,
-    "top_rank": 81,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4916,7 +4877,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 82,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4960,7 +4921,7 @@
       "wiki_en": "Józsefváros"
     },
     "importance_score": 25.0,
-    "top_rank": 83,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5003,7 +4964,7 @@
       "wiki_en": "National Assembly (Hungary)"
     },
     "importance_score": 25.0,
-    "top_rank": 84,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5046,7 +5007,7 @@
       "wiki_en": "National Media and Infocommunications Authority"
     },
     "importance_score": 25.0,
-    "top_rank": 85,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5090,7 +5051,7 @@
       "wiki_en": "G20"
     },
     "importance_score": 25.0,
-    "top_rank": 86,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5133,7 +5094,7 @@
       "wiki_en": "European Public Prosecutor's Office"
     },
     "importance_score": 25.0,
-    "top_rank": 87,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5163,7 +5124,7 @@
     "lead_hu": "A vagyonvédelmi törvény átdolgozásakor a kormány olyan változtatást is végrehajtott, amely megkönnyíti az állam számára az alapkezelők leváltását.",
     "content_hu": "A vagyonvédelmi törvény átdolgozásakor a kormány olyan változtatást is végrehajtott, amely megkönnyíti az állam számára az alapkezelők leváltását.",
     "importance_score": 25.0,
-    "top_rank": 88,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5209,7 +5170,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 89,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5252,7 +5213,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 25.0,
-    "top_rank": 90,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5295,7 +5256,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 91,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5338,7 +5299,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 92,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5368,6 +5329,45 @@
     "lead_hu": "Az eddigi legfontosabb eredménye a kormányzásunknak, hogy a korábbi rendszer már soha nem fog visszajönni – mondja Magyar Péter. A kormányfőt kérdeztük a parlamenti csörtékről, kormánya értékeléséről,...",
     "content_hu": "Az eddigi legfontosabb eredménye a kormányzásunknak, hogy a korábbi rendszer már soha nem fog visszajönni – mondja Magyar Péter. A kormányfőt kérdeztük a parlamenti csörtékről, kormánya értékeléséről, az apró sikerekről és alkalmi hibákról. De milyen lenne egy kabinet 17 Magyar Péterrel?",
     "importance_score": 25.0,
+    "top_rank": 92,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_549fe770f1",
+    "tags": [
+      "wikipedia",
+      "mesterseges-intelligencia",
+      "wikimedia-alapitvany",
+      "hardverkltsegek"
+    ],
+    "fingerprint": "b4f01e259682712ce313c4b789be7d5a",
+    "synth_links": [
+      "https://hvg.hu/tudomany/20261216_wikipedia-mesterseges-intelligencia-hardverkoltsegek-novekedese",
+      "https://www.hwsw.hu/hirek/71323/wikipedia-wikimedia-foundation-koltsegek-hardver-ai-forgalom-bot-traffic.html"
+    ],
+    "category": "Általános",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/e5ff5acd-f08d-42cb-80c2-07dc281c415b.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "HVG - Tudomány & Tech",
+        "title": "Minden irányból tépázza az AI a Wikipédiát, már az üzemeltetési költségek is kilőttek",
+        "link": "https://hvg.hu/tudomany/20261216_wikipedia-mesterseges-intelligencia-hardverkoltsegek-novekedese"
+      },
+      {
+        "source": "HWSW",
+        "title": "Komoly kihívásokkal néz szembe a Wikipedia az AI-nak köszönhetően",
+        "link": "https://www.hwsw.hu/hirek/71323/wikipedia-wikimedia-foundation-koltsegek-hardver-ai-forgalom-bot-traffic.html"
+      }
+    ],
+    "published_at": 1797444180,
+    "title_hu": "Az AI-boom a Wikipédia működését is megdrágítja",
+    "lead_hu": "A Wikimedia Alapítvány éves hardverköltsége a korábbi 4–5 millió dollárról 13 millióra emelkedett. Az AI-adatközpontok miatt kialakult alkatrészhiány és a Wikipédiát pásztázó botok növekvő forgalma egyaránt terheli az enciklopédia működését.",
+    "content_hu": "• **Megugrottak a hardverköltségek:** A Wikimedia Alapítvány éves kiadása ezen a területen 4–5 millió dollárról 13 millió dollárra nőtt, részben az AI-infrastruktúra építése nyomán kialakult komponenshiány miatt.\n\n• **Saját szerverpark működteti a szolgáltatást:** Az alapítvány mintegy 2500 szerveren üzemelteti projektjeit, köztük a Wikipédiát. A beszerzések átütemezésével és új beszállítók keresésével próbálja kezelni a drágulást.\n\n• **A botok növelik a forgalmat:** A Wikipédiát rendszeresen pásztázó automatizált programok miatt a szervezetnek a hálózati sávszélességre is többet kell fordítania, és az AI-szolgáltatókkal is egyeztet.",
+    "importance_score": 23.0,
     "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
