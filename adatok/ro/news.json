@@ -364,7 +364,7 @@
       "wiki": "Románia",
       "wiki_en": "Romania"
     },
-    "importance_score": 208.0,
+    "importance_score": 203.0,
     "top_rank": 2,
     "is_top_hero": false,
     "is_top_list": true
@@ -3981,118 +3981,60 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_3a2f0b62ea",
+    "group_id": "group_5c846a50ba",
     "tags": [
-      "kozlekedesbiztonsag",
-      "jegeso",
-      "autopalya",
-      "hidak"
+      "ceata",
+      "romania",
+      "anm",
+      "avertizari-meteo"
     ],
-    "fingerprint": "1f259023cd643980481ed331d83507db",
+    "fingerprint": "7d6e2a3d1704693dd6a8ac94fe00f00d",
     "synth_links": [
-      "https://adevarul.ro/stiri-interne/societate/pericolul-invizibil-de-pe-autostrazi-chiar-si-la-2580257.html",
-      "https://stirileprotv.ro/divers/pericolul-de-pe-autostrazi-care-ii-poate-surprinde-pe-soferi-la-3-grade-celsius-de-ce-unele-tronsoane-sunt-riscante-iarna.html",
-      "https://www.news.ro/cultura-media/pericolul-de-pe-autostrazi-care-ii-poate-surprinde-pe-soferi-chiar-si-la-3-grade-celsius-de-ce-anumite-portiuni-de-drum-sunt-mai-periculoase-iarna-1924403018002026121623066747"
+      "https://stirileprotv.ro/stiri/vremea/alerta-anm-de-vreme-severa-imediata-cod-galben-in-localitati-din-12-judete.html",
+      "https://www.g4media.ro/cod-galben-de-ceata-in-mai-multe-judete-din-tara.html",
+      "https://www.mediafax.ro/meteo/sapte-atentionari-nowcasting-de-la-anm-cod-galben-de-ceata-in-mai-multe-judete-din-tara-vineri-dimineata-23862034",
+      "https://www.mediafax.ro/stirile-zilei/avertizari-nowcasting-de-la-anm-cod-galben-de-ceata-in-mai-multe-judete-vizibilitate-redusa-si-risc-de-polei-23862498"
     ],
     "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33658/23066747/1/pericolul-de-la-volan-iarna-chiar-si-atunci-cand-sunt-temperaturi-pozitive-1.jpg?width=800",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/7550430-mediafax_group-emanuel_titus_iliesi-1024x683.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 3,
+    "sources_count": 4,
     "sources": [
       {
-        "source": "Adevărul",
-        "title": "Pericolul invizibil de pe autostrăzi, chiar și la 3 grade Celsius. Ce porțiuni de drum devin capcane pentru șoferi iarna",
-        "link": "https://adevarul.ro/stiri-interne/societate/pericolul-invizibil-de-pe-autostrazi-chiar-si-la-2580257.html"
+        "source": "G4Media",
+        "title": "Cod galben de ceață în mai multe județe din țară",
+        "link": "https://www.g4media.ro/cod-galben-de-ceata-in-mai-multe-judete-din-tara.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Șapte atenționări nowcasting de la ANM: Cod galben de ceață în mai multe județe din țară, vineri dimineață",
+        "link": "https://www.mediafax.ro/meteo/sapte-atentionari-nowcasting-de-la-anm-cod-galben-de-ceata-in-mai-multe-judete-din-tara-vineri-dimineata-23862034"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Avertizări nowcasting de la ANM: Cod galben de ceață în mai multe județe. Vizibilitate redusă și risc de polei",
+        "link": "https://www.mediafax.ro/stirile-zilei/avertizari-nowcasting-de-la-anm-cod-galben-de-ceata-in-mai-multe-judete-vizibilitate-redusa-si-risc-de-polei-23862498"
       },
       {
         "source": "ProTV Stiri",
-        "title": "Pericolul de pe autostrăzi care îi poate surprinde pe șoferi la 3 grade Celsius. De ce unele tronsoane sunt riscante iarna",
-        "link": "https://stirileprotv.ro/divers/pericolul-de-pe-autostrazi-care-ii-poate-surprinde-pe-soferi-la-3-grade-celsius-de-ce-unele-tronsoane-sunt-riscante-iarna.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Pericolul de pe autostrăzi care îi poate surprinde pe şoferi chiar şi la 3 grade Celsius. De ce anumite porţiuni de drum sunt mai periculoase iarna",
-        "link": "https://www.news.ro/cultura-media/pericolul-de-pe-autostrazi-care-ii-poate-surprinde-pe-soferi-chiar-si-la-3-grade-celsius-de-ce-anumite-portiuni-de-drum-sunt-mai-periculoase-iarna-1924403018002026121623066747"
+        "title": "Alertă ANM de vreme severă imediată. Cod galben în localități din 12 județe",
+        "link": "https://stirileprotv.ro/stiri/vremea/alerta-anm-de-vreme-severa-imediata-cod-galben-in-localitati-din-12-judete.html"
       }
     ],
-    "published_at": 1797607055,
-    "title_hu": "Pozitív hőmérsékletnél is jegesek lehetnek a hidak",
-    "lead_hu": "A hidak és viaduktok burkolata a környező útszakaszoknál hamarabb lehűlhet, ezért akár 2–3 Celsius-fokos levegőben is kialakulhat rajtuk jegesedés. A frissen megnyitott Suplacu de Barcău–Chiribiș autópálya-szakaszon is több ilyen műtárgy található.",
-    "content_hu": "• **Gyorsabb lehűlés:** A hidak alulról és felülről is ki vannak téve a hideg levegőnek, és nem kapnak hőt az alattuk lévő talajból. Emiatt éjszaka, illetve a reggeli órákban a burkolatuk a közeli útnál korábban elérheti a fagypontot.\n\n• **Pozitív hőmérséklet mellett is lehet jég:** Az autó által jelzett külső hőmérséklet nem feltétlenül egyezik az útfelületével. Két-három fokos levegőben is fagypont körüli vagy az alatti lehet egy híd burkolata, különösen, ha víz maradt rajta esőből vagy olvadó hóból.\n\n• **Új autópálya-szakasz is érintett:** A Suplacu de Barcău–Chiribiș szakaszt 2026. december 16-án nyitották meg a forgalom előtt. A 26,35 kilométeres részen nyolc híd, három viadukt és nyolc felüljáró található; a víztározó feletti híd mintegy 1650 méter hosszú.\n\n• **Óvatosságra intenek:** A járművezetőknek már a hídra hajtás előtt érdemes lassítaniuk, mert a jegesedés a környező útszakaszokon még nem feltétlenül érzékelhető.",
-    "title_ro": "Podurile pot deveni alunecoase chiar și la temperaturi pozitive",
-    "lead_ro": "Suprafața podurilor și viaductelor se poate răci mai repede decât cea a drumurilor din apropiere, astfel că poleiul poate apărea chiar și când aerul are 2–3 grade Celsius. Mai multe asemenea structuri se află și pe sectorul de autostradă Suplacu de Barcău–Chiribiș, deschis recent circulației.",
-    "content_ro": "• **Răcire mai rapidă:** Podurile sunt expuse aerului rece atât deasupra, cât și dedesubt și nu primesc căldură de la solul aflat sub ele. Din acest motiv, suprafața lor poate ajunge la punctul de îngheț înaintea drumurilor din apropiere, mai ales noaptea și dimineața.\n\n• **Polei chiar și la temperaturi pozitive:** Temperatura indicată de mașină nu este neapărat aceeași cu temperatura carosabilului. Suprafața unui pod poate fi în jurul valorii de zero sau sub aceasta chiar și când aerul are 2–3 grade, mai ales dacă a rămas apă provenită din ploaie sau din topirea zăpezii.\n\n• **Un tronson nou de autostradă este și el expus:** Sectorul Suplacu de Barcău–Chiribiș a fost deschis circulației la 16 decembrie 2026. Pe cei 26,35 de kilometri se află opt poduri, trei viaducte și opt pasaje, iar podul de peste lacul de acumulare are aproximativ 1.650 de metri.\n\n• **Recomandare pentru șoferi:** Este indicat ca viteza să fie redusă înainte de intrarea pe pod, deoarece carosabilul din apropiere poate părea sigur, în timp ce podul este deja alunecos.",
+    "published_at": 1797606702,
+    "title_hu": "Péntek estig is érvényben maradhattak a ködriasztások Romániában",
+    "lead_hu": "A román meteorológiai szolgálat pénteken több térségre adott ki sárga riasztást sűrű köd miatt. A látótávolság helyenként 200 méter alá, elszórtan 50 méter alá csökkenhetett, a köd pedig jegesedést vagy zúzmarát is okozhatott.",
+    "content_hu": "• **Több riasztási kör** A péntek reggeli hét figyelmeztetés mellett a nap folyamán további nowcasting riasztások is életbe léptek; a Mediafax nyolc riasztást sorolt fel.\n\n• **Korlátozott látótávolság** Az ANM szerint a köd miatt 200 méter alá, elszórtan akár 50 méter alá eshetett a látótávolság. Helyenként jegesedés vagy zúzmara kialakulására is számítani lehetett.\n\n• **Érintett területek** A jelzések többek között Moldva megyéire, így Bákóra, Botoșanira, Suceavára, Galațira, Neamțra, Vranceára, Iași-ra és Vasluira, valamint Erdély egyes részeire terjedtek ki. Az utóbbiak között Alba, Kolozs, Szilágy, Beszterce-Naszód, Kovászna, Brassó, Hargita, Maros és Szeben térségei szerepeltek.\n\n• **Eltérő lejáratok** A ProTV által ismertetett figyelmeztetések Alba, Kovászna, Maros és Szeben egyes részein 13:30-ig, nyolc moldvai megyében pedig 17 óráig szóltak. A Mediafax további riasztásai közül egyesek 20 óráig, mások 21, illetve 23 óráig maradtak érvényben.",
+    "title_ro": "Avertizările de ceață din România au fost valabile până vineri seara",
+    "lead_ro": "ANM a emis vineri avertizări Cod galben pentru ceață în mai multe zone din țară. Vizibilitatea putea coborî sub 200 de metri, iar izolat sub 50 de metri; în unele locuri erau posibile poleiul și chiciura.",
+    "content_ro": "• **Mai multe serii de avertizări** Pe lângă cele șapte atenționări emise vineri dimineață, au fost anunțate și alte avertizări nowcasting; Mediafax a enumerat opt alerte.\n\n• **Vizibilitate redusă** Potrivit ANM, ceața putea diminua vizibilitatea sub 200 de metri și, izolat, sub 50 de metri. Local, condițiile puteau favoriza apariția poleiului sau a chiciurei.\n\n• **Zone vizate** Avertizările au cuprins mai multe județe din Moldova, între care Bacău, Botoșani, Suceava, Galați, Neamț, Vrancea, Iași și Vaslui, precum și sectoare din Transilvania. Printre acestea s-au numărat zone din Alba, Cluj, Sălaj, Bistrița-Năsăud, Covasna, Brașov, Harghita, Mureș și Sibiu.\n\n• **Ore de expirare diferite** Avertizările prezentate de ProTV erau valabile până la 13:30 în unele zone din Alba, Covasna, Mureș și Sibiu, respectiv până la 17:00 în opt județe moldovenești. Alte alerte menționate de Mediafax expirau la 20:00, 21:00 sau 23:00.",
     "kep_kereses": {
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 50.0,
+    "importance_score": 48.0,
     "top_rank": 51,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_22477b0301",
-    "tags": [
-      "szerbia",
-      "europai-unio",
-      "baric",
-      "unios-tamogatas"
-    ],
-    "fingerprint": "fb5b803bb55408ff20b0e0085eea8cb0",
-    "synth_links": [
-      "https://hotnews.ro/ue-deblocheaza-bani-pentru-serbia-dupa-exploziile-mortale-de-la-fabrica-de-munitie-2435576",
-      "https://stirileprotv.ro/stiri/international/ursula-von-der-leyen-anunta-un-ajutor-de-60-de-milioane-de-euro-pentru-serbia-dupa-explozia-de-la-o-fabrica-de-munitie.html",
-      "https://www.digi24.ro/stiri/externe/ue-anunta-un-ajutor-de-60-de-milioane-de-euro-pentru-serbia-dupa-explozia-de-la-fabrica-de-armament-4085123",
-      "https://www.mediafax.ro/externe/14-morti-si-sute-de-oameni-fara-case-ue-aloca-60-de-milioane-de-euro-dupa-exploziile-din-serbia-23861867",
-      "https://www.mediafax.ro/externe/ue-acorda-serbiei-peste-285-de-milioane-de-euro-pentru-reconstructie-si-reforme-23861867"
-    ],
-    "category": "Gazdaság",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/ursula-von-der-leyen-si-marta-kos-alaturi-de-echipele-europene-de-interventie-mobilizate-in-serbia-17-decembrie-2026.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "UE deblochează bani pentru Serbia, după exploziile mortale de la fabrica de muniție",
-        "link": "https://hotnews.ro/ue-deblocheaza-bani-pentru-serbia-dupa-exploziile-mortale-de-la-fabrica-de-munitie-2435576"
-      },
-      {
-        "source": "Digi24",
-        "title": "UE anunţă un ajutor de 60 de milioane de euro pentru Serbia, după explozia de la fabrica de armament",
-        "link": "https://www.digi24.ro/stiri/externe/ue-anunta-un-ajutor-de-60-de-milioane-de-euro-pentru-serbia-dupa-explozia-de-la-fabrica-de-armament-4085123"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Ursula von der Leyen anunță un ajutor de 60 de milioane de euro pentru Serbia, după explozia de la o fabrică de muniție",
-        "link": "https://stirileprotv.ro/stiri/international/ursula-von-der-leyen-anunta-un-ajutor-de-60-de-milioane-de-euro-pentru-serbia-dupa-explozia-de-la-o-fabrica-de-munitie.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "UE acordă Serbiei peste 285 de milioane de euro pentru reconstrucție și reforme",
-        "link": "https://www.mediafax.ro/externe/ue-acorda-serbiei-peste-285-de-milioane-de-euro-pentru-reconstructie-si-reforme-23861867"
-      },
-      {
-        "source": "Mediafax",
-        "title": "14 morți și sute de oameni fără case. UE alocă 60 de milioane de euro după exploziile din Serbia",
-        "link": "https://www.mediafax.ro/externe/14-morti-si-sute-de-oameni-fara-case-ue-aloca-60-de-milioane-de-euro-dupa-exploziile-din-serbia-23861867"
-      }
-    ],
-    "published_at": 1797533505,
-    "title_hu": "Több mint 285 millió eurós támogatást kap Szerbia az EU-tól",
-    "lead_hu": "Az Európai Unió 60 millió eurót szán a Barićban történt robbanások utáni helyreállításra, és több mint 225 millió eurót folyósít Szerbiának 2027 januárjában. A szerbiai lőszergyárban történt katasztrófában 14 ember meghalt, több mint 1800-an megsérültek.",
-    "content_hu": "• **Helyreállítási támogatás** Az EU 60 millió eurót mozgósít a robbanások sújtotta területek megtisztítására, a megrongálódott infrastruktúra újjáépítésére és az érintett családok támogatására.\n\n• **Reformok finanszírozása** Ursula von der Leyen, az Európai Bizottság elnöke bejelentette, hogy 2027 januárjában több mint 225 millió eurót folyósítanak Szerbiának az uniós csatlakozáshoz szükséges reformok támogatására.\n\n• **Súlyos katasztrófa** A Belgrád közelében fekvő Barić lőszergyárában történt robbanások 14 ember életét követelték, több mint 1800-an megsérültek, és több százan elvesztették az otthonukat.\n\n• **Politikai átmenet** A diákok által támogatott mozgalom októberben győzött a parlamenti választáson, a következő szerbiai elnökválasztást pedig december 27-re írták ki.",
-    "title_ro": "UE alocă Serbiei peste 285 de milioane de euro",
-    "lead_ro": "Uniunea Europeană va mobiliza 60 de milioane de euro pentru reconstrucția zonelor afectate de exploziile din Barić și va acorda Serbiei peste 225 de milioane de euro în ianuarie 2027. Dezastrul de la fabrica de muniții s-a soldat cu 14 morți și peste 1.800 de răniți.",
-    "content_ro": "• **Fonduri pentru reconstrucție** UE va mobiliza 60 de milioane de euro pentru curățarea zonelor afectate, refacerea infrastructurii avariate și sprijinirea familiilor afectate.\n\n• **Finanțarea reformelor** Ursula von der Leyen, președinta Comisiei Europene, a anunțat că Serbia va primi peste 225 de milioane de euro în ianuarie 2027, pentru susținerea reformelor necesare aderării la UE.\n\n• **Dezastru cu numeroase victime** Exploziile de la fabrica de muniții din Barić, localitate aflată în apropiere de Belgrad, au provocat moartea a 14 persoane și rănirea a peste 1.800. Sute de oameni au rămas fără locuințe.\n\n• **Tranziție politică** Mișcarea susținută de studenți a câștigat alegerile parlamentare din octombrie, iar următoarele alegeri prezidențiale din Serbia sunt programate pentru 27 decembrie.",
-    "kep_kereses": {
-      "wiki": "Európai Unió",
-      "wiki_en": "European Union"
-    },
-    "importance_score": 50.0,
-    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4150,7 +4092,7 @@
       "wiki_en": "Edward Iordănescu"
     },
     "importance_score": 48.0,
-    "top_rank": 53,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4208,7 +4150,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 48.0,
-    "top_rank": 54,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4251,7 +4193,7 @@
     "lead_ro": "Mobilizare de forțe în această după-amiază, vineri, 18 decembrie, pe strada Toamnei din municipiul Szatmárnémeti, acolo unde două autoturisme au fost implicate într-un accident rutier. Potrivit primel…",
     "content_ro": "Mobilizare de forțe în această după-amiază, vineri, 18 decembrie, pe strada Toamnei din municipiul Szatmárnémeti, acolo unde două autoturisme au fost implicate într-un accident rutier. Potrivit primelor informații, o persoană a rămas blocată în interiorul unuia di…",
     "importance_score": 48.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4310,7 +4252,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4368,7 +4310,7 @@
       "wiki_en": "Egypt"
     },
     "importance_score": 48.0,
-    "top_rank": 57,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4428,7 +4370,7 @@
       "wiki_en": "Volodymyr Zelenskyy"
     },
     "importance_score": 48.0,
-    "top_rank": 58,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4480,7 +4422,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 59,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4532,7 +4474,7 @@
       "wiki_en": "Navin Ramgoolam"
     },
     "importance_score": 45.0,
-    "top_rank": 60,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4585,60 +4527,59 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 61,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_2f3a2c1c62",
+    "group_id": "group_3a2f0b62ea",
     "tags": [
-      "olympique-de-marseille",
-      "levski-sofia",
-      "uefa",
-      "europa-liga",
-      "szurkoloiverakedes"
+      "kozlekedesbiztonsag",
+      "jegeso",
+      "autopalya",
+      "hidak"
     ],
-    "fingerprint": "1473d972d8e7eacf537e82337c478c63",
+    "fingerprint": "1f259023cd643980481ed331d83507db",
     "synth_links": [
-      "https://www.gsp.ro/international/campionate/uefa-marseille-levski-stadion-inchis-excluderea-europa-league-cu-suspendare-1010480.html",
-      "https://www.mediafax.ro/sport/olympique-marseille-sanctionata-dur-de-uefa-dupa-incidentele-de-la-meciul-cu-levski-sofia-23862488",
-      "https://www.news.ro/sport/liga-europa-olympique-marseille-a-primit-sanctiuni-dure-de-la-uefa-1922401618492026121723067043"
+      "https://adevarul.ro/stiri-interne/societate/pericolul-invizibil-de-pe-autostrazi-chiar-si-la-2580257.html",
+      "https://stirileprotv.ro/divers/pericolul-de-pe-autostrazi-care-ii-poate-surprinde-pe-soferi-la-3-grade-celsius-de-ce-unele-tronsoane-sunt-riscante-iarna.html",
+      "https://www.news.ro/cultura-media/pericolul-de-pe-autostrazi-care-ii-poate-surprinde-pe-soferi-chiar-si-la-3-grade-celsius-de-ce-anumite-portiuni-de-drum-sunt-mai-periculoase-iarna-1924403018002026121623066747"
     ],
-    "category": "Sport",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8169253-hepta_mediafax_foto-dpa_hepta-1200x800.jpg",
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33658/23066747/1/pericolul-de-la-volan-iarna-chiar-si-atunci-cand-sunt-temperaturi-pozitive-1.jpg?width=800",
     "is_synthesized": true,
     "rejected": false,
     "sources_count": 3,
     "sources": [
       {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "UEFA taie în carne vie după incidentele de la Marseille » Stadion închis, amendă și riscă excluderea din Europa!",
-        "link": "https://www.gsp.ro/international/campionate/uefa-marseille-levski-stadion-inchis-excluderea-europa-league-cu-suspendare-1010480.html"
+        "source": "Adevărul",
+        "title": "Pericolul invizibil de pe autostrăzi, chiar și la 3 grade Celsius. Ce porțiuni de drum devin capcane pentru șoferi iarna",
+        "link": "https://adevarul.ro/stiri-interne/societate/pericolul-invizibil-de-pe-autostrazi-chiar-si-la-2580257.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Pericolul de pe autostrăzi care îi poate surprinde pe șoferi la 3 grade Celsius. De ce unele tronsoane sunt riscante iarna",
+        "link": "https://stirileprotv.ro/divers/pericolul-de-pe-autostrazi-care-ii-poate-surprinde-pe-soferi-la-3-grade-celsius-de-ce-unele-tronsoane-sunt-riscante-iarna.html"
       },
       {
         "source": "News.ro",
-        "title": "Liga Europa: Olympique Marseille a primit sancţiuni dure de la UEFA",
-        "link": "https://www.news.ro/sport/liga-europa-olympique-marseille-a-primit-sanctiuni-dure-de-la-uefa-1922401618492026121723067043"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Olympique Marseille, sancționată dur de UEFA după incidentele de la meciul cu Levski Sofia",
-        "link": "https://www.mediafax.ro/sport/olympique-marseille-sanctionata-dur-de-uefa-dupa-incidentele-de-la-meciul-cu-levski-sofia-23862488"
+        "title": "Pericolul de pe autostrăzi care îi poate surprinde pe şoferi chiar şi la 3 grade Celsius. De ce anumite porţiuni de drum sunt mai periculoase iarna",
+        "link": "https://www.news.ro/cultura-media/pericolul-de-pe-autostrazi-care-ii-poate-surprinde-pe-soferi-chiar-si-la-3-grade-celsius-de-ce-anumite-portiuni-de-drum-sunt-mai-periculoase-iarna-1924403018002026121623066747"
       }
     ],
-    "published_at": 1797607231,
-    "title_hu": "Szigorú UEFA-büntetéseket kapott a Marseille és a Levski",
-    "lead_hu": "Az UEFA a Marseille és a Levski Sofia szurkolói között történt erőszakos összecsapások után mindkét klubot megbüntette. A francia csapatra felfüggesztett európai kizárás, zárt kapus mérkőzések és pénzbírság vár, a bolgárok szintén pénzbüntetést és vendégjegy-tilalmat kaptak.",
-    "content_hu": "• **A Marseille büntetése:** Az UEFA egy idényre kizárta a francia klubot az európai kupákból, ám a szankciót kétéves próbaidőre felfüggesztette.\n\n• **Zárt kapus mérkőzések és pénzbírság:** A Marseille-nek a mostani idény hátralévő hazai európai találkozóit nézők nélkül kell lejátszania, emellett 200 ezer eurót kell fizetnie. A csapat szurkolói az idény végéig nem vásárolhatnak jegyet a klub idegenbeli kupameccseire.\n\n• **A Levski Sofia szankciói:** A bolgár együttes 75 ezer eurós bírságot kapott, szurkolói pedig a következő két európai kupamérkőzésre nem válthatnak jegyet idegenben.\n\n• **Az összecsapás következményei:** A Marseille–Levski Sofia mérkőzés előtt, november 26-án történt szurkolói verekedésben 11 bolgár drukker sérült meg. Az UEFA többek között rasszista vagy diszkriminatív megnyilvánulásokat, pirotechnikai eszközök használatát, tárgydobálást és biztonsági hiányosságokat is megállapított.",
-    "title_ro": "UEFA a sancționat Olympique Marseille și Levski Sofia după incidentele dintre suporteri",
-    "lead_ro": "UEFA a impus sancțiuni ambelor cluburi după violențele izbucnite între fanii lui Olympique Marseille și cei ai echipei Levski Sofia. Formația franceză a primit o excludere europeană cu suspendare, meciuri fără spectatori și o amendă, iar clubul bulgar a fost sancționat financiar și nu va putea vinde bilete pentru două deplasări.",
-    "content_ro": "• **Sancțiunea clubului Marseille:** UEFA a decis excluderea formației franceze din competițiile europene pentru un sezon, dar a suspendat aplicarea măsurii pe durata unei perioade de probă de doi ani.\n\n• **Meciuri fără spectatori și amendă:** Marseille va juca fără public partidele europene de acasă rămase în acest sezon și trebuie să plătească 200.000 de euro. Suporterii săi nu vor putea cumpăra bilete pentru meciurile europene din deplasare rămase până la încheierea stagiunii.\n\n• **Sancțiunile pentru Levski Sofia:** Clubul bulgar a primit o amendă de 75.000 de euro, iar fanii săi nu vor putea cumpăra bilete pentru următoarele două meciuri europene disputate în deplasare.\n\n• **Urmările confruntării:** În violențele dintre suporteri, petrecute înaintea partidei Marseille–Levski Sofia din 26 noiembrie, au fost răniți 11 fani bulgari. UEFA a reținut, între altele, manifestări rasiste sau discriminatorii, folosirea materialelor pirotehnice, aruncarea de obiecte și deficiențe de securitate.",
+    "published_at": 1797607055,
+    "title_hu": "Pozitív hőmérsékletnél is jegesek lehetnek a hidak",
+    "lead_hu": "A hidak és viaduktok burkolata a környező útszakaszoknál hamarabb lehűlhet, ezért akár 2–3 Celsius-fokos levegőben is kialakulhat rajtuk jegesedés. A frissen megnyitott Suplacu de Barcău–Chiribiș autópálya-szakaszon is több ilyen műtárgy található.",
+    "content_hu": "• **Gyorsabb lehűlés:** A hidak alulról és felülről is ki vannak téve a hideg levegőnek, és nem kapnak hőt az alattuk lévő talajból. Emiatt éjszaka, illetve a reggeli órákban a burkolatuk a közeli útnál korábban elérheti a fagypontot.\n\n• **Pozitív hőmérséklet mellett is lehet jég:** Az autó által jelzett külső hőmérséklet nem feltétlenül egyezik az útfelületével. Két-három fokos levegőben is fagypont körüli vagy az alatti lehet egy híd burkolata, különösen, ha víz maradt rajta esőből vagy olvadó hóból.\n\n• **Új autópálya-szakasz is érintett:** A Suplacu de Barcău–Chiribiș szakaszt 2026. december 16-án nyitották meg a forgalom előtt. A 26,35 kilométeres részen nyolc híd, három viadukt és nyolc felüljáró található; a víztározó feletti híd mintegy 1650 méter hosszú.\n\n• **Óvatosságra intenek:** A járművezetőknek már a hídra hajtás előtt érdemes lassítaniuk, mert a jegesedés a környező útszakaszokon még nem feltétlenül érzékelhető.",
+    "title_ro": "Podurile pot deveni alunecoase chiar și la temperaturi pozitive",
+    "lead_ro": "Suprafața podurilor și viaductelor se poate răci mai repede decât cea a drumurilor din apropiere, astfel că poleiul poate apărea chiar și când aerul are 2–3 grade Celsius. Mai multe asemenea structuri se află și pe sectorul de autostradă Suplacu de Barcău–Chiribiș, deschis recent circulației.",
+    "content_ro": "• **Răcire mai rapidă:** Podurile sunt expuse aerului rece atât deasupra, cât și dedesubt și nu primesc căldură de la solul aflat sub ele. Din acest motiv, suprafața lor poate ajunge la punctul de îngheț înaintea drumurilor din apropiere, mai ales noaptea și dimineața.\n\n• **Polei chiar și la temperaturi pozitive:** Temperatura indicată de mașină nu este neapărat aceeași cu temperatura carosabilului. Suprafața unui pod poate fi în jurul valorii de zero sau sub aceasta chiar și când aerul are 2–3 grade, mai ales dacă a rămas apă provenită din ploaie sau din topirea zăpezii.\n\n• **Un tronson nou de autostradă este și el expus:** Sectorul Suplacu de Barcău–Chiribiș a fost deschis circulației la 16 decembrie 2026. Pe cei 26,35 de kilometri se află opt poduri, trei viaducte și opt pasaje, iar podul de peste lacul de acumulare are aproximativ 1.650 de metri.\n\n• **Recomandare pentru șoferi:** Este indicat ca viteza să fie redusă înainte de intrarea pe pod, deoarece carosabilul din apropiere poate părea sigur, în timp ce podul este deja alunecos.",
     "kep_kereses": {
-      "wiki": "Olympique de Marseille",
-      "wiki_en": "Olympique de Marseille"
+      "wiki": "",
+      "wiki_en": ""
     },
-    "importance_score": 45.0,
-    "top_rank": 62,
+    "importance_score": 43.0,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4692,7 +4633,7 @@
     "lead_ro": "Trei bărbați au fost prinși în timp ce ar fi sustras 23.000 de litri de țiței dintr-o conductă din zona comunei Drăganu, județul Argeș. Anchetatorii spun că racordul clandestin se întindea pe aproximativ 50 de metri, iar petrolul urma să fie vândut.",
     "content_ro": "• **23.000 de litri de țiței:** Trei bărbați au fost surprinși în seara de 14 decembrie, în apropiere de comuna Drăganu, în timp ce ar fi extras petrol dintr-o conductă magistrală. În semiremorca unui camion au fost găsite 23 de recipiente, fiecare cu o capacitate de 1.000 de litri.\n\n• **Racord subteran:** Potrivit anchetatorilor, instalația improvizată era conectată ilegal la conductă și avea aproximativ 50 de metri. Aceasta era îngropată la circa 70 de centimetri, iar suspecții comunicau prin stații de emisie-recepție.\n\n• **Alte cantități descoperite:** În urma perchezițiilor, polițiștii au găsit aproximativ 8.000 de litri de țiței și trei pompe folosite la transferul lichidului. Anchetatorii suspectează că petrolul provenea din furturi similare și urma să fie comercializat.\n\n• **Arestare și prejudiciu:** Cei trei bărbați, în vârstă de 31, 32 și 47 de ani, au fost reținuți inițial pentru 24 de ore, iar ulterior instanța a dispus arestarea preventivă pentru 30 de zile. Prejudiciul estimat este de 90.000 de lei.",
     "importance_score": 43.0,
-    "top_rank": 63,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4750,7 +4691,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 64,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4809,7 +4750,7 @@
       "wiki_en": "Ilie Bolojan"
     },
     "importance_score": 43.0,
-    "top_rank": 65,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4867,7 +4808,7 @@
       "wiki_en": "United States"
     },
     "importance_score": 43.0,
-    "top_rank": 66,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4926,7 +4867,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 67,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4984,7 +4925,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 68,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5048,7 +4989,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 43.0,
-    "top_rank": 69,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5103,7 +5044,7 @@
     "lead_ro": "Președintele Belarusului, Aleksandr Lukașenko, a declarat că ar autoriza personal lansarea sistemului rusesc de rachete Oreșnik dacă Belarusul sau Rusia ar fi atacate. Afirmația a fost făcută la o zi după vizita în Belarus a unor emisari americani, în contextul schimbului de prizonieri dintre Rusia și Ucraina.",
     "content_ro": "• **Avertismentul lui Lukașenko** Liderul belarus a declarat joi, în fața Adunării Populare din Belarus, că el ar apăsa butonul de lansare al sistemului Oreșnik în cazul unei agresiuni împotriva Belarusului sau Rusiei. El a atribuit NATO responsabilitatea pentru o eventuală lansare.\n\n• **Sisteme de armament în Belarus** Potrivit lui Lukașenko, pe teritoriul țării se află sistemul Oreșnik și arme nucleare tactice rusești. El a mai afirmat că armata Belarusului are aproximativ 100.000 de militari activi și că, în caz de conflict, ar putea mobiliza până la 700.000 de persoane.\n\n• **Vizita americană și schimbul de prizonieri** Emisarii americani Steve Witkoff și Jared Kushner au vizitat Belarusul cu o zi înaintea declarației. În schimbul de prizonieri dintre Rusia și Ucraina, fiecare parte a eliberat câte 502 de prizonieri de război; delegația americană nu s-a întâlnit cu Lukașenko.",
     "importance_score": 43.0,
-    "top_rank": 70,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5165,7 +5106,7 @@
       "wiki_en": "Tulcea County"
     },
     "importance_score": 43.0,
-    "top_rank": 71,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5226,7 +5167,7 @@
       "wiki_en": "Romanian Air Force"
     },
     "importance_score": 43.0,
-    "top_rank": 72,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5280,7 +5221,7 @@
     "lead_ro": "În episodul al treilea al documentarului dedicat lui, Justin Timberlake a relatat că a fost abuzat în copilărie și că i-a luat mult timp să înțeleagă ce i s-a întâmplat. Artistul a vorbit și despre nesiguranța resimțită ca tată a doi băieți și despre perioada în care a băut prea mult și a încercat să-și înăbușe suferința.",
     "content_ro": "• **Mărturia din episodul al treilea** Timberlake a vorbit despre abuzul suferit în copilărie în seria documentară în patru părți, difuzată de Apple TV.\n\n• **Amintirile au rămas neclare multă vreme** Cântărețul a spus că își amintește doar fragmente din acea perioadă și că a avut nevoie de mult timp pentru a accepta ce i s-a întâmplat. Părinții lui s-au despărțit când avea trei ani; potrivit mamei sale, atunci frecventa o grădiniță asociată unei biserici din Memphis, iar mai târziu i-a arătat locuința pastorului cu care ar fi intrat în contact.\n\n• **Incidentul a afectat întreaga familie** Timberlake a descris abuzul ca pe un eveniment care i-a zguduit familia. Documentarul include și imagini de arhivă despre un caz de abuz sexual asupra copiilor legat de grădinița baptistă pe care a frecventat-o.\n\n• **Paternitatea i-a provocat nesiguranță** Artistul, tatăl lui Silas și Phineas, a legat temerile sale ca părinte de relația complicată cu propriul tată. El a povestit că, într-o perioadă dificilă, a consumat prea mult alcool și a încercat să reprime suferințe cu care nu se confruntase înainte.",
     "importance_score": 43.0,
-    "top_rank": 73,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5334,7 +5275,7 @@
     "lead_ro": "Pe 14 decembrie, un RC-135U Combat Sent american și un RC-135W Rivet Joint britanic au operat în același timp în zona exclavei ruse. În perioada 9–12 decembrie, cel puțin 16 avioane militare rusești de transport au ajuns la Kaliningrad, însă nu a fost confirmată o legătură directă între cele două evenimente.",
     "content_ro": "• **Zborul de recunoaștere din 14 decembrie** Un RC-135U Combat Sent al Statelor Unite și un RC-135W Rivet Joint britanic s-au aflat simultan în apropierea Kaliningradului. Observatorul aviatic MoloMonitor a descris prezența lor comună drept neobișnuită.\n\n• **Supravegherea unor semnale diferite** Aeronava britanică colectează comunicații și alte emisii radio, în timp ce avionul american detectează și analizează în principal semnalele radar. Cele două platforme pot furniza informații despre tipuri diferite de activitate militară.\n\n• **Cel puțin 16 avioane rusești de transport** Între 9 și 12 decembrie, cel puțin 16 aeronave militare Il-76 și An-124 au ajuns în regiunea Kaliningrad. Pe 9 decembrie au fost observate șase avioane Il-76.\n\n• **Legătura directă nu este confirmată** Zborul de recunoaștere a avut loc după sosirea aeronavelor rusești, dar datele disponibile nu dovedesc că transporturile au determinat misiunea americană și britanică.",
     "importance_score": 43.0,
-    "top_rank": 74,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5392,7 +5333,7 @@
       "wiki_en": "Timișoara"
     },
     "importance_score": 43.0,
-    "top_rank": 75,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5450,7 +5391,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 43.0,
-    "top_rank": 76,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5496,7 +5437,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 77,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5543,7 +5484,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 78,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5589,7 +5530,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 79,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5635,7 +5576,7 @@
       "wiki_en": "Belarus national football team"
     },
     "importance_score": 40.0,
-    "top_rank": 80,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5681,7 +5622,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 40.0,
-    "top_rank": 81,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5727,7 +5668,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 40.0,
-    "top_rank": 82,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5773,7 +5714,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 40.0,
-    "top_rank": 83,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5821,7 +5762,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 40.0,
-    "top_rank": 84,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5868,7 +5809,7 @@
       "wiki_en": "Gadi Eizenkot"
     },
     "importance_score": 40.0,
-    "top_rank": 85,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5926,7 +5867,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 86,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5984,7 +5925,7 @@
       "wiki_en": "Nicolae Ceaușescu"
     },
     "importance_score": 40.0,
-    "top_rank": 87,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6042,7 +5983,7 @@
       "wiki_en": "Athens"
     },
     "importance_score": 40.0,
-    "top_rank": 88,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6100,7 +6041,7 @@
       "wiki_en": "Cristian Bușoi"
     },
     "importance_score": 40.0,
-    "top_rank": 89,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6161,7 +6102,7 @@
       "wiki_en": "Cristian Bușoi"
     },
     "importance_score": 40.0,
-    "top_rank": 90,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6219,7 +6160,7 @@
       "wiki_en": "Clark Gable"
     },
     "importance_score": 40.0,
-    "top_rank": 91,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6277,6 +6218,59 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
+    "top_rank": 91,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_2f3a2c1c62",
+    "tags": [
+      "olympique-de-marseille",
+      "levski-sofia",
+      "uefa",
+      "europa-liga",
+      "szurkoloiverakedes"
+    ],
+    "fingerprint": "1473d972d8e7eacf537e82337c478c63",
+    "synth_links": [
+      "https://www.gsp.ro/international/campionate/uefa-marseille-levski-stadion-inchis-excluderea-europa-league-cu-suspendare-1010480.html",
+      "https://www.mediafax.ro/sport/olympique-marseille-sanctionata-dur-de-uefa-dupa-incidentele-de-la-meciul-cu-levski-sofia-23862488",
+      "https://www.news.ro/sport/liga-europa-olympique-marseille-a-primit-sanctiuni-dure-de-la-uefa-1922401618492026121723067043"
+    ],
+    "category": "Sport",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8169253-hepta_mediafax_foto-dpa_hepta-1200x800.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "UEFA taie în carne vie după incidentele de la Marseille » Stadion închis, amendă și riscă excluderea din Europa!",
+        "link": "https://www.gsp.ro/international/campionate/uefa-marseille-levski-stadion-inchis-excluderea-europa-league-cu-suspendare-1010480.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Liga Europa: Olympique Marseille a primit sancţiuni dure de la UEFA",
+        "link": "https://www.news.ro/sport/liga-europa-olympique-marseille-a-primit-sanctiuni-dure-de-la-uefa-1922401618492026121723067043"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Olympique Marseille, sancționată dur de UEFA după incidentele de la meciul cu Levski Sofia",
+        "link": "https://www.mediafax.ro/sport/olympique-marseille-sanctionata-dur-de-uefa-dupa-incidentele-de-la-meciul-cu-levski-sofia-23862488"
+      }
+    ],
+    "published_at": 1797607231,
+    "title_hu": "Szigorú UEFA-büntetéseket kapott a Marseille és a Levski",
+    "lead_hu": "Az UEFA a Marseille és a Levski Sofia szurkolói között történt erőszakos összecsapások után mindkét klubot megbüntette. A francia csapatra felfüggesztett európai kizárás, zárt kapus mérkőzések és pénzbírság vár, a bolgárok szintén pénzbüntetést és vendégjegy-tilalmat kaptak.",
+    "content_hu": "• **A Marseille büntetése:** Az UEFA egy idényre kizárta a francia klubot az európai kupákból, ám a szankciót kétéves próbaidőre felfüggesztette.\n\n• **Zárt kapus mérkőzések és pénzbírság:** A Marseille-nek a mostani idény hátralévő hazai európai találkozóit nézők nélkül kell lejátszania, emellett 200 ezer eurót kell fizetnie. A csapat szurkolói az idény végéig nem vásárolhatnak jegyet a klub idegenbeli kupameccseire.\n\n• **A Levski Sofia szankciói:** A bolgár együttes 75 ezer eurós bírságot kapott, szurkolói pedig a következő két európai kupamérkőzésre nem válthatnak jegyet idegenben.\n\n• **Az összecsapás következményei:** A Marseille–Levski Sofia mérkőzés előtt, november 26-án történt szurkolói verekedésben 11 bolgár drukker sérült meg. Az UEFA többek között rasszista vagy diszkriminatív megnyilvánulásokat, pirotechnikai eszközök használatát, tárgydobálást és biztonsági hiányosságokat is megállapított.",
+    "title_ro": "UEFA a sancționat Olympique Marseille și Levski Sofia după incidentele dintre suporteri",
+    "lead_ro": "UEFA a impus sancțiuni ambelor cluburi după violențele izbucnite între fanii lui Olympique Marseille și cei ai echipei Levski Sofia. Formația franceză a primit o excludere europeană cu suspendare, meciuri fără spectatori și o amendă, iar clubul bulgar a fost sancționat financiar și nu va putea vinde bilete pentru două deplasări.",
+    "content_ro": "• **Sancțiunea clubului Marseille:** UEFA a decis excluderea formației franceze din competițiile europene pentru un sezon, dar a suspendat aplicarea măsurii pe durata unei perioade de probă de doi ani.\n\n• **Meciuri fără spectatori și amendă:** Marseille va juca fără public partidele europene de acasă rămase în acest sezon și trebuie să plătească 200.000 de euro. Suporterii săi nu vor putea cumpăra bilete pentru meciurile europene din deplasare rămase până la încheierea stagiunii.\n\n• **Sancțiunile pentru Levski Sofia:** Clubul bulgar a primit o amendă de 75.000 de euro, iar fanii săi nu vor putea cumpăra bilete pentru următoarele două meciuri europene disputate în deplasare.\n\n• **Urmările confruntării:** În violențele dintre suporteri, petrecute înaintea partidei Marseille–Levski Sofia din 26 noiembrie, au fost răniți 11 fani bulgari. UEFA a reținut, între altele, manifestări rasiste sau discriminatorii, folosirea materialelor pirotehnice, aruncarea de obiecte și deficiențe de securitate.",
+    "kep_kereses": {
+      "wiki": "Olympique de Marseille",
+      "wiki_en": "Olympique de Marseille"
+    },
+    "importance_score": 38.0,
     "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
@@ -6840,11 +6834,6 @@
     "title_ro": "Hillary Clinton spune că Putin ar putea deține informații compromițătoare despre Trump",
     "lead_ro": "Fosta secretară de stat americană Hillary Clinton susține că Vladimir Putin ar putea păstra înregistrări video și alte materiale compromițătoare despre Donald Trump. În opinia sa, liderul rus îl influențează pe Trump, care nu ar urmări în primul rând victoria Ucrainei.",
     "content_ro": "• **Presupusele informații deținute de Putin:** Într-un podcast, Hillary Clinton a declarat că, în opinia sa, liderul rus ar putea avea înregistrări video și alte materiale despre comportamentul lui Trump, strânse de-a lungul mai multor decenii, și că i-ar fi transmis acest lucru președintelui american.\n\n• **Explicația lui Clinton privind relația lui Trump cu Putin:** Fosta șefă a diplomației americane a menționat trei posibile motive: existența materialelor compromițătoare, admirația lui Trump față de liderii autoritari și interesul personal pentru afaceri cu Rusia.\n\n• **Ucraina și Trump:** Clinton consideră că Trump nu este preocupat în mod real de victoria Ucrainei. Ea a spus că încercările lui Volodimir Zelenski de a îmbunătăți relația cu președintele american au avut un efect redus, iar prioritățile lui Trump par să fie legate în principal de succesul lui Putin.",
-    "kep_kereses": {
-      "wiki": "Hillary Clinton",
-      "wiki_en": "Hillary Clinton",
-      "probak": 2
-    },
     "importance_score": 35.0,
     "top_rank": 103,
     "is_top_hero": false,
@@ -10037,6 +10026,39 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_56ca9172be",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33639/23066542/1/putin-submarin-afp.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Kremlinul a început să sondeze populaţia cu privire la folosirea armei nucleare împotriva Ucrainei, dezvăluie The Moscow Times care publică capturi de ecran cu un chestionar confidenţial aplicat de Institutul public VTsIOM unui panel de 1.800 de persoane",
+        "link": "https://www.news.ro/externe/kremlinul-inceput-sondeze-populatia-privire-folosirea-armei-nucleare-impotriva-ucrainei-dezvaluie-the-moscow-times-publica-capturi-ecran-chestionar-confidential-aplicat-institutul-public-vtsiom-unui-1922401318072026121523066542"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Putin a început să-i sondeze pe ruși cu privire la folosirea armei nucleare în Ucraina. Ce i-a întrebat într-un chestionar",
+        "link": "https://stirileprotv.ro/stiri/international/putin-a-inceput-sa-i-sondeze-pe-rusi-cu-privire-la-folosirea-armei-nucleare-in-ucraina-ce-i-a-intrebat-intr-un-chestionar.html"
+      }
+    ],
+    "published_at": 1797599587,
+    "title_hu": "Kremlinul a început să sondeze populaţia cu privire la folosirea armei nucleare împotriva Ucrainei, dezvăluie The Moscow Times care publică capturi de ecran cu un chestionar confidenţial aplicat de Institutul public VTsIOM unui panel de 1.800 de persoane",
+    "lead_hu": "Kremlinul a început să sondeze populaţia rusă cu privire la folosirea armei nucleare în Ucraina, prin Institutul public VTsIOM, care a aplicat un chestionar confidenţial unui panel de 1.800 de persoan…",
+    "content_hu": "Kremlinul a început să sondeze populaţia rusă cu privire la folosirea armei nucleare în Ucraina, prin Institutul public VTsIOM, care a aplicat un chestionar confidenţial unui panel de 1.800 de persoane, dezvăluie The Moscow Times.",
+    "title_ro": "Kremlinul a început să sondeze populaţia cu privire la folosirea armei nucleare împotriva Ucrainei, dezvăluie The Moscow Times care publică capturi de ecran cu un chestionar confidenţial aplicat de Institutul public VTsIOM unui panel de 1.800 de persoane",
+    "lead_ro": "Kremlinul a început să sondeze populaţia rusă cu privire la folosirea armei nucleare în Ucraina, prin Institutul public VTsIOM, care a aplicat un chestionar confidenţial unui panel de 1.800 de persoan…",
+    "content_ro": "Kremlinul a început să sondeze populaţia rusă cu privire la folosirea armei nucleare în Ucraina, prin Institutul public VTsIOM, care a aplicat un chestionar confidenţial unui panel de 1.800 de persoane, dezvăluie The Moscow Times.",
+    "importance_score": 28.0,
+    "top_rank": 173,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_0b81a8757d",
     "tags": [
       "repuloter",
@@ -10074,7 +10096,7 @@
     "lead_ro": "Potrivit datelor Eurocontrol pentru perioada 7–13 decembrie, aeroportul din Istanbul a fost cel mai aglomerat din Europa. Madrid, Paris, Londra și Amsterdam s-au clasat după acesta.",
     "content_ro": "• **Istanbul ocupă primul loc**: aeroportul a înregistrat în perioada analizată o medie de 1.318 de zboruri pe zi.\n\n• **Madrid se află pe locul al doilea**: aeroportul Barajas a avut o medie zilnică de 1.307 zboruri.\n\n• **Urmează Paris, Londra și Amsterdam**: Charles de Gaulle a înregistrat 1.261 de zboruri pe zi, Heathrow 1.252, iar Schiphol 1.248.",
     "importance_score": 28.0,
-    "top_rank": 173,
+    "top_rank": 174,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10107,7 +10129,7 @@
     "lead_ro": "Anul 2025 a fost primul pentru care am putut spune cu certitudine, cu cifre oficiale, că piaţa muncii şchiopătează. Cu toate acestea, unele companii au făcut exact invers: au angajat masiv. În unele s…",
     "content_ro": "Anul 2025 a fost primul pentru care am putut spune cu certitudine, cu cifre oficiale, că piaţa muncii şchiopătează. Cu toate acestea, unele companii au făcut exact invers: au angajat masiv. În unele situaţii, dintre care cea mai vizibilă este chiar în cadrul Altex, creşterea numărului de salariaţi vine din integrarea unui alt business. Altex a început în 2025 integrarea Brico Depot într-o singura entitate fiscală, iar primul indicator care arată acest proces este cel legat de numărul de angajaţi.",
     "importance_score": 28.0,
-    "top_rank": 174,
+    "top_rank": 175,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10153,7 +10175,7 @@
       "wiki_en": "Chicago"
     },
     "importance_score": 28.0,
-    "top_rank": 175,
+    "top_rank": 176,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10199,7 +10221,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 176,
+    "top_rank": 177,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10245,7 +10267,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 28.0,
-    "top_rank": 177,
+    "top_rank": 178,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10291,7 +10313,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 178,
+    "top_rank": 179,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10337,7 +10359,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 179,
+    "top_rank": 180,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10383,7 +10405,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 180,
+    "top_rank": 181,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10430,7 +10452,7 @@
       "wiki_en": "Ilie Bolojan"
     },
     "importance_score": 28.0,
-    "top_rank": 181,
+    "top_rank": 182,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10476,7 +10498,7 @@
       "wiki_en": "Vânători-Neamț"
     },
     "importance_score": 28.0,
-    "top_rank": 182,
+    "top_rank": 183,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10522,7 +10544,7 @@
       "wiki_en": "Saxony-Anhalt"
     },
     "importance_score": 28.0,
-    "top_rank": 183,
+    "top_rank": 184,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10569,7 +10591,7 @@
       "wiki_en": "Orlen"
     },
     "importance_score": 25.0,
-    "top_rank": 184,
+    "top_rank": 185,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10615,7 +10637,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 185,
+    "top_rank": 186,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10663,7 +10685,7 @@
       "wiki_en": "Bank of Japan"
     },
     "importance_score": 25.0,
-    "top_rank": 186,
+    "top_rank": 187,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10710,7 +10732,7 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 25.0,
-    "top_rank": 187,
+    "top_rank": 188,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10740,7 +10762,7 @@
     "lead_hu": "",
     "content_hu": "",
     "importance_score": 23.0,
-    "top_rank": 188,
+    "top_rank": 189,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10773,7 +10795,7 @@
     "lead_ro": "Felip Ortiz (49 de ani), antrenorul celor de la FC Botoșani, a susținut conferința de presă dinaintea meciului cu FCSB din etapa cu numărul 20 a Superligii. FC Botoșani - FCSB se joacă sâmbătă, 19 dec…",
     "content_ro": "Felip Ortiz (49 de ani), antrenorul celor de la FC Botoșani, a susținut conferința de presă dinaintea meciului cu FCSB din etapa cu numărul 20 a Superligii. FC Botoșani - FCSB se joacă sâmbătă, 19 decembrie, de la ora 19:00. Partida va fi în direct pe Prima Sport 1 și Digi Sport 1, dar și în format liveTEXT pe GSP.ro. Tehnicianul spaniol nu este la primul meci pe care îl dispută împotriva formației roș-albastre. ...",
     "importance_score": 23.0,
-    "top_rank": 189,
+    "top_rank": 190,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10820,7 +10842,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 190,
+    "top_rank": 191,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10867,7 +10889,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 191,
+    "top_rank": 192,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10914,7 +10936,7 @@
       "wiki_en": "National Bank of Romania"
     },
     "importance_score": 23.0,
-    "top_rank": 192,
+    "top_rank": 193,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10960,7 +10982,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 193,
+    "top_rank": 194,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10993,7 +11015,7 @@
     "lead_ro": "Conferința ”Cu ochii pe Rețele” organizată de G4Media în parteneriat cu Fundația Konrad Adenauer (KAS România) și găzduită în 10 decembrie de Reprezentanța Comisiei Europene în România a prezentat rez…",
     "content_ro": "Conferința ”Cu ochii pe Rețele” organizată de G4Media în parteneriat cu Fundația Konrad Adenauer (KAS România) și găzduită în 10 decembrie de Reprezentanța Comisiei Europene în România a prezentat rezultatele proiectului de monitorizare derulat timp de 12 luni de jurnaliștii G4Media, axat pe combaterea dezinformării în mediul online. La dezbaterea moderată de jurnalistul Cristian Pantazi […] © G4Media.ro.",
     "importance_score": 23.0,
-    "top_rank": 194,
+    "top_rank": 195,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11040,7 +11062,7 @@
       "wiki_en": "Hungary women's national handball team"
     },
     "importance_score": 23.0,
-    "top_rank": 195,
+    "top_rank": 196,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11086,7 +11108,7 @@
       "wiki_en": "Dan Nica"
     },
     "importance_score": 23.0,
-    "top_rank": 196,
+    "top_rank": 197,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11132,7 +11154,7 @@
       "wiki_en": "Michael Durrell"
     },
     "importance_score": 23.0,
-    "top_rank": 197,
+    "top_rank": 198,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11178,7 +11200,7 @@
       "wiki_en": "Shuangjiangkou Dam"
     },
     "importance_score": 23.0,
-    "top_rank": 198,
+    "top_rank": 199,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11225,7 +11247,7 @@
       "wiki_en": "Lampedusa"
     },
     "importance_score": 23.0,
-    "top_rank": 199,
+    "top_rank": 200,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11271,7 +11293,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 200,
+    "top_rank": 201,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11304,7 +11326,7 @@
     "lead_ro": "Polițiștii de frontieră din Giurgiu au controlat un bărbat care mergea pe jos spre granița cu Bulgaria. Bărbatul era cetățean australian căutat prin INTERPOL.",
     "content_ro": "Polițiștii de frontieră din Giurgiu au controlat un bărbat care mergea pe jos spre granița cu Bulgaria. Bărbatul era cetățean australian căutat prin INTERPOL.",
     "importance_score": 23.0,
-    "top_rank": 201,
+    "top_rank": 202,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11350,7 +11372,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 202,
+    "top_rank": 203,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11396,7 +11418,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 203,
+    "top_rank": 204,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11442,7 +11464,7 @@
       "wiki_en": "Hunor Kelemen"
     },
     "importance_score": 23.0,
-    "top_rank": 204,
+    "top_rank": 205,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11489,7 +11511,7 @@
       "wiki_en": "Brașov"
     },
     "importance_score": 23.0,
-    "top_rank": 205,
+    "top_rank": 206,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11535,7 +11557,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 206,
+    "top_rank": 207,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11581,7 +11603,7 @@
       "wiki_en": "Finland"
     },
     "importance_score": 23.0,
-    "top_rank": 207,
+    "top_rank": 208,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11628,7 +11650,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 208,
+    "top_rank": 209,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11674,7 +11696,7 @@
       "wiki_en": "Iași International Airport"
     },
     "importance_score": 23.0,
-    "top_rank": 209,
+    "top_rank": 210,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11719,7 +11741,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 210,
+    "top_rank": 211,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11765,7 +11787,7 @@
       "wiki_en": "Selective Service System"
     },
     "importance_score": 23.0,
-    "top_rank": 211,
+    "top_rank": 212,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11811,7 +11833,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 212,
+    "top_rank": 213,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11857,7 +11879,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 213,
+    "top_rank": 214,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11890,7 +11912,7 @@
     "lead_ro": "Új lehetőség nyílik a külföldön élő román állampolgárok előtt, akik Romániában szeretnének vállalkozást indítani. A „Diaszpóra itthon fektet be” elnevezésű állami program módosított szabályait tartalm…",
     "content_ro": "Új lehetőség nyílik a külföldön élő román állampolgárok előtt, akik Romániában szeretnének vállalkozást indítani. A „Diaszpóra itthon fektet be” elnevezésű állami program módosított szabályait tartalmazó …",
     "importance_score": 23.0,
-    "top_rank": 214,
+    "top_rank": 215,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11936,7 +11958,7 @@
       "wiki_en": "Richard Glossip"
     },
     "importance_score": 23.0,
-    "top_rank": 215,
+    "top_rank": 216,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11982,7 +12004,7 @@
       "wiki_en": "Dennis Man"
     },
     "importance_score": 23.0,
-    "top_rank": 216,
+    "top_rank": 217,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12028,7 +12050,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 217,
+    "top_rank": 218,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12075,7 +12097,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 218,
+    "top_rank": 219,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12121,7 +12143,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 219,
+    "top_rank": 220,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12167,7 +12189,7 @@
       "wiki_en": "Joey Mawson"
     },
     "importance_score": 23.0,
-    "top_rank": 220,
+    "top_rank": 221,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12213,7 +12235,7 @@
       "wiki_en": "National Bank of Romania"
     },
     "importance_score": 23.0,
-    "top_rank": 221,
+    "top_rank": 222,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12259,7 +12281,7 @@
       "wiki_en": "Daniela Amodei"
     },
     "importance_score": 23.0,
-    "top_rank": 222,
+    "top_rank": 223,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12305,7 +12327,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 223,
+    "top_rank": 224,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12352,7 +12374,7 @@
       "wiki_en": "NATO"
     },
     "importance_score": 23.0,
-    "top_rank": 224,
+    "top_rank": 225,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12398,7 +12420,7 @@
       "wiki_en": "Transylvania Motorway"
     },
     "importance_score": 23.0,
-    "top_rank": 225,
+    "top_rank": 226,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12445,7 +12467,7 @@
       "wiki_en": "2025 Bondi Beach shooting"
     },
     "importance_score": 23.0,
-    "top_rank": 226,
+    "top_rank": 227,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12478,7 +12500,7 @@
     "lead_ro": "Alexandru Bogdan T. este principalul suspect în cazul morții Andradei, tânăra de 21 de ani din Kolozsvár. Cei doi s-au cunoscut pe internet, pe un site unde fata își oferea serviciile de escortă. Și-a…",
     "content_ro": "Alexandru Bogdan T. este principalul suspect în cazul morții Andradei, tânăra de 21 de ani din Kolozsvár. Cei doi s-au cunoscut pe internet, pe un site unde fata își oferea serviciile de escortă. Și-au dat întâlnire într-un apartament închiriat în regim hotelier din Râmnicu Vâlcea, iar la finalul întâlnirii tânărul de 27 de ani ar […]",
     "importance_score": 23.0,
-    "top_rank": 227,
+    "top_rank": 228,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12524,7 +12546,7 @@
       "wiki_en": "Raúl Fernández (motorcycle racer)"
     },
     "importance_score": 23.0,
-    "top_rank": 228,
+    "top_rank": 229,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12570,7 +12592,7 @@
       "wiki_en": "David Popovici"
     },
     "importance_score": 23.0,
-    "top_rank": 229,
+    "top_rank": 230,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12616,7 +12638,7 @@
       "wiki_en": "Shiloh Jolie-Pitt"
     },
     "importance_score": 23.0,
-    "top_rank": 230,
+    "top_rank": 231,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12662,7 +12684,7 @@
       "wiki_en": "Bucharest"
     },
     "importance_score": 23.0,
-    "top_rank": 231,
+    "top_rank": 232,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12695,7 +12717,7 @@
     "lead_ro": "Elevii claselor a VI-a de la Școala Gimnazială Gurghiu, însoțiți de cadrele didactice coordonatoare, au adus spiritul Crăciunului… Post-ul Colindători speciali la Școala Primară Cașva apare prima dată…",
     "content_ro": "Elevii claselor a VI-a de la Școala Gimnazială Gurghiu, însoțiți de cadrele didactice coordonatoare, au adus spiritul Crăciunului… Post-ul Colindători speciali la Școala Primară Cașva apare prima dată în Zi de Zi.",
     "importance_score": 23.0,
-    "top_rank": 232,
+    "top_rank": 233,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12741,7 +12763,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 233,
+    "top_rank": 234,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12774,7 +12796,7 @@
     "lead_ro": "Volodimir Zelenski s-a săturat. În primul rând, președintele american Donald Trump a refuzat să-l invite pe Zelenski, președintele Ucrainei, la summitul G20 din Florida. În schimb, Trump l-a invitat p…",
     "content_ro": "Volodimir Zelenski s-a săturat. În primul rând, președintele american Donald Trump a refuzat să-l invite pe Zelenski, președintele Ucrainei, la summitul G20 din Florida. În schimb, Trump l-a invitat pe cel care a invadat Ucraina, președintele rus Vladimir V. Putin, care s-a adresat liderilor mondiali prin videoconferință și a susținut că nu a efectuat nicio invazie, scrie The New York Times.",
     "importance_score": 23.0,
-    "top_rank": 234,
+    "top_rank": 235,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12823,7 +12845,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 23.0,
-    "top_rank": 235,
+    "top_rank": 236,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12856,7 +12878,7 @@
     "lead_ro": "Alexandru Barbu revine cu o nouă ediție GSP Live, alături de Ovidiu Ioanițoaia, Raul Rusescu și Mihai Mironică. Comentăm jocul de aseară dintre Universitatea Craiova și FC Copenhaga, pierdut de olteni…",
     "content_ro": "Alexandru Barbu revine cu o nouă ediție GSP Live, alături de Ovidiu Ioanițoaia, Raul Rusescu și Mihai Mironică. Comentăm jocul de aseară dintre Universitatea Craiova și FC Copenhaga, pierdut de olteni cu 0-3. De asemenea, analizăm viitorii adversari ai campioanei în play-off-ul Conference League și prefațăm ultima rundă a anului în Superliga.",
     "importance_score": 23.0,
-    "top_rank": 236,
+    "top_rank": 237,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12902,7 +12924,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 237,
+    "top_rank": 238,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12949,7 +12971,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 238,
+    "top_rank": 239,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12995,7 +13017,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 239,
+    "top_rank": 240,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13041,7 +13063,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 240,
+    "top_rank": 241,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13090,7 +13112,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 241,
+    "top_rank": 242,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13136,7 +13158,7 @@
       "wiki_en": "Endrick (footballer, born 2006)"
     },
     "importance_score": 23.0,
-    "top_rank": 242,
+    "top_rank": 243,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13182,7 +13204,7 @@
       "wiki_en": "Auchan"
     },
     "importance_score": 23.0,
-    "top_rank": 243,
+    "top_rank": 244,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13228,7 +13250,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 244,
+    "top_rank": 245,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13274,7 +13296,7 @@
       "wiki_en": "Moldova"
     },
     "importance_score": 23.0,
-    "top_rank": 245,
+    "top_rank": 246,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13320,7 +13342,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 246,
+    "top_rank": 247,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13366,7 +13388,7 @@
       "wiki_en": "Netflix"
     },
     "importance_score": 23.0,
-    "top_rank": 247,
+    "top_rank": 248,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13412,7 +13434,7 @@
       "wiki_en": "Real Madrid CF"
     },
     "importance_score": 23.0,
-    "top_rank": 248,
+    "top_rank": 249,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13459,7 +13481,7 @@
       "wiki_en": "Volkswagen Group"
     },
     "importance_score": 23.0,
-    "top_rank": 249,
+    "top_rank": 250,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13505,7 +13527,7 @@
       "wiki_en": "Everton F.C."
     },
     "importance_score": 23.0,
-    "top_rank": 250,
+    "top_rank": 251,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13551,7 +13573,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 23.0,
-    "top_rank": 251,
+    "top_rank": 252,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13597,7 +13619,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 252,
+    "top_rank": 253,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13641,8 +13663,8 @@
       "wiki": "Vrancea megye",
       "wiki_en": "Vrancea County"
     },
-    "importance_score": 23.0,
-    "top_rank": 253,
+    "importance_score": 20.0,
+    "top_rank": 254,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13688,7 +13710,7 @@
       "wiki_en": "Vișeu de Sus"
     },
     "importance_score": 20.0,
-    "top_rank": 254,
+    "top_rank": 255,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13721,7 +13743,7 @@
     "lead_ro": "Dintre impozitele pe care guvernul a anunțat că le va elimina din 2027, doar impozitul minim pe cifra de afaceri (IMCA) va dispărea începând cu 1 ianuarie, potrivit proiectului de ordonanță „trenuleț”…",
     "content_ro": "Dintre impozitele pe care guvernul a anunțat că le va elimina din 2027, doar impozitul minim pe cifra de afaceri (IMCA) va dispărea începând cu 1 ianuarie, potrivit proiectului de ordonanță „trenuleț”. Celelalte – taxa bancară, impozitul specific pentru companiile din petrol și gaze (ICAS) și taxa pe stâlp – vor continua să fie aplicate. …",
     "importance_score": 20.0,
-    "top_rank": 255,
+    "top_rank": 256,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13754,7 +13776,7 @@
     "lead_ro": "Președintele Consiliului Național Maghiar din Transilvania a subliniat că revoluția română nu a fost un eveniment izolat, ci parte a unui proces mai amplu de luptă pentru libertate în Europa Centrală …",
     "content_ro": "Președintele Consiliului Național Maghiar din Transilvania a subliniat că revoluția română nu a fost un eveniment izolat, ci parte a unui proces mai amplu de luptă pentru libertate în Europa Centrală și de Est.",
     "importance_score": 20.0,
-    "top_rank": 256,
+    "top_rank": 257,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13787,7 +13809,7 @@
     "lead_ro": "care a fost timp de 20 de ani director al, a preluat funcţia de secretar de stat la Departamentul pentru Românii de Pretutindeni, ea exprimându-şi convingerea că sprijinirea românilor de pretutindeni,…",
     "content_ro": "care a fost timp de 20 de ani director al, a preluat funcţia de secretar de stat la Departamentul pentru Românii de Pretutindeni, ea exprimându-şi convingerea că sprijinirea românilor de pretutindeni, păstrarea identităţii naţionale şi consolidarea legăturilor cu ţara necesită implicare, dialog şi continuitate.",
     "importance_score": 20.0,
-    "top_rank": 257,
+    "top_rank": 258,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13837,7 +13859,7 @@
       "wiki_en": "Valjevo"
     },
     "importance_score": 20.0,
-    "top_rank": 258,
+    "top_rank": 259,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13883,7 +13905,7 @@
       "wiki_en": "David Lisnard"
     },
     "importance_score": 20.0,
-    "top_rank": 259,
+    "top_rank": 260,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13929,7 +13951,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 260,
+    "top_rank": 261,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -13975,7 +13997,7 @@
       "wiki_en": "United States Southern Command"
     },
     "importance_score": 20.0,
-    "top_rank": 261,
+    "top_rank": 262,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14018,7 +14040,7 @@
     "lead_ro": "FDA din Statele Unite a autorizat Glemway, un medicament administrat săptămânal și dezvoltat de Novo Nordisk. Într-unul dintre studiile clinice, scăderea medie în greutate a participanților s-a apropiat de 20% după 68 de săptămâni.",
     "content_ro": "• **Aprobarea și utilizarea:** FDA a autorizat Glemway pentru adulții cu obezitate și pentru cei supraponderali care au cel puțin o afecțiune asociată excesului de greutate. Tratamentul se administrează prin injecție o dată pe săptămână, împreună cu o alimentație cu aport caloric redus și activitate fizică sporită.\n\n• **Combinația de substanțe active:** Medicamentul companiei daneze Novo Nordisk conține semaglutidă și cagrilintidă. Combinația, cunoscută sub numele CagriSema, poate include până la 2,4 miligrame din fiecare substanță.\n\n• **Rezultatele studiilor clinice:** Într-unul dintre studiile de 68 de săptămâni din programul REDEFINE, la care au participat 3.417 de persoane, scăderea medie în greutate a fost de aproximativ 20%, față de circa 3% în grupul placebo. Într-un al doilea studiu, desfășurat pe 1.206 de persoane cu diabet de tip 2, scăderea medie a fost de aproximativ 14%, comparativ cu circa 3% în grupul placebo.",
     "importance_score": 20.0,
-    "top_rank": 262,
+    "top_rank": 263,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14064,7 +14086,7 @@
       "wiki_en": "Elizabeth Holmes"
     },
     "importance_score": 20.0,
-    "top_rank": 263,
+    "top_rank": 264,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14107,7 +14129,7 @@
     "lead_ro": "Secretarul american al Comerțului a fost audiat în Senat cu privire la modul în care cipuri Nvidia în valoare de miliarde de dolari au ajuns în China. Lutnick a spus că Alice Huang și Kang Wei ar putea fi inculpați în curând, iar senatorii au criticat întârzierea măsurilor împotriva companiei Megaspeed.",
     "content_ro": "• **Audiere în Senat:** Howard Lutnick a fost audiat joi de Comisia bancară a Senatului SUA în legătură cu transferul către China al unor cipuri Nvidia avansate, în valoare de miliarde de dolari.\n\n• **Inculpări posibile:** Lutnick a declarat că Alice Huang, fostă directoare a companiei Megaspeed, și Kang Wei ar putea fi vizați în curând de acuzații penale. Huang este suspectată că ar avea legături cu serviciile de informații chineze.\n\n• **Restricțiile împotriva Megaspeed:** Autoritățile americane investighează din 2024 suspiciunile privind transferul neautorizat al cipurilor către China, însă Megaspeed a fost inclusă pe lista de restricții comerciale abia în noiembrie 2026.\n\n• **Disputa privind răspunderea:** Lutnick a susținut că Nvidia a oprit vânzările către Megaspeed în 2025. Senatorii republicani și democrați au contestat argumentul, arătând că decizia unei companii private nu are aceeași forță juridică precum o restricție guvernamentală, și au criticat întârzierea măsurilor.\n\n• **Investigația privind Jensen Huang:** Lutnick nu a considerat necesară inculparea directorului general Nvidia, dar a spus că activitatea acestuia merită investigată. Jensen Huang a recunoscut că a avut o relație cu Alice Huang.",
     "importance_score": 20.0,
-    "top_rank": 264,
+    "top_rank": 265,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14153,7 +14175,7 @@
       "wiki_en": "University of Queensland"
     },
     "importance_score": 20.0,
-    "top_rank": 265,
+    "top_rank": 266,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14186,7 +14208,7 @@
     "lead_ro": "Un autocar în care se aflau peste douăzeci de persoane a fost implicat într-un accident rutier produs, joi seară, la ieşirea din municipiul Bacău. Autovehiculul a lovit violent un sens giratoriu, şofe…",
     "content_ro": "Un autocar în care se aflau peste douăzeci de persoane a fost implicat într-un accident rutier produs, joi seară, la ieşirea din municipiul Bacău. Autovehiculul a lovit violent un sens giratoriu, şoferul rămânând încarcerat. La intervenţie au fost trimise mai multe ambulanţe, iar cinci pasageri primesc îngrijiri medicale.",
     "importance_score": 20.0,
-    "top_rank": 266,
+    "top_rank": 267,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14232,7 +14254,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 267,
+    "top_rank": 268,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14278,7 +14300,7 @@
       "wiki_en": "IKEA"
     },
     "importance_score": 20.0,
-    "top_rank": 268,
+    "top_rank": 269,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14324,7 +14346,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 269,
+    "top_rank": 270,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -14357,9 +14379,109 @@
     "lead_ro": "Kremlinul acuză joi statele europene de faptul că poartă ”de mult timp” un ”război hibrid” împotriva Rusiei, în urma unor dezvăluiri de presă despre o unitate de sabotaj cibernetic care vizează infras…",
     "content_ro": "Kremlinul acuză joi statele europene de faptul că poartă ”de mult timp” un ”război hibrid” împotriva Rusiei, în urma unor dezvăluiri de presă despre o unitate de sabotaj cibernetic care vizează infrastructuri ruseşti, înfiinţată de către servicii europene de spionaj, relatează AFP.",
     "importance_score": 20.0,
-    "top_rank": 270,
+    "top_rank": 271,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_7dc02a955f",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/10/aur-sigla-ok-2048x1152-1-1024x576.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Comunicat de presă: AUR a depus un proiect de lege pentru eliminarea impozitării discriminatorii a românilor care investesc la bursă prin brokeri străini!",
+        "link": "https://www.mediafax.ro/comunicate-de-presa/comunicate-aur/comunicat-de-presa-aur-a-depus-un-proiect-de-lege-pentru-eliminarea-impozitarii-discriminatorii-a-romanilor-care-investesc-la-bursa-prin-brokeri-straini-23862323"
+      }
+    ],
+    "published_at": 1797618018,
+    "title_hu": "Comunicat de presă: AUR a depus un proiect de lege pentru eliminarea impozitării discriminatorii a românilor care investesc la bursă prin brokeri străini!",
+    "lead_hu": "AUR a depus un proiect de lege pentru eliminarea impozitării discriminatorii a românilor care investesc la bursă prin brokeri străini!...",
+    "content_hu": "AUR a depus un proiect de lege pentru eliminarea impozitării discriminatorii a românilor care investesc la bursă prin brokeri străini!",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_e9a6cc8689",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.rfi.fr/media/display/9b6b87d6-c0a0-11f1-a09e-13420ab900a2/w:1024/p:16x9/834392362-1550315973797208-7092103824503774572-n.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "RFI România",
+        "title": "Noi incidente în Marea Neagră: 3 nave au fost lovite de drone",
+        "link": "https://www.rfi.fr/ro/rom%C3%A2nia/20261218-noi-incidente-%C3%AEn-marea-neagr%C4%83-3-nave-au-fost-lovite-de-drone"
+      }
+    ],
+    "published_at": 1797617977,
+    "title_hu": "Noi incidente în Marea Neagră: 3 nave au fost lovite de drone",
+    "lead_hu": "Alte două nave comerciale au fost semnalate în pericol vineri seară, în Marea Neagră, în apropierea Barei Sulina, la doar câteva ore după ce un petrolier a fost lovit de o dronă în aceeași zonă, notea...",
+    "content_hu": "Alte două nave comerciale au fost semnalate în pericol vineri seară, în Marea Neagră, în apropierea Barei Sulina, la doar câteva ore după ce un petrolier a fost lovit de o dronă în aceeași zonă, notează Digi24. Autoritatea Navală Română anunță că la bordul navei GMA Sultan, cu 16 marinari, a izbucnit un incendiu, iar legătura radio cu echipajul nu mai poate fi stabilită. Cea de-a doua navă este în siguranță și nu are persoane rănite la bord.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_798f9f3e85",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjMwJTJGMzA5Mzg3Ml8zMDkz/ODcyX2dpb3JnaWEtbWVsb25pLmpwZyZo/YXNoPTNhNDYwZGUzZWEwN2MwMmEyOTQ1YmY3MDU4MGExNjc2.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Scrisoarea trimisă de un spaniol către Giorgia Meloni a devenit virală. „Trimiteți un camion cu asfalt”",
+        "link": "https://www.digi24.ro/stiri/externe/scrisoarea-trimisa-de-un-spaniol-catre-giorgia-meloni-a-devenit-virala-trimiteti-un-camion-cu-asfalt-4087025"
+      }
+    ],
+    "published_at": 1797617744,
+    "title_hu": "Scrisoarea trimisă de un spaniol către Giorgia Meloni a devenit virală. „Trimiteți un camion cu asfalt”",
+    "lead_hu": "Sătul de starea deplorabilă a unei șosele din regiunea Extremadura, un bărbat i-a trimis o scrisoare prim-ministrei Italiei, Giorgia Meloni, cerându-i să repare vechiul drum roman....",
+    "content_hu": "Sătul de starea deplorabilă a unei șosele din regiunea Extremadura, un bărbat i-a trimis o scrisoare prim-ministrei Italiei, Giorgia Meloni, cerându-i să repare vechiul drum roman.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_4b78b52b00",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/07/16/162219/aeroport-otopeni.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C753%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Zborurile Cluj-Napoca-București, reluate după 8 ani de Wizz Air. Câte curse pe săptămână vor fi",
+        "link": "https://stirileprotv.ro/stiri/financiar/zborurile-cluj-napoca-bucuresti-reluate-dupa-8-ani-de-wizz-air-cate-curse-pe-saptamana-vor-fi.html"
+      }
+    ],
+    "published_at": 1797617432,
+    "title_hu": "Zborurile Cluj-Napoca-București, reluate după 8 ani de Wizz Air. Câte curse pe săptămână vor fi",
+    "lead_hu": "Aeroportul Internaţional Cluj, Consiliul Judeţean Cluj şi compania aeriană Wizz Air anunţă reluarea zborurilor directe spre Bucureşti, după o pauză de opt ani....",
+    "content_hu": "Aeroportul Internaţional Cluj, Consiliul Judeţean Cluj şi compania aeriană Wizz Air anunţă reluarea zborurilor directe spre Bucureşti, după o pauză de opt ani.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_e59d66b541",
@@ -20597,34 +20719,6 @@
     "title_ro": "Când medicamentele nu funcționează: cum schimbă noile tehnologii de ablație tratamentul fibrilației atriale la MONZA ARES",
     "lead_ro": "Pentru unii pacienți, fibrilația atrială își face simțită prezența prin palpitații puternice, care întrerup brusc ritmul unei zile obișnuite. Pentru alții, semnele sunt mai subtile: câteva trepte urca…",
     "content_ro": "Pentru unii pacienți, fibrilația atrială își face simțită prezența prin palpitații puternice, care întrerup brusc ritmul unei zile obișnuite. Pentru alții, semnele sunt mai subtile: câteva trepte urcate cu dificultate, nevoia de a se opri în timpul unei plimbări sau o oboseală pe care, până de curând, nu o resimțeau sau chiar un episod de …",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_56ca9172be",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33639/23066542/1/putin-submarin-afp.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Kremlinul a început să sondeze populaţia cu privire la folosirea armei nucleare împotriva Ucrainei, dezvăluie The Moscow Times care publică capturi de ecran cu un chestionar confidenţial aplicat de Institutul public VTsIOM unui panel de 1.800 de persoane",
-        "link": "https://www.news.ro/externe/kremlinul-inceput-sondeze-populatia-privire-folosirea-armei-nucleare-impotriva-ucrainei-dezvaluie-the-moscow-times-publica-capturi-ecran-chestionar-confidential-aplicat-institutul-public-vtsiom-unui-1922401318072026121523066542"
-      }
-    ],
-    "published_at": 1797599587,
-    "title_hu": "Kremlinul a început să sondeze populaţia cu privire la folosirea armei nucleare împotriva Ucrainei, dezvăluie The Moscow Times care publică capturi de ecran cu un chestionar confidenţial aplicat de Institutul public VTsIOM unui panel de 1.800 de persoane",
-    "lead_hu": "Kremlinul a început să sondeze populaţia rusă cu privire la folosirea armei nucleare în Ucraina, prin Institutul public VTsIOM, care a aplicat un chestionar confidenţial unui panel de 1.800 de persoan…",
-    "content_hu": "Kremlinul a început să sondeze populaţia rusă cu privire la folosirea armei nucleare în Ucraina, prin Institutul public VTsIOM, care a aplicat un chestionar confidenţial unui panel de 1.800 de persoane, dezvăluie The Moscow Times.",
-    "title_ro": "Kremlinul a început să sondeze populaţia cu privire la folosirea armei nucleare împotriva Ucrainei, dezvăluie The Moscow Times care publică capturi de ecran cu un chestionar confidenţial aplicat de Institutul public VTsIOM unui panel de 1.800 de persoane",
-    "lead_ro": "Kremlinul a început să sondeze populaţia rusă cu privire la folosirea armei nucleare în Ucraina, prin Institutul public VTsIOM, care a aplicat un chestionar confidenţial unui panel de 1.800 de persoan…",
-    "content_ro": "Kremlinul a început să sondeze populaţia rusă cu privire la folosirea armei nucleare în Ucraina, prin Institutul public VTsIOM, care a aplicat un chestionar confidenţial unui panel de 1.800 de persoane, dezvăluie The Moscow Times.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -34939,230 +35033,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_03b95798b6",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/cancan-1_regele-carnii-1200x675.png",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "„Regele cărnii”, în mijlocul unui divorț exploziv! Soția a cerut ordin de protecție, evacuarea milionarului și un control psihiatric. Ce scene șocante au văzut judecătorii pe înregistrările video",
-        "link": "https://www.cancan.ro/regele-carnii-in-mijlocul-unui-divort-exploziv-sotia-a-cerut-ordin-de-protectie-evacuarea-milionarului-si-un-control-psihiatric-ce-scene-socante-au-vazut-judecatorii-pe-inregistr-21567429"
-      }
-    ],
-    "published_at": 1797531619,
-    "title_hu": "„Regele cărnii”, în mijlocul unui divorț exploziv! Soția a cerut ordin de protecție, evacuarea milionarului și un control psihiatric. Ce scene șocante au văzut judecătorii pe înregistrările video",
-    "lead_hu": "Unul dintre cei mai cunoscuți oameni de afaceri din industria cărnii din România, Cosmin Ștefan Moldovan, este protagonistul unui divorț cu scandal, în care miza nu mai este de mult doar sentimentală.…",
-    "content_hu": "Unul dintre cei mai cunoscuți oameni de afaceri din industria cărnii din România, Cosmin Ștefan Moldovan, este protagonistul unui divorț cu scandal, în care miza nu mai este de mult doar sentimentală. După ce au construit împreună un imperiu, milionarul și soția sa, Amelia Moldovan, au ajuns să-și regleze conturile în instanță. CANCAN.RO a intrat […]",
-    "title_ro": "„Regele cărnii”, în mijlocul unui divorț exploziv! Soția a cerut ordin de protecție, evacuarea milionarului și un control psihiatric. Ce scene șocante au văzut judecătorii pe înregistrările video",
-    "lead_ro": "Unul dintre cei mai cunoscuți oameni de afaceri din industria cărnii din România, Cosmin Ștefan Moldovan, este protagonistul unui divorț cu scandal, în care miza nu mai este de mult doar sentimentală.…",
-    "content_ro": "Unul dintre cei mai cunoscuți oameni de afaceri din industria cărnii din România, Cosmin Ștefan Moldovan, este protagonistul unui divorț cu scandal, în care miza nu mai este de mult doar sentimentală. După ce au construit împreună un imperiu, milionarul și soția sa, Amelia Moldovan, au ajuns să-și regleze conturile în instanță. CANCAN.RO a intrat […]",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_728868ff37",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE3JTJGMzEzNDU3MF8zMTM0/NTcwX0hhcnJ5LU1hcmNoYW50Xy1Gb3Rv/LVByb2ZpbWVkaWEuanBnJmhhc2g9NGMz/ZjYwNzU3ZjVlYTQ1YzkxNmRjMDliZmUyZTQ0N2M=.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "O dorință de Crăciun: britanicul supraviețuitor al atacului armat de la Cracovia îl caută pe polonezul care i-a salvat viața",
-        "link": "https://www.digi24.ro/stiri/externe/o-dorinta-de-craciun-britanicul-supravietuitor-al-atacului-armat-de-la-cracovia-il-cauta-pe-polonezul-care-i-a-salvat-viata-4085095"
-      }
-    ],
-    "published_at": 1797531569,
-    "title_hu": "O dorință de Crăciun: britanicul supraviețuitor al atacului armat de la Cracovia îl caută pe polonezul care i-a salvat viața",
-    "lead_hu": "Harry Marchant, un turist britanic care a fost la un pas de moarte în timpul atacului armat în masă din noiembrie de la Cracovia, dorește să-i mulțumească necunoscutului polonez care, spune el, i-a sa…",
-    "content_hu": "Harry Marchant, un turist britanic care a fost la un pas de moarte în timpul atacului armat în masă din noiembrie de la Cracovia, dorește să-i mulțumească necunoscutului polonez care, spune el, i-a salvat viața. Nu îi cunoaște chipul, știe doar că acesta a rămas alături de el pe tot parcursul drumului spre spital, scrie TVPWorld.",
-    "title_ro": "O dorință de Crăciun: britanicul supraviețuitor al atacului armat de la Cracovia îl caută pe polonezul care i-a salvat viața",
-    "lead_ro": "Harry Marchant, un turist britanic care a fost la un pas de moarte în timpul atacului armat în masă din noiembrie de la Cracovia, dorește să-i mulțumească necunoscutului polonez care, spune el, i-a sa…",
-    "content_ro": "Harry Marchant, un turist britanic care a fost la un pas de moarte în timpul atacului armat în masă din noiembrie de la Cracovia, dorește să-i mulțumească necunoscutului polonez care, spune el, i-a salvat viața. Nu îi cunoaște chipul, știe doar că acesta a rămas alături de el pe tot parcursul drumului spre spital, scrie TVPWorld.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3cdc586d26",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/17122026/1c578270-5f36-48e1-bc6b-a29b249d38f2.jpg?width=290&height=208",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Ministrul a mers pe șantierul stadionului și a anunțat: „Îl includem în bugetul pe 2027”",
-        "link": "https://www.gsp.ro/fotbal/liga-1/hunedoara-stadion-vizita-ministrul-dezvoltarii-1010191.html"
-      }
-    ],
-    "published_at": 1797531560,
-    "title_hu": "Ministrul a mers pe șantierul stadionului și a anunțat: „Îl includem în bugetul pe 2027”",
-    "lead_hu": "Marcel-Alexandru Stoica, ministrul Dezvoltării, a vizitat astăzi stadionul din Hunedoara, aflat în plin proces de demolare în perspectiva ridicării unei noi arene, și a anunțat că plănuiește să includ…",
-    "content_hu": "Marcel-Alexandru Stoica, ministrul Dezvoltării, a vizitat astăzi stadionul din Hunedoara, aflat în plin proces de demolare în perspectiva ridicării unei noi arene, și a anunțat că plănuiește să includă acest obiectiv în bugetul pentru 2027 al Companiei Naționale de Investiții. Astăzi, ministrul Dezvoltării a fost prezent astăzi la Hunedoara, pe șantierul vechiului stadion al Corvinului, a cărui demolare a început în luna octombrie. ...",
-    "title_ro": "Ministrul a mers pe șantierul stadionului și a anunțat: „Îl includem în bugetul pe 2027”",
-    "lead_ro": "Marcel-Alexandru Stoica, ministrul Dezvoltării, a vizitat astăzi stadionul din Hunedoara, aflat în plin proces de demolare în perspectiva ridicării unei noi arene, și a anunțat că plănuiește să includ…",
-    "content_ro": "Marcel-Alexandru Stoica, ministrul Dezvoltării, a vizitat astăzi stadionul din Hunedoara, aflat în plin proces de demolare în perspectiva ridicării unei noi arene, și a anunțat că plănuiește să includă acest obiectiv în bugetul pentru 2027 al Companiei Naționale de Investiții. Astăzi, ministrul Dezvoltării a fost prezent astăzi la Hunedoara, pe șantierul vechiului stadion al Corvinului, a cărui demolare a început în luna octombrie. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3afa323602",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Átlátszó Erdély",
-        "title": "Drónriasztás: pánikkeltés vagy elővigyázatosság?",
-        "link": "https://atlatszo.ro/velemeny/dronriasztas-panikkeltes-vagy-elovigyazatossag/"
-      }
-    ],
-    "published_at": 1797531425,
-    "title_hu": "Drónriasztás: pánikkeltés vagy elővigyázatosság?",
-    "lead_hu": "Drónok lehetséges berepülése miatt adott ki légi riadót a Katasztrófavédelmi Főfelügyelőség (IGSU) december 15-én este Erdély több megyéjében. Kolozsváron ez 20:29-kor érkezett meg a telefonomra, a ri…",
-    "content_hu": "Drónok lehetséges berepülése miatt adott ki légi riadót a Katasztrófavédelmi Főfelügyelőség (IGSU) december 15-én este Erdély több megyéjében. Kolozsváron ez 20:29-kor érkezett meg a telefonomra, a riasztást lefújó értesítése pedig 21:03-kor. Ebben a bő félórában nagyon sokan megijedtek, volt aki lemenekült a hideg pincéjébe, más felöltözött, hogy induljon biztonságosabb helyre, de nem tudta eldönteni, hova. […] The post Drónriasztás: pánikkeltés vagy elővigyázatosság? appeared first on Átlátszó Erdély.",
-    "title_ro": "Drónriasztás: pánikkeltés vagy elővigyázatosság?",
-    "lead_ro": "Drónok lehetséges berepülése miatt adott ki légi riadót a Katasztrófavédelmi Főfelügyelőség (IGSU) december 15-én este Erdély több megyéjében. Kolozsváron ez 20:29-kor érkezett meg a telefonomra, a ri…",
-    "content_ro": "Drónok lehetséges berepülése miatt adott ki légi riadót a Katasztrófavédelmi Főfelügyelőség (IGSU) december 15-én este Erdély több megyéjében. Kolozsváron ez 20:29-kor érkezett meg a telefonomra, a riasztást lefújó értesítése pedig 21:03-kor. Ebben a bő félórában nagyon sokan megijedtek, volt aki lemenekült a hideg pincéjébe, más felöltözött, hogy induljon biztonságosabb helyre, de nem tudta eldönteni, hova. […] The post Drónriasztás: pánikkeltés vagy elővigyázatosság? appeared first on Átlátszó Erdély.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3c4c630ceb",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-7/78c1ee91-ef5b-4b8a-9186-728778401e8f/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Premierului rus Mihail Mișustin caută medicamente pentru potență în China. Conversația dezvăluită de o grupare de hackeri",
-        "link": "https://adevarul.ro/stiri-externe/rusia/premierului-rus-mihail-misustin-cauta-medicamente-2580014.html"
-      }
-    ],
-    "published_at": 1797531374,
-    "title_hu": "Premierului rus Mihail Mișustin caută medicamente pentru potență în China. Conversația dezvăluită de o grupare de hackeri",
-    "lead_hu": "Gruparea Black8Mirror a publicat o conversație în care Mihail Mișustin ar fi cerut procurarea unui produs chinezesc pentru potență prin intermediul ambasadorului Rusiei.",
-    "content_hu": "Gruparea Black8Mirror a publicat o conversație în care Mihail Mișustin ar fi cerut procurarea unui produs chinezesc pentru potență prin intermediul ambasadorului Rusiei.",
-    "title_ro": "Premierului rus Mihail Mișustin caută medicamente pentru potență în China. Conversația dezvăluită de o grupare de hackeri",
-    "lead_ro": "Gruparea Black8Mirror a publicat o conversație în care Mihail Mișustin ar fi cerut procurarea unui produs chinezesc pentru potență prin intermediul ambasadorului Rusiei.",
-    "content_ro": "Gruparea Black8Mirror a publicat o conversație în care Mihail Mișustin ar fi cerut procurarea unui produs chinezesc pentru potență prin intermediul ambasadorului Rusiei.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d844e62193",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/Micutzu-profesor-la-academia-lui-Sorin-Ovidiu-Vantu-.jpg-1200x675.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "Micutzu, profesor la academia lui Sorin Ovidiu Vântu? Dezvăluirea făcută după opt ani",
-        "link": "https://www.cancan.ro/micutzu-profesor-la-academia-lui-sorin-ovidiu-vantu-dezvaluirea-facuta-dupa-opt-ani-21567599"
-      }
-    ],
-    "published_at": 1797531222,
-    "title_hu": "Micutzu, profesor la academia lui Sorin Ovidiu Vântu? Dezvăluirea făcută după opt ani",
-    "lead_hu": "Micutzu a făcut o dezvăluire incredibilă. Celebrul comediant a povestit că a fost la un pas să devină profesor la academia lui Sorin Ovidiu Vântu. Entuziasmat de propunere, Cosmin Nedelcu a stat pe gâ…",
-    "content_hu": "Micutzu a făcut o dezvăluire incredibilă. Celebrul comediant a povestit că a fost la un pas să devină profesor la academia lui Sorin Ovidiu Vântu. Entuziasmat de propunere, Cosmin Nedelcu a stat pe gânduri, dar în final a refuzat. De curând, Micutzu a povestit o întâmplare care a avut loc în urmă cu opt ani. […]",
-    "title_ro": "Micutzu, profesor la academia lui Sorin Ovidiu Vântu? Dezvăluirea făcută după opt ani",
-    "lead_ro": "Micutzu a făcut o dezvăluire incredibilă. Celebrul comediant a povestit că a fost la un pas să devină profesor la academia lui Sorin Ovidiu Vântu. Entuziasmat de propunere, Cosmin Nedelcu a stat pe gâ…",
-    "content_ro": "Micutzu a făcut o dezvăluire incredibilă. Celebrul comediant a povestit că a fost la un pas să devină profesor la academia lui Sorin Ovidiu Vântu. Entuziasmat de propunere, Cosmin Nedelcu a stat pe gânduri, dar în final a refuzat. De curând, Micutzu a povestit o întâmplare care a avut loc în urmă cu opt ani. […]",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_6570c02aa5",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2026/12/17/181045/shutterstock-1955213185.jpg?fm=jpg&q=80&fit=crop&crop=5120%2C2880%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Monedă veche de 1.800 ani descoperită în Istanbul. Este atât de rară, încât mai există doar două exemplare în lume",
-        "link": "https://stirileprotv.ro/stiri/stiinta/moneda-de-1-800-ani-descoperita-in-istanbul-este-atat-de-rara-incat-mai-exista-doar-doua-exemplare-in-lume.html"
-      }
-    ],
-    "published_at": 1797531170,
-    "title_hu": "Monedă veche de 1.800 ani descoperită în Istanbul. Este atât de rară, încât mai există doar două exemplare în lume",
-    "lead_hu": "O monedă romană din bronz, veche de aproximativ 1.800 de ani - un exemplar extrem de rar, existând doar alte două piese de acest tip cunoscute la nivel mondial -, a fost descoperită în Istanbul, au an…",
-    "content_hu": "O monedă romană din bronz, veche de aproximativ 1.800 de ani - un exemplar extrem de rar, existând doar alte două piese de acest tip cunoscute la nivel mondial -, a fost descoperită în Istanbul, au anunţat autorităţile din Turcia.",
-    "title_ro": "Monedă veche de 1.800 ani descoperită în Istanbul. Este atât de rară, încât mai există doar două exemplare în lume",
-    "lead_ro": "O monedă romană din bronz, veche de aproximativ 1.800 de ani - un exemplar extrem de rar, existând doar alte două piese de acest tip cunoscute la nivel mondial -, a fost descoperită în Istanbul, au an…",
-    "content_ro": "O monedă romană din bronz, veche de aproximativ 1.800 de ani - un exemplar extrem de rar, existând doar alte două piese de acest tip cunoscute la nivel mondial -, a fost descoperită în Istanbul, au anunţat autorităţile din Turcia.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_88102dd011",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/pret-cozonac.jpg-1200x675.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "Cât costă cozonacii „Grăsuț” și „Măcuț”, preparați de Andreea Moldovan, „casnica” de la „MasterChef”, înainte de Crăciun",
-        "link": "https://www.cancan.ro/cat-costa-cozonacii-grasut-si-macut-preparati-de-andreea-moldovan-casnica-de-la-masterchef-inainte-de-craciun-21567580"
-      }
-    ],
-    "published_at": 1797531134,
-    "title_hu": "Cât costă cozonacii „Grăsuț” și „Măcuț”, preparați de Andreea Moldovan, „casnica” de la „MasterChef”, înainte de Crăciun",
-    "lead_hu": "Cozonacii artizanali pregătiți de Andreea Moldovan, fosta concurentă MasterChef cunoscută drept „casnica”, se remarcă prin rețetele aparte și denumirile originale. Sortimentele Grăsuț și Măcuț au preț…",
-    "content_hu": "Cozonacii artizanali pregătiți de Andreea Moldovan, fosta concurentă MasterChef cunoscută drept „casnica”, se remarcă prin rețetele aparte și denumirile originale. Sortimentele Grăsuț și Măcuț au prețuri diferite. Ingredientele atent alese le oferă un loc aparte în oferta sa de produse de casă. Andreea Moldovan, devenită cunoscută publicului în urma participării la ediția din 2012 a […]",
-    "title_ro": "Cât costă cozonacii „Grăsuț” și „Măcuț”, preparați de Andreea Moldovan, „casnica” de la „MasterChef”, înainte de Crăciun",
-    "lead_ro": "Cozonacii artizanali pregătiți de Andreea Moldovan, fosta concurentă MasterChef cunoscută drept „casnica”, se remarcă prin rețetele aparte și denumirile originale. Sortimentele Grăsuț și Măcuț au preț…",
-    "content_ro": "Cozonacii artizanali pregătiți de Andreea Moldovan, fosta concurentă MasterChef cunoscută drept „casnica”, se remarcă prin rețetele aparte și denumirile originale. Sortimentele Grăsuț și Măcuț au prețuri diferite. Ingredientele atent alese le oferă un loc aparte în oferta sa de produse de casă. Andreea Moldovan, devenită cunoscută publicului în urma participării la ediția din 2012 a […]",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_c420988b15",
     "tags": [
       "nicusor-dan",
@@ -35273,7 +35143,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 143.0,
-    "top_rank": 271,
+    "top_rank": 272,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -35362,65 +35232,71 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 93.0,
-    "top_rank": 272,
+    "top_rank": 273,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_5c846a50ba",
+    "group_id": "group_22477b0301",
     "tags": [
-      "ceata",
-      "romania",
-      "anm",
-      "avertizari-meteo"
+      "szerbia",
+      "europai-unio",
+      "baric",
+      "unios-tamogatas"
     ],
-    "fingerprint": "7d6e2a3d1704693dd6a8ac94fe00f00d",
+    "fingerprint": "fb5b803bb55408ff20b0e0085eea8cb0",
     "synth_links": [
-      "https://stirileprotv.ro/stiri/vremea/alerta-anm-de-vreme-severa-imediata-cod-galben-in-localitati-din-12-judete.html",
-      "https://www.g4media.ro/cod-galben-de-ceata-in-mai-multe-judete-din-tara.html",
-      "https://www.mediafax.ro/meteo/sapte-atentionari-nowcasting-de-la-anm-cod-galben-de-ceata-in-mai-multe-judete-din-tara-vineri-dimineata-23862034",
-      "https://www.mediafax.ro/stirile-zilei/avertizari-nowcasting-de-la-anm-cod-galben-de-ceata-in-mai-multe-judete-vizibilitate-redusa-si-risc-de-polei-23862498"
+      "https://hotnews.ro/ue-deblocheaza-bani-pentru-serbia-dupa-exploziile-mortale-de-la-fabrica-de-munitie-2435576",
+      "https://stirileprotv.ro/stiri/international/ursula-von-der-leyen-anunta-un-ajutor-de-60-de-milioane-de-euro-pentru-serbia-dupa-explozia-de-la-o-fabrica-de-munitie.html",
+      "https://www.digi24.ro/stiri/externe/ue-anunta-un-ajutor-de-60-de-milioane-de-euro-pentru-serbia-dupa-explozia-de-la-fabrica-de-armament-4085123",
+      "https://www.mediafax.ro/externe/14-morti-si-sute-de-oameni-fara-case-ue-aloca-60-de-milioane-de-euro-dupa-exploziile-din-serbia-23861867",
+      "https://www.mediafax.ro/externe/ue-acorda-serbiei-peste-285-de-milioane-de-euro-pentru-reconstructie-si-reforme-23861867"
     ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/7550430-mediafax_group-emanuel_titus_iliesi-1024x683.jpg",
+    "category": "Gazdaság",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/ursula-von-der-leyen-si-marta-kos-alaturi-de-echipele-europene-de-interventie-mobilizate-in-serbia-17-decembrie-2026.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 4,
+    "sources_count": 5,
     "sources": [
       {
-        "source": "G4Media",
-        "title": "Cod galben de ceață în mai multe județe din țară",
-        "link": "https://www.g4media.ro/cod-galben-de-ceata-in-mai-multe-judete-din-tara.html"
+        "source": "HotNews.ro",
+        "title": "UE deblochează bani pentru Serbia, după exploziile mortale de la fabrica de muniție",
+        "link": "https://hotnews.ro/ue-deblocheaza-bani-pentru-serbia-dupa-exploziile-mortale-de-la-fabrica-de-munitie-2435576"
       },
       {
-        "source": "Mediafax",
-        "title": "Șapte atenționări nowcasting de la ANM: Cod galben de ceață în mai multe județe din țară, vineri dimineață",
-        "link": "https://www.mediafax.ro/meteo/sapte-atentionari-nowcasting-de-la-anm-cod-galben-de-ceata-in-mai-multe-judete-din-tara-vineri-dimineata-23862034"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Avertizări nowcasting de la ANM: Cod galben de ceață în mai multe județe. Vizibilitate redusă și risc de polei",
-        "link": "https://www.mediafax.ro/stirile-zilei/avertizari-nowcasting-de-la-anm-cod-galben-de-ceata-in-mai-multe-judete-vizibilitate-redusa-si-risc-de-polei-23862498"
+        "source": "Digi24",
+        "title": "UE anunţă un ajutor de 60 de milioane de euro pentru Serbia, după explozia de la fabrica de armament",
+        "link": "https://www.digi24.ro/stiri/externe/ue-anunta-un-ajutor-de-60-de-milioane-de-euro-pentru-serbia-dupa-explozia-de-la-fabrica-de-armament-4085123"
       },
       {
         "source": "ProTV Stiri",
-        "title": "Alertă ANM de vreme severă imediată. Cod galben în localități din 12 județe",
-        "link": "https://stirileprotv.ro/stiri/vremea/alerta-anm-de-vreme-severa-imediata-cod-galben-in-localitati-din-12-judete.html"
+        "title": "Ursula von der Leyen anunță un ajutor de 60 de milioane de euro pentru Serbia, după explozia de la o fabrică de muniție",
+        "link": "https://stirileprotv.ro/stiri/international/ursula-von-der-leyen-anunta-un-ajutor-de-60-de-milioane-de-euro-pentru-serbia-dupa-explozia-de-la-o-fabrica-de-munitie.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "UE acordă Serbiei peste 285 de milioane de euro pentru reconstrucție și reforme",
+        "link": "https://www.mediafax.ro/externe/ue-acorda-serbiei-peste-285-de-milioane-de-euro-pentru-reconstructie-si-reforme-23861867"
+      },
+      {
+        "source": "Mediafax",
+        "title": "14 morți și sute de oameni fără case. UE alocă 60 de milioane de euro după exploziile din Serbia",
+        "link": "https://www.mediafax.ro/externe/14-morti-si-sute-de-oameni-fara-case-ue-aloca-60-de-milioane-de-euro-dupa-exploziile-din-serbia-23861867"
       }
     ],
-    "published_at": 1797606702,
-    "title_hu": "Péntek estig is érvényben maradhattak a ködriasztások Romániában",
-    "lead_hu": "A román meteorológiai szolgálat pénteken több térségre adott ki sárga riasztást sűrű köd miatt. A látótávolság helyenként 200 méter alá, elszórtan 50 méter alá csökkenhetett, a köd pedig jegesedést vagy zúzmarát is okozhatott.",
-    "content_hu": "• **Több riasztási kör** A péntek reggeli hét figyelmeztetés mellett a nap folyamán további nowcasting riasztások is életbe léptek; a Mediafax nyolc riasztást sorolt fel.\n\n• **Korlátozott látótávolság** Az ANM szerint a köd miatt 200 méter alá, elszórtan akár 50 méter alá eshetett a látótávolság. Helyenként jegesedés vagy zúzmara kialakulására is számítani lehetett.\n\n• **Érintett területek** A jelzések többek között Moldva megyéire, így Bákóra, Botoșanira, Suceavára, Galațira, Neamțra, Vranceára, Iași-ra és Vasluira, valamint Erdély egyes részeire terjedtek ki. Az utóbbiak között Alba, Kolozs, Szilágy, Beszterce-Naszód, Kovászna, Brassó, Hargita, Maros és Szeben térségei szerepeltek.\n\n• **Eltérő lejáratok** A ProTV által ismertetett figyelmeztetések Alba, Kovászna, Maros és Szeben egyes részein 13:30-ig, nyolc moldvai megyében pedig 17 óráig szóltak. A Mediafax további riasztásai közül egyesek 20 óráig, mások 21, illetve 23 óráig maradtak érvényben.",
-    "title_ro": "Avertizările de ceață din România au fost valabile până vineri seara",
-    "lead_ro": "ANM a emis vineri avertizări Cod galben pentru ceață în mai multe zone din țară. Vizibilitatea putea coborî sub 200 de metri, iar izolat sub 50 de metri; în unele locuri erau posibile poleiul și chiciura.",
-    "content_ro": "• **Mai multe serii de avertizări** Pe lângă cele șapte atenționări emise vineri dimineață, au fost anunțate și alte avertizări nowcasting; Mediafax a enumerat opt alerte.\n\n• **Vizibilitate redusă** Potrivit ANM, ceața putea diminua vizibilitatea sub 200 de metri și, izolat, sub 50 de metri. Local, condițiile puteau favoriza apariția poleiului sau a chiciurei.\n\n• **Zone vizate** Avertizările au cuprins mai multe județe din Moldova, între care Bacău, Botoșani, Suceava, Galați, Neamț, Vrancea, Iași și Vaslui, precum și sectoare din Transilvania. Printre acestea s-au numărat zone din Alba, Cluj, Sălaj, Bistrița-Năsăud, Covasna, Brașov, Harghita, Mureș și Sibiu.\n\n• **Ore de expirare diferite** Avertizările prezentate de ProTV erau valabile până la 13:30 în unele zone din Alba, Covasna, Mureș și Sibiu, respectiv până la 17:00 în opt județe moldovenești. Alte alerte menționate de Mediafax expirau la 20:00, 21:00 sau 23:00.",
+    "published_at": 1797533505,
+    "title_hu": "Több mint 285 millió eurós támogatást kap Szerbia az EU-tól",
+    "lead_hu": "Az Európai Unió 60 millió eurót szán a Barićban történt robbanások utáni helyreállításra, és több mint 225 millió eurót folyósít Szerbiának 2027 januárjában. A szerbiai lőszergyárban történt katasztrófában 14 ember meghalt, több mint 1800-an megsérültek.",
+    "content_hu": "• **Helyreállítási támogatás** Az EU 60 millió eurót mozgósít a robbanások sújtotta területek megtisztítására, a megrongálódott infrastruktúra újjáépítésére és az érintett családok támogatására.\n\n• **Reformok finanszírozása** Ursula von der Leyen, az Európai Bizottság elnöke bejelentette, hogy 2027 januárjában több mint 225 millió eurót folyósítanak Szerbiának az uniós csatlakozáshoz szükséges reformok támogatására.\n\n• **Súlyos katasztrófa** A Belgrád közelében fekvő Barić lőszergyárában történt robbanások 14 ember életét követelték, több mint 1800-an megsérültek, és több százan elvesztették az otthonukat.\n\n• **Politikai átmenet** A diákok által támogatott mozgalom októberben győzött a parlamenti választáson, a következő szerbiai elnökválasztást pedig december 27-re írták ki.",
+    "title_ro": "UE alocă Serbiei peste 285 de milioane de euro",
+    "lead_ro": "Uniunea Europeană va mobiliza 60 de milioane de euro pentru reconstrucția zonelor afectate de exploziile din Barić și va acorda Serbiei peste 225 de milioane de euro în ianuarie 2027. Dezastrul de la fabrica de muniții s-a soldat cu 14 morți și peste 1.800 de răniți.",
+    "content_ro": "• **Fonduri pentru reconstrucție** UE va mobiliza 60 de milioane de euro pentru curățarea zonelor afectate, refacerea infrastructurii avariate și sprijinirea familiilor afectate.\n\n• **Finanțarea reformelor** Ursula von der Leyen, președinta Comisiei Europene, a anunțat că Serbia va primi peste 225 de milioane de euro în ianuarie 2027, pentru susținerea reformelor necesare aderării la UE.\n\n• **Dezastru cu numeroase victime** Exploziile de la fabrica de muniții din Barić, localitate aflată în apropiere de Belgrad, au provocat moartea a 14 persoane și rănirea a peste 1.800. Sute de oameni au rămas fără locuințe.\n\n• **Tranziție politică** Mișcarea susținută de studenți a câștigat alegerile parlamentare din octombrie, iar următoarele alegeri prezidențiale din Serbia sunt programate pentru 27 decembrie.",
     "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
+      "wiki": "Európai Unió",
+      "wiki_en": "European Union"
     },
-    "importance_score": 55.0,
-    "top_rank": 273,
+    "importance_score": 50.0,
+    "top_rank": 274,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -35466,7 +35342,7 @@
       "wiki_en": "Robert Fico"
     },
     "importance_score": 35.0,
-    "top_rank": 274,
+    "top_rank": 275,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -35512,7 +35388,7 @@
       "wiki_en": "Belgium"
     },
     "importance_score": 35.0,
-    "top_rank": 275,
+    "top_rank": 276,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -35564,7 +35440,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 276,
+    "top_rank": 277,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -35610,7 +35486,7 @@
       "wiki_en": "European Central Bank"
     },
     "importance_score": 28.0,
-    "top_rank": 277,
+    "top_rank": 278,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -35656,7 +35532,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 278,
+    "top_rank": 279,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -35702,7 +35578,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 279,
+    "top_rank": 280,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -35748,7 +35624,7 @@
       "wiki_en": "Emmanuel Macron"
     },
     "importance_score": 23.0,
-    "top_rank": 280,
+    "top_rank": 281,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -35795,7 +35671,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 281,
+    "top_rank": 282,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -35842,7 +35718,7 @@
       "wiki_en": "United Nations Interim Force in Lebanon"
     },
     "importance_score": 23.0,
-    "top_rank": 282,
+    "top_rank": 283,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -35875,7 +35751,7 @@
     "lead_ro": "Belarusul este pregătit ”să facă tot posibilul” pentru a ajuta la oprirea Războiului din Ucraina, care durează de aproape cinci ani, dă asigurări joi preşedintele belarus Aleksandr Lukaşenko, a cărui …",
     "content_ro": "Belarusul este pregătit ”să facă tot posibilul” pentru a ajuta la oprirea Războiului din Ucraina, care durează de aproape cinci ani, dă asigurări joi preşedintele belarus Aleksandr Lukaşenko, a cărui ţară este principalul aliat al Rusiei, relatează AFP.",
     "importance_score": 20.0,
-    "top_rank": 283,
+    "top_rank": 284,
     "is_top_hero": false,
     "is_top_list": true
   },
