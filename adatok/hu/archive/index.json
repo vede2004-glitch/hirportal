@@ -21856,17 +21856,17 @@
   },
   "group_5778f980e2": {
    "d": "2026-12-18",
-   "s": "republikon-felmeres-50-szazalekponttal-vezet-a-tisza-a-partvalasztoknal-2026-12-18-16-24-55",
-   "t": 1797611095,
-   "h": "Republikon-felmérés: 50 százalékponttal vezet a Tisza a pártválasztóknál",
+   "s": "republikon-50-szazalekponttal-vezet-a-tisza-a-partvalasztok-kozott-2026-12-19-10-13-00",
+   "t": 1797675180,
+   "h": "Republikon: 50 százalékponttal vezet a Tisza a pártválasztók között",
    "c": "Politika",
    "g": [
     "republikon-intezet",
     "tisza-part",
     "fidesz-kdnp",
-    "kozvelemeny-kutatas"
+    "partpreferencia"
    ],
-   "n": 4
+   "n": 5
   },
   "group_dcf5d791ba": {
    "d": "2026-12-18",
@@ -22251,17 +22251,18 @@
   },
   "group_0be4819d5b": {
    "d": "2026-12-18",
-   "s": "harom-kereskedelmi-hajot-ert-drontalalat-romania-partjainal-2026-12-18-20-50-23",
-   "t": 1797627023,
-   "h": "Három kereskedelmi hajót ért dróntalálat Románia partjainál",
-   "c": "Politika",
+   "s": "dronok-tamadtak-harom-hajora-a-romaniai-fekete-tengernel-2026-12-19-10-40-00",
+   "t": 1797676800,
+   "h": "Drónok támadtak három hajóra a romániai Fekete-tengernél",
+   "c": "Általános",
    "g": [
+    "drontamadas",
     "fekete-tenger",
     "romania",
-    "drontamadas",
-    "kereskedelmi-hajozas"
+    "hajozas",
+    "sulina"
    ],
-   "n": 4
+   "n": 6
   },
   "group_17dc7f7e81": {
    "d": "2026-12-18",
@@ -22686,17 +22687,18 @@
   },
   "group_eef9ed15c3": {
    "d": "2026-12-19",
-   "s": "104-telepulesen-a-revolut-feladata-lesz-az-atm-ek-biztositasa-2026-12-19-08-11-08",
-   "t": 1797667868,
-   "h": "104 településen a Revolut feladata lesz az ATM-ek biztosítása",
+   "s": "104-telepules-atm-ellatasat-veszi-at-a-revolut-2026-12-19-10-47-35",
+   "t": 1797677255,
+   "h": "104 település ATM-ellátását veszi át a Revolut",
    "c": "Gazdaság",
    "g": [
     "revolut",
-    "bankautomata",
+    "atm",
     "mnb",
-    "videk"
+    "bankautomata",
+    "kistelepulesek"
    ],
-   "n": 4
+   "n": 6
   },
   "group_0e22afd032": {
    "d": "2026-12-19",
@@ -22946,6 +22948,76 @@
     "marosvasarhely",
     "azopan-fotoarchivum",
     "fototortenet"
+   ],
+   "n": 2
+  },
+  "group_c6d9d8dd4e": {
+   "d": "2026-12-19",
+   "s": "kozel-80-milliard-forint-eloleget-kaptak-a-karosult-gazdak-2026-12-19-10-43-14",
+   "t": 1797676994,
+   "h": "Közel 80 milliárd forint előleget kaptak a károsult gazdák",
+   "c": "Gazdaság",
+   "g": [
+    "gazdatamogatas",
+    "karenyhites",
+    "aszaly",
+    "agrarstabilizacios-program"
+   ],
+   "n": 2
+  },
+  "group_d093c025b1": {
+   "d": "2026-12-19",
+   "s": "felmentik-a-fertodi-iskola-igazgatojat-2026-12-19-10-46-02",
+   "t": 1797677162,
+   "h": "Felmentik a fertődi iskola igazgatóját",
+   "c": "Politika",
+   "g": [
+    "fertod",
+    "iskolaigazgato",
+    "oktatas",
+    "lmbtq"
+   ],
+   "n": 2
+  },
+  "group_aa6b03cbb1": {
+   "d": "2026-12-19",
+   "s": "bunosnek-talaltak-a-maduro-elfogasara-fogado-amerikai-katonat-2026-12-19-10-40-00",
+   "t": 1797676800,
+   "h": "Bűnösnek találták a Maduro elfogására fogadó amerikai katonát",
+   "c": "Politika",
+   "g": [
+    "gannon-ken-van-dyke",
+    "nicolas-maduro",
+    "polymarket",
+    "birosagi-itelet"
+   ],
+   "n": 2
+  },
+  "group_643850682e": {
+   "d": "2026-12-19",
+   "s": "emelik-a-nyugdijakat-es-a-gyermeknevelesi-potlekot-romaniaban-2026-12-19-10-33-55",
+   "t": 1797676435,
+   "h": "Emelik a nyugdíjakat és a gyermeknevelési pótlékot Romániában",
+   "c": "Politika",
+   "g": [
+    "romania",
+    "nyugdijemeles",
+    "gyermeknevelesi-potlek",
+    "koltsegvetes"
+   ],
+   "n": 2
+  },
+  "group_a3ec5279ec": {
+   "d": "2026-12-19",
+   "s": "a-hetvegen-tetozik-a-duna-arhullama-mohacsnal-es-tolnaban-2026-12-19-10-00-02",
+   "t": 1797674402,
+   "h": "A hétvégén tetőzik a Duna árhulláma Mohácsnál és Tolnában",
+   "c": "Általános",
+   "g": [
+    "duna",
+    "aradas",
+    "mohacs",
+    "tolna-megye"
    ],
    "n": 2
   }
@@ -25689,6 +25761,14 @@
   "gazdag-daniel-csapata-alulmaradt-az-mls-dontojeben-2026-12-19-09-39-20": "group_f5efb0816f",
   "torok-gabor-szerint-nehez-feladat-lehet-az-alkotmanyozas-a-tisza-szamara-2026-12-19-09-39-00": "group_db7ba98743",
   "haromszorosara-is-nohet-a-nyugdijasok-bankszamlajanak-eves-koltsege-2026-12-19-09-34-45": "group_5c960482c0",
-  "nyilvanossa-valt-bernady-gyorgy-1914-es-fotoalbuma-2026-12-19-09-20-55": "group_f89340bdc1"
+  "nyilvanossa-valt-bernady-gyorgy-1914-es-fotoalbuma-2026-12-19-09-20-55": "group_f89340bdc1",
+  "104-telepules-atm-ellatasat-veszi-at-a-revolut-2026-12-19-10-47-35": "group_eef9ed15c3",
+  "dronok-tamadtak-harom-hajora-a-romaniai-fekete-tengernel-2026-12-19-10-40-00": "group_0be4819d5b",
+  "republikon-50-szazalekponttal-vezet-a-tisza-a-partvalasztok-kozott-2026-12-19-10-13-00": "group_5778f980e2",
+  "kozel-80-milliard-forint-eloleget-kaptak-a-karosult-gazdak-2026-12-19-10-43-14": "group_c6d9d8dd4e",
+  "felmentik-a-fertodi-iskola-igazgatojat-2026-12-19-10-46-02": "group_d093c025b1",
+  "bunosnek-talaltak-a-maduro-elfogasara-fogado-amerikai-katonat-2026-12-19-10-40-00": "group_aa6b03cbb1",
+  "emelik-a-nyugdijakat-es-a-gyermeknevelesi-potlekot-romaniaban-2026-12-19-10-33-55": "group_643850682e",
+  "a-hetvegen-tetozik-a-duna-arhullama-mohacsnal-es-tolnaban-2026-12-19-10-00-02": "group_a3ec5279ec"
  }
 }
