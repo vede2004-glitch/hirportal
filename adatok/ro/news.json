@@ -2,13 +2,12 @@
   {
     "group_id": "group_af7f54e23b",
     "tags": [
-      "nicusor-dan",
-      "marea-neagra",
-      "drone",
+      "fekete-tenger",
       "romania",
-      "ucraina"
+      "orosz-ukran-haboru",
+      "europai-unio"
     ],
-    "fingerprint": "06e2a1713986b94c42615fbd0063cc91",
+    "fingerprint": "659c6e810b9e5dcd02cdf5f53ff08234",
     "synth_links": [
       "https://adevarul.ro/politica/ilie-bolojan-dupa-atacurile-cu-drone-din-apele-2580389.html",
       "https://adevarul.ro/stiri-externe/europa/ucraina-acuza-rusia-ca-a-atacat-deliberat-cele-2580458.html",
@@ -17,6 +16,7 @@
       "https://stirileprotv.ro/stiri/politic/bolojan-dupa-atacurile-cu-drone-asupra-navelor-comerciale-din-marea-neagra-romania-trebuie-sa-ia-masuri-ferme.html",
       "https://transtelex.ro/kozelet/2026/12/19/nicusor-dan-ketseg-sem-fer-hozza-hogy-orosz-dronok-tamadtak-a-kereskedelmi-hajokra-penteken",
       "https://www.digi24.ro/stiri/actualitate/politica/bolojan-dupa-ce-trei-nave-au-fost-lovite-in-marea-neagra-autoritatile-trebuie-sa-clarifice-cu-celeritate-circumstantele-atacurilor-4087507",
+      "https://www.digi24.ro/stiri/externe/ue/kaja-kallas-dupa-atacurile-rusesti-asupra-navelor-din-marea-neagra-moscova-nu-are-nicio-intentie-de-a-pune-capat-razboiului-4088091",
       "https://www.ebihoreanul.ro/stiri/nicuor-dan-dup-ce-trei-nave-comerciale-au-fost-lovite-de-drone-n-apele-romniei-e-vorba-de-o-agresiune-rus-207504.html",
       "https://www.g4media.ro/atacuri-rusesti-marea-neagra-romania-macron-von-der-leyen-germania.html",
       "https://www.mediafax.ro/aparare/nicusor-dan-acuza-rusia-de-agresiune-asupra-navelor-comerciale-din-apropierea-romaniei-imagini-cu-operatiunea-de-salvare-23862873",
@@ -25,6 +25,7 @@
       "https://www.mediafax.ro/externe/reactia-kievului-dupa-atacurile-asupra-navelor-comerciale-din-apropiere-de-sulina-rusia-nu-doreste-sa-puna-capat-razboiului-23862832",
       "https://www.mediafax.ro/politic/ilie-bolojan-condamna-atacurile-cu-drone-asupra-navelor-comerciale-din-apropiere-de-sulina-securitatea-romaniei-este-o-prioritate-nationala-23862851",
       "https://www.mediafax.ro/politic/nicusor-dan-leaga-atacurile-asupra-navelor-din-marea-neagra-de-sabotajele-dejucate-in-romania-fac-parte-dintr-un-razboi-hibrid-23862958",
+      "https://www.news.ro/politic-extern/kaja-kallas-ultimele-atacuri-drone-rusesti-marea-neagra-constituie-dovada-suplimentara-moscova-nicio-intentie-pune-capat-razboiului-rusia-ataca-rutele-maritime-vitale-securitatea-alimentara-globala-1922402019062026122323070983",
       "https://www.news.ro/politic-intern/bolojan-condamn-ferm-atacurile-drone-asupra-navelor-comerciale-aflate-apele-teritoriale-romaniei-apropiere-sulina-autoritatile-romane-clarifice-celeritate-circumstantele-acestora-informeze-1922404619032026121123069105",
       "https://www.rfi.fr/ro/rom%C3%A2nia/20261219-olojan-condamn-ferm-atacurile-cu-drone-asupra-navelor-comerciale-aflate-%C3%AEn-apele-teritoriale-ale-rom%C3%A2niei-%C3%AEn-apropiere-de-sulina",
       "https://www.sfin.ro/atacuri-drone-sulina-bolojan/",
@@ -38,7 +39,7 @@
     "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8169123-mediafax_foto-alexandru_nechez-1200x800.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 20,
+    "sources_count": 22,
     "sources": [
       {
         "source": "RFI România",
@@ -139,16 +140,31 @@
         "source": "G4Media",
         "title": "Ursula von der Leyen: „Securitatea Mării Negre este o chestiune de securitate pentru întreaga Uniune Europeană” / 70 de milioane de euro pentru operațiuni de căutare și salvare în largul coastelor României și Bulgariei",
         "link": "https://www.g4media.ro/atacuri-rusesti-marea-neagra-romania-macron-von-der-leyen-germania.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Kaja Kallas, după atacurile rusești asupra navelor din Marea Neagră: „Moscova nu are nicio intenție de a pune capăt războiului”",
+        "link": "https://www.digi24.ro/stiri/externe/ue/kaja-kallas-dupa-atacurile-rusesti-asupra-navelor-din-marea-neagra-moscova-nu-are-nicio-intentie-de-a-pune-capat-razboiului-4088091"
+      },
+      {
+        "source": "News.ro",
+        "title": "Kaja Kallas, despre ultimele atacuri cu drone ruseşti din Marea Neagră: Constituie o dovadă suplimentară că Moscova nu are nicio intenţie de a pune capăt războiului. Rusia atacă rutele maritime vitale pentru securitatea alimentară globală",
+        "link": "https://www.news.ro/politic-extern/kaja-kallas-ultimele-atacuri-drone-rusesti-marea-neagra-constituie-dovada-suplimentara-moscova-nicio-intentie-pune-capat-razboiului-rusia-ataca-rutele-maritime-vitale-securitatea-alimentara-globala-1922402019062026122323070983"
       }
     ],
-    "published_at": 1797699950,
-    "title_hu": "Dan orosz hibrid háborúról beszélt a Sulina közelében megtámadott hajók után",
-    "lead_hu": "December 18-án három kereskedelmi hajót ért dróntámadás a Fekete-tengeren, Sulina közelében. Nicușor Dan orosz eredetűnek nevezte a drónokat, az uniós bizottsági elnök pedig 70 millió eurós támogatást jelentett be a román és bolgár partok menti mentési kapacitás fejlesztésére.",
-    "content_hu": "• **Három hajót ért támadás Sulina közelében** December 18-án, pénteken drónok csapódtak három kereskedelmi hajó közelében a román felségvizeken. A panamai zászló alatt közlekedő Oris Sofi Sulinától mintegy 13 kilométerre délkeletre kigyulladt; a 14 fős legénységből 13 embert kimentettek, a török kapitány eltűnt. A GMA Sultan nemzetközi vészjelzést adott le, de a hatóságok nem tudtak rádión kapcsolatba lépni a legénységgel. A Queen B II fedélzetén három orosz és tíz azeri tengerész tartózkodott, a hajón nem keletkezett tűz. A mentésre küldött SAR Apollo közelében egy másik drón robbant fel a vízben.\n\n• **Dan Oroszországot tette felelőssé, és hibrid hadviselésről beszélt** A román elnök szerint a drónok a Krím félsziget felől érkeztek; az útvonaluk és korábbi fekete-tengeri esetekből származó roncsok vizsgálata alapján nevezte azokat orosz eredetűnek. Dan a Románia és Európa ellen folytatott orosz hibrid hadviselés részeként értékelte a támadást, és összefüggésbe hozta meghiúsított szabotázsakciókkal. A védelmi tárca több légi célpontot észlelt, köztük olyanokat, amelyek behatoltak a román légtérbe; hat vadászgép szállt fel, a pénteki légtérellenőrző műveletet NATO-parancsnokság irányította. Dan köszönetet mondott az Egyesült Államoknak, Franciaországnak, Spanyolországnak, Olaszországnak, az Egyesült Királyságnak, Törökországnak, Kanadának és Szlovákiának a megfigyelési és drónelhárítási segítségért.\n\n• **Szibiha összehangolt fellépést sürgetett** Andrij Szibiha ukrán külügyminiszter szerint a támadás azt jelzi, hogy Moszkva nem törekszik a háború lezárására, hanem fokozza a feszültséget a békekezdeményezések ellenére. A fekete-tengeri országok szorosabb együttműködését, a kereskedelmi hajózás védelmét és Oroszország felelősségre vonását kérte. Az EFE által idézett adatok szerint az előző két hónapban 15 kereskedelmi hajót támadtak drónok Románia és Bulgária partjainál; legalább 40 tengerész meghalt vagy eltűnt.\n\n• **Az EU 70 millió eurót szán a tengeri mentés fejlesztésére** Ursula von der Leyen, az Európai Bizottság elnöke elítélte a hajók elleni támadásokat, és közölte: az összeg a Románia és Bulgária partjainál végzett kutatási és mentési műveleteket, valamint a Fekete-tengeri Tengeri Biztonsági Központ létrehozásának felgyorsítását szolgálja. A karácsonyi tűzszünet kiterjesztését is kérte a Fekete-tenger vizeire és partjaira. Johann Wadephul német külügyminiszter szintén elítélte az esetet; közlése szerint a román fél orosz eredetűnek minősítette a drónokat.\n\n• **Románia és szövetségesei erősítik a térség megfigyelését** Románia Törökországgal és Bulgáriával együtt aknamentesítést végez, és a kritikus infrastruktúrára is kiterjesztette a védelmi intézkedéseket. A hadsereg és a belügy közös járőrözést folytat, különös tekintettel a Neptun Deep földgázprojekt környékére; a kikötőkben víz alatti drónok észlelésére alkalmas, folyamatosan működő kamerákat telepítettek. A megfigyeléshez járőrrepülőgépek, műholdas adatok és radarok is hozzájárulnak. Az uniós SAFE programban megrendelt első radarok 2027 első felében érkezhetnek; ezek az alacsonyan repülő célpontok felderítésére is alkalmasak. Az elmúlt két hónap hajó elleni támadásai nyomán a NATO is fokozta a térségbeli járőrözést.",
-    "title_ro": "Dan vorbește despre război hibrid după atacurile asupra navelor de lângă Sulina",
-    "lead_ro": "La 18 decembrie, trei nave comerciale au fost vizate de drone în Marea Neagră, în apropiere de Sulina. Nicușor Dan a atribuit aparatele Rusiei, iar președinta Comisiei Europene a anunțat 70 de milioane de euro pentru dezvoltarea capacităților de căutare și salvare de pe coastele României și Bulgariei.",
-    "content_ro": "• **Trei nave au fost atacate în apropiere de Sulina** Vineri, 18 decembrie, dronele au lovit trei nave comerciale aflate în apele teritoriale românești. Oris Sofi, sub pavilion panamez, a luat foc la aproximativ 13 kilometri sud-est de Sulina; 13 dintre cei 14 membri ai echipajului au fost salvați, iar comandantul turc este dat dispărut. GMA Sultan a transmis un semnal internațional de urgență, însă autoritățile nu au reușit să contacteze echipajul prin radio. La bordul Queen B II se aflau trei marinari ruși și zece azeri; nava nu a luat foc. O altă dronă a explodat în apă lângă SAR Apollo, trimisă la intervenție.\n\n• **Dan a atribuit atacul Rusiei și l-a legat de războiul hibrid** Președintele României a afirmat că dronele au venit dinspre Crimeea, indicând traiectoria lor și analiza unor resturi recuperate după incidente anterioare din Marea Neagră. Dan a descris atacul drept parte a războiului hibrid dus de Rusia împotriva României și Europei și l-a asociat cu tentative de sabotaj dejucate. Ministerul Apărării a raportat detectarea mai multor ținte aeriene, unele intrând în spațiul aerian românesc; șase avioane de luptă au decolat, iar operațiunea de poliție aeriană de vineri s-a desfășurat sub comandă NATO. Dan le-a mulțumit Statelor Unite, Franței, Spaniei, Italiei, Regatului Unit, Turciei, Canadei și Slovaciei pentru sprijinul acordat supravegherii și combaterii dronelor.\n\n• **Sîbiga a cerut o reacție coordonată** Ministrul ucrainean de Externe, Andrii Sîbiga, a apreciat că atacul arată că Moscova nu urmărește încheierea războiului și amplifică tensiunile, în pofida inițiativelor de pace. El a solicitat cooperare mai strânsă între statele riverane Mării Negre, protejarea navigației comerciale și tragerea Rusiei la răspundere. Potrivit datelor citate de EFE, în cele două luni precedente, dronele au atacat 15 nave comerciale în apropierea coastelor României și Bulgariei; cel puțin 40 de marinari au murit sau au dispărut.\n\n• **UE alocă 70 de milioane de euro pentru intervenții maritime** Ursula von der Leyen, președinta Comisiei Europene, a condamnat atacurile și a anunțat că fondurile vor sprijini operațiunile de căutare și salvare de pe coastele României și Bulgariei și vor accelera înființarea Centrului de Securitate Maritimă la Marea Neagră. Ea a cerut extinderea armistițiului de Crăciun asupra apelor și țărmurilor Mării Negre. Ministrul german de Externe, Johann Wadephul, a condamnat la rândul său incidentul și a precizat că România a identificat dronele ca fiind de origine rusă.\n\n• **România și aliații își intensifică supravegherea zonei** România desfășoară operațiuni de deminare împreună cu Turcia și Bulgaria și a extins măsurile de protecție asupra infrastructurii critice. Armata și Ministerul de Interne patrulează împreună, cu atenție sporită în zona proiectului de gaze Neptun Deep; în porturi au fost instalate camere funcționale permanent, capabile să detecteze drone subacvatice. Supravegherea se bazează și pe avioane de patrulare, informații satelitare și radare. Primele radare comandate prin programul european SAFE ar putea sosi în prima jumătate a anului 2027 și pot detecta ținte care zboară la altitudine joasă. NATO și-a intensificat patrulele în regiune după atacurile asupra navelor din ultimele două luni.",
-    "importance_score": 213.0,
+    "published_at": 1797716865,
+    "title_hu": "Dróntámadások után Dan és Kallas is Oroszországot bírálta",
+    "lead_hu": "December 18-án három kereskedelmi hajót értek drónok a román felségvizeken, Sulina közelében. Nicușor Dan orosz eredetűnek nevezte a drónokat, Kaja Kallas pedig az EU szolidaritását hangsúlyozta, és közölte: az unió sürgősségi protokollt készít a tagállamokat érő, fegyveres támadás szintjét el nem érő ellenséges cselekmények kezelésére.",
+    "content_hu": "• **Három hajó került drónok közelébe Sulinánál** December 18-án, pénteken három kereskedelmi hajót értek dróntámadások Románia felségvizein. A panamai zászló alatt közlekedő Oris Sofi Sulinától körülbelül 13 kilométerre délkeletre kigyulladt; 14 fős legénységéből 13 embert kimentettek, a török kapitány eltűnt. A GMA Sultan vészjelzést adott le, de a hatóságok nem tudtak kapcsolatot teremteni a legénységgel. A Queen B II fedélzetén három orosz és tíz azeri tengerész tartózkodott, a hajó nem gyulladt ki. A mentésre induló SAR Apollo közelében egy további drón robbant a vízben.\n\n• **Dan orosz eredetűnek minősítette a drónokat** A román elnök szerint a drónok a Krím irányából érkeztek. Az útvonaluk, valamint korábbi fekete-tengeri incidenseknél talált roncsok vizsgálatára hivatkozva orosz eredetűnek nevezte őket. Dan az esetet a Románia és Európa ellen folytatott orosz hibrid hadviselés részeként értékelte, és meghiúsított szabotázsakciókkal is összefüggésbe hozta. A román védelmi tárca több légi célpontot észlelt, köztük a román légtérbe belépőket; hat vadászgép emelkedett a levegőbe, a pénteki légtérellenőrzést NATO-parancsnokság vezette. Dan az Egyesült Államoknak, Franciaországnak, Spanyolországnak, Olaszországnak, az Egyesült Királyságnak, Törökországnak, Kanadának és Szlovákiának mondott köszönetet a megfigyelési és drónelhárítási támogatásért.\n\n• **Kallas az orosz háborús szándékokat bírálta, az EU pedig protokollt készít** Kaja Kallas, az EU külügyi főképviselője szerint a román vizeken történt hajótámadások arra utalnak, hogy Moszkva nem kívánja befejezni az ukrajnai háborút. Az unió a gabonaszállítás biztonságának érdekében fekete-tengeri tűzszünetet sürget, mivel a tengeri útvonalak a globális élelmezésbiztonság szempontjából is fontosak. Kallas közölte, hogy egyeztetett a román külügyminiszterrel, és elismerését fejezte ki a román mentőcsapatoknak. Az EU Romániával vállalt szolidaritása mellett egy olyan sürgősségi eljárás kidolgozásán dolgozik, amely a fegyveres támadás küszöbét el nem érő ellenséges cselekmények esetén gyors segítséget hangolna össze a tagállamoknak.\n\n• **Az EU 70 millió euróval támogatja a tengeri mentést és gyorsítja a biztonsági központ létrehozását** Ursula von der Leyen, az Európai Bizottság elnöke bejelentette, hogy az összeg a román és bolgár partok menti kutatási és mentési kapacitás fejlesztését szolgálja. Kallas szerint az unió felgyorsítja a Fekete-tengeri Tengeri Biztonsági Központ működésbe állítását. Von der Leyen a karácsonyi tűzszünet fekete-tengeri vizekre és partokra történő kiterjesztését is kérte. Johann Wadephul német külügyminiszter elítélte a támadásokat, és arról számolt be, hogy a román fél orosz eredetűnek tartja a drónokat.\n\n• **Románia és szövetségesei fokozzák a térség védelmét és megfigyelését** Románia Törökországgal és Bulgáriával közösen aknamentesít, a védelmi intézkedéseket pedig a kritikus infrastruktúrára is kiterjesztette. A hadsereg és a belügy közös járőrözést végez, külön figyelemmel a Neptun Deep földgázprojekt környékére. A kikötőkben folyamatosan működő, víz alatti drónok észlelésére alkalmas kamerákat helyeztek el; a megfigyelést járőrrepülőgépek, műholdas adatok és radarok is segítik. Az uniós SAFE program keretében megrendelt első radarok 2027 első felében érkezhetnek, és alacsonyan repülő célpontok felderítésére is használhatók. A hajók elleni, az előző két hónapban Románia és Bulgária partjainál történt dróntámadások száma az EFE által idézett adatok szerint 15 volt; legalább 40 tengerész meghalt vagy eltűnt. A NATO szintén növelte járőrözését a térségben.\n\n• **Szibiha szorosabb fekete-tengeri együttműködést sürgetett** Andrij Szibiha ukrán külügyminiszter szerint a támadás azt mutatja, hogy Moszkva a békekezdeményezések ellenére fokozza a feszültséget. A fekete-tengeri államok együttműködésének erősítését, a kereskedelmi hajózás védelmét és Oroszország felelősségre vonását szorgalmazta.",
+    "title_ro": "Dan și Kaja Kallas au criticat Rusia după atacurile cu drone din Marea Neagră",
+    "lead_ro": "Pe 18 decembrie, trei nave comerciale au fost vizate de drone în apele teritoriale ale României, în apropiere de Sulina. Nicușor Dan a atribuit dronelor origini rusești, iar Kaja Kallas a reafirmat solidaritatea UE și a anunțat pregătirea unei proceduri de urgență pentru sprijinirea statelor membre confruntate cu acțiuni ostile care nu ating pragul unui atac armat.",
+    "content_ro": "• **Trei nave au fost implicate în incidente cu drone lângă Sulina** Vineri, 18 decembrie, dronele au lovit în apropierea a trei nave comerciale aflate în apele teritoriale românești. Oris Sofi, sub pavilion panamez, a luat foc la aproximativ 13 kilometri sud-est de Sulina. Dintre cei 14 membri ai echipajului, 13 au fost salvați, iar căpitanul turc este dat dispărut. GMA Sultan a transmis un semnal de pericol, însă autoritățile nu au reușit să ia legătura prin radio cu echipajul. La bordul navei Queen B II se aflau trei marinari ruși și zece azeri; nava nu a fost cuprinsă de flăcări. O altă dronă a explodat în apă în apropierea vasului de salvare SAR Apollo.\n\n• **Dan a indicat origini rusești pentru drone** Potrivit președintelui român, dronele au venit din direcția Crimeei. El și-a bazat evaluarea pe traseul acestora și pe examinarea unor fragmente recuperate după incidente anterioare din Marea Neagră. Dan a încadrat atacul în acțiunile hibride ale Rusiei împotriva României și Europei și l-a asociat cu tentative de sabotaj dejucate. Ministerul român al Apărării a detectat mai multe ținte aeriene, inclusiv unele care au pătruns în spațiul aerian al țării. Șase avioane de luptă au decolat, iar operațiunea de supraveghere aeriană de vineri a fost coordonată de NATO. Dan a mulțumit Statelor Unite, Franței, Spaniei, Italiei, Regatului Unit, Turciei, Canadei și Slovaciei pentru sprijinul în monitorizare și combaterea dronelor.\n\n• **Kallas a criticat poziția Moscovei, iar UE pregătește o procedură de urgență** Șefa diplomației europene, Kaja Kallas, a spus că atacurile asupra navelor din apele românești arată că Moscova nu urmărește încheierea războiului din Ucraina. UE cere un armistițiu în Marea Neagră pentru a asigura transportul cerealelor, iar Kallas a subliniat importanța rutelor maritime pentru securitatea alimentară la nivel mondial. Ea a precizat că a discutat cu ministrul român de Externe și a apreciat intervenția echipelor de salvare din România. Uniunea și-a reafirmat solidaritatea cu România și elaborează un mecanism pentru coordonarea rapidă a sprijinului acordat statelor membre afectate de acte ostile care nu se califică drept atac armat.\n\n• **UE alocă 70 de milioane de euro pentru salvarea pe mare și grăbește activarea centrului de securitate** Ursula von der Leyen, președinta Comisiei Europene, a anunțat că fondurile vor contribui la dezvoltarea capacităților de căutare și salvare de pe litoralurile României și Bulgariei. Kallas a declarat că UE va accelera punerea în funcțiune a Centrului de securitate maritimă din Marea Neagră. Von der Leyen a cerut și extinderea armistițiului de Crăciun la apele și țărmurile Mării Negre. Ministrul german de Externe, Johann Wadephul, a condamnat atacurile și a menționat că partea română consideră dronele de origine rusă.\n\n• **România și aliații săi sporesc supravegherea și protecția zonei** România desfășoară operațiuni de deminare împreună cu Turcia și Bulgaria și a extins măsurile de apărare la infrastructura critică. Armata și structurile de interne patrulează împreună, cu atenție specială în zona proiectului de gaze Neptun Deep. În porturi au fost instalate camere care funcționează permanent și pot detecta drone subacvatice; monitorizarea este susținută și de avioane de patrulare, date satelitare și radare. Primele radare comandate prin programul european SAFE ar putea ajunge în prima jumătate a anului 2027 și vor putea identifica inclusiv ținte care zboară la altitudine joasă. Potrivit datelor citate de EFE, în cele două luni precedente au fost atacate cu drone 15 nave comerciale în apropierea coastelor României și Bulgariei, iar cel puțin 40 de marinari au murit sau sunt dispăruți. NATO și-a intensificat, de asemenea, patrularea în regiune.\n\n• **Șibiha a cerut cooperare mai strânsă între statele riverane** Ministrul ucrainean de Externe, Andrii Șibiha, a declarat că atacul indică o intensificare a tensiunilor de către Moscova, în pofida inițiativelor de pace. El a pledat pentru o colaborare mai bună între statele de la Marea Neagră, protejarea transportului comercial și tragerea Rusiei la răspundere.",
+    "kep_kereses": {
+      "wiki": "Nicușor Dan",
+      "wiki_en": "Nicușor Dan",
+      "probak": 1
+    },
+    "importance_score": 235.0,
     "top_rank": 1,
     "is_top_hero": true,
     "is_top_list": true
@@ -2397,6 +2413,65 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_cd137af0ce",
+    "tags": [
+      "melania-trump",
+      "thomas-massie",
+      "jeffrey-epstein",
+      "epstein-aktak"
+    ],
+    "fingerprint": "d5a2d11466188121607e391dbbd7a783",
+    "synth_links": [
+      "https://adevarul.ro/stiri-externe/sua/melania-trump-dupa-ce-un-republican-a-sugerat-ca-2580490.html",
+      "https://www.mediafax.ro/externe/melania-trump-intervine-in-scandalul-dosarelor-epstein-minciuni-nefondate-23863189",
+      "https://www.mediafax.ro/stirile-zilei/invatati-sa-spuneti-adevarul-melania-trump-nervoasa-privind-acuzatiile-conform-carora-ar-fi-mentionata-in-dosarele-epstein-23863146",
+      "https://www.zf.ro/business-international/melania-trump-nervoasa-privind-acuzatiile-conform-carora-ar-fi-mentionata-in-dosarele-epstein-23311053"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8172030-hepta_mediafax_foto-dpa_hepta-1200x800.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Melania Trump, nervoasă privind acuzaţiile conform cărora ar fi menţionată în dosarele Epstein",
+        "link": "https://www.zf.ro/business-international/melania-trump-nervoasa-privind-acuzatiile-conform-carora-ar-fi-mentionata-in-dosarele-epstein-23311053"
+      },
+      {
+        "source": "Mediafax",
+        "title": "„Învățați să spuneți adevărul”. Melania Trump, nervoasă privind acuzațiile conform cărora ar fi menționată în dosarele Epstein",
+        "link": "https://www.mediafax.ro/stirile-zilei/invatati-sa-spuneti-adevarul-melania-trump-nervoasa-privind-acuzatiile-conform-carora-ar-fi-mentionata-in-dosarele-epstein-23863146"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Melania Trump intervine în scandalul dosarelor Epstein. „Minciuni nefondate”",
+        "link": "https://www.mediafax.ro/externe/melania-trump-intervine-in-scandalul-dosarelor-epstein-minciuni-nefondate-23863189"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Melania Trump, după ce un republican a sugerat că dosarele Epstein ar conține „ceva foarte jenant” despre ea. „Învață să spui adevărul”",
+        "link": "https://adevarul.ro/stiri-externe/sua/melania-trump-dupa-ce-un-republican-a-sugerat-ca-2580490.html"
+      }
+    ],
+    "published_at": 1797717785,
+    "title_hu": "Melania Trump bizonyítékot és bocsánatkérést követelt Thomas Massie-tól",
+    "lead_hu": "Melania Trump december 19-én az X-en reagált Thomas Massie republikánus képviselő Epstein-iratokkal kapcsolatos felvetéseire. A first lady bizonyítékot kért az állítások alátámasztására, és nyilvános bocsánatkérésre szólította fel a politikust.",
+    "content_hu": "• **Massie felvetései** A kentucky-i képviselő egy Theo Von műsorában arról beszélt, hogy szerinte Donald Trump azért akadályozhatja az Epstein-iratok közzétételét, mert azok Melania Trumpról kompromittáló információkat tartalmazhatnak. Massie azt is felvetette, hogy a first lady kapcsolatban állhatott Epstein környezetének egyes tagjaival.\n\n• **Melania Trump válasza** A first lady alaptalannak nevezte a célzásokat, és arra kérte Massie-t, hogy nevezzen meg egy konkrét dokumentumrészletet, amely alátámasztja az állításait. Emellett a kijelentések helyreigazítását és bocsánatkérést követelt.\n\n• **A műsorban elhangzott további állítás** Massie azt is feltételezte, hogy Melania Trump áprilisi fehér házi sajtótájékoztatója egy később nyilvánosságra kerülő információ megelőzését szolgálhatta. A műsorvezető jelezte, hogy ez csupán feltételezés.\n\n• **Az áprilisi nyilatkozat** Melania Trump korábban tagadta, hogy baráti kapcsolatban állt volna Jeffrey Epsteinnel, vagy tudott volna a bűncselekményeiről. Azt is cáfolta, hogy Epstein ismertette volna össze későbbi férjével, és arra kérte a Kongresszust, hogy tegye lehetővé az áldozatok tanúvallomását.\n\n• **Massie szerepe** A republikánus képviselő az Epstein-ügy iratainak nyilvánosságra hozatalát célzó törvényjavaslat egyik kezdeményezője.",
+    "title_ro": "Melania Trump i-a cerut lui Thomas Massie dovezi și scuze publice",
+    "lead_ro": "Pe 19 decembrie, Melania Trump a reacționat pe X la afirmațiile congresmanului republican Thomas Massie despre dosarele Epstein. Prima Doamnă i-a solicitat dovezi care să susțină speculațiile și o retractare însoțită de scuze publice.",
+    "content_ro": "• **Afirmațiile lui Massie** Într-o emisiune a lui Theo Von, congresmanul din Kentucky a sugerat că Donald Trump s-ar opune publicării dosarelor Epstein din cauza unor informații compromițătoare despre Melania Trump. Massie a speculat și că Prima Doamnă ar fi avut legături cu persoane din anturajul lui Epstein.\n\n• **Replica Melaniei Trump** Prima Doamnă a respins insinuările și i-a cerut lui Massie să indice un pasaj concret din documente care să le susțină. Ea a solicitat și rectificarea afirmațiilor, precum și scuze publice.\n\n• **Alte ipoteze din emisiune** Massie a presupus că apariția Melaniei Trump la Casa Albă din aprilie ar fi urmărit să preîntâmpine publicarea unor informații. Moderatorul a precizat că aceasta era doar o speculație.\n\n• **Declarația din aprilie** Melania Trump negase anterior că ar fi avut o relație de prietenie cu Jeffrey Epstein sau că ar fi cunoscut infracțiunile acestuia. Ea a respins și ideea că Epstein ar fi făcut cunoștință între ea și viitorul său soț, cerând Congresului să le permită victimelor să depună mărturie.\n\n• **Rolul lui Massie** Congresmanul republican se numără printre inițiatorii proiectului legislativ privind publicarea documentelor din dosarul Epstein.",
+    "kep_kereses": {
+      "wiki": "Melania Trump",
+      "wiki_en": "Melania Trump",
+      "probak": 1
+    },
+    "importance_score": 55.0,
+    "top_rank": 29,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_098fd7bd42",
     "tags": [
       "ukrajna",
@@ -2456,7 +2531,7 @@
       "wiki_en": "Valerii Zaluzhnyi"
     },
     "importance_score": 55.0,
-    "top_rank": 29,
+    "top_rank": 30,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2514,7 +2589,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 53.0,
-    "top_rank": 30,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2578,7 +2653,7 @@
       "wiki_en": ""
     },
     "importance_score": 53.0,
-    "top_rank": 31,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2642,7 +2717,7 @@
       "wiki_en": "Sepsi OSK"
     },
     "importance_score": 53.0,
-    "top_rank": 32,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2706,7 +2781,7 @@
       "wiki_en": "Olympique de Marseille"
     },
     "importance_score": 53.0,
-    "top_rank": 33,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2770,7 +2845,7 @@
       "wiki_en": ""
     },
     "importance_score": 53.0,
-    "top_rank": 34,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2828,7 +2903,7 @@
       "wiki_en": "Dominic Fritz"
     },
     "importance_score": 48.0,
-    "top_rank": 35,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2886,7 +2961,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 36,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2941,7 +3016,7 @@
     "lead_ro": "România o va întâlni pe Italia în barajul pentru Campionatul Mondial feminin de handbal din 2027 și este considerată favorită. Naționala română va juca prima manșă acasă, pe 7 sau 8 aprilie, iar returul este programat în Italia, pe 10 sau 11 aprilie.",
     "content_ro": "• **Italia va fi adversara României** în barajul pentru calificarea la Campionatul Mondial din 2027. Tragerea la sorți a avut loc la Katowice, în Polonia, iar România este văzută drept favorită în această confruntare.\n\n• **România va disputa prima manșă pe teren propriu:** partida este programată pe 7 sau 8 aprilie 2027, iar returul se va juca în Italia, pe 10 sau 11 aprilie. Orașul care va găzdui meciul din România nu a fost încă stabilit.\n\n• **Cele două echipe s-au întâlnit și în 2025**, în barajul pentru Campionatul Mondial din acel an. România a câștigat cu 30–21 în deplasare și cu 31–18 pe teren propriu.\n\n• **Italia a participat o singură dată la un Campionat Mondial**, în 2001, și nu a fost prezentă la Campionatul European feminin. România, în schimb, a luat parte la toate cele 27 de ediții ale CM: a obținut aurul în 1962, argintul în 1973 și 2005 și bronzul în 2015.\n\n• **Ungaria va găzdui Campionatul Mondial din 2027**, între 30 noiembrie și 19 decembrie. Meciurile se vor disputa la Budapesta, Győr, Debrecen și Tatabánya. Norvegia, campioana en-titre, și Ungaria, în calitate de gazdă, sunt deja calificate, iar învingătoarea finalei Campionatului European va obține la rândul ei un loc direct.",
     "importance_score": 48.0,
-    "top_rank": 37,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3000,7 +3075,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 48.0,
-    "top_rank": 38,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3058,7 +3133,7 @@
       "wiki_en": "Dacia Bigster"
     },
     "importance_score": 48.0,
-    "top_rank": 39,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3116,7 +3191,7 @@
       "wiki_en": "NATO"
     },
     "importance_score": 48.0,
-    "top_rank": 40,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3174,7 +3249,7 @@
       "wiki_en": "Romanian darter"
     },
     "importance_score": 48.0,
-    "top_rank": 41,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3233,7 +3308,7 @@
       "wiki_en": "Kelemen Hunor"
     },
     "importance_score": 48.0,
-    "top_rank": 42,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3285,7 +3360,7 @@
       "wiki_en": "Cristina Neagu"
     },
     "importance_score": 45.0,
-    "top_rank": 43,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3343,7 +3418,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 44,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3404,7 +3479,7 @@
       "wiki_en": "Black Sea"
     },
     "importance_score": 43.0,
-    "top_rank": 45,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3462,7 +3537,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 43.0,
-    "top_rank": 46,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3520,7 +3595,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 47,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3578,7 +3653,7 @@
       "wiki_en": "Thomas Müller"
     },
     "importance_score": 43.0,
-    "top_rank": 48,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3636,7 +3711,7 @@
       "wiki_en": "Cristian Chivu"
     },
     "importance_score": 43.0,
-    "top_rank": 49,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3682,7 +3757,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 50,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3728,7 +3803,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 51,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3787,7 +3862,7 @@
       "wiki_en": "Princess Eugenie"
     },
     "importance_score": 40.0,
-    "top_rank": 52,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3845,7 +3920,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 53,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3904,7 +3979,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 54,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3952,7 +4027,7 @@
     "lead_ro": "O instanță din Chile a dispus pedepse între 21 și 38 de ani de închisoare pentru șapte pompieri, în dosarul incendiilor din 2024 din zona orașului Viña del Mar. Dezastrul s-a soldat cu 138 de morți, iar doi dintre ceilalți inculpați au fost achitați.",
     "content_ro": "• **Sentința** Cei șapte pompieri au primit pedepse cuprinse între 21 și 38 de ani, după ce au fost găsiți vinovați de provocarea intenționată a unor incendii mortale și de asociere în vederea comiterii de infracțiuni.\n\n• **Incendiile** Mai multe focare au izbucnit simultan în apropiere de Viña del Mar, pe 2 februarie 2024. În urma lor au murit 138 de oameni, iar temperaturile ridicate și vântul au favorizat răspândirea flăcărilor.\n\n• **Motivația** Potrivit anchetei, pompierii urmăreau să obțină venituri din plata orelor suplimentare după izbucnirea incendiilor; unul dintre ei a invocat și dorința de adrenalină.\n\n• **Alte decizii** Doi inculpați din același dosar au fost achitați. Procurorii ceruseră condamnarea la închisoare pe viață.",
     "importance_score": 38.0,
-    "top_rank": 55,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4005,7 +4080,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 56,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4057,7 +4132,7 @@
       "wiki_en": "Dominic Fritz"
     },
     "importance_score": 38.0,
-    "top_rank": 57,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4109,7 +4184,7 @@
       "wiki_en": "Erling Haaland"
     },
     "importance_score": 38.0,
-    "top_rank": 58,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4161,48 +4236,6 @@
       "wiki_en": "KNDS"
     },
     "importance_score": 38.0,
-    "top_rank": 59,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_3e6d24006c",
-    "tags": [
-      "bundesliga",
-      "borussia-dortmund",
-      "rb-leipzig",
-      "bayer-leverkusen"
-    ],
-    "fingerprint": "3ea4130c00e741dff9c644f1cd523bf1",
-    "synth_links": [
-      "https://www.gsp.ro/international/campionate/leipzig-victorie-dortmund-bundesliga-1010901.html",
-      "https://www.news.ro/sport/bundesliga-dortmund-pierde-la-leipzig-0-2-si-rateaza-fotoliul-de-lider-1922400119052026122223070774"
-    ],
-    "category": "Sport",
-    "image": "http://i0.1616.ro/media/2/2701/33670/23070774/1/bundesliga.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Dortmund a pierdut primul loc în Bundesliga! Meci încheiat în 9 jucători",
-        "link": "https://www.gsp.ro/international/campionate/leipzig-victorie-dortmund-bundesliga-1010901.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Bundesliga: Dortmund pierde la Leipzig, 0-2, şi ratează fotoliul de lider",
-        "link": "https://www.news.ro/sport/bundesliga-dortmund-pierde-la-leipzig-0-2-si-rateaza-fotoliul-de-lider-1922400119052026122223070774"
-      }
-    ],
-    "published_at": 1797713985,
-    "title_hu": "A Leipzig legyőzte a Dortmundot, a Leverkusen került az élre",
-    "lead_hu": "Az RB Leipzig 2–0-ra nyert a Borussia Dortmund ellen a Bundesliga 14. fordulójában. A vendégek két kiállítás miatt kilenc emberrel fejezték be a mérkőzést, a Dortmund pedig a második helyre csúszott vissza.",
-    "content_hu": "• **Leipzigi győzelem:** Az RB Leipzig hazai pályán 2–0-ra múlta felül a Borussia Dortmundot a Bundesliga 14. fordulójában.\n\n• **Nkunku duplázott:** Christopher Nkunku a 10. percben szerezte meg a vezetést, majd a 81. percben állította be a végeredményt.\n\n• **Két dortmundi kiállítás:** Waldemar Antont a 36. percben kiállították, Julian Ryerson pedig a 79. percben kapta meg a második sárga lapját; a vendégek így kilenc játékossal zárták a találkozót.\n\n• **Változás a tabella élén:** A 30 pontos Dortmund a második helyre került, miután az őszi idény végén 31 pontos Bayer Leverkusen átvette a vezetést. A Leipzig 25 ponttal az ötödik helyen áll.",
-    "title_ro": "Leipzig a învins-o pe Dortmund, iar Leverkusen a urcat pe primul loc",
-    "lead_ro": "RB Leipzig s-a impus cu 2-0 în fața Borussiei Dortmund, în etapa a 14-a din Bundesliga. Oaspeții au încheiat partida cu nouă jucători, după două eliminări, și au coborât pe locul secund în clasament.",
-    "content_ro": "• **Victorie pentru Leipzig:** RB Leipzig a câștigat cu 2-0 meciul disputat pe teren propriu împotriva Borussiei Dortmund, în etapa a 14-a din Bundesliga.\n\n• **Nkunku a înscris de două ori:** Christopher Nkunku a deschis scorul în minutul 10 și a stabilit rezultatul final în minutul 81.\n\n• **Două eliminări la Dortmund:** Waldemar Anton a fost eliminat în minutul 36, iar Julian Ryerson a primit al doilea cartonaș galben în minutul 79. Borussia a terminat astfel partida în nouă oameni.\n\n• **Leverkusen conduce clasamentul:** Dortmund, cu 30 de puncte, a coborât pe locul al doilea, în timp ce Bayer Leverkusen, cu 31 de puncte, a ajuns lider. RB Leipzig ocupă poziția a cincea, cu 25 de puncte.",
-    "importance_score": 35.0,
     "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
@@ -4210,16 +4243,25 @@
   {
     "group_id": "group_7e0b607d6f",
     "tags": [
-      "sport"
+      "fc-barcelona",
+      "real-sociedad",
+      "la-liga",
+      "raphinha"
+    ],
+    "fingerprint": "fdd067c0f215f07f9552a10fdabbf88a",
+    "synth_links": [
+      "https://www.gsp.ro/international/campionate/live-barcelona-real-sociedad-in-etapa-17-din-la-liga-1010699.html",
+      "https://www.news.ro/sport/la-liga-victorie-la-scor-de-neprezentare-a-barcelonei-3-0-cu-real-sociedad-1922400120362026120023071065"
     ],
     "category": "Sport",
     "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/19122026/c89bae12-3788-4d51-b895-1c536d3c1858.png?width=290&height=208",
-    "is_synthesized": false,
+    "is_synthesized": true,
+    "rejected": false,
     "sources_count": 2,
     "sources": [
       {
         "source": "GSP - Gazeta Sporturilor",
-        "title": "Deschidere rapidă de scor în Barcelona - Real Sociedad, în etapa 17 din La Liga",
+        "title": "Barcelona „omoară” LaLiga » 3-0 cu Sociedad și ajunge la 17 victorii din 18 posibile",
         "link": "https://www.gsp.ro/international/campionate/live-barcelona-real-sociedad-in-etapa-17-din-la-liga-1010699.html"
       },
       {
@@ -4228,15 +4270,66 @@
         "link": "https://www.news.ro/sport/la-liga-victorie-la-scor-de-neprezentare-a-barcelonei-3-0-cu-real-sociedad-1922400120362026120023071065"
       }
     ],
-    "published_at": 1797710683,
-    "title_hu": "Deschidere rapidă de scor în Barcelona - Real Sociedad, în etapa 17 din La Liga",
-    "lead_hu": "Barcelona primește în aceste momente vizita lui Real Sociedad, în etapa 17 din La Liga. Meciul a început la 22:00 și este transmis în direct la TV pe Prima Sport 1 și Digi Sport 1, dar și în format li…",
-    "content_hu": "Barcelona primește în aceste momente vizita lui Real Sociedad, în etapa 17 din La Liga. Meciul a început la 22:00 și este transmis în direct la TV pe Prima Sport 1 și Digi Sport 1, dar și în format liveTEXT pe GSP.ro. Barcelona traversează o formă excelentă. Are 11 victorii consecutive în toate competițiile și e lider autoritar în campionat, cu 8 puncte peste Real Madrid. Real Sociedad a câștigat ultimele 3 meciuri, însă anterior a avut o serie de 5 eșecuri la rând. ...",
-    "title_ro": "Deschidere rapidă de scor în Barcelona - Real Sociedad, în etapa 17 din La Liga",
-    "lead_ro": "Barcelona primește în aceste momente vizita lui Real Sociedad, în etapa 17 din La Liga. Meciul a început la 22:00 și este transmis în direct la TV pe Prima Sport 1 și Digi Sport 1, dar și în format li…",
-    "content_ro": "Barcelona primește în aceste momente vizita lui Real Sociedad, în etapa 17 din La Liga. Meciul a început la 22:00 și este transmis în direct la TV pe Prima Sport 1 și Digi Sport 1, dar și în format liveTEXT pe GSP.ro. Barcelona traversează o formă excelentă. Are 11 victorii consecutive în toate competițiile și e lider autoritar în campionat, cu 8 puncte peste Real Madrid. Real Sociedad a câștigat ultimele 3 meciuri, însă anterior a avut o serie de 5 eșecuri la rând. ...",
+    "published_at": 1797717748,
+    "title_hu": "A Barcelona 3–0-ra legyőzte a Real Sociedadot",
+    "lead_hu": "Az FC Barcelona hazai pályán három góllal nyert a Real Sociedad ellen a spanyol bajnokság 17. fordulójában. A katalánok 51 ponttal vezetik a tabellát, és 18 mérkőzésükből 17-et megnyertek.",
+    "content_hu": "• **Gyors kétgólos előny** Raphinha az első félidő elején, az 1. és az 5. percben is betalált a Real Sociedad kapujába.\n\n• **Kiállítás és újabb gól** Gerard Martín a 38. percben piros lapot kapott, a létszámhátrányban játszó Barcelona harmadik gólját pedig João Cancelo szerezte az 51. percben.\n\n• **Tabellaelsőség** A Barcelona 51 ponttal áll az élen, mérlege 18 bajnoki mérkőzésen 17 győzelem.",
+    "title_ro": "Barcelona a învins-o pe Real Sociedad cu 3-0",
+    "lead_ro": "FC Barcelona a câștigat cu trei goluri diferență partida de pe teren propriu cu Real Sociedad, disputată în etapa a 17-a din campionatul Spaniei. Catalanii conduc clasamentul cu 51 de puncte, după 17 victorii în 18 meciuri.",
+    "content_ro": "• **Barcelona a început în forță** Raphinha a înscris de două ori în primele minute, în minutul 1 și în minutul 5.\n\n• **Eliminare și gol decisiv** Gerard Martín a fost eliminat în minutul 38, iar João Cancelo a stabilit scorul final în minutul 51, în timp ce Barcelona evolua în inferioritate numerică.\n\n• **Lider în campionat** FC Barcelona ocupă primul loc, cu 51 de puncte și 17 victorii în 18 partide.",
+    "kep_kereses": {
+      "wiki": "FC Barcelona",
+      "wiki_en": "FC Barcelona"
+    },
     "importance_score": 35.0,
     "top_rank": 61,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_7f4981d29f",
+    "tags": [
+      "ac-milan",
+      "como",
+      "serie-a",
+      "christian-pulisic",
+      "nico-paz"
+    ],
+    "fingerprint": "c4b74c4a9c2ab4371f6b43e650b71749",
+    "synth_links": [
+      "https://www.gsp.ro/international/campionate/ac-milan-como-serie-a-mario-gila-1010878.html",
+      "https://www.news.ro/sport/serie-a-egal-intre-ac-milan-si-como-scor-1-1-1922402319362026122123070730"
+    ],
+    "category": "Sport",
+    "image": "http://i0.1616.ro/media/2/2701/33670/23070730/1/serie-a-1.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "AC Milan - Como s-a încheiat cu rezultatul așteptat de Cristi Chivu » Accidentare groaznică pe San Siro",
+        "link": "https://www.gsp.ro/international/campionate/ac-milan-como-serie-a-mario-gila-1010878.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Serie A: Egal între AC Milan şi Como, scor 1-1",
+        "link": "https://www.news.ro/sport/serie-a-egal-intre-ac-milan-si-como-scor-1-1-1922402319362026122123070730"
+      }
+    ],
+    "published_at": 1797717017,
+    "title_hu": "Döntetlenre végzett az AC Milan és a Como",
+    "lead_hu": "Az AC Milan hazai pályán 1–1-es döntetlent játszott a Comóval a Serie A 16. fordulójában, 2026. december 19-én. Christian Pulisic és Nico Paz is betalált, a milánóiak büntetőjét pedig a videóbíró ellenőrzése után visszavonták.",
+    "content_hu": "• **1–1-es végeredmény** Az AC Milan és a Como döntetlennel zárta a San Siróban rendezett bajnoki mérkőzést.\n\n• **Pulisic szerezte a vezető gólt** Christian Pulisic a 40. percben juttatta előnyhöz a hazai csapatot.\n\n• **Nico Paz egyenlített** A Como játékosa a 62. percben állította be az 1–1-es eredményt.\n\n• **Visszavont büntető** A Milan a 80. percben tizenegyest kapott, de Livio Marinelli játékvezető a VAR-vizsgálat után megváltoztatta döntését.",
+    "title_ro": "AC Milan și Como au încheiat la egalitate",
+    "lead_ro": "AC Milan a remizat pe teren propriu cu Como, scor 1-1, în etapa a 16-a din Serie A, la 19 decembrie 2026. Christian Pulisic și Nico Paz au înscris, iar un penalty acordat milanezilor a fost anulat după verificarea VAR.",
+    "content_ro": "• **Scor final 1-1** AC Milan și Como au terminat la egalitate partida disputată pe San Siro.\n\n• **Pulisic a deschis scorul** Christian Pulisic a înscris în minutul 40 pentru echipa gazdă.\n\n• **Nico Paz a egalat** Jucătorul lui Como a stabilit scorul de 1-1 în minutul 62.\n\n• **Penalty anulat** AC Milan a primit o lovitură de pedeapsă în minutul 80, însă arbitrul Livio Marinelli și-a revizuit decizia după consultarea VAR.",
+    "kep_kereses": {
+      "wiki": "AC Milan",
+      "wiki_en": "AC Milan"
+    },
+    "importance_score": 35.0,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4282,106 +4375,7 @@
       "wiki_en": "Mureș County"
     },
     "importance_score": 35.0,
-    "top_rank": 62,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_84d8123406",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/18112026/ca6f34e6-2ee4-4e38-a3f9-e4705786d9b3.jpg?width=290&height=208",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Gigi Becali i-a anunțat în direct plecarea: „A jucat ultimul meci pentru FCSB!”",
-        "link": "https://www.gsp.ro/fotbal/liga-1/gigi-becali-fcsb-8-plecari-risto-radunovic-1010870.html"
-      },
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Se pregătește o plecare surpriză de la FCSB?! Gigi Becali s-a convins: „Dacă pierzi mingea, nu mai joci!”",
-        "link": "https://www.gsp.ro/fotbal/liga-1/fcsb-gigi-becali-plecare-joao-paulo-1010693.html"
-      }
-    ],
-    "published_at": 1797708306,
-    "title_hu": "Gigi Becali i-a anunțat în direct plecarea: „A jucat ultimul meci pentru FCSB!”",
-    "lead_hu": "După FC Botoșani - FCSB, scor 0-0, Gigi Becali a avut o intervenție în direct la TV și a anunțat care sunt jucătorii care vor părăsi echipa în această iarnă. Foarte nervos după egalul de la Botoșani, …",
-    "content_hu": "După FC Botoșani - FCSB, scor 0-0, Gigi Becali a avut o intervenție în direct la TV și a anunțat care sunt jucătorii care vor părăsi echipa în această iarnă. Foarte nervos după egalul de la Botoșani, Gigi Becali a anunțat plecări în masă de la FCSB în această iarnă. Pe lângă fotbaliștii care erau deja aflați pe lista indezirabililor, patronul bucureștenilor a anunțat că și Risto Radunovic va pleca, acesta fiind ultimul său meci la FCSB. ...",
-    "title_ro": "Gigi Becali i-a anunțat în direct plecarea: „A jucat ultimul meci pentru FCSB!”",
-    "lead_ro": "După FC Botoșani - FCSB, scor 0-0, Gigi Becali a avut o intervenție în direct la TV și a anunțat care sunt jucătorii care vor părăsi echipa în această iarnă. Foarte nervos după egalul de la Botoșani, …",
-    "content_ro": "După FC Botoșani - FCSB, scor 0-0, Gigi Becali a avut o intervenție în direct la TV și a anunțat care sunt jucătorii care vor părăsi echipa în această iarnă. Foarte nervos după egalul de la Botoșani, Gigi Becali a anunțat plecări în masă de la FCSB în această iarnă. Pe lângă fotbaliștii care erau deja aflați pe lista indezirabililor, patronul bucureștenilor a anunțat că și Risto Radunovic va pleca, acesta fiind ultimul său meci la FCSB. ...",
-    "importance_score": 35.0,
     "top_rank": 63,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_7f4981d29f",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33670/23070730/1/serie-a-1.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Serie A: Egal între AC Milan şi Como, scor 1-1",
-        "link": "https://www.news.ro/sport/serie-a-egal-intre-ac-milan-si-como-scor-1-1-1922402319362026122123070730"
-      },
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "AC Milan - Como s-a încheiat cu rezultatul așteptat de Cristi Chivu » Clipe de groază pe San Siro",
-        "link": "https://www.gsp.ro/international/campionate/ac-milan-como-serie-a-mario-gila-1010878.html"
-      }
-    ],
-    "published_at": 1797708216,
-    "title_hu": "Serie A: Egal între AC Milan şi Como, scor 1-1",
-    "lead_hu": "Echipa italiană Como a terminat la egalitate sâmbătă seara, în deplasare, scor 1-1, cu AC Milan, în etapa a 16-a din Serie A.",
-    "content_hu": "Echipa italiană Como a terminat la egalitate sâmbătă seara, în deplasare, scor 1-1, cu AC Milan, în etapa a 16-a din Serie A.",
-    "title_ro": "Serie A: Egal între AC Milan şi Como, scor 1-1",
-    "lead_ro": "Echipa italiană Como a terminat la egalitate sâmbătă seara, în deplasare, scor 1-1, cu AC Milan, în etapa a 16-a din Serie A.",
-    "content_ro": "Echipa italiană Como a terminat la egalitate sâmbătă seara, în deplasare, scor 1-1, cu AC Milan, în etapa a 16-a din Serie A.",
-    "importance_score": 35.0,
-    "top_rank": 64,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_a423de7b1b",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33631/23070746/1/accident.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Timiş: Accident cu un microbuz şi un autoturism pe autostrada A1, în apropierea localităţii Izvin/ În ambele maşini se aflau 11 adulţi şi patru minori/ Şase persoane primesc îngrijiri la faţa locului/ Traficul este parţial blocat - FOTO",
-        "link": "https://www.news.ro/eveniment/timis-accident-microbuz-autoturism-autostrada-a1-apropierea-localitatii-izvin-ambele-masini-aflau-11-adulti-patru-minori-sase-persoane-primesc-ingrijiri-fata-locului-traficul-partial-blocat-foto-1922401419142026122123070746"
-      },
-      {
-        "source": "News.ro",
-        "title": "UPDATE - Timiş: Accident cu un microbuz şi un autoturism pe autostrada A1, în apropierea localităţii Izvin/ În ambele maşini se aflau 11 adulţi şi patru minori/ Şase persoane primesc îngrijiri la faţa locului/ Trafic parţial blocat/ Precizările IPJ Timiş",
-        "link": "https://www.news.ro/eveniment/update-timis-accident-microbuz-autoturism-autostrada-a1-apropierea-localitatii-izvin-ambele-masini-aflau-11-adulti-patru-minori-sase-persoane-primesc-ingrijiri-fata-locului-trafic-partial-blocat-1922401419002026122123070746"
-      }
-    ],
-    "published_at": 1797707654,
-    "title_hu": "Timiş: Accident cu un microbuz şi un autoturism pe autostrada A1, în apropierea localităţii Izvin/ În ambele maşini se aflau 11 adulţi şi patru minori/ Şase persoane primesc îngrijiri la faţa locului/ Traficul este parţial blocat - FOTO",
-    "lead_hu": "Un accident în care au fost implicate un microbuz şi un autoturism a avut loc sâmbătă seară, pe autostrada A1, în apropierea localităţii Izvin, din judeţul Timi. În ambele maşini se aflau, în total, 1…",
-    "content_hu": "Un accident în care au fost implicate un microbuz şi un autoturism a avut loc sâmbătă seară, pe autostrada A1, în apropierea localităţii Izvin, din judeţul Timi. În ambele maşini se aflau, în total, 11 adulţi şi patru minori. Potrivit primelor informaţii, şase persoane adulte primesc îngrijiri medicale la faţa locului. Poliţiştii au anunţat că la această oră traficul rutier dinspre Timişoara înspre localitatea Margina este parţial blocat.",
-    "title_ro": "Timiş: Accident cu un microbuz şi un autoturism pe autostrada A1, în apropierea localităţii Izvin/ În ambele maşini se aflau 11 adulţi şi patru minori/ Şase persoane primesc îngrijiri la faţa locului/ Traficul este parţial blocat - FOTO",
-    "lead_ro": "Un accident în care au fost implicate un microbuz şi un autoturism a avut loc sâmbătă seară, pe autostrada A1, în apropierea localităţii Izvin, din judeţul Timi. În ambele maşini se aflau, în total, 1…",
-    "content_ro": "Un accident în care au fost implicate un microbuz şi un autoturism a avut loc sâmbătă seară, pe autostrada A1, în apropierea localităţii Izvin, din judeţul Timi. În ambele maşini se aflau, în total, 11 adulţi şi patru minori. Potrivit primelor informaţii, şase persoane adulte primesc îngrijiri medicale la faţa locului. Poliţiştii au anunţat că la această oră traficul rutier dinspre Timişoara înspre localitatea Margina este parţial blocat.",
-    "importance_score": 35.0,
-    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4428,7 +4422,7 @@
       "wiki_en": "Brăila"
     },
     "importance_score": 33.0,
-    "top_rank": 66,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4475,7 +4469,7 @@
       "wiki_en": "Venice"
     },
     "importance_score": 33.0,
-    "top_rank": 67,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4522,7 +4516,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 68,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4574,7 +4568,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 69,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4626,7 +4620,7 @@
       "wiki_en": "Gabriel Liiceanu"
     },
     "importance_score": 33.0,
-    "top_rank": 70,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4678,7 +4672,7 @@
       "wiki_en": "Ministry of Internal Affairs (Romania)"
     },
     "importance_score": 33.0,
-    "top_rank": 71,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4730,7 +4724,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 72,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4782,7 +4776,7 @@
       "wiki_en": "CFR Cluj"
     },
     "importance_score": 30.0,
-    "top_rank": 73,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4830,7 +4824,7 @@
     "lead_ro": "Uniunea Europeană va aloca 51,32 milioane de euro în 2027 pentru recrutarea cercetătorilor postdoctorali și susținerea carierelor științifice. Organizațiile participante trebuie să își asume continuarea angajării cercetătorilor după încheierea finanțării europene.",
     "content_ro": "• **Un buget de 51,32 milioane de euro** Programul „MSCA Choose Europe for Science” face parte din acțiunile Marie Skłodowska-Curie și este finanțat prin Horizon Europe. Un beneficiar poate primi cel mult 10 milioane de euro.\n\n• **Angajamentul de a păstra cercetătorii** Pot depune proiecte universități, institute de cercetare, companii, instituții publice, spitale și alte organizații eligibile din statele UE sau din țările asociate programului Horizon Europe. Fiecare beneficiar trebuie să recruteze cel puțin trei cercetători postdoctorali și să continue angajarea acestora după perioada finanțată de UE.\n\n• **Finanțare în două etape** Proiectele vor dura 48 sau 60 de luni. Uniunea Europeană va finanța prima etapă, de 24 sau 36 de luni, iar instituția beneficiară va susține următoarele 24 de luni.\n\n• **Rezultatele primei ediții** Apelul lansat în 2025 a primit 58 de propuneri din 18 țări. Au fost selectate 16 proiecte coordonate de organizații din nouă state; România nu s-a aflat printre țările care au coordonat proiecte câștigătoare.\n\n• **Calendarul candidaturilor** Proiectele pot fi depuse până la 6 aprilie 2027, ora 17:00 CEST. Rezultatele evaluării sunt așteptate în septembrie 2027, iar primele posturi ar urma să fie publicate pe platforma EURAXESS în a doua jumătate a anului 2028.",
     "importance_score": 30.0,
-    "top_rank": 74,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4882,7 +4876,7 @@
       "wiki_en": "China"
     },
     "importance_score": 30.0,
-    "top_rank": 75,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4929,7 +4923,7 @@
       "wiki_en": "Nicolaus Copernicus"
     },
     "importance_score": 28.0,
-    "top_rank": 76,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4976,7 +4970,7 @@
       "wiki_en": "Matvii Bidnyi"
     },
     "importance_score": 28.0,
-    "top_rank": 77,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5022,53 +5016,7 @@
       "wiki_en": "Gadi Eisenkot"
     },
     "importance_score": 28.0,
-    "top_rank": 78,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_cd137af0ce",
-    "tags": [
-      "melania-trump",
-      "thomas-massie",
-      "epstein-aktak",
-      "egyesult-allamok"
-    ],
-    "fingerprint": "c54cdc1c5957e6a77b6d60636748941c",
-    "synth_links": [
-      "https://www.mediafax.ro/stirile-zilei/invatati-sa-spuneti-adevarul-melania-trump-nervoasa-privind-acuzatiile-conform-carora-ar-fi-mentionata-in-dosarele-epstein-23863146",
-      "https://www.zf.ro/business-international/melania-trump-nervoasa-privind-acuzatiile-conform-carora-ar-fi-mentionata-in-dosarele-epstein-23311053"
-    ],
-    "category": "Gazdaság",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8172030-hepta_mediafax_foto-dpa_hepta-1200x800.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Melania Trump, nervoasă privind acuzaţiile conform cărora ar fi menţionată în dosarele Epstein",
-        "link": "https://www.zf.ro/business-international/melania-trump-nervoasa-privind-acuzatiile-conform-carora-ar-fi-mentionata-in-dosarele-epstein-23311053"
-      },
-      {
-        "source": "Mediafax",
-        "title": "„Învățați să spuneți adevărul”. Melania Trump, nervoasă privind acuzațiile conform cărora ar fi menționată în dosarele Epstein",
-        "link": "https://www.mediafax.ro/stirile-zilei/invatati-sa-spuneti-adevarul-melania-trump-nervoasa-privind-acuzatiile-conform-carora-ar-fi-mentionata-in-dosarele-epstein-23863146"
-      }
-    ],
-    "published_at": 1797705458,
-    "title_hu": "Melania Trump nyilvános bocsánatkérésre szólította fel Thomas Massie-t",
-    "lead_hu": "Melania Trump december 19-én az X-en reagált Thomas Massie republikánus képviselő Epstein-aktákkal kapcsolatos utalásaira. Az amerikai first lady azt követelte, hogy a politikus vonja vissza állításait és kérjen bocsánatot.",
-    "content_hu": "• **December 19-i reakció** Melania Trump az X-en válaszolt Thomas Massie republikánus képviselőnek, aki arra utalt, hogy az Epstein-aktákban róla is lehetnek kellemetlen információk.\n\n• **Bizonyítékot kért** Trump arra hivatkozott, hogy már hónapokkal korábban nyilvánosságra hozta álláspontját az ügyben, és felszólította Massie-t: jelöljön meg egy konkrét részletet a dokumentumokból, amely alátámasztja az állítását.\n\n• **Bocsánatkérést követelt** A first lady arra kérte a képviselőt, hogy korrigálja a róla kialakított képet és kérjen elnézést. Szerinte Massie két éve politikai célokra használja fel az ügyet.\n\n• **Az akták nyilvánosságra hozatala** Massie a Jeffrey Epstein elítélt szexuális bűnelkövetőhöz kapcsolódó, még nem publikált iratok közzétételének egyik hangos támogatója.",
-    "title_ro": "Melania Trump i-a cerut public lui Thomas Massie să-și ceară scuze",
-    "lead_ro": "Pe 19 decembrie, Melania Trump a reacționat pe X la afirmațiile congresmanului republican Thomas Massie despre dosarele Epstein. Prima Doamnă a Statelor Unite i-a cerut acestuia să-și retragă acuzațiile și să prezinte scuze.",
-    "content_ro": "• **Reacția din 19 decembrie** Melania Trump i-a răspuns pe X congresmanului republican Thomas Massie, care a sugerat că dosarele Epstein ar putea conține informații compromițătoare despre ea.\n\n• **A cerut dovezi** Trump a amintit că poziția sa în această privință fusese făcută publică cu luni în urmă și i-a solicitat lui Massie să indice un pasaj concret din documente care să-i susțină afirmațiile.\n\n• **A solicitat scuze** Prima Doamnă i-a cerut congresmanului să corecteze imaginea creată despre ea și să-și prezinte scuzele. Ea a afirmat că Massie o folosește în scopuri politice de doi ani.\n\n• **Publicarea dosarelor** Massie se numără printre susținătorii vocali ai publicării documentelor încă nedivulgate legate de Jeffrey Epstein, infractor sexual condamnat.",
-    "kep_kereses": {
-      "wiki": "Melania Trump",
-      "wiki_en": "Melania Trump"
-    },
-    "importance_score": 28.0,
-    "top_rank": 79,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5114,7 +5062,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 80,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5160,7 +5108,7 @@
       "wiki_en": "New York City"
     },
     "importance_score": 28.0,
-    "top_rank": 81,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5206,7 +5154,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 82,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5252,7 +5200,7 @@
       "wiki_en": "Bucharest"
     },
     "importance_score": 28.0,
-    "top_rank": 83,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5298,7 +5246,7 @@
       "wiki_en": "Gabriel Liiceanu"
     },
     "importance_score": 28.0,
-    "top_rank": 84,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5344,7 +5292,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 85,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5390,7 +5338,7 @@
       "wiki_en": "Crina Pintea"
     },
     "importance_score": 28.0,
-    "top_rank": 86,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5436,7 +5384,7 @@
       "wiki_en": "Meghan, Duchess of Sussex"
     },
     "importance_score": 28.0,
-    "top_rank": 87,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5482,7 +5430,7 @@
       "wiki_en": "Elon Musk"
     },
     "importance_score": 28.0,
-    "top_rank": 88,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5528,7 +5476,7 @@
       "wiki_en": "Zinedine Zidane"
     },
     "importance_score": 28.0,
-    "top_rank": 89,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5574,7 +5522,7 @@
       "wiki_en": "Serbia"
     },
     "importance_score": 28.0,
-    "top_rank": 90,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5620,7 +5568,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 91,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5666,7 +5614,7 @@
       "wiki_en": "Cuba"
     },
     "importance_score": 28.0,
-    "top_rank": 92,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5712,7 +5660,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 93,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5758,7 +5706,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 94,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5804,7 +5752,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 95,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5851,7 +5799,7 @@
       "wiki_en": "European Commission"
     },
     "importance_score": 28.0,
-    "top_rank": 96,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5897,7 +5845,7 @@
       "wiki_en": "Bârsana"
     },
     "importance_score": 28.0,
-    "top_rank": 97,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5944,7 +5892,7 @@
       "wiki_en": "Peter the Great"
     },
     "importance_score": 28.0,
-    "top_rank": 98,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5990,7 +5938,7 @@
       "wiki_en": "Mihai Covaliu"
     },
     "importance_score": 28.0,
-    "top_rank": 99,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6036,7 +5984,7 @@
       "wiki_en": "Irina Rimes"
     },
     "importance_score": 28.0,
-    "top_rank": 100,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6082,7 +6030,7 @@
       "wiki_en": "Iran"
     },
     "importance_score": 28.0,
-    "top_rank": 101,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6128,7 +6076,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 25.0,
-    "top_rank": 102,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6174,7 +6122,7 @@
       "wiki_en": "Israel"
     },
     "importance_score": 25.0,
-    "top_rank": 103,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6216,7 +6164,7 @@
     "lead_ro": "Bradul potrivit se alege în funcție de spațiul disponibil, greutatea ornamentelor și preferința pentru parfum sau rezistență. Prospețimea poate fi verificată observând acele și lovind ușor trunchiul de sol.",
     "content_ro": "• **Dimensiunile spațiului** trebuie verificate înainte de cumpărare: măsoară înălțimea camerei și lățimea disponibilă pentru brad. Ia în calcul și suportul, precum și decorațiunea din vârf.\n\n• **Greutatea ornamentelor** influențează alegerea speciei: ramurile mai solide sunt necesare pentru globuri mari și decorațiuni grele.\n\n• **Verificarea prospețimii** presupune ca acele să fie flexibile și să nu se desprindă ușor. Dacă, după ce lovești ușor partea de jos a trunchiului de sol, cad multe ace, bradul ar putea să nu mai fie proaspăt.\n\n• **Molidul european** este o alegere tradițională, cu o coroană bogată și numeroase ramuri. Are un miros intens de conifere, iar ramurile sale pot susține diferite ornamente.",
     "importance_score": 25.0,
-    "top_rank": 104,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6263,7 +6211,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 105,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6309,7 +6257,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 25.0,
-    "top_rank": 106,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6355,53 +6303,7 @@
       "wiki_en": "Japan"
     },
     "importance_score": 25.0,
-    "top_rank": 107,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_61b26ea198",
-    "tags": [
-      "kozuti-baleset",
-      "mentoauto",
-      "balacita",
-      "mehedinti"
-    ],
-    "fingerprint": "d0cfe38cbe1bf44773ae5ea7202fd092",
-    "synth_links": [
-      "https://www.mediafax.ro/social/accident-rutier-cu-o-ambulanta-in-mehedinti-pacienta-si-asistenta-medicala-ranite-23862784",
-      "https://www.news.ro/eveniment/ambulanta-implicata-intr-un-accident-rutier-in-mehedinti-autospeciala-a-lovit-un-autoturism-parcat-proiectandu-l-in-alt-autovehicul-pacienta-din-ambulanta-si-o-asistenta-ranite-1922400419022026120023068088"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33631/23068088/1/ambulanta.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Accident rutier cu o ambulanță, în Mehedinți. Pacientă și asistentă medicală, rănite",
-        "link": "https://www.mediafax.ro/social/accident-rutier-cu-o-ambulanta-in-mehedinti-pacienta-si-asistenta-medicala-ranite-23862784"
-      },
-      {
-        "source": "News.ro",
-        "title": "Ambulanţă implicată într-un accident rutier, în Mehedinţi/ Autospeciala a lovit un autoturism parcat, proiectându-l în alt autovehicul/ Pacienta din ambulanţă şi o asistentă, rănite",
-        "link": "https://www.news.ro/eveniment/ambulanta-implicata-intr-un-accident-rutier-in-mehedinti-autospeciala-a-lovit-un-autoturism-parcat-proiectandu-l-in-alt-autovehicul-pacienta-din-ambulanta-si-o-asistenta-ranite-1922400419022026120023068088"
-      }
-    ],
-    "published_at": 1797657453,
-    "title_hu": "Mentőautó ütközött parkoló járművekkel Mehedinți megyében",
-    "lead_hu": "Péntek este balesetet szenvedett egy beteget szállító mentőautó a romániai Bălăcițában. A jármű egy parkoló autónak ütközött, amely nekicsapódott egy másik kocsinak; a beteg és egy mentőápoló megsérült.",
-    "content_hu": "• **A baleset helyszíne** Bălăcița volt, Mehedinți megyében. A 34 éves mentőautó-vezető egy út szélén parkoló autónak ütközött.\n\n• **Az ütközés következménye** az lett, hogy a meglökött gépkocsi egy másik, szintén parkoló járműnek csapódott.\n\n• **Két ember megsérült:** a mentőautóban utazó beteg és egy mentőápoló.\n\n• **A sofőr alkoholszondás vizsgálata** negatív eredményt adott. A rendőrség gondatlanságból okozott testi sértés gyanúja miatt indított eljárást, és vizsgálja a baleset körülményeit.",
-    "title_ro": "Ambulanță implicată într-un accident cu mașini parcate, în Mehedinți",
-    "lead_ro": "O ambulanță care transporta o pacientă a fost implicată vineri seară într-un accident în Bălăcița, județul Mehedinți. Vehiculul a lovit o mașină parcată, proiectată apoi într-un alt autoturism; pacienta și o asistentă medicală au fost rănite.",
-    "content_ro": "• **Accidentul s-a produs** în localitatea Bălăcița, județul Mehedinți. Ambulanța condusă de un bărbat de 34 de ani a intrat într-un autoturism parcat pe marginea drumului.\n\n• **În urma impactului,** mașina lovită a fost proiectată într-un alt vehicul parcat.\n\n• **Două persoane au fost rănite:** pacienta transportată de ambulanță și o asistentă medicală.\n\n• **Testarea șoferului cu aparatul etilotest** a avut rezultat negativ. Poliția a deschis un dosar pentru vătămare corporală din culpă și continuă cercetările privind împrejurările accidentului.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 25.0,
-    "top_rank": 108,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6443,7 +6345,7 @@
     "lead_ro": "Petrolul Ploiești a câștigat pe teren propriu, cu 4-1, în fața echipei FC Voluntari, în etapa a 20-a din Superliga. Oaspeții au deschis scorul, însă gazdele au egalat înainte de pauză și au înscris de trei ori în repriza a doua.",
     "content_ro": "• **Voluntari a marcat prima**: Chică-Roșă a transformat un penalty în minutul 17, iar Lucho Vega a egalat în minutul 25.\n\n• **Petrolul a preluat conducerea după pauză**: Tiberiu Căpușă a înscris în minutul 56.\n\n• **Gazdele au mai punctat de două ori în final**: Alexandru Dumitrescu a marcat în minutul 77, iar Daniel Nlundulu în minutul 79, stabilind scorul de 4-1.\n\n• **Victoria a contat și în clasament după depunctare**: Petrolul a ajuns la 25 de puncte și a urcat pe locul al optulea, în timp ce FC Voluntari avea 10 puncte și ocupa poziția a 15-a.",
     "importance_score": 23.0,
-    "top_rank": 109,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6473,7 +6375,7 @@
     "lead_hu": "Karácsonyig minden nap más-más embert kérünk meg arra, mutassa meg lelkének egy apró darabkáját egy rövid videóban....",
     "content_hu": "Karácsonyig minden nap más-más embert kérünk meg arra, mutassa meg lelkének egy apró darabkáját egy rövid videóban.",
     "importance_score": 23.0,
-    "top_rank": 110,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6519,7 +6421,7 @@
       "wiki_en": "Japan"
     },
     "importance_score": 23.0,
-    "top_rank": 111,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6565,7 +6467,7 @@
       "wiki_en": "Roznov"
     },
     "importance_score": 23.0,
-    "top_rank": 112,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6611,7 +6513,7 @@
       "wiki_en": "Brașov"
     },
     "importance_score": 23.0,
-    "top_rank": 113,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6657,7 +6559,7 @@
       "wiki_en": "Hungary women's national handball team"
     },
     "importance_score": 23.0,
-    "top_rank": 114,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6707,7 +6609,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 115,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6753,7 +6655,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 116,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6799,7 +6701,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 117,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6845,7 +6747,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 118,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6891,7 +6793,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 119,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6937,40 +6839,7 @@
       "wiki_en": "ASC Oțelul Galați"
     },
     "importance_score": 23.0,
-    "top_rank": 120,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_438bb7a205",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2026/12/19/134405/sat-spania.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C667%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Un sat întreg din Spania se vinde cu puțin peste 200.000 de euro. Cât costă casele și terenurile din zonele rurale",
-        "link": "https://stirileprotv.ro/stiri/international/un-sat-intreg-din-spania-se-vinde-cu-putin-peste-200-000-de-euro-cat-costa-casele-si-terenurile-din-zonele-rurale.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Un sat cu șapte case și două hectare de teren costă cât o mașină, în Spania. Prețul incredibil la care a fost vândut",
-        "link": "https://stirileprotv.ro/stiri/international/un-sat-cu-sapte-case-si-doua-hectare-de-teren-costa-cat-o-masina-in-spania-pretul-incredibil-la-care-a-fost-vandut.html"
-      }
-    ],
-    "published_at": 1797687851,
-    "title_hu": "Un sat întreg din Spania se vinde cu puțin peste 200.000 de euro. Cât costă casele și terenurile din zonele rurale",
-    "lead_hu": "Un apartament de 46 de metri pătrați în Barcelona sau unul de 39 de metri pătrați în Madrid poate costa aproape cât un sat întreg din Spania rurală.",
-    "content_hu": "Un apartament de 46 de metri pătrați în Barcelona sau unul de 39 de metri pătrați în Madrid poate costa aproape cât un sat întreg din Spania rurală.",
-    "title_ro": "Un sat întreg din Spania se vinde cu puțin peste 200.000 de euro. Cât costă casele și terenurile din zonele rurale",
-    "lead_ro": "Un apartament de 46 de metri pătrați în Barcelona sau unul de 39 de metri pătrați în Madrid poate costa aproape cât un sat întreg din Spania rurală.",
-    "content_ro": "Un apartament de 46 de metri pătrați în Barcelona sau unul de 39 de metri pătrați în Madrid poate costa aproape cât un sat întreg din Spania rurală.",
-    "importance_score": 23.0,
-    "top_rank": 121,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7016,7 +6885,7 @@
       "wiki_en": "Daniel Pancu"
     },
     "importance_score": 23.0,
-    "top_rank": 122,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7062,7 +6931,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 123,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7108,7 +6977,7 @@
       "wiki_en": "European Handball Federation"
     },
     "importance_score": 23.0,
-    "top_rank": 124,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7154,7 +7023,7 @@
       "wiki_en": "FCV Farul Constanța"
     },
     "importance_score": 23.0,
-    "top_rank": 125,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7200,40 +7069,7 @@
       "wiki_en": "JJ Gabriel"
     },
     "importance_score": 23.0,
-    "top_rank": 126,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_5684771cba",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/12082026/f5958e60-3745-4e2d-9ddb-e734c15774e0.jpg?width=290&height=208",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Procurorul în procesul morții lui Maradona: „Medicii au făcut totul ca să nu facă nimic!” » Marți se dă sentința",
-        "link": "https://www.gsp.ro/international/campionate/procurorul-in-procesul-mortii-lui-maradona-medicii-au-facut-totul-ca-sa-nu-faca-nimic-marti-se-da-sentinta-1010721.html"
-      },
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Procurorul în procesul morții lui Maradona: „Medicii au făcut totul ca să nu facă nimic!” » Marți se dă sentința",
-        "link": "https://www.gsp.ro/international/campionate/procuror-procesul-mortii-diego-maradona-medicii-au-facut-totul-ca-sa-nu-faca-nimic-1010721.html"
-      }
-    ],
-    "published_at": 1797680773,
-    "title_hu": "Procurorul în procesul morții lui Maradona: „Medicii au făcut totul ca să nu facă nimic!” » Marți se dă sentința",
-    "lead_hu": "Instanța din Argentina pronunță marți verdictul în cazul morții lui Diego Armando Maradona, survenită în 2020, atunci când legenda argentiniană avea 60 de ani. Trei medici, două asistente și o psiholo…",
-    "content_hu": "Instanța din Argentina pronunță marți verdictul în cazul morții lui Diego Armando Maradona, survenită în 2020, atunci când legenda argentiniană avea 60 de ani. Trei medici, două asistente și o psiholoagă sunt acuzați de îngrijire necorespunzătoare în perioada de recuperare după operația de îndepărtare a unui cheag de sânge din creier. ...",
-    "title_ro": "Procurorul în procesul morții lui Maradona: „Medicii au făcut totul ca să nu facă nimic!” » Marți se dă sentința",
-    "lead_ro": "Instanța din Argentina pronunță marți verdictul în cazul morții lui Diego Armando Maradona, survenită în 2020, atunci când legenda argentiniană avea 60 de ani. Trei medici, două asistente și o psiholo…",
-    "content_ro": "Instanța din Argentina pronunță marți verdictul în cazul morții lui Diego Armando Maradona, survenită în 2020, atunci când legenda argentiniană avea 60 de ani. Trei medici, două asistente și o psiholoagă sunt acuzați de îngrijire necorespunzătoare în perioada de recuperare după operația de îndepărtare a unui cheag de sânge din creier. ...",
-    "importance_score": 23.0,
-    "top_rank": 127,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7279,7 +7115,7 @@
       "wiki_en": "Russia"
     },
     "importance_score": 23.0,
-    "top_rank": 128,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7325,73 +7161,7 @@
       "wiki_en": "José Mourinho"
     },
     "importance_score": 23.0,
-    "top_rank": 129,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_e08c2f8a1f",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/21330/23305863/1/benzinarie-shutterstock.jpg?width=700",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Surpriză neplăcută de la Finanţe în prag de sărbători: Reducerea accizei la motorină va fi doar de 10%, şi nu de 25% ca până acum. Preţul motorinei va creşte astfel cu 50 de bani pe litru de la noapte",
-        "link": "https://www.zf.ro/companii/energie/surpriza-neplacuta-de-la-finante-in-prag-de-sarbatori-reducerea-accizei-la-motorina-va-fi-doar-de-10-si-nu-de-25-ca-pana-acum-pretul-motorinei-va-creste-astfel-cu-50-de-bani-pe-litru-de-la-noapte-23305863"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "Surpriză neplăcută de la Finanţe în prag de sărbători: Reducerea accizei la motorină va fi doar de 10%, şi nu de 25% ca până acum. Preţul motorinei va creşte astfel cu 50 de bani pe litru",
-        "link": "https://www.zf.ro/companii/energie/surpriza-neplacuta-de-la-finante-in-prag-de-sarbatori-reducerea-accizei-la-motorina-va-fi-doar-de-10-si-nu-de-25-ca-pana-acum-pretul-motorinei-va-creste-astfel-cu-50-de-bani-pe-litru-23305863"
-      }
-    ],
-    "published_at": 1797677640,
-    "title_hu": "Surpriză neplăcută de la Finanţe în prag de sărbători: Reducerea accizei la motorină va fi doar de 10%, şi nu de 25% ca până acum. Preţul motorinei va creşte astfel cu 50 de bani pe litru de la noapte",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Surpriză neplăcută de la Finanţe în prag de sărbători: Reducerea accizei la motorină va fi doar de 10%, şi nu de 25% ca până acum. Preţul motorinei va creşte astfel cu 50 de bani pe litru de la noapte",
-    "lead_ro": "",
-    "content_ro": "",
-    "importance_score": 23.0,
-    "top_rank": 130,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_372d1cda69",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33639/23069363/1/chris-smith-cambridge.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Cancelarul Universităţii Cambridge şi-a suspendat o parte dintre atribuţii în urma unor acuzaţii de ”abateri grave”",
-        "link": "https://www.news.ro/externe/cancelarul-universitatii-cambridge-si-a-suspendat-o-parte-dintre-atributii-in-urma-unor-acuzatii-de-abateri-grave-1922404319012026121223069363"
-      },
-      {
-        "source": "News.ro",
-        "title": "Cancelarul Universităţii Cambridge şi-a suspendat o parte dintre atribuţii în urma unor acuzaţii de ”abateri grave”",
-        "link": "https://www.news.ro/edu-news/cancelarul-universitatii-cambridge-si-a-suspendat-o-parte-dintre-atributii-in-urma-unor-acuzatii-de-abateri-grave-1922404319002026121223069363"
-      }
-    ],
-    "published_at": 1797676981,
-    "title_hu": "Cancelarul Universităţii Cambridge şi-a suspendat o parte dintre atribuţii în urma unor acuzaţii de ”abateri grave”",
-    "lead_hu": "Universitatea Cambridge a anunţat că rectorul său onorific, Chris Smith, s-a retras temporar din exercitarea unor atribuţii oficiale, în urma unor acuzaţii de abateri grave de conduită, pe care acesta…",
-    "content_hu": "Universitatea Cambridge a anunţat că rectorul său onorific, Chris Smith, s-a retras temporar din exercitarea unor atribuţii oficiale, în urma unor acuzaţii de abateri grave de conduită, pe care acesta le respinge, transmite Reuters.",
-    "title_ro": "Cancelarul Universităţii Cambridge şi-a suspendat o parte dintre atribuţii în urma unor acuzaţii de ”abateri grave”",
-    "lead_ro": "Universitatea Cambridge a anunţat că rectorul său onorific, Chris Smith, s-a retras temporar din exercitarea unor atribuţii oficiale, în urma unor acuzaţii de abateri grave de conduită, pe care acesta…",
-    "content_ro": "Universitatea Cambridge a anunţat că rectorul său onorific, Chris Smith, s-a retras temporar din exercitarea unor atribuţii oficiale, în urma unor acuzaţii de abateri grave de conduită, pe care acesta le respinge, transmite Reuters.",
-    "importance_score": 23.0,
-    "top_rank": 131,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7437,7 +7207,7 @@
       "wiki_en": "Air France"
     },
     "importance_score": 23.0,
-    "top_rank": 132,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7484,7 +7254,7 @@
       "wiki_en": "SFR (company)"
     },
     "importance_score": 23.0,
-    "top_rank": 133,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7530,7 +7300,7 @@
       "wiki_en": "Alexandru Nazare"
     },
     "importance_score": 23.0,
-    "top_rank": 134,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7576,7 +7346,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 135,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7622,7 +7392,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 136,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7669,7 +7439,7 @@
       "wiki_en": "Nvidia"
     },
     "importance_score": 23.0,
-    "top_rank": 137,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7715,7 +7485,7 @@
       "wiki_en": "Întorsura Buzăului"
     },
     "importance_score": 20.0,
-    "top_rank": 138,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7761,7 +7531,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 20.0,
-    "top_rank": 139,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7807,7 +7577,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 140,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7854,7 +7624,7 @@
       "wiki_en": "Oklahoma"
     },
     "importance_score": 20.0,
-    "top_rank": 141,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7900,7 +7670,7 @@
       "wiki_en": "Federal Aviation Administration"
     },
     "importance_score": 20.0,
-    "top_rank": 142,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7946,7 +7716,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 20.0,
-    "top_rank": 143,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7993,7 +7763,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 20.0,
-    "top_rank": 144,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8039,7 +7809,7 @@
       "wiki_en": "Târgu Mureș"
     },
     "importance_score": 20.0,
-    "top_rank": 145,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8086,73 +7856,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 146,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_a8945b37e2",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33586/23068738/2/mae.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "MAE - Grevă a însoţitorilor de zbor şi personalului auxiliar din cadrul companiilor Ryanair şi EasyJet, din Portugalia, în perioada sărbătorilor",
-        "link": "https://www.news.ro/social/mae-greva-a-insotitorilor-de-zbor-si-personalului-auxiliar-din-cadrul-companiilor-ryanair-si-easyjet-din-portugalia-in-perioada-sarbatorilor-1922404719192026121023068738"
-      },
-      {
-        "source": "News.ro",
-        "title": "MAE - Grevă a însoţitorilor de zbor şi a personalului auxiliar din cadrul companiilor Ryanair şi EasyJet, din Portugalia, în perioada sărbătorilor",
-        "link": "https://www.news.ro/social/mae-greva-a-insotitorilor-de-zbor-si-a-personalului-auxiliar-din-cadrul-companiilor-ryanair-si-easyjet-din-portugalia-in-perioada-sarbatorilor-1922404719192026121023068738"
-      }
-    ],
-    "published_at": 1797670039,
-    "title_hu": "MAE - Grevă a însoţitorilor de zbor şi personalului auxiliar din cadrul companiilor Ryanair şi EasyJet, din Portugalia, în perioada sărbătorilor",
-    "lead_hu": "MAE a transmis o informare conform căreia zborurile Ryanair şi EasyJet,ar putea fi perturbate în perioada sărbătorilor din cauza grevelor însoţitorilor de zbor şi personalului auxiliar din Portugalia.",
-    "content_hu": "MAE a transmis o informare conform căreia zborurile Ryanair şi EasyJet,ar putea fi perturbate în perioada sărbătorilor din cauza grevelor însoţitorilor de zbor şi personalului auxiliar din Portugalia.",
-    "title_ro": "MAE - Grevă a însoţitorilor de zbor şi personalului auxiliar din cadrul companiilor Ryanair şi EasyJet, din Portugalia, în perioada sărbătorilor",
-    "lead_ro": "MAE a transmis o informare conform căreia zborurile Ryanair şi EasyJet,ar putea fi perturbate în perioada sărbătorilor din cauza grevelor însoţitorilor de zbor şi personalului auxiliar din Portugalia.",
-    "content_ro": "MAE a transmis o informare conform căreia zborurile Ryanair şi EasyJet,ar putea fi perturbate în perioada sărbătorilor din cauza grevelor însoţitorilor de zbor şi personalului auxiliar din Portugalia.",
-    "importance_score": 20.0,
-    "top_rank": 147,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_01b1ed9112",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33631/23068730/1/116789714-3048715208573026-6185457900783244075-o.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Constanţa: Accident între trei autoturisme pe DN 22 / Cinci persoane necesită îngrijiri medicale",
-        "link": "https://www.news.ro/eveniment/constanta-accident-intre-trei-autoturisme-pe-dn-22-cinci-persoane-necesita-ingrijiri-medicale-1922403719532026121023068730"
-      },
-      {
-        "source": "News.ro",
-        "title": "UPDATE - Constanţa: Accident între patru autoturisme pe DN 22 / Patru persoane necesită îngrijiri medicale",
-        "link": "https://www.news.ro/eveniment/update-constanta-accident-intre-patru-autoturisme-pe-dn-22-patru-persoane-necesita-ingrijiri-medicale-1922403719002026121023068730"
-      }
-    ],
-    "published_at": 1797669473,
-    "title_hu": "Constanţa: Accident între trei autoturisme pe DN 22 / Cinci persoane necesită îngrijiri medicale",
-    "lead_hu": "Un accident rutier s-a produs, sâmbătă dimineaţă, pe DN 22, în judeţul Constanţa, fiind implicate trei autoturisme. În urma impactului, cinci persoane necesită îngrijiri medicale. Traficul rutier în z…",
-    "content_hu": "Un accident rutier s-a produs, sâmbătă dimineaţă, pe DN 22, în judeţul Constanţa, fiind implicate trei autoturisme. În urma impactului, cinci persoane necesită îngrijiri medicale. Traficul rutier în zonă este oprit.",
-    "title_ro": "Constanţa: Accident între trei autoturisme pe DN 22 / Cinci persoane necesită îngrijiri medicale",
-    "lead_ro": "Un accident rutier s-a produs, sâmbătă dimineaţă, pe DN 22, în judeţul Constanţa, fiind implicate trei autoturisme. În urma impactului, cinci persoane necesită îngrijiri medicale. Traficul rutier în z…",
-    "content_ro": "Un accident rutier s-a produs, sâmbătă dimineaţă, pe DN 22, în judeţul Constanţa, fiind implicate trei autoturisme. În urma impactului, cinci persoane necesită îngrijiri medicale. Traficul rutier în zonă este oprit.",
-    "importance_score": 20.0,
-    "top_rank": 148,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8198,7 +7902,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 149,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8244,40 +7948,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 150,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_def3e314db",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33647/23068503/1/damon-affleck.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Matt Damon glumeşte spunând că este un actor mai bun decât Ben Affleck, potrivit datelor de analiză ale Netflix",
-        "link": "https://www.news.ro/entertainment/matt-damon-glumeste-spunand-ca-este-un-actor-mai-bun-decat-ben-affleck-potrivit-datelor-de-analiza-ale-netflix-1922402619542026120923068503"
-      },
-      {
-        "source": "News.ro",
-        "title": "Matt Damon glumeşte spunând că este un actor mai bun decât Ben Affleck, potrivit datelor de analiză ale Netflix",
-        "link": "https://www.news.ro/entertainment/matt-damon-glumeste-spunand-ca-este-un-actor-mai-bun-decat-ben-affleck-potrivit-datelor-de-analiza-ale-netflix-1922402619002026120923068503"
-      }
-    ],
-    "published_at": 1797665214,
-    "title_hu": "Matt Damon glumeşte spunând că este un actor mai bun decât Ben Affleck, potrivit datelor de analiză ale Netflix",
-    "lead_hu": "Între Matt Damon şi Ben Affleck, statisticile Netflix par să fi stabilit cine este actorul mai bun, anunţă hollywoodreporter.com.",
-    "content_hu": "Între Matt Damon şi Ben Affleck, statisticile Netflix par să fi stabilit cine este actorul mai bun, anunţă hollywoodreporter.com.",
-    "title_ro": "Matt Damon glumeşte spunând că este un actor mai bun decât Ben Affleck, potrivit datelor de analiză ale Netflix",
-    "lead_ro": "Între Matt Damon şi Ben Affleck, statisticile Netflix par să fi stabilit cine este actorul mai bun, anunţă hollywoodreporter.com.",
-    "content_ro": "Între Matt Damon şi Ben Affleck, statisticile Netflix par să fi stabilit cine este actorul mai bun, anunţă hollywoodreporter.com.",
-    "importance_score": 20.0,
-    "top_rank": 151,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8323,7 +7994,7 @@
       "wiki_en": "Justin Timberlake"
     },
     "importance_score": 20.0,
-    "top_rank": 152,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8369,7 +8040,7 @@
       "wiki_en": "Russia"
     },
     "importance_score": 20.0,
-    "top_rank": 153,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8415,7 +8086,7 @@
       "wiki_en": "Pete Hegseth"
     },
     "importance_score": 20.0,
-    "top_rank": 154,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8461,7 +8132,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 155,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8507,7 +8178,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 156,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8553,7 +8224,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 20.0,
-    "top_rank": 157,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8595,7 +8266,7 @@
     "lead_ro": "Israelul a emis mai multe autorizații de export pentru companii din industria de apărare care furnizează echipamente Ucrainei. Dmitri Peskov, purtătorul de cuvânt al Kremlinului, a declarat că armata rusă ar putea interveni dacă identifică dovezi ale folosirii tehnologiei israeliene de către forțele ucrainene.",
     "content_ro": "• **Mai multe autorizații de export** Autoritatea israeliană care supraveghează exporturile militare a aprobat noi livrări către Ucraina. Cele mai multe autorizații vizează echipamente defensive, în special sisteme de combatere a dronelor.\n\n• **Avertismentul Moscovei** Dmitri Peskov a afirmat că armata rusă va încerca să identifice urmele folosirii tehnologiei israeliene și că ar putea lua măsuri în acest caz.\n\n• **Echipamente ajunse în Ucraina** Mai multe companii israeliene au confirmat că produsele lor au ajuns deja la forțele ucrainene. Reprezentanții firmelor au cerut să nu le fie dezvăluită identitatea, invocând sensibilitatea subiectului.\n\n• **Comunicații prin satelit HiSky** La jumătatea lunii noiembrie, Kyiv Post a relatat, citând surse militare ruse și ucrainene, că forțele ucrainene folosesc tehnologie de comunicații prin satelit dezvoltată de o companie israeliană.\n\n• **Disputa anterioară privind Iron Dome** În august, Benjamin Netanyahu, premier la acea vreme, s-a opus trimiterii în Ucraina a sistemelor israeliene Iron Dome. Israelul le-a transmis atunci rușilor că informațiile despre livrările de armament israelian către Ucraina erau false.",
     "importance_score": 20.0,
-    "top_rank": 158,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8641,7 +8312,7 @@
       "wiki_en": "Nvidia"
     },
     "importance_score": 20.0,
-    "top_rank": 159,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8687,7 +8358,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 160,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8733,87 +8404,7 @@
       "wiki_en": "Novovolynsk"
     },
     "importance_score": 20.0,
-    "top_rank": 161,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_6719b75ce9",
-    "tags": [
-      "temesvar",
-      "romaniai-forradalom",
-      "1989",
-      "stefan-gusa"
-    ],
-    "fingerprint": "30d82469b7352be4b0065fdea4e1d7a3",
-    "synth_links": [
-      "https://adevarul.ro/istoria-zilei/19-decembrie-1989-ziua-in-care-revolta-de-la-2579383.html",
-      "https://stirileprotv.ro/stiri/actualitate/18-decembrie-1989-ziua-represiunii-de-la-timisoara-ce-a-insemnat-ordinul-lui-mihai-chitac.html",
-      "https://www.news.ro/eveniment/revolutia-in-cifre-si-personaje-19-decembrie-1989-muncitorii-din-timisoara-ies-in-strada-generalul-gusa-merge-la-elba-si-retrage-tancurile-din-oras-1922400019002026120723067804"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2025/12/15/220000/62599498.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C678%2C0%2C0&w=1280",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Revoluţia în cifre şi personaje - 19 decembrie 1989: Muncitorii din Timişoara ies în stradă, generalul Guşă merge la ELBA şi retrage tancurile din oraş",
-        "link": "https://www.news.ro/eveniment/revolutia-in-cifre-si-personaje-19-decembrie-1989-muncitorii-din-timisoara-ies-in-strada-generalul-gusa-merge-la-elba-si-retrage-tancurile-din-oras-1922400019002026120723067804"
-      },
-      {
-        "source": "Adevărul",
-        "title": "19 decembrie 1989: Ziua în care revolta de la Timișoara s-a extins în marile întreprinderi, iar muncitorii au ieșit în stradă",
-        "link": "https://adevarul.ro/istoria-zilei/19-decembrie-1989-ziua-in-care-revolta-de-la-2579383.html"
-      }
-    ],
-    "published_at": 1797656400,
-    "title_hu": "Tömeges munkásmegmozdulások kezdődtek Temesváron 1989. december 19-én",
-    "lead_hu": "A romániai forradalom idején, 1989. december 19-én a temesvári nagyüzemek dolgozói tömeges tiltakozásba kezdtek. Ștefan Gușă tábornok az ELBA gyárnál tett látogatása után elrendelte a harckocsik és páncélozott járművek visszavonását.",
-    "content_hu": "• **1989. december 19-én** a temesvári gyárak dolgozói a korábbi napok megtorlása ellenére tömegesen vonultak utcára. A megmozdulások reggel hét óra körül több nagyüzemben is elkezdődtek.\n\n• **A tiltakozások számos vállalatot érintettek:** az Optica, az AEM, az Electro-Timiș, az ELBA, a Solventul, az Azur, a 6 Martie és az Electromotor dolgozói is részt vettek bennük.\n\n• **Ștefan Gușă tábornok az ELBA üzemhez látogatott.** A munkások megmutatták neki a rájuk leadott lövedékeket; a tábornok ezt követően, dél körül elrendelte a harckocsik, a páncélozott szállító járművek és az állomány egy részének kivonását, valamint megtiltotta a fegyverhasználatot.",
-    "title_ro": "Proteste de amploare ale muncitorilor din Timișoara, la 19 decembrie 1989",
-    "lead_ro": "În timpul Revoluției Române, muncitorii marilor întreprinderi din Timișoara au început manifestații de masă la 19 decembrie 1989. După ce a vizitat uzina ELBA, generalul Ștefan Gușă a ordonat retragerea tancurilor și a vehiculelor blindate.",
-    "content_ro": "• **La 19 decembrie 1989**, muncitorii din fabricile timișorene au ieșit în stradă, în pofida represiunii din zilele anterioare. Manifestațiile au început în jurul orei șapte dimineața, în mai multe întreprinderi importante.\n\n• **Protestele au cuprins numeroase uzine:** printre participanți s-au numărat angajații de la Optica, AEM, Electro-Timiș, ELBA, Solventul, Azur, 6 Martie și Electromotor.\n\n• **Generalul Ștefan Gușă a mers la uzina ELBA.** Muncitorii i-au arătat gloanțele trase asupra lor; ulterior, în jurul prânzului, generalul a ordonat retragerea tancurilor, a transportoarelor blindate și a unei părți din efective, interzicând folosirea armelor.",
-    "kep_kereses": {
-      "wiki": "Temesvár",
-      "wiki_en": "Timișoara"
-    },
-    "importance_score": 20.0,
-    "top_rank": 162,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_0737539b1a",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33639/23068324/1/kaczynski-polexit-tw.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Fostul premier al Poloniei Jarosław Kaczyński: Fie reformăm fundamental UE, fie ne resemnăm cu declinul său treptat/ Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane",
-        "link": "https://www.news.ro/externe/fostul-premier-poloniei-jaros-aw-kaczy-ski-fie-reformam-fundamental-ue-fie-ne-resemnam-declinul-treptat-salvarea-viitorului-ue-presupune-renuntarea-centralizarea-necontenita-revenirea-uniune-state-1922403019402026120623068324"
-      },
-      {
-        "source": "News.ro",
-        "title": "Fostul premier al Poloniei Jarosław Kaczyński: Fie reformăm fundamental UE, fie ne resemnăm cu declinul său treptat/ Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane",
-        "link": "https://www.news.ro/externe/fostul-premier-poloniei-jaros-aw-kaczy-ski-fie-reformam-fundamental-ue-fie-ne-resemnam-declinul-treptat-salvarea-viitorului-ue-presupune-renuntarea-centralizarea-necontenita-revenirea-uniune-state-1922403019002026120623068324"
-      }
-    ],
-    "published_at": 1797654640,
-    "title_hu": "Fostul premier al Poloniei Jarosław Kaczyński: Fie reformăm fundamental UE, fie ne resemnăm cu declinul său treptat/ Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane",
-    "lead_hu": "Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane, afirmă Jarosław Kaczyński, liderul partidului polonez Lege şi Justiţie (PiS) şi fos…",
-    "content_hu": "Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane, afirmă Jarosław Kaczyński, liderul partidului polonez Lege şi Justiţie (PiS) şi fost prim-ministru, într-un articol de opinie publicat de POLITICO. El consideră necesară alegerea între reforma fundamental UE sau acceptarea declinului său. ”Trebuie să încetăm să tratăm orice critică la adresa Bruxelles-ului ca pe un atac împotriva Europei însăşi”, mai spune fostul şef al Guvernului polonez. El propune eliminarea ambiţiilor politice ale Comisiei Europene şi transformarea acesteia într-un secretariat cu atribuţii strict executive, subordonat Consiliului European, înlocuirea Parlamentului European cu o adunare formată din delegaţi ai parlamentelor naţionale, care să reflecte raportul de forţe politice rezultat în urma alegerilor din fiecare ţară şi reglementarea statutului Curţii de Justiţie a Uniunii Europene ”astfel încât să nu poată inventa competenţe pe care statele membre nu i le-au atribuit niciodată”. El consideră că astfel de reforme pot fi iniţiate de Franţa, Spania, Polonia, Germania şi Italia. ţări unde , confor estimărilor sale, următoarele cicluri electorale ar putea aduce la putere guverne favorabile reformei.",
-    "title_ro": "Fostul premier al Poloniei Jarosław Kaczyński: Fie reformăm fundamental UE, fie ne resemnăm cu declinul său treptat/ Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane",
-    "lead_ro": "Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane, afirmă Jarosław Kaczyński, liderul partidului polonez Lege şi Justiţie (PiS) şi fos…",
-    "content_ro": "Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane, afirmă Jarosław Kaczyński, liderul partidului polonez Lege şi Justiţie (PiS) şi fost prim-ministru, într-un articol de opinie publicat de POLITICO. El consideră necesară alegerea între reforma fundamental UE sau acceptarea declinului său. ”Trebuie să încetăm să tratăm orice critică la adresa Bruxelles-ului ca pe un atac împotriva Europei însăşi”, mai spune fostul şef al Guvernului polonez. El propune eliminarea ambiţiilor politice ale Comisiei Europene şi transformarea acesteia într-un secretariat cu atribuţii strict executive, subordonat Consiliului European, înlocuirea Parlamentului European cu o adunare formată din delegaţi ai parlamentelor naţionale, care să reflecte raportul de forţe politice rezultat în urma alegerilor din fiecare ţară şi reglementarea statutului Curţii de Justiţie a Uniunii Europene ”astfel încât să nu poată inventa competenţe pe care statele membre nu i le-au atribuit niciodată”. El consideră că astfel de reforme pot fi iniţiate de Franţa, Spania, Polonia, Germania şi Italia. ţări unde , confor estimărilor sale, următoarele cicluri electorale ar putea aduce la putere guverne favorabile reformei.",
-    "importance_score": 20.0,
-    "top_rank": 163,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8855,7 +8446,7 @@
     "lead_ro": "Departamentul american al Comerțului a inclus 47 de companii pe lista de restricții comerciale a țării, invocând motive de securitate națională. Decizia vine în contextul unui caz privind transferul ilegal de cipuri Nvidia către China.",
     "content_ro": "• **47 de companii au fost incluse pe listă:** Departamentul american al Comerțului a anunțat vineri decizia, care vizează și operațiunile din Indonezia ale companiei Megaspeed.\n\n• **Motivul invocat este securitatea națională:** Unele dintre companiile incluse pe listă au sediul în China.\n\n• **Contextul deciziei:** Anunțul a fost făcut la o zi după audierea în Senat a secretarului Comerțului, Howard Lutnick. Discuțiile au vizat transferul către China al unor cipuri Nvidia avansate, cu încălcarea restricțiilor americane la export.\n\n• **Critici din partea unui senator:** Democratul Chris Van Hollen a contestat numărul companiilor adăugate pe lista restricțiilor. Potrivit acestuia, în 2026 fuseseră incluse șapte companii, față de 494 în 2024.",
     "importance_score": 20.0,
-    "top_rank": 164,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8901,7 +8492,7 @@
       "wiki_en": "Martin Herem"
     },
     "importance_score": 20.0,
-    "top_rank": 165,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8922,9 +8513,12 @@
       }
     ],
     "published_at": 1797717685,
-    "title_hu": "20 decembrie 1989: Ziua în care Timișoara a devenit primul oraș liber de comunism, iar Ceaușescu a acuzat intervenția unor forțe străine",
-    "lead_hu": "La 20 decembrie 1989, după mai multe zile de represiune, zeci de mii de timișoreni au ieșit în stradă și au cerut înlăturarea lui Nicolae Ceaușescu. Revenit din Iran, dictatorul a încercat să justific...",
+    "title_hu": "20 decembrie 1989: Ziua în care Temesvár a devenit primul oraș liber de comunism, iar Ceaușescu a acuzat intervenția unor forțe străine",
+    "lead_hu": "La 20 decembrie 1989, după mai multe zile de represiune, zeci de mii de timișoreni au ieșit în stradă și au cerut înlăturarea lui Nicolae Ceaușescu. Revenit din Iran, dictatorul a încercat să justific…",
     "content_hu": "La 20 decembrie 1989, după mai multe zile de represiune, zeci de mii de timișoreni au ieșit în stradă și au cerut înlăturarea lui Nicolae Ceaușescu. Revenit din Iran, dictatorul a încercat să justifice intervenția în forță împotriva manifestanților, fără să mai poată opri extinderea revoltei.",
+    "title_ro": "20 decembrie 1989: Ziua în care Timișoara a devenit primul oraș liber de comunism, iar Ceaușescu a acuzat intervenția unor forțe străine",
+    "lead_ro": "La 20 decembrie 1989, după mai multe zile de represiune, zeci de mii de timișoreni au ieșit în stradă și au cerut înlăturarea lui Nicolae Ceaușescu. Revenit din Iran, dictatorul a încercat să justific…",
+    "content_ro": "La 20 decembrie 1989, după mai multe zile de represiune, zeci de mii de timișoreni au ieșit în stradă și au cerut înlăturarea lui Nicolae Ceaușescu. Revenit din Iran, dictatorul a încercat să justifice intervenția în forță împotriva manifestanților, fără să mai poată opri extinderea revoltei.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8948,8 +8542,11 @@
     ],
     "published_at": 1797717113,
     "title_hu": "Serie A: Juventus s-a impus pe terenul lui AS Roma, scor 3-0",
-    "lead_hu": "Echipa italiană Juventus Torino a învins sâmbătă seara, în deplasare, scor 3-0, formaţia AS Roma, în etapa a 16-a din Serie A....",
+    "lead_hu": "Echipa italiană Juventus Torino a învins sâmbătă seara, în deplasare, scor 3-0, formaţia AS Roma, în etapa a 16-a din Serie A.",
     "content_hu": "Echipa italiană Juventus Torino a învins sâmbătă seara, în deplasare, scor 3-0, formaţia AS Roma, în etapa a 16-a din Serie A.",
+    "title_ro": "Serie A: Juventus s-a impus pe terenul lui AS Roma, scor 3-0",
+    "lead_ro": "Echipa italiană Juventus Torino a învins sâmbătă seara, în deplasare, scor 3-0, formaţia AS Roma, în etapa a 16-a din Serie A.",
+    "content_ro": "Echipa italiană Juventus Torino a învins sâmbătă seara, în deplasare, scor 3-0, formaţia AS Roma, în etapa a 16-a din Serie A.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8973,8 +8570,11 @@
     ],
     "published_at": 1797716882,
     "title_hu": "Israel: Netanyahu face apel la înlăturarea guvernului lui Eisenkot. Protestele din Tel Aviv au devenit din nou violente",
-    "lead_hu": "Manifestanţii s-au ciocnit cu forţele de ordine în Tel Aviv, sâmbătă, când mii de persoane s-au adunat pentru a manifesta împotriva noului guvern al Israelului, încurajaţi de fostul prim-ministru Benj...",
+    "lead_hu": "Manifestanţii s-au ciocnit cu forţele de ordine în Tel Aviv, sâmbătă, când mii de persoane s-au adunat pentru a manifesta împotriva noului guvern al Israelului, încurajaţi de fostul prim-ministru Benj…",
     "content_hu": "Manifestanţii s-au ciocnit cu forţele de ordine în Tel Aviv, sâmbătă, când mii de persoane s-au adunat pentru a manifesta împotriva noului guvern al Israelului, încurajaţi de fostul prim-ministru Benjamin Netanyahu, relatează Reuters.",
+    "title_ro": "Israel: Netanyahu face apel la înlăturarea guvernului lui Eisenkot. Protestele din Tel Aviv au devenit din nou violente",
+    "lead_ro": "Manifestanţii s-au ciocnit cu forţele de ordine în Tel Aviv, sâmbătă, când mii de persoane s-au adunat pentru a manifesta împotriva noului guvern al Israelului, încurajaţi de fostul prim-ministru Benj…",
+    "content_ro": "Manifestanţii s-au ciocnit cu forţele de ordine în Tel Aviv, sâmbătă, când mii de persoane s-au adunat pentru a manifesta împotriva noului guvern al Israelului, încurajaţi de fostul prim-ministru Benjamin Netanyahu, relatează Reuters.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8998,8 +8598,11 @@
     ],
     "published_at": 1797716739,
     "title_hu": "L-a ironizat pe Mocăniță, dar și Eduard face la fel! Unde a dus-o pilotul pe Claudia Ion",
-    "lead_hu": "Participarea la Insula Iubirii a schimbat radical parcursul relației dintre Claudia Ion și Ionuț Mocăniță. Cei doi au intrat în competiția din Thailanda după o poveste de dragoste de aproximativ trei ...",
+    "lead_hu": "Participarea la Insula Iubirii a schimbat radical parcursul relației dintre Claudia Ion și Ionuț Mocăniță. Cei doi au intrat în competiția din Thailanda după o poveste de dragoste de aproximativ trei …",
     "content_hu": "Participarea la Insula Iubirii a schimbat radical parcursul relației dintre Claudia Ion și Ionuț Mocăniță. Cei doi au intrat în competiția din Thailanda după o poveste de dragoste de aproximativ trei ani, însă experiența trăită departe de casă a scos la iveală probleme care aveau să cântărească decisiv în viitorul cuplului. Dacă la început au […]",
+    "title_ro": "L-a ironizat pe Mocăniță, dar și Eduard face la fel! Unde a dus-o pilotul pe Claudia Ion",
+    "lead_ro": "Participarea la Insula Iubirii a schimbat radical parcursul relației dintre Claudia Ion și Ionuț Mocăniță. Cei doi au intrat în competiția din Thailanda după o poveste de dragoste de aproximativ trei …",
+    "content_ro": "Participarea la Insula Iubirii a schimbat radical parcursul relației dintre Claudia Ion și Ionuț Mocăniță. Cei doi au intrat în competiția din Thailanda după o poveste de dragoste de aproximativ trei ani, însă experiența trăită departe de casă a scos la iveală probleme care aveau să cântărească decisiv în viitorul cuplului. Dacă la început au […]",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -9023,8 +8626,11 @@
     ],
     "published_at": 1797716142,
     "title_hu": "De ce nu este o idee bună să-i lași pe copii să guste șampanie de sărbători. Concluziile unui studiu",
-    "lead_hu": "O înghițitură de șampanie sau de bere oferită unui copil în timpul unei petreceri poate părea un gest inofensiv. Însă un nou studiu arată că această experiență este asociată cu un risc mai mare ca tin...",
+    "lead_hu": "O înghițitură de șampanie sau de bere oferită unui copil în timpul unei petreceri poate părea un gest inofensiv. Însă un nou studiu arată că această experiență este asociată cu un risc mai mare ca tin…",
     "content_hu": "O înghițitură de șampanie sau de bere oferită unui copil în timpul unei petreceri poate părea un gest inofensiv. Însă un nou studiu arată că această experiență este asociată cu un risc mai mare ca tinerii să înceapă să consume alcool fără acordul părinților și să dezvolte, în timp, o relație mai permisivă cu băutura, arată Science Alert.",
+    "title_ro": "De ce nu este o idee bună să-i lași pe copii să guste șampanie de sărbători. Concluziile unui studiu",
+    "lead_ro": "O înghițitură de șampanie sau de bere oferită unui copil în timpul unei petreceri poate părea un gest inofensiv. Însă un nou studiu arată că această experiență este asociată cu un risc mai mare ca tin…",
+    "content_ro": "O înghițitură de șampanie sau de bere oferită unui copil în timpul unei petreceri poate părea un gest inofensiv. Însă un nou studiu arată că această experiență este asociată cu un risc mai mare ca tinerii să înceapă să consume alcool fără acordul părinților și să dezvolte, în timp, o relație mai permisivă cu băutura, arată Science Alert.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -9048,8 +8654,11 @@
     ],
     "published_at": 1797715533,
     "title_hu": "Remiza cu FCSB i-a dat încredere lui Valeriu Iftime: „Am vorbit acum cu antrenorul”",
-    "lead_hu": "Valeriu Iftime (66 de ani), finanțatorul celor de la FC Botoșani, s-a declarat mulțumit de prestația echipei sale după remiza cu FCSB, scor 0-0, în etapa a 20-a a Superligii. Omul de afaceri a anunțat...",
+    "lead_hu": "Valeriu Iftime (66 de ani), finanțatorul celor de la FC Botoșani, s-a declarat mulțumit de prestația echipei sale după remiza cu FCSB, scor 0-0, în etapa a 20-a a Superligii. Omul de afaceri a anunțat…",
     "content_hu": "Valeriu Iftime (66 de ani), finanțatorul celor de la FC Botoșani, s-a declarat mulțumit de prestația echipei sale după remiza cu FCSB, scor 0-0, în etapa a 20-a a Superligii. Omul de afaceri a anunțat transferuri în această iarnă și a vorbit despre situația contractuală a doi dintre cei mai importanți fotbaliști ai moldovenilor, Zoran Mitrov și Sebastian Mailat. ...",
+    "title_ro": "Remiza cu FCSB i-a dat încredere lui Valeriu Iftime: „Am vorbit acum cu antrenorul”",
+    "lead_ro": "Valeriu Iftime (66 de ani), finanțatorul celor de la FC Botoșani, s-a declarat mulțumit de prestația echipei sale după remiza cu FCSB, scor 0-0, în etapa a 20-a a Superligii. Omul de afaceri a anunțat…",
+    "content_ro": "Valeriu Iftime (66 de ani), finanțatorul celor de la FC Botoșani, s-a declarat mulțumit de prestația echipei sale după remiza cu FCSB, scor 0-0, în etapa a 20-a a Superligii. Omul de afaceri a anunțat transferuri în această iarnă și a vorbit despre situația contractuală a doi dintre cei mai importanți fotbaliști ai moldovenilor, Zoran Mitrov și Sebastian Mailat. ...",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -9073,8 +8682,11 @@
     ],
     "published_at": 1797715342,
     "title_hu": "Urmează săptămâni cu temperaturi peste cele normale în această perioadă. Prognoza publicată de ANM",
-    "lead_hu": "Meteorologii au emis prognoza pentru următoarele patru săptămâni. Astfel, potrivit datelor publicate de Administrația Națională de Meteorologie (ANM), în intervalul 21 decembrie 2026 – 18 ianuarie 202...",
+    "lead_hu": "Meteorologii au emis prognoza pentru următoarele patru săptămâni. Astfel, potrivit datelor publicate de Administrația Națională de Meteorologie (ANM), în intervalul 21 decembrie 2026 – 18 ianuarie 202…",
     "content_hu": "Meteorologii au emis prognoza pentru următoarele patru săptămâni. Astfel, potrivit datelor publicate de Administrația Națională de Meteorologie (ANM), în intervalul 21 decembrie 2026 – 18 ianuarie 2027, se așteaptă ca temperaturile medii să fie mai ridicate decât cele normale pentru această perioadă din iarnă. Astfel, potrivit ANM, în intervalul 21 – 28 decembrie 2026, valorile …",
+    "title_ro": "Urmează săptămâni cu temperaturi peste cele normale în această perioadă. Prognoza publicată de ANM",
+    "lead_ro": "Meteorologii au emis prognoza pentru următoarele patru săptămâni. Astfel, potrivit datelor publicate de Administrația Națională de Meteorologie (ANM), în intervalul 21 decembrie 2026 – 18 ianuarie 202…",
+    "content_ro": "Meteorologii au emis prognoza pentru următoarele patru săptămâni. Astfel, potrivit datelor publicate de Administrația Națională de Meteorologie (ANM), în intervalul 21 decembrie 2026 – 18 ianuarie 2027, se așteaptă ca temperaturile medii să fie mai ridicate decât cele normale pentru această perioadă din iarnă. Astfel, potrivit ANM, în intervalul 21 – 28 decembrie 2026, valorile …",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -9098,8 +8710,11 @@
     ],
     "published_at": 1797714741,
     "title_hu": "Roxana Horvath a fost găsită moartă într-un fost spital din Italia. Avea doar 18 ani",
-    "lead_hu": "Moartea Roxanei Horvath, o tânără de doar 18 ani, continuă să provoace suferință și neliniște în rândul celor apropiați. Adolescenta și-a pierdut viața în circumstanțe încă neclare, după ce a fost găs...",
+    "lead_hu": "Moartea Roxanei Horvath, o tânără de doar 18 ani, continuă să provoace suferință și neliniște în rândul celor apropiați. Adolescenta și-a pierdut viața în circumstanțe încă neclare, după ce a fost găs…",
     "content_hu": "Moartea Roxanei Horvath, o tânără de doar 18 ani, continuă să provoace suferință și neliniște în rândul celor apropiați. Adolescenta și-a pierdut viața în circumstanțe încă neclare, după ce a fost găsită într-o clădire abandonată din sudul Italiei. Deși primele verificări au luat în calcul posibilitatea unei sinucideri, familia fetei nu este convinsă că aceasta […]",
+    "title_ro": "Roxana Horvath a fost găsită moartă într-un fost spital din Italia. Avea doar 18 ani",
+    "lead_ro": "Moartea Roxanei Horvath, o tânără de doar 18 ani, continuă să provoace suferință și neliniște în rândul celor apropiați. Adolescenta și-a pierdut viața în circumstanțe încă neclare, după ce a fost găs…",
+    "content_ro": "Moartea Roxanei Horvath, o tânără de doar 18 ani, continuă să provoace suferință și neliniște în rândul celor apropiați. Adolescenta și-a pierdut viața în circumstanțe încă neclare, după ce a fost găsită într-o clădire abandonată din sudul Italiei. Deși primele verificări au luat în calcul posibilitatea unei sinucideri, familia fetei nu este convinsă că aceasta […]",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -9123,8 +8738,11 @@
     ],
     "published_at": 1797714574,
     "title_hu": "Rareş Vidican arbitrează ultimul derbi al anului, Dinamo – Rapid",
-    "lead_hu": "Arbitrul Rareş Vidican va conduce la centru partida Dinamo – Rapid, care se va disputa duminică seară, de la ora 20:00, în etapa a 20-a a Superligii....",
+    "lead_hu": "Arbitrul Rareş Vidican va conduce la centru partida Dinamo – Rapid, care se va disputa duminică seară, de la ora 20:00, în etapa a 20-a a Superligii.",
     "content_hu": "Arbitrul Rareş Vidican va conduce la centru partida Dinamo – Rapid, care se va disputa duminică seară, de la ora 20:00, în etapa a 20-a a Superligii.",
+    "title_ro": "Rareş Vidican arbitrează ultimul derbi al anului, Dinamo – Rapid",
+    "lead_ro": "Arbitrul Rareş Vidican va conduce la centru partida Dinamo – Rapid, care se va disputa duminică seară, de la ora 20:00, în etapa a 20-a a Superligii.",
+    "content_ro": "Arbitrul Rareş Vidican va conduce la centru partida Dinamo – Rapid, care se va disputa duminică seară, de la ora 20:00, în etapa a 20-a a Superligii.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -9148,8 +8766,11 @@
     ],
     "published_at": 1797714026,
     "title_hu": "Când prețurile se dublau în câteva ore și economiile se evaporau. România, cu inflație de 256%, și recordul mondial al Ungariei",
-    "lead_hu": "În 1993, România a înregistrat o rată medie anuală a inflației de 256,1%, cea mai ridicată din perioada de după Revoluție. Prețurile creșteau mai repede decât salariile, iar economiile strânse în ani ...",
+    "lead_hu": "În 1993, România a înregistrat o rată medie anuală a inflației de 256,1%, cea mai ridicată din perioada de după Revoluție. Prețurile creșteau mai repede decât salariile, iar economiile strânse în ani …",
     "content_hu": "În 1993, România a înregistrat o rată medie anuală a inflației de 256,1%, cea mai ridicată din perioada de după Revoluție. Prețurile creșteau mai repede decât salariile, iar economiile strânse în ani de muncă își pierdeau rapid valoarea.",
+    "title_ro": "Când prețurile se dublau în câteva ore și economiile se evaporau. România, cu inflație de 256%, și recordul mondial al Ungariei",
+    "lead_ro": "În 1993, România a înregistrat o rată medie anuală a inflației de 256,1%, cea mai ridicată din perioada de după Revoluție. Prețurile creșteau mai repede decât salariile, iar economiile strânse în ani …",
+    "content_ro": "În 1993, România a înregistrat o rată medie anuală a inflației de 256,1%, cea mai ridicată din perioada de după Revoluție. Prețurile creșteau mai repede decât salariile, iar economiile strânse în ani de muncă își pierdeau rapid valoarea.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -9940,6 +9561,34 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_84d8123406",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/18112026/ca6f34e6-2ee4-4e38-a3f9-e4705786d9b3.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Gigi Becali i-a anunțat în direct plecarea: „A jucat ultimul meci pentru FCSB!”",
+        "link": "https://www.gsp.ro/fotbal/liga-1/gigi-becali-fcsb-8-plecari-risto-radunovic-1010870.html"
+      }
+    ],
+    "published_at": 1797708306,
+    "title_hu": "Gigi Becali i-a anunțat în direct plecarea: „A jucat ultimul meci pentru FCSB!”",
+    "lead_hu": "După FC Botoșani - FCSB, scor 0-0, Gigi Becali a avut o intervenție în direct la TV și a anunțat care sunt jucătorii care vor părăsi echipa în această iarnă. Foarte nervos după egalul de la Botoșani, …",
+    "content_hu": "După FC Botoșani - FCSB, scor 0-0, Gigi Becali a avut o intervenție în direct la TV și a anunțat care sunt jucătorii care vor părăsi echipa în această iarnă. Foarte nervos după egalul de la Botoșani, Gigi Becali a anunțat plecări în masă de la FCSB în această iarnă. Pe lângă fotbaliștii care erau deja aflați pe lista indezirabililor, patronul bucureștenilor a anunțat că și Risto Radunovic va pleca, acesta fiind ultimul său meci la FCSB. ...",
+    "title_ro": "Gigi Becali i-a anunțat în direct plecarea: „A jucat ultimul meci pentru FCSB!”",
+    "lead_ro": "După FC Botoșani - FCSB, scor 0-0, Gigi Becali a avut o intervenție în direct la TV și a anunțat care sunt jucătorii care vor părăsi echipa în această iarnă. Foarte nervos după egalul de la Botoșani, …",
+    "content_ro": "După FC Botoșani - FCSB, scor 0-0, Gigi Becali a avut o intervenție în direct la TV și a anunțat care sunt jucătorii care vor părăsi echipa în această iarnă. Foarte nervos după egalul de la Botoșani, Gigi Becali a anunțat plecări în masă de la FCSB în această iarnă. Pe lângă fotbaliștii care erau deja aflați pe lista indezirabililor, patronul bucureștenilor a anunțat că și Risto Radunovic va pleca, acesta fiind ultimul său meci la FCSB. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_d3adceec06",
     "tags": [
       "sport"
@@ -9968,28 +9617,56 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_80cc1d6e0b",
+    "group_id": "group_a423de7b1b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33631/23070746/1/accident.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Timiş: Accident cu un microbuz şi un autoturism pe autostrada A1, în apropierea localităţii Izvin/ În ambele maşini se aflau 11 adulţi şi patru minori/ Şase persoane primesc îngrijiri la faţa locului/ Traficul este parţial blocat - FOTO",
+        "link": "https://www.news.ro/eveniment/timis-accident-microbuz-autoturism-autostrada-a1-apropierea-localitatii-izvin-ambele-masini-aflau-11-adulti-patru-minori-sase-persoane-primesc-ingrijiri-fata-locului-traficul-partial-blocat-foto-1922401419142026122123070746"
+      }
+    ],
+    "published_at": 1797707654,
+    "title_hu": "Timiş: Accident cu un microbuz şi un autoturism pe autostrada A1, în apropierea localităţii Izvin/ În ambele maşini se aflau 11 adulţi şi patru minori/ Şase persoane primesc îngrijiri la faţa locului/ Traficul este parţial blocat - FOTO",
+    "lead_hu": "Un accident în care au fost implicate un microbuz şi un autoturism a avut loc sâmbătă seară, pe autostrada A1, în apropierea localităţii Izvin, din judeţul Timi. În ambele maşini se aflau, în total, 1…",
+    "content_hu": "Un accident în care au fost implicate un microbuz şi un autoturism a avut loc sâmbătă seară, pe autostrada A1, în apropierea localităţii Izvin, din judeţul Timi. În ambele maşini se aflau, în total, 11 adulţi şi patru minori. Potrivit primelor informaţii, şase persoane adulte primesc îngrijiri medicale la faţa locului. Poliţiştii au anunţat că la această oră traficul rutier dinspre Timişoara înspre localitatea Margina este parţial blocat.",
+    "title_ro": "Timiş: Accident cu un microbuz şi un autoturism pe autostrada A1, în apropierea localităţii Izvin/ În ambele maşini se aflau 11 adulţi şi patru minori/ Şase persoane primesc îngrijiri la faţa locului/ Traficul este parţial blocat - FOTO",
+    "lead_ro": "Un accident în care au fost implicate un microbuz şi un autoturism a avut loc sâmbătă seară, pe autostrada A1, în apropierea localităţii Izvin, din judeţul Timi. În ambele maşini se aflau, în total, 1…",
+    "content_ro": "Un accident în care au fost implicate un microbuz şi un autoturism a avut loc sâmbătă seară, pe autostrada A1, în apropierea localităţii Izvin, din judeţul Timi. În ambele maşini se aflau, în total, 11 adulţi şi patru minori. Potrivit primelor informaţii, şase persoane adulte primesc îngrijiri medicale la faţa locului. Poliţiştii au anunţat că la această oră traficul rutier dinspre Timişoara înspre localitatea Margina este parţial blocat.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_616fe96b49",
     "tags": [
       "sport"
     ],
     "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/08122026/394460fe-0eb8-4cde-846e-bfb8ce25957b.jpg?width=290&height=208",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/19122026/ba9f92e2-c8d6-4b69-adc4-6402d519fcfb.jpg?width=290&height=208",
     "is_synthesized": false,
     "sources_count": 1,
     "sources": [
       {
         "source": "GSP - Gazeta Sporturilor",
-        "title": "Becali nu mai are răbdare cu Drăguș: „Un singur lucru mai pot să fac” » Anunță noul căpitan de la FCSB: „Doar el joacă!”",
-        "link": "https://www.gsp.ro/fotbal/liga-1/gigi-becali-fcsb-botosani-dragus-padurariu-1010860.html"
+        "title": "Reghecampf n-a avut milă: „Slab, foarte slab! N-au o treabă cu locurile fruntașe”",
+        "link": "https://www.gsp.ro/fotbal/liga-1/laurentiu-reghecampf-reactie-fc-botosani-fcsb-1010866.html"
       }
     ],
-    "published_at": 1797707788,
-    "title_hu": "Becali nu mai are răbdare cu Drăguș: „Un singur lucru mai pot să fac” » Anunță noul căpitan de la FCSB: „Doar el joacă!”",
-    "lead_hu": "Gigi Becali, patronul celor de la FCSB, a avut o intervenție în direct la TV imediat după remiza cu FC Botoșani, scor 0-0, ultima partidă a echipei sale din anul 2026. L-a făcut praf pe Denis Drăguș ș…",
-    "content_hu": "Gigi Becali, patronul celor de la FCSB, a avut o intervenție în direct la TV imediat după remiza cu FC Botoșani, scor 0-0, ultima partidă a echipei sale din anul 2026. L-a făcut praf pe Denis Drăguș și l-a lăudat pe Ricardo Pădurariu. Gigi Becali l-a criticat dur pe Denis Drăguș. I-a reproșat în special faptul că este foarte individualist. L-a criticat și pe Karlo Muhar, căruia o sa îi ia banderola de căpitan și i-o va da lui Ricardo Pădurariu. ...",
-    "title_ro": "Becali nu mai are răbdare cu Drăguș: „Un singur lucru mai pot să fac” » Anunță noul căpitan de la FCSB: „Doar el joacă!”",
-    "lead_ro": "Gigi Becali, patronul celor de la FCSB, a avut o intervenție în direct la TV imediat după remiza cu FC Botoșani, scor 0-0, ultima partidă a echipei sale din anul 2026. L-a făcut praf pe Denis Drăguș ș…",
-    "content_ro": "Gigi Becali, patronul celor de la FCSB, a avut o intervenție în direct la TV imediat după remiza cu FC Botoșani, scor 0-0, ultima partidă a echipei sale din anul 2026. L-a făcut praf pe Denis Drăguș și l-a lăudat pe Ricardo Pădurariu. Gigi Becali l-a criticat dur pe Denis Drăguș. I-a reproșat în special faptul că este foarte individualist. L-a criticat și pe Karlo Muhar, căruia o sa îi ia banderola de căpitan și i-o va da lui Ricardo Pădurariu. ...",
+    "published_at": 1797707510,
+    "title_hu": "Reghecampf n-a avut milă: „Slab, foarte slab! N-au o treabă cu locurile fruntașe”",
+    "lead_hu": "FC Botoșani - FCSB 0-0. Laurențiu Reghecampf, 51 de ani, antrenorul oaspeților, nu și-a menajat jucătorii. Tehnicianul s-a declarat nemulțumit de jocul și de atitudinea elevilor săi la ultima apariție…",
+    "content_hu": "FC Botoșani - FCSB 0-0. Laurențiu Reghecampf, 51 de ani, antrenorul oaspeților, nu și-a menajat jucătorii. Tehnicianul s-a declarat nemulțumit de jocul și de atitudinea elevilor săi la ultima apariție din 2026 și a vorbit despre planurile pentru pauza de iarnă. FCSB a întrerupt seria victoriilor pe terenul unei echipe care traversa o perioadă dificilă. De partea cealaltă, spaniolul Felip Ortiz a obținut primul punct de la instalarea pe banca celor de la FC Botoșani. ...",
+    "title_ro": "Reghecampf n-a avut milă: „Slab, foarte slab! N-au o treabă cu locurile fruntașe”",
+    "lead_ro": "FC Botoșani - FCSB 0-0. Laurențiu Reghecampf, 51 de ani, antrenorul oaspeților, nu și-a menajat jucătorii. Tehnicianul s-a declarat nemulțumit de jocul și de atitudinea elevilor săi la ultima apariție…",
+    "content_ro": "FC Botoșani - FCSB 0-0. Laurențiu Reghecampf, 51 de ani, antrenorul oaspeților, nu și-a menajat jucătorii. Tehnicianul s-a declarat nemulțumit de jocul și de atitudinea elevilor săi la ultima apariție din 2026 și a vorbit despre planurile pentru pauza de iarnă. FCSB a întrerupt seria victoriilor pe terenul unei echipe care traversa o perioadă dificilă. De partea cealaltă, spaniolul Felip Ortiz a obținut primul punct de la instalarea pe banca celor de la FC Botoșani. ...",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -13944,6 +13621,34 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_438bb7a205",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/12/19/134405/sat-spania.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C667%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Un sat întreg din Spania se vinde cu puțin peste 200.000 de euro. Cât costă casele și terenurile din zonele rurale",
+        "link": "https://stirileprotv.ro/stiri/international/un-sat-intreg-din-spania-se-vinde-cu-putin-peste-200-000-de-euro-cat-costa-casele-si-terenurile-din-zonele-rurale.html"
+      }
+    ],
+    "published_at": 1797687851,
+    "title_hu": "Un sat întreg din Spania se vinde cu puțin peste 200.000 de euro. Cât costă casele și terenurile din zonele rurale",
+    "lead_hu": "Un apartament de 46 de metri pătrați în Barcelona sau unul de 39 de metri pătrați în Madrid poate costa aproape cât un sat întreg din Spania rurală.",
+    "content_hu": "Un apartament de 46 de metri pătrați în Barcelona sau unul de 39 de metri pătrați în Madrid poate costa aproape cât un sat întreg din Spania rurală.",
+    "title_ro": "Un sat întreg din Spania se vinde cu puțin peste 200.000 de euro. Cât costă casele și terenurile din zonele rurale",
+    "lead_ro": "Un apartament de 46 de metri pătrați în Barcelona sau unul de 39 de metri pătrați în Madrid poate costa aproape cât un sat întreg din Spania rurală.",
+    "content_ro": "Un apartament de 46 de metri pătrați în Barcelona sau unul de 39 de metri pătrați în Madrid poate costa aproape cât un sat întreg din Spania rurală.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_3db33c60b7",
     "tags": [
       "sport"
@@ -14050,6 +13755,34 @@
     "title_ro": "Posibil incident cibernetic la Departamentul de Stat al SUA. Mai multe sisteme informatice au fost oprite din motive de securitate",
     "lead_ro": "Autoritățile americane au luat măsuri preventive și au izolat mai multe sisteme informatice, în urma unor suspiciuni privind o posibilă breșă de securitate. Cauzele incidentului sunt în curs de analiz…",
     "content_ro": "Autoritățile americane au luat măsuri preventive și au izolat mai multe sisteme informatice, în urma unor suspiciuni privind o posibilă breșă de securitate. Cauzele incidentului sunt în curs de analiză.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_9c95f60480",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2025/12/15/220000/62599498.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C678%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Revoluția Română, 19 decembrie 1989: Ziua în care s-a strigat pentru prima dată „Armata e cu noi!”",
+        "link": "https://stirileprotv.ro/stiri/actualitate/revolutia-romana-19-decembrie-1989-ziua-in-care-s-a-strigat-pentru-prima-data-armata-e-cu-noi.html"
+      }
+    ],
+    "published_at": 1797687349,
+    "title_hu": "Revoluția Română, 19 decembrie 1989: Ziua în care s-a strigat pentru prima dată „Armata e cu noi!”",
+    "lead_hu": "Au trecut 37 de ani de la Revoluţia Română din decembrie 1989, momentul care a pus capăt dictaturii comuniste, dar şi episodul cel mai sângeros din istoria recentă a României.",
+    "content_hu": "Au trecut 37 de ani de la Revoluţia Română din decembrie 1989, momentul care a pus capăt dictaturii comuniste, dar şi episodul cel mai sângeros din istoria recentă a României.",
+    "title_ro": "Revoluția Română, 19 decembrie 1989: Ziua în care s-a strigat pentru prima dată „Armata e cu noi!”",
+    "lead_ro": "Au trecut 37 de ani de la Revoluţia Română din decembrie 1989, momentul care a pus capăt dictaturii comuniste, dar şi episodul cel mai sângeros din istoria recentă a României.",
+    "content_ro": "Au trecut 37 de ani de la Revoluţia Română din decembrie 1989, momentul care a pus capăt dictaturii comuniste, dar şi episodul cel mai sângeros din istoria recentă a României.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -14728,6 +14461,34 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_3e12ed3148",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8176894-mediafax_foto-alexandru_dobre-1200x800.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Majorarea valorii punctului pentru ambulatoriul de specialitate la 8 lei, amânată până în 2028. Rogobete nu exclude o creștere intermediară în 2027",
+        "link": "https://www.mediafax.ro/sanatate/majorarea-valorii-punctului-pentru-ambulatoriul-de-specialitate-la-8-lei-amanata-pana-in-2028-rogobete-nu-exclude-o-crestere-intermediara-in-2027-23862957"
+      }
+    ],
+    "published_at": 1797682922,
+    "title_hu": "Majorarea valorii punctului pentru ambulatoriul de specialitate la 8 lei, amânată până în 2028. Rogobete nu exclude o creștere intermediară în 2027",
+    "lead_hu": "Majorarea valorii punctului pentru serviciile medicale acordate în ambulatoriul de specialitate la 8 lei a fost amânată până la 1 ianuarie 2028, în urma negocierilor privind ordonanța fiscal-bugetară …",
+    "content_hu": "Majorarea valorii punctului pentru serviciile medicale acordate în ambulatoriul de specialitate la 8 lei a fost amânată până la 1 ianuarie 2028, în urma negocierilor privind ordonanța fiscal-bugetară adoptată vineri de Guvern.",
+    "title_ro": "Majorarea valorii punctului pentru ambulatoriul de specialitate la 8 lei, amânată până în 2028. Rogobete nu exclude o creștere intermediară în 2027",
+    "lead_ro": "Majorarea valorii punctului pentru serviciile medicale acordate în ambulatoriul de specialitate la 8 lei a fost amânată până la 1 ianuarie 2028, în urma negocierilor privind ordonanța fiscal-bugetară …",
+    "content_ro": "Majorarea valorii punctului pentru serviciile medicale acordate în ambulatoriul de specialitate la 8 lei a fost amânată până la 1 ianuarie 2028, în urma negocierilor privind ordonanța fiscal-bugetară adoptată vineri de Guvern.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_e52dabaa54",
     "tags": [
       "bulvar"
@@ -15058,6 +14819,62 @@
     "title_ro": "Familii de imigranți reținute în Dilley dau în judecată CoreCivic: acuză costuri mari pentru apa îmbuteliată",
     "lead_ro": "Familii de imigranți reținute la Dilley acuză CoreCivic de costuri mari pentru apa îmbuteliată și probleme cu apa de la robinet.",
     "content_ro": "Familii de imigranți reținute la Dilley acuză CoreCivic de costuri mari pentru apa îmbuteliată și probleme cu apa de la robinet.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_5684771cba",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/12082026/f5958e60-3745-4e2d-9ddb-e734c15774e0.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Procurorul în procesul morții lui Maradona: „Medicii au făcut totul ca să nu facă nimic!” » Marți se dă sentința",
+        "link": "https://www.gsp.ro/international/campionate/procurorul-in-procesul-mortii-lui-maradona-medicii-au-facut-totul-ca-sa-nu-faca-nimic-marti-se-da-sentinta-1010721.html"
+      }
+    ],
+    "published_at": 1797680773,
+    "title_hu": "Procurorul în procesul morții lui Maradona: „Medicii au făcut totul ca să nu facă nimic!” » Marți se dă sentința",
+    "lead_hu": "Instanța din Argentina pronunță marți verdictul în cazul morții lui Diego Armando Maradona, survenită în 2020, atunci când legenda argentiniană avea 60 de ani. Trei medici, două asistente și o psiholo…",
+    "content_hu": "Instanța din Argentina pronunță marți verdictul în cazul morții lui Diego Armando Maradona, survenită în 2020, atunci când legenda argentiniană avea 60 de ani. Trei medici, două asistente și o psiholoagă sunt acuzați de îngrijire necorespunzătoare în perioada de recuperare după operația de îndepărtare a unui cheag de sânge din creier. ...",
+    "title_ro": "Procurorul în procesul morții lui Maradona: „Medicii au făcut totul ca să nu facă nimic!” » Marți se dă sentința",
+    "lead_ro": "Instanța din Argentina pronunță marți verdictul în cazul morții lui Diego Armando Maradona, survenită în 2020, atunci când legenda argentiniană avea 60 de ani. Trei medici, două asistente și o psiholo…",
+    "content_ro": "Instanța din Argentina pronunță marți verdictul în cazul morții lui Diego Armando Maradona, survenită în 2020, atunci când legenda argentiniană avea 60 de ani. Trei medici, două asistente și o psiholoagă sunt acuzați de îngrijire necorespunzătoare în perioada de recuperare după operația de îndepărtare a unui cheag de sânge din creier. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_63c7b86bf6",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/screenshot-2026-12-17-111100-2-150x150.png",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Nicușor Dan: Porturile de la Marea Neagră au camere pentru drone subacvatice, iar radarele SAFE vin în 2027",
+        "link": "https://www.sfin.ro/drone-subacvatice-porturi-marea-neagra/"
+      }
+    ],
+    "published_at": 1797680747,
+    "title_hu": "Nicușor Dan: Porturile de la Marea Neagră au camere pentru drone subacvatice, iar radarele SAFE vin în 2027",
+    "lead_hu": "Porturile românești de la Marea Neagră au camere pentru zi și noapte, capabile să detecteze drone subacvatice. Radarele SAFE vin în 2027.",
+    "content_hu": "Porturile românești de la Marea Neagră au camere pentru zi și noapte, capabile să detecteze drone subacvatice. Radarele SAFE vin în 2027.",
+    "title_ro": "Nicușor Dan: Porturile de la Marea Neagră au camere pentru drone subacvatice, iar radarele SAFE vin în 2027",
+    "lead_ro": "Porturile românești de la Marea Neagră au camere pentru zi și noapte, capabile să detecteze drone subacvatice. Radarele SAFE vin în 2027.",
+    "content_ro": "Porturile românești de la Marea Neagră au camere pentru zi și noapte, capabile să detecteze drone subacvatice. Radarele SAFE vin în 2027.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -15652,6 +15469,34 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_e08c2f8a1f",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/21330/23305863/1/benzinarie-shutterstock.jpg?width=700",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Surpriză neplăcută de la Finanţe în prag de sărbători: Reducerea accizei la motorină va fi doar de 10%, şi nu de 25% ca până acum. Preţul motorinei va creşte astfel cu 50 de bani pe litru de la noapte",
+        "link": "https://www.zf.ro/companii/energie/surpriza-neplacuta-de-la-finante-in-prag-de-sarbatori-reducerea-accizei-la-motorina-va-fi-doar-de-10-si-nu-de-25-ca-pana-acum-pretul-motorinei-va-creste-astfel-cu-50-de-bani-pe-litru-de-la-noapte-23305863"
+      }
+    ],
+    "published_at": 1797677640,
+    "title_hu": "Surpriză neplăcută de la Finanţe în prag de sărbători: Reducerea accizei la motorină va fi doar de 10%, şi nu de 25% ca până acum. Preţul motorinei va creşte astfel cu 50 de bani pe litru de la noapte",
+    "lead_hu": "",
+    "content_hu": "",
+    "title_ro": "Surpriză neplăcută de la Finanţe în prag de sărbători: Reducerea accizei la motorină va fi doar de 10%, şi nu de 25% ca până acum. Preţul motorinei va creşte astfel cu 50 de bani pe litru de la noapte",
+    "lead_ro": "",
+    "content_ro": "",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_9642a2d626",
     "tags": [
       "altalanos"
@@ -15786,6 +15631,34 @@
     "title_ro": "Ședință a liderilor organizațiilor locale AUR din județul Mureș",
     "lead_ro": "Consiliul de Conducere Județean AUR Mureș s-a reunit vineri, 18 decembrie, în ședința de final de an, alături… Post-ul Ședință a liderilor organizațiilor locale AUR din județul Mureș apare prima dată …",
     "content_ro": "Consiliul de Conducere Județean AUR Mureș s-a reunit vineri, 18 decembrie, în ședința de final de an, alături… Post-ul Ședință a liderilor organizațiilor locale AUR din județul Mureș apare prima dată în Zi de Zi.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_372d1cda69",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33639/23069363/1/chris-smith-cambridge.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Cancelarul Universităţii Cambridge şi-a suspendat o parte dintre atribuţii în urma unor acuzaţii de ”abateri grave”",
+        "link": "https://www.news.ro/externe/cancelarul-universitatii-cambridge-si-a-suspendat-o-parte-dintre-atributii-in-urma-unor-acuzatii-de-abateri-grave-1922404319012026121223069363"
+      }
+    ],
+    "published_at": 1797676981,
+    "title_hu": "Cancelarul Universităţii Cambridge şi-a suspendat o parte dintre atribuţii în urma unor acuzaţii de ”abateri grave”",
+    "lead_hu": "Universitatea Cambridge a anunţat că rectorul său onorific, Chris Smith, s-a retras temporar din exercitarea unor atribuţii oficiale, în urma unor acuzaţii de abateri grave de conduită, pe care acesta…",
+    "content_hu": "Universitatea Cambridge a anunţat că rectorul său onorific, Chris Smith, s-a retras temporar din exercitarea unor atribuţii oficiale, în urma unor acuzaţii de abateri grave de conduită, pe care acesta le respinge, transmite Reuters.",
+    "title_ro": "Cancelarul Universităţii Cambridge şi-a suspendat o parte dintre atribuţii în urma unor acuzaţii de ”abateri grave”",
+    "lead_ro": "Universitatea Cambridge a anunţat că rectorul său onorific, Chris Smith, s-a retras temporar din exercitarea unor atribuţii oficiale, în urma unor acuzaţii de abateri grave de conduită, pe care acesta…",
+    "content_ro": "Universitatea Cambridge a anunţat că rectorul său onorific, Chris Smith, s-a retras temporar din exercitarea unor atribuţii oficiale, în urma unor acuzaţii de abateri grave de conduită, pe care acesta le respinge, transmite Reuters.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -17976,6 +17849,34 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_a8945b37e2",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33586/23068738/2/mae.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "MAE - Grevă a însoţitorilor de zbor şi personalului auxiliar din cadrul companiilor Ryanair şi EasyJet, din Portugalia, în perioada sărbătorilor",
+        "link": "https://www.news.ro/social/mae-greva-a-insotitorilor-de-zbor-si-personalului-auxiliar-din-cadrul-companiilor-ryanair-si-easyjet-din-portugalia-in-perioada-sarbatorilor-1922404719192026121023068738"
+      }
+    ],
+    "published_at": 1797670039,
+    "title_hu": "MAE - Grevă a însoţitorilor de zbor şi personalului auxiliar din cadrul companiilor Ryanair şi EasyJet, din Portugalia, în perioada sărbătorilor",
+    "lead_hu": "MAE a transmis o informare conform căreia zborurile Ryanair şi EasyJet,ar putea fi perturbate în perioada sărbătorilor din cauza grevelor însoţitorilor de zbor şi personalului auxiliar din Portugalia.",
+    "content_hu": "MAE a transmis o informare conform căreia zborurile Ryanair şi EasyJet,ar putea fi perturbate în perioada sărbătorilor din cauza grevelor însoţitorilor de zbor şi personalului auxiliar din Portugalia.",
+    "title_ro": "MAE - Grevă a însoţitorilor de zbor şi personalului auxiliar din cadrul companiilor Ryanair şi EasyJet, din Portugalia, în perioada sărbătorilor",
+    "lead_ro": "MAE a transmis o informare conform căreia zborurile Ryanair şi EasyJet,ar putea fi perturbate în perioada sărbătorilor din cauza grevelor însoţitorilor de zbor şi personalului auxiliar din Portugalia.",
+    "content_ro": "MAE a transmis o informare conform căreia zborurile Ryanair şi EasyJet,ar putea fi perturbate în perioada sărbătorilor din cauza grevelor însoţitorilor de zbor şi personalului auxiliar din Portugalia.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_bc2fe4e8df",
     "tags": [
       "sport"
@@ -18026,6 +17927,34 @@
     "title_ro": "Bărbat din Neamţ, rănit în urma exploziei unei petarde",
     "lead_ro": "Un bărbat în vârstă de 49 de ani din judeţul Neamţ a ajuns la spital după ce a fost rănit în urma exploziei unei petarde. El a cumpărat două articole pirotehnice, iar când a ajuns acasă le-a dat foc, …",
     "content_ro": "Un bărbat în vârstă de 49 de ani din judeţul Neamţ a ajuns la spital după ce a fost rănit în urma exploziei unei petarde. El a cumpărat două articole pirotehnice, iar când a ajuns acasă le-a dat foc, iar o petardă i-a explodat în mână.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_01b1ed9112",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33631/23068730/1/116789714-3048715208573026-6185457900783244075-o.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Constanţa: Accident între trei autoturisme pe DN 22 / Cinci persoane necesită îngrijiri medicale",
+        "link": "https://www.news.ro/eveniment/constanta-accident-intre-trei-autoturisme-pe-dn-22-cinci-persoane-necesita-ingrijiri-medicale-1922403719532026121023068730"
+      }
+    ],
+    "published_at": 1797669473,
+    "title_hu": "Constanţa: Accident între trei autoturisme pe DN 22 / Cinci persoane necesită îngrijiri medicale",
+    "lead_hu": "Un accident rutier s-a produs, sâmbătă dimineaţă, pe DN 22, în judeţul Constanţa, fiind implicate trei autoturisme. În urma impactului, cinci persoane necesită îngrijiri medicale. Traficul rutier în z…",
+    "content_hu": "Un accident rutier s-a produs, sâmbătă dimineaţă, pe DN 22, în judeţul Constanţa, fiind implicate trei autoturisme. În urma impactului, cinci persoane necesită îngrijiri medicale. Traficul rutier în zonă este oprit.",
+    "title_ro": "Constanţa: Accident între trei autoturisme pe DN 22 / Cinci persoane necesită îngrijiri medicale",
+    "lead_ro": "Un accident rutier s-a produs, sâmbătă dimineaţă, pe DN 22, în judeţul Constanţa, fiind implicate trei autoturisme. În urma impactului, cinci persoane necesită îngrijiri medicale. Traficul rutier în z…",
+    "content_ro": "Un accident rutier s-a produs, sâmbătă dimineaţă, pe DN 22, în judeţul Constanţa, fiind implicate trei autoturisme. În urma impactului, cinci persoane necesită îngrijiri medicale. Traficul rutier în zonă este oprit.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -18777,8 +18706,39 @@
     ],
     "published_at": 1797665251,
     "title_hu": "Ce a avut de spus Răzvan Lucescu, după al doilea trofeu în 4 zile",
-    "lead_hu": "Răzvan Lucescu (57 de ani) a oferit prima reacție, după ce a câștigat al doilea trofeu în decurs de 4 zile cu Al Sadd. Echipa antrenorului român a învins-o pe Al Ain (1-1, 4-2 la loviturile de departa...",
+    "lead_hu": "Răzvan Lucescu (57 de ani) a oferit prima reacție, după ce a câștigat al doilea trofeu în decurs de 4 zile cu Al Sadd. Echipa antrenorului român a învins-o pe Al Ain (1-1, 4-2 la loviturile de departa…",
     "content_hu": "Răzvan Lucescu (57 de ani) a oferit prima reacție, după ce a câștigat al doilea trofeu în decurs de 4 zile cu Al Sadd. Echipa antrenorului român a învins-o pe Al Ain (1-1, 4-2 la loviturile de departajare) și a câștigat Supercupa Emiratele Arabe Unite - Qatar. Triumful a venit la 4 zile după ce Al Sadd a luat Cupa Qatarului, în urma victoriei 2-0 în finala cu Al Rayyan. Răzvan Lucescu e la echipa qatareză din vară. ...",
+    "title_ro": "Ce a avut de spus Răzvan Lucescu, după al doilea trofeu în 4 zile",
+    "lead_ro": "Răzvan Lucescu (57 de ani) a oferit prima reacție, după ce a câștigat al doilea trofeu în decurs de 4 zile cu Al Sadd. Echipa antrenorului român a învins-o pe Al Ain (1-1, 4-2 la loviturile de departa…",
+    "content_ro": "Răzvan Lucescu (57 de ani) a oferit prima reacție, după ce a câștigat al doilea trofeu în decurs de 4 zile cu Al Sadd. Echipa antrenorului român a învins-o pe Al Ain (1-1, 4-2 la loviturile de departajare) și a câștigat Supercupa Emiratele Arabe Unite - Qatar. Triumful a venit la 4 zile după ce Al Sadd a luat Cupa Qatarului, în urma victoriei 2-0 în finala cu Al Rayyan. Răzvan Lucescu e la echipa qatareză din vară. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_def3e314db",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33647/23068503/1/damon-affleck.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Matt Damon glumeşte spunând că este un actor mai bun decât Ben Affleck, potrivit datelor de analiză ale Netflix",
+        "link": "https://www.news.ro/entertainment/matt-damon-glumeste-spunand-ca-este-un-actor-mai-bun-decat-ben-affleck-potrivit-datelor-de-analiza-ale-netflix-1922402619542026120923068503"
+      }
+    ],
+    "published_at": 1797665214,
+    "title_hu": "Matt Damon glumeşte spunând că este un actor mai bun decât Ben Affleck, potrivit datelor de analiză ale Netflix",
+    "lead_hu": "Între Matt Damon şi Ben Affleck, statisticile Netflix par să fi stabilit cine este actorul mai bun, anunţă hollywoodreporter.com.",
+    "content_hu": "Între Matt Damon şi Ben Affleck, statisticile Netflix par să fi stabilit cine este actorul mai bun, anunţă hollywoodreporter.com.",
+    "title_ro": "Matt Damon glumeşte spunând că este un actor mai bun decât Ben Affleck, potrivit datelor de analiză ale Netflix",
+    "lead_ro": "Între Matt Damon şi Ben Affleck, statisticile Netflix par să fi stabilit cine este actorul mai bun, anunţă hollywoodreporter.com.",
+    "content_ro": "Între Matt Damon şi Ben Affleck, statisticile Netflix par să fi stabilit cine este actorul mai bun, anunţă hollywoodreporter.com.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -18830,8 +18790,11 @@
     ],
     "published_at": 1797664951,
     "title_hu": "Radicalizarea tinerilor, în atenția Guvernului. 4.000 de consilieri școlari și psihologi vor fi pregătiți pentru identificarea situațiilor de risc",
-    "lead_hu": "Guvernul a aprobat, în ședința de vineri, 18 decembrie, Strategia Națională pentru prevenirea și combaterea extremismului violent, document care prevede măsuri pentru identificarea timpurie a radicali...",
+    "lead_hu": "Guvernul a aprobat, în ședința de vineri, 18 decembrie, Strategia Națională pentru prevenirea și combaterea extremismului violent, document care prevede măsuri pentru identificarea timpurie a radicali…",
     "content_hu": "Guvernul a aprobat, în ședința de vineri, 18 decembrie, Strategia Națională pentru prevenirea și combaterea extremismului violent, document care prevede măsuri pentru identificarea timpurie a radicalizării.",
+    "title_ro": "Radicalizarea tinerilor, în atenția Guvernului. 4.000 de consilieri școlari și psihologi vor fi pregătiți pentru identificarea situațiilor de risc",
+    "lead_ro": "Guvernul a aprobat, în ședința de vineri, 18 decembrie, Strategia Națională pentru prevenirea și combaterea extremismului violent, document care prevede măsuri pentru identificarea timpurie a radicali…",
+    "content_ro": "Guvernul a aprobat, în ședința de vineri, 18 decembrie, Strategia Națională pentru prevenirea și combaterea extremismului violent, document care prevede măsuri pentru identificarea timpurie a radicalizării.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -19527,8 +19490,11 @@
     ],
     "published_at": 1797660335,
     "title_hu": "Mihai Stoica a numit singura echipă la care ar mai lucra: „Vreau să se înțeleagă”",
-    "lead_hu": "Mihai Stoica (61 de ani), fostul oficial de la FCSB, a declarat că nu va merge la Oțelul, după oferta primită de la echipa gălățeană, și a anunțat numele sigurului club la care ar mai lucra. MM Stoica...",
+    "lead_hu": "Mihai Stoica (61 de ani), fostul oficial de la FCSB, a declarat că nu va merge la Oțelul, după oferta primită de la echipa gălățeană, și a anunțat numele sigurului club la care ar mai lucra. MM Stoica…",
     "content_hu": "Mihai Stoica (61 de ani), fostul oficial de la FCSB, a declarat că nu va merge la Oțelul, după oferta primită de la echipa gălățeană, și a anunțat numele sigurului club la care ar mai lucra. MM Stoica a început cariera de conducător în fotbal la Oțelul, unde a activat între 1992 și 2002, înainte să ajungă la Steaua. La 34 de ani distanță de la începerea carierei, a fost ofertat de Cristi Munteanu, președintele Oțelului, pentru o revenire neașteptată. ...",
+    "title_ro": "Mihai Stoica a numit singura echipă la care ar mai lucra: „Vreau să se înțeleagă”",
+    "lead_ro": "Mihai Stoica (61 de ani), fostul oficial de la FCSB, a declarat că nu va merge la Oțelul, după oferta primită de la echipa gălățeană, și a anunțat numele sigurului club la care ar mai lucra. MM Stoica…",
+    "content_ro": "Mihai Stoica (61 de ani), fostul oficial de la FCSB, a declarat că nu va merge la Oțelul, după oferta primită de la echipa gălățeană, și a anunțat numele sigurului club la care ar mai lucra. MM Stoica a început cariera de conducător în fotbal la Oțelul, unde a activat între 1992 și 2002, înainte să ajungă la Steaua. La 34 de ani distanță de la începerea carierei, a fost ofertat de Cristi Munteanu, președintele Oțelului, pentru o revenire neașteptată. ...",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -20084,8 +20050,11 @@
     ],
     "published_at": 1797657749,
     "title_hu": "Inter Milano, victorie categorică în Serie A. Echipa lui Cristian Chivu s-a impus cu 5-1 pe terenul lui Lecce",
-    "lead_hu": "Echipa italiană Inter Milano, antrenată de Cristian Chivu, a dispus vineri seara, în deplasare, scor 5-1, de formaţia Lecce, în etapa a 16-a din Serie A....",
+    "lead_hu": "Echipa italiană Inter Milano, antrenată de Cristian Chivu, a dispus vineri seara, în deplasare, scor 5-1, de formaţia Lecce, în etapa a 16-a din Serie A.",
     "content_hu": "Echipa italiană Inter Milano, antrenată de Cristian Chivu, a dispus vineri seara, în deplasare, scor 5-1, de formaţia Lecce, în etapa a 16-a din Serie A.",
+    "title_ro": "Inter Milano, victorie categorică în Serie A. Echipa lui Cristian Chivu s-a impus cu 5-1 pe terenul lui Lecce",
+    "lead_ro": "Echipa italiană Inter Milano, antrenată de Cristian Chivu, a dispus vineri seara, în deplasare, scor 5-1, de formaţia Lecce, în etapa a 16-a din Serie A.",
+    "content_ro": "Echipa italiană Inter Milano, antrenată de Cristian Chivu, a dispus vineri seara, în deplasare, scor 5-1, de formaţia Lecce, în etapa a 16-a din Serie A.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -20114,6 +20083,34 @@
     "title_ro": "Unul dintre serialele fanion ale Netflix se încheie de Crăciun, cu un sezon în Grecia: „E sfârșitul unei ere”",
     "lead_ro": "Netflix și-a obișnuit publicul în ultimii ani cu un serial mare lansat în preajma Crăciunului, când platformele de streaming înregistrează un vârf de audiență, iar 2026 nu va face excepție. Anul trecu…",
     "content_ro": "Netflix și-a obișnuit publicul în ultimii ani cu un serial mare lansat în preajma Crăciunului, când platformele de streaming înregistrează un vârf de audiență, iar 2026 nu va face excepție. Anul trecut, perioada sărbătorilor de iarnă a adus a doua parte din sezonul final al „Stranger Things”, în timp ce în 2024 a apărut sezonul …",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_61b26ea198",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/07/8049866-mediafax_foto-andreea_alexandru-1024x683.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Accident rutier cu o ambulanță, în Mehedinți. Pacientă și asistentă medicală, rănite",
+        "link": "https://www.mediafax.ro/social/accident-rutier-cu-o-ambulanta-in-mehedinti-pacienta-si-asistenta-medicala-ranite-23862784"
+      }
+    ],
+    "published_at": 1797657453,
+    "title_hu": "Accident rutier cu o ambulanță, în Mehedinți. Pacientă și asistentă medicală, rănite",
+    "lead_hu": "Un accident rutier în care a fost implicată o ambulanță s-a produs în noaptea de vineri spre sâmbătă, în localitatea Bălăcița, județul Mehedinți.",
+    "content_hu": "Un accident rutier în care a fost implicată o ambulanță s-a produs în noaptea de vineri spre sâmbătă, în localitatea Bălăcița, județul Mehedinți.",
+    "title_ro": "Accident rutier cu o ambulanță, în Mehedinți. Pacientă și asistentă medicală, rănite",
+    "lead_ro": "Un accident rutier în care a fost implicată o ambulanță s-a produs în noaptea de vineri spre sâmbătă, în localitatea Bălăcița, județul Mehedinți.",
+    "content_ro": "Un accident rutier în care a fost implicată o ambulanță s-a produs în noaptea de vineri spre sâmbătă, în localitatea Bălăcița, județul Mehedinți.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -20372,6 +20369,34 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_6719b75ce9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33631/23067804/1/whatsapp-image-2026-12-18-at-12-06-04.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Revoluţia în cifre şi personaje - 19 decembrie 1989: Muncitorii din Timişoara ies în stradă, generalul Guşă merge la ELBA şi retrage tancurile din oraş",
+        "link": "https://www.news.ro/eveniment/revolutia-in-cifre-si-personaje-19-decembrie-1989-muncitorii-din-timisoara-ies-in-strada-generalul-gusa-merge-la-elba-si-retrage-tancurile-din-oras-1922400019002026120723067804"
+      }
+    ],
+    "published_at": 1797656400,
+    "title_hu": "Revoluţia în cifre şi personaje - 19 decembrie 1989: Muncitorii din Timişoara ies în stradă, generalul Guşă merge la ELBA şi retrage tancurile din oraş",
+    "lead_hu": "Au trecut 37 de ani de la Revoluţia Română din decembrie 1989, momentul care a pus capăt dictaturii comuniste, dar şi episodul cel mai sângeros din istoria recentă a României. Bilanţul judiciar docume…",
+    "content_hu": "Au trecut 37 de ani de la Revoluţia Română din decembrie 1989, momentul care a pus capăt dictaturii comuniste, dar şi episodul cel mai sângeros din istoria recentă a României. Bilanţul judiciar documentat de procurorii militari arată amploarea tragediei: 1.010 oameni şi-au pierdut viaţa şi 3.213 au fost răniţi în cele două etape ale evenimentelor — 153 de morţi şi 831 de răniţi în timpul represiunii regimului Ceauşescu (16–22 decembrie, orele 12:06), urmaţi de alţi 857 de morţi şi 2.382 de răniţi după preluarea puterii de către CFSN, pe fondul focului fratricid şi al psihozei „teroriştilor” (22 decembrie, orele 16:00 – 30 decembrie), interval în care s-au adăugat şi 585 de privări grave de libertate şi 409 cazuri de suferinţe mari.",
+    "title_ro": "Revoluţia în cifre şi personaje - 19 decembrie 1989: Muncitorii din Timişoara ies în stradă, generalul Guşă merge la ELBA şi retrage tancurile din oraş",
+    "lead_ro": "Au trecut 37 de ani de la Revoluţia Română din decembrie 1989, momentul care a pus capăt dictaturii comuniste, dar şi episodul cel mai sângeros din istoria recentă a României. Bilanţul judiciar docume…",
+    "content_ro": "Au trecut 37 de ani de la Revoluţia Română din decembrie 1989, momentul care a pus capăt dictaturii comuniste, dar şi episodul cel mai sângeros din istoria recentă a României. Bilanţul judiciar documentat de procurorii militari arată amploarea tragediei: 1.010 oameni şi-au pierdut viaţa şi 3.213 au fost răniţi în cele două etape ale evenimentelor — 153 de morţi şi 831 de răniţi în timpul represiunii regimului Ceauşescu (16–22 decembrie, orele 12:06), urmaţi de alţi 857 de morţi şi 2.382 de răniţi după preluarea puterii de către CFSN, pe fondul focului fratricid şi al psihozei „teroriştilor” (22 decembrie, orele 16:00 – 30 decembrie), interval în care s-au adăugat şi 585 de privări grave de libertate şi 409 cazuri de suferinţe mari.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_4e6386f24e",
     "tags": [
       "altalanos"
@@ -20428,28 +20453,28 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_c1ebe1c194",
+    "group_id": "group_0737539b1a",
     "tags": [
       "altalanos"
     ],
     "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33613/23067648/1/yen.jpg?width=800",
+    "image": "http://i0.1616.ro/media/2/2701/33639/23068324/1/kaczynski-polexit-tw.jpg?width=800",
     "is_synthesized": false,
     "sources_count": 1,
     "sources": [
       {
         "source": "News.ro",
-        "title": "Banca Japoniei a majorat dobânda la maximul ultimilor 31 de ani, pe fondul accelerării inflaţiei",
-        "link": "https://www.news.ro/economic/banca-japoniei-a-majorat-dobanda-la-maximul-ultimilor-31-de-ani-pe-fondul-accelerarii-inflatiei-1922402819002026120623067648"
+        "title": "Fostul premier al Poloniei Jarosław Kaczyński: Fie reformăm fundamental UE, fie ne resemnăm cu declinul său treptat/ Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane",
+        "link": "https://www.news.ro/externe/fostul-premier-poloniei-jaros-aw-kaczy-ski-fie-reformam-fundamental-ue-fie-ne-resemnam-declinul-treptat-salvarea-viitorului-ue-presupune-renuntarea-centralizarea-necontenita-revenirea-uniune-state-1922403019402026120623068324"
       }
     ],
-    "published_at": 1797654480,
-    "title_hu": "Banca Japoniei a majorat dobânda la maximul ultimilor 31 de ani, pe fondul accelerării inflaţiei",
-    "lead_hu": "Banca Japoniei (BOJ) a majorat vineri dobânda de politică monetară cu 25 de puncte de bază, la 1,5%, cel mai ridicat nivel din ultimii 31 de ani, în condiţiile în care inflaţia de bază a atins maximul…",
-    "content_hu": "Banca Japoniei (BOJ) a majorat vineri dobânda de politică monetară cu 25 de puncte de bază, la 1,5%, cel mai ridicat nivel din ultimii 31 de ani, în condiţiile în care inflaţia de bază a atins maximul ultimelor 12 luni, relatează CNBC.",
-    "title_ro": "Banca Japoniei a majorat dobânda la maximul ultimilor 31 de ani, pe fondul accelerării inflaţiei",
-    "lead_ro": "Banca Japoniei (BOJ) a majorat vineri dobânda de politică monetară cu 25 de puncte de bază, la 1,5%, cel mai ridicat nivel din ultimii 31 de ani, în condiţiile în care inflaţia de bază a atins maximul…",
-    "content_ro": "Banca Japoniei (BOJ) a majorat vineri dobânda de politică monetară cu 25 de puncte de bază, la 1,5%, cel mai ridicat nivel din ultimii 31 de ani, în condiţiile în care inflaţia de bază a atins maximul ultimelor 12 luni, relatează CNBC.",
+    "published_at": 1797654640,
+    "title_hu": "Fostul premier al Poloniei Jarosław Kaczyński: Fie reformăm fundamental UE, fie ne resemnăm cu declinul său treptat/ Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane",
+    "lead_hu": "Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane, afirmă Jarosław Kaczyński, liderul partidului polonez Lege şi Justiţie (PiS) şi fos…",
+    "content_hu": "Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane, afirmă Jarosław Kaczyński, liderul partidului polonez Lege şi Justiţie (PiS) şi fost prim-ministru, într-un articol de opinie publicat de POLITICO. El consideră necesară alegerea între reforma fundamental UE sau acceptarea declinului său. ”Trebuie să încetăm să tratăm orice critică la adresa Bruxelles-ului ca pe un atac împotriva Europei însăşi”, mai spune fostul şef al Guvernului polonez. El propune eliminarea ambiţiilor politice ale Comisiei Europene şi transformarea acesteia într-un secretariat cu atribuţii strict executive, subordonat Consiliului European, înlocuirea Parlamentului European cu o adunare formată din delegaţi ai parlamentelor naţionale, care să reflecte raportul de forţe politice rezultat în urma alegerilor din fiecare ţară şi reglementarea statutului Curţii de Justiţie a Uniunii Europene ”astfel încât să nu poată inventa competenţe pe care statele membre nu i le-au atribuit niciodată”. El consideră că astfel de reforme pot fi iniţiate de Franţa, Spania, Polonia, Germania şi Italia. ţări unde , confor estimărilor sale, următoarele cicluri electorale ar putea aduce la putere guverne favorabile reformei.",
+    "title_ro": "Fostul premier al Poloniei Jarosław Kaczyński: Fie reformăm fundamental UE, fie ne resemnăm cu declinul său treptat/ Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane",
+    "lead_ro": "Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane, afirmă Jarosław Kaczyński, liderul partidului polonez Lege şi Justiţie (PiS) şi fos…",
+    "content_ro": "Salvarea viitorului UE presupune renunţarea la centralizarea necontenită şi revenirea la o uniune de state suverane, afirmă Jarosław Kaczyński, liderul partidului polonez Lege şi Justiţie (PiS) şi fost prim-ministru, într-un articol de opinie publicat de POLITICO. El consideră necesară alegerea între reforma fundamental UE sau acceptarea declinului său. ”Trebuie să încetăm să tratăm orice critică la adresa Bruxelles-ului ca pe un atac împotriva Europei însăşi”, mai spune fostul şef al Guvernului polonez. El propune eliminarea ambiţiilor politice ale Comisiei Europene şi transformarea acesteia într-un secretariat cu atribuţii strict executive, subordonat Consiliului European, înlocuirea Parlamentului European cu o adunare formată din delegaţi ai parlamentelor naţionale, care să reflecte raportul de forţe politice rezultat în urma alegerilor din fiecare ţară şi reglementarea statutului Curţii de Justiţie a Uniunii Europene ”astfel încât să nu poată inventa competenţe pe care statele membre nu i le-au atribuit niciodată”. El consideră că astfel de reforme pot fi iniţiate de Franţa, Spania, Polonia, Germania şi Italia. ţări unde , confor estimărilor sale, următoarele cicluri electorale ar putea aduce la putere guverne favorabile reformei.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -21076,7 +21101,49 @@
       "wiki_en": "Lily Collins"
     },
     "importance_score": 53.0,
-    "top_rank": 166,
+    "top_rank": 153,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_3e6d24006c",
+    "tags": [
+      "bundesliga",
+      "borussia-dortmund",
+      "rb-leipzig",
+      "bayer-leverkusen"
+    ],
+    "fingerprint": "3ea4130c00e741dff9c644f1cd523bf1",
+    "synth_links": [
+      "https://www.gsp.ro/international/campionate/leipzig-victorie-dortmund-bundesliga-1010901.html",
+      "https://www.news.ro/sport/bundesliga-dortmund-pierde-la-leipzig-0-2-si-rateaza-fotoliul-de-lider-1922400119052026122223070774"
+    ],
+    "category": "Sport",
+    "image": "http://i0.1616.ro/media/2/2701/33670/23070774/1/bundesliga.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Dortmund a pierdut primul loc în Bundesliga! Meci încheiat în 9 jucători",
+        "link": "https://www.gsp.ro/international/campionate/leipzig-victorie-dortmund-bundesliga-1010901.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Bundesliga: Dortmund pierde la Leipzig, 0-2, şi ratează fotoliul de lider",
+        "link": "https://www.news.ro/sport/bundesliga-dortmund-pierde-la-leipzig-0-2-si-rateaza-fotoliul-de-lider-1922400119052026122223070774"
+      }
+    ],
+    "published_at": 1797713985,
+    "title_hu": "A Leipzig legyőzte a Dortmundot, a Leverkusen került az élre",
+    "lead_hu": "Az RB Leipzig 2–0-ra nyert a Borussia Dortmund ellen a Bundesliga 14. fordulójában. A vendégek két kiállítás miatt kilenc emberrel fejezték be a mérkőzést, a Dortmund pedig a második helyre csúszott vissza.",
+    "content_hu": "• **Leipzigi győzelem:** Az RB Leipzig hazai pályán 2–0-ra múlta felül a Borussia Dortmundot a Bundesliga 14. fordulójában.\n\n• **Nkunku duplázott:** Christopher Nkunku a 10. percben szerezte meg a vezetést, majd a 81. percben állította be a végeredményt.\n\n• **Két dortmundi kiállítás:** Waldemar Antont a 36. percben kiállították, Julian Ryerson pedig a 79. percben kapta meg a második sárga lapját; a vendégek így kilenc játékossal zárták a találkozót.\n\n• **Változás a tabella élén:** A 30 pontos Dortmund a második helyre került, miután az őszi idény végén 31 pontos Bayer Leverkusen átvette a vezetést. A Leipzig 25 ponttal az ötödik helyen áll.",
+    "title_ro": "Leipzig a învins-o pe Dortmund, iar Leverkusen a urcat pe primul loc",
+    "lead_ro": "RB Leipzig s-a impus cu 2-0 în fața Borussiei Dortmund, în etapa a 14-a din Bundesliga. Oaspeții au încheiat partida cu nouă jucători, după două eliminări, și au coborât pe locul secund în clasament.",
+    "content_ro": "• **Victorie pentru Leipzig:** RB Leipzig a câștigat cu 2-0 meciul disputat pe teren propriu împotriva Borussiei Dortmund, în etapa a 14-a din Bundesliga.\n\n• **Nkunku a înscris de două ori:** Christopher Nkunku a deschis scorul în minutul 10 și a stabilit rezultatul final în minutul 81.\n\n• **Două eliminări la Dortmund:** Waldemar Anton a fost eliminat în minutul 36, iar Julian Ryerson a primit al doilea cartonaș galben în minutul 79. Borussia a terminat astfel partida în nouă oameni.\n\n• **Leverkusen conduce clasamentul:** Dortmund, cu 30 de puncte, a coborât pe locul al doilea, în timp ce Bayer Leverkusen, cu 31 de puncte, a ajuns lider. RB Leipzig ocupă poziția a cincea, cu 25 de puncte.",
+    "importance_score": 35.0,
+    "top_rank": 154,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -21122,7 +21189,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 167,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -21168,86 +21235,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 168,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_9c95f60480",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2025/12/15/220000/62599498.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C678%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Revoluția Română, 19 decembrie 1989: Ziua în care s-a strigat pentru prima dată „Armata e cu noi!”",
-        "link": "https://stirileprotv.ro/stiri/actualitate/revolutia-romana-19-decembrie-1989-ziua-in-care-s-a-strigat-pentru-prima-data-armata-e-cu-noi.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "37 de ani de la Revoluția Română. Bilanțul tragic al evenimentelor care au pus capăt dictaturii comuniste",
-        "link": "https://stirileprotv.ro/stiri/actualitate/37-de-ani-de-la-revolutia-romana-bilantul-tragic-al-evenimentelor-care-au-pus-capat-dictaturii-comuniste.html"
-      }
-    ],
-    "published_at": 1797687349,
-    "title_hu": "Revoluția Română, 19 decembrie 1989: Ziua în care s-a strigat pentru prima dată „Armata e cu noi!”",
-    "lead_hu": "Au trecut 37 de ani de la Revoluţia Română din decembrie 1989, momentul care a pus capăt dictaturii comuniste, dar şi episodul cel mai sângeros din istoria recentă a României.",
-    "content_hu": "Au trecut 37 de ani de la Revoluţia Română din decembrie 1989, momentul care a pus capăt dictaturii comuniste, dar şi episodul cel mai sângeros din istoria recentă a României.",
-    "title_ro": "Revoluția Română, 19 decembrie 1989: Ziua în care s-a strigat pentru prima dată „Armata e cu noi!”",
-    "lead_ro": "Au trecut 37 de ani de la Revoluţia Română din decembrie 1989, momentul care a pus capăt dictaturii comuniste, dar şi episodul cel mai sângeros din istoria recentă a României.",
-    "content_ro": "Au trecut 37 de ani de la Revoluţia Română din decembrie 1989, momentul care a pus capăt dictaturii comuniste, dar şi episodul cel mai sângeros din istoria recentă a României.",
-    "importance_score": 23.0,
-    "top_rank": 169,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_3e12ed3148",
-    "tags": [
-      "romania",
-      "egeszsegugy",
-      "jarobeteg-ellatas",
-      "orvosi-finanszirozas"
-    ],
-    "fingerprint": "259c5458c20a75ecc26bbcebe412a229",
-    "synth_links": [
-      "https://www.mediafax.ro/sanatate/majorarea-valorii-punctului-pentru-ambulatoriul-de-specialitate-la-8-lei-amanata-pana-in-2028-rogobete-nu-exclude-o-crestere-intermediara-in-2027-23862957",
-      "https://www.news.ro/social/alexandru-rogobete-arata-valoarea-punctului-decontat-serviciile-acordate-medici-ambulatoriu-ramane-nivelul-acest-an-posibilitatea-ajustare-dupa-prima-rectificare-bugetara-iulie-iulie-bugetul-permite-1922402118492026122323068026"
-    ],
-    "category": "Politika",
-    "image": "http://i0.1616.ro/media/2/2701/33586/23068026/1/rogobete.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Majorarea valorii punctului pentru ambulatoriul de specialitate la 8 lei, amânată până în 2028. Rogobete nu exclude o creștere intermediară în 2027",
-        "link": "https://www.mediafax.ro/sanatate/majorarea-valorii-punctului-pentru-ambulatoriul-de-specialitate-la-8-lei-amanata-pana-in-2028-rogobete-nu-exclude-o-crestere-intermediara-in-2027-23862957"
-      },
-      {
-        "source": "News.ro",
-        "title": "Alexandru Rogobete arată că valoarea punctului decontat pentru serviciile acordate de medici în ambulatoriu rămâne la nivelul din acest an, ”cu posibilitatea de ajustare după prima rectificare bugetară, iulie-iulie, dacă bugetul o va permite”",
-        "link": "https://www.news.ro/social/alexandru-rogobete-arata-valoarea-punctului-decontat-serviciile-acordate-medici-ambulatoriu-ramane-nivelul-acest-an-posibilitatea-ajustare-dupa-prima-rectificare-bugetara-iulie-iulie-bugetul-permite-1922402118492026122323068026"
-      }
-    ],
-    "published_at": 1797682922,
-    "title_hu": "2028-ra halasztják a járóbeteg-ellátás finanszírozási pontértékének emelését",
-    "lead_hu": "A szakorvosi járóbeteg-ellátás finanszírozásánál a pontérték a jelenlegi szinten marad, a 8 lejes érték bevezetését 2028-ra tervezik. Alexandru Rogobete egészségügyi miniszter szerint a költségvetés függvényében korábbi, fokozatos emelésre is sor kerülhet.",
-    "content_hu": "• **A jelenlegi érték** A járóbeteg-szolgáltatások elszámolásánál használt pontérték 6,5 lej marad.\n\n• **A tervezett emelés** A 8 lejes érték bevezetését 2028. január 1-jére halasztották.\n\n• **Lehetséges köztes lépés** Alexandru Rogobete szerint az első költségvetési kiigazítás után, a büdzsé lehetőségeitől függően, előbb 7 lejre emelhetik a pontértéket, majd később 8 lejre.",
-    "title_ro": "Majorarea punctului pentru serviciile medicale în ambulatoriu, amânată până în 2028",
-    "lead_ro": "Valoarea punctului folosită la decontarea serviciilor din ambulatoriul de specialitate rămâne la nivelul actual, iar pragul de 8 lei este prevăzut pentru 2028. Ministrul Sănătății, Alexandru Rogobete, a afirmat că o creștere graduală mai devreme ar putea fi posibilă, în funcție de buget.",
-    "content_ro": "• **Valoarea actuală** Punctul folosit la decontarea serviciilor din ambulatoriu rămâne la 6,5 lei.\n\n• **Majorarea planificată** Atingerea nivelului de 8 lei este amânată până la 1 ianuarie 2028.\n\n• **O posibilă creștere intermediară** Alexandru Rogobete a declarat că, după prima rectificare bugetară și dacă resursele permit, valoarea ar putea urca mai întâi la 7 lei, apoi la 8 lei.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 23.0,
-    "top_rank": 170,
+    "top_rank": 156,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -21293,7 +21281,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 171,
+    "top_rank": 157,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -21326,28 +21314,28 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_616fe96b49",
+    "group_id": "group_80cc1d6e0b",
     "tags": [
       "sport"
     ],
     "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/19122026/ba9f92e2-c8d6-4b69-adc4-6402d519fcfb.jpg?width=290&height=208",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/08122026/394460fe-0eb8-4cde-846e-bfb8ce25957b.jpg?width=290&height=208",
     "is_synthesized": false,
     "sources_count": 1,
     "sources": [
       {
         "source": "GSP - Gazeta Sporturilor",
-        "title": "Reghecampf n-a avut milă: „Slab, foarte slab! N-au o treabă cu locurile fruntașe”",
-        "link": "https://www.gsp.ro/fotbal/liga-1/laurentiu-reghecampf-reactie-fc-botosani-fcsb-1010866.html"
+        "title": "Becali nu mai are răbdare cu Drăguș: „Un singur lucru mai pot să fac” » Anunță noul căpitan de la FCSB: „Doar el joacă!”",
+        "link": "https://www.gsp.ro/fotbal/liga-1/gigi-becali-fcsb-botosani-dragus-padurariu-1010860.html"
       }
     ],
-    "published_at": 1797707510,
-    "title_hu": "Reghecampf n-a avut milă: „Slab, foarte slab! N-au o treabă cu locurile fruntașe”",
-    "lead_hu": "FC Botoșani - FCSB 0-0. Laurențiu Reghecampf, 51 de ani, antrenorul oaspeților, nu și-a menajat jucătorii. Tehnicianul s-a declarat nemulțumit de jocul și de atitudinea elevilor săi la ultima apariție…",
-    "content_hu": "FC Botoșani - FCSB 0-0. Laurențiu Reghecampf, 51 de ani, antrenorul oaspeților, nu și-a menajat jucătorii. Tehnicianul s-a declarat nemulțumit de jocul și de atitudinea elevilor săi la ultima apariție din 2026 și a vorbit despre planurile pentru pauza de iarnă. FCSB a întrerupt seria victoriilor pe terenul unei echipe care traversa o perioadă dificilă. De partea cealaltă, spaniolul Felip Ortiz a obținut primul punct de la instalarea pe banca celor de la FC Botoșani. ...",
-    "title_ro": "Reghecampf n-a avut milă: „Slab, foarte slab! N-au o treabă cu locurile fruntașe”",
-    "lead_ro": "FC Botoșani - FCSB 0-0. Laurențiu Reghecampf, 51 de ani, antrenorul oaspeților, nu și-a menajat jucătorii. Tehnicianul s-a declarat nemulțumit de jocul și de atitudinea elevilor săi la ultima apariție…",
-    "content_ro": "FC Botoșani - FCSB 0-0. Laurențiu Reghecampf, 51 de ani, antrenorul oaspeților, nu și-a menajat jucătorii. Tehnicianul s-a declarat nemulțumit de jocul și de atitudinea elevilor săi la ultima apariție din 2026 și a vorbit despre planurile pentru pauza de iarnă. FCSB a întrerupt seria victoriilor pe terenul unei echipe care traversa o perioadă dificilă. De partea cealaltă, spaniolul Felip Ortiz a obținut primul punct de la instalarea pe banca celor de la FC Botoșani. ...",
+    "published_at": 1797707788,
+    "title_hu": "Becali nu mai are răbdare cu Drăguș: „Un singur lucru mai pot să fac” » Anunță noul căpitan de la FCSB: „Doar el joacă!”",
+    "lead_hu": "Gigi Becali, patronul celor de la FCSB, a avut o intervenție în direct la TV imediat după remiza cu FC Botoșani, scor 0-0, ultima partidă a echipei sale din anul 2026. L-a făcut praf pe Denis Drăguș ș…",
+    "content_hu": "Gigi Becali, patronul celor de la FCSB, a avut o intervenție în direct la TV imediat după remiza cu FC Botoșani, scor 0-0, ultima partidă a echipei sale din anul 2026. L-a făcut praf pe Denis Drăguș și l-a lăudat pe Ricardo Pădurariu. Gigi Becali l-a criticat dur pe Denis Drăguș. I-a reproșat în special faptul că este foarte individualist. L-a criticat și pe Karlo Muhar, căruia o sa îi ia banderola de căpitan și i-o va da lui Ricardo Pădurariu. ...",
+    "title_ro": "Becali nu mai are răbdare cu Drăguș: „Un singur lucru mai pot să fac” » Anunță noul căpitan de la FCSB: „Doar el joacă!”",
+    "lead_ro": "Gigi Becali, patronul celor de la FCSB, a avut o intervenție în direct la TV imediat după remiza cu FC Botoșani, scor 0-0, ultima partidă a echipei sale din anul 2026. L-a făcut praf pe Denis Drăguș ș…",
+    "content_ro": "Gigi Becali, patronul celor de la FCSB, a avut o intervenție în direct la TV imediat după remiza cu FC Botoșani, scor 0-0, ultima partidă a echipei sale din anul 2026. L-a făcut praf pe Denis Drăguș și l-a lăudat pe Ricardo Pădurariu. Gigi Becali l-a criticat dur pe Denis Drăguș. I-a reproșat în special faptul că este foarte individualist. L-a criticat și pe Karlo Muhar, căruia o sa îi ia banderola de căpitan și i-o va da lui Ricardo Pădurariu. ...",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -21460,34 +21448,6 @@
     "title_ro": "Meta vrea să folosească discuțiile cu agentul AI Muse pentru reclame personalizate",
     "lead_ro": "Meta intenționează să folosească informațiile din conversațiile cu Muse pentru targetarea reclamelor afișate utilizatorilor și companiilor.",
     "content_ro": "Meta intenționează să folosească informațiile din conversațiile cu Muse pentru targetarea reclamelor afișate utilizatorilor și companiilor.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_63c7b86bf6",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/screenshot-2026-12-17-111100-2-150x150.png",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Nicușor Dan: Porturile de la Marea Neagră au camere pentru drone subacvatice, iar radarele SAFE vin în 2027",
-        "link": "https://www.sfin.ro/drone-subacvatice-porturi-marea-neagra/"
-      }
-    ],
-    "published_at": 1797680747,
-    "title_hu": "Nicușor Dan: Porturile de la Marea Neagră au camere pentru drone subacvatice, iar radarele SAFE vin în 2027",
-    "lead_hu": "Porturile românești de la Marea Neagră au camere pentru zi și noapte, capabile să detecteze drone subacvatice. Radarele SAFE vin în 2027.",
-    "content_hu": "Porturile românești de la Marea Neagră au camere pentru zi și noapte, capabile să detecteze drone subacvatice. Radarele SAFE vin în 2027.",
-    "title_ro": "Nicușor Dan: Porturile de la Marea Neagră au camere pentru drone subacvatice, iar radarele SAFE vin în 2027",
-    "lead_ro": "Porturile românești de la Marea Neagră au camere pentru zi și noapte, capabile să detecteze drone subacvatice. Radarele SAFE vin în 2027.",
-    "content_ro": "Porturile românești de la Marea Neagră au camere pentru zi și noapte, capabile să detecteze drone subacvatice. Radarele SAFE vin în 2027.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -21796,6 +21756,34 @@
     "title_ro": "Vaticanul declară război misticilor: cum au ajuns viziunile, statuile plângătoare și rețelele sociale să tulbure Biserica Catolică",
     "lead_ro": "Biserica Catolică se confruntă cu o provocare fără precedent din partea a sute de mistici din Italia care pretind că vorbesc cu Iisus, dețin statui ale Mariei care plâng cu lacrimi de sânge și recrute…",
     "content_ro": "Biserica Catolică se confruntă cu o provocare fără precedent din partea a sute de mistici din Italia care pretind că vorbesc cu Iisus, dețin statui ale Mariei care plâng cu lacrimi de sânge și recrutează mii de adepți online, potrivit The Times.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_c1ebe1c194",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33613/23067648/1/yen.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Banca Japoniei a majorat dobânda la maximul ultimilor 31 de ani, pe fondul accelerării inflaţiei",
+        "link": "https://www.news.ro/economic/banca-japoniei-a-majorat-dobanda-la-maximul-ultimilor-31-de-ani-pe-fondul-accelerarii-inflatiei-1922402819002026120623067648"
+      }
+    ],
+    "published_at": 1797654480,
+    "title_hu": "Banca Japoniei a majorat dobânda la maximul ultimilor 31 de ani, pe fondul accelerării inflaţiei",
+    "lead_hu": "Banca Japoniei (BOJ) a majorat vineri dobânda de politică monetară cu 25 de puncte de bază, la 1,5%, cel mai ridicat nivel din ultimii 31 de ani, în condiţiile în care inflaţia de bază a atins maximul…",
+    "content_hu": "Banca Japoniei (BOJ) a majorat vineri dobânda de politică monetară cu 25 de puncte de bază, la 1,5%, cel mai ridicat nivel din ultimii 31 de ani, în condiţiile în care inflaţia de bază a atins maximul ultimelor 12 luni, relatează CNBC.",
+    "title_ro": "Banca Japoniei a majorat dobânda la maximul ultimilor 31 de ani, pe fondul accelerării inflaţiei",
+    "lead_ro": "Banca Japoniei (BOJ) a majorat vineri dobânda de politică monetară cu 25 de puncte de bază, la 1,5%, cel mai ridicat nivel din ultimii 31 de ani, în condiţiile în care inflaţia de bază a atins maximul…",
+    "content_ro": "Banca Japoniei (BOJ) a majorat vineri dobânda de politică monetară cu 25 de puncte de bază, la 1,5%, cel mai ridicat nivel din ultimii 31 de ani, în condiţiile în care inflaţia de bază a atins maximul ultimelor 12 luni, relatează CNBC.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
