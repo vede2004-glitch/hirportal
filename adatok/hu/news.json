@@ -1523,7 +1523,7 @@
     "kep_kereses": {
       "wiki": "Valerij Zaluzsnij",
       "wiki_en": "Valerii Zaluzhnyi",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 60.0,
     "top_rank": 18,
@@ -3287,49 +3287,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_6ebc19511a",
-    "tags": [
-      "szeleromu",
-      "energiapalyazat",
-      "mekh",
-      "halozati-kapacitas"
-    ],
-    "fingerprint": "dc1ae64c16d1906be5a273347e81b41c",
-    "synth_links": [
-      "https://index.hu/gazdasag/2026/12/19/szeleromu-palyazat-kapitany-istvan-szelenergia-beruhazas/",
-      "https://telex.hu/gazdasag/2026/12/19/szelenerfgia-eromu-mekh-gem-unios-vallalas"
-    ],
-    "category": "Gazdaság",
-    "image": "https://assets.telex.hu/images/20261219/1797696028-temp-2p9s1j82aj4tahehagl_cimlap-normal.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Sebtében reagáltak a széltenderre, megérkezett a második pályázat",
-        "link": "https://index.hu/gazdasag/2026/12/19/szeleromu-palyazat-kapitany-istvan-szelenergia-beruhazas/"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Feltűnően sietősen megérkezett a második széltender",
-        "link": "https://telex.hu/gazdasag/2026/12/19/szelenerfgia-eromu-mekh-gem-unios-vallalas"
-      }
-    ],
-    "published_at": 1797700200,
-    "title_hu": "Újabb hálózati kapacitásra pályázhatnak a szélerőmű-fejlesztők",
-    "lead_hu": "A MEKH újabb kapacitáspályázatot hirdetett szélerőművek és szélerőműparkok hálózati csatlakozásának támogatására. A jelentkezéseket 2027. március 1. és április 15. között lehet benyújtani.",
-    "content_hu": "• **Két csatlakozási pont** A kiírásban a Bicske Dél csomóponton 100 MVA, a gönyűi csomóponton pedig 200 MVA hálózati kapacitásra lehet pályázni.\n\n• **Jelentkezési időszak** A pályázatokat 2027. március 1-jétől április 15-én délig fogadja a hivatal; az eredményeket június 9-ig hirdetik ki.\n\n• **A kiírás előzménye** A MEKH az új pályázat dokumentációjának összeállításakor figyelembe vette az első kapacitáspályázat tapasztalatait. Az első körben a meghirdetett lehetőségeknek csak egy részére érkezett pályázat.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 35.0,
-    "top_rank": 53,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_aa440d93c8",
     "tags": [
       "dune",
@@ -3368,7 +3325,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 54,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3411,7 +3368,7 @@
       "wiki_en": "Fidesz"
     },
     "importance_score": 33.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3446,7 +3403,7 @@
     "lead_hu": "Aprólékosan kidolgozott miniváros és egy közös ajándék a karácsony szellemében.",
     "content_hu": "Aprólékosan kidolgozott miniváros és egy közös ajándék a karácsony szellemében.",
     "importance_score": 33.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3495,7 +3452,7 @@
       "wiki_en": "Péter Magyar (politician)"
     },
     "importance_score": 33.0,
-    "top_rank": 57,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3544,7 +3501,7 @@
       "wiki_en": "National Tax and Customs Administration of Hungary"
     },
     "importance_score": 33.0,
-    "top_rank": 58,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3593,7 +3550,7 @@
       "wiki_en": "Viña del Mar"
     },
     "importance_score": 30.0,
-    "top_rank": 59,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3628,6 +3585,49 @@
     "lead_hu": "Három csillagjegy számára eljöhet a régóta várt áttörés.",
     "content_hu": "Három csillagjegy számára eljöhet a régóta várt áttörés.",
     "importance_score": 30.0,
+    "top_rank": 59,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_6ebc19511a",
+    "tags": [
+      "szeleromu",
+      "energiapalyazat",
+      "mekh",
+      "halozati-kapacitas"
+    ],
+    "fingerprint": "dc1ae64c16d1906be5a273347e81b41c",
+    "synth_links": [
+      "https://index.hu/gazdasag/2026/12/19/szeleromu-palyazat-kapitany-istvan-szelenergia-beruhazas/",
+      "https://telex.hu/gazdasag/2026/12/19/szelenerfgia-eromu-mekh-gem-unios-vallalas"
+    ],
+    "category": "Gazdaság",
+    "image": "https://assets.telex.hu/images/20261219/1797696028-temp-2p9s1j82aj4tahehagl_cimlap-normal.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Sebtében reagáltak a széltenderre, megérkezett a második pályázat",
+        "link": "https://index.hu/gazdasag/2026/12/19/szeleromu-palyazat-kapitany-istvan-szelenergia-beruhazas/"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Feltűnően sietősen megérkezett a második széltender",
+        "link": "https://telex.hu/gazdasag/2026/12/19/szelenerfgia-eromu-mekh-gem-unios-vallalas"
+      }
+    ],
+    "published_at": 1797700200,
+    "title_hu": "Újabb hálózati kapacitásra pályázhatnak a szélerőmű-fejlesztők",
+    "lead_hu": "A MEKH újabb kapacitáspályázatot hirdetett szélerőművek és szélerőműparkok hálózati csatlakozásának támogatására. A jelentkezéseket 2027. március 1. és április 15. között lehet benyújtani.",
+    "content_hu": "• **Két csatlakozási pont** A kiírásban a Bicske Dél csomóponton 100 MVA, a gönyűi csomóponton pedig 200 MVA hálózati kapacitásra lehet pályázni.\n\n• **Jelentkezési időszak** A pályázatokat 2027. március 1-jétől április 15-én délig fogadja a hivatal; az eredményeket június 9-ig hirdetik ki.\n\n• **A kiírás előzménye** A MEKH az új pályázat dokumentációjának összeállításakor figyelembe vette az első kapacitáspályázat tapasztalatait. Az első körben a meghirdetett lehetőségeknek csak egy részére érkezett pályázat.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 28.0,
     "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
@@ -4253,48 +4253,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_6c12003195",
-    "tags": [
-      "dunaujvaros",
-      "ugyfelfogadas",
-      "igazgatasi-szunet"
-    ],
-    "fingerprint": "e777b1b884fcbdd3906cf4fb658f86d5",
-    "synth_links": [
-      "https://www.duol.hu/helyi-kozelet/2026/12/teli-igazgatasi-szunet-dunaujvaros-ugyfelfogadas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.feol.hu/helyi-kozelet/2026/12/teli-igazgatasi-szunet-dunaujvarosi-varoshaza-hivatal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.duol.hu/2026/12/cVwT2GLjTq7gbC_WRgJJf_F5fpS8ATXuFFHBLfnWaBY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1kdW9sL2ltYWdlcy8yMDI2LzEyLzE5L2VlNzcxODhmMmQxZDBmMzFjOTViNWViMjhhNDBkNzlmODQ1NDgyZTIzMzU0MWRkMTgzOTA4NThiMDUyNWY0YmI.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "FEOL (Fejér)",
-        "title": "Leállt a megszokott ügyfélfogadás, január 4-én tér vissza a hivatali élet Dunaújvárosban",
-        "link": "https://www.feol.hu/helyi-kozelet/2026/12/teli-igazgatasi-szunet-dunaujvarosi-varoshaza-hivatal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "DUOL (Dunaújváros)",
-        "title": "Bezárt a polgármesteri hivatal",
-        "link": "https://www.duol.hu/helyi-kozelet/2026/12/teli-igazgatasi-szunet-dunaujvaros-ugyfelfogadas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797689400,
-    "title_hu": "Ünnepi igazgatási szünet lesz a dunaújvárosi polgármesteri hivatalban",
-    "lead_hu": "A dunaújvárosi polgármesteri hivatalban december 21. és 31. között szünetel a megszokott ügyfélfogadás. Az anyakönyvi hivatal néhány napon délelőtti ügyeletet tart, a rendes ügyintézés 2027. január 4-én indul újra.",
-    "content_hu": "• **Az ügyfélfogadás szünetel** a téli igazgatási szünet idején, december 21–23. és december 28–31. között; december 24. és január 1. munkaszüneti nap.\n\n• **Az anyakönyvi hivatal ügyeletet tart** december 21-én, 23-án, 28-án és 30-án, minden alkalommal 8 és 10 óra között.\n\n• **A megszokott ügyfélfogadás január 4-én folytatódik** a dunaújvárosi polgármesteri hivatalban, változatlan ügyfélfogadási időben.",
-    "kep_kereses": {
-      "wiki": "Dunaújváros",
-      "wiki_en": "Dunaújváros"
-    },
-    "importance_score": 28.0,
-    "top_rank": 76,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_e10adfe6a6",
     "tags": [
       "altalanos"
@@ -4320,7 +4278,7 @@
     "lead_hu": "Megérkezett az Országos Mentőszolgálat válasza a történtek kapcsán....",
     "content_hu": "Megérkezett az Országos Mentőszolgálat válasza a történtek kapcsán.",
     "importance_score": 25.0,
-    "top_rank": 77,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4363,6 +4321,48 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 25.0,
+    "top_rank": 77,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_6c12003195",
+    "tags": [
+      "dunaujvaros",
+      "ugyfelfogadas",
+      "igazgatasi-szunet"
+    ],
+    "fingerprint": "e777b1b884fcbdd3906cf4fb658f86d5",
+    "synth_links": [
+      "https://www.duol.hu/helyi-kozelet/2026/12/teli-igazgatasi-szunet-dunaujvaros-ugyfelfogadas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.feol.hu/helyi-kozelet/2026/12/teli-igazgatasi-szunet-dunaujvarosi-varoshaza-hivatal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.duol.hu/2026/12/cVwT2GLjTq7gbC_WRgJJf_F5fpS8ATXuFFHBLfnWaBY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1kdW9sL2ltYWdlcy8yMDI2LzEyLzE5L2VlNzcxODhmMmQxZDBmMzFjOTViNWViMjhhNDBkNzlmODQ1NDgyZTIzMzU0MWRkMTgzOTA4NThiMDUyNWY0YmI.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "FEOL (Fejér)",
+        "title": "Leállt a megszokott ügyfélfogadás, január 4-én tér vissza a hivatali élet Dunaújvárosban",
+        "link": "https://www.feol.hu/helyi-kozelet/2026/12/teli-igazgatasi-szunet-dunaujvarosi-varoshaza-hivatal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "DUOL (Dunaújváros)",
+        "title": "Bezárt a polgármesteri hivatal",
+        "link": "https://www.duol.hu/helyi-kozelet/2026/12/teli-igazgatasi-szunet-dunaujvaros-ugyfelfogadas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797689400,
+    "title_hu": "Ünnepi igazgatási szünet lesz a dunaújvárosi polgármesteri hivatalban",
+    "lead_hu": "A dunaújvárosi polgármesteri hivatalban december 21. és 31. között szünetel a megszokott ügyfélfogadás. Az anyakönyvi hivatal néhány napon délelőtti ügyeletet tart, a rendes ügyintézés 2027. január 4-én indul újra.",
+    "content_hu": "• **Az ügyfélfogadás szünetel** a téli igazgatási szünet idején, december 21–23. és december 28–31. között; december 24. és január 1. munkaszüneti nap.\n\n• **Az anyakönyvi hivatal ügyeletet tart** december 21-én, 23-án, 28-án és 30-án, minden alkalommal 8 és 10 óra között.\n\n• **A megszokott ügyfélfogadás január 4-én folytatódik** a dunaújvárosi polgármesteri hivatalban, változatlan ügyfélfogadási időben.",
+    "kep_kereses": {
+      "wiki": "Dunaújváros",
+      "wiki_en": "Dunaújváros"
+    },
+    "importance_score": 23.0,
     "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
@@ -5386,6 +5386,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_e9cc7d05bc",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.szon.hu/2026/12/0hiPisXuT_oTWb6iY8tpPsjF4ghqZiIAMiBnL8xlVwc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zem9uL2ltYWdlcy8yMDI2LzEyLzE4LzEyMjA1MmU4ZmM1ZjUxZGIzODQ5Njk1Mjk3NjYzNjMzMGVmOTY3NGJlYmY4ZGJkNzkxMTI4Mzc0NjBhOTRlZTg.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "SZON (Szabolcs)",
+        "title": "A Nyíregyházi Egyetem intézetigazgatója a magyar nyelv elhivatott őrzője és ápolója",
+        "link": "https://www.szon.hu/helyi-kek-hirek/2026/12/minya-karoly-nyiregyhazi-egyetem-magyar-nyelvor-dij?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "SZON (Szabolcs)",
+        "title": "A Nyíregyházi Egyetem intézetigazgatója a magyar nyelv elhivatott őrzője és ápolója",
+        "link": "https://www.szon.hu/helyi-kozelet/2026/12/minya-karoly-nyiregyhazi-egyetem-magyar-nyelvor-dij?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797668987,
+    "title_hu": "A Nyíregyházi Egyetem intézetigazgatója a magyar nyelv elhivatott őrzője és ápolója",
+    "lead_hu": "Minya Károly nyelvész, a Nyíregyházi Egyetem intézetigazgatója Magyar Nyelvőr Díjat kapott.",
+    "content_hu": "Minya Károly nyelvész, a Nyíregyházi Egyetem intézetigazgatója Magyar Nyelvőr Díjat kapott.",
+    "importance_score": 23.0,
+    "top_rank": 103,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_8240e507de",
     "tags": [
       "luxembourg",
@@ -5419,7 +5449,7 @@
     "lead_hu": "Egy nőt szándékosan felgyújtottak Luxembourg belvárosában, az áldozatot súlyos égési sérülésekkel kórházba vitték. A gyanúsítottat a járőrök kiérkezéséig járókelők tartották vissza, majd a rendőrök őrizetbe vették.",
     "content_hu": "• **Az áldozat állapota** A nő súlyos égési sérüléseket szenvedett, ezért kórházba szállították.\n\n• **A gyanúsított őrizetben van** A helyszínen lévők feltartóztatták a gyanúsítottat a rendőrök érkezéséig; a járőrök ezt követően őrizetbe vették.\n\n• **Ismeretlen körülmények** Egyelőre nem tudni, hogy az áldozat és a gyanúsított ismerték-e egymást, illetve mi volt a támadás indítéka.\n\n• **Forgalmi fennakadások** A rendőri intézkedés miatt Luxembourg belvárosában több utcát lezártak, és fennakadások alakultak ki a közlekedésben.",
     "importance_score": 20.0,
-    "top_rank": 103,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5462,7 +5492,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 104,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5492,7 +5522,7 @@
     "lead_hu": "Egy pillanat alatt megtörtént a baj!...",
     "content_hu": "Egy pillanat alatt megtörtént a baj!",
     "importance_score": 20.0,
-    "top_rank": 105,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5535,7 +5565,7 @@
       "wiki_en": "M1 motorway (Hungary)"
     },
     "importance_score": 20.0,
-    "top_rank": 106,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5565,7 +5595,7 @@
     "lead_hu": "Mutatjuk, hogyan készül a házi zserbógolyó!",
     "content_hu": "Mutatjuk, hogyan készül a házi zserbógolyó!",
     "importance_score": 20.0,
-    "top_rank": 107,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5595,7 +5625,7 @@
     "lead_hu": "Mindenkiben rejlik egy ízlésházmester. Arra kérjük olvasóinkat, hogy küldjék be a legborzalmasabb, legabszurdabb, leggiccsesebb fénydekorokat, amik szembe jöttek velük az utóbbi napokban.",
     "content_hu": "Mindenkiben rejlik egy ízlésházmester. Arra kérjük olvasóinkat, hogy küldjék be a legborzalmasabb, legabszurdabb, leggiccsesebb fénydekorokat, amik szembe jöttek velük az utóbbi napokban.",
     "importance_score": 20.0,
-    "top_rank": 108,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5639,7 +5669,7 @@
       "wiki_en": "Norway women's national handball team"
     },
     "importance_score": 20.0,
-    "top_rank": 109,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5679,7 +5709,7 @@
     "lead_hu": "A magyar női kézilabda-válogatott Norvégiával találkozik az Európa-bajnokság bronzmérkőzésén. A két csapat a középdöntőben is összecsapott, akkor a norvégok 33–29-re győztek.",
     "content_hu": "• **Bronzmérkőzés:** Magyarország és Norvégia vasárnap 15:15-kor játszik a kontinenstorna harmadik helyéért.\n\n• **Korábbi találkozó:** A középdöntő december 15-i fordulójában Norvégia 33–29-re nyert a magyar csapat ellen.\n\n• **Elődöntők:** Magyarország 29–25-re kapott ki Németországtól, Norvégia pedig hosszabbítás után 33–32-es vereséget szenvedett Franciaországtól.",
     "importance_score": 20.0,
-    "top_rank": 110,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5709,9 +5739,34 @@
     "lead_hu": "„Már nem árad a Mészáros-csoport” – írja péntek esti Facebook-bejegyzésében a miniszterelnök.",
     "content_hu": "„Már nem árad a Mészáros-csoport” – írja péntek esti Facebook-bejegyzésében a miniszterelnök.",
     "importance_score": 20.0,
-    "top_rank": 111,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_9f6c1ad771",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261218/1797577076-temp-rgpdc2ba2mbc9ofoipl_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Az orosz titkosszolgálat kiszolgáltatott ukrajnai gyerekekből és fiatalokból csinált gyilkosokat",
+        "link": "https://telex.hu/kulfold/2026/12/19/orosz-ukran-haboru-kiskoruak-fiatalkoruak-verbuvalasa-fszb-rendorseg-vademeles-gyilkossag"
+      }
+    ],
+    "published_at": 1797710989,
+    "title_hu": "Az orosz titkosszolgálat kiszolgáltatott ukrajnai gyerekekből és fiatalokból csinált gyilkosokat",
+    "lead_hu": "Az ukrán hatóságok szerint csak idén 60 katonát mérgeztek meg az FSZB által beszervezettek, az elkövetők között több kiskorú is van. 2022 óta 365 eljárás indult 18 év alatti merénylőkkel szemben, akik...",
+    "content_hu": "Az ukrán hatóságok szerint csak idén 60 katonát mérgeztek meg az FSZB által beszervezettek, az elkövetők között több kiskorú is van. 2022 óta 365 eljárás indult 18 év alatti merénylőkkel szemben, akik részben maguk is a háború okozta kiszolgáltatottság áldozatai.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_ffb71d2419",
@@ -5733,6 +5788,31 @@
     "title_hu": "Máig rejtély, hogyan halt meg Losonczy Géza",
     "lead_hu": "A Nagy Imre-perben másodrendű vádlottként akarták felelősségre vonni, a börtön körülményei azonban megelőzték a hóhérait. The post Máig rejtély, hogyan halt meg Losonczy Géza first appeared on 24.hu.",
     "content_hu": "A Nagy Imre-perben másodrendű vádlottként akarták felelősségre vonni, a börtön körülményei azonban megelőzték a hóhérait. The post Máig rejtély, hogyan halt meg Losonczy Géza first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_80f4dc7e03",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://cdn.beol.hu/2026/12/eyA7ICu2rk9_GleMUNjid6UItFDAkOns9fRFmMmFd7Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzE5LzRkYjY2ZDcyODRiNTY1MjU1YjFkZjgwNDEzMDg5NzZiNjc2OTI4ZTY1MGRmZWU5YWEwNTdkZTFjMjIwM2U2ODE.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BEOL (Békés)",
+        "title": "Győzelem karácsonyra a békési szurkolóknak",
+        "link": "https://www.beol.hu/helyi-sport/2026/12/gyozelem-karacsonyra-a-bekesi-szurkoloknak?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797710581,
+    "title_hu": "Győzelem karácsonyra a békési szurkolóknak",
+    "lead_hu": "Szépen zárta a naptári évet a Békési FKC férfi kézilabda-csapata az NB I. B-s bajnokságban....",
+    "content_hu": "Szépen zárta a naptári évet a Békési FKC férfi kézilabda-csapata az NB I. B-s bajnokságban.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -5839,6 +5919,56 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_93960c9148",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.beol.hu/2026/12/zpKN519xpRInfFFrnCQJ23QPfoxbQbSKdurTLys4stw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzE5Lzk2NDcxMTIzYjAwMjBiMWQxZmVmMDE0NjNiNWIyNmMxMTIyMmU4ZWJlY2FkYTJiMzI4MmQ0MzFhZDUwOGIxMmI.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BEOL (Békés)",
+        "title": "Győztes békéscsabai évzárás",
+        "link": "https://www.beol.hu/helyi-sport/2026/12/bekescsabai-rse-roplabda-extraliga-6?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797709932,
+    "title_hu": "Győztes békéscsabai évzárás",
+    "lead_hu": "Győzött idei utolsó mérkőzésén a Békéscsabai RSE női röplabdacsapata, amely a MÁV Előrét verte....",
+    "content_hu": "Győzött idei utolsó mérkőzésén a Békéscsabai RSE női röplabdacsapata, amely a MÁV Előrét verte.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_fed1c26084",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.kemma.hu/2026/12/q3BIgspoa1oE9CKFQbgz-1Nv9ILLWhCmBTUeF9h3zzs/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1rZW1tYS9pbWFnZXMvMjAyNi8xMi8xOS8zMWQ2ODQ2ZWQyMWMzNzMyODJiMGYxN2QzN2NmNTM0NzQxZGRkYjcwNmU5MjU5YzNhNjhiODhjZDMzNWFiMTA3.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "KEMMA (Komárom)",
+        "title": "Két triplával robbant be a 17 éves tehetség, mégis vereséget szenvedett az OSE Pakson",
+        "link": "https://www.kemma.hu/helyi-sport/2026/12/atomeromu-se-ose-lions-kosarlabda-eredmeny?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797709870,
+    "title_hu": "Két triplával robbant be a 17 éves tehetség, mégis vereséget szenvedett az OSE Pakson",
+    "lead_hu": "Az Atomerőmű SE–OSE Lions összecsapáson nem sikerült megszorongatniuk a listavezetőt az oroszlányiaknak....",
+    "content_hu": "Az Atomerőmű SE–OSE Lions összecsapáson nem sikerült megszorongatniuk a listavezetőt az oroszlányiaknak.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_56b6722609",
     "tags": [
       "altalanos"
@@ -5883,6 +6013,31 @@
     "title_hu": "A nap legfontosabb hírei – 2026. december 19.",
     "lead_hu": "Eltemették Gyürk Andrást, nyomoznak Zsolt bácsi-ügyben. The post A nap legfontosabb hírei – 2026. december 19. first appeared on 24.hu.",
     "content_hu": "Eltemették Gyürk Andrást, nyomoznak Zsolt bácsi-ügyben. The post A nap legfontosabb hírei – 2026. december 19. first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f27854b4a9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.sonline.hu/2026/12/euWuHNRcsLO1iAd29O6nbKLb5wmdySVYSCzGjNeHaO0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zb25saW5lL2ltYWdlcy8yMDI2LzEyLzE5L2Q4NDcyM2JmZGNmNDJjYjcxOGZmNjcyNTA2YjQ5ZTlmYTZlMjIyMGQ4OTFlNDkyY2JhYWQ0OTFlMjVlZGRhZTM.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "SONLINE (Somogy)",
+        "title": "Magabiztos győzelmet aratott a KNRC a TFSE ellen",
+        "link": "https://www.sonline.hu/helyi-sport/2026/12/magabiztos-gyozelmet-aratott-a-knrc-a-tfse-ellen?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797709575,
+    "title_hu": "Magabiztos győzelmet aratott a KNRC a TFSE ellen",
+    "lead_hu": "Három játszmában, 3–0-ra győzte le a TFSE együttesét a KNRC a női röplabda Extraligában....",
+    "content_hu": "Három játszmában, 3–0-ra győzte le a TFSE együttesét a KNRC a női röplabda Extraligában.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -17358,31 +17513,6 @@
     "title_hu": "Nem a nagy atomerőművek helyett, hanem mellettük: ezért lehet jövőjük a kis moduláris reaktoroknak",
     "lead_hu": "Mire lehetnek alkalmasak a kis moduláris reaktorok, és valóban olcsóbb, gyorsabb, illetve rugalmasabb megoldást kínálhatnak-e bizonyos felhasználási területeken? E kérdésekre keresik a választ az Óbud…",
     "content_hu": "Mire lehetnek alkalmasak a kis moduláris reaktorok, és valóban olcsóbb, gyorsabb, illetve rugalmasabb megoldást kínálhatnak-e bizonyos felhasználási területeken? E kérdésekre keresik a választ az Óbudai Egyetem Ybl Miklós Építéstudományi Karának, valamint a HUN-REN Energiatudományi Kutatóközpont Atomenergia-kutató Intézetének kutatói.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e9cc7d05bc",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.szon.hu/2026/12/0hiPisXuT_oTWb6iY8tpPsjF4ghqZiIAMiBnL8xlVwc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zem9uL2ltYWdlcy8yMDI2LzEyLzE4LzEyMjA1MmU4ZmM1ZjUxZGIzODQ5Njk1Mjk3NjYzNjMzMGVmOTY3NGJlYmY4ZGJkNzkxMTI4Mzc0NjBhOTRlZTg.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "SZON (Szabolcs)",
-        "title": "A Nyíregyházi Egyetem intézetigazgatója a magyar nyelv elhivatott őrzője és ápolója",
-        "link": "https://www.szon.hu/helyi-kek-hirek/2026/12/minya-karoly-nyiregyhazi-egyetem-magyar-nyelvor-dij?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797668987,
-    "title_hu": "A Nyíregyházi Egyetem intézetigazgatója a magyar nyelv elhivatott őrzője és ápolója",
-    "lead_hu": "Minya Károly nyelvész, a Nyíregyházi Egyetem intézetigazgatója Magyar Nyelvőr Díjat kapott.",
-    "content_hu": "Minya Károly nyelvész, a Nyíregyházi Egyetem intézetigazgatója Magyar Nyelvőr Díjat kapott.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
