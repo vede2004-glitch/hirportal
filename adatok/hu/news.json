@@ -2391,6 +2391,44 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_6ca1df4418",
+    "tags": [
+      "erste-bank",
+      "bankszunnap",
+      "rendszerfejlesztes"
+    ],
+    "fingerprint": "9d1396eccc9ab9ae0f90d41d5655badc",
+    "synth_links": [
+      "https://femina.hu/terasz/orszagos-banki-leallas-online-vasarlas/",
+      "https://www.atv.hu/belfold/20261220/bankszunnap-rendszerfejlesztes/"
+    ],
+    "category": "Gazdaság",
+    "image": "https://femina.hu/neon/media/renditions/441/441897/a161feed80770b5b.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "ATV",
+        "title": "Országos bankszünnap jön az egyik hazai pénzintézetnél, az online vásárlás sem fog működni",
+        "link": "https://www.atv.hu/belfold/20261220/bankszunnap-rendszerfejlesztes/"
+      },
+      {
+        "source": "Femina",
+        "title": "Országos leállás jön az egyik legnagyobb banknál: az online vásárlás sem fog működni",
+        "link": "https://femina.hu/terasz/orszagos-banki-leallas-online-vasarlas/"
+      }
+    ],
+    "published_at": 1797739500,
+    "title_hu": "Több Erste-szolgáltatás is szünetel január 22–23-án",
+    "lead_hu": "Rendszerfejlesztés miatt 2027. január 22-én este és másnap délelőtt több Erste-szolgáltatás nem lesz elérhető. A kiesés az online bankolást, az azonnali átutalás indítását és az internetes vásárlást is érinti.",
+    "content_hu": "• **A karbantartás időpontja** Az Erste 2027. január 22-én 22 órától január 23-án 10 óráig végez rendszerfejlesztést.\n\n• **Nem működő szolgáltatások** A leállás idején a George alkalmazás és az internetbank mellett az azonnali átutalások indítása, valamint az internetes vásárlás is szünetel.\n\n• **Bankszünnapnak minősül** A tervezett karbantartási időszak a bank tájékoztatása szerint bankszünnapnak számít akkor is, ha nem tart egy teljes napig.",
+    "importance_score": 35.0,
+    "top_rank": 34,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_c754cd6246",
     "tags": [
       "heaven-street-seven",
@@ -2434,49 +2472,6 @@
     "kep_kereses": {
       "wiki": "Heaven Street Seven",
       "wiki_en": "Heaven Street Seven"
-    },
-    "importance_score": 38.0,
-    "top_rank": 34,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_6ca1df4418",
-    "tags": [
-      "erste-bank",
-      "bankszunnap",
-      "rendszerfejlesztes"
-    ],
-    "fingerprint": "9d1396eccc9ab9ae0f90d41d5655badc",
-    "synth_links": [
-      "https://femina.hu/terasz/orszagos-banki-leallas-online-vasarlas/",
-      "https://www.atv.hu/belfold/20261220/bankszunnap-rendszerfejlesztes/"
-    ],
-    "category": "Gazdaság",
-    "image": "https://femina.hu/neon/media/renditions/441/441897/a161feed80770b5b.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "ATV",
-        "title": "Országos bankszünnap jön az egyik hazai pénzintézetnél, az online vásárlás sem fog működni",
-        "link": "https://www.atv.hu/belfold/20261220/bankszunnap-rendszerfejlesztes/"
-      },
-      {
-        "source": "Femina",
-        "title": "Országos leállás jön az egyik legnagyobb banknál: az online vásárlás sem fog működni",
-        "link": "https://femina.hu/terasz/orszagos-banki-leallas-online-vasarlas/"
-      }
-    ],
-    "published_at": 1797739500,
-    "title_hu": "Több Erste-szolgáltatás is szünetel január 22–23-án",
-    "lead_hu": "Rendszerfejlesztés miatt 2027. január 22-én este és másnap délelőtt több Erste-szolgáltatás nem lesz elérhető. A kiesés az online bankolást, az azonnali átutalás indítását és az internetes vásárlást is érinti.",
-    "content_hu": "• **A karbantartás időpontja** Az Erste 2027. január 22-én 22 órától január 23-án 10 óráig végez rendszerfejlesztést.\n\n• **Nem működő szolgáltatások** A leállás idején a George alkalmazás és az internetbank mellett az azonnali átutalások indítása, valamint az internetes vásárlás is szünetel.\n\n• **Bankszünnapnak minősül** A tervezett karbantartási időszak a bank tájékoztatása szerint bankszünnapnak számít akkor is, ha nem tart egy teljes napig.",
-    "kep_kereses": {
-      "wiki": "Erste Bank",
-      "wiki_en": "Erste Group",
-      "probak": 2
     },
     "importance_score": 35.0,
     "top_rank": 35,
@@ -22400,31 +22395,6 @@
     "title_hu": "Karácsonyi áhítat és közös éneklés: ilyen volt Ákos ünnepi koncertje",
     "lead_hu": "A nyári kényszerpihenő után Ákos visszatért a színpadra.",
     "content_hu": "A nyári kényszerpihenő után Ákos visszatért a színpadra.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_18f11aac41",
-    "tags": [
-      "kultura"
-    ],
-    "category": "Kultúra",
-    "image": "https://raketa.hu/uploads/2026/12/IMG_6996.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Rakéta.hu",
-        "title": "Hivatalosan is bejelentették, hogy Magyarországon elkészítették a világ legelső szabályos poliédereit",
-        "link": "https://raketa.hu/hivatalosan-is-bejelentettek-hogy-magyarorszagon-elkeszitettek-a-vilag-legelso-szabalyos-poliedereit/"
-      }
-    ],
-    "published_at": 1797653903,
-    "title_hu": "Hivatalosan is bejelentették, hogy Magyarországon elkészítették a világ legelső szabályos poliédereit",
-    "lead_hu": "Ez a nagyszerű eredmény újabb lökést adhat olyan technológiai fejlesztéseknek, amelyek az említett matematikai módszerek segítségével akadályoznák meg vagy gátolnák bizonyos eszközök felborulását.",
-    "content_hu": "Ez a nagyszerű eredmény újabb lökést adhat olyan technológiai fejlesztéseknek, amelyek az említett matematikai módszerek segítségével akadályoznák meg vagy gátolnák bizonyos eszközök felborulását.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
