@@ -929,88 +929,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_8cc9d29ca5",
-    "tags": [
-      "krimi-hid",
-      "ukrajna",
-      "oroszorszag",
-      "vasuti-kozlekedes"
-    ],
-    "fingerprint": "fa73ced6c0c93ceb550c652f5e1c3815",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/europa/trenurile-spre-crimeea-oprite-dupa-un-nou-atac-2580522.html",
-      "https://hotnews.ro/nou-atac-ucrainean-asupra-podului-kerci-rusii-spun-ca-e-vorba-de-200-de-drone-si-rachete-2437675",
-      "https://stirileprotv.ro/stiri/international/ucraina-a-atacat-podul-crimeei-cu-peste-200-de-drone-si-rachete-traficul-feroviar-a-fost-suspendat.html",
-      "https://www.digi24.ro/stiri/externe/podul-din-crimeea-a-fost-din-nou-tinta-unui-atac-asupra-lui-au-fost-lansate-peste-200-de-drone-traficul-feroviar-a-fost-suspendat-4088261",
-      "https://www.g4media.ro/ucraina-a-atacat-din-nou-podul-crimeea-au-fost-lansate-peste-200-de-drone-si-rachete-circulatia-feroviara-a-fost-suspendata.html",
-      "https://www.mediafax.ro/externe/podul-kerci-lovit-din-nou-rusia-spune-ca-ucraina-a-lansat-peste-200-de-drone-si-rachete-asupra-podului-din-crimeea-23863278",
-      "https://www.news.ro/externe/peste-200-de-drone-si-rachete-un-nou-atac-de-amploare-asupra-podului-crimeei-cu-patru-zile-inaintea-armistitiului-de-craciun-dintre-rusia-si-ucraina-1922400320532026121023071707",
-      "https://www.zf.ro/business-international/podul-kerci-atacat-din-nou-peste-200-de-drone-si-rachete-trenurile-suspendate-23311374"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIwJTJGMzEzNzEyNV8zMTM3/MTI1X1BvZHVsLUNyaW1laWkuanBnJmhh/c2g9NzI5NDk3YzdjNjI4YTQ4OGFmMjk2ZWZiZWU4YjJiNTI=.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 8,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Podul din Crimeea a fost din nou ținta unui atac. Asupra lui au fost lansate peste 200 de drone, traficul feroviar a fost suspendat",
-        "link": "https://www.digi24.ro/stiri/externe/podul-din-crimeea-a-fost-din-nou-tinta-unui-atac-asupra-lui-au-fost-lansate-peste-200-de-drone-traficul-feroviar-a-fost-suspendat-4088261"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Ucraina a atacat podul Crimeei cu peste 200 de drone și rachete. Traficul feroviar a fost suspendat",
-        "link": "https://stirileprotv.ro/stiri/international/ucraina-a-atacat-podul-crimeei-cu-peste-200-de-drone-si-rachete-traficul-feroviar-a-fost-suspendat.html"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "Podul Kerci, atacat din nou: peste 200 de drone şi rachete, trenurile suspendate",
-        "link": "https://www.zf.ro/business-international/podul-kerci-atacat-din-nou-peste-200-de-drone-si-rachete-trenurile-suspendate-23311374"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Podul Kerci, lovit din nou. Rusia spune că Ucraina a lansat peste 200 de drone și rachete asupra podului din Crimeea",
-        "link": "https://www.mediafax.ro/externe/podul-kerci-lovit-din-nou-rusia-spune-ca-ucraina-a-lansat-peste-200-de-drone-si-rachete-asupra-podului-din-crimeea-23863278"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Nou atac ucrainean asupra podului Kerci, rușii spun că e vorba de 200 de drone și rachete",
-        "link": "https://hotnews.ro/nou-atac-ucrainean-asupra-podului-kerci-rusii-spun-ca-e-vorba-de-200-de-drone-si-rachete-2437675"
-      },
-      {
-        "source": "G4Media",
-        "title": "Ucraina a atacat din nou Podul Crimeea / Au fost lansate peste 200 de drone și rachete / Circulația feroviară a fost suspendată",
-        "link": "https://www.g4media.ro/ucraina-a-atacat-din-nou-podul-crimeea-au-fost-lansate-peste-200-de-drone-si-rachete-circulatia-feroviara-a-fost-suspendata.html"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Trenurile spre Crimeea, oprite după un nou atac nocturn ucrainean cu peste 200 de drone și rachete. Pene de curent la Kerci și Sevastopol",
-        "link": "https://adevarul.ro/stiri-externe/europa/trenurile-spre-crimeea-oprite-dupa-un-nou-atac-2580522.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "„Peste 200 de drone şi rachete”: Un nou atac de amploare asupra podului Crimeei, cu patru zile înaintea armistiţiului de Crăciun dintre Rusia şi Ucraina",
-        "link": "https://www.news.ro/externe/peste-200-de-drone-si-rachete-un-nou-atac-de-amploare-asupra-podului-crimeei-cu-patru-zile-inaintea-armistitiului-de-craciun-dintre-rusia-si-ucraina-1922400320532026121023071707"
-      }
-    ],
-    "published_at": 1797757380,
-    "title_hu": "Újabb támadásról számoltak be a Krími hídnál, ellenőrzik a szerkezetet",
-    "lead_hu": "A Moszkva által kinevezett krími vezető szerint több mint 200 drónt és rakétát indítottak a Krími híd ellen december 20-án éjszaka. A vasúti forgalmat felfüggesztették, a szakemberek pedig átvizsgálják az átkelőt; négy, a félsziget felé tartó vonat késett.",
-    "content_hu": "• **Több mint 200 drónról és rakétáról szól az orosz állítás** Szergej Akszjonov, a Moszkva által kinevezett krími vezető azt közölte, hogy ukrán erők több mint 200 drónt és rakétát vetettek be a híd ellen. Ukrajna nem vállalta magára a támadást.\n\n• **Leállították a vasúti közlekedést** A Krími hídon szüneteltették a vonatforgalmat, a Ker­cs és Taman közötti elővárosi járatokat pedig mindkét irányban felfüggesztették. Az orosz közlekedési minisztérium szerint szakemberek vizsgálják az átkelő állapotát.\n\n• **Négy vonat késett** A félszigetre tartó járatok között két moszkvai, egy szentpétervári és egy adleri vonat volt érintett. Moszkvai idő szerint reggel kilenckor a késések négy és öt és fél óra között alakultak.\n\n• **Robbanásokról és áramkimaradásokról érkeztek helyi beszámolók** Ker­csben és a híd környezetében robbanásokat jelentettek, továbbá áramkimaradásokról számoltak be Ker­cs egyes részein és Szevasztopolban. Egy kikötő közelében található olajlétesítmény esetleges találatáról és tűzről is szóltak hírek, de ezeket az értesüléseket függetlenül nem erősítették meg.\n\n• **A híd sérüléseiről nincs megerősített adat** A hatóságok nem közöltek igazolt információt az átkelőben keletkezett károkról. A közúti szakasz a korábbi, novemberi támadások óta zárva van, a hídon a vasúti forgalom jelentette az egyetlen közlekedési lehetőséget.",
-    "title_ro": "Un nou atac raportat în zona Podului Crimeei; structura este verificată",
-    "lead_ro": "Serghei Aksyonov, liderul Crimeei numit de Moscova, a afirmat că în noaptea de 20 decembrie au fost lansate peste 200 de drone și rachete asupra Podului Crimeei. Traficul feroviar a fost suspendat, iar specialiștii verifică podul; patru trenuri care se îndreptau spre peninsulă au avut întârzieri.",
-    "content_ro": "• **Autoritățile instalate de Rusia au invocat peste 200 de drone și rachete** Serghei Aksyonov a declarat că forțele ucrainene au folosit peste 200 de drone și rachete împotriva podului. Ucraina nu și-a asumat atacul.\n\n• **Circulația feroviară a fost oprită** Trenurile nu au mai circulat pe Podul Crimeei, iar legăturile suburbane dintre Kerci și Taman au fost suspendate în ambele sensuri. Ministerul rus al Transporturilor a anunțat că specialiștii verifică structura.\n\n• **Patru trenuri au înregistrat întârzieri** Au fost afectate două trenuri plecate din Moscova, unul din Sankt Petersburg și unul din Adler, toate cu destinația peninsula Crimeea. La ora 9:00, ora Moscovei, întârzierile erau cuprinse între patru și cinci ore și jumătate.\n\n• **Au fost relatate explozii și întreruperi de curent** Localnicii au semnalat explozii la Kerci și în apropierea podului, precum și pene de curent în unele zone din Kerci și la Sevastopol. Au apărut și relatări despre o posibilă lovitură asupra unei instalații petroliere din apropierea portului și despre un incendiu, însă aceste informații nu au fost confirmate independent.\n\n• **Nu există date confirmate despre avarierea podului** Autoritățile nu au publicat informații verificate privind eventualele pagube. Segmentul rutier este închis după atacurile anterioare din noiembrie, iar calea ferată era singura rută de transport rămasă pe pod.",
-    "kep_kereses": {
-      "wiki": "Krími híd",
-      "wiki_en": "Crimean Bridge"
-    },
-    "importance_score": 95.0,
-    "top_rank": 9,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_79779ca322",
     "tags": [
       "watford",
@@ -1094,7 +1012,7 @@
       "wiki_en": "Edward Iordănescu"
     },
     "importance_score": 90.0,
-    "top_rank": 10,
+    "top_rank": 9,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1185,7 +1103,7 @@
       "wiki_en": "Romanian Air Force"
     },
     "importance_score": 90.0,
-    "top_rank": 11,
+    "top_rank": 10,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1273,6 +1191,88 @@
       "wiki_en": ""
     },
     "importance_score": 90.0,
+    "top_rank": 11,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_8cc9d29ca5",
+    "tags": [
+      "krimi-hid",
+      "ukrajna",
+      "oroszorszag",
+      "vasuti-kozlekedes"
+    ],
+    "fingerprint": "fa73ced6c0c93ceb550c652f5e1c3815",
+    "synth_links": [
+      "https://adevarul.ro/stiri-externe/europa/trenurile-spre-crimeea-oprite-dupa-un-nou-atac-2580522.html",
+      "https://hotnews.ro/nou-atac-ucrainean-asupra-podului-kerci-rusii-spun-ca-e-vorba-de-200-de-drone-si-rachete-2437675",
+      "https://stirileprotv.ro/stiri/international/ucraina-a-atacat-podul-crimeei-cu-peste-200-de-drone-si-rachete-traficul-feroviar-a-fost-suspendat.html",
+      "https://www.digi24.ro/stiri/externe/podul-din-crimeea-a-fost-din-nou-tinta-unui-atac-asupra-lui-au-fost-lansate-peste-200-de-drone-traficul-feroviar-a-fost-suspendat-4088261",
+      "https://www.g4media.ro/ucraina-a-atacat-din-nou-podul-crimeea-au-fost-lansate-peste-200-de-drone-si-rachete-circulatia-feroviara-a-fost-suspendata.html",
+      "https://www.mediafax.ro/externe/podul-kerci-lovit-din-nou-rusia-spune-ca-ucraina-a-lansat-peste-200-de-drone-si-rachete-asupra-podului-din-crimeea-23863278",
+      "https://www.news.ro/externe/peste-200-de-drone-si-rachete-un-nou-atac-de-amploare-asupra-podului-crimeei-cu-patru-zile-inaintea-armistitiului-de-craciun-dintre-rusia-si-ucraina-1922400320532026121023071707",
+      "https://www.zf.ro/business-international/podul-kerci-atacat-din-nou-peste-200-de-drone-si-rachete-trenurile-suspendate-23311374"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIwJTJGMzEzNzEyNV8zMTM3/MTI1X1BvZHVsLUNyaW1laWkuanBnJmhh/c2g9NzI5NDk3YzdjNjI4YTQ4OGFmMjk2ZWZiZWU4YjJiNTI=.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 8,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Podul din Crimeea a fost din nou ținta unui atac. Asupra lui au fost lansate peste 200 de drone, traficul feroviar a fost suspendat",
+        "link": "https://www.digi24.ro/stiri/externe/podul-din-crimeea-a-fost-din-nou-tinta-unui-atac-asupra-lui-au-fost-lansate-peste-200-de-drone-traficul-feroviar-a-fost-suspendat-4088261"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Ucraina a atacat podul Crimeei cu peste 200 de drone și rachete. Traficul feroviar a fost suspendat",
+        "link": "https://stirileprotv.ro/stiri/international/ucraina-a-atacat-podul-crimeei-cu-peste-200-de-drone-si-rachete-traficul-feroviar-a-fost-suspendat.html"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Podul Kerci, atacat din nou: peste 200 de drone şi rachete, trenurile suspendate",
+        "link": "https://www.zf.ro/business-international/podul-kerci-atacat-din-nou-peste-200-de-drone-si-rachete-trenurile-suspendate-23311374"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Podul Kerci, lovit din nou. Rusia spune că Ucraina a lansat peste 200 de drone și rachete asupra podului din Crimeea",
+        "link": "https://www.mediafax.ro/externe/podul-kerci-lovit-din-nou-rusia-spune-ca-ucraina-a-lansat-peste-200-de-drone-si-rachete-asupra-podului-din-crimeea-23863278"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Nou atac ucrainean asupra podului Kerci, rușii spun că e vorba de 200 de drone și rachete",
+        "link": "https://hotnews.ro/nou-atac-ucrainean-asupra-podului-kerci-rusii-spun-ca-e-vorba-de-200-de-drone-si-rachete-2437675"
+      },
+      {
+        "source": "G4Media",
+        "title": "Ucraina a atacat din nou Podul Crimeea / Au fost lansate peste 200 de drone și rachete / Circulația feroviară a fost suspendată",
+        "link": "https://www.g4media.ro/ucraina-a-atacat-din-nou-podul-crimeea-au-fost-lansate-peste-200-de-drone-si-rachete-circulatia-feroviara-a-fost-suspendata.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Trenurile spre Crimeea, oprite după un nou atac nocturn ucrainean cu peste 200 de drone și rachete. Pene de curent la Kerci și Sevastopol",
+        "link": "https://adevarul.ro/stiri-externe/europa/trenurile-spre-crimeea-oprite-dupa-un-nou-atac-2580522.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "„Peste 200 de drone şi rachete”: Un nou atac de amploare asupra podului Crimeei, cu patru zile înaintea armistiţiului de Crăciun dintre Rusia şi Ucraina",
+        "link": "https://www.news.ro/externe/peste-200-de-drone-si-rachete-un-nou-atac-de-amploare-asupra-podului-crimeei-cu-patru-zile-inaintea-armistitiului-de-craciun-dintre-rusia-si-ucraina-1922400320532026121023071707"
+      }
+    ],
+    "published_at": 1797757380,
+    "title_hu": "Újabb támadásról számoltak be a Krími hídnál, ellenőrzik a szerkezetet",
+    "lead_hu": "A Moszkva által kinevezett krími vezető szerint több mint 200 drónt és rakétát indítottak a Krími híd ellen december 20-án éjszaka. A vasúti forgalmat felfüggesztették, a szakemberek pedig átvizsgálják az átkelőt; négy, a félsziget felé tartó vonat késett.",
+    "content_hu": "• **Több mint 200 drónról és rakétáról szól az orosz állítás** Szergej Akszjonov, a Moszkva által kinevezett krími vezető azt közölte, hogy ukrán erők több mint 200 drónt és rakétát vetettek be a híd ellen. Ukrajna nem vállalta magára a támadást.\n\n• **Leállították a vasúti közlekedést** A Krími hídon szüneteltették a vonatforgalmat, a Ker­cs és Taman közötti elővárosi járatokat pedig mindkét irányban felfüggesztették. Az orosz közlekedési minisztérium szerint szakemberek vizsgálják az átkelő állapotát.\n\n• **Négy vonat késett** A félszigetre tartó járatok között két moszkvai, egy szentpétervári és egy adleri vonat volt érintett. Moszkvai idő szerint reggel kilenckor a késések négy és öt és fél óra között alakultak.\n\n• **Robbanásokról és áramkimaradásokról érkeztek helyi beszámolók** Ker­csben és a híd környezetében robbanásokat jelentettek, továbbá áramkimaradásokról számoltak be Ker­cs egyes részein és Szevasztopolban. Egy kikötő közelében található olajlétesítmény esetleges találatáról és tűzről is szóltak hírek, de ezeket az értesüléseket függetlenül nem erősítették meg.\n\n• **A híd sérüléseiről nincs megerősített adat** A hatóságok nem közöltek igazolt információt az átkelőben keletkezett károkról. A közúti szakasz a korábbi, novemberi támadások óta zárva van, a hídon a vasúti forgalom jelentette az egyetlen közlekedési lehetőséget.",
+    "title_ro": "Un nou atac raportat în zona Podului Crimeei; structura este verificată",
+    "lead_ro": "Serghei Aksyonov, liderul Crimeei numit de Moscova, a afirmat că în noaptea de 20 decembrie au fost lansate peste 200 de drone și rachete asupra Podului Crimeei. Traficul feroviar a fost suspendat, iar specialiștii verifică podul; patru trenuri care se îndreptau spre peninsulă au avut întârzieri.",
+    "content_ro": "• **Autoritățile instalate de Rusia au invocat peste 200 de drone și rachete** Serghei Aksyonov a declarat că forțele ucrainene au folosit peste 200 de drone și rachete împotriva podului. Ucraina nu și-a asumat atacul.\n\n• **Circulația feroviară a fost oprită** Trenurile nu au mai circulat pe Podul Crimeei, iar legăturile suburbane dintre Kerci și Taman au fost suspendate în ambele sensuri. Ministerul rus al Transporturilor a anunțat că specialiștii verifică structura.\n\n• **Patru trenuri au înregistrat întârzieri** Au fost afectate două trenuri plecate din Moscova, unul din Sankt Petersburg și unul din Adler, toate cu destinația peninsula Crimeea. La ora 9:00, ora Moscovei, întârzierile erau cuprinse între patru și cinci ore și jumătate.\n\n• **Au fost relatate explozii și întreruperi de curent** Localnicii au semnalat explozii la Kerci și în apropierea podului, precum și pene de curent în unele zone din Kerci și la Sevastopol. Au apărut și relatări despre o posibilă lovitură asupra unei instalații petroliere din apropierea portului și despre un incendiu, însă aceste informații nu au fost confirmate independent.\n\n• **Nu există date confirmate despre avarierea podului** Autoritățile nu au publicat informații verificate privind eventualele pagube. Segmentul rutier este închis după atacurile anterioare din noiembrie, iar calea ferată era singura rută de transport rămasă pe pod.",
+    "kep_kereses": {
+      "wiki": "Krími híd",
+      "wiki_en": "Crimean Bridge"
+    },
+    "importance_score": 88.0,
     "top_rank": 12,
     "is_top_hero": false,
     "is_top_list": true
@@ -2035,70 +2035,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_f0c2af964f",
-    "tags": [
-      "torokorszag",
-      "foldrenges",
-      "van-tartomany",
-      "muradiye"
-    ],
-    "fingerprint": "9f899bf71217d2ddb4447e2e71b9065e",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/cutremur-puternic-in-turcia-localnicii-si-au-2580523.html",
-      "https://www.cancan.ro/cutremur-puternic-in-turcia-seismul-a-fost-urmat-de-74-de-replici-21568744",
-      "https://www.digi24.ro/stiri/externe/cutremur-cu-magnitudinea-57-in-estul-turciei-cinci-oameni-au-fost-raniti-4088327",
-      "https://www.mediafax.ro/stirile-zilei/cutremur-cu-magnitudinea-de-57-in-estul-turciei-cinci-persoane-au-fost-ranite-23863233",
-      "https://www.zf.ro/auxiliar/cutremur-cu-magnitudinea-de-5-7-in-estul-turciei-cinci-persoane-au-fost-ranite-23311334"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/hepta_9044659-1024x656.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Cutremur cu magnitudinea de 5,7 în estul Turciei. Cinci persoane au fost rănite",
-        "link": "https://www.zf.ro/auxiliar/cutremur-cu-magnitudinea-de-5-7-in-estul-turciei-cinci-persoane-au-fost-ranite-23311334"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Cutremur cu magnitudinea de 5,7 în estul Turciei. Cinci persoane au fost rănite",
-        "link": "https://www.mediafax.ro/stirile-zilei/cutremur-cu-magnitudinea-de-57-in-estul-turciei-cinci-persoane-au-fost-ranite-23863233"
-      },
-      {
-        "source": "Digi24",
-        "title": "Cutremur cu magnitudinea 5,7 în estul Turciei. Cinci oameni au fost răniți",
-        "link": "https://www.digi24.ro/stiri/externe/cutremur-cu-magnitudinea-57-in-estul-turciei-cinci-oameni-au-fost-raniti-4088327"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Cutremur puternic în Turcia. Localnicii și-au părăsit casele în toiul nopții de teama replicilor",
-        "link": "https://adevarul.ro/stiri-externe/cutremur-puternic-in-turcia-localnicii-si-au-2580523.html"
-      },
-      {
-        "source": "Cancan.ro",
-        "title": "Cutremur de 5,7 grade în Turcia! 74 de replici au fost înregistrate după seismul produs duminică dimineață",
-        "link": "https://www.cancan.ro/cutremur-puternic-in-turcia-seismul-a-fost-urmat-de-74-de-replici-21568744"
-      }
-    ],
-    "published_at": 1797757429,
-    "title_hu": "Öt sérültet okozott a Van tartományi földrengés",
-    "lead_hu": "5,7-es erősségű földrengés történt vasárnap hajnalban Törökország keleti részén, Van tartományban. Öten megsérültek, több épület károsodott, és sokan az utórengésektől tartva elhagyták otthonukat.",
-    "content_hu": "• **A rengés adatai** A földmozgás helyi idő szerint 00:36-kor történt, epicentruma Muradiye járásban volt, 10,16 kilométeres mélységben. Van mellett Ağrı, Iğdır, Hakkâri és Bitlis tartományokban is érezték.\n\n• **Öt ember sérült meg** Ulusar városrészből öt embert szállítottak kórházba. Halálos áldozatról nem érkezett jelentés.\n\n• **Károk több épületben** Két lakóház részben megrongálódott, több istálló összedőlt, Muradiyében pedig egy mecset minaretjének egy része leomlott.\n\n• **Sokan az utcán töltötték az éjszakát** Az utórengésektől tartó lakók közül többen autókban vagy közterületen húzódtak meg; egyesek tüzet raktak a hideg miatt. A hatóságok egy ifjúsági központot és egy korániskolát is megnyitottak számukra.\n\n• **74 utórengést észleltek** A károk felmérésében 344 szakember, 88 jármű és három drón vesz részt, más sürgősségi és humanitárius szervezetek munkatársaival együtt. A közlekedés és a távközlés nem szakadt meg.",
-    "title_ro": "Cutremurul din provincia Van a rănit cinci persoane",
-    "lead_ro": "Un seism cu magnitudinea 5,7 s-a produs duminică dimineață în provincia Van, din estul Turciei. Cinci persoane au fost rănite, mai multe construcții au suferit avarii, iar numeroși locuitori au ieșit din case de teama replicilor.",
-    "content_ro": "• **Datele seismului** Cutremurul s-a produs la ora locală 00:36, cu epicentrul în districtul Muradiye și la o adâncime de 10,16 kilometri. Mișcarea a fost resimțită și în provinciile Ağrı, Iğdır, Hakkâri și Bitlis.\n\n• **Cinci persoane rănite** Cinci locuitori din cartierul Ulusar au fost transportați la spital. Nu au fost raportate decese.\n\n• **Pagube la mai multe construcții** Două locuințe au fost avariate parțial, mai multe grajduri s-au prăbușit, iar o porțiune din minaretul unei moschei din Muradiye a căzut.\n\n• **Oameni rămași în afara locuințelor** De teama replicilor, unii localnici au petrecut noaptea în mașini sau afară; câțiva au aprins focuri pentru a se încălzi. Autoritățile au pus la dispoziție un centru de tineret și o școală coranică.\n\n• **Au fost înregistrate 74 de replici** La evaluarea pagubelor participă 344 de specialiști, cu 88 de vehicule și trei drone, alături de echipe de intervenție și organizații umanitare. Transportul și comunicațiile nu au fost întrerupte.",
-    "kep_kereses": {
-      "wiki": "Van tartomány",
-      "wiki_en": "Van Province"
-    },
-    "importance_score": 65.0,
-    "top_rank": 23,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_55a8ac454f",
     "tags": [
       "bihar-megye",
@@ -2160,7 +2096,7 @@
       "wiki_en": ""
     },
     "importance_score": 63.0,
-    "top_rank": 24,
+    "top_rank": 23,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2219,7 +2155,7 @@
       "wiki_en": "JD Vance"
     },
     "importance_score": 60.0,
-    "top_rank": 25,
+    "top_rank": 24,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2289,6 +2225,70 @@
       "wiki_en": ""
     },
     "importance_score": 60.0,
+    "top_rank": 25,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_f0c2af964f",
+    "tags": [
+      "torokorszag",
+      "foldrenges",
+      "van-tartomany",
+      "muradiye"
+    ],
+    "fingerprint": "9f899bf71217d2ddb4447e2e71b9065e",
+    "synth_links": [
+      "https://adevarul.ro/stiri-externe/cutremur-puternic-in-turcia-localnicii-si-au-2580523.html",
+      "https://www.cancan.ro/cutremur-puternic-in-turcia-seismul-a-fost-urmat-de-74-de-replici-21568744",
+      "https://www.digi24.ro/stiri/externe/cutremur-cu-magnitudinea-57-in-estul-turciei-cinci-oameni-au-fost-raniti-4088327",
+      "https://www.mediafax.ro/stirile-zilei/cutremur-cu-magnitudinea-de-57-in-estul-turciei-cinci-persoane-au-fost-ranite-23863233",
+      "https://www.zf.ro/auxiliar/cutremur-cu-magnitudinea-de-5-7-in-estul-turciei-cinci-persoane-au-fost-ranite-23311334"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/hepta_9044659-1024x656.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 5,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Cutremur cu magnitudinea de 5,7 în estul Turciei. Cinci persoane au fost rănite",
+        "link": "https://www.zf.ro/auxiliar/cutremur-cu-magnitudinea-de-5-7-in-estul-turciei-cinci-persoane-au-fost-ranite-23311334"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Cutremur cu magnitudinea de 5,7 în estul Turciei. Cinci persoane au fost rănite",
+        "link": "https://www.mediafax.ro/stirile-zilei/cutremur-cu-magnitudinea-de-57-in-estul-turciei-cinci-persoane-au-fost-ranite-23863233"
+      },
+      {
+        "source": "Digi24",
+        "title": "Cutremur cu magnitudinea 5,7 în estul Turciei. Cinci oameni au fost răniți",
+        "link": "https://www.digi24.ro/stiri/externe/cutremur-cu-magnitudinea-57-in-estul-turciei-cinci-oameni-au-fost-raniti-4088327"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Cutremur puternic în Turcia. Localnicii și-au părăsit casele în toiul nopții de teama replicilor",
+        "link": "https://adevarul.ro/stiri-externe/cutremur-puternic-in-turcia-localnicii-si-au-2580523.html"
+      },
+      {
+        "source": "Cancan.ro",
+        "title": "Cutremur de 5,7 grade în Turcia! 74 de replici au fost înregistrate după seismul produs duminică dimineață",
+        "link": "https://www.cancan.ro/cutremur-puternic-in-turcia-seismul-a-fost-urmat-de-74-de-replici-21568744"
+      }
+    ],
+    "published_at": 1797757429,
+    "title_hu": "Öt sérültet okozott a Van tartományi földrengés",
+    "lead_hu": "5,7-es erősségű földrengés történt vasárnap hajnalban Törökország keleti részén, Van tartományban. Öten megsérültek, több épület károsodott, és sokan az utórengésektől tartva elhagyták otthonukat.",
+    "content_hu": "• **A rengés adatai** A földmozgás helyi idő szerint 00:36-kor történt, epicentruma Muradiye járásban volt, 10,16 kilométeres mélységben. Van mellett Ağrı, Iğdır, Hakkâri és Bitlis tartományokban is érezték.\n\n• **Öt ember sérült meg** Ulusar városrészből öt embert szállítottak kórházba. Halálos áldozatról nem érkezett jelentés.\n\n• **Károk több épületben** Két lakóház részben megrongálódott, több istálló összedőlt, Muradiyében pedig egy mecset minaretjének egy része leomlott.\n\n• **Sokan az utcán töltötték az éjszakát** Az utórengésektől tartó lakók közül többen autókban vagy közterületen húzódtak meg; egyesek tüzet raktak a hideg miatt. A hatóságok egy ifjúsági központot és egy korániskolát is megnyitottak számukra.\n\n• **74 utórengést észleltek** A károk felmérésében 344 szakember, 88 jármű és három drón vesz részt, más sürgősségi és humanitárius szervezetek munkatársaival együtt. A közlekedés és a távközlés nem szakadt meg.",
+    "title_ro": "Cutremurul din provincia Van a rănit cinci persoane",
+    "lead_ro": "Un seism cu magnitudinea 5,7 s-a produs duminică dimineață în provincia Van, din estul Turciei. Cinci persoane au fost rănite, mai multe construcții au suferit avarii, iar numeroși locuitori au ieșit din case de teama replicilor.",
+    "content_ro": "• **Datele seismului** Cutremurul s-a produs la ora locală 00:36, cu epicentrul în districtul Muradiye și la o adâncime de 10,16 kilometri. Mișcarea a fost resimțită și în provinciile Ağrı, Iğdır, Hakkâri și Bitlis.\n\n• **Cinci persoane rănite** Cinci locuitori din cartierul Ulusar au fost transportați la spital. Nu au fost raportate decese.\n\n• **Pagube la mai multe construcții** Două locuințe au fost avariate parțial, mai multe grajduri s-au prăbușit, iar o porțiune din minaretul unei moschei din Muradiye a căzut.\n\n• **Oameni rămași în afara locuințelor** De teama replicilor, unii localnici au petrecut noaptea în mașini sau afară; câțiva au aprins focuri pentru a se încălzi. Autoritățile au pus la dispoziție un centru de tineret și o școală coranică.\n\n• **Au fost înregistrate 74 de replici** La evaluarea pagubelor participă 344 de specialiști, cu 88 de vehicule și trei drone, alături de echipe de intervenție și organizații umanitare. Transportul și comunicațiile nu au fost întrerupte.",
+    "kep_kereses": {
+      "wiki": "Van tartomány",
+      "wiki_en": "Van Province"
+    },
+    "importance_score": 58.0,
     "top_rank": 26,
     "is_top_hero": false,
     "is_top_list": true
@@ -2418,118 +2418,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_c630529446",
-    "tags": [
-      "crina-pintea",
-      "kezilabda",
-      "roman-valogatott",
-      "csm-bucuresti"
-    ],
-    "fingerprint": "0201ae43405b6440bcc2931893b19834",
-    "synth_links": [
-      "https://adevarul.ro/sport/crina-pintea-la-despartirea-de-nationala-dupa-19-2580527.html",
-      "https://stirileprotv.ro/stiri/sport/crina-pintea-dupa-retragerea-de-la-na-ionala-suntem-cu-totii-trecatori-pe-acest-pamant.html",
-      "https://www.gsp.ro/sporturi/handbal/crina-pintea-reactie-afirmatii-vasile-stanga-1010792.html",
-      "https://www.news.ro/sport/crina-pintea-dupa-retragerea-de-la-nationala-handbalul-mi-a-dat-enorm-dar-mi-a-si-luat-mult-1922401419342026121923070485"
-    ],
-    "category": "Általános",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/19122026/28ccd087-389f-420f-9915-eb6c9dbb476e.png?width=290&height=208",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Crina Pintea, după retragerea de la naţională: Handbalul mi-a dat enorm, dar mi-a şi luat mult!",
-        "link": "https://www.news.ro/sport/crina-pintea-dupa-retragerea-de-la-nationala-handbalul-mi-a-dat-enorm-dar-mi-a-si-luat-mult-1922401419342026121923070485"
-      },
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Crina Pintea, prima reacție după ce Vasile Stângă afirma: „Ce să reprezinte? Nimic!”",
-        "link": "https://www.gsp.ro/sporturi/handbal/crina-pintea-reactie-afirmatii-vasile-stanga-1010792.html"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Crina Pintea, la despărțirea de națională după 19 ani în tricoul României. „Sunt lucruri despre care nu am vorbit niciodată”",
-        "link": "https://adevarul.ro/sport/crina-pintea-la-despartirea-de-nationala-dupa-19-2580527.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Crina Pintea, după retragerea de la naţională: „Suntem cu toții trecători pe acest pământ”",
-        "link": "https://stirileprotv.ro/stiri/sport/crina-pintea-dupa-retragerea-de-la-na-ionala-suntem-cu-totii-trecatori-pe-acest-pamant.html"
-      }
-    ],
-    "published_at": 1797757504,
-    "title_hu": "Crina Pintea a román válogatottól is búcsúzik",
-    "lead_hu": "Crina Pintea utolsó válogatott mérkőzésén Románia 32–30-ra legyőzte Spanyolországot a 2026-os Európa-bajnokságon. A 36 éves beálló a 2026/27-es idény végén a klubkézilabdától is visszavonul.",
-    "content_hu": "• **Győzelemmel búcsúzott a válogatottól:** A Spanyolország elleni 32–30-as Eb-siker volt Crina Pintea utolsó mérkőzése a román nemzeti csapatban.\n\n• **Tizenkilenc év a román mezben:** Pintea 120 alkalommal szerepelt a válogatottban; ebből 14 évet a felnőttcsapat tagjaként töltött. A 2015-ös világbajnokságon bronzérmet szerzett Romániával.\n\n• **Hároméves kihagyás után tért vissza:** A 2023 decemberében kezdődő szünetet követően 2026 szeptemberében játszott ismét hivatalosan a válogatottban. Elmondása szerint magánéleti változások álltak a kihagyás hátterében.\n\n• **A 2026/27-es idény után visszavonul:** A CSM București beállója a szezon végén a klub- és a válogatott kézilabdától is végleg elköszönne.\n\n• **Üzenetében a megértésre biztatott:** Pintea megköszönte csapattársai és a szakmai stáb támogatását, és arra kérte az embereket, hogy kevesebb gyűlölettel és ítélkezéssel forduljanak egymás felé.",
-    "title_ro": "Crina Pintea își încheie cariera la naționala României",
-    "lead_ro": "Crina Pintea a disputat ultimul său meci pentru naționala României la Campionatul European din 2026, în victoria cu 32–30 împotriva Spaniei. Pivotul în vârstă de 36 de ani intenționează să se retragă și din handbalul de club la finalul sezonului 2026/2027.",
-    "content_ro": "• **A încheiat parcursul la națională cu o victorie:** Succesul României cu 32–30 în fața Spaniei, la Campionatul European, a fost ultimul meci al Crinei Pintea pentru reprezentativă.\n\n• **19 ani în tricoul României:** Pintea a adunat 120 de selecții, dintre care 14 ani la echipa națională de senioare. A câștigat medalia de bronz cu România la Campionatul Mondial din 2015.\n\n• **A revenit după o pauză de trei ani:** După întreruperea începută în decembrie 2023, handbalista a revenit oficial la națională în septembrie 2026. Ea a explicat că schimbările din viața personală au contribuit la această pauză.\n\n• **Retragerea este planificată după sezonul 2026/2027:** Pivotul de la CSM București vrea să renunțe definitiv atât la echipa de club, cât și la națională la finalul sezonului.\n\n• **A transmis un apel la înțelegere:** Pintea le-a mulțumit colegelor și staffului pentru sprijin și a îndemnat publicul să reducă ura și tendința de a-i judeca pe ceilalți.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": "Crina Pintea"
-    },
-    "importance_score": 55.0,
-    "top_rank": 29,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_6e8e5e489f",
-    "tags": [
-      "bukarest",
-      "turisztikai-ado",
-      "turizmus",
-      "oktatas"
-    ],
-    "fingerprint": "a384db1cfe0ab7be8464a8a93d9b9310",
-    "synth_links": [
-      "https://adevarul.ro/stiri-locale/bucuresti/taxa-turistica-de-10-lei-pe-noapte-pentru-cei-care-2580486.html",
-      "https://stirileprotv.ro/stiri/actualitate/taxa-turistica-de-10-lei-pe-noapte-in-bucuresti-si-in-2027-cine-va-plati-si-ce-categorii-de-persoane-sunt-scutite.html",
-      "https://www.digi24.ro/stiri/actualitate/proiect-pmb-elevii-studentii-si-masteranzii-scutiti-de-taxa-de-promovare-turistica-atunci-cand-se-cazeaza-in-scop-educational-4087939",
-      "https://www.sfin.ro/taxa-turistica-bucuresti-2027/"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE5JTJGMzEzNjkwMF8zMTM2/OTAwX3ByaW1hcmlhLWNhcGl0YWxlaS1m/Yi5qcGcmaGFzaD05Mjk5YWVmMTU2YWM5MzU3OTI5OGJmNzM3NDk2NGUwMQ==.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Proiect PMB: Elevii, studenţii şi masteranzii, scutiţi de taxa de promovare turistică atunci când se cazează în scop educaţional",
-        "link": "https://www.digi24.ro/stiri/actualitate/proiect-pmb-elevii-studentii-si-masteranzii-scutiti-de-taxa-de-promovare-turistica-atunci-cand-se-cazeaza-in-scop-educational-4087939"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Taxa turistică de 10 lei pe noapte, în București și în 2027. Cine va plăti și ce categorii de persoane sunt scutite",
-        "link": "https://stirileprotv.ro/stiri/actualitate/taxa-turistica-de-10-lei-pe-noapte-in-bucuresti-si-in-2027-cine-va-plati-si-ce-categorii-de-persoane-sunt-scutite.html"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Bucureștiul discută taxa turistică de 10 lei pe noapte pentru 2027: cine ar putea fi scutit",
-        "link": "https://www.sfin.ro/taxa-turistica-bucuresti-2027/"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Taxă turistică de 10 lei pe noapte pentru cei care se cazează în București, posibilă și în 2027. Mai multe categorii vor fi scutite de plată",
-        "link": "https://adevarul.ro/stiri-locale/bucuresti/taxa-turistica-de-10-lei-pe-noapte-pentru-cei-care-2580486.html"
-      }
-    ],
-    "published_at": 1797757486,
-    "title_hu": "Bukarest 2027-ben is éjszakánként 10 lejes turisztikai adót tervez",
-    "lead_hu": "A bukaresti fővárosi tanácsosok december 22-én tárgyalnak arról a javaslatról, amely 2027-ben is éjszakánként 10 lej adót vetne ki a városban megszálló turistákra. A tervezet többek között az oktatási céllal érkezőket, a súlyos fogyatékossággal élőket és egyes szociális intézményeket mentesítene a fizetés alól.",
-    "content_hu": "• **A javasolt adó** A tanácsosok elé kerülő tervezet 2027-re turistánként és eltöltött éjszakánként 10 lejes díjat szabna ki a bukaresti szálláshelyeken. Az intézkedés a szállodákra, hostelekre, motelekre, villákra, apartmanokra és turisztikai célú szobakiadásra is kiterjedne.\n\n• **Oktatási célú mentesség** Nem kellene adót fizetniük azoknak, akik tanulmányok, oktatás vagy mobilitási program – például Erasmus+ – miatt laknak a városban. A mentesség tanulókra, egyetemistákra, mester- és doktori képzésben részt vevőkre, valamint mobilitási programok résztvevőire vonatkozna, kizárólag az oktatási célú tartózkodás idejére.\n\n• **Az oktatási jogviszony igazolása** Az adóellenőrök kérésére a szállásadóknak be kellene mutatniuk az adott tanévre, egyetemi évre vagy képzési időszakra szóló szállás- vagy bérleti szerződést. Emellett naprakész diák- vagy hallgatói igazolvány, beiratkozási igazolás, illetve mobilitási megállapodás igazolná a mentesség jogalapját.\n\n• **További mentességek** Nem vonatkozna a díj a súlyos vagy fokozott fogyatékossággal élőkre, az I. fokú rokkantsági besorolású személyekre, valamint az ilyen helyzetű kiskorúak törvényes képviselőire. Mentesülnének az oktatási minisztérium vagy az Országos Sportügynökség irányítása alatt működő intézmények is, kivéve az üzleti célra használt helyiségeket; az ingyenes szociális ellátást nyújtó, szakosított szállás- és gondozóhelyeket működtető szervezetek szintén nem fizetnének.\n\n• **A bevételek felhasználása** A pénzből Bukarest turisztikai népszerűsítését, kulturális, szórakoztató és rekreációs kínálatának fejlesztését, valamint az örökségi helyszínek és látnivalók bemutatását finanszíroznák. A desztinációmenedzsment-szervezet jogi személyiségének megszerzése és működésének elindítása után a bevételek legalább 70 százalékát havonta ennek a szervezetnek utalnák; a fennmaradó rész városnépszerűsítő és fejlesztési programokra jutna.",
-    "title_ro": "Bucureștiul propune și pentru 2027 o taxă turistică de 10 lei pe noapte",
-    "lead_ro": "Consilierii generali ai Capitalei dezbat pe 22 decembrie proiectul care ar menține în 2027 o taxă de 10 lei pentru fiecare turist și noapte de cazare în București. Documentul prevede scutiri, între altele, pentru persoanele cazate în scop educațional, cele cu dizabilități grave și unele instituții sociale.",
-    "content_ro": "• **Taxa propusă** Proiectul supus dezbaterii ar stabili pentru 2027 o taxă de 10 lei pentru fiecare turist și noapte petrecută în unitățile de cazare din București. Măsura ar include hoteluri, hosteluri, moteluri, vile, apartamente și camere închiriate în scop turistic.\n\n• **Scutirea pentru cazarea în scop educațional** Nu ar plăti taxa persoanele care locuiesc în oraș pentru studii, activități de învățământ sau programe de mobilitate, precum Erasmus+. Scutirea ar viza elevi, studenți, masteranzi, doctoranzi și participanți la programe de mobilitate, numai pe durata șederii cu scop educațional.\n\n• **Documentele necesare** La solicitarea inspectorilor fiscali, operatorii de cazare ar trebui să prezinte contractul de cazare sau închiriere pentru anul școlar, universitar ori perioada stagiului. Temeiul scutirii ar urma să fie dovedit și prin carnet de elev sau student vizat la zi, adeverință de înmatriculare ori acord de mobilitate educațională.\n\n• **Alte categorii exceptate** Taxa nu s-ar aplica persoanelor cu handicap grav sau accentuat, celor încadrate în gradul I de invaliditate și reprezentanților legali ai minorilor aflați în aceste situații. Ar fi scutite și instituțiile coordonate de Ministerul Educației sau de Agenția Națională pentru Sport, cu excepția spațiilor folosite în activități economice, precum și organizațiile care asigură gratuit servicii sociale în centre specializate de găzduire și îngrijire.\n\n• **Destinația încasărilor** Banii ar finanța promovarea turistică a Bucureștiului, dezvoltarea ofertei culturale, de divertisment și agrement, precum și punerea în valoare a patrimoniului și a obiectivelor turistice. După dobândirea personalității juridice și începerea activității Organizației de Management al Destinației, cel puțin 70% din încasări ar urma să îi fie transferate lunar; restul ar susține acțiuni de promovare și dezvoltare.",
-    "importance_score": 55.0,
-    "top_rank": 30,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_748c6ab570",
     "tags": [
       "chris-coons",
@@ -2589,7 +2477,7 @@
       "wiki_en": "Chris Coons"
     },
     "importance_score": 55.0,
-    "top_rank": 31,
+    "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2647,7 +2535,7 @@
       "wiki_en": "Grand Theft Auto VI"
     },
     "importance_score": 53.0,
-    "top_rank": 32,
+    "top_rank": 30,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2705,7 +2593,7 @@
       "wiki_en": "Timișoara"
     },
     "importance_score": 53.0,
-    "top_rank": 33,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2753,7 +2641,7 @@
     "lead_ro": "Ministrul Finanțelor, Alexandru Nazare, a anunțat că pregătirea bugetului pentru 2027 este într-un stadiu avansat, iar proiectul ar urma să fie încheiat săptămâna viitoare. Sumele alocate administrațiilor locale ar putea crește cu aproximativ 1,3 miliarde de lei față de anul curent.",
     "content_ro": "• **Elaborarea bugetului** Ministerele și instituțiile publice centrale au încărcat datele necesare, iar angajații Ministerului Finanțelor lucrează la centralizarea lor. Sâmbătă, Nazare a discutat planul bugetar pentru 2027 cu reprezentanții organizațiilor autorităților locale.\n\n• **Fonduri pentru administrațiile locale** Regulile de repartizare a impozitului pe venit și cotele acordate autorităților locale vor rămâne neschimbate. Pragul minim garantat pe locuitor va crește, iar sumele destinate bugetelor locale ar urma să fie cu aproximativ 1,3 miliarde de lei mai mari decât în 2026.\n\n• **Finanțarea investițiilor** Încheierea PNRR și continuarea reducerii deficitului bugetar pot îngreuna finanțarea investițiilor publice. Potrivit ministrului, în cursul săptămânii precedente au fost transferate aproximativ 2,4 miliarde de lei pentru achitarea facturilor unor proiecte locale de dezvoltare.\n\n• **Infrastructura de transport** Nazare a evidențiat necesitatea continuării proiectelor care leagă orașele mari de localitățile din jur, inclusiv centuri ocolitoare, drumuri de legătură, căi ferate suburbane și noduri de transport public.",
     "importance_score": 50.0,
-    "top_rank": 34,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2817,7 +2705,7 @@
       "wiki_en": "FCSB"
     },
     "importance_score": 50.0,
-    "top_rank": 35,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2881,7 +2769,7 @@
       "wiki_en": ""
     },
     "importance_score": 50.0,
-    "top_rank": 36,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2946,7 +2834,7 @@
       "wiki_en": "Lily Collins"
     },
     "importance_score": 50.0,
-    "top_rank": 37,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3010,6 +2898,118 @@
       "wiki_en": "Sepsi OSK"
     },
     "importance_score": 50.0,
+    "top_rank": 36,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_c630529446",
+    "tags": [
+      "crina-pintea",
+      "kezilabda",
+      "roman-valogatott",
+      "csm-bucuresti"
+    ],
+    "fingerprint": "0201ae43405b6440bcc2931893b19834",
+    "synth_links": [
+      "https://adevarul.ro/sport/crina-pintea-la-despartirea-de-nationala-dupa-19-2580527.html",
+      "https://stirileprotv.ro/stiri/sport/crina-pintea-dupa-retragerea-de-la-na-ionala-suntem-cu-totii-trecatori-pe-acest-pamant.html",
+      "https://www.gsp.ro/sporturi/handbal/crina-pintea-reactie-afirmatii-vasile-stanga-1010792.html",
+      "https://www.news.ro/sport/crina-pintea-dupa-retragerea-de-la-nationala-handbalul-mi-a-dat-enorm-dar-mi-a-si-luat-mult-1922401419342026121923070485"
+    ],
+    "category": "Általános",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/19122026/28ccd087-389f-420f-9915-eb6c9dbb476e.png?width=290&height=208",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Crina Pintea, după retragerea de la naţională: Handbalul mi-a dat enorm, dar mi-a şi luat mult!",
+        "link": "https://www.news.ro/sport/crina-pintea-dupa-retragerea-de-la-nationala-handbalul-mi-a-dat-enorm-dar-mi-a-si-luat-mult-1922401419342026121923070485"
+      },
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Crina Pintea, prima reacție după ce Vasile Stângă afirma: „Ce să reprezinte? Nimic!”",
+        "link": "https://www.gsp.ro/sporturi/handbal/crina-pintea-reactie-afirmatii-vasile-stanga-1010792.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Crina Pintea, la despărțirea de națională după 19 ani în tricoul României. „Sunt lucruri despre care nu am vorbit niciodată”",
+        "link": "https://adevarul.ro/sport/crina-pintea-la-despartirea-de-nationala-dupa-19-2580527.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Crina Pintea, după retragerea de la naţională: „Suntem cu toții trecători pe acest pământ”",
+        "link": "https://stirileprotv.ro/stiri/sport/crina-pintea-dupa-retragerea-de-la-na-ionala-suntem-cu-totii-trecatori-pe-acest-pamant.html"
+      }
+    ],
+    "published_at": 1797757504,
+    "title_hu": "Crina Pintea a román válogatottól is búcsúzik",
+    "lead_hu": "Crina Pintea utolsó válogatott mérkőzésén Románia 32–30-ra legyőzte Spanyolországot a 2026-os Európa-bajnokságon. A 36 éves beálló a 2026/27-es idény végén a klubkézilabdától is visszavonul.",
+    "content_hu": "• **Győzelemmel búcsúzott a válogatottól:** A Spanyolország elleni 32–30-as Eb-siker volt Crina Pintea utolsó mérkőzése a román nemzeti csapatban.\n\n• **Tizenkilenc év a román mezben:** Pintea 120 alkalommal szerepelt a válogatottban; ebből 14 évet a felnőttcsapat tagjaként töltött. A 2015-ös világbajnokságon bronzérmet szerzett Romániával.\n\n• **Hároméves kihagyás után tért vissza:** A 2023 decemberében kezdődő szünetet követően 2026 szeptemberében játszott ismét hivatalosan a válogatottban. Elmondása szerint magánéleti változások álltak a kihagyás hátterében.\n\n• **A 2026/27-es idény után visszavonul:** A CSM București beállója a szezon végén a klub- és a válogatott kézilabdától is végleg elköszönne.\n\n• **Üzenetében a megértésre biztatott:** Pintea megköszönte csapattársai és a szakmai stáb támogatását, és arra kérte az embereket, hogy kevesebb gyűlölettel és ítélkezéssel forduljanak egymás felé.",
+    "title_ro": "Crina Pintea își încheie cariera la naționala României",
+    "lead_ro": "Crina Pintea a disputat ultimul său meci pentru naționala României la Campionatul European din 2026, în victoria cu 32–30 împotriva Spaniei. Pivotul în vârstă de 36 de ani intenționează să se retragă și din handbalul de club la finalul sezonului 2026/2027.",
+    "content_ro": "• **A încheiat parcursul la națională cu o victorie:** Succesul României cu 32–30 în fața Spaniei, la Campionatul European, a fost ultimul meci al Crinei Pintea pentru reprezentativă.\n\n• **19 ani în tricoul României:** Pintea a adunat 120 de selecții, dintre care 14 ani la echipa națională de senioare. A câștigat medalia de bronz cu România la Campionatul Mondial din 2015.\n\n• **A revenit după o pauză de trei ani:** După întreruperea începută în decembrie 2023, handbalista a revenit oficial la națională în septembrie 2026. Ea a explicat că schimbările din viața personală au contribuit la această pauză.\n\n• **Retragerea este planificată după sezonul 2026/2027:** Pivotul de la CSM București vrea să renunțe definitiv atât la echipa de club, cât și la națională la finalul sezonului.\n\n• **A transmis un apel la înțelegere:** Pintea le-a mulțumit colegelor și staffului pentru sprijin și a îndemnat publicul să reducă ura și tendința de a-i judeca pe ceilalți.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": "Crina Pintea"
+    },
+    "importance_score": 48.0,
+    "top_rank": 37,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_6e8e5e489f",
+    "tags": [
+      "bukarest",
+      "turisztikai-ado",
+      "turizmus",
+      "oktatas"
+    ],
+    "fingerprint": "a384db1cfe0ab7be8464a8a93d9b9310",
+    "synth_links": [
+      "https://adevarul.ro/stiri-locale/bucuresti/taxa-turistica-de-10-lei-pe-noapte-pentru-cei-care-2580486.html",
+      "https://stirileprotv.ro/stiri/actualitate/taxa-turistica-de-10-lei-pe-noapte-in-bucuresti-si-in-2027-cine-va-plati-si-ce-categorii-de-persoane-sunt-scutite.html",
+      "https://www.digi24.ro/stiri/actualitate/proiect-pmb-elevii-studentii-si-masteranzii-scutiti-de-taxa-de-promovare-turistica-atunci-cand-se-cazeaza-in-scop-educational-4087939",
+      "https://www.sfin.ro/taxa-turistica-bucuresti-2027/"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE5JTJGMzEzNjkwMF8zMTM2/OTAwX3ByaW1hcmlhLWNhcGl0YWxlaS1m/Yi5qcGcmaGFzaD05Mjk5YWVmMTU2YWM5MzU3OTI5OGJmNzM3NDk2NGUwMQ==.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Proiect PMB: Elevii, studenţii şi masteranzii, scutiţi de taxa de promovare turistică atunci când se cazează în scop educaţional",
+        "link": "https://www.digi24.ro/stiri/actualitate/proiect-pmb-elevii-studentii-si-masteranzii-scutiti-de-taxa-de-promovare-turistica-atunci-cand-se-cazeaza-in-scop-educational-4087939"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Taxa turistică de 10 lei pe noapte, în București și în 2027. Cine va plăti și ce categorii de persoane sunt scutite",
+        "link": "https://stirileprotv.ro/stiri/actualitate/taxa-turistica-de-10-lei-pe-noapte-in-bucuresti-si-in-2027-cine-va-plati-si-ce-categorii-de-persoane-sunt-scutite.html"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Bucureștiul discută taxa turistică de 10 lei pe noapte pentru 2027: cine ar putea fi scutit",
+        "link": "https://www.sfin.ro/taxa-turistica-bucuresti-2027/"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Taxă turistică de 10 lei pe noapte pentru cei care se cazează în București, posibilă și în 2027. Mai multe categorii vor fi scutite de plată",
+        "link": "https://adevarul.ro/stiri-locale/bucuresti/taxa-turistica-de-10-lei-pe-noapte-pentru-cei-care-2580486.html"
+      }
+    ],
+    "published_at": 1797757486,
+    "title_hu": "Bukarest 2027-ben is éjszakánként 10 lejes turisztikai adót tervez",
+    "lead_hu": "A bukaresti fővárosi tanácsosok december 22-én tárgyalnak arról a javaslatról, amely 2027-ben is éjszakánként 10 lej adót vetne ki a városban megszálló turistákra. A tervezet többek között az oktatási céllal érkezőket, a súlyos fogyatékossággal élőket és egyes szociális intézményeket mentesítene a fizetés alól.",
+    "content_hu": "• **A javasolt adó** A tanácsosok elé kerülő tervezet 2027-re turistánként és eltöltött éjszakánként 10 lejes díjat szabna ki a bukaresti szálláshelyeken. Az intézkedés a szállodákra, hostelekre, motelekre, villákra, apartmanokra és turisztikai célú szobakiadásra is kiterjedne.\n\n• **Oktatási célú mentesség** Nem kellene adót fizetniük azoknak, akik tanulmányok, oktatás vagy mobilitási program – például Erasmus+ – miatt laknak a városban. A mentesség tanulókra, egyetemistákra, mester- és doktori képzésben részt vevőkre, valamint mobilitási programok résztvevőire vonatkozna, kizárólag az oktatási célú tartózkodás idejére.\n\n• **Az oktatási jogviszony igazolása** Az adóellenőrök kérésére a szállásadóknak be kellene mutatniuk az adott tanévre, egyetemi évre vagy képzési időszakra szóló szállás- vagy bérleti szerződést. Emellett naprakész diák- vagy hallgatói igazolvány, beiratkozási igazolás, illetve mobilitási megállapodás igazolná a mentesség jogalapját.\n\n• **További mentességek** Nem vonatkozna a díj a súlyos vagy fokozott fogyatékossággal élőkre, az I. fokú rokkantsági besorolású személyekre, valamint az ilyen helyzetű kiskorúak törvényes képviselőire. Mentesülnének az oktatási minisztérium vagy az Országos Sportügynökség irányítása alatt működő intézmények is, kivéve az üzleti célra használt helyiségeket; az ingyenes szociális ellátást nyújtó, szakosított szállás- és gondozóhelyeket működtető szervezetek szintén nem fizetnének.\n\n• **A bevételek felhasználása** A pénzből Bukarest turisztikai népszerűsítését, kulturális, szórakoztató és rekreációs kínálatának fejlesztését, valamint az örökségi helyszínek és látnivalók bemutatását finanszíroznák. A desztinációmenedzsment-szervezet jogi személyiségének megszerzése és működésének elindítása után a bevételek legalább 70 százalékát havonta ennek a szervezetnek utalnák; a fennmaradó rész városnépszerűsítő és fejlesztési programokra jutna.",
+    "title_ro": "Bucureștiul propune și pentru 2027 o taxă turistică de 10 lei pe noapte",
+    "lead_ro": "Consilierii generali ai Capitalei dezbat pe 22 decembrie proiectul care ar menține în 2027 o taxă de 10 lei pentru fiecare turist și noapte de cazare în București. Documentul prevede scutiri, între altele, pentru persoanele cazate în scop educațional, cele cu dizabilități grave și unele instituții sociale.",
+    "content_ro": "• **Taxa propusă** Proiectul supus dezbaterii ar stabili pentru 2027 o taxă de 10 lei pentru fiecare turist și noapte petrecută în unitățile de cazare din București. Măsura ar include hoteluri, hosteluri, moteluri, vile, apartamente și camere închiriate în scop turistic.\n\n• **Scutirea pentru cazarea în scop educațional** Nu ar plăti taxa persoanele care locuiesc în oraș pentru studii, activități de învățământ sau programe de mobilitate, precum Erasmus+. Scutirea ar viza elevi, studenți, masteranzi, doctoranzi și participanți la programe de mobilitate, numai pe durata șederii cu scop educațional.\n\n• **Documentele necesare** La solicitarea inspectorilor fiscali, operatorii de cazare ar trebui să prezinte contractul de cazare sau închiriere pentru anul școlar, universitar ori perioada stagiului. Temeiul scutirii ar urma să fie dovedit și prin carnet de elev sau student vizat la zi, adeverință de înmatriculare ori acord de mobilitate educațională.\n\n• **Alte categorii exceptate** Taxa nu s-ar aplica persoanelor cu handicap grav sau accentuat, celor încadrate în gradul I de invaliditate și reprezentanților legali ai minorilor aflați în aceste situații. Ar fi scutite și instituțiile coordonate de Ministerul Educației sau de Agenția Națională pentru Sport, cu excepția spațiilor folosite în activități economice, precum și organizațiile care asigură gratuit servicii sociale în centre specializate de găzduire și îngrijire.\n\n• **Destinația încasărilor** Banii ar finanța promovarea turistică a Bucureștiului, dezvoltarea ofertei culturale, de divertisment și agrement, precum și punerea în valoare a patrimoniului și a obiectivelor turistice. După dobândirea personalității juridice și începerea activității Organizației de Management al Destinației, cel puțin 70% din încasări ar urma să îi fie transferate lunar; restul ar susține acțiuni de promovare și dezvoltare.",
+    "importance_score": 48.0,
     "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
@@ -3691,52 +3691,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_7bd8ecf772",
-    "tags": [
-      "vaslui",
-      "kozuti-baleset",
-      "katonai-pap",
-      "romania"
-    ],
-    "fingerprint": "f78682a0564926d199b0514926c13496",
-    "synth_links": [
-      "https://adevarul.ro/stiri-locale/vaslui/preotul-militar-care-a-slujit-in-afganistan-si-2580525.html",
-      "https://www.cancan.ro/sfarsit-tragic-pentru-parintele-nicolae-emanuel-negru-preotul-militar-a-murit-langa-fiul-sau-intr-un-accident-cumplit-21568660"
-    ],
-    "category": "Általános",
-    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/preot-accident.jpg-1200x675.jpeg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Preotul militar care a slujit în Afganistan și Kosovo a murit într-un accident în Vaslui. La volan era fiul său",
-        "link": "https://adevarul.ro/stiri-locale/vaslui/preotul-militar-care-a-slujit-in-afganistan-si-2580525.html"
-      },
-      {
-        "source": "Cancan.ro",
-        "title": "Sfârșit tragic pentru părintele Nicolae Emanuel Negru. Preotul militar a murit lângă fiul său, într-un accident cumplit",
-        "link": "https://www.cancan.ro/sfarsit-tragic-pentru-parintele-nicolae-emanuel-negru-preotul-militar-a-murit-langa-fiul-sau-intr-un-accident-cumplit-21568660"
-      }
-    ],
-    "published_at": 1797757592,
-    "title_hu": "Halálos balesetben vesztette életét egy katonai pap Vaslui megyében",
-    "lead_hu": "December 18-án halálos közúti baleset történt a romániai Vaslui megyében, Sălcioara közelében. Az 55 éves katonai pap, Emanuel Nicolae Negru meghalt, 26 éves fia súlyosan megsérült.",
-    "content_hu": "• **December 18-án történt a baleset** az E581-es úton, Sălcioara település közelében, a Vaslui megyei Banca község területén.\n\n• **A katonai pap életét vesztette.** Emanuel Nicolae Negru a fia által vezetett autó utasa volt; az 55 éves férfi korábban afganisztáni misszióban is szolgált.\n\n• **A 26 éves sofőr súlyosan megsérült.** A helyszínről előbb a vaslui kórházba vitték, majd egy jászvásári idegsebészeti intézménybe szállították, ahol megoperálták.\n\n• **Az autó egy kanyarban áttért a szemközti sávba**, és összeütközött egy másik járművel. A rendőrség első megállapításai szerint ez történhetett, de a baleset pontos okát még vizsgálják.\n\n• **A másik autó vezetőjénél nem mutattak ki alkoholt.** A rendőrségi vizsgálat a baleset körülményeinek tisztázására tovább folytatódik.",
-    "title_ro": "Un preot militar a murit într-un accident rutier în județul Vaslui",
-    "lead_ro": "Pe 18 decembrie, în apropiere de Sălcioara, județul Vaslui, s-a produs un accident rutier mortal. Preotul militar Emanuel Nicolae Negru, în vârstă de 55 de ani, a murit, iar fiul său de 26 de ani a fost grav rănit.",
-    "content_ro": "• **Accidentul s-a produs pe 18 decembrie** pe drumul E581, în apropierea localității Sălcioara, comuna Banca, județul Vaslui.\n\n• **Preotul militar și-a pierdut viața.** Emanuel Nicolae Negru se afla ca pasager în mașina condusă de fiul său; bărbatul de 55 de ani participase anterior la o misiune în Afganistan.\n\n• **Șoferul în vârstă de 26 de ani a fost grav rănit.** El a fost dus mai întâi la spitalul din Vaslui, apoi transferat la o unitate de neurochirurgie din Iași, unde a fost operat.\n\n• **Mașina a ajuns pe contrasens într-o curbă** și s-a ciocnit cu un alt vehicul. Potrivit primelor constatări ale poliției, aceasta ar fi fost succesiunea evenimentelor, însă cauza exactă este încă în curs de stabilire.\n\n• **Șoferul celuilalt autoturism nu consumase alcool.** Polițiștii continuă cercetările pentru a clarifica împrejurările accidentului.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 40.0,
-    "top_rank": 52,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_69ab71f450",
     "tags": [
       "belgium",
@@ -3790,7 +3744,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 53,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3849,7 +3803,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 40.0,
-    "top_rank": 54,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3907,7 +3861,7 @@
       "wiki_en": "Dacia Bigster"
     },
     "importance_score": 40.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3965,7 +3919,7 @@
       "wiki_en": "NATO"
     },
     "importance_score": 40.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4023,7 +3977,7 @@
       "wiki_en": "Romanian darter"
     },
     "importance_score": 40.0,
-    "top_rank": 57,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4084,7 +4038,7 @@
       "wiki_en": "Black Sea"
     },
     "importance_score": 40.0,
-    "top_rank": 58,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4136,7 +4090,7 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 38.0,
-    "top_rank": 59,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4188,7 +4142,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 38.0,
-    "top_rank": 60,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4241,7 +4195,7 @@
       "wiki_en": "Central Intelligence Agency"
     },
     "importance_score": 38.0,
-    "top_rank": 61,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4271,7 +4225,7 @@
     "lead_hu": "Thijs Simonian, un student american în vârstă de 20 de ani, a folosit noul model al companiei OpenAI pentru a reconstrui mai multe documente distruse din dosarele Epstein. FBI-ul, care încercase aceea...",
     "content_hu": "Thijs Simonian, un student american în vârstă de 20 de ani, a folosit noul model al companiei OpenAI pentru a reconstrui mai multe documente distruse din dosarele Epstein. FBI-ul, care încercase aceeași sarcină, a reușit să reconstruiască doar aproximativ un sfert din puzzle-ul elucidat de tânăr.",
     "importance_score": 35.0,
-    "top_rank": 62,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4301,7 +4255,7 @@
     "lead_hu": "Mobexpert și-a informat clienții că datele lor personale au fost accesate și descărcate în urma unui atac informatic asupra unui furnizor extern care gestionează programul de loialitate al companiei. ...",
     "content_hu": "Mobexpert și-a informat clienții că datele lor personale au fost accesate și descărcate în urma unui atac informatic asupra unui furnizor extern care gestionează programul de loialitate al companiei. Informațiile expuse includ numele și prenumele, adresele de e-mail și numerele de telefon.",
     "importance_score": 35.0,
-    "top_rank": 63,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4331,7 +4285,7 @@
     "lead_hu": "Premierul israelian Gadi Eisenkot a declarat în faţa cabinetului său că guvernul nu va ceda în faţa violenţei, după ce 43 de poliţişti au fost răniţi în timpul manifestaţiilor antiguvernamentale susţi...",
     "content_hu": "Premierul israelian Gadi Eisenkot a declarat în faţa cabinetului său că guvernul nu va ceda în faţa violenţei, după ce 43 de poliţişti au fost răniţi în timpul manifestaţiilor antiguvernamentale susţinute de fostul prim-ministru Benjamin Netanyahu. Eisenkot a făcut apel la calm şi a cerut opoziţiei să acţioneze responsabil, în contextul intensificării violenţelor împotriva cetăţenilor arabi ai Israelului, relatează BBC.",
     "importance_score": 35.0,
-    "top_rank": 64,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4373,7 +4327,7 @@
     "lead_ro": "Potrivit unui studiu american, copiii cărora li s-a permis să guste alcool înainte de vârsta de 13 ani au avut ulterior șanse mai mari să consume băuturi alcoolice fără acordul părinților. Rezultatele au fost publicate în Journal of Studies on Alcohol and Drugs.",
     "content_ro": "• **Rezultatul studiului:** Gustarea alcoolului în copilărie, cu permisiunea părinților, a fost asociată cu o probabilitate mai mare de a consuma alcool fără acordul acestora în anii următori.\n\n• **Participanții la cercetare:** Craig Colder, psiholog la Universitatea din Buffalo, a analizat datele a 342 de tineri din vestul statului New York. Participanții au fost evaluați anual, de la vârsta medie de 11,6 ani până aproape de 17 ani.\n\n• **Experiența de dinaintea vârstei de 13 ani:** Tinerii cărora li s-a permis să guste alcool înainte de 13 ani au fost mai predispuși să consume ulterior băuturi alcoolice fără acordul părinților.\n\n• **Estimări anterioare:** Cercetări precedente au arătat că între 20% și 50% dintre copii au gustat alcool până la vârsta de 10 ani.",
     "importance_score": 35.0,
-    "top_rank": 65,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4419,7 +4373,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 66,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4452,7 +4406,7 @@
     "lead_ro": "Marea Britanie poartă discuții cu aliații europeni, printre care Germania, Estonia, Lituania și Danemarca, cu privire la o eventuală aderare la programul său comun de achiziții în domeniul apărării. G…",
     "content_ro": "Marea Britanie poartă discuții cu aliații europeni, printre care Germania, Estonia, Lituania și Danemarca, cu privire la o eventuală aderare la programul său comun de achiziții în domeniul apărării. Germania, Estonia, Lituania și Danemarca sunt interesate să adere la Mecanismul Multilateral de Apărare. Șase oficiali la curent cu discuțiile au confirmat pentru POLITICO că aceste țări sunt angajate în discuții active cu Marea Britanie și partenerii săi privind aderarea la Mecanismul Multilateral de Apărare.",
     "importance_score": 35.0,
-    "top_rank": 67,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4498,7 +4452,7 @@
       "wiki_en": "SpaceX"
     },
     "importance_score": 35.0,
-    "top_rank": 68,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4531,7 +4485,7 @@
     "lead_ro": "Siria şi Nepalul au solicitat sâmbătă o anchetă independentă, sub coordonarea Organizaţiei Naţiunilor Unite, privind uciderea a patru militari nepalezi ai forţelor ONU de menţinere a păcii, în urma un…",
     "content_ro": "Siria şi Nepalul au solicitat sâmbătă o anchetă independentă, sub coordonarea Organizaţiei Naţiunilor Unite, privind uciderea a patru militari nepalezi ai forţelor ONU de menţinere a păcii, în urma unui atac israelian de artilerie produs miercuri în zona-tampon dintre Siria şi Înălţimile Golan, ocupate de Israel, transmite Reuters.",
     "importance_score": 35.0,
-    "top_rank": 69,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4564,7 +4518,7 @@
     "lead_ro": "Un șofer surprins în trafic conducând un autoturism fără plăcuțe de înmatriculare a început să „liciteze” pentru a obține bunăvoința polițiștilor. În cele din urmă, unul dintre polițiști a anunțat pro…",
     "content_ro": "Un șofer surprins în trafic conducând un autoturism fără plăcuțe de înmatriculare a început să „liciteze” pentru a obține bunăvoința polițiștilor. În cele din urmă, unul dintre polițiști a anunțat procurorii. Șoferul avea ș dreptul de a conduce suspendat.",
     "importance_score": 35.0,
-    "top_rank": 70,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4610,7 +4564,7 @@
       "wiki_en": "Jeddah"
     },
     "importance_score": 35.0,
-    "top_rank": 71,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4656,7 +4610,7 @@
       "wiki_en": "Iran"
     },
     "importance_score": 35.0,
-    "top_rank": 72,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4702,7 +4656,7 @@
       "wiki_en": "Israel"
     },
     "importance_score": 35.0,
-    "top_rank": 73,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4748,7 +4702,7 @@
       "wiki_en": "Sighetu Marmației"
     },
     "importance_score": 35.0,
-    "top_rank": 74,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4794,7 +4748,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 75,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4824,7 +4778,7 @@
     "lead_hu": "Două autoturisme au fost implicate într-un accident rutier produs la intersecția străzii Dariu Pop cu bulevardul Cloșca, din municipiul Satu Mare. Evenimentul rutier s-a soldat, din fericire, doar cu ...",
     "content_hu": "Două autoturisme au fost implicate într-un accident rutier produs la intersecția străzii Dariu Pop cu bulevardul Cloșca, din municipiul Satu Mare. Evenimentul rutier s-a soldat, din fericire, doar cu pagube materiale, fără ca vreo persoană să fie rănită. Confo…",
     "importance_score": 35.0,
-    "top_rank": 76,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4870,7 +4824,7 @@
       "wiki_en": "Benjamin Netanyahu"
     },
     "importance_score": 35.0,
-    "top_rank": 77,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4917,7 +4871,7 @@
       "wiki_en": "International Ice Hockey Federation"
     },
     "importance_score": 35.0,
-    "top_rank": 78,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4963,7 +4917,7 @@
       "wiki_en": "Cristian Chivu"
     },
     "importance_score": 35.0,
-    "top_rank": 79,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5009,7 +4963,7 @@
       "wiki_en": "Stan Wawrinka"
     },
     "importance_score": 35.0,
-    "top_rank": 80,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5056,7 +5010,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 81,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5102,6 +5056,52 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
+    "top_rank": 81,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_7bd8ecf772",
+    "tags": [
+      "vaslui",
+      "kozuti-baleset",
+      "katonai-pap",
+      "romania"
+    ],
+    "fingerprint": "f78682a0564926d199b0514926c13496",
+    "synth_links": [
+      "https://adevarul.ro/stiri-locale/vaslui/preotul-militar-care-a-slujit-in-afganistan-si-2580525.html",
+      "https://www.cancan.ro/sfarsit-tragic-pentru-parintele-nicolae-emanuel-negru-preotul-militar-a-murit-langa-fiul-sau-intr-un-accident-cumplit-21568660"
+    ],
+    "category": "Általános",
+    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/preot-accident.jpg-1200x675.jpeg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Preotul militar care a slujit în Afganistan și Kosovo a murit într-un accident în Vaslui. La volan era fiul său",
+        "link": "https://adevarul.ro/stiri-locale/vaslui/preotul-militar-care-a-slujit-in-afganistan-si-2580525.html"
+      },
+      {
+        "source": "Cancan.ro",
+        "title": "Sfârșit tragic pentru părintele Nicolae Emanuel Negru. Preotul militar a murit lângă fiul său, într-un accident cumplit",
+        "link": "https://www.cancan.ro/sfarsit-tragic-pentru-parintele-nicolae-emanuel-negru-preotul-militar-a-murit-langa-fiul-sau-intr-un-accident-cumplit-21568660"
+      }
+    ],
+    "published_at": 1797757592,
+    "title_hu": "Halálos balesetben vesztette életét egy katonai pap Vaslui megyében",
+    "lead_hu": "December 18-án halálos közúti baleset történt a romániai Vaslui megyében, Sălcioara közelében. Az 55 éves katonai pap, Emanuel Nicolae Negru meghalt, 26 éves fia súlyosan megsérült.",
+    "content_hu": "• **December 18-án történt a baleset** az E581-es úton, Sălcioara település közelében, a Vaslui megyei Banca község területén.\n\n• **A katonai pap életét vesztette.** Emanuel Nicolae Negru a fia által vezetett autó utasa volt; az 55 éves férfi korábban afganisztáni misszióban is szolgált.\n\n• **A 26 éves sofőr súlyosan megsérült.** A helyszínről előbb a vaslui kórházba vitték, majd egy jászvásári idegsebészeti intézménybe szállították, ahol megoperálták.\n\n• **Az autó egy kanyarban áttért a szemközti sávba**, és összeütközött egy másik járművel. A rendőrség első megállapításai szerint ez történhetett, de a baleset pontos okát még vizsgálják.\n\n• **A másik autó vezetőjénél nem mutattak ki alkoholt.** A rendőrségi vizsgálat a baleset körülményeinek tisztázására tovább folytatódik.",
+    "title_ro": "Un preot militar a murit într-un accident rutier în județul Vaslui",
+    "lead_ro": "Pe 18 decembrie, în apropiere de Sălcioara, județul Vaslui, s-a produs un accident rutier mortal. Preotul militar Emanuel Nicolae Negru, în vârstă de 55 de ani, a murit, iar fiul său de 26 de ani a fost grav rănit.",
+    "content_ro": "• **Accidentul s-a produs pe 18 decembrie** pe drumul E581, în apropierea localității Sălcioara, comuna Banca, județul Vaslui.\n\n• **Preotul militar și-a pierdut viața.** Emanuel Nicolae Negru se afla ca pasager în mașina condusă de fiul său; bărbatul de 55 de ani participase anterior la o misiune în Afganistan.\n\n• **Șoferul în vârstă de 26 de ani a fost grav rănit.** El a fost dus mai întâi la spitalul din Vaslui, apoi transferat la o unitate de neurochirurgie din Iași, unde a fost operat.\n\n• **Mașina a ajuns pe contrasens într-o curbă** și s-a ciocnit cu un alt vehicul. Potrivit primelor constatări ale poliției, aceasta ar fi fost succesiunea evenimentelor, însă cauza exactă este încă în curs de stabilire.\n\n• **Șoferul celuilalt autoturism nu consumase alcool.** Polițiștii continuă cercetările pentru a clarifica împrejurările accidentului.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 33.0,
     "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
@@ -5150,52 +5150,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_f8b7e6d7a4",
-    "tags": [
-      "tirana",
-      "albania",
-      "tuntetes",
-      "edi-rama"
-    ],
-    "fingerprint": "5f2287876ef9a8a2015cf20863b355e6",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/europa/violente-la-tirana-protestatarii-au-atacat-sediul-2580505.html",
-      "https://www.mediafax.ro/stirile-zilei/noi-violente-in-albania-protestatarii-au-aruncat-cocktailuri-molotov-asupra-sediului-partidului-socialist-din-tirana-23863245"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8168156-hepta_mediafax_foto-dpa_hepta-1200x849.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Violențe la Tirana: protestatarii au atacat sediul partidului aflat la guvernare",
-        "link": "https://adevarul.ro/stiri-externe/europa/violente-la-tirana-protestatarii-au-atacat-sediul-2580505.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Noi violențe în Albania. Protestatarii au aruncat cocktailuri Molotov asupra sediului Partidului Socialist din Tirana",
-        "link": "https://www.mediafax.ro/stirile-zilei/noi-violente-in-albania-protestatarii-au-aruncat-cocktailuri-molotov-asupra-sediului-partidului-socialist-din-tirana-23863245"
-      }
-    ],
-    "published_at": 1797750954,
-    "title_hu": "Erőszakba torkollott a kormányellenes tüntetés Tiranában",
-    "lead_hu": "A békés felvonulás után összecsapások törtek ki az albán fővárosban: tüntetők Molotov-koktélokat dobtak a kormányzó Szocialista Párt székházára. A rendőrség könnygázzal és vízágyúkkal oszlatta a tömeget.",
-    "content_hu": "• **Összecsapások a pártszékháznál** A tiltakozók köveket dobáltak a rendőrökre, kukákat gyújtottak fel, majd Molotov-koktélokkal támadták meg a Szocialista Párt épületét; a bejárat is lángra kapott.\n\n• **Rendőri oszlatás** A hatóságok könnygázt és vízágyúkat vetettek be a tömeg feloszlatására.\n\n• **Skanderbeg tér** A zavargások később a térre is átterjedtek, ahol a résztvevők ledöntöttek egy kivilágított karácsonyi alagutat.\n\n• **Hónapok óta tartó tiltakozások** Az albániai demonstrációk májusban kezdődtek egy tengerparti természetvédelmi területre tervezett luxusszálloda ellen. A projektet Donald Trump amerikai elnök családjához kötötték; a tiltakozási mozgalom a Flamingo nevet kapta.\n\n• **Kibővült követelések** A szeptemberi diáktüntetéseken az oktatás és az életszínvonal javítását követelték, később pedig Edi Rama miniszterelnök lemondatása is a demonstrálók céljai közé került. November végén egy tiranai tüntetésen 30-an sérültek meg.",
-    "title_ro": "Protest antiguvernamental violent la Tirana",
-    "lead_ro": "O manifestație începută pașnic s-a transformat în confruntări în capitala Albaniei. Protestatarii au atacat cu cocktailuri Molotov sediul Partidului Socialist, iar poliția a intervenit cu gaze lacrimogene și tunuri cu apă.",
-    "content_ro": "• **Ciocniri în apropierea sediului partidului** Manifestanții au aruncat cu pietre în polițiști și au incendiat pubele, apoi au lansat cocktailuri Molotov asupra clădirii Partidului Socialist; intrarea a luat foc.\n\n• **Intervenția poliției** Forțele de ordine au folosit gaze lacrimogene și tunuri cu apă pentru a dispersa mulțimea.\n\n• **Piața Skanderbeg** Tulburările s-au extins ulterior în piață, unde participanții au doborât un tunel decorativ iluminat pentru Crăciun.\n\n• **Proteste de mai multe luni** Manifestațiile din Albania au început în mai, în semn de opoziție față de un proiect de hotel de lux într-o rezervație naturală de coastă. Proiectul a fost asociat familiei președintelui american Donald Trump, iar mișcarea de protest a primit numele Flamingo.\n\n• **Revendi­cări extinse** La protestele studențești din septembrie s-au cerut îmbunătățiri în educație și ale nivelului de trai, iar ulterior demonstranții au solicitat și demisia premierului Edi Rama. La o manifestație din Tirana, la sfârșitul lunii noiembrie, 30 de persoane au fost rănite.",
-    "kep_kereses": {
-      "wiki": "Tirana",
-      "wiki_en": "Tirana"
-    },
-    "importance_score": 33.0,
-    "top_rank": 84,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_36c844cfb5",
     "tags": [
       "pantelimon-park",
@@ -5237,7 +5191,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 85,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5292,7 +5246,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 33.0,
-    "top_rank": 86,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5340,7 +5294,7 @@
     "lead_ro": "O instanță din Chile a dispus pedepse între 21 și 38 de ani de închisoare pentru șapte pompieri, în dosarul incendiilor din 2024 din zona orașului Viña del Mar. Dezastrul s-a soldat cu 138 de morți, iar doi dintre ceilalți inculpați au fost achitați.",
     "content_ro": "• **Sentința** Cei șapte pompieri au primit pedepse cuprinse între 21 și 38 de ani, după ce au fost găsiți vinovați de provocarea intenționată a unor incendii mortale și de asociere în vederea comiterii de infracțiuni.\n\n• **Incendiile** Mai multe focare au izbucnit simultan în apropiere de Viña del Mar, pe 2 februarie 2024. În urma lor au murit 138 de oameni, iar temperaturile ridicate și vântul au favorizat răspândirea flăcărilor.\n\n• **Motivația** Potrivit anchetei, pompierii urmăreau să obțină venituri din plata orelor suplimentare după izbucnirea incendiilor; unul dintre ei a invocat și dorința de adrenalină.\n\n• **Alte decizii** Doi inculpați din același dosar au fost achitați. Procurorii ceruseră condamnarea la închisoare pe viață.",
     "importance_score": 30.0,
-    "top_rank": 87,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5392,7 +5346,7 @@
       "wiki_en": "Dominic Fritz"
     },
     "importance_score": 30.0,
-    "top_rank": 88,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5444,7 +5398,7 @@
       "wiki_en": "Erling Haaland"
     },
     "importance_score": 30.0,
-    "top_rank": 89,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5496,7 +5450,7 @@
       "wiki_en": "KNDS"
     },
     "importance_score": 30.0,
-    "top_rank": 90,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5548,7 +5502,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 91,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5600,7 +5554,7 @@
       "wiki_en": "Gabriel Liiceanu"
     },
     "importance_score": 30.0,
-    "top_rank": 92,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5652,53 +5606,132 @@
       "wiki_en": "Ministry of Internal Affairs (Romania)"
     },
     "importance_score": 30.0,
-    "top_rank": 93,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_a85ae18fce",
+    "group_id": "group_0ba8b5acf4",
     "tags": [
-      "ferfi-meddoseg",
-      "egeszseg",
-      "kronikus-betegsegek",
-      "kutatas"
+      "tajvan",
+      "chipcsempeszet",
+      "nvidia",
+      "exportkorlatozas"
     ],
-    "fingerprint": "78e69cd2e67e04fc0762165e9ed1fc50",
+    "fingerprint": "1e51d27ccfba64aea6c7c7df0e4e3a28",
     "synth_links": [
-      "https://www.mediafax.ro/life-inedit/infertilitatea-la-barbati-semn-timpuriu-pentru-alte-boli-cronice-cand-este-timpul-sa-mergi-la-medic-23861563",
-      "https://www.sfin.ro/infertilitatea-masculina-risc-boli-cronice/"
+      "https://www.news.ro/economic/taiwanul-va-investiga-companiile-incluse-vineri-pe-lista-neagra-a-sua-pe-fondul-scandalului-contrabandei-cu-cipuri-nvidia-1922405620002026120523070205",
+      "https://www.sfin.ro/firme-taiwaneze-lista-neagra/"
     ],
     "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/pexels-felipequeiroz-20100299-1-1200x800.jpg",
+    "image": "http://i0.1616.ro/media/2/2701/33613/23070205/1/nvidia-afp.jpg?width=800",
     "is_synthesized": true,
     "rejected": false,
     "sources_count": 2,
     "sources": [
       {
         "source": "Săptămâna Financiară",
-        "title": "Infertilitatea masculină poate semnala un risc mai mare de boli cronice, dar nu le provoacă direct",
-        "link": "https://www.sfin.ro/infertilitatea-masculina-risc-boli-cronice/"
+        "title": "Taiwan verifică firmele de pe lista neagră a administrației Trump în contextul controalelor privind cipurile către China",
+        "link": "https://www.sfin.ro/firme-taiwaneze-lista-neagra/"
       },
       {
-        "source": "Mediafax",
-        "title": "Infertilitatea la bărbați, semn timpuriu pentru alte boli cronice. Când este timpul să mergi la medic?",
-        "link": "https://www.mediafax.ro/life-inedit/infertilitatea-la-barbati-semn-timpuriu-pentru-alte-boli-cronice-cand-este-timpul-sa-mergi-la-medic-23861563"
+        "source": "News.ro",
+        "title": "Taiwanul va investiga companiile incluse vineri pe lista neagră a SUA, pe fondul scandalului contrabandei cu cipuri Nvidia",
+        "link": "https://www.news.ro/economic/taiwanul-va-investiga-companiile-incluse-vineri-pe-lista-neagra-a-sua-pe-fondul-scandalului-contrabandei-cu-cipuri-nvidia-1922405620002026120523070205"
       }
     ],
-    "published_at": 1797757319,
-    "title_hu": "A férfi meddőség több krónikus betegség magasabb kockázatával járhat együtt",
-    "lead_hu": "Egy több mint 20 ezer közleményt áttekintő kutatás szerint a meddő férfiaknál gyakoribb lehet többek között a hererák, a prosztatarák és a cukorbetegség. A vizsgálat nem bizonyította, hogy a meddőség közvetlenül okozná ezeket a betegségeket.",
-    "content_hu": "• **A kutatás háttere:** A New South Wales-i Egyetem által koordinált elemzés több mint 20 ezer közleményt vett számba, köztük 34 áttekintő cikket és 35 tanulmányt. Az eredményeket a Human Reproduction Update folyóirat közölte.\n\n• **Hererák:** A meddő férfiaknál kétszeres kockázatot találtak a termékeny férfiakhoz képest. A betegség ugyanakkor ritka: becslések alapján a férfiak 0,4 százalékánál alakul ki életük során.\n\n• **További betegségek:** A prosztatarák kockázata körülbelül 1,7-szeres, a cukorbetegségé, a szívbetegségeké és a korai halálozásé pedig mintegy 1,3-szeres volt a meddő férfiaknál.\n\n• **Az összefüggés értelmezése:** A kutatók hangsúlyozták, hogy az elemzés nem igazolja a meddőség közvetlen okozati szerepét. A meddőség és a későbbi betegségek hátterében közös biológiai tényezők is állhatnak.\n\n• **Lehetséges tényezők:** Genetikai eltérések, hormonális problémák, dohányzás, túlsúly és bizonyos vegyi anyagoknak való kitettség egyaránt befolyásolhatják a termékenységet és az egészséget. A meddőségi kezelések során végzett gyakoribb orvosi vizsgálatok a betegségek korábbi felismeréséhez is hozzájárulhatnak.",
-    "title_ro": "Infertilitatea masculină poate fi asociată cu un risc mai mare de boli cronice",
-    "lead_ro": "O analiză care a evaluat peste 20.000 de lucrări a constatat că infertilitatea masculină poate fi asociată cu riscuri mai mari pentru mai multe afecțiuni, inclusiv cancerul testicular, cancerul de prostată și diabetul. Cercetarea nu a demonstrat că infertilitatea provoacă direct aceste boli.",
-    "content_ro": "• **Cercetarea:** Analiza coordonată de Universitatea din New South Wales a inclus peste 20.000 de lucrări, dintre care 34 de articole de sinteză și 35 de studii. Rezultatele au fost publicate în revista Human Reproduction Update.\n\n• **Cancerul testicular:** Bărbații infertili au avut un risc de două ori mai mare decât cei fertili. Afecțiunea rămâne rară: estimările arată că 0,4% dintre bărbați vor primi acest diagnostic de-a lungul vieții.\n\n• **Alte afecțiuni:** Riscul de cancer de prostată a fost de aproximativ 1,7 ori mai mare, iar cel de diabet, boli cardiace și deces prematur, de circa 1,3 ori mai mare în rândul bărbaților infertili.\n\n• **Interpretarea asocierii:** Cercetătorii au precizat că analiza nu demonstrează o legătură cauzală directă. Infertilitatea și bolile apărute ulterior ar putea avea la bază factori biologici comuni.\n\n• **Factori posibili:** Modificările genetice, problemele hormonale, fumatul, excesul de greutate și expunerea la anumite substanțe chimice pot influența atât fertilitatea, cât și sănătatea. Controalele medicale mai frecvente din timpul tratamentelor de fertilitate pot contribui, de asemenea, la depistarea timpurie a unor afecțiuni.",
+    "published_at": 1797757426,
+    "title_hu": "Tajvan vizsgálatot indít az amerikai feketelistára került cégek ügyében",
+    "lead_hu": "A tajvani gazdasági minisztérium ellenőrzi azokat a tajvani vállalatokat, amelyeket felvettek az Egyesült Államok kereskedelmi feketelistájára. A lépés az illegális, Kínába irányuló csipexport visszaszorítását célzó amerikai intézkedésekhez kapcsolódik.",
+    "content_hu": "• **Vizsgálat indul** A tajvani gazdasági minisztérium közölte, hogy megvizsgálja az amerikai listára pénteken felkerült tajvani cégek tevékenységét.\n\n• **47 új szereplő a listán** Az amerikai kereskedelmi minisztérium 47 vállalatot és magánszemélyt vont korlátozások alá; közöttük tíz tajvani cég és két tajvani magánszemély, valamint három kínai vállalat szerepel.\n\n• **Exportadatok és helyszíni ellenőrzések** A tajvani hatóságok elemzik az érintettek exportadatait, és felkeresik a cégek központjait. A vizsgálat után a jogellenes export és reexport megakadályozására szükséges intézkedésekről döntenek.\n\n• **Nvidia-csipek ügyében is nyomoznak** Az amerikai és a szingapúri hatóságok a szingapúri Megaspeedet vizsgálják az Nvidia csipjeinek feltételezett, Kínába irányuló csempészete miatt. A tajvani minisztérium szerint egyes, az amerikai listán szereplő tajvani szereplők ellen már helyi büntetőeljárás is indult.",
+    "title_ro": "Taiwanul va verifica firmele incluse pe lista neagră a SUA",
+    "lead_ro": "Ministerul Economiei din Taiwan va verifica firmele taiwaneze adăugate pe lista neagră comercială a Statelor Unite. Măsura se înscrie în eforturile de combatere a exporturilor ilegale de cipuri către China.",
+    "content_ro": "• **Încep verificările** Ministerul taiwanez al Economiei a anunțat că va analiza activitatea companiilor din Taiwan incluse vineri pe lista americană.\n\n• **47 de entități au fost adăugate pe listă** Departamentul american al Comerțului a impus restricții asupra a 47 de companii și persoane. Printre acestea se află zece firme și două persoane din Taiwan, precum și trei companii chineze.\n\n• **Vor fi analizate exporturile și vor avea loc controale** Autoritățile taiwaneze vor verifica datele de export ale entităților vizate și vor efectua inspecții la sediile companiilor. Ulterior, vor decide măsurile necesare pentru a împiedica exporturile și reexporturile ilegale.\n\n• **Este investigat și cazul cipuri Nvidia** Autoritățile din SUA și Singapore investighează compania Megaspeed, cu sediul în Singapore, pentru presupusa contrabandă cu cipuri Nvidia către China. Potrivit ministerului taiwanez, unele dintre persoanele și companiile taiwaneze de pe lista americană sunt deja vizate de proceduri penale locale.",
+    "kep_kereses": {
+      "wiki": "Tajvan",
+      "wiki_en": "Taiwan"
+    },
+    "importance_score": 28.0,
+    "top_rank": 93,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_63dc2e4fdf",
+    "tags": [
+      "rak-mehnyakrak",
+      "radioterapia",
+      "sanador",
+      "sorin-bogdan"
+    ],
+    "fingerprint": "c6e16999bed30cc17d0f7e5fb95088e2",
+    "synth_links": [
+      "https://adevarul.ro/stil-de-viata/viata-sanatoasa/dr-sorin-bogdan-medic-primar-radioterapie-la-2580319.html",
+      "https://www.sfin.ro/radioterapia-cancer-col-uterin/"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-8/8a619907-fcf7-43b3-a3ae-6d4602162070/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Cancerul de col uterin: radioterapia permite tratamente mai precise când chirurgia nu mai este posibilă",
+        "link": "https://www.sfin.ro/radioterapia-cancer-col-uterin/"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Dr. Sorin Bogdan, medic primar radioterapie la Centrul Oncologic SANADOR: „Radioterapia poate oferi șanse de vindecare chiar și atunci când chirurgia nu mai este o opțiune“",
+        "link": "https://adevarul.ro/stil-de-viata/viata-sanatoasa/dr-sorin-bogdan-medic-primar-radioterapie-la-2580319.html"
+      }
+    ],
+    "published_at": 1797757398,
+    "title_hu": "A sugárterápia műtét nélkül is esélyt adhat a méhnyakrák kezelésére",
+    "lead_hu": "Romániában továbbra is az európai országok között van a méhnyakrák előfordulása a legmagasabbak között. Sorin Bogdan, a SANADOR Onkológiai Központ sugárterápiás szakorvosa szerint a korszerű sugárkezelés akkor is gyógyulási esélyt kínálhat, ha a műtét már nem végezhető el.",
+    "content_hu": "• **Romániában magas a méhnyakrák előfordulása:** Az ország továbbra is azok közé az európai államok közé tartozik, ahol gyakori ez a betegség.\n\n• **A sugárterápia pontosabbá vált:** A kezelések fejlődése lehetővé teszi a daganatok célzottabb besugárzását, miközben mérsékelheti a környező egészséges szervek terhelését.\n\n• **A műtét nem minden esetben szükséges vagy lehetséges:** Sorin Bogdan szerint a sugárkezelés akkor is gyógyulási esélyt nyújthat, amikor a sebészeti beavatkozás már nem jöhet szóba.\n\n• **A kezelés a betegség stádiumától függ:** A diagnózist szövettani vizsgálattal kell megerősíteni; a stádium meghatározásában képalkotó vizsgálatok és multidiszciplináris onkológiai konzílium is szerepet kap.\n\n• **Korai stádiumban gyakran műtétet választanak:** Helyileg előrehaladott betegség esetén külső sugárkezelést, kemoterápiát és brachyterápiát is alkalmazhatnak együtt.",
+    "title_ro": "Radioterapia poate oferi o șansă de vindecare a cancerului de col uterin fără intervenție chirurgicală",
+    "lead_ro": "România se află în continuare printre țările europene cu o incidență ridicată a cancerului de col uterin. Sorin Bogdan, medic radioterapeut la Centrul Oncologic SANADOR, afirmă că radioterapia poate oferi șanse de vindecare și atunci când operația nu mai este posibilă.",
+    "content_ro": "• **Cancerul de col uterin este frecvent în România:** Țara continuă să se numere printre statele europene cu o incidență ridicată a acestei boli.\n\n• **Radioterapia a devenit mai precisă:** Progresele tratamentului permit țintirea mai exactă a tumorilor și pot reduce afectarea organelor sănătoase din apropiere.\n\n• **Operația nu este singura opțiune:** Potrivit lui Sorin Bogdan, radioterapia poate oferi șanse de vindecare chiar și atunci când intervenția chirurgicală nu mai este posibilă.\n\n• **Tratamentul depinde de stadiul bolii:** Diagnosticul trebuie confirmat prin examen histopatologic, iar stabilirea stadiului implică investigații imagistice și evaluarea unei echipe oncologice multidisciplinare.\n\n• **În stadiile incipiente se recurge adesea la chirurgie:** Pentru boala avansată local se pot combina radioterapia externă, chimioterapia și brahiterapia.",
     "kep_kereses": {
       "wiki": "",
       "wiki_en": ""
     },
     "importance_score": 28.0,
     "top_rank": 94,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_fb3dfc9489",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/12/20/085032/land-rover-defender-shutterstock-2693527595.jpg?fm=jpg&q=80&fit=crop&crop=5649%2C3766%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Cele mai bune mașini de teren pentru 2027. Un model Dacia se află printre recomandările specialiștilor",
+        "link": "https://stirileprotv.ro/divers/cele-mai-bune-masini-de-teren-pentru-2027-un-model-dacia-se-afla-printre-recomandarile-specialistilor.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Modelul Dacia care a intrat în topul celor mai bune 10 mașini de teren pentru 2027, alături de Toyota Land Cruiser și Land Rover Defender",
+        "link": "https://adevarul.ro/stil-de-viata/auto/modelul-dacia-care-a-intrat-in-topul-celor-mai-2580569.html"
+      }
+    ],
+    "published_at": 1797756684,
+    "title_hu": "Cele mai bune mașini de teren pentru 2027. Un model Dacia se află printre recomandările specialiștilor",
+    "lead_hu": "Cei care au nevoie de o mașină capabilă să facă față drumurilor accidentate, noroiului și pantelor abrupte au la dispoziție tot mai multe opțiuni. Specialiștii au ales zece modele 4x4 care merită luat…",
+    "content_hu": "Cei care au nevoie de o mașină capabilă să facă față drumurilor accidentate, noroiului și pantelor abrupte au la dispoziție tot mai multe opțiuni. Specialiștii au ales zece modele 4x4 care merită luate în calcul în 2027.",
+    "title_ro": "Cele mai bune mașini de teren pentru 2027. Un model Dacia se află printre recomandările specialiștilor",
+    "lead_ro": "Cei care au nevoie de o mașină capabilă să facă față drumurilor accidentate, noroiului și pantelor abrupte au la dispoziție tot mai multe opțiuni. Specialiștii au ales zece modele 4x4 care merită luat…",
+    "content_ro": "Cei care au nevoie de o mașină capabilă să facă față drumurilor accidentate, noroiului și pantelor abrupte au la dispoziție tot mai multe opțiuni. Specialiștii au ales zece modele 4x4 care merită luate în calcul în 2027.",
+    "importance_score": 28.0,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5731,7 +5764,7 @@
     "lead_ro": "Mărcile chinezeşti, până de curând aproape absente din cele mai prestigioase centre comerciale de lux din China, ocupă tot mai mult spaţiile rezervate anterior unor case de modă europene precum Hermès…",
     "content_ro": "Mărcile chinezeşti, până de curând aproape absente din cele mai prestigioase centre comerciale de lux din China, ocupă tot mai mult spaţiile rezervate anterior unor case de modă europene precum Hermès şi Chanel. Administratorii centrelor comerciale concurează acum pentru atragerea brandurilor locale, care beneficiază de o popularitate în creştere în rândul consumatorilor chinezi, relatează Reuters.",
     "importance_score": 28.0,
-    "top_rank": 95,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5777,7 +5810,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 96,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5810,7 +5843,7 @@
     "lead_ro": "",
     "content_ro": "",
     "importance_score": 28.0,
-    "top_rank": 97,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5856,7 +5889,7 @@
       "wiki_en": "Department of Home Affairs (Australia)"
     },
     "importance_score": 28.0,
-    "top_rank": 98,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5902,7 +5935,7 @@
       "wiki_en": "Hassan II Stadium"
     },
     "importance_score": 28.0,
-    "top_rank": 99,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5948,7 +5981,7 @@
       "wiki_en": "Billy Joe Saunders"
     },
     "importance_score": 28.0,
-    "top_rank": 100,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5990,7 +6023,7 @@
     "lead_ro": "Dinamo și Rapid se întâlnesc duminică, 20 decembrie, de la ora 20:00, în ultimul derby bucureștean al anului 2026. Partida din etapa a 20-a a Superligii va fi arbitrată de Rareș Vidican.",
     "content_ro": "• **Data și locul meciului:** Dinamo–Rapid se joacă duminică, 20 decembrie, la ora 20:00, pe Arena Națională din București, în etapa a 20-a a Superligii.\n\n• **Brigada de arbitri:** Rareș Vidican va conduce partida. Arbitrii-asistenți sunt Ioan Alexandru Corb și Cosmin Bojan, iar în camera VAR vor lucra Adrian Sorin Costreie și Lucian Rusandu.\n\n• **Rezultatele recente:** Dinamo a câștigat ultimele două confruntări directe, cu 3–1 în primăvară și 1–0 în prima parte a sezonului. Rapid nu a mai pierdut din 24 octombrie, când a fost învinsă de FCSB.\n\n• **Absențe:** Atacantul Rapidului, Filip Stojilkovic, este suspendat, iar participarea jucătorului lui Dinamo, Mamoudou Karamoko, este incertă.",
     "importance_score": 28.0,
-    "top_rank": 101,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6036,7 +6069,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 102,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6082,7 +6115,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 103,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6128,7 +6161,7 @@
       "wiki_en": "Dnipro"
     },
     "importance_score": 28.0,
-    "top_rank": 104,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6161,7 +6194,7 @@
     "lead_ro": "În timp ce în mare parte din Europa temperaturile scad sub zero grade în ianuarie, într-un oraș din sudul Spaniei vremea poate fi suficient de caldă pentru plimbări la malul mării, cu temperaturi de p…",
     "content_ro": "În timp ce în mare parte din Europa temperaturile scad sub zero grade în ianuarie, într-un oraș din sudul Spaniei vremea poate fi suficient de caldă pentru plimbări la malul mării, cu temperaturi de până la 20 de grade Celsius.",
     "importance_score": 28.0,
-    "top_rank": 105,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6206,48 +6239,6 @@
       "wiki": "NASA",
       "wiki_en": "NASA"
     },
-    "importance_score": 28.0,
-    "top_rank": 106,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_af2a0caf51",
-    "tags": [
-      "david-lisnard",
-      "franciaorszag",
-      "elnoki-valasztas",
-      "kozvelemeny-kutatas"
-    ],
-    "fingerprint": "ed3de89ba6c188b259df009d05695848",
-    "synth_links": [
-      "https://stirileprotv.ro/stiri/international/alegeri-prezidentiale-in-franta-tot-mai-multi-francezi-ar-fi-multumiti-sa-l-vada-pe-david-lisnard-la-palatul-elysee.html",
-      "https://www.news.ro/externe/alegerile-prezidentiale-din-franta-o-victorie-a-lui-david-lisnard-ar-satisface-tot-mai-multi-francezi-potrivit-unui-sondaj-1922405320182026120723071444"
-    ],
-    "category": "Politika",
-    "image": "http://i0.1616.ro/media/2/2701/33639/23071444/1/david-lisnard.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Alegeri prezidențiale în Franța. Tot mai mulți francezi ar fi mulțumiți să-l vadă pe David Lisnard la Palatul Élysée",
-        "link": "https://stirileprotv.ro/stiri/international/alegeri-prezidentiale-in-franta-tot-mai-multi-francezi-ar-fi-multumiti-sa-l-vada-pe-david-lisnard-la-palatul-elysee.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Alegerile prezidenţiale din Franţa: O victorie a lui David Lisnard ar satisface tot mai mulţi francezi, potrivit unui sondaj",
-        "link": "https://www.news.ro/externe/alegerile-prezidentiale-din-franta-o-victorie-a-lui-david-lisnard-ar-satisface-tot-mai-multi-francezi-potrivit-unui-sondaj-1922405320182026120723071444"
-      }
-    ],
-    "published_at": 1797746660,
-    "title_hu": "Nőtt David Lisnard támogatottsága egy francia felmérésben",
-    "lead_hu": "Egy közvélemény-kutatás szerint a franciák 24 százaléka örülne, ha David Lisnard lenne az államfő, szemben az előző havi 20 százalékkal. Raphaël Glucksmann támogatottsága szintén emelkedett, miközben a felmérés Emmanuel Macron és Sébastien Lecornu népszerűségét is vizsgálta.",
-    "content_hu": "• **David Lisnard eredménye** A Cannes-t vezető politikust a megkérdezettek 24 százaléka látná szívesen köztársasági elnökként; ez négy százalékpontos emelkedés az előző hónaphoz képest.\n\n• **Raphaël Glucksmann támogatottsága** A szociáldemokrata jelölt esetében 21 százalék mondta, hogy elégedett lenne a megválasztásával, ami szintén négy százalékpontos növekedés.\n\n• **A többi jelölt megítélése** Marine Le Pen és Jordan Bardella esetében egyaránt 33 százalékos volt az elégedettségi arány, de ez mindkettőjüknél csökkent. Jean-Luc Mélenchon 19 százalékon állt, és a válaszadók 69 százaléka nem örülne annak, ha hatalomra kerülne.\n\n• **Macron és Lecornu népszerűsége** Emmanuel Macron kedvező megítélése 18 százalékra nőtt, négy százalékponttal javítva. Sébastien Lecornu miniszterelnököt 24 százalék ítélte meg kedvezően, ami öt százalékpontos emelkedés.\n\n• **A felmérés adatai** Az Ipsos BVA/CESI École kutatása december 16-án és 17-én készült, 1000 ember megkérdezésével.",
-    "title_ro": "A crescut susținerea pentru David Lisnard, potrivit unui sondaj din Franța",
-    "lead_ro": "Potrivit unui sondaj, 24% dintre francezi ar fi mulțumiți dacă David Lisnard ar deveni președinte, față de 20% luna precedentă. Și susținerea pentru Raphaël Glucksmann a urcat, iar cercetarea a măsurat și popularitatea lui Emmanuel Macron și Sébastien Lecornu.",
-    "content_ro": "• **Rezultatul lui David Lisnard** 24% dintre respondenți ar fi mulțumiți să-l vadă președinte al Republicii pe primarul orașului Cannes; procentul este cu patru puncte mai mare decât în luna precedentă.\n\n• **Susținerea pentru Raphaël Glucksmann** 21% au declarat că ar fi mulțumiți dacă acesta ar fi ales, în creștere cu patru puncte procentuale.\n\n• **Percepția asupra celorlalți candidați** Marine Le Pen și Jordan Bardella au obținut fiecare câte 33% la capitolul respondenților mulțumiți, însă procentele lor au scăzut. Jean-Luc Mélenchon a înregistrat 19%, iar 69% dintre cei chestionați nu ar fi mulțumiți dacă acesta ar ajunge la putere.\n\n• **Popularitatea lui Macron și Lecornu** Opiniile favorabile despre Emmanuel Macron au ajuns la 18%, cu patru puncte procentuale mai mult. Sébastien Lecornu a urcat la 24%, în creștere cu cinci puncte.\n\n• **Datele sondajului** Cercetarea Ipsos BVA/CESI École a fost realizată în 16 și 17 decembrie, pe un eșantion de 1.000 de persoane.",
     "importance_score": 28.0,
     "top_rank": 107,
     "is_top_hero": false,
@@ -6579,6 +6570,48 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_af2a0caf51",
+    "tags": [
+      "david-lisnard",
+      "franciaorszag",
+      "elnoki-valasztas",
+      "kozvelemeny-kutatas"
+    ],
+    "fingerprint": "ed3de89ba6c188b259df009d05695848",
+    "synth_links": [
+      "https://stirileprotv.ro/stiri/international/alegeri-prezidentiale-in-franta-tot-mai-multi-francezi-ar-fi-multumiti-sa-l-vada-pe-david-lisnard-la-palatul-elysee.html",
+      "https://www.news.ro/externe/alegerile-prezidentiale-din-franta-o-victorie-a-lui-david-lisnard-ar-satisface-tot-mai-multi-francezi-potrivit-unui-sondaj-1922405320182026120723071444"
+    ],
+    "category": "Politika",
+    "image": "http://i0.1616.ro/media/2/2701/33639/23071444/1/david-lisnard.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Alegeri prezidențiale în Franța. Tot mai mulți francezi ar fi mulțumiți să-l vadă pe David Lisnard la Palatul Élysée",
+        "link": "https://stirileprotv.ro/stiri/international/alegeri-prezidentiale-in-franta-tot-mai-multi-francezi-ar-fi-multumiti-sa-l-vada-pe-david-lisnard-la-palatul-elysee.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Alegerile prezidenţiale din Franţa: O victorie a lui David Lisnard ar satisface tot mai mulţi francezi, potrivit unui sondaj",
+        "link": "https://www.news.ro/externe/alegerile-prezidentiale-din-franta-o-victorie-a-lui-david-lisnard-ar-satisface-tot-mai-multi-francezi-potrivit-unui-sondaj-1922405320182026120723071444"
+      }
+    ],
+    "published_at": 1797746660,
+    "title_hu": "Nőtt David Lisnard támogatottsága egy francia felmérésben",
+    "lead_hu": "Egy közvélemény-kutatás szerint a franciák 24 százaléka örülne, ha David Lisnard lenne az államfő, szemben az előző havi 20 százalékkal. Raphaël Glucksmann támogatottsága szintén emelkedett, miközben a felmérés Emmanuel Macron és Sébastien Lecornu népszerűségét is vizsgálta.",
+    "content_hu": "• **David Lisnard eredménye** A Cannes-t vezető politikust a megkérdezettek 24 százaléka látná szívesen köztársasági elnökként; ez négy százalékpontos emelkedés az előző hónaphoz képest.\n\n• **Raphaël Glucksmann támogatottsága** A szociáldemokrata jelölt esetében 21 százalék mondta, hogy elégedett lenne a megválasztásával, ami szintén négy százalékpontos növekedés.\n\n• **A többi jelölt megítélése** Marine Le Pen és Jordan Bardella esetében egyaránt 33 százalékos volt az elégedettségi arány, de ez mindkettőjüknél csökkent. Jean-Luc Mélenchon 19 százalékon állt, és a válaszadók 69 százaléka nem örülne annak, ha hatalomra kerülne.\n\n• **Macron és Lecornu népszerűsége** Emmanuel Macron kedvező megítélése 18 százalékra nőtt, négy százalékponttal javítva. Sébastien Lecornu miniszterelnököt 24 százalék ítélte meg kedvezően, ami öt százalékpontos emelkedés.\n\n• **A felmérés adatai** Az Ipsos BVA/CESI École kutatása december 16-án és 17-én készült, 1000 ember megkérdezésével.",
+    "title_ro": "A crescut susținerea pentru David Lisnard, potrivit unui sondaj din Franța",
+    "lead_ro": "Potrivit unui sondaj, 24% dintre francezi ar fi mulțumiți dacă David Lisnard ar deveni președinte, față de 20% luna precedentă. Și susținerea pentru Raphaël Glucksmann a urcat, iar cercetarea a măsurat și popularitatea lui Emmanuel Macron și Sébastien Lecornu.",
+    "content_ro": "• **Rezultatul lui David Lisnard** 24% dintre respondenți ar fi mulțumiți să-l vadă președinte al Republicii pe primarul orașului Cannes; procentul este cu patru puncte mai mare decât în luna precedentă.\n\n• **Susținerea pentru Raphaël Glucksmann** 21% au declarat că ar fi mulțumiți dacă acesta ar fi ales, în creștere cu patru puncte procentuale.\n\n• **Percepția asupra celorlalți candidați** Marine Le Pen și Jordan Bardella au obținut fiecare câte 33% la capitolul respondenților mulțumiți, însă procentele lor au scăzut. Jean-Luc Mélenchon a înregistrat 19%, iar 69% dintre cei chestionați nu ar fi mulțumiți dacă acesta ar ajunge la putere.\n\n• **Popularitatea lui Macron și Lecornu** Opiniile favorabile despre Emmanuel Macron au ajuns la 18%, cu patru puncte procentuale mai mult. Sébastien Lecornu a urcat la 24%, în creștere cu cinci puncte.\n\n• **Datele sondajului** Cercetarea Ipsos BVA/CESI École a fost realizată în 16 și 17 decembrie, pe un eșantion de 1.000 de persoane.",
+    "importance_score": 23.0,
+    "top_rank": 115,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_72dd74ef53",
     "tags": [
       "portugalia",
@@ -6620,7 +6653,7 @@
       "wiki_en": "Nazaré, Portugal"
     },
     "importance_score": 23.0,
-    "top_rank": 115,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6653,7 +6686,7 @@
     "lead_ro": "Administrația Națională de Meteorologie (ANM) a emis, duminică dimineață, o atenționare cod galben de ceață pentru șapte județe din estul țării. În unele zone, condițiile meteorologice favorizează for…",
     "content_ro": "Administrația Națională de Meteorologie (ANM) a emis, duminică dimineață, o atenționare cod galben de ceață pentru șapte județe din estul țării. În unele zone, condițiile meteorologice favorizează formarea ghețușului sau a chiciurei.",
     "importance_score": 23.0,
-    "top_rank": 116,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6696,7 +6729,7 @@
     "lead_ro": "Mihaela Pleșa, reprezentantă democrată de origine română în legislativul statului Texas, i-a cerut lui Donald Trump să condamne atacurile cu drone din Marea Neagră și să reafirme sprijinul SUA pentru România. Ea a criticat lipsa unei reacții publice din partea președintelui american și a Casei Albe.",
     "content_ro": "• **Apel către Trump** Mihaela Pleșa i-a solicitat președintelui american să condamne public atacurile din apropierea României și să susțină suveranitatea țării.\n\n• **Incidente în Marea Neagră** Vineri, trei nave comerciale au fost atacate cu drone în apropierea canalului Sulina; două dintre ele se aflau în apele teritoriale ale României. Președintele Nicușor Dan a atribuit atacurile Rusiei.\n\n• **Spațiul aerian românesc** Potrivit relatărilor, o dronă a pătruns în spațiul aerian al României, iar aviația militară română a doborât-o sâmbătă.\n\n• **Relațiile dintre aliați** Pleșa a amintit sprijinul acordat de România Statelor Unite după atentatele din 11 septembrie 2001 și participarea militarilor români la misiunile din Afganistan și Irak. Ea a menționat că România găzduiește militari americani și contribuie la consolidarea flancului estic al NATO.",
     "importance_score": 23.0,
-    "top_rank": 117,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6742,7 +6775,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 118,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6788,7 +6821,7 @@
       "wiki_en": "FC Barcelona"
     },
     "importance_score": 20.0,
-    "top_rank": 119,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6835,7 +6868,7 @@
       "wiki_en": "AC Milan"
     },
     "importance_score": 20.0,
-    "top_rank": 120,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6868,7 +6901,7 @@
     "lead_ro": "La zece ani de la referendumul prin care britanicii au votat ieșirea din Uniunea Europeană, relația Regatului Unit cu Bruxelles intră într-o nouă etapă. Guvernul britanic recunoaște că Brexitul nu a p…",
     "content_ro": "La zece ani de la referendumul prin care britanicii au votat ieșirea din Uniunea Europeană, relația Regatului Unit cu Bruxelles intră într-o nouă etapă. Guvernul britanic recunoaște că Brexitul nu a produs beneficiile promise și analizează mai multe variante pentru apropierea de blocul comunitar, inclusiv revenirea la piața unică, la uniunea vamală sau chiar aderarea deplină, arată Euronews într-o analiză.",
     "importance_score": 20.0,
-    "top_rank": 121,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6901,7 +6934,7 @@
     "lead_ro": "A magyar női kézilabda-válogatott 29-25-re kikapott Németországtól pénteken a katowicei elődöntőben.",
     "content_ro": "A magyar női kézilabda-válogatott 29-25-re kikapott Németországtól pénteken a katowicei elődöntőben.",
     "importance_score": 20.0,
-    "top_rank": 122,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6934,7 +6967,7 @@
     "lead_ro": "După FC Botoșani - FCSB, scor 0-0, Gigi Becali a avut o intervenție în direct la TV și a anunțat care sunt jucătorii care vor părăsi echipa în această iarnă. Foarte nervos după egalul de la Botoșani, …",
     "content_ro": "După FC Botoșani - FCSB, scor 0-0, Gigi Becali a avut o intervenție în direct la TV și a anunțat care sunt jucătorii care vor părăsi echipa în această iarnă. Foarte nervos după egalul de la Botoșani, Gigi Becali a anunțat plecări în masă de la FCSB în această iarnă. Pe lângă fotbaliștii care erau deja aflați pe lista indezirabililor, patronul bucureștenilor a anunțat că și Risto Radunovic va pleca, acesta fiind ultimul său meci la FCSB. ...",
     "importance_score": 20.0,
-    "top_rank": 123,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6981,7 +7014,7 @@
       "wiki_en": "Matvii Bidnyi"
     },
     "importance_score": 20.0,
-    "top_rank": 124,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7027,7 +7060,7 @@
       "wiki_en": "Gadi Eisenkot"
     },
     "importance_score": 20.0,
-    "top_rank": 125,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7073,7 +7106,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 126,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7119,7 +7152,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 127,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7165,7 +7198,7 @@
       "wiki_en": "Gabriel Liiceanu"
     },
     "importance_score": 20.0,
-    "top_rank": 128,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7211,7 +7244,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 129,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7257,7 +7290,7 @@
       "wiki_en": "Meghan, Duchess of Sussex"
     },
     "importance_score": 20.0,
-    "top_rank": 130,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7303,7 +7336,7 @@
       "wiki_en": "Elon Musk"
     },
     "importance_score": 20.0,
-    "top_rank": 131,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7349,7 +7382,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 132,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7395,7 +7428,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 133,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7441,7 +7474,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 134,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7487,7 +7520,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 135,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7529,7 +7562,7 @@
     "lead_ro": "Petrolul Ploiești a câștigat pe teren propriu, cu 4-1, în fața echipei FC Voluntari, în etapa a 20-a din Superliga. Oaspeții au deschis scorul, însă gazdele au egalat înainte de pauză și au înscris de trei ori în repriza a doua.",
     "content_ro": "• **Voluntari a marcat prima**: Chică-Roșă a transformat un penalty în minutul 17, iar Lucho Vega a egalat în minutul 25.\n\n• **Petrolul a preluat conducerea după pauză**: Tiberiu Căpușă a înscris în minutul 56.\n\n• **Gazdele au mai punctat de două ori în final**: Alexandru Dumitrescu a marcat în minutul 77, iar Daniel Nlundulu în minutul 79, stabilind scorul de 4-1.\n\n• **Victoria a contat și în clasament după depunctare**: Petrolul a ajuns la 25 de puncte și a urcat pe locul al optulea, în timp ce FC Voluntari avea 10 puncte și ocupa poziția a 15-a.",
     "importance_score": 20.0,
-    "top_rank": 136,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7575,7 +7608,7 @@
       "wiki_en": "Japan"
     },
     "importance_score": 20.0,
-    "top_rank": 137,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7621,7 +7654,7 @@
       "wiki_en": "Roznov"
     },
     "importance_score": 20.0,
-    "top_rank": 138,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7667,7 +7700,7 @@
       "wiki_en": "Brașov"
     },
     "importance_score": 20.0,
-    "top_rank": 139,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7717,7 +7750,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 140,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7763,7 +7796,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 141,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7809,7 +7842,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 142,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7855,7 +7888,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 143,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7901,7 +7934,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 144,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7947,7 +7980,7 @@
       "wiki_en": "ASC Oțelul Galați"
     },
     "importance_score": 20.0,
-    "top_rank": 145,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7980,7 +8013,7 @@
     "lead_ro": "Un apartament de 46 de metri pătrați în Barcelona sau unul de 39 de metri pătrați în Madrid poate costa aproape cât un sat întreg din Spania rurală.",
     "content_ro": "Un apartament de 46 de metri pătrați în Barcelona sau unul de 39 de metri pătrați în Madrid poate costa aproape cât un sat întreg din Spania rurală.",
     "importance_score": 20.0,
-    "top_rank": 146,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8026,7 +8059,7 @@
       "wiki_en": "Daniel Pancu"
     },
     "importance_score": 20.0,
-    "top_rank": 147,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8072,7 +8105,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 148,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8118,7 +8151,7 @@
       "wiki_en": "European Handball Federation"
     },
     "importance_score": 20.0,
-    "top_rank": 149,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8164,9 +8197,34 @@
       "wiki_en": "FCV Farul Constanța"
     },
     "importance_score": 20.0,
-    "top_rank": 150,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_15274971f5",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/pexels-helen1-16440218-1200x799.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Câinii și pisicile reacționează diferit atunci când se confruntă cu o problemă pe care nu o pot rezolva. Ce au descoperit cercetătorii",
+        "link": "https://www.mediafax.ro/stiinta-sanatate/cainii-si-pisicile-reactioneaza-diferit-atunci-cand-se-confrunta-cu-o-problema-pe-care-nu-o-pot-rezolva-ce-au-descoperit-cercetatorii-23860930"
+      }
+    ],
+    "published_at": 1797768363,
+    "title_hu": "Câinii și pisicile reacționează diferit atunci când se confruntă cu o problemă pe care nu o pot rezolva. Ce au descoperit cercetătorii",
+    "lead_hu": "Câinii și pisicile comunică diferit cu stăpânii lor atunci când se confruntă cu o situație pe care nu o pot rezolva, arată un nou studiu realizat de cercetători italieni. Deși ambele specii încearcă i...",
+    "content_hu": "Câinii și pisicile comunică diferit cu stăpânii lor atunci când se confruntă cu o situație pe care nu o pot rezolva, arată un nou studiu realizat de cercetători italieni. Deși ambele specii încearcă inițial să găsească singure o soluție, câinii își privesc stăpânii mai repede și pentru mai mult timp decât pisicile, sugerând că sunt mai predispuși să caute ajutorul oamenilor în timpul rezolvării unei probleme.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_fb02bb3627",
@@ -8563,6 +8621,31 @@
     "title_hu": "Cele două semne că ai frământat suficient aluatul de cozonac. Rețeta moldovenească veche de peste 100 de ani",
     "lead_hu": "Cozonacul pregătit după rețetele vechi, transmise din generație în generație, rămâne unul dintre preparatele nelipsite de pe mesele de sărbătoare. În satele din Moldova, gospodinele păstrează și astăz...",
     "content_hu": "Cozonacul pregătit după rețetele vechi, transmise din generație în generație, rămâne unul dintre preparatele nelipsite de pe mesele de sărbătoare. În satele din Moldova, gospodinele păstrează și astăzi un mod de preparare care presupune multă răbdare, ingrediente simple și câteva trucuri.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_381d4b1881",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://stirileprotv.ro/img/2026/12/20/113627/kit-situatii-de-urgenta-shutterstock-2743364175.jpg?fm=jpg&q=80&fit=crop&crop=6720%2C4480%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "De la atacuri cibernetice la dezastre naturale. Cum să te pregătești pentru o situație de urgență",
+        "link": "https://stirileprotv.ro/divers/de-la-atacuri-cibernetice-la-dezastre-naturale-cum-sa-te-pregatesti-pentru-o-situatie-de-urgenta.html"
+      }
+    ],
+    "published_at": 1797766608,
+    "title_hu": "De la atacuri cibernetice la dezastre naturale. Cum să te pregătești pentru o situație de urgență",
+    "lead_hu": "Apă, alimente, medicamente, bani cash și o lanternă. Tot mai multe guverne le recomandă cetățenilor să aibă provizii pentru cel puțin 72 de ore, în cazul unor situații de criză, precum pene de curent,...",
+    "content_hu": "Apă, alimente, medicamente, bani cash și o lanternă. Tot mai multe guverne le recomandă cetățenilor să aibă provizii pentru cel puțin 72 de ore, în cazul unor situații de criză, precum pene de curent, dezastre naturale sau atacuri cibernetice.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -21062,62 +21145,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_4f0ae75c1a",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.adh.reperio.news/image-c/c5d75828-c286-45c9-9a32-2c443493862d/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Comuna din România care le dă o lecție orașelor mari: construiește „Școala Viitorului”. Cum va arăta investiția de 11 milioane de euro și ce dotări va avea",
-        "link": "https://adevarul.ro/stiri-interne/societate/comuna-din-romania-care-le-da-o-lectie-oraselor-2580409.html"
-      }
-    ],
-    "published_at": 1797681932,
-    "title_hu": "Comuna din România care le dă o lecție orașelor mari: construiește „Școala Viitorului”. Cum va arăta investiția de 11 milioane de euro și ce dotări va avea",
-    "lead_hu": "În timp ce multe școli din mediul rural se luptă cu lipsa resurselor, într-o localitate din România se pregătește o investiție de proporții: o școală modernă, evaluată la 11 milioane de euro. O mare p…",
-    "content_hu": "În timp ce multe școli din mediul rural se luptă cu lipsa resurselor, într-o localitate din România se pregătește o investiție de proporții: o școală modernă, evaluată la 11 milioane de euro. O mare parte din bani vine din fonduri europene.",
-    "title_ro": "Comuna din România care le dă o lecție orașelor mari: construiește „Școala Viitorului”. Cum va arăta investiția de 11 milioane de euro și ce dotări va avea",
-    "lead_ro": "În timp ce multe școli din mediul rural se luptă cu lipsa resurselor, într-o localitate din România se pregătește o investiție de proporții: o școală modernă, evaluată la 11 milioane de euro. O mare p…",
-    "content_ro": "În timp ce multe școli din mediul rural se luptă cu lipsa resurselor, într-o localitate din România se pregătește o investiție de proporții: o școală modernă, evaluată la 11 milioane de euro. O mare parte din bani vine din fonduri europene.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e1fe20b7a8",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-7/7a7660f6-f658-4fec-8b7d-d2c2f22e28b3/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "O nouă alertă la Marea Neagră, la o zi după atacurile de la Sulina. Două avioane F-16 turcești au decolat de la Fetești",
-        "link": "https://adevarul.ro/stiri-interne/evenimente/o-noua-alerta-la-marea-neagra-la-o-zi-dupa-2580414.html"
-      }
-    ],
-    "published_at": 1797681787,
-    "title_hu": "O nouă alertă la Marea Neagră, la o zi după atacurile de la Sulina. Două avioane F-16 turcești au decolat de la Fetești",
-    "lead_hu": "Trei ținte aeriene au fost detectate vineri, 19 decembrie, în apropierea Insulei Șerpilor, de sistemul radar al Ministerului Apărării Naționale. Două avioane F-16 au fost ridicate de la sol, iar popul…",
-    "content_hu": "Trei ținte aeriene au fost detectate vineri, 19 decembrie, în apropierea Insulei Șerpilor, de sistemul radar al Ministerului Apărării Naționale. Două avioane F-16 au fost ridicate de la sol, iar populația din județul Tulcea a fost avertizată prin RO-Alert.",
-    "title_ro": "O nouă alertă la Marea Neagră, la o zi după atacurile de la Sulina. Două avioane F-16 turcești au decolat de la Fetești",
-    "lead_ro": "Trei ținte aeriene au fost detectate vineri, 19 decembrie, în apropierea Insulei Șerpilor, de sistemul radar al Ministerului Apărării Naționale. Două avioane F-16 au fost ridicate de la sol, iar popul…",
-    "content_ro": "Trei ținte aeriene au fost detectate vineri, 19 decembrie, în apropierea Insulei Șerpilor, de sistemul radar al Ministerului Apărării Naționale. Două avioane F-16 au fost ridicate de la sol, iar populația din județul Tulcea a fost avertizată prin RO-Alert.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_6643464dba",
     "tags": [
       "sculeni",
@@ -21165,7 +21192,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 151,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -21212,99 +21239,99 @@
       "wiki_en": "Milwaukee Bucks"
     },
     "importance_score": 35.0,
-    "top_rank": 152,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_0ba8b5acf4",
-    "tags": [
-      "tajvan",
-      "chipcsempeszet",
-      "nvidia",
-      "exportkorlatozas"
-    ],
-    "fingerprint": "1e51d27ccfba64aea6c7c7df0e4e3a28",
-    "synth_links": [
-      "https://www.news.ro/economic/taiwanul-va-investiga-companiile-incluse-vineri-pe-lista-neagra-a-sua-pe-fondul-scandalului-contrabandei-cu-cipuri-nvidia-1922405620002026120523070205",
-      "https://www.sfin.ro/firme-taiwaneze-lista-neagra/"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33613/23070205/1/nvidia-afp.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Taiwan verifică firmele de pe lista neagră a administrației Trump în contextul controalelor privind cipurile către China",
-        "link": "https://www.sfin.ro/firme-taiwaneze-lista-neagra/"
-      },
-      {
-        "source": "News.ro",
-        "title": "Taiwanul va investiga companiile incluse vineri pe lista neagră a SUA, pe fondul scandalului contrabandei cu cipuri Nvidia",
-        "link": "https://www.news.ro/economic/taiwanul-va-investiga-companiile-incluse-vineri-pe-lista-neagra-a-sua-pe-fondul-scandalului-contrabandei-cu-cipuri-nvidia-1922405620002026120523070205"
-      }
-    ],
-    "published_at": 1797757426,
-    "title_hu": "Tajvan vizsgálatot indít az amerikai feketelistára került cégek ügyében",
-    "lead_hu": "A tajvani gazdasági minisztérium ellenőrzi azokat a tajvani vállalatokat, amelyeket felvettek az Egyesült Államok kereskedelmi feketelistájára. A lépés az illegális, Kínába irányuló csipexport visszaszorítását célzó amerikai intézkedésekhez kapcsolódik.",
-    "content_hu": "• **Vizsgálat indul** A tajvani gazdasági minisztérium közölte, hogy megvizsgálja az amerikai listára pénteken felkerült tajvani cégek tevékenységét.\n\n• **47 új szereplő a listán** Az amerikai kereskedelmi minisztérium 47 vállalatot és magánszemélyt vont korlátozások alá; közöttük tíz tajvani cég és két tajvani magánszemély, valamint három kínai vállalat szerepel.\n\n• **Exportadatok és helyszíni ellenőrzések** A tajvani hatóságok elemzik az érintettek exportadatait, és felkeresik a cégek központjait. A vizsgálat után a jogellenes export és reexport megakadályozására szükséges intézkedésekről döntenek.\n\n• **Nvidia-csipek ügyében is nyomoznak** Az amerikai és a szingapúri hatóságok a szingapúri Megaspeedet vizsgálják az Nvidia csipjeinek feltételezett, Kínába irányuló csempészete miatt. A tajvani minisztérium szerint egyes, az amerikai listán szereplő tajvani szereplők ellen már helyi büntetőeljárás is indult.",
-    "title_ro": "Taiwanul va verifica firmele incluse pe lista neagră a SUA",
-    "lead_ro": "Ministerul Economiei din Taiwan va verifica firmele taiwaneze adăugate pe lista neagră comercială a Statelor Unite. Măsura se înscrie în eforturile de combatere a exporturilor ilegale de cipuri către China.",
-    "content_ro": "• **Încep verificările** Ministerul taiwanez al Economiei a anunțat că va analiza activitatea companiilor din Taiwan incluse vineri pe lista americană.\n\n• **47 de entități au fost adăugate pe listă** Departamentul american al Comerțului a impus restricții asupra a 47 de companii și persoane. Printre acestea se află zece firme și două persoane din Taiwan, precum și trei companii chineze.\n\n• **Vor fi analizate exporturile și vor avea loc controale** Autoritățile taiwaneze vor verifica datele de export ale entităților vizate și vor efectua inspecții la sediile companiilor. Ulterior, vor decide măsurile necesare pentru a împiedica exporturile și reexporturile ilegale.\n\n• **Este investigat și cazul cipuri Nvidia** Autoritățile din SUA și Singapore investighează compania Megaspeed, cu sediul în Singapore, pentru presupusa contrabandă cu cipuri Nvidia către China. Potrivit ministerului taiwanez, unele dintre persoanele și companiile taiwaneze de pe lista americană sunt deja vizate de proceduri penale locale.",
-    "kep_kereses": {
-      "wiki": "Tajvan",
-      "wiki_en": "Taiwan"
-    },
-    "importance_score": 35.0,
     "top_rank": 153,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_63dc2e4fdf",
+    "group_id": "group_f8b7e6d7a4",
     "tags": [
-      "rak-mehnyakrak",
-      "radioterapia",
-      "sanador",
-      "sorin-bogdan"
+      "tirana",
+      "albania",
+      "tuntetes",
+      "edi-rama"
     ],
-    "fingerprint": "c6e16999bed30cc17d0f7e5fb95088e2",
+    "fingerprint": "5f2287876ef9a8a2015cf20863b355e6",
     "synth_links": [
-      "https://adevarul.ro/stil-de-viata/viata-sanatoasa/dr-sorin-bogdan-medic-primar-radioterapie-la-2580319.html",
-      "https://www.sfin.ro/radioterapia-cancer-col-uterin/"
+      "https://adevarul.ro/stiri-externe/europa/violente-la-tirana-protestatarii-au-atacat-sediul-2580505.html",
+      "https://www.mediafax.ro/stirile-zilei/noi-violente-in-albania-protestatarii-au-aruncat-cocktailuri-molotov-asupra-sediului-partidului-socialist-din-tirana-23863245"
     ],
     "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-8/8a619907-fcf7-43b3-a3ae-6d4602162070/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8168156-hepta_mediafax_foto-dpa_hepta-1200x849.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Violențe la Tirana: protestatarii au atacat sediul partidului aflat la guvernare",
+        "link": "https://adevarul.ro/stiri-externe/europa/violente-la-tirana-protestatarii-au-atacat-sediul-2580505.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Noi violențe în Albania. Protestatarii au aruncat cocktailuri Molotov asupra sediului Partidului Socialist din Tirana",
+        "link": "https://www.mediafax.ro/stirile-zilei/noi-violente-in-albania-protestatarii-au-aruncat-cocktailuri-molotov-asupra-sediului-partidului-socialist-din-tirana-23863245"
+      }
+    ],
+    "published_at": 1797750954,
+    "title_hu": "Erőszakba torkollott a kormányellenes tüntetés Tiranában",
+    "lead_hu": "A békés felvonulás után összecsapások törtek ki az albán fővárosban: tüntetők Molotov-koktélokat dobtak a kormányzó Szocialista Párt székházára. A rendőrség könnygázzal és vízágyúkkal oszlatta a tömeget.",
+    "content_hu": "• **Összecsapások a pártszékháznál** A tiltakozók köveket dobáltak a rendőrökre, kukákat gyújtottak fel, majd Molotov-koktélokkal támadták meg a Szocialista Párt épületét; a bejárat is lángra kapott.\n\n• **Rendőri oszlatás** A hatóságok könnygázt és vízágyúkat vetettek be a tömeg feloszlatására.\n\n• **Skanderbeg tér** A zavargások később a térre is átterjedtek, ahol a résztvevők ledöntöttek egy kivilágított karácsonyi alagutat.\n\n• **Hónapok óta tartó tiltakozások** Az albániai demonstrációk májusban kezdődtek egy tengerparti természetvédelmi területre tervezett luxusszálloda ellen. A projektet Donald Trump amerikai elnök családjához kötötték; a tiltakozási mozgalom a Flamingo nevet kapta.\n\n• **Kibővült követelések** A szeptemberi diáktüntetéseken az oktatás és az életszínvonal javítását követelték, később pedig Edi Rama miniszterelnök lemondatása is a demonstrálók céljai közé került. November végén egy tiranai tüntetésen 30-an sérültek meg.",
+    "title_ro": "Protest antiguvernamental violent la Tirana",
+    "lead_ro": "O manifestație începută pașnic s-a transformat în confruntări în capitala Albaniei. Protestatarii au atacat cu cocktailuri Molotov sediul Partidului Socialist, iar poliția a intervenit cu gaze lacrimogene și tunuri cu apă.",
+    "content_ro": "• **Ciocniri în apropierea sediului partidului** Manifestanții au aruncat cu pietre în polițiști și au incendiat pubele, apoi au lansat cocktailuri Molotov asupra clădirii Partidului Socialist; intrarea a luat foc.\n\n• **Intervenția poliției** Forțele de ordine au folosit gaze lacrimogene și tunuri cu apă pentru a dispersa mulțimea.\n\n• **Piața Skanderbeg** Tulburările s-au extins ulterior în piață, unde participanții au doborât un tunel decorativ iluminat pentru Crăciun.\n\n• **Proteste de mai multe luni** Manifestațiile din Albania au început în mai, în semn de opoziție față de un proiect de hotel de lux într-o rezervație naturală de coastă. Proiectul a fost asociat familiei președintelui american Donald Trump, iar mișcarea de protest a primit numele Flamingo.\n\n• **Revendi­cări extinse** La protestele studențești din septembrie s-au cerut îmbunătățiri în educație și ale nivelului de trai, iar ulterior demonstranții au solicitat și demisia premierului Edi Rama. La o manifestație din Tirana, la sfârșitul lunii noiembrie, 30 de persoane au fost rănite.",
+    "kep_kereses": {
+      "wiki": "Tirana",
+      "wiki_en": "Tirana"
+    },
+    "importance_score": 33.0,
+    "top_rank": 154,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_a85ae18fce",
+    "tags": [
+      "ferfi-meddoseg",
+      "egeszseg",
+      "kronikus-betegsegek",
+      "kutatas"
+    ],
+    "fingerprint": "78e69cd2e67e04fc0762165e9ed1fc50",
+    "synth_links": [
+      "https://www.mediafax.ro/life-inedit/infertilitatea-la-barbati-semn-timpuriu-pentru-alte-boli-cronice-cand-este-timpul-sa-mergi-la-medic-23861563",
+      "https://www.sfin.ro/infertilitatea-masculina-risc-boli-cronice/"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/pexels-felipequeiroz-20100299-1-1200x800.jpg",
     "is_synthesized": true,
     "rejected": false,
     "sources_count": 2,
     "sources": [
       {
         "source": "Săptămâna Financiară",
-        "title": "Cancerul de col uterin: radioterapia permite tratamente mai precise când chirurgia nu mai este posibilă",
-        "link": "https://www.sfin.ro/radioterapia-cancer-col-uterin/"
+        "title": "Infertilitatea masculină poate semnala un risc mai mare de boli cronice, dar nu le provoacă direct",
+        "link": "https://www.sfin.ro/infertilitatea-masculina-risc-boli-cronice/"
       },
       {
-        "source": "Adevărul",
-        "title": "Dr. Sorin Bogdan, medic primar radioterapie la Centrul Oncologic SANADOR: „Radioterapia poate oferi șanse de vindecare chiar și atunci când chirurgia nu mai este o opțiune“",
-        "link": "https://adevarul.ro/stil-de-viata/viata-sanatoasa/dr-sorin-bogdan-medic-primar-radioterapie-la-2580319.html"
+        "source": "Mediafax",
+        "title": "Infertilitatea la bărbați, semn timpuriu pentru alte boli cronice. Când este timpul să mergi la medic?",
+        "link": "https://www.mediafax.ro/life-inedit/infertilitatea-la-barbati-semn-timpuriu-pentru-alte-boli-cronice-cand-este-timpul-sa-mergi-la-medic-23861563"
       }
     ],
-    "published_at": 1797757398,
-    "title_hu": "A sugárterápia műtét nélkül is esélyt adhat a méhnyakrák kezelésére",
-    "lead_hu": "Romániában továbbra is az európai országok között van a méhnyakrák előfordulása a legmagasabbak között. Sorin Bogdan, a SANADOR Onkológiai Központ sugárterápiás szakorvosa szerint a korszerű sugárkezelés akkor is gyógyulási esélyt kínálhat, ha a műtét már nem végezhető el.",
-    "content_hu": "• **Romániában magas a méhnyakrák előfordulása:** Az ország továbbra is azok közé az európai államok közé tartozik, ahol gyakori ez a betegség.\n\n• **A sugárterápia pontosabbá vált:** A kezelések fejlődése lehetővé teszi a daganatok célzottabb besugárzását, miközben mérsékelheti a környező egészséges szervek terhelését.\n\n• **A műtét nem minden esetben szükséges vagy lehetséges:** Sorin Bogdan szerint a sugárkezelés akkor is gyógyulási esélyt nyújthat, amikor a sebészeti beavatkozás már nem jöhet szóba.\n\n• **A kezelés a betegség stádiumától függ:** A diagnózist szövettani vizsgálattal kell megerősíteni; a stádium meghatározásában képalkotó vizsgálatok és multidiszciplináris onkológiai konzílium is szerepet kap.\n\n• **Korai stádiumban gyakran műtétet választanak:** Helyileg előrehaladott betegség esetén külső sugárkezelést, kemoterápiát és brachyterápiát is alkalmazhatnak együtt.",
-    "title_ro": "Radioterapia poate oferi o șansă de vindecare a cancerului de col uterin fără intervenție chirurgicală",
-    "lead_ro": "România se află în continuare printre țările europene cu o incidență ridicată a cancerului de col uterin. Sorin Bogdan, medic radioterapeut la Centrul Oncologic SANADOR, afirmă că radioterapia poate oferi șanse de vindecare și atunci când operația nu mai este posibilă.",
-    "content_ro": "• **Cancerul de col uterin este frecvent în România:** Țara continuă să se numere printre statele europene cu o incidență ridicată a acestei boli.\n\n• **Radioterapia a devenit mai precisă:** Progresele tratamentului permit țintirea mai exactă a tumorilor și pot reduce afectarea organelor sănătoase din apropiere.\n\n• **Operația nu este singura opțiune:** Potrivit lui Sorin Bogdan, radioterapia poate oferi șanse de vindecare chiar și atunci când intervenția chirurgicală nu mai este posibilă.\n\n• **Tratamentul depinde de stadiul bolii:** Diagnosticul trebuie confirmat prin examen histopatologic, iar stabilirea stadiului implică investigații imagistice și evaluarea unei echipe oncologice multidisciplinare.\n\n• **În stadiile incipiente se recurge adesea la chirurgie:** Pentru boala avansată local se pot combina radioterapia externă, chimioterapia și brahiterapia.",
+    "published_at": 1797757319,
+    "title_hu": "A férfi meddőség több krónikus betegség magasabb kockázatával járhat együtt",
+    "lead_hu": "Egy több mint 20 ezer közleményt áttekintő kutatás szerint a meddő férfiaknál gyakoribb lehet többek között a hererák, a prosztatarák és a cukorbetegség. A vizsgálat nem bizonyította, hogy a meddőség közvetlenül okozná ezeket a betegségeket.",
+    "content_hu": "• **A kutatás háttere:** A New South Wales-i Egyetem által koordinált elemzés több mint 20 ezer közleményt vett számba, köztük 34 áttekintő cikket és 35 tanulmányt. Az eredményeket a Human Reproduction Update folyóirat közölte.\n\n• **Hererák:** A meddő férfiaknál kétszeres kockázatot találtak a termékeny férfiakhoz képest. A betegség ugyanakkor ritka: becslések alapján a férfiak 0,4 százalékánál alakul ki életük során.\n\n• **További betegségek:** A prosztatarák kockázata körülbelül 1,7-szeres, a cukorbetegségé, a szívbetegségeké és a korai halálozásé pedig mintegy 1,3-szeres volt a meddő férfiaknál.\n\n• **Az összefüggés értelmezése:** A kutatók hangsúlyozták, hogy az elemzés nem igazolja a meddőség közvetlen okozati szerepét. A meddőség és a későbbi betegségek hátterében közös biológiai tényezők is állhatnak.\n\n• **Lehetséges tényezők:** Genetikai eltérések, hormonális problémák, dohányzás, túlsúly és bizonyos vegyi anyagoknak való kitettség egyaránt befolyásolhatják a termékenységet és az egészséget. A meddőségi kezelések során végzett gyakoribb orvosi vizsgálatok a betegségek korábbi felismeréséhez is hozzájárulhatnak.",
+    "title_ro": "Infertilitatea masculină poate fi asociată cu un risc mai mare de boli cronice",
+    "lead_ro": "O analiză care a evaluat peste 20.000 de lucrări a constatat că infertilitatea masculină poate fi asociată cu riscuri mai mari pentru mai multe afecțiuni, inclusiv cancerul testicular, cancerul de prostată și diabetul. Cercetarea nu a demonstrat că infertilitatea provoacă direct aceste boli.",
+    "content_ro": "• **Cercetarea:** Analiza coordonată de Universitatea din New South Wales a inclus peste 20.000 de lucrări, dintre care 34 de articole de sinteză și 35 de studii. Rezultatele au fost publicate în revista Human Reproduction Update.\n\n• **Cancerul testicular:** Bărbații infertili au avut un risc de două ori mai mare decât cei fertili. Afecțiunea rămâne rară: estimările arată că 0,4% dintre bărbați vor primi acest diagnostic de-a lungul vieții.\n\n• **Alte afecțiuni:** Riscul de cancer de prostată a fost de aproximativ 1,7 ori mai mare, iar cel de diabet, boli cardiace și deces prematur, de circa 1,3 ori mai mare în rândul bărbaților infertili.\n\n• **Interpretarea asocierii:** Cercetătorii au precizat că analiza nu demonstrează o legătură cauzală directă. Infertilitatea și bolile apărute ulterior ar putea avea la bază factori biologici comuni.\n\n• **Factori posibili:** Modificările genetice, problemele hormonale, fumatul, excesul de greutate și expunerea la anumite substanțe chimice pot influența atât fertilitatea, cât și sănătatea. Controalele medicale mai frecvente din timpul tratamentelor de fertilitate pot contribui, de asemenea, la depistarea timpurie a unor afecțiuni.",
     "kep_kereses": {
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 35.0,
-    "top_rank": 154,
+    "importance_score": 28.0,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -21346,7 +21373,7 @@
     "lead_ro": "RB Leipzig s-a impus cu 2-0 în fața Borussiei Dortmund, în etapa a 14-a din Bundesliga. Oaspeții au încheiat partida cu nouă jucători, după două eliminări, și au coborât pe locul secund în clasament.",
     "content_ro": "• **Victorie pentru Leipzig:** RB Leipzig a câștigat cu 2-0 meciul disputat pe teren propriu împotriva Borussiei Dortmund, în etapa a 14-a din Bundesliga.\n\n• **Nkunku a înscris de două ori:** Christopher Nkunku a deschis scorul în minutul 10 și a stabilit rezultatul final în minutul 81.\n\n• **Două eliminări la Dortmund:** Waldemar Anton a fost eliminat în minutul 36, iar Julian Ryerson a primit al doilea cartonaș galben în minutul 79. Borussia a terminat astfel partida în nouă oameni.\n\n• **Leverkusen conduce clasamentul:** Dortmund, cu 30 de puncte, a coborât pe locul al doilea, în timp ce Bayer Leverkusen, cu 31 de puncte, a ajuns lider. RB Leipzig ocupă poziția a cincea, cu 25 de puncte.",
     "importance_score": 20.0,
-    "top_rank": 155,
+    "top_rank": 156,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -21392,7 +21419,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 156,
+    "top_rank": 157,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -21438,7 +21465,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 157,
+    "top_rank": 158,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -21624,34 +21651,6 @@
     "title_ro": "Legătura mai puțin cunoscută dintre vitamina D, bacteriile intestinale și colesterol. Ce au descoperit studiile",
     "lead_ro": "Știm că vitamina D este vitală pentru sistemul imunitar. De aceea, în ultimii ani, medicii ne recomandă administrarea continuă a acestor suplimente și iarna, și vara. Fie că ne expunem la soare, fie c…",
     "content_ro": "Știm că vitamina D este vitală pentru sistemul imunitar. De aceea, în ultimii ani, medicii ne recomandă administrarea continuă a acestor suplimente și iarna, și vara. Fie că ne expunem la soare, fie că mâncăm din belșug pește gras.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_fb3dfc9489",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2026/12/20/085032/land-rover-defender-shutterstock-2693527595.jpg?fm=jpg&q=80&fit=crop&crop=5649%2C3766%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Cele mai bune mașini de teren pentru 2027. Un model Dacia se află printre recomandările specialiștilor",
-        "link": "https://stirileprotv.ro/divers/cele-mai-bune-masini-de-teren-pentru-2027-un-model-dacia-se-afla-printre-recomandarile-specialistilor.html"
-      }
-    ],
-    "published_at": 1797756684,
-    "title_hu": "Cele mai bune mașini de teren pentru 2027. Un model Dacia se află printre recomandările specialiștilor",
-    "lead_hu": "Cei care au nevoie de o mașină capabilă să facă față drumurilor accidentate, noroiului și pantelor abrupte au la dispoziție tot mai multe opțiuni. Specialiștii au ales zece modele 4x4 care merită luat…",
-    "content_hu": "Cei care au nevoie de o mașină capabilă să facă față drumurilor accidentate, noroiului și pantelor abrupte au la dispoziție tot mai multe opțiuni. Specialiștii au ales zece modele 4x4 care merită luate în calcul în 2027.",
-    "title_ro": "Cele mai bune mașini de teren pentru 2027. Un model Dacia se află printre recomandările specialiștilor",
-    "lead_ro": "Cei care au nevoie de o mașină capabilă să facă față drumurilor accidentate, noroiului și pantelor abrupte au la dispoziție tot mai multe opțiuni. Specialiștii au ales zece modele 4x4 care merită luat…",
-    "content_ro": "Cei care au nevoie de o mașină capabilă să facă față drumurilor accidentate, noroiului și pantelor abrupte au la dispoziție tot mai multe opțiuni. Specialiștii au ales zece modele 4x4 care merită luate în calcul în 2027.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
