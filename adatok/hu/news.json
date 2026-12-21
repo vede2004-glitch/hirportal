@@ -3132,7 +3132,7 @@
       "wiki": "Magyar női kézilabda-válogatott",
       "wiki_en": "Hungary women's national handball team"
     },
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
@@ -3175,7 +3175,7 @@
       "wiki": "Magyar Péter (politikus)",
       "wiki_en": "Péter Magyar"
     },
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
@@ -4541,6 +4541,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_ed9e5203f8",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.youtube.com/embed/b8mSKnYPuBk",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "ATV",
+        "title": "Kemény pofont kaptak a villanyautósok: fizetős lesz a parkolás a zöld rendszámos kocsiknak is Budapesten",
+        "link": "https://www.atv.hu/belfold/20261220/zold-rendszamos-autok-parkolas/"
+      },
+      {
+        "source": "ATV",
+        "title": "Megszűnik az ingyenes parkolás Budapesten a zöld rendszámos autóknak, szakértőket kérdeztünk",
+        "link": "https://www.atv.hu/belfold/20261221/ingyenes-parkolas-zold-rendszam-auto/"
+      }
+    ],
+    "published_at": 1797744960,
+    "title_hu": "Kemény pofont kaptak a villanyautósok: fizetős lesz a parkolás a zöld rendszámos kocsiknak is Budapesten",
+    "lead_hu": "2027. január 1-jétől a zöld rendszámos autók után is parkolási díjat kell fizetni Budapesten. A Fővárosi Közgyűlés a tízezer aláírást összegyűjtő lakossági kezdeményezés ellenére sem hosszabbította me…",
+    "content_hu": "2027. január 1-jétől a zöld rendszámos autók után is parkolási díjat kell fizetni Budapesten. A Fővárosi Közgyűlés a tízezer aláírást összegyűjtő lakossági kezdeményezés ellenére sem hosszabbította meg a 2016 óta érvényben lévő kedvezményt. A képviselők ugyanakkor későbbi hatásvizsgálatról is döntöttek.",
+    "importance_score": 20.0,
+    "top_rank": 93,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_3489f8ee52",
     "tags": [
       "altalanos"
@@ -4566,9 +4596,59 @@
     "lead_hu": "Köllő Sándor arról beszélt, hogyan válhat valósággá a béke egy megosztottságtól sebzett világban....",
     "content_hu": "Köllő Sándor arról beszélt, hogyan válhat valósággá a béke egy megosztottságtól sebzett világban.",
     "importance_score": 20.0,
-    "top_rank": 93,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_7e78153ec8",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://femina.hu/neon/media/images/fortepan_217323.2e16d0ba.format-jpeg.fill-1024x768.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Femina",
+        "title": "Így telt az iskolai karácsony 1982-ben: nosztalgikus videóriport került elő",
+        "link": "https://femina.hu/karacsony/igy-telt-az-iskolai-karacsony-1982-ben-nosztalgikus-videoriport-kerult-elo/"
+      }
+    ],
+    "published_at": 1797827700,
+    "title_hu": "Így telt az iskolai karácsony 1982-ben: nosztalgikus videóriport került elő",
+    "lead_hu": "Ez a 44 éves videóriport azonnal visszarepít a gyerekkorodba!...",
+    "content_hu": "Ez a 44 éves videóriport azonnal visszarepít a gyerekkorodba!",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f7acc341a8",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/vlcsnap-2026-12-20-05h46m40s906-1024x576.png",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "A szeretet nem ismer ünnepi munkarendet – Csákvári András mesélt arról, hogyan ünnepli a karácsonyt",
+        "link": "https://24.hu/elet-stilus/2026/12/21/a-szeretet-nem-ismer-unnepi-munkarendet-csakvari-andras-meselt-arrol-hogyan-unnepli-a-karacsonyt/"
+      }
+    ],
+    "published_at": 1797827552,
+    "title_hu": "A szeretet nem ismer ünnepi munkarendet – Csákvári András mesélt arról, hogyan ünnepli a karácsonyt",
+    "lead_hu": "Karácsonykor különösen vágyunk szeretteink közelségére, de mi történik akkor, ha éppen az ünnepek The post A szeretet nem ismer ünnepi munkarendet – Csákvári András mesélt arról, hogyan ünnepli a kará...",
+    "content_hu": "Karácsonykor különösen vágyunk szeretteink közelségére, de mi történik akkor, ha éppen az ünnepek The post A szeretet nem ismer ünnepi munkarendet – Csákvári András mesélt arról, hogyan ünnepli a karácsonyt first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_6af837878a",
@@ -20621,31 +20701,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_ed9e5203f8",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.youtube.com/embed/b8mSKnYPuBk",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ATV",
-        "title": "Kemény pofont kaptak a villanyautósok: fizetős lesz a parkolás a zöld rendszámos kocsiknak is Budapesten",
-        "link": "https://www.atv.hu/belfold/20261220/zold-rendszamos-autok-parkolas/"
-      }
-    ],
-    "published_at": 1797744960,
-    "title_hu": "Kemény pofont kaptak a villanyautósok: fizetős lesz a parkolás a zöld rendszámos kocsiknak is Budapesten",
-    "lead_hu": "2027. január 1-jétől a zöld rendszámos autók után is parkolási díjat kell fizetni Budapesten. A Fővárosi Közgyűlés a tízezer aláírást összegyűjtő lakossági kezdeményezés ellenére sem hosszabbította me…",
-    "content_hu": "2027. január 1-jétől a zöld rendszámos autók után is parkolási díjat kell fizetni Budapesten. A Fővárosi Közgyűlés a tízezer aláírást összegyűjtő lakossági kezdeményezés ellenére sem hosszabbította meg a 2016 óta érvényben lévő kedvezményt. A képviselők ugyanakkor későbbi hatásvizsgálatról is döntöttek.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_3d359eb7cd",
     "tags": [
       "altalanos"
@@ -21465,56 +21520,6 @@
     "title_hu": "Búcsút inthetünk az egyik legnépszerűbb karácsonyi fenyőfának?",
     "lead_hu": "Lassacskán eltűnik Magyarországról a melegtől és a szútól szenvedő lucfenyő.",
     "content_hu": "Lassacskán eltűnik Magyarországról a melegtől és a szútól szenvedő lucfenyő.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3527322dca",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://femina.hu/neon/media/renditions/441/441852/03394ef3881a859d.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Femina",
-        "title": "Ünnepelt magyar sztár volt a 2000-es években, majd börtönbe került: mindenki azt hitte, derékba töri a karrierjét",
-        "link": "https://femina.hu/hazai_sztar/unnepelt-magyar-sztar-2000-es-evek-stohl-andras-borton-karrier-fotok/"
-      }
-    ],
-    "published_at": 1797741602,
-    "title_hu": "Ünnepelt magyar sztár volt a 2000-es években, majd börtönbe került: mindenki azt hitte, derékba töri a karrierjét",
-    "lead_hu": "Önálló estjében mesél élete legborzalmasabb éjszakájáról Stohl András.",
-    "content_hu": "Önálló estjében mesél élete legborzalmasabb éjszakájáról Stohl András.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_19c3092625",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.magyarnemzet.hu/2026/12/Gay7N3cXyAQX4ULknhs8PbIO8kJRjLL_rGAPrOYNBXg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMTkvN2JlNWM5ZTI2NjA5YTBmYTU5OWY5NjA5NWM3Njc0YjMzNzc2YzkzZGYyNWE2MmY4MWVkNTQyZGUyYjFhMGRiZQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "Szappanos Péter olyat tett, mint korábban senki az NB I-ben, Borbély Balázs a saját kapusát okolta",
-        "link": "https://magyarnemzet.hu/sport/2026/12/szappanos-kapus-gol-nb-i-bunteto-borbely-ftc-ujpest?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797741600,
-    "title_hu": "Szappanos Péter olyat tett, mint korábban senki az NB I-ben, Borbély Balázs a saját kapusát okolta",
-    "lead_hu": "Az FTC edzője sajnálta, hogy csapata hőst csinált az Újpest hálóőréből.",
-    "content_hu": "Az FTC edzője sajnálta, hogy csapata hőst csinált az Újpest hálóőréből.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
