@@ -863,7 +863,7 @@
     "kep_kereses": {
       "wiki": "Nemzeti Közszolgálati Egyetem",
       "wiki_en": "Ludovika University of Public Service",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 80.0,
     "top_rank": 9,
@@ -3510,6 +3510,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_c7047c2df7",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-xl/m/a/r/marha-879263.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "A kormány több milliárdos támogatást utal a kormány egy egész ágazatnak",
+        "link": "https://www.portfolio.hu/gazdasag/20261221/a-kormany-tobb-milliardos-tamogatast-utal-a-kormany-egy-egesz-agazatnak-884973"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "A kormány több milliárdos támogatást utal egy egész ágazatnak",
+        "link": "https://www.portfolio.hu/gazdasag/20261221/a-kormany-tobb-milliardos-tamogatast-utal-egy-egesz-agazatnak-884973"
+      }
+    ],
+    "published_at": 1797845760,
+    "title_hu": "A kormány több milliárdos támogatást utal a kormány egy egész ágazatnak",
+    "lead_hu": "Év végi pénzügyi segítséget kapnak a szarvasmarhatartók, ugyanis a Magyar Államkincstár ezen a héten megkezdi az átmeneti nemzeti támogatások kifizetését az Agrárstabilizációs Program keretében. A híz…",
+    "content_hu": "Év végi pénzügyi segítséget kapnak a szarvasmarhatartók, ugyanis a Magyar Államkincstár ezen a héten megkezdi az átmeneti nemzeti támogatások kifizetését az Agrárstabilizációs Program keretében. A hízottbika-tartásra 1,8 milliárd, az extenzív szarvasmarhatartásra 1,57 milliárd forint jut, így összesen 3,37 milliárd forint áll rendelkezésre. A két jogcímen több mint 5800 állattartó részesülhet a forrásból, amelyet Bóna Szabolcs agrár- és élelmiszergazdaságért felelős miniszter jelentett be. A támogatás olyan időszakban érkezik, amikor a gazdákat egyszerre sújtják az emelkedő költségek, az aszály okozta takarmányhiány, a piaci bizonytalanság és az állatbetegségek. A cél a gazdaságok működésének és pénzügyi stabilitásának megőrzése.",
+    "importance_score": 33.0,
+    "top_rank": 62,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_167e652451",
     "tags": [
       "magyar-peter",
@@ -3548,7 +3578,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 33.0,
-    "top_rank": 62,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3591,7 +3621,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 63,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3620,49 +3650,6 @@
     "title_hu": "Jövőre is rengeteg pénzbe fog kerülni, hogy adósságból élünk",
     "lead_hu": "A kormány 60 milliárd lejt szeretne kölcsönözni a lakosságtól 2027-ben, a bankoktól pedig még többet.",
     "content_hu": "A kormány 60 milliárd lejt szeretne kölcsönözni a lakosságtól 2027-ben, a bankoktól pedig még többet.",
-    "importance_score": 33.0,
-    "top_rank": 64,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_4e63a93d96",
-    "tags": [
-      "m1-es-autopalya",
-      "karolyhaza",
-      "kozlekedesi-baleset",
-      "halalos-baleset"
-    ],
-    "fingerprint": "491fdcfbf9287722cdbbc06804f2f327",
-    "synth_links": [
-      "https://www.kisalfold.hu/helyi-kek-hirek/2026/12/halalos-baleset-m1-es-karolyhaza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.vaol.hu/helyi-kek-hirek/2026/12/halalos-baleset-m1-es?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.kisalfold.hu/2026/12/h39FOBfRZpE1P0Ju1mEKhuh79Emd-DELr0Z7unQ_YwU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMjEvOTI4YjZhMGVhMDA4MDYxMTRjMDE2ZjcxZWJhZGVlZTk2MDExNzc2NTBhYTFhNjRjOGUzMGVmNTFkNTM5NGYwNg.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "VAOL (Vas)",
-        "title": "Két ember életét vesztette az M1-es autópályán történt balesetben",
-        "link": "https://www.vaol.hu/helyi-kek-hirek/2026/12/halalos-baleset-m1-es?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Kisalföld (Győr)",
-        "title": "Két ember életét vesztette az M1-esen történt balesetben Károlyházánál",
-        "link": "https://www.kisalfold.hu/helyi-kek-hirek/2026/12/halalos-baleset-m1-es-karolyhaza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797836902,
-    "title_hu": "Két ember meghalt az M1-es autópályán, Károlyházánál",
-    "lead_hu": "December 19-én, 16 óra 30 perc körül halálos baleset történt az M1-es autópályán, Károlyháza közelében. Egy személyautó hátulról egy előtte haladó járműszerelvénynek ütközött; az autó vezetője és utasa életét vesztette.",
-    "content_hu": "• **A baleset helyszíne és ideje** December 19-én, 16 óra 30 perc körül az M1-es autópályán, Károlyháza magasságában történt a szerencsétlenség.\n\n• **Az ütközés körülményei** A rendőrség közlése szerint egy román honosságú személyautó eddig tisztázatlan okból nekiütközött az előtte haladó járműszerelvény hátuljának.\n\n• **Két halálos áldozat** A személyautó sofőrje és utasa a helyszínen életét vesztette.\n\n• **Forgalomkorlátozás** Az érintett útszakaszon félpályás korlátozás volt érvényben.",
-    "kep_kereses": {
-      "wiki": "Károlyháza",
-      "wiki_en": ""
-    },
     "importance_score": 33.0,
     "top_rank": 65,
     "is_top_hero": false,
@@ -5163,6 +5150,49 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_4e63a93d96",
+    "tags": [
+      "m1-es-autopalya",
+      "karolyhaza",
+      "kozlekedesi-baleset",
+      "halalos-baleset"
+    ],
+    "fingerprint": "491fdcfbf9287722cdbbc06804f2f327",
+    "synth_links": [
+      "https://www.kisalfold.hu/helyi-kek-hirek/2026/12/halalos-baleset-m1-es-karolyhaza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.vaol.hu/helyi-kek-hirek/2026/12/halalos-baleset-m1-es?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.kisalfold.hu/2026/12/h39FOBfRZpE1P0Ju1mEKhuh79Emd-DELr0Z7unQ_YwU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMjEvOTI4YjZhMGVhMDA4MDYxMTRjMDE2ZjcxZWJhZGVlZTk2MDExNzc2NTBhYTFhNjRjOGUzMGVmNTFkNTM5NGYwNg.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "VAOL (Vas)",
+        "title": "Két ember életét vesztette az M1-es autópályán történt balesetben",
+        "link": "https://www.vaol.hu/helyi-kek-hirek/2026/12/halalos-baleset-m1-es?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Kisalföld (Győr)",
+        "title": "Két ember életét vesztette az M1-esen történt balesetben Károlyházánál",
+        "link": "https://www.kisalfold.hu/helyi-kek-hirek/2026/12/halalos-baleset-m1-es-karolyhaza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797836902,
+    "title_hu": "Két ember meghalt az M1-es autópályán, Károlyházánál",
+    "lead_hu": "December 19-én, 16 óra 30 perc körül halálos baleset történt az M1-es autópályán, Károlyháza közelében. Egy személyautó hátulról egy előtte haladó járműszerelvénynek ütközött; az autó vezetője és utasa életét vesztette.",
+    "content_hu": "• **A baleset helyszíne és ideje** December 19-én, 16 óra 30 perc körül az M1-es autópályán, Károlyháza magasságában történt a szerencsétlenség.\n\n• **Az ütközés körülményei** A rendőrség közlése szerint egy román honosságú személyautó eddig tisztázatlan okból nekiütközött az előtte haladó járműszerelvény hátuljának.\n\n• **Két halálos áldozat** A személyautó sofőrje és utasa a helyszínen életét vesztette.\n\n• **Forgalomkorlátozás** Az érintett útszakaszon félpályás korlátozás volt érvényben.",
+    "kep_kereses": {
+      "wiki": "Károlyháza",
+      "wiki_en": ""
+    },
+    "importance_score": 28.0,
+    "top_rank": 101,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_b9a6bba6d1",
     "tags": [
       "szolnok",
@@ -5201,7 +5231,7 @@
       "wiki_en": "Szolnok"
     },
     "importance_score": 28.0,
-    "top_rank": 101,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5244,7 +5274,7 @@
       "wiki_en": "Szolnok"
     },
     "importance_score": 28.0,
-    "top_rank": 102,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5287,7 +5317,7 @@
       "wiki_en": "Hezbollah"
     },
     "importance_score": 25.0,
-    "top_rank": 103,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5330,7 +5360,7 @@
       "wiki_en": "Food and Drug Administration"
     },
     "importance_score": 25.0,
-    "top_rank": 104,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5388,7 +5418,7 @@
       "wiki_en": "Hungarian State Railways"
     },
     "importance_score": 25.0,
-    "top_rank": 105,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5427,7 +5457,7 @@
     "lead_hu": "Vasárnap két autó robbant fel a Teherántól nyugatra fekvő Szafadastban. A balesetben a járművek egyik sofőrje és utasa életét vesztette.",
     "content_hu": "• **Két halálos áldozat** Vasárnap robbanás történt egy furgonban Szafadastban, majd a lángok egy személyautóra is átterjedtek. A két járműhöz kötődő sofőr és utas meghalt.\n\n• **Vizsgálják a robbanás okát** Műszaki szakértők dolgoznak az eset körülményeinek feltárásán, és igazságügyi eljárás is indult.\n\n• **Korábbi iráni vádak** A Reuters felidézte, hogy Irán korábban Izraelt tette felelőssé iráni területen elkövetett, tudósokat és szakértőket célzó gyilkosságokért. A beszámolók nem közöltek bizonyítékot arra, hogy a mostani robbanás ezekhez kapcsolódna.",
     "importance_score": 25.0,
-    "top_rank": 106,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5457,7 +5487,7 @@
     "lead_hu": "Január elején pótolhatják az időjárás miatt elhalasztott helyszíni rekonstrukciót.",
     "content_hu": "Január elején pótolhatják az időjárás miatt elhalasztott helyszíni rekonstrukciót.",
     "importance_score": 25.0,
-    "top_rank": 107,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5500,7 +5530,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 23.0,
-    "top_rank": 108,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5530,7 +5560,7 @@
     "lead_hu": "A szeretet gyertyájának meggyújtásával és ünnepi beszédekkel zárult a vasárnapi Adventi Forgatag.",
     "content_hu": "A szeretet gyertyájának meggyújtásával és ünnepi beszédekkel zárult a vasárnapi Adventi Forgatag.",
     "importance_score": 23.0,
-    "top_rank": 109,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5573,7 +5603,7 @@
       "wiki_en": "United States Senate"
     },
     "importance_score": 23.0,
-    "top_rank": 110,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5616,7 +5646,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 111,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5659,7 +5689,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 112,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5702,7 +5732,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 113,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5741,7 +5771,7 @@
     "lead_hu": "December 21-én lett 80 éves Demjén Ferenc, aki több mint hat évtizede meghatározó szereplője a magyar könnyűzenének. Pályája során több mint 800 dalt jegyzett, és a V’Moto-Rock tagjaként, valamint szólóelőadóként is ismertté vált.",
     "content_hu": "• **December 21-én töltötte be 80. életévét** Demjén Ferenc, akinek pályafutása több mint hat évtizede tart.\n\n• **Több mint 800 dal fűződik a nevéhez**, az Artisjus adatai szerint pedig a Magyarországon legtöbbet játszott tíz dal közül négyet ő jegyez.\n\n• **A V’Moto-Rock 1977-ben alakult meg** Demjén, Lerch István, Menyhárt János és Herpai Sándor részvételével. A zenekar 1988-ban fejezte be működését, majd 2008-ban egy koncertre újra összeállt.\n\n• **A zenekar ismert dalai közé tartozik** a Várj, míg felkel majd a Nap, a Jégszív, az El kell, hogy engedj és a Gyertyák.\n\n• **Demjén dalszerzőként is több előadóval dolgozott együtt**, köztük Katona Klárival, Zoránnal, Kovács Katival és Szűcs Judittal. Filmzenéi közül a Honfoglalás főcímdala, a Kell még egy szó is széles körben ismertté vált.",
     "importance_score": 23.0,
-    "top_rank": 114,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5771,7 +5801,7 @@
     "lead_hu": "Az év első heteiben több alkalommal is karbantartást végez az MBH Bank. Egyes szolgáltatások átmenetileg nem lesznek elérhetők, az azonnali átutalásoknál pedig fennakadások is előfordulhatnak.",
     "content_hu": "Az év első heteiben több alkalommal is karbantartást végez az MBH Bank. Egyes szolgáltatások átmenetileg nem lesznek elérhetők, az azonnali átutalásoknál pedig fennakadások is előfordulhatnak.",
     "importance_score": 23.0,
-    "top_rank": 115,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5810,7 +5840,7 @@
     "lead_hu": "Babócsán vasárnap megdőlt az adott napra vonatkozó országos melegrekord. A HungaroMet előzetes adatai szerint délután már 17,2 Celsius-fokot mértek, későbbi beszámolók pedig 18 fokos értékről szóltak.",
     "content_hu": "• **Új országos rekord született** Babócsán vasárnap: a HungaroMet előzetes mérése délután 17,2 Celsius-fokot mutatott, meghaladva az addigi, 17 fokos csúcsot.\n\n• **A korábbi rekordot Sellyén jegyezték fel** 2019-ben. A Telex beszámolója szerint Babócsán 18 fokot is mértek.\n\n• **Szokatlanul enyhe levegő érkezett a térségbe** egy Afrikától északkelet felé húzódó futóáramlással. A HungaroMet tájékoztatása szerint az áramlás 9–10 kilométeres magasságban, óránként 200–240 kilométeres sebességgel haladt.",
     "importance_score": 20.0,
-    "top_rank": 116,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5853,7 +5883,7 @@
       "wiki_en": "Washington, D.C."
     },
     "importance_score": 20.0,
-    "top_rank": 117,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5891,7 +5921,7 @@
     "lead_hu": "A három független jelölt közül Zsolnin András Pál kapta a legtöbb szavazatot a Magyarkesziben tartott időközi polgármester-választáson. A jogosultak 38,63 százaléka voksolt.",
     "content_hu": "• **Zsolnin András Pál győzelme** A független jelölt 125 szavazattal lett Magyarkeszi új polgármestere. Váradi Balázs 108, Mayer Attila 107 voksot szerzett.\n\n• **Részvétel** A választáson 345-en vettek részt, ami a választópolgárok 38,63 százalékát jelentette.\n\n• **Az időközi voksolás oka** A választást azért tartották meg, mert Csizmazia Sándor, a korábbi polgármester október 7-i hatállyal lemondott tisztségéről.\n\n• **Az eredmény státusza** A TEOL beszámolója szerint a közzététel időpontjában az eredmény még nem volt jogerős, noha a szavazatok feldolgozottsága elérte a 100 százalékot.",
     "importance_score": 20.0,
-    "top_rank": 118,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5930,7 +5960,7 @@
     "lead_hu": "Egy kerepesi család füstszagot érzett, és jelzett a szén-monoxid-érzékelőjük, ezért tűzoltókat hívtak. A ház néhány órával később kigyulladt, és lakhatatlanná vált.",
     "content_hu": "• **Korábbi jelzés** A család kedd délután füstszagot észlelt, a szén-monoxid-érzékelő is riasztott. A helyszínre érkező tűzoltók méréseket végeztek, de nem találtak veszélyre utaló jelet.\n\n• **Tűz a házban** A lángok szerda hajnalban csaptak fel Kerepesen. A katasztrófavédelem szerint elektromos zárlat okozhatta a tüzet.\n\n• **A család nem volt otthon** Az anya, 17 éves fia és 81 éves édesanyja rokonoknál töltötte az éjszakát, így a tűz idején nem tartózkodtak az épületben. Otthonuk lakhatatlanná vált.\n\n• **Segítség a családnak** A helyiek adománygyűjtést indítottak, az önkormányzat pedig konténerekkel segítette az érintetteket.",
     "importance_score": 20.0,
-    "top_rank": 119,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5973,7 +6003,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 120,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6016,7 +6046,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 20.0,
-    "top_rank": 121,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6046,7 +6076,7 @@
     "lead_hu": "Somogyi pedagógus vall arról, miért nehéz kizökkenteni a gyerekeket a kütyük világából karácsonykor.",
     "content_hu": "Somogyi pedagógus vall arról, miért nehéz kizökkenteni a gyerekeket a kütyük világából karácsonykor.",
     "importance_score": 20.0,
-    "top_rank": 122,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6086,7 +6116,7 @@
     "lead_hu": "Magyar Péter karácsonykor Szarajevóban találkozott magyar békefenntartókkal, miután Koszovóba is ellátogatott. A katonai pálya könnyítését és a fiatalok számára vonzóbbá tételét célzó intézkedésekről, valamint a honvédség 2028-as NATO-szerepéről beszélt.",
     "content_hu": "• **Koszovói és szarajevói látogatás** Magyar Péter a honvédelmi miniszterrel és a vezérkari főnökkel vasárnap KC-390-es katonai szállítógéppel utazott a két helyszínre, ahol magyar békefenntartókat keresett fel.\n\n• **A szolgálat feltételei** A kormány jogszabályi és költségvetési eszközökkel támogatná, hogy több fiatal válassza a katonai pályát, és könnyebbé váljon a szolgálat. A honvédelmi miniszter a közeljövőben ismerteti az új honvédelmi törvénycsomagot.\n\n• **NATO-szerep 2028-tól** Magyar Péter a magyar honvédség NATO-n belüli hírnevének erősítését nevezte célnak. 2028-ban magyar parancsnoki év következik, amely a létszám növelésével és nagyobb felelősséggel jár.",
     "importance_score": 20.0,
-    "top_rank": 123,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6116,7 +6146,7 @@
     "lead_hu": "Az Arsenaltól is vereséget szenvedett Mauricio Pochettino csapata....",
     "content_hu": "Az Arsenaltól is vereséget szenvedett Mauricio Pochettino csapata.",
     "importance_score": 20.0,
-    "top_rank": 124,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6159,7 +6189,7 @@
       "wiki_en": "Győr–Sopron–Ebenfurti Vasút"
     },
     "importance_score": 20.0,
-    "top_rank": 125,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6202,7 +6232,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 20.0,
-    "top_rank": 126,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6246,7 +6276,7 @@
       "wiki_en": "Hungary women's national handball team"
     },
     "importance_score": 20.0,
-    "top_rank": 127,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6289,7 +6319,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 20.0,
-    "top_rank": 128,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6332,7 +6362,7 @@
       "wiki_en": "Hungary women's national handball team"
     },
     "importance_score": 20.0,
-    "top_rank": 129,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6362,7 +6392,7 @@
     "lead_hu": "Az októberi felméréshez képest az AUR és a PSD támogatottsága egyaránt egy százalékponttal csökkent, így a két párt közötti különbség továbbra is nyolc százalékpont.",
     "content_hu": "Az októberi felméréshez képest az AUR és a PSD támogatottsága egyaránt egy százalékponttal csökkent, így a két párt közötti különbség továbbra is nyolc százalékpont.",
     "importance_score": 20.0,
-    "top_rank": 130,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6405,7 +6435,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 131,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6435,7 +6465,7 @@
     "lead_hu": "Fényárban úszó traktorok és autók vonultak fel Nagyúton.",
     "content_hu": "Fényárban úszó traktorok és autók vonultak fel Nagyúton.",
     "importance_score": 20.0,
-    "top_rank": 132,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6478,7 +6508,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 133,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6521,7 +6551,7 @@
       "wiki_en": "London"
     },
     "importance_score": 20.0,
-    "top_rank": 134,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6564,7 +6594,7 @@
       "wiki_en": "Győri ETO FC"
     },
     "importance_score": 20.0,
-    "top_rank": 135,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6594,7 +6624,7 @@
     "lead_hu": "Az elmúlt hetekben sorra kerültek nyomás alá még a legnépszerűbb nevek is a tőzsdéken, a hét végére azonban megérkezett a felpattanás a piacokra. Már több olyan részvény is van, amelyben olyan kedvező…",
     "content_hu": "Az elmúlt hetekben sorra kerültek nyomás alá még a legnépszerűbb nevek is a tőzsdéken, a hét végére azonban megérkezett a felpattanás a piacokra. Már több olyan részvény is van, amelyben olyan kedvező, fordulós pontokat lehet azonosítani, amiből nagy, tartós emelkedés kezdődhet.",
     "importance_score": 20.0,
-    "top_rank": 136,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6624,9 +6654,34 @@
     "lead_hu": "A felvétel új részleteket árul el arról, kik búcsúztatták a festőt.",
     "content_hu": "A felvétel új részleteket árul el arról, kik búcsúztatták a festőt.",
     "importance_score": 20.0,
-    "top_rank": 137,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_b7ddfa4bd7",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/azzolin-1024x576.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Senkinek sem kívánja ezt a poklot, online zaklatás miatt lemondott élete első dobogós helyezéséről a francia síző",
+        "link": "https://24.hu/sport/2026/12/21/alpesi-si-online-zaklatas-antoine-azzolin/"
+      }
+    ],
+    "published_at": 1797858392,
+    "title_hu": "Senkinek sem kívánja ezt a poklot, online zaklatás miatt lemondott élete első dobogós helyezéséről a francia síző",
+    "lead_hu": "A zsűri semmit sem vett észre Antoine Azzolin versenyzése során, óvás nem érkezett, ám felbukkant egy videofelvétel. The post Senkinek sem kívánja ezt a poklot, online zaklatás miatt lemondott élete e...",
+    "content_hu": "A zsűri semmit sem vett észre Antoine Azzolin versenyzése során, óvás nem érkezett, ám felbukkant egy videofelvétel. The post Senkinek sem kívánja ezt a poklot, online zaklatás miatt lemondott élete első dobogós helyezéséről a francia síző first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_8be6155c62",
@@ -12223,31 +12278,6 @@
     "title_hu": "Milliárdokat költenek a magyarok sportra és egészségre: mi hajtja a piacot?",
     "lead_hu": "A sporthoz és az egészséghez kapcsolódó kiadások jelentős piacot tartanak fenn Magyarországon, amelyen a szolgáltatók mellett a hazai gyártók is fontos szerepet játszanak.",
     "content_hu": "A sporthoz és az egészséghez kapcsolódó kiadások jelentős piacot tartanak fenn Magyarországon, amelyen a szolgáltatók mellett a hazai gyártók is fontos szerepet játszanak.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_c7047c2df7",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/m/a/r/marha-879263.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "A kormány több milliárdos támogatást utal a kormány egy egész ágazatnak",
-        "link": "https://www.portfolio.hu/gazdasag/20261221/a-kormany-tobb-milliardos-tamogatast-utal-a-kormany-egy-egesz-agazatnak-884973"
-      }
-    ],
-    "published_at": 1797845760,
-    "title_hu": "A kormány több milliárdos támogatást utal a kormány egy egész ágazatnak",
-    "lead_hu": "Év végi pénzügyi segítséget kapnak a szarvasmarhatartók, ugyanis a Magyar Államkincstár ezen a héten megkezdi az átmeneti nemzeti támogatások kifizetését az Agrárstabilizációs Program keretében. A híz…",
-    "content_hu": "Év végi pénzügyi segítséget kapnak a szarvasmarhatartók, ugyanis a Magyar Államkincstár ezen a héten megkezdi az átmeneti nemzeti támogatások kifizetését az Agrárstabilizációs Program keretében. A hízottbika-tartásra 1,8 milliárd, az extenzív szarvasmarhatartásra 1,57 milliárd forint jut, így összesen 3,37 milliárd forint áll rendelkezésre. A két jogcímen több mint 5800 állattartó részesülhet a forrásból, amelyet Bóna Szabolcs agrár- és élelmiszergazdaságért felelős miniszter jelentett be. A támogatás olyan időszakban érkezik, amikor a gazdákat egyszerre sújtják az emelkedő költségek, az aszály okozta takarmányhiány, a piaci bizonytalanság és az állatbetegségek. A cél a gazdaságok működésének és pénzügyi stabilitásának megőrzése.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -26679,81 +26709,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_7c6ea43694",
-    "tags": [
-      "kultura"
-    ],
-    "category": "Kultúra",
-    "image": "https://kep.index.hu/1/0/7298/72988/729887/72988755_5376179_0e37843059bfee4d1ba8204dff5bac6d_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Minden idők legjobb nyitónapját produkálta a Bosszúállók: Doctor Doom ébredése",
-        "link": "https://index.hu/kultur/cinematrix/2026/12/20/bosszuallok-doctor-doom-dune-fil-mozi-bevetel-ebredes-nyitonap/"
-      }
-    ],
-    "published_at": 1797772260,
-    "title_hu": "Minden idők legjobb nyitónapját produkálta a Bosszúállók: Doctor Doom ébredése",
-    "lead_hu": "A Marvel-film a hétvégén a nyári Pókember-film nyitórekordját is megdöntheti.",
-    "content_hu": "A Marvel-film a hétvégén a nyári Pókember-film nyitórekordját is megdöntheti.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_98a1b14238",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.teol.hu/2026/12/IC4ZpFxizHm4HOnKpzwPOmidEndlt_inM4AL33OibsY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC10ZW9sL2ltYWdlcy8yMDI2LzEyLzIwL2NhZDA0MzZkZTVlNWFjMDgyODk5MDUwMGJiM2QwOGJjMGMyODU4OGY3ZmIwNGE0ZjMwMDcxZjM3NjhlNTgyY2M.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "TEOL (Tolna)",
-        "title": "Honfoglalás kori vándorlástól a kézműves vásárig – ingyenes programokkal vár Szekszárd a napforduló idején",
-        "link": "https://www.teol.hu/helyi-kozelet/2026/12/honfoglalas-advent-unnep-karacsony-december-tolna-szekszard?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1797772232,
-    "title_hu": "Honfoglalás kori vándorlástól a kézműves vásárig – ingyenes programokkal vár Szekszárd a napforduló idején",
-    "lead_hu": "Hangolnak az ünnepekre.",
-    "content_hu": "Hangolnak az ünnepekre.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_44e820fb0e",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4aa105ce-7f1a-4c41-9193-c55d4b4b2f68.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HVG - Itthon",
-        "title": "Párduckölykök beoltását lehet figyelemmel kísérni a budapesti állatkertben",
-        "link": "https://hvg.hu/itthon/20261220_parduckolykok-beoltasat-lehet-figyelemmel-kiserni-a-budapesti-allatkertben"
-      }
-    ],
-    "published_at": 1797772057,
-    "title_hu": "Párduckölykök beoltását lehet figyelemmel kísérni a budapesti állatkertben",
-    "lead_hu": "És az is kiderül, hogy a két kispárduc milyen nemű.",
-    "content_hu": "És az is kiderül, hogy a két kispárduc milyen nemű.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_cf7ac02830",
     "tags": [
       "magyar-peter",
@@ -26792,7 +26747,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 40.0,
-    "top_rank": 138,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -26835,7 +26790,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 139,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
