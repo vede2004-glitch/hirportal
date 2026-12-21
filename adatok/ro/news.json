@@ -2873,11 +2873,6 @@
     "title_ro": "Cristian Bușoi: România nu riscă un blackout, dar pot apărea întreruperi locale",
     "lead_ro": "Ministrul Energiei, Cristian Bușoi, afirmă că în prezent nu există factori care să indice riscul unei pene de curent la nivel național în România. Întreruperi izolate pot apărea însă în anumite zone, inclusiv din cauza rețelelor învechite.",
     "content_ro": "• **Nu este estimat un blackout la nivel național:** Cristian Bușoi a declarat la TVR Info că, după discuțiile cu dispeceratul energetic, nu au fost identificate semne sau cauze care să indice o asemenea situație.\n\n• **Sunt posibile întreruperi izolate:** Ministrul a menționat că pot exista pene temporare într-un cartier, într-un oraș mai mic sau într-o zonă urbană, inclusiv ca urmare a unor defecțiuni la rețele vechi.\n\n• **Îngrijorarea din timpul verii nu viza o oprire generală:** Bușoi a amintit că în vară a fost luată în calcul limitarea consumului industrial, însă nici atunci nu se anticipa un blackout național. Măsura de precauție nu a mai fost prelungită.\n\n• **Echipe pregătite pentru sărbători:** Ministrul a spus că, în perioada sărbătorilor, vor fi disponibile echipe gata să intervină dacă apar probleme.",
-    "kep_kereses": {
-      "wiki": "Cristian Bușoi",
-      "wiki_en": "Cristian Bușoi",
-      "probak": 2
-    },
     "importance_score": 45.0,
     "top_rank": 37,
     "is_top_hero": false,
@@ -3244,45 +3239,58 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_68fa067bcc",
+    "group_id": "group_63724b72c2",
     "tags": [
-      "kozlekedesi-baleset",
-      "dn1",
-      "nagyszeben",
-      "teherauto"
+      "gijon",
+      "spanyolorszag",
+      "elektromos-autok",
+      "byd",
+      "vihar"
     ],
-    "fingerprint": "90cb2acc567c1392f9f6e20b93a02359",
+    "fingerprint": "987bf734bbf49d17f9c06fed5c3d1d22",
     "synth_links": [
-      "https://adevarul.ro/stiri-interne/evenimente/accident-grav-pe-dn-1-doua-tir-uri-s-au-ciocnit-2580659.html",
-      "https://www.mediafax.ro/social/doua-tir-uri-s-au-ciocnit-pe-dn-1-trafic-complet-blocat-intre-sibiu-si-brasov-23863621"
+      "https://adevarul.ro/stiri-externe/europa/sute-de-masini-electrice-abia-sosite-din-china-2580616.html",
+      "https://stirileprotv.ro/stiri/international/sute-de-masini-electrice-chinezesti-cuprinse-de-flacari-in-portul-gijon-din-spania-in-urma-unei-furtuni-puternice-video.html",
+      "https://www.digi24.ro/stiri/externe/sute-de-masini-electrice-au-luat-foc-intr-un-port-din-spania-un-dezastru-de-milioane-de-euro-4088567",
+      "https://www.news.ro/externe/sute-de-masini-electrice-chinezesti-au-luat-foc-in-portul-din-gijon-spania-video-1922403720562026121923072910"
     ],
     "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/7641405-mediafax_foto-alex_nicodim-1024x683.jpg",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIwJTJGMzEzNzM4N18zMTM3/Mzg3X3Byb2ZpbWVkaWEtMTExMDIyMDM3/NC5qcGcmaGFzaD0wOTZmYzRiZmYxMTg1NmQwMzY5YzllZjUyZTYwZjhlZA==.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 2,
+    "sources_count": 4,
     "sources": [
       {
         "source": "Adevărul",
-        "title": "Accident grav pe DN 1. Două TIR-uri s-au ciocnit, iar traficul între Sibiu și Brașov este complet blocat",
-        "link": "https://adevarul.ro/stiri-interne/evenimente/accident-grav-pe-dn-1-doua-tir-uri-s-au-ciocnit-2580659.html"
+        "title": "Sute de mașini electrice abia sosite din China, avariate de furtună și de un incendiu într-un port din Spania",
+        "link": "https://adevarul.ro/stiri-externe/europa/sute-de-masini-electrice-abia-sosite-din-china-2580616.html"
       },
       {
-        "source": "Mediafax",
-        "title": "Două TIR-uri s-au ciocnit pe DN 1. Trafic complet blocat între Sibiu și Brașov",
-        "link": "https://www.mediafax.ro/social/doua-tir-uri-s-au-ciocnit-pe-dn-1-trafic-complet-blocat-intre-sibiu-si-brasov-23863621"
+        "source": "Digi24",
+        "title": "Sute de mașini electrice au luat foc într-un port din Spania. Un dezastru de milioane de euro",
+        "link": "https://www.digi24.ro/stiri/externe/sute-de-masini-electrice-au-luat-foc-intr-un-port-din-spania-un-dezastru-de-milioane-de-euro-4088567"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Sute de mașini electrice chinezești, cuprinse de flăcări în portul Gijon din Spania, în urma unei furtuni puternice. VIDEO",
+        "link": "https://stirileprotv.ro/stiri/international/sute-de-masini-electrice-chinezesti-cuprinse-de-flacari-in-portul-gijon-din-spania-in-urma-unei-furtuni-puternice-video.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Sute de maşini electrice chinezeşti au luat foc în portul din Gijon (Spania) - VIDEO",
+        "link": "https://www.news.ro/externe/sute-de-masini-electrice-chinezesti-au-luat-foc-in-portul-din-gijon-spania-video-1922403720562026121923072910"
       }
     ],
-    "published_at": 1797826361,
-    "title_hu": "Két kamion ütközött a DN1-es úton, egy utast kórházba vittek",
-    "lead_hu": "Két nyerges vontató karambolozott a DN1-es úton, Nagyszeben és Brassó között. Az egyik kamion 49 éves utasa megsérült, a baleset idején az út mindkét irányban le volt zárva.",
-    "content_hu": "• **Két kamion karambolozott:** A nagyszebeni rendőrség előzetes adatai szerint a Nagyszeben felé tartó jármű 43 éves, külföldi sofőrje elveszíthette uralmát a kamion felett, amely áttért a szembejövő sávba, és összeütközött egy másik nyerges vontatóval.\n\n• **Egy utas megsérült:** A másik kamion 49 éves, Prahova megyei utasát fejsérüléssel és mellkasi traumával szállították kórházba. Először Viktória kórházába vitték, majd SMURD-egység szállította tovább a nagyszebeni sürgősségi osztályra.\n\n• **A sofőrök nem kértek kórházi ellátást:** A balesetben érintett két járművezető visszautasította a kórházba szállítást. A mentésben tűzoltók, SMURD-egységek és a megyei mentőszolgálat is részt vett.\n\n• **Mindkét irányban állt a forgalom:** A rendőrség legutóbbi tájékoztatásakor a közlekedés továbbra is szünetelt a DN1-es úton. A hatóságok vizsgálják a baleset körülményeit.",
-    "title_ro": "Două TIR-uri s-au ciocnit pe DN 1; un pasager a ajuns la spital",
-    "lead_ro": "Două autocamioane au fost implicate într-un accident pe DN 1, între Sibiu și Brașov. Un pasager de 49 de ani a fost rănit, iar la ultima informare circulația era oprită în ambele sensuri.",
-    "content_ro": "• **Două autocamioane s-au ciocnit:** Potrivit primelor date ale poliției sibiene, un șofer străin, în vârstă de 43 de ani, care se deplasa spre Sibiu, ar fi pierdut controlul TIR-ului și ar fi ajuns pe contrasens, unde s-a lovit de un alt autocamion.\n\n• **Un pasager a fost rănit:** Bărbatul de 49 de ani, pasager în cel de-al doilea TIR și din județul Prahova, a suferit leziuni la cap și la torace. A fost dus mai întâi la spitalul din Victoria, apoi un echipaj SMURD l-a transferat la Unitatea de Primiri Urgențe din Sibiu.\n\n• **Șoferii au refuzat transportul la spital:** Cei doi conducători auto nu au solicitat să fie duși la spital. La intervenție au participat pompieri, echipaje SMURD și o ambulanță a serviciului județean.\n\n• **Traficul era blocat pe ambele sensuri:** La ultima informare a poliției, circulația pe DN 1 era în continuare oprită în ambele direcții. Polițiștii cercetează împrejurările accidentului.",
+    "published_at": 1797790401,
+    "title_hu": "BYD-elektromos autókat rongált meg a vihar a gijóni kikötőben",
+    "lead_hu": "Vihar és tűz okozott károkat a spanyolországi Gijón kikötőjében tárolt elektromos autókban. A járművek között több ezer, Európába szánt BYD is volt; a kikötői összesítés mintegy 320 érintett autóról szólt.",
+    "content_hu": "• **Mintegy 320 autó érintett:** A kikötői hatóságok összesítése szerint körülbelül ennyi járműben keletkezett kár a vihar és a tűz miatt. A News.ro korábbi becslése még 250, közvetlenül a tűz által érintett autóról és további mintegy száz károsodott járműről szólt.\n\n• **BYD-ket tároltak a területen:** A kikötő bővítésére kijelölt részen több ezer, kínai BYD elektromos autó várt arra, hogy európai célállomásokra szállítsák.\n\n• **A tengervíz elérte a járműveket:** A lángok a Romualdo Alvargonzález rakpart közelében, egy autókat tároló terminálon csaptak fel. A tűz pontos műszaki okát vizsgálják; a lítiumion-akkumulátorokat érő sós víz rövidzárlatot és heves kémiai reakciókat válthat ki.\n\n• **Akár 12 méteres hullámok is voltak:** A Diane vihar vörös riasztás mellett érte el a térséget. A hullámzás több autót elmozdított, és megrongálta a kikötő északi védművét, amelyből mintegy 60 méternyi beton mellvéd szakadt le.\n\n• **Hajnali fél négy körül kezdődött a tűzoltás:** Gijónból és Asztúriából érkezett tűzoltók, valamint rendőrök és kikötői hatósági munkatársak vettek részt a beavatkozásban. A területet lezárták, a munkát a lángokkal együtt járó mérgező füstfelhő is nehezítette.\n\n• **Nem sérült meg senki:** A tüzet megfékezték, az Asztúriai regionális kormány pedig ideiglenesen elrendelte, majd feloldotta a Gijónra vonatkozó veszélyhelyzeti intézkedéseket. A károk pénzben kifejezett értékét nem közölték.",
+    "title_ro": "Furtuna a avariat mașini electrice BYD în portul Gijón",
+    "lead_ro": "Furtuna și incendiul au afectat vehicule electrice depozitate în portul Gijón, din Spania. Printre acestea se aflau mii de automobile BYD destinate pieței europene, iar autoritățile portuare au estimat că aproximativ 320 de mașini au fost avariate.",
+    "content_ro": "• **Au fost afectate aproximativ 320 de mașini:** Potrivit bilanțului autorităților portuare, furtuna și incendiul au avariat circa 320 de vehicule. O estimare anterioară publicată de News.ro indica 250 de mașini afectate direct de foc și aproximativ o sută de alte vehicule avariate.\n\n• **În zonă erau depozitate automobile BYD:** Mii de mașini electrice chinezești ale producătorului BYD se aflau pe terenul destinat extinderii portului, în așteptarea distribuirii lor în Europa.\n\n• **Apa mării a ajuns la vehicule:** Incendiul a izbucnit în apropierea cheiului Romualdo Alvargonzález, într-un terminal unde erau păstrate mașini. Cauza tehnică exactă este investigată; apa sărată ajunsă la bateriile litiu-ion poate provoca scurtcircuite și reacții chimice violente.\n\n• **Valurile au putut atinge 12 metri:** Furtuna Diane a adus în regiune o avertizare de cod roșu. Valurile au deplasat mai multe mașini și au avariat protecția nordică a portului, desprinzând aproximativ 60 de metri de parapet de beton.\n\n• **Intervenția a început în jurul orei 3:30:** La operațiune au participat pompieri din Gijón și Asturias, polițiști și reprezentanți ai autorităților portuare. Accesul în zonă a fost restricționat, iar norul toxic format în timpul incendiului a îngreunat intervenția.\n\n• **Nu au fost raportate victime:** Incendiul a fost stins, iar guvernul regional din Asturias a activat temporar și apoi a ridicat măsurile de urgență pentru Gijón. Valoarea pagubelor nu a fost făcută publică.",
     "kep_kereses": {
-      "wiki": "Nagyszeben",
-      "wiki_en": "Sibiu"
+      "wiki": "Gijón",
+      "wiki_en": "Gijón"
     },
     "importance_score": 40.0,
     "top_rank": 45,
@@ -4028,6 +4036,39 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_5ca3dd6580",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Fenomenul „Dunesday” doboară recordul box office-ului american. Încasări de 465 de milioane de dolari",
+        "link": "https://www.mediafax.ro/stirile-zilei/fenomenul-dunesday-doboara-recordul-box-office-ului-american-incasari-de-465-de-milioane-de-dolari-23863684"
+      },
+      {
+        "source": "News.ro",
+        "title": "Box office - „Avengers: Doomsday” a doborât recordurile la lansare, cu încasări de 365 de milioane de dolari/ „Dune 3” a debutat cu venituri de 78 de milioane de dolari/ VIDEO",
+        "link": "https://www.news.ro/entertainment/box-office-avengers-doomsday-a-doborat-recordurile-la-lansare-cu-incasari-de-365-de-milioane-de-dolari-dune-3-a-debutat-cu-venituri-de-78-de-milioane-de-dolari-video-1922401421132026120923073946"
+      }
+    ],
+    "published_at": 1797834720,
+    "title_hu": "Fenomenul „Dunesday” doboară recordul box office-ului american. Încasări de 465 de milioane de dolari",
+    "lead_hu": "Lansările simultane ale filmelor „Avengers: Doomsday” și „Dune: Part Three” au generat cel mai profitabil weekend din istoria box office-ului nord-american, cu vânzări totale de bilete de 465 de milio…",
+    "content_hu": "Lansările simultane ale filmelor „Avengers: Doomsday” și „Dune: Part Three” au generat cel mai profitabil weekend din istoria box office-ului nord-american, cu vânzări totale de bilete de 465 de milioane de dolari, într-un eveniment cinematografic supranumit de fani „Dunesday”.",
+    "title_ro": "Fenomenul „Dunesday” doboară recordul box office-ului american. Încasări de 465 de milioane de dolari",
+    "lead_ro": "Lansările simultane ale filmelor „Avengers: Doomsday” și „Dune: Part Three” au generat cel mai profitabil weekend din istoria box office-ului nord-american, cu vânzări totale de bilete de 465 de milio…",
+    "content_ro": "Lansările simultane ale filmelor „Avengers: Doomsday” și „Dune: Part Three” au generat cel mai profitabil weekend din istoria box office-ului nord-american, cu vânzări totale de bilete de 465 de milioane de dolari, într-un eveniment cinematografic supranumit de fani „Dunesday”.",
+    "importance_score": 35.0,
+    "top_rank": 60,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_e639b25d2e",
     "tags": [
       "mcdonalds",
@@ -4069,7 +4110,7 @@
       "wiki_en": "McDonald's"
     },
     "importance_score": 35.0,
-    "top_rank": 60,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4115,7 +4156,7 @@
       "wiki_en": "Alphabet Inc."
     },
     "importance_score": 35.0,
-    "top_rank": 61,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4148,7 +4189,7 @@
     "lead_ro": "Liderul rus Vladimir Putin l-a avertizat pe președintele SUA, Donald Trump, că participarea sa la summitul G20 ar putea avea consecințe neplăcute pentru liderul de la Casa Albă, a declarat purtătorul …",
     "content_ro": "Liderul rus Vladimir Putin l-a avertizat pe președintele SUA, Donald Trump, că participarea sa la summitul G20 ar putea avea consecințe neplăcute pentru liderul de la Casa Albă, a declarat purtătorul de cuvânt al Kremlinului, Dmitri Peskov, relatează RBC-Ukraine.",
     "importance_score": 35.0,
-    "top_rank": 62,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4181,7 +4222,7 @@
     "lead_ro": "Fostul cleric s-a adresat ulterior Curții de Apel București, unde a deschis un proces împotriva Guvernului României. Pe 19 mai 2026, instanța i-a anulat cererea pentru că nu îndeplinea condițiile prev…",
     "content_ro": "Fostul cleric s-a adresat ulterior Curții de Apel București, unde a deschis un proces împotriva Guvernului României. Pe 19 mai 2026, instanța i-a anulat cererea pentru că nu îndeplinea condițiile prevăzute de lege.",
     "importance_score": 35.0,
-    "top_rank": 63,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4227,7 +4268,40 @@
       "wiki_en": "CS Universitatea Craiova"
     },
     "importance_score": 35.0,
-    "top_rank": 64,
+    "top_rank": 65,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_33cfcb0c1c",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.g4media.ro/wp-content/uploads/2026/07/f-16romania_prf.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "Ambasadorul SUA la NATO, reacție după ce trei nave comerciale au fost lovite de drone în largul României și un avion F-16 a doborât o dronă în spațiul aerian național: „Aceste incidente trebuie să înceteze. America este alături de România”",
+        "link": "https://www.g4media.ro/ambasadorul-sua-la-nato-reactie-dupa-ce-trei-nave-comerciale-au-fost-lovite-de-drone-in-largul-romaniei-si-un-avion-f-16-a-doborat-o-drona-in-spatiul-aerian-national-aceste-incidente-trebui.html"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "F-16 românești au doborât o dronă intrată în spațiul aerian al României; trei nave au fost lovite lângă Sulina",
+        "link": "https://www.sfin.ro/drona-doborata-de-f16-2/"
+      }
+    ],
+    "published_at": 1797833075,
+    "title_hu": "Ambasadorul SUA la NATO, reacție după ce trei nave comerciale au fost lovite de drone în largul României și un avion F-16 a doborât o dronă în spațiul aerian național: „Aceste incidente trebuie să înceteze. America este alături de România”",
+    "lead_hu": "Ambasadorul Statele Unite ale Americii la NATO a transmis duminică un mesaj de sprijin ferm pentru România și aliații NATO după ce, în cursul acestui weekend, trei nave comerciale au fost lovite de dr…",
+    "content_hu": "Ambasadorul Statele Unite ale Americii la NATO a transmis duminică un mesaj de sprijin ferm pentru România și aliații NATO după ce, în cursul acestui weekend, trei nave comerciale au fost lovite de drone în largul coastelor românești, iar o dronă care a pătruns în spațiul aerian al României a fost doborâtă de avioane F-16 […] © G4Media.ro.",
+    "title_ro": "Ambasadorul SUA la NATO, reacție după ce trei nave comerciale au fost lovite de drone în largul României și un avion F-16 a doborât o dronă în spațiul aerian național: „Aceste incidente trebuie să înceteze. America este alături de România”",
+    "lead_ro": "Ambasadorul Statele Unite ale Americii la NATO a transmis duminică un mesaj de sprijin ferm pentru România și aliații NATO după ce, în cursul acestui weekend, trei nave comerciale au fost lovite de dr…",
+    "content_ro": "Ambasadorul Statele Unite ale Americii la NATO a transmis duminică un mesaj de sprijin ferm pentru România și aliații NATO după ce, în cursul acestui weekend, trei nave comerciale au fost lovite de drone în largul coastelor românești, iar o dronă care a pătruns în spațiul aerian al României a fost doborâtă de avioane F-16 […] © G4Media.ro.",
+    "importance_score": 35.0,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4273,7 +4347,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 65,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4306,7 +4380,7 @@
     "lead_ro": "Cu doar câteva zile înainte de Crăciun, românii se pregătesc să facă ultimele cumpărături pentru masa de sărbători. Printre produsele tradiționale căutate în această perioadă se numără și cârnații de …",
     "content_ro": "Cu doar câteva zile înainte de Crăciun, românii se pregătesc să facă ultimele cumpărături pentru masa de sărbători. Printre produsele tradiționale căutate în această perioadă se numără și cârnații de porc, care se vând în magazine la prețuri diferite, în funcție de sortiment și producător. Pregătirile pentru masa de Crăciun sunt în plină desfășurare, iar […]",
     "importance_score": 35.0,
-    "top_rank": 66,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4352,7 +4426,7 @@
       "wiki_en": "Cristian Bușoi"
     },
     "importance_score": 35.0,
-    "top_rank": 67,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4399,7 +4473,7 @@
       "wiki_en": "Cristian Bușoi"
     },
     "importance_score": 35.0,
-    "top_rank": 68,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4445,7 +4519,7 @@
       "wiki_en": "Romanian Revolution"
     },
     "importance_score": 35.0,
-    "top_rank": 69,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4491,7 +4565,7 @@
       "wiki_en": "Elton John"
     },
     "importance_score": 35.0,
-    "top_rank": 70,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4537,7 +4611,7 @@
       "wiki_en": "SpaceX"
     },
     "importance_score": 35.0,
-    "top_rank": 71,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4590,7 +4664,53 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 35.0,
-    "top_rank": 72,
+    "top_rank": 74,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_68fa067bcc",
+    "tags": [
+      "kozlekedesi-baleset",
+      "dn1",
+      "nagyszeben",
+      "teherauto"
+    ],
+    "fingerprint": "90cb2acc567c1392f9f6e20b93a02359",
+    "synth_links": [
+      "https://adevarul.ro/stiri-interne/evenimente/accident-grav-pe-dn-1-doua-tir-uri-s-au-ciocnit-2580659.html",
+      "https://www.mediafax.ro/social/doua-tir-uri-s-au-ciocnit-pe-dn-1-trafic-complet-blocat-intre-sibiu-si-brasov-23863621"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/7641405-mediafax_foto-alex_nicodim-1024x683.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Accident grav pe DN 1. Două TIR-uri s-au ciocnit, iar traficul între Sibiu și Brașov este complet blocat",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/accident-grav-pe-dn-1-doua-tir-uri-s-au-ciocnit-2580659.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Două TIR-uri s-au ciocnit pe DN 1. Trafic complet blocat între Sibiu și Brașov",
+        "link": "https://www.mediafax.ro/social/doua-tir-uri-s-au-ciocnit-pe-dn-1-trafic-complet-blocat-intre-sibiu-si-brasov-23863621"
+      }
+    ],
+    "published_at": 1797826361,
+    "title_hu": "Két kamion ütközött a DN1-es úton, egy utast kórházba vittek",
+    "lead_hu": "Két nyerges vontató karambolozott a DN1-es úton, Nagyszeben és Brassó között. Az egyik kamion 49 éves utasa megsérült, a baleset idején az út mindkét irányban le volt zárva.",
+    "content_hu": "• **Két kamion karambolozott:** A nagyszebeni rendőrség előzetes adatai szerint a Nagyszeben felé tartó jármű 43 éves, külföldi sofőrje elveszíthette uralmát a kamion felett, amely áttért a szembejövő sávba, és összeütközött egy másik nyerges vontatóval.\n\n• **Egy utas megsérült:** A másik kamion 49 éves, Prahova megyei utasát fejsérüléssel és mellkasi traumával szállították kórházba. Először Viktória kórházába vitték, majd SMURD-egység szállította tovább a nagyszebeni sürgősségi osztályra.\n\n• **A sofőrök nem kértek kórházi ellátást:** A balesetben érintett két járművezető visszautasította a kórházba szállítást. A mentésben tűzoltók, SMURD-egységek és a megyei mentőszolgálat is részt vett.\n\n• **Mindkét irányban állt a forgalom:** A rendőrség legutóbbi tájékoztatásakor a közlekedés továbbra is szünetelt a DN1-es úton. A hatóságok vizsgálják a baleset körülményeit.",
+    "title_ro": "Două TIR-uri s-au ciocnit pe DN 1; un pasager a ajuns la spital",
+    "lead_ro": "Două autocamioane au fost implicate într-un accident pe DN 1, între Sibiu și Brașov. Un pasager de 49 de ani a fost rănit, iar la ultima informare circulația era oprită în ambele sensuri.",
+    "content_ro": "• **Două autocamioane s-au ciocnit:** Potrivit primelor date ale poliției sibiene, un șofer străin, în vârstă de 43 de ani, care se deplasa spre Sibiu, ar fi pierdut controlul TIR-ului și ar fi ajuns pe contrasens, unde s-a lovit de un alt autocamion.\n\n• **Un pasager a fost rănit:** Bărbatul de 49 de ani, pasager în cel de-al doilea TIR și din județul Prahova, a suferit leziuni la cap și la torace. A fost dus mai întâi la spitalul din Victoria, apoi un echipaj SMURD l-a transferat la Unitatea de Primiri Urgențe din Sibiu.\n\n• **Șoferii au refuzat transportul la spital:** Cei doi conducători auto nu au solicitat să fie duși la spital. La intervenție au participat pompieri, echipaje SMURD și o ambulanță a serviciului județean.\n\n• **Traficul era blocat pe ambele sensuri:** La ultima informare a poliției, circulația pe DN 1 era în continuare oprită în ambele direcții. Polițiștii cercetează împrejurările accidentului.",
+    "kep_kereses": {
+      "wiki": "Nagyszeben",
+      "wiki_en": "Sibiu"
+    },
+    "importance_score": 33.0,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4643,7 +4763,7 @@
       "wiki_en": "Manchester United F.C."
     },
     "importance_score": 30.0,
-    "top_rank": 73,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4696,7 +4816,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 74,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4748,7 +4868,7 @@
       "wiki_en": "United States Senate"
     },
     "importance_score": 30.0,
-    "top_rank": 75,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4800,7 +4920,7 @@
       "wiki_en": "FC Universitatea Cluj"
     },
     "importance_score": 30.0,
-    "top_rank": 76,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4852,7 +4972,7 @@
       "wiki_en": "Andrei Rațiu"
     },
     "importance_score": 30.0,
-    "top_rank": 77,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4905,7 +5025,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 78,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4957,7 +5077,7 @@
       "wiki_en": "Binance"
     },
     "importance_score": 30.0,
-    "top_rank": 79,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5009,7 +5129,7 @@
       "wiki_en": "University of Bucharest"
     },
     "importance_score": 30.0,
-    "top_rank": 80,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5061,7 +5181,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 81,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5113,7 +5233,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 82,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5165,7 +5285,7 @@
       "wiki_en": "Volodymyr Zelenskyy"
     },
     "importance_score": 30.0,
-    "top_rank": 83,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5217,7 +5337,7 @@
       "wiki_en": "António Guterres"
     },
     "importance_score": 30.0,
-    "top_rank": 84,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5269,7 +5389,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 30.0,
-    "top_rank": 85,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5315,7 +5435,7 @@
       "wiki_en": "Crédit Mutuel Arkéa"
     },
     "importance_score": 28.0,
-    "top_rank": 86,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5361,7 +5481,7 @@
       "wiki_en": "Netherlands"
     },
     "importance_score": 28.0,
-    "top_rank": 87,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5407,7 +5527,7 @@
       "wiki_en": "Ilie Bolojan"
     },
     "importance_score": 28.0,
-    "top_rank": 88,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5452,8 +5572,8 @@
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 28.0,
-    "top_rank": 89,
+    "importance_score": 25.0,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5499,7 +5619,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 90,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5545,7 +5665,7 @@
       "wiki_en": "Bucharest"
     },
     "importance_score": 25.0,
-    "top_rank": 91,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5592,7 +5712,7 @@
       "wiki_en": "United Kingdom"
     },
     "importance_score": 25.0,
-    "top_rank": 92,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5638,7 +5758,7 @@
       "wiki_en": "Gadi Eizenkot"
     },
     "importance_score": 25.0,
-    "top_rank": 93,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5685,7 +5805,7 @@
       "wiki_en": "Alexandru Nazare"
     },
     "importance_score": 25.0,
-    "top_rank": 94,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5731,7 +5851,7 @@
       "wiki_en": "Andy Burnham"
     },
     "importance_score": 25.0,
-    "top_rank": 95,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5773,7 +5893,7 @@
     "lead_ro": "Între 21 decembrie 1941 și 8 ianuarie 1942, la Bogdanovca, în Transnistria aflată sub administrație românească, a avut loc un masacru al evreilor. Numărul victimelor este estimat la cel puțin 48.000, iar unele surse indică până la 56.000 de morți.",
     "content_ro": "• **Între 21 decembrie 1941 și 8 ianuarie 1942**, la Bogdanovca, în Transnistria, au fost uciși în masă evrei.\n\n• **Cel puțin 48.000 de victime** au murit în masacru; raportul Comisiei Internaționale pentru Studierea Holocaustului în România indică aproximativ 48.000, iar memorialul Yad Vashem estimează 56.000.",
     "importance_score": 23.0,
-    "top_rank": 96,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5806,7 +5926,7 @@
     "lead_ro": "Guvernul PSD/Luca Niculescu se grăbeşte să adopte bugetul de stat consolidat până la finalul anului, bazându-se pe o creştere economică de 1,9-2% în valoare reală şi o creştere în valoare nominală la …",
     "content_ro": "Guvernul PSD/Luca Niculescu se grăbeşte să adopte bugetul de stat consolidat până la finalul anului, bazându-se pe o creştere economică de 1,9-2% în valoare reală şi o creştere în valoare nominală la nivel de PIB de peste 7%, ceea ce i-ar permite să împartă mai mulţi bani.",
     "importance_score": 23.0,
-    "top_rank": 97,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5839,7 +5959,7 @@
     "lead_ro": "Cum ajunge un producător de carne de pasăre să inves­teas­că 200 mil. euro într-o fabrică de hrană pentru animale de companie? Pentru Ioan Popa, antreprenorul care a pus bazele Transavia în urmă cu 35…",
     "content_ro": "Cum ajunge un producător de carne de pasăre să inves­teas­că 200 mil. euro într-o fabrică de hrană pentru animale de companie? Pentru Ioan Popa, antreprenorul care a pus bazele Transavia în urmă cu 35 de ani, răspunsul ţine de strategia pe care a construit întreaga afacere, aceea de a valorifica cât mai eficient ceea ce produce şi de a păstra, prin integrarea pe verticală, cât mai mult din valoarea adăugată în interiorul companiei.",
     "importance_score": 23.0,
-    "top_rank": 98,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5881,7 +6001,7 @@
     "lead_ro": "Real Madrid a câștigat cu 3-0 în deplasare, împotriva lui Deportivo La Coruna, în etapa a 17-a din La Liga. Kylian Mbappé a înscris de două ori, iar Jude Bellingham a stabilit scorul final.",
     "content_ro": "• **Rezultatul meciului** Real Madrid s-a impus cu 3-0 în fața lui Deportivo La Coruna, pe stadionul Riazor, într-o partidă din etapa a 17-a a campionatului spaniol.\n\n• **Golurile lui Kylian Mbappé** Atacantul francez a deschis scorul din penalty în minutul 20 și a mai înscris o dată după pauză.\n\n• **Reușita lui Jude Bellingham** Mijlocașul englez a marcat în partea finală a partidei și a stabilit scorul de 3-0.\n\n• **Situația în clasament** După victorie, Real Madrid avea 43 de puncte și ocupa locul al doilea, la opt puncte de liderul FC Barcelona. Deportivo se afla pe poziția a 13-a, cu 19 puncte.",
     "importance_score": 23.0,
-    "top_rank": 99,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5927,7 +6047,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 100,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5973,7 +6093,7 @@
       "wiki_en": "Russia"
     },
     "importance_score": 23.0,
-    "top_rank": 101,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6015,7 +6135,7 @@
     "lead_ro": "Ministrul Sănătății, Alexandru Rogobete, a prezentat proiecte de parteneriat public-privat care ar putea reduce costurile cu energia electrică ale spitalelor. Investitorii privați ar urma să instaleze baterii de stocare, iar economiile ar putea ajunge, potrivit exemplelor prezentate, la 40–50%.",
     "content_ro": "• **Stocarea energiei în spitale** Investitorii privați ar putea instala baterii care să ajute unitățile sanitare să-și reducă cheltuielile cu energia electrică.\n\n• **Cum ar funcționa sistemul** Spitalele ar utiliza energia din rețea în perioadele cu prețuri mici, iar când tarifele cresc ar apela la electricitatea păstrată în baterii.\n\n• **Economii de până la 40–50%** Rogobete a menționat acest potențial de reducere a costurilor pe baza unor exemple prezentate la Washington.\n\n• **Propuneri din partea investitorilor** Ministerul Sănătății intenționează să lanseze în săptămâna următoare un concurs de idei pentru a identifica proiectele propuse de investitorii interesați.",
     "importance_score": 23.0,
-    "top_rank": 102,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6061,7 +6181,7 @@
       "wiki_en": "China"
     },
     "importance_score": 23.0,
-    "top_rank": 103,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6094,7 +6214,7 @@
     "lead_ro": "Vestea morții fetiței de numai 6 ani, lovită miercuri de o mașină pe trecerea de pietoni de lângă Școala Gimnazială „Nicolae Bălcescu” din Nagyvárad, a îndurerat comunitatea locală. Duminică seară, ma…",
     "content_ro": "Vestea morții fetiței de numai 6 ani, lovită miercuri de o mașină pe trecerea de pietoni de lângă Școala Gimnazială „Nicolae Bălcescu” din Nagyvárad, a îndurerat comunitatea locală. Duminică seară, mai mulți orădeni au venit la locul accidentului, unde au aprins lumânări și au depus flori în memoria copilei.",
     "importance_score": 23.0,
-    "top_rank": 104,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6140,7 +6260,7 @@
       "wiki_en": "Călin Georgescu"
     },
     "importance_score": 23.0,
-    "top_rank": 105,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6186,7 +6306,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 106,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6233,7 +6353,7 @@
       "wiki_en": "United States Senate"
     },
     "importance_score": 23.0,
-    "top_rank": 107,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6265,8 +6385,8 @@
     "title_ro": "A fost penalty la Dinamo - Rapid în minutul 9? Verdictul specialistului în arbitraj",
     "lead_ro": "Florin Prunea și Cristi Săpunaru s-au contrat la pauza meciului Dinamo - Rapid, meci din etapa #20 a Superligii, asupra fazei din minutul 9, la care „câinii” au cerut penalty. Specialistul în arbitraj…",
     "content_ro": "Florin Prunea și Cristi Săpunaru s-au contrat la pauza meciului Dinamo - Rapid, meci din etapa #20 a Superligii, asupra fazei din minutul 9, la care „câinii” au cerut penalty. Specialistul în arbitraj contactat de GSP s-a pronunțat. În startul primei reprize Dean Zandbergen a încercat să devieze o minge în centrul careului, iar balonul a atins mâna lui Denis Ciobotariu. ...",
-    "importance_score": 23.0,
-    "top_rank": 108,
+    "importance_score": 20.0,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6311,8 +6431,8 @@
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 23.0,
-    "top_rank": 109,
+    "importance_score": 20.0,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6358,7 +6478,7 @@
       "wiki_en": "Volodymyr Zelenskyy"
     },
     "importance_score": 20.0,
-    "top_rank": 110,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6404,7 +6524,7 @@
       "wiki_en": "Sistine Chapel"
     },
     "importance_score": 20.0,
-    "top_rank": 111,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6450,7 +6570,7 @@
       "wiki_en": "France women's national handball team"
     },
     "importance_score": 20.0,
-    "top_rank": 112,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6496,7 +6616,7 @@
       "wiki_en": "Korntal-Münchingen"
     },
     "importance_score": 20.0,
-    "top_rank": 113,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6542,7 +6662,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 114,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6588,7 +6708,7 @@
       "wiki_en": "U-BT Cluj-Napoca"
     },
     "importance_score": 20.0,
-    "top_rank": 115,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6634,7 +6754,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 116,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6680,7 +6800,7 @@
       "wiki_en": "Teleorman County"
     },
     "importance_score": 20.0,
-    "top_rank": 117,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6726,7 +6846,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 118,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6772,7 +6892,7 @@
       "wiki_en": "Alexandru Chipciu"
     },
     "importance_score": 20.0,
-    "top_rank": 119,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6819,7 +6939,7 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 20.0,
-    "top_rank": 120,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6861,7 +6981,7 @@
     "lead_ro": "Kylie Minogue a reînregistrat piesa „XMAS” alături de un cor de copii, iar veniturile obținute vor fi donate organizației de terapie prin muzică Nordoff and Robbins. Cântăreața nu se așteaptă ca melodia să ajungă din nou pe primul loc în clasamentul britanic de Crăciun.",
     "content_ro": "• **Înregistrare în scop caritabil** Kylie Minogue a realizat o nouă versiune a piesei „XMAS” împreună cu tinerii cântăreți din Capital Children's Choir. Încasările vor reveni organizației Nordoff and Robbins, care oferă terapie prin muzică.\n\n• **Aranjament construit în jurul corului de copii** Noua variantă are o atmosferă mai reținută decât înregistrarea originală și pune în prim-plan vocile copiilor. Minogue și-a înregistrat vocea după contribuția acestora, pentru a se adapta ritmului lor.\n\n• **Nu anticipează o nouă victorie în clasament** Artista a declarat că nu se așteaptă ca piesa să ocupe din nou prima poziție în topul britanic de Crăciun. După succesul de anul trecut, urmărește însă cu interes competiția sezonieră.",
     "importance_score": 20.0,
-    "top_rank": 121,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6907,7 +7027,7 @@
       "wiki_en": "E.Leclerc"
     },
     "importance_score": 20.0,
-    "top_rank": 122,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6954,7 +7074,7 @@
       "wiki_en": "RC Celta de Vigo"
     },
     "importance_score": 20.0,
-    "top_rank": 123,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6987,7 +7107,7 @@
     "lead_ro": "Advent negyedik vasárnapján meggyújtották a szeretet gyertyáját a marosvásárhelyi Bolyai téren felállított adventi koszorún. Az ünnepi esemény a karácsony előtti közös készülődés jegyében zajlott. A …",
     "content_ro": "Advent negyedik vasárnapján meggyújtották a szeretet gyertyáját a marosvásárhelyi Bolyai téren felállított adventi koszorún. Az ünnepi esemény a karácsony előtti közös készülődés jegyében zajlott. A …",
     "importance_score": 20.0,
-    "top_rank": 124,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7033,7 +7153,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 125,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7077,7 +7197,7 @@
     "lead_ro": "Ministrul Justiției, Radu Marinescu, vrea să crească numărul deținuților care muncesc, iar autoritățile intenționează să cumpere brățări electronice pentru supravegherea lor. Duminică a fost inaugurat la Penitenciarul Bistrița un spațiu cu 100 de locuri, realizat cu o investiție de 17 milioane de lei.",
     "content_ro": "• **Puțini deținuți pot lucra:** Din cei aproximativ 25.000 de deținuți din România, circa 3.000 au în prezent posibilitatea de a munci.\n\n• **Achiziția brățărilor electronice:** Ministerul intenționează să cumpere un număr semnificativ de brățări electronice în 2027. Acestea ar putea reduce personalul necesar pentru însoțirea deținuților care lucrează în afara penitenciarelor și cheltuielile de supraveghere.\n\n• **Spațiu nou la Bistrița:** Radu Marinescu a participat duminică la inaugurarea unei secții cu 100 de locuri la Penitenciarul Bistrița. Investiția de 17 milioane de lei include o spălătorie, o frizerie și două săli de clasă.\n\n• **Standard de cazare:** În noul spațiu sunt asigurați câte patru metri pătrați pentru fiecare persoană privată de libertate.",
     "importance_score": 20.0,
-    "top_rank": 126,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7123,7 +7243,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 127,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7170,7 +7290,7 @@
       "wiki_en": "Russia"
     },
     "importance_score": 20.0,
-    "top_rank": 128,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7216,7 +7336,7 @@
       "wiki_en": "Antti Niemi (ice hockey, born 1983)"
     },
     "importance_score": 20.0,
-    "top_rank": 129,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7263,7 +7383,7 @@
       "wiki_en": "Hungary women's national handball team"
     },
     "importance_score": 20.0,
-    "top_rank": 130,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7309,7 +7429,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 131,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7355,7 +7475,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 132,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7398,7 +7518,7 @@
     "lead_ro": "Potrivit unei estimări ESET, în 2027 agenții autonomi de inteligență artificială ar putea fi atât ținte ale atacurilor cibernetice, cât și instrumente folosite de infractori. AI ar putea ajuta la automatizarea atacurilor și la extinderea acestora.",
     "content_ro": "• **Rolul dublu al agenților AI** În 2027, sistemele autonome ar putea deveni ținte pentru atacatori, dar ar putea fi folosite și de infractori.\n\n• **Riscuri în creștere** Potrivit expertului ESET, ar putea fi puse în pericol lanțurile de aprovizionare software, dispozitivele conectate la rețea și serviciile utilizate zilnic.\n\n• **Operațiuni automatizate** Inteligența artificială ar putea ajuta grupările de hackeri să extindă atacurile și să automatizeze sarcinile repetitive.\n\n• **Identificare mai dificilă** Instrumentele de atac de unică folosință și framework-urile disponibile pe scară largă ar putea îngreuna identificarea autorilor.",
     "importance_score": 20.0,
-    "top_rank": 133,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7444,7 +7564,7 @@
       "wiki_en": "Tadej Pogačar"
     },
     "importance_score": 20.0,
-    "top_rank": 134,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7490,7 +7610,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 135,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7536,7 +7656,7 @@
       "wiki_en": "FEMEN"
     },
     "importance_score": 20.0,
-    "top_rank": 136,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7582,7 +7702,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 137,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7624,7 +7744,7 @@
     "lead_ro": "O femeie și patru tineri cu vârste între 14 și 17 ani au rămas cu mașina împotmolită pe un drum forestier, în apropierea Cascadei Luncșoara, apoi au continuat pe jos prin pădure. Polițiștii i-au găsit pe toți cinci nevătămați, iar aceștia au fost evaluați medical.",
     "content_ro": "• **Căutările au început pe 19 decembrie:** Un apel la 112, venit dintr-o zonă împădurită de lângă Hălmăgel, a mobilizat polițiștii Secției 10 Poliție Rurală Gurahonț.\n\n• **Mașina s-a împotmolit:** Femeia se îndrepta cu patru adolescenți, cu vârste între 14 și 17 ani, spre o cabană din zona Avram Iancu, când autoturismul a rămas blocat pe un drum forestier, lângă Cascada Luncșoara.\n\n• **Cei cinci au plecat pe jos:** Lipsa semnalului telefonic a întrerupt inițial legătura cu apelanta. Femeia a revenit ulterior cu un apel și a anunțat că a părăsit mașina împreună cu adolescenții și că se deplasau prin pădure.\n\n• **Grupul a fost găsit la circa un kilometru de autoturism:** Echipele de intervenție au localizat mașina pe drumul forestier către Muntele Găina, apoi i-au găsit pe cei cinci în apropiere. Aceștia erau dezorientați, dar nu aveau răni.\n\n• **Toate persoanele au fost evacuate în siguranță:** Polițiștii au ajutat la deblocarea mașinii și la scoaterea grupului din zona împădurită. La intervenție au participat pompieri, salvamontiști și un voluntar cu un vehicul de teren, iar un echipaj SMURD i-a evaluat medical.",
     "importance_score": 20.0,
-    "top_rank": 138,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7670,7 +7790,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 139,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7716,7 +7836,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 140,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7746,7 +7866,7 @@
     "lead_hu": "Un bărbat în vârstă de aproximativ 75 de ani, din localitatea Bălţaţi, judeţul Iaşi, a murit carbonizat în incendiul care i-a cuprins duminică locuinţa, cel mai probabil focul fiind declanşat de jarul...",
     "content_hu": "Un bărbat în vârstă de aproximativ 75 de ani, din localitatea Bălţaţi, judeţul Iaşi, a murit carbonizat în incendiul care i-a cuprins duminică locuinţa, cel mai probabil focul fiind declanşat de jarul căzut din sobă. Pompierii le fac cetăţenilor o serie de recomandări privind respectarea măsurilor de prevenire a incendiilor, în special în sezonul rece, între care să protejeze pardoseala combustibilă din faţa uşiţei sobei cu o tablă metalică groasă, să nu lase focul nesupravegheat şi să se asigure că acesta este stins înainte de culcare.",
     "importance_score": 20.0,
-    "top_rank": 141,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7792,7 +7912,7 @@
       "wiki_en": "United States"
     },
     "importance_score": 20.0,
-    "top_rank": 142,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7838,7 +7958,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 143,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7884,7 +8004,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 144,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7930,7 +8050,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 145,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7963,7 +8083,7 @@
     "lead_ro": "A Caritas Sárközújlaki Nappali Idősközpontjában hagyománnyá vált, hogy az intézményt látogató szépkorúak Román János Caritas-vezérigazgatóval közösen készülődjenek a karácsonyra. A központ december 15…",
     "content_ro": "A Caritas Sárközújlaki Nappali Idősközpontjában hagyománnyá vált, hogy az intézményt látogató szépkorúak Román János Caritas-vezérigazgatóval közösen készülődjenek a karácsonyra. A központ december 15-én tartotta meg családias, meghitt ünnepváró… The post Ünnepváró a hit, a remény és a szeretet jegyében appeared first on RomKat.ro.",
     "importance_score": 20.0,
-    "top_rank": 146,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8009,7 +8129,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 147,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8055,7 +8175,7 @@
       "wiki_en": "Sinai Peninsula"
     },
     "importance_score": 20.0,
-    "top_rank": 148,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8101,7 +8221,7 @@
       "wiki_en": "United States Air Force"
     },
     "importance_score": 20.0,
-    "top_rank": 149,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8148,7 +8268,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 150,
+    "top_rank": 153,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8194,7 +8314,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 151,
+    "top_rank": 154,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8227,7 +8347,7 @@
     "lead_ro": "AUR critică Strategia Națională pentru prevenirea și combaterea extremismului violent 2026–2029, aprobată de Guvern, și avertizează că prevederile acesteia ar putea duce la supravegherea opiniilor pol…",
     "content_ro": "AUR critică Strategia Națională pentru prevenirea și combaterea extremismului violent 2026–2029, aprobată de Guvern, și avertizează că prevederile acesteia ar putea duce la supravegherea opiniilor politice și restrângerea libertăților cetățenești. Deputatul Valeriu Munteanu cere garanții că protestele pașnice și criticile la adresa guvernării nu vor fi considerate forme de radicalizare.",
     "importance_score": 20.0,
-    "top_rank": 152,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8273,7 +8393,7 @@
       "wiki_en": "David Lisnard"
     },
     "importance_score": 20.0,
-    "top_rank": 153,
+    "top_rank": 156,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8319,7 +8439,7 @@
       "wiki_en": "Striezelmarkt"
     },
     "importance_score": 20.0,
-    "top_rank": 154,
+    "top_rank": 157,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8365,7 +8485,7 @@
       "wiki_en": "George Florescu"
     },
     "importance_score": 20.0,
-    "top_rank": 155,
+    "top_rank": 158,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8411,7 +8531,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 20.0,
-    "top_rank": 156,
+    "top_rank": 159,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8457,7 +8577,7 @@
       "wiki_en": "Babyn Yar"
     },
     "importance_score": 20.0,
-    "top_rank": 157,
+    "top_rank": 160,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8503,7 +8623,7 @@
       "wiki_en": "Air India"
     },
     "importance_score": 20.0,
-    "top_rank": 158,
+    "top_rank": 161,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8549,7 +8669,7 @@
       "wiki_en": "Dacia Duster"
     },
     "importance_score": 20.0,
-    "top_rank": 159,
+    "top_rank": 162,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8595,7 +8715,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 160,
+    "top_rank": 163,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8641,7 +8761,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 161,
+    "top_rank": 164,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8688,7 +8808,7 @@
       "wiki_en": "United Nations"
     },
     "importance_score": 20.0,
-    "top_rank": 162,
+    "top_rank": 165,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8735,7 +8855,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 163,
+    "top_rank": 166,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8777,7 +8897,7 @@
     "lead_ro": "Potrivit unui studiu american, copiii cărora li s-a permis să guste alcool înainte de vârsta de 13 ani au avut ulterior șanse mai mari să consume băuturi alcoolice fără acordul părinților. Rezultatele au fost publicate în Journal of Studies on Alcohol and Drugs.",
     "content_ro": "• **Rezultatul studiului:** Gustarea alcoolului în copilărie, cu permisiunea părinților, a fost asociată cu o probabilitate mai mare de a consuma alcool fără acordul acestora în anii următori.\n\n• **Participanții la cercetare:** Craig Colder, psiholog la Universitatea din Buffalo, a analizat datele a 342 de tineri din vestul statului New York. Participanții au fost evaluați anual, de la vârsta medie de 11,6 ani până aproape de 17 ani.\n\n• **Experiența de dinaintea vârstei de 13 ani:** Tinerii cărora li s-a permis să guste alcool înainte de 13 ani au fost mai predispuși să consume ulterior băuturi alcoolice fără acordul părinților.\n\n• **Estimări anterioare:** Cercetări precedente au arătat că între 20% și 50% dintre copii au gustat alcool până la vârsta de 10 ani.",
     "importance_score": 20.0,
-    "top_rank": 164,
+    "top_rank": 167,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8823,7 +8943,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 165,
+    "top_rank": 168,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8869,7 +8989,7 @@
       "wiki_en": "SpaceX"
     },
     "importance_score": 20.0,
-    "top_rank": 166,
+    "top_rank": 169,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8915,7 +9035,7 @@
       "wiki_en": "Jeddah"
     },
     "importance_score": 20.0,
-    "top_rank": 167,
+    "top_rank": 170,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8961,7 +9081,7 @@
       "wiki_en": "Iran"
     },
     "importance_score": 20.0,
-    "top_rank": 168,
+    "top_rank": 171,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9007,7 +9127,7 @@
       "wiki_en": "Israel"
     },
     "importance_score": 20.0,
-    "top_rank": 169,
+    "top_rank": 172,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9040,7 +9160,7 @@
     "lead_ro": "În 2026, România dă în trafic aproape 180 de kilometri noi de autostradă. Bulgaria nu a dat în trafic niciun kilometru, iar anul viitor promite doar 12. Bulgaria nu deschide în 2026 niciun kilometru n…",
     "content_ro": "În 2026, România dă în trafic aproape 180 de kilometri noi de autostradă. Bulgaria nu a dat în trafic niciun kilometru, iar anul viitor promite doar 12. Bulgaria nu deschide în 2026 niciun kilometru nou de autostradă. În același timp, România se pregătește pentru cea mai bogată lună de inaugurări din istoria sa. În total, …",
     "importance_score": 20.0,
-    "top_rank": 170,
+    "top_rank": 173,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9086,7 +9206,7 @@
       "wiki_en": "Sighetu Marmației"
     },
     "importance_score": 20.0,
-    "top_rank": 171,
+    "top_rank": 174,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9116,7 +9236,7 @@
     "lead_hu": "Două autoturisme au fost implicate într-un accident rutier produs la intersecția străzii Dariu Pop cu bulevardul Cloșca, din municipiul Satu Mare. Evenimentul rutier s-a soldat, din fericire, doar cu ...",
     "content_hu": "Două autoturisme au fost implicate într-un accident rutier produs la intersecția străzii Dariu Pop cu bulevardul Cloșca, din municipiul Satu Mare. Evenimentul rutier s-a soldat, din fericire, doar cu pagube materiale, fără ca vreo persoană să fie rănită. Confo…",
     "importance_score": 20.0,
-    "top_rank": 172,
+    "top_rank": 175,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9163,7 +9283,7 @@
       "wiki_en": "International Ice Hockey Federation"
     },
     "importance_score": 20.0,
-    "top_rank": 173,
+    "top_rank": 176,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9209,7 +9329,7 @@
       "wiki_en": "Stan Wawrinka"
     },
     "importance_score": 20.0,
-    "top_rank": 174,
+    "top_rank": 177,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9255,7 +9375,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 175,
+    "top_rank": 178,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9302,7 +9422,7 @@
       "wiki_en": "Milwaukee Bucks"
     },
     "importance_score": 20.0,
-    "top_rank": 176,
+    "top_rank": 179,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9335,9 +9455,284 @@
     "lead_ro": "",
     "content_ro": "",
     "importance_score": 20.0,
-    "top_rank": 177,
+    "top_rank": 180,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_1c40f03ab4",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/FRYOuhbtCH3_UN7z86-3i96qQCJTtLQffMaEgo8DSkogfyTYTFhgTtz1f4TrQrmrw1rCUtN-qVupfLBE5R3cp4J2q5mTx_LH3vjNPj-OpOse7wQTXaPT1RrH11TNnZynI06OC3myMH5JO6J0D4tIfBguuv1zdbuB8-MZMdOSZeuDi3_BRFhAhbVbfx-38_F5-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Două pachete la același preț, dar cu 10 ouă în plus: cum citești ofertele înainte de Crăciun",
+        "link": "https://www.sfin.ro/oferte-craciun-pret-ou-litru-kilogram/"
+      }
+    ],
+    "published_at": 1797837690,
+    "title_hu": "Două pachete la același preț, dar cu 10 ouă în plus: cum citești ofertele înainte de Crăciun",
+    "lead_hu": "Același preț la raft, dar o diferență de 50% la cantitate. Înainte de Crăciun, ofertele supermarketurilor pun din nou la încercare atenția cumpărătorilor. Un cofraj de 30 de ouă la 19,99 lei înseamnă ...",
+    "content_hu": "Același preț la raft, dar o diferență de 50% la cantitate. Înainte de Crăciun, ofertele supermarketurilor pun din nou la încercare atenția cumpărătorilor. Un cofraj de 30 de ouă la 19,99 lei înseamnă aproximativ 67 de bani pe bucată. Un alt cofraj, cu 20 de ouă, la același preț, duce costul la aproape un leu […]",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_cbedee96cc",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/21327/23311576/1/air-france.jpg?width=700",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Grupul AirFrance - KLM, care operează 35 de zboruri pe săptămână din Bucureşti: „Urmărim permanent cererea şi analizăm oportunităţile de a ne adapta reţeaua şi capacitatea, inclusiv în afara Bucureştiului“",
+        "link": "https://www.zf.ro/companii/grupul-airfrance-klm-care-opereaza-35-de-zboruri-pe-saptamana-din-bucuresti-urmarim-permanent-cererea-si-analizam-oportunitatile-de-a-ne-adapta-reteaua-si-capacitatea-inclusiv-in-afara-bucurestiului-23311576"
+      }
+    ],
+    "published_at": 1797837600,
+    "title_hu": "Grupul AirFrance - KLM, care operează 35 de zboruri pe săptămână din Bucureşti: „Urmărim permanent cererea şi analizăm oportunităţile de a ne adapta reţeaua şi capacitatea, inclusiv în afara Bucureştiului“",
+    "lead_hu": "Grupul Air-France – KLM, care operează din Bucureşti 35 de rute către Paris şi Amsterdam în fiecare săptămână, ia în calcul extinderea pe plan local, chiar pe aeroporturile regionale....",
+    "content_hu": "Grupul Air-France – KLM, care operează din Bucureşti 35 de rute către Paris şi Amsterdam în fiecare săptămână, ia în calcul extinderea pe plan local, chiar pe aeroporturile regionale.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_59843d5722",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://maszol.ro/resized/2026_December/21/cikk_penz_lej_ager.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Jövőre is rengeteg pénzbe fog kerülni, hogy adósságból élünk",
+        "link": "https://maszol.ro/gazdasag/Jovore-is-rengeteg-penzbe-fog-kerulni-hogy-adossagbol-elunk"
+      }
+    ],
+    "published_at": 1797837540,
+    "title_hu": "Jövőre is rengeteg pénzbe fog kerülni, hogy adósságból élünk",
+    "lead_hu": "A kormány 60 milliárd lejt szeretne kölcsönözni a lakosságtól 2027-ben, a bankoktól pedig még többet....",
+    "content_hu": "A kormány 60 milliárd lejt szeretne kölcsönözni a lakosságtól 2027-ben, a bankoktól pedig még többet.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_caf3104eb3",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/1KiVXyS06oyuvFLYvdnad6RzLi8_LI8mc-dC_AyiFSfIA0DUiqhfZUEKcjHRCpN8yT28OJF3LMUKIZz-c2MFY7FtHk_g9wRiOU7I_0ew1q9HH03T64kZ1msVR2qQV_GnnMmOESQlzOl-8GVPsl9Amm2x_1_1E_fDgPNnIhzFIJrbyGGavTYfwAff5HPrwOC4-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Plinul de Crăciun: diferență de 11,50 lei la 50 de litri de motorină în Timișoara",
+        "link": "https://www.sfin.ro/plin-craciun-motorina-50-litri/"
+      }
+    ],
+    "published_at": 1797837501,
+    "title_hu": "Plinul de Crăciun: diferență de 11,50 lei la 50 de litri de motorină în Timișoara",
+    "lead_hu": "Un plin de motorină poate costa cu 11,50 lei mai mult doar pentru că șoferul a ales altă benzinărie. Datele publicate pentru 19 decembrie arată un interval de 10,11–10,34 lei/litru în Timișoara. La un...",
+    "content_hu": "Un plin de motorină poate costa cu 11,50 lei mai mult doar pentru că șoferul a ales altă benzinărie. Datele publicate pentru 19 decembrie arată un interval de 10,11–10,34 lei/litru în Timișoara. La un rezervor de 50 de litri, diferența ajunge la 11,50 lei. În București, intervalul este mai restrâns, dar tot înseamnă trei lei […]",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_885ac5224e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNjYxOF8zMTI2/NjE4X1ByZXNlZGludGVsZS1Eb25hbGQt/VHJ1bXBfLUZvdG8tUHJvZmltZWRpYS5q/cGcmaGFzaD04MWZmZWZhYTJlZjcyYjU2NGZhNDg0NmRkZjk2Mjg0MQ==.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "„Cimitirul lui Trump”. Cum își elimină liderul SUA rivalii din partid: lista neagră a celor care au votat pentru destituire",
+        "link": "https://www.digi24.ro/stiri/externe/sua/cimitirul-lui-trump-cum-isi-elimina-liderul-sua-rivalii-din-partid-lista-neagra-a-celor-care-au-votat-pentru-destituire-4089027"
+      }
+    ],
+    "published_at": 1797837402,
+    "title_hu": "„Cimitirul lui Trump”. Cum își elimină liderul SUA rivalii din partid: lista neagră a celor care au votat pentru destituire",
+    "lead_hu": "Președintele SUA, Donald Trump, a declarat că practic toți republicanii din Congres care l-au condamnat sau au participat la procedura de destituire nu mai ocupă funcțiile respective. „Ei nu au pus Am...",
+    "content_hu": "Președintele SUA, Donald Trump, a declarat că practic toți republicanii din Congres care l-au condamnat sau au participat la procedura de destituire nu mai ocupă funcțiile respective. „Ei nu au pus America pe primul loc și nu au susținut mișcarea MAGA (Make America Great Again) – iar acum s-au trezit în «cimitirul lui Trump», unde vor rămâne pentru totdeauna”, a scris șeful Casei Albe pe rețeaua sa socială Truth Social.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_cd46712263",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-5/56c58cbb-9e45-41fa-8f2d-e57529e91c73/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Mircea Rednic a revenit în fotbalul românesc! Plecări pe bandă rulantă, imediat după instalarea la noul club",
+        "link": "https://adevarul.ro/sport/mircea-rednic-a-revenit-in-fotbalul-romanesc-2580686.html"
+      }
+    ],
+    "published_at": 1797837398,
+    "title_hu": "Mircea Rednic a revenit în fotbalul românesc! Plecări pe bandă rulantă, imediat după instalarea la noul club",
+    "lead_hu": "Revenirea lui Mircea Rednic vine cu primele schimbări: șase jucători nu mai continuă....",
+    "content_hu": "Revenirea lui Mircea Rednic vine cu primele schimbări: șase jucători nu mai continuă.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_00f26a6925",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/12/21/071308/vaza-din-portelan-china-shutterstock-4246082795.jpg?fm=jpg&q=80&fit=crop&crop=3686%2C4914%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "A devenit milionară după ce a scos la licitație o vază chinezească pe care o credea fără valoare",
+        "link": "https://stirileprotv.ro/divers/a-devenit-milionara-dupa-ce-a-scos-la-licitatie-o-vaza-chinezeasca-pe-care-o-credea-fara-valoare.html"
+      }
+    ],
+    "published_at": 1797837327,
+    "title_hu": "A devenit milionară după ce a scos la licitație o vază chinezească pe care o credea fără valoare",
+    "lead_hu": "O femeie a avut parte de o surpriză uriașă după ce a scos la licitație o vază chinezească moștenită de la mama sa....",
+    "content_hu": "O femeie a avut parte de o surpriză uriașă după ce a scos la licitație o vază chinezească moștenită de la mama sa.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_332e71e6dc",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/YTgwZWNkNDkzOWIwNWQ1OGIxNDI4NTQ0ZjA3ODllYQ.thumb_-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Sectorul 5: 64,68 lei de persoană pentru gunoi dacă nu ai contract. Cum verifici ce ți se aplică",
+        "link": "https://www.sfin.ro/taxa-gunoi-sectorul-5-fara-contract/"
+      }
+    ],
+    "published_at": 1797837311,
+    "title_hu": "Sectorul 5: 64,68 lei de persoană pentru gunoi dacă nu ai contract. Cum verifici ce ți se aplică",
+    "lead_hu": "Locuitorii Sectorului 5 riscă să plătească mai mult pentru gunoi dacă imobilul în care locuiesc nu are contract de salubrizare. Noua grilă aprobată prin HCL nr. 141/2026 indică un tarif de 64,68 lei d...",
+    "content_hu": "Locuitorii Sectorului 5 riscă să plătească mai mult pentru gunoi dacă imobilul în care locuiesc nu are contract de salubrizare. Noua grilă aprobată prin HCL nr. 141/2026 indică un tarif de 64,68 lei de persoană pe lună pentru utilizatorii casnici fără contract, față de 52,55 lei în grila anterioară, citată în presa locală. Diferența pare […]",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_8b5240a394",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/image-1797835168-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Barisan Nasional își retrage miniștrii din guvernul Malaysiei, iar premierul Anwar Ibrahim este pus sub presiune",
+        "link": "https://www.sfin.ro/retragerea-barisan-nasional/"
+      }
+    ],
+    "published_at": 1797837268,
+    "title_hu": "Barisan Nasional își retrage miniștrii din guvernul Malaysiei, iar premierul Anwar Ibrahim este pus sub presiune",
+    "lead_hu": "Barisan Nasional își retrage miniștrii din guvernul Malaysiei, afectând sprijinul politic pentru executivul condus de Anwar Ibrahim....",
+    "content_hu": "Barisan Nasional își retrage miniștrii din guvernul Malaysiei, afectând sprijinul politic pentru executivul condus de Anwar Ibrahim.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_e0bf2869b0",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "UPDATE - Incendiu într-un bloc de garsoniere din Timişoara/ 40 de persoane evacuate de pompieri / Trei adulţi şi un copil, transportaţi la spital",
+        "link": "https://www.news.ro/eveniment/update-incendiu-intr-un-bloc-de-garsoniere-din-timisoara-40-de-persoane-evacuate-de-pompieri-trei-adulti-si-un-copil-transportati-la-spital-1922401421002026120923074044"
+      }
+    ],
+    "published_at": 1797837240,
+    "title_hu": "UPDATE - Incendiu într-un bloc de garsoniere din Timişoara/ 40 de persoane evacuate de pompieri / Trei adulţi şi un copil, transportaţi la spital",
+    "lead_hu": "Un incendiu a izbucnit luni, într-un bloc de garsoniere din Timişoara, la etajul al treilea al imobilului. Pompierii au evacuat 40 de persoane, Cinci persoane au fost evaluate medical, patru dintre ac...",
+    "content_hu": "Un incendiu a izbucnit luni, într-un bloc de garsoniere din Timişoara, la etajul al treilea al imobilului. Pompierii au evacuat 40 de persoane, Cinci persoane au fost evaluate medical, patru dintre acestea, inclusiv un copil, fiind transportate la spital.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_ace92d3b63",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/pyBbQPF04Gwp731mGn7qwuP1888bHmWFSRKrJsh2-150x150.webp",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Hidroelectrica le cere clienților indexul autocitit până pe 26 decembrie pentru facturi bazate pe consumul real",
+        "link": "https://www.sfin.ro/index-autocitit-hidroelectrica-3/"
+      }
+    ],
+    "published_at": 1797837174,
+    "title_hu": "Hidroelectrica le cere clienților indexul autocitit până pe 26 decembrie pentru facturi bazate pe consumul real",
+    "lead_hu": "Clienții Hidroelectrica pot transmite indexul autocitit între 22 și 26 decembrie pentru ca factura să reflecte consumul real....",
+    "content_hu": "Clienții Hidroelectrica pot transmite indexul autocitit între 22 și 26 decembrie pentru ca factura să reflecte consumul real.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_258a862f63",
@@ -9365,25 +9760,50 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_3b889e4401",
+    "group_id": "group_228e3b1f6a",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/teodora-sava.jpg-1-1200x675.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Cancan.ro",
+        "title": "Scandal după ce Teodora Sava a câștigat Vocea, de la Pro TV: ”Blatul României”",
+        "link": "https://www.cancan.ro/scandal-dupa-ce-teodora-sava-a-castigat-vocea-de-la-pro-tv-blatul-romaniei-21569135"
+      }
+    ],
+    "published_at": 1797837037,
+    "title_hu": "Scandal după ce Teodora Sava a câștigat Vocea, de la Pro TV: ”Blatul României”",
+    "lead_hu": "Victoria Teodorei Sava în finala emisiunii Vocea României 2026, difuzată de Pro TV, a generat numeroase reacții în mediul online. Deși tânăra a reușit să convingă publicul și să obțină marele trofeu a...",
+    "content_hu": "Victoria Teodorei Sava în finala emisiunii Vocea României 2026, difuzată de Pro TV, a generat numeroase reacții în mediul online. Deși tânăra a reușit să convingă publicul și să obțină marele trofeu al competiției, rezultatul nu a fost primit cu entuziasm de toată lumea. La scurt timp după încheierea show-ului, rețelele de socializare au devenit […]",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_e9ee32e916",
     "tags": [
       "altalanos"
     ],
     "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/romanian-agri-food-group-carmistin-plans-two-additional-plants-1797835038658-150x150.jpg",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/romanian-energy-company-nova-power-gas-completes-first-1797835692625-150x150.jpg",
     "is_synthesized": false,
     "sources_count": 1,
     "sources": [
       {
         "source": "Săptămâna Financiară",
-        "title": "Carmistin pregătește două noi unități de producție în trei ani; proiectele ar urma să creeze peste 1.000 de locuri de muncă",
-        "link": "https://www.sfin.ro/unitati-productie-carmistin/"
+        "title": "Nova Power & Gas a finalizat prima etapă de aprindere la centrala din Câmpia Turzii și a pornit stocarea de 100 MW",
+        "link": "https://www.sfin.ro/centrala-nova-power-gas/"
       }
     ],
-    "published_at": 1797837076,
-    "title_hu": "Carmistin pregătește două noi unități de producție în trei ani; proiectele ar urma să creeze peste 1.000 de locuri de muncă",
-    "lead_hu": "Grupul agroalimentar Carmistin vizează două unități noi, inclusiv o fabrică de carne de porc, cu peste 1.000 de locuri de muncă....",
-    "content_hu": "Grupul agroalimentar Carmistin vizează două unități noi, inclusiv o fabrică de carne de porc, cu peste 1.000 de locuri de muncă.",
+    "published_at": 1797837033,
+    "title_hu": "Nova Power & Gas a finalizat prima etapă de aprindere la centrala din Câmpia Turzii și a pornit stocarea de 100 MW",
+    "lead_hu": "Nova Power & Gas a finalizat prima aprindere la centrala din Câmpia Turzii și a pus în funcțiune o baterie de stocare de 100 MW....",
+    "content_hu": "Nova Power & Gas a finalizat prima aprindere la centrala din Câmpia Turzii și a pus în funcțiune o baterie de stocare de 100 MW.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -9966,34 +10386,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_5ca3dd6580",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Fenomenul „Dunesday” doboară recordul box office-ului american. Încasări de 465 de milioane de dolari",
-        "link": "https://www.mediafax.ro/stirile-zilei/fenomenul-dunesday-doboara-recordul-box-office-ului-american-incasari-de-465-de-milioane-de-dolari-23863684"
-      }
-    ],
-    "published_at": 1797834720,
-    "title_hu": "Fenomenul „Dunesday” doboară recordul box office-ului american. Încasări de 465 de milioane de dolari",
-    "lead_hu": "Lansările simultane ale filmelor „Avengers: Doomsday” și „Dune: Part Three” au generat cel mai profitabil weekend din istoria box office-ului nord-american, cu vânzări totale de bilete de 465 de milio…",
-    "content_hu": "Lansările simultane ale filmelor „Avengers: Doomsday” și „Dune: Part Three” au generat cel mai profitabil weekend din istoria box office-ului nord-american, cu vânzări totale de bilete de 465 de milioane de dolari, într-un eveniment cinematografic supranumit de fani „Dunesday”.",
-    "title_ro": "Fenomenul „Dunesday” doboară recordul box office-ului american. Încasări de 465 de milioane de dolari",
-    "lead_ro": "Lansările simultane ale filmelor „Avengers: Doomsday” și „Dune: Part Three” au generat cel mai profitabil weekend din istoria box office-ului nord-american, cu vânzări totale de bilete de 465 de milio…",
-    "content_ro": "Lansările simultane ale filmelor „Avengers: Doomsday” și „Dune: Part Three” au generat cel mai profitabil weekend din istoria box office-ului nord-american, cu vânzări totale de bilete de 465 de milioane de dolari, într-un eveniment cinematografic supranumit de fani „Dunesday”.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_f14e3c1b57",
     "tags": [
       "altalanos"
@@ -10492,34 +10884,6 @@
     "title_ro": "Propunere legislativă în Congresul SUA pentru extinderea Coridorului Vertical până la Marea Baltică",
     "lead_ro": "Analiză CRISIS MONITOR (Grecia), via Rador: Doi senatori ai SUA, democrata Jeanne Shaheen și republicanul Ted Cruz, doresc să extindă Coridorul Vertical de la Marea Egee până la Marea Baltică, incluzâ…",
     "content_ro": "Analiză CRISIS MONITOR (Grecia), via Rador: Doi senatori ai SUA, democrata Jeanne Shaheen și republicanul Ted Cruz, doresc să extindă Coridorul Vertical de la Marea Egee până la Marea Baltică, incluzând și rețele electrice și de date amplasate de-a lungul traseelor gazului natural lichefiat (GNL) american. Printr-un amendament depus la proiectul de lege referitor la […] © G4Media.ro.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_33cfcb0c1c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2026/07/f-16romania_prf.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Ambasadorul SUA la NATO, reacție după ce trei nave comerciale au fost lovite de drone în largul României și un avion F-16 a doborât o dronă în spațiul aerian național: „Aceste incidente trebuie să înceteze. America este alături de România”",
-        "link": "https://www.g4media.ro/ambasadorul-sua-la-nato-reactie-dupa-ce-trei-nave-comerciale-au-fost-lovite-de-drone-in-largul-romaniei-si-un-avion-f-16-a-doborat-o-drona-in-spatiul-aerian-national-aceste-incidente-trebui.html"
-      }
-    ],
-    "published_at": 1797833075,
-    "title_hu": "Ambasadorul SUA la NATO, reacție după ce trei nave comerciale au fost lovite de drone în largul României și un avion F-16 a doborât o dronă în spațiul aerian național: „Aceste incidente trebuie să înceteze. America este alături de România”",
-    "lead_hu": "Ambasadorul Statele Unite ale Americii la NATO a transmis duminică un mesaj de sprijin ferm pentru România și aliații NATO după ce, în cursul acestui weekend, trei nave comerciale au fost lovite de dr…",
-    "content_hu": "Ambasadorul Statele Unite ale Americii la NATO a transmis duminică un mesaj de sprijin ferm pentru România și aliații NATO după ce, în cursul acestui weekend, trei nave comerciale au fost lovite de drone în largul coastelor românești, iar o dronă care a pătruns în spațiul aerian al României a fost doborâtă de avioane F-16 […] © G4Media.ro.",
-    "title_ro": "Ambasadorul SUA la NATO, reacție după ce trei nave comerciale au fost lovite de drone în largul României și un avion F-16 a doborât o dronă în spațiul aerian național: „Aceste incidente trebuie să înceteze. America este alături de România”",
-    "lead_ro": "Ambasadorul Statele Unite ale Americii la NATO a transmis duminică un mesaj de sprijin ferm pentru România și aliații NATO după ce, în cursul acestui weekend, trei nave comerciale au fost lovite de dr…",
-    "content_ro": "Ambasadorul Statele Unite ale Americii la NATO a transmis duminică un mesaj de sprijin ferm pentru România și aliații NATO după ce, în cursul acestui weekend, trei nave comerciale au fost lovite de drone în largul coastelor românești, iar o dronă care a pătruns în spațiul aerian al României a fost doborâtă de avioane F-16 […] © G4Media.ro.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -12038,6 +12402,87 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_e009782007",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261220/1797806091-temp-dt06hu053phv0cdhgnn_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Transtelex",
+        "title": "A Barbenheimernél jóval nagyobbat durrant a Dunesday az amerikai mozikban",
+        "link": "https://transtelex.ro/after/2026/12/21/a-barbenheimernel-joval-nagyobbat-durrant-a-dunesday-az-amerikai-mozikban"
+      }
+    ],
+    "published_at": 1797826082,
+    "title_hu": "A Barbenheimernél jóval nagyobbat durrant a Dunesday az amerikai mozikban",
+    "lead_hu": "A Bosszúállók új részénél csak a korábbi rész termelt nagyobb bevételt világszerte....",
+    "content_hu": "A Bosszúállók új részénél csak a korábbi rész termelt nagyobb bevételt világszerte.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_6833844c90",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/20261104_EP-213555A_AR2_0370-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Eurodeputații pregătesc ofensiva la Washington, dar așteptările privind cooperarea cu SUA rămân moderate",
+        "link": "https://www.sfin.ro/cooperarea-ue-sua-washington/"
+      }
+    ],
+    "published_at": 1797826080,
+    "title_hu": "Eurodeputații pregătesc ofensiva la Washington, dar așteptările privind cooperarea cu SUA rămân moderate",
+    "lead_hu": "Eurodeputații merg la Washington pentru Ucraina, comerț și inteligență artificială, dar nu se așteaptă la schimbări majore în politica SUA.",
+    "content_hu": "Eurodeputații merg la Washington pentru Ucraina, comerț și inteligență artificială, dar nu se așteaptă la schimbări majore în politica SUA.",
+    "title_ro": "Eurodeputații pregătesc ofensiva la Washington, dar așteptările privind cooperarea cu SUA rămân moderate",
+    "lead_ro": "Eurodeputații merg la Washington pentru Ucraina, comerț și inteligență artificială, dar nu se așteaptă la schimbări majore în politica SUA.",
+    "content_ro": "Eurodeputații merg la Washington pentru Ucraina, comerț și inteligență artificială, dar nu se așteaptă la schimbări majore în politica SUA.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_b7b9038ed4",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/2026-12-16T223020Z_1918226891_RC2UCZ9WTK05_RTRMADP_3_NVIDIA-CEO-LUTNICK-CHINA-1797813528-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Senatul SUA aprobă noi controale pentru exporturile de cipuri avansate, pe fondul scandalului Nvidia",
+        "link": "https://www.sfin.ro/exporturi-cipuri-avansate/"
+      }
+    ],
+    "published_at": 1797825877,
+    "title_hu": "Senatul SUA aprobă noi controale pentru exporturile de cipuri avansate, pe fondul scandalului Nvidia",
+    "lead_hu": "Senatul SUA a adoptat proiecte care extind supravegherea exporturilor de cipuri avansate și impun noi obligații companiilor.",
+    "content_hu": "Senatul SUA a adoptat proiecte care extind supravegherea exporturilor de cipuri avansate și impun noi obligații companiilor.",
+    "title_ro": "Senatul SUA aprobă noi controale pentru exporturile de cipuri avansate, pe fondul scandalului Nvidia",
+    "lead_ro": "Senatul SUA a adoptat proiecte care extind supravegherea exporturilor de cipuri avansate și impun noi obligații companiilor.",
+    "content_ro": "Senatul SUA a adoptat proiecte care extind supravegherea exporturilor de cipuri avansate și impun noi obligații companiilor.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_0635d93130",
     "tags": [
       "altalanos"
@@ -12990,6 +13435,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_ea48763460",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261218/1797594601-temp-ut2oedacgsqdeomlpdm_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Transtelex",
+        "title": "Miközben az ufópánik 1952-ben végigsöpört Washingtonon, a hadsereg maga sem tudott magyarázatot adni több észlelésre",
+        "link": "https://transtelex.ro/kulfold/2026/12/20/egyesult-allamok-azonositatlan-repulo-targy-ufo-uap-nyilvanossagra-hozott-jelentesek"
+      }
+    ],
+    "published_at": 1797801263,
+    "title_hu": "Miközben az ufópánik 1952-ben végigsöpört Washingtonon, a hadsereg maga sem tudott magyarázatot adni több észlelésre",
+    "lead_hu": "Trump utasítására sorra teszik közzé az azonosítatlan, rendellenes jelenségekről szóló jelentéseket, a legutóbbiak között volt az 1952-es „ufóhullám”. Az is kiderült, hogy nem volt egyértelmű meteorol...",
+    "content_hu": "Trump utasítására sorra teszik közzé az azonosítatlan, rendellenes jelenségekről szóló jelentéseket, a legutóbbiak között volt az 1952-es „ufóhullám”. Az is kiderült, hogy nem volt egyértelmű meteorológiai magyarázat a légierő bázisai körül észlelt több objektumra.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_2aa8769e25",
     "tags": [
       "bulvar"
@@ -13012,6 +13482,34 @@
     "title_ro": "Fiica Ronei Hartner a revenit în România, la 3 ani de la moartea mamei sale. Ce facultate a ales",
     "lead_ro": "Rona Hartner s-a stins din viață în urmă cu trei ani. Fiica sa, Rita Sumayla, a rămas în grija fratelui actriței, dar și a bunicii iar de curând a revenit în țară alături de iubitul ei. Impresara regr…",
     "content_ro": "Rona Hartner s-a stins din viață în urmă cu trei ani. Fiica sa, Rita Sumayla, a rămas în grija fratelui actriței, dar și a bunicii iar de curând a revenit în țară alături de iubitul ei. Impresara regretatei artiste a făcut dezvăluiri incredibile. Rita Sumalaya locuiește în Franța, dar a revenit în România pentru a […]",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_732124d8e1",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://www.cancan.ro/wp-content/uploads/2026/03/irina-fodor-1200x760.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Cancan.ro",
+        "title": "Irina Fodor, la un pas să piardă avionul spre Thailanda! Ce s-a întâmplat pe Aeroportul Otopeni",
+        "link": "https://www.cancan.ro/irina-fodor-la-un-pas-sa-piarda-avionul-spre-thailanda-ce-s-a-intamplat-pe-aeroportul-otopeni-21569091"
+      }
+    ],
+    "published_at": 1797800485,
+    "title_hu": "Irina Fodor, la un pas să piardă avionul spre Thailanda! Ce s-a întâmplat pe Aeroportul Otopeni",
+    "lead_hu": "Irina Fodor a plecat într-o vacanță de trei săptămâni în Thailanda, alături de soțul ei, Răzvan Fodor, și de fiica lor, Diana. Deși familia aștepta cu nerăbdare această călătorie, aventura a început c…",
+    "content_hu": "Irina Fodor a plecat într-o vacanță de trei săptămâni în Thailanda, alături de soțul ei, Răzvan Fodor, și de fiica lor, Diana. Deși familia aștepta cu nerăbdare această călătorie, aventura a început cu emoții chiar pe Aeroportul Otopeni, unde o întâlnire neașteptată cu Adela Popescu și Radu Vâlcan era cât pe ce să îi facă […]",
+    "title_ro": "Irina Fodor, la un pas să piardă avionul spre Thailanda! Ce s-a întâmplat pe Aeroportul Otopeni",
+    "lead_ro": "Irina Fodor a plecat într-o vacanță de trei săptămâni în Thailanda, alături de soțul ei, Răzvan Fodor, și de fiica lor, Diana. Deși familia aștepta cu nerăbdare această călătorie, aventura a început c…",
+    "content_ro": "Irina Fodor a plecat într-o vacanță de trei săptămâni în Thailanda, alături de soțul ei, Răzvan Fodor, și de fiica lor, Diana. Deși familia aștepta cu nerăbdare această călătorie, aventura a început cu emoții chiar pe Aeroportul Otopeni, unde o întâlnire neașteptată cu Adela Popescu și Radu Vâlcan era cât pe ce să îi facă […]",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -23014,146 +23512,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_d438e517cd",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/11046/23310913/11/20250819-aj-brand-dambovita-butimanu-01.jpg?width=700",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Cum încearcă AJ BRAND să treacă de la o companie pur antreprenorială la o corporaţie specializată în energie regenerabilă",
-        "link": "https://www.zf.ro/companii/energie/cum-incearca-aj-brand-sa-treaca-de-la-o-companie-pur-antreprenoriala-la-o-corporatie-specializata-in-energie-regenerabila-23310913"
-      }
-    ],
-    "published_at": 1797751200,
-    "title_hu": "Cum încearcă AJ BRAND să treacă de la o companie pur antreprenorială la o corporaţie specializată în energie regenerabilă",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Cum încearcă AJ BRAND să treacă de la o companie pur antreprenorială la o corporaţie specializată în energie regenerabilă",
-    "lead_ro": "",
-    "content_ro": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_6d6053dee7",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-6/6da99aa0-ab51-4d63-bebd-ba6bc4d6e204/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "De ce cred unii români din Germania că măsurile antiimigrație cerute de AfD îi vor afecta doar pe ceilalți. „Trezirea la realitate se va întâmpla pe Otopeni”",
-        "link": "https://adevarul.ro/politica/de-ce-cred-unii-romani-din-germania-ca-masurile-2580508.html"
-      }
-    ],
-    "published_at": 1797751153,
-    "title_hu": "De ce cred unii români din Germania că măsurile antiimigrație cerute de AfD îi vor afecta doar pe ceilalți. „Trezirea la realitate se va întâmpla pe Otopeni”",
-    "lead_hu": "De cealaltă parte, Ministerul Afacerilor Externe de la București a respins folosirea în scop politic a prezenței cetățenilor români în statele Uniunii Europene și a amintit contribuția economică și so…",
-    "content_hu": "De cealaltă parte, Ministerul Afacerilor Externe de la București a respins folosirea în scop politic a prezenței cetățenilor români în statele Uniunii Europene și a amintit contribuția economică și socială a comunității românești din Germania.",
-    "title_ro": "De ce cred unii români din Germania că măsurile antiimigrație cerute de AfD îi vor afecta doar pe ceilalți. „Trezirea la realitate se va întâmpla pe Otopeni”",
-    "lead_ro": "De cealaltă parte, Ministerul Afacerilor Externe de la București a respins folosirea în scop politic a prezenței cetățenilor români în statele Uniunii Europene și a amintit contribuția economică și so…",
-    "content_ro": "De cealaltă parte, Ministerul Afacerilor Externe de la București a respins folosirea în scop politic a prezenței cetățenilor români în statele Uniunii Europene și a amintit contribuția economică și socială a comunității românești din Germania.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_7aa319923c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/20/cikk_baleset_Bihar_megye_ISU.png",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Halálos baleset történt Bihar megyében",
-        "link": "https://maszol.ro/belfold/Halalos-baleset-tortent-Bihar-megyeben"
-      }
-    ],
-    "published_at": 1797750960,
-    "title_hu": "Halálos baleset történt Bihar megyében",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Halálos baleset történt Bihar megyében",
-    "lead_ro": "",
-    "content_ro": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_f8b7e6d7a4",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-6/62b4a367-7396-42bc-be96-6dda3fd981e5/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Violențe la Tirana: protestatarii au atacat sediul partidului aflat la guvernare",
-        "link": "https://adevarul.ro/stiri-externe/europa/violente-la-tirana-protestatarii-au-atacat-sediul-2580505.html"
-      }
-    ],
-    "published_at": 1797750954,
-    "title_hu": "Violențe la Tirana: protestatarii au atacat sediul partidului aflat la guvernare",
-    "lead_hu": "Manifestanții au aruncat cocktailuri Molotov asupra sediului Partidului Socialist și au incendiat intrarea în clădire. Poliția a intervenit cu gaze lacrimogene și tunuri cu apă.",
-    "content_hu": "Manifestanții au aruncat cocktailuri Molotov asupra sediului Partidului Socialist și au incendiat intrarea în clădire. Poliția a intervenit cu gaze lacrimogene și tunuri cu apă.",
-    "title_ro": "Violențe la Tirana: protestatarii au atacat sediul partidului aflat la guvernare",
-    "lead_ro": "Manifestanții au aruncat cocktailuri Molotov asupra sediului Partidului Socialist și au incendiat intrarea în clădire. Poliția a intervenit cu gaze lacrimogene și tunuri cu apă.",
-    "content_ro": "Manifestanții au aruncat cocktailuri Molotov asupra sediului Partidului Socialist și au incendiat intrarea în clădire. Poliția a intervenit cu gaze lacrimogene și tunuri cu apă.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_cee50f5874",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-a/a5c6876e-49cd-406c-95f1-e99c58d37198/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Războiul pe care Europa nu vrea să-l numească",
-        "link": "https://adevarul.ro/blogurile-adevarul/razboiul-pe-care-europa-nu-vrea-sa-l-numeasca-2580496.html"
-      }
-    ],
-    "published_at": 1797750917,
-    "title_hu": "Războiul pe care Europa nu vrea să-l numească",
-    "lead_hu": "Rusia testează limitele NATO prin sabotaje, atacuri cibernetice și provocări militare, în timp ce Europa refuză să numească acest conflict război. Cât timp mai poate România să se considere în siguran…",
-    "content_hu": "Rusia testează limitele NATO prin sabotaje, atacuri cibernetice și provocări militare, în timp ce Europa refuză să numească acest conflict război. Cât timp mai poate România să se considere în siguranță, când confruntarea a ajuns deja la frontierele sale?",
-    "title_ro": "Războiul pe care Europa nu vrea să-l numească",
-    "lead_ro": "Rusia testează limitele NATO prin sabotaje, atacuri cibernetice și provocări militare, în timp ce Europa refuză să numească acest conflict război. Cât timp mai poate România să se considere în siguran…",
-    "content_ro": "Rusia testează limitele NATO prin sabotaje, atacuri cibernetice și provocări militare, în timp ce Europa refuză să numească acest conflict război. Cât timp mai poate România să se considere în siguranță, când confruntarea a ajuns deja la frontierele sale?",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_584ba63af3",
     "tags": [
       "autopalya",
@@ -23219,7 +23577,7 @@
       "wiki_en": ""
     },
     "importance_score": 75.0,
-    "top_rank": 178,
+    "top_rank": 181,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23295,66 +23653,7 @@
       "wiki_en": "Victor Negrescu"
     },
     "importance_score": 70.0,
-    "top_rank": 179,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_63724b72c2",
-    "tags": [
-      "gijon",
-      "spanyolorszag",
-      "elektromos-autok",
-      "byd",
-      "vihar"
-    ],
-    "fingerprint": "987bf734bbf49d17f9c06fed5c3d1d22",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/europa/sute-de-masini-electrice-abia-sosite-din-china-2580616.html",
-      "https://stirileprotv.ro/stiri/international/sute-de-masini-electrice-chinezesti-cuprinse-de-flacari-in-portul-gijon-din-spania-in-urma-unei-furtuni-puternice-video.html",
-      "https://www.digi24.ro/stiri/externe/sute-de-masini-electrice-au-luat-foc-intr-un-port-din-spania-un-dezastru-de-milioane-de-euro-4088567",
-      "https://www.news.ro/externe/sute-de-masini-electrice-chinezesti-au-luat-foc-in-portul-din-gijon-spania-video-1922403720562026121923072910"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIwJTJGMzEzNzM4N18zMTM3/Mzg3X3Byb2ZpbWVkaWEtMTExMDIyMDM3/NC5qcGcmaGFzaD0wOTZmYzRiZmYxMTg1NmQwMzY5YzllZjUyZTYwZjhlZA==.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Sute de mașini electrice abia sosite din China, avariate de furtună și de un incendiu într-un port din Spania",
-        "link": "https://adevarul.ro/stiri-externe/europa/sute-de-masini-electrice-abia-sosite-din-china-2580616.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Sute de mașini electrice au luat foc într-un port din Spania. Un dezastru de milioane de euro",
-        "link": "https://www.digi24.ro/stiri/externe/sute-de-masini-electrice-au-luat-foc-intr-un-port-din-spania-un-dezastru-de-milioane-de-euro-4088567"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Sute de mașini electrice chinezești, cuprinse de flăcări în portul Gijon din Spania, în urma unei furtuni puternice. VIDEO",
-        "link": "https://stirileprotv.ro/stiri/international/sute-de-masini-electrice-chinezesti-cuprinse-de-flacari-in-portul-gijon-din-spania-in-urma-unei-furtuni-puternice-video.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Sute de maşini electrice chinezeşti au luat foc în portul din Gijon (Spania) - VIDEO",
-        "link": "https://www.news.ro/externe/sute-de-masini-electrice-chinezesti-au-luat-foc-in-portul-din-gijon-spania-video-1922403720562026121923072910"
-      }
-    ],
-    "published_at": 1797790401,
-    "title_hu": "BYD-elektromos autókat rongált meg a vihar a gijóni kikötőben",
-    "lead_hu": "Vihar és tűz okozott károkat a spanyolországi Gijón kikötőjében tárolt elektromos autókban. A járművek között több ezer, Európába szánt BYD is volt; a kikötői összesítés mintegy 320 érintett autóról szólt.",
-    "content_hu": "• **Mintegy 320 autó érintett:** A kikötői hatóságok összesítése szerint körülbelül ennyi járműben keletkezett kár a vihar és a tűz miatt. A News.ro korábbi becslése még 250, közvetlenül a tűz által érintett autóról és további mintegy száz károsodott járműről szólt.\n\n• **BYD-ket tároltak a területen:** A kikötő bővítésére kijelölt részen több ezer, kínai BYD elektromos autó várt arra, hogy európai célállomásokra szállítsák.\n\n• **A tengervíz elérte a járműveket:** A lángok a Romualdo Alvargonzález rakpart közelében, egy autókat tároló terminálon csaptak fel. A tűz pontos műszaki okát vizsgálják; a lítiumion-akkumulátorokat érő sós víz rövidzárlatot és heves kémiai reakciókat válthat ki.\n\n• **Akár 12 méteres hullámok is voltak:** A Diane vihar vörös riasztás mellett érte el a térséget. A hullámzás több autót elmozdított, és megrongálta a kikötő északi védművét, amelyből mintegy 60 méternyi beton mellvéd szakadt le.\n\n• **Hajnali fél négy körül kezdődött a tűzoltás:** Gijónból és Asztúriából érkezett tűzoltók, valamint rendőrök és kikötői hatósági munkatársak vettek részt a beavatkozásban. A területet lezárták, a munkát a lángokkal együtt járó mérgező füstfelhő is nehezítette.\n\n• **Nem sérült meg senki:** A tüzet megfékezték, az Asztúriai regionális kormány pedig ideiglenesen elrendelte, majd feloldotta a Gijónra vonatkozó veszélyhelyzeti intézkedéseket. A károk pénzben kifejezett értékét nem közölték.",
-    "title_ro": "Furtuna a avariat mașini electrice BYD în portul Gijón",
-    "lead_ro": "Furtuna și incendiul au afectat vehicule electrice depozitate în portul Gijón, din Spania. Printre acestea se aflau mii de automobile BYD destinate pieței europene, iar autoritățile portuare au estimat că aproximativ 320 de mașini au fost avariate.",
-    "content_ro": "• **Au fost afectate aproximativ 320 de mașini:** Potrivit bilanțului autorităților portuare, furtuna și incendiul au avariat circa 320 de vehicule. O estimare anterioară publicată de News.ro indica 250 de mașini afectate direct de foc și aproximativ o sută de alte vehicule avariate.\n\n• **În zonă erau depozitate automobile BYD:** Mii de mașini electrice chinezești ale producătorului BYD se aflau pe terenul destinat extinderii portului, în așteptarea distribuirii lor în Europa.\n\n• **Apa mării a ajuns la vehicule:** Incendiul a izbucnit în apropierea cheiului Romualdo Alvargonzález, într-un terminal unde erau păstrate mașini. Cauza tehnică exactă este investigată; apa sărată ajunsă la bateriile litiu-ion poate provoca scurtcircuite și reacții chimice violente.\n\n• **Valurile au putut atinge 12 metri:** Furtuna Diane a adus în regiune o avertizare de cod roșu. Valurile au deplasat mai multe mașini și au avariat protecția nordică a portului, desprinzând aproximativ 60 de metri de parapet de beton.\n\n• **Intervenția a început în jurul orei 3:30:** La operațiune au participat pompieri din Gijón și Asturias, polițiști și reprezentanți ai autorităților portuare. Accesul în zonă a fost restricționat, iar norul toxic format în timpul incendiului a îngreunat intervenția.\n\n• **Nu au fost raportate victime:** Incendiul a fost stins, iar guvernul regional din Asturias a activat temporar și apoi a ridicat măsurile de urgență pentru Gijón. Valoarea pagubelor nu a fost făcută publică.",
-    "kep_kereses": {
-      "wiki": "Gijón",
-      "wiki_en": "Gijón"
-    },
-    "importance_score": 40.0,
-    "top_rank": 180,
+    "top_rank": 182,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23407,7 +23706,7 @@
       "wiki_en": "Central Intelligence Agency"
     },
     "importance_score": 30.0,
-    "top_rank": 181,
+    "top_rank": 183,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23453,7 +23752,7 @@
       "wiki_en": "International Space Station"
     },
     "importance_score": 28.0,
-    "top_rank": 182,
+    "top_rank": 184,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23495,7 +23794,7 @@
     "lead_ro": "Optimizarea consumului și utilizarea mai eficientă a aparatelor pot reduce facturile la electricitate cu 10–20% în sezonul rece, fără instalarea unor panouri fotovoltaice. Gospodăriile cu un consum ridicat pot economisi peste 1.000 de lei în cinci luni de iarnă.",
     "content_ro": "• **Economii posibile și fără panouri fotovoltaice:** Schimbarea modului de consum și folosirea mai eficientă a aparatelor din locuință pot diminua factura la electricitate cu 10–20% în sezonul rece.\n\n• **Peste 1.000 de lei economisiți în unele gospodării:** Locuințele cu un consum ridicat pot reduce cheltuielile cu mai mult de 1.000 de lei în cele cinci luni de iarnă. Suma depinde de consum și de măsurile adoptate.\n\n• **Bateriile pot reduce suplimentar facturile:** Prosumatorii care au panouri fotovoltaice pot obține, potrivit estimărilor, o scădere suplimentară de 30–60% a facturilor prin instalarea bateriilor. Economiile ar putea ajunge la 150–550 de lei lunar și la 1.800–6.600 de lei anual.\n\n• **Sistemele de stocare presupun o investiție importantă:** Costul bateriilor poate varia între 12.000 și 25.000 de lei, în funcție de capacitate, iar recuperarea investiției ar dura între 3,4 și 8,3 ani fără finanțare.",
     "importance_score": 28.0,
-    "top_rank": 183,
+    "top_rank": 185,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23541,7 +23840,7 @@
       "wiki_en": "Gaza Strip"
     },
     "importance_score": 28.0,
-    "top_rank": 184,
+    "top_rank": 186,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23584,7 +23883,7 @@
     "lead_ro": "Marine Le Pen a declarat că, dacă va fi aleasă președinta Franței în 2027, țara ar continua să acorde Ucrainei sprijin militar și umanitar și să instruiască soldați ucraineni. Ea nu a promis noi ajutoare financiare în afara angajamentelor deja asumate.",
     "content_ro": "• **Sprijinul militar ar continua** Potrivit lui Le Pen, Franța ar furniza arme Ucrainei, ar acorda ajutor umanitar și ar instrui militari ucraineni dacă ea ar deveni președinta țării.\n\n• **Ajutorul financiar ar putea fi limitat** Din declarațiile sale anterioare reiese că nu ar aproba noi finanțări peste angajamentele deja asumate, invocând situația dificilă a bugetului francez.\n\n• **Le Pen susține o încheiere prin negocieri** Ea consideră că războiul trebuie să se încheie prin negocieri de pace, în condiții cât mai favorabile pentru Ucraina.\n\n• **Situația financiară a Franței** Datoria publică a țării reprezintă aproximativ 119% din PIB. Le Pen a propus economii bugetare nete de 140 de miliarde de euro pe durata unui mandat de cinci ani.\n\n• **Valoarea ajutorului acordat până acum** Conform estimării Institutului Kiel, până în octombrie 2026 Franța oferise Ucrainei aproape 8 miliarde de euro în sprijin bilateral militar, financiar și umanitar.",
     "importance_score": 20.0,
-    "top_rank": 185,
+    "top_rank": 187,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23630,7 +23929,7 @@
       "wiki_en": "Moldova"
     },
     "importance_score": 20.0,
-    "top_rank": 186,
+    "top_rank": 188,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23676,7 +23975,7 @@
       "wiki_en": "Michael I. Jordan"
     },
     "importance_score": 20.0,
-    "top_rank": 187,
+    "top_rank": 189,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23722,7 +24021,7 @@
       "wiki_en": "Danube"
     },
     "importance_score": 20.0,
-    "top_rank": 188,
+    "top_rank": 190,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23768,7 +24067,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 189,
+    "top_rank": 191,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23814,9 +24113,34 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 190,
+    "top_rank": 192,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_3b889e4401",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/romanian-agri-food-group-carmistin-plans-two-additional-plants-1797835038658-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Carmistin pregătește două noi unități de producție în trei ani; proiectele ar urma să creeze peste 1.000 de locuri de muncă",
+        "link": "https://www.sfin.ro/unitati-productie-carmistin/"
+      }
+    ],
+    "published_at": 1797837076,
+    "title_hu": "Carmistin pregătește două noi unități de producție în trei ani; proiectele ar urma să creeze peste 1.000 de locuri de muncă",
+    "lead_hu": "Grupul agroalimentar Carmistin vizează două unități noi, inclusiv o fabrică de carne de porc, cu peste 1.000 de locuri de muncă....",
+    "content_hu": "Grupul agroalimentar Carmistin vizează două unități noi, inclusiv o fabrică de carne de porc, cu peste 1.000 de locuri de muncă.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_f5f31c70b0",
@@ -23838,31 +24162,6 @@
     "title_hu": "SMTL va construi două centrale fotovoltaice agrivoltaice în Sicilia, prin compania sa din Italia",
     "lead_hu": "SMTL va proiecta și construi două centrale fotovoltaice agrivoltaice în Sicilia, prin Simtel Italia, în cadrul unor contracte EPC....",
     "content_hu": "SMTL va proiecta și construi două centrale fotovoltaice agrivoltaice în Sicilia, prin Simtel Italia, în cadrul unor contracte EPC.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e9ee32e916",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/romanian-energy-company-nova-power-gas-completes-first-1797835692625-150x150.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Nova Power & Gas a finalizat prima etapă de aprindere la centrala din Câmpia Turzii și a pornit stocarea de 100 MW",
-        "link": "https://www.sfin.ro/centrala-nova-power-gas/"
-      }
-    ],
-    "published_at": 1797837033,
-    "title_hu": "Nova Power & Gas a finalizat prima etapă de aprindere la centrala din Câmpia Turzii și a pornit stocarea de 100 MW",
-    "lead_hu": "Nova Power & Gas a finalizat prima aprindere la centrala din Câmpia Turzii și a pus în funcțiune o baterie de stocare de 100 MW....",
-    "content_hu": "Nova Power & Gas a finalizat prima aprindere la centrala din Câmpia Turzii și a pus în funcțiune o baterie de stocare de 100 MW.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -24143,62 +24442,6 @@
     "title_ro": "De la USAID la RUSAID: Planul perfid al lui Vladimir Putin pentru „cucerirea” lumii abandonate de America lui Donald Trump",
     "lead_ro": "Imediat ce administrația președintelui american Donald Trump a renunțat la programele de dezvoltare internațională, Rusia a arătat că vrea să umple golul rămas în urma retragerii Statelor Unite. Crear…",
     "content_ro": "Imediat ce administrația președintelui american Donald Trump a renunțat la programele de dezvoltare internațională, Rusia a arătat că vrea să umple golul rămas în urma retragerii Statelor Unite. Crearea unui echivalent rusesc al USAID (Agenția Statelor Unite pentru Dezvoltare Internațională) i-ar permite lui Vladimir Putin să folosească resursele Moscovei pentru a-și răspândi și mai mult influența în țările în curs de dezvoltare, relatează Newsweek.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_6833844c90",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/20261104_EP-213555A_AR2_0370-150x150.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Eurodeputații pregătesc ofensiva la Washington, dar așteptările privind cooperarea cu SUA rămân moderate",
-        "link": "https://www.sfin.ro/cooperarea-ue-sua-washington/"
-      }
-    ],
-    "published_at": 1797826080,
-    "title_hu": "Eurodeputații pregătesc ofensiva la Washington, dar așteptările privind cooperarea cu SUA rămân moderate",
-    "lead_hu": "Eurodeputații merg la Washington pentru Ucraina, comerț și inteligență artificială, dar nu se așteaptă la schimbări majore în politica SUA.",
-    "content_hu": "Eurodeputații merg la Washington pentru Ucraina, comerț și inteligență artificială, dar nu se așteaptă la schimbări majore în politica SUA.",
-    "title_ro": "Eurodeputații pregătesc ofensiva la Washington, dar așteptările privind cooperarea cu SUA rămân moderate",
-    "lead_ro": "Eurodeputații merg la Washington pentru Ucraina, comerț și inteligență artificială, dar nu se așteaptă la schimbări majore în politica SUA.",
-    "content_ro": "Eurodeputații merg la Washington pentru Ucraina, comerț și inteligență artificială, dar nu se așteaptă la schimbări majore în politica SUA.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_b7b9038ed4",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/2026-12-16T223020Z_1918226891_RC2UCZ9WTK05_RTRMADP_3_NVIDIA-CEO-LUTNICK-CHINA-1797813528-150x150.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Senatul SUA aprobă noi controale pentru exporturile de cipuri avansate, pe fondul scandalului Nvidia",
-        "link": "https://www.sfin.ro/exporturi-cipuri-avansate/"
-      }
-    ],
-    "published_at": 1797825877,
-    "title_hu": "Senatul SUA aprobă noi controale pentru exporturile de cipuri avansate, pe fondul scandalului Nvidia",
-    "lead_hu": "Senatul SUA a adoptat proiecte care extind supravegherea exporturilor de cipuri avansate și impun noi obligații companiilor.",
-    "content_hu": "Senatul SUA a adoptat proiecte care extind supravegherea exporturilor de cipuri avansate și impun noi obligații companiilor.",
-    "title_ro": "Senatul SUA aprobă noi controale pentru exporturile de cipuri avansate, pe fondul scandalului Nvidia",
-    "lead_ro": "Senatul SUA a adoptat proiecte care extind supravegherea exporturilor de cipuri avansate și impun noi obligații companiilor.",
-    "content_ro": "Senatul SUA a adoptat proiecte care extind supravegherea exporturilor de cipuri avansate și impun noi obligații companiilor.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -24591,34 +24834,6 @@
     "title_ro": "Top 5 cele mai citite ştiri din ZF în 18.12.2026",
     "lead_ro": "",
     "content_ro": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_732124d8e1",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://www.cancan.ro/wp-content/uploads/2026/03/irina-fodor-1200x760.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "Irina Fodor, la un pas să piardă avionul spre Thailanda! Ce s-a întâmplat pe Aeroportul Otopeni",
-        "link": "https://www.cancan.ro/irina-fodor-la-un-pas-sa-piarda-avionul-spre-thailanda-ce-s-a-intamplat-pe-aeroportul-otopeni-21569091"
-      }
-    ],
-    "published_at": 1797800485,
-    "title_hu": "Irina Fodor, la un pas să piardă avionul spre Thailanda! Ce s-a întâmplat pe Aeroportul Otopeni",
-    "lead_hu": "Irina Fodor a plecat într-o vacanță de trei săptămâni în Thailanda, alături de soțul ei, Răzvan Fodor, și de fiica lor, Diana. Deși familia aștepta cu nerăbdare această călătorie, aventura a început c…",
-    "content_hu": "Irina Fodor a plecat într-o vacanță de trei săptămâni în Thailanda, alături de soțul ei, Răzvan Fodor, și de fiica lor, Diana. Deși familia aștepta cu nerăbdare această călătorie, aventura a început cu emoții chiar pe Aeroportul Otopeni, unde o întâlnire neașteptată cu Adela Popescu și Radu Vâlcan era cât pe ce să îi facă […]",
-    "title_ro": "Irina Fodor, la un pas să piardă avionul spre Thailanda! Ce s-a întâmplat pe Aeroportul Otopeni",
-    "lead_ro": "Irina Fodor a plecat într-o vacanță de trei săptămâni în Thailanda, alături de soțul ei, Răzvan Fodor, și de fiica lor, Diana. Deși familia aștepta cu nerăbdare această călătorie, aventura a început c…",
-    "content_ro": "Irina Fodor a plecat într-o vacanță de trei săptămâni în Thailanda, alături de soțul ei, Răzvan Fodor, și de fiica lor, Diana. Deși familia aștepta cu nerăbdare această călătorie, aventura a început cu emoții chiar pe Aeroportul Otopeni, unde o întâlnire neașteptată cu Adela Popescu și Radu Vâlcan era cât pe ce să îi facă […]",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
