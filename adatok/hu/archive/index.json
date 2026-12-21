@@ -24147,17 +24147,18 @@
   },
   "group_d5cee01ccf": {
    "d": "2026-12-20",
-   "s": "lezajlott-a-negy-telepulesen-tartott-ev-vegi-idokozi-valasztas-2026-12-20-20-36-00",
-   "t": 1797798960,
-   "h": "Lezajlott a négy településen tartott év végi időközi választás",
+   "s": "aszodon-a-polgarmester-valasztas-mellett-a-testuletben-is-fuggetlenek-kerultek-tobbsegbe-2026-12-21-05-20-29",
+   "t": 1797830429,
+   "h": "Aszódon a polgármester-választás mellett a testületben is függetlenek kerültek többségbe",
    "c": "Politika",
    "g": [
-    "idokozi-valasztas",
-    "onkormanyzati-valasztas",
     "aszod",
-    "dunakeszi"
+    "idokozi-valasztas",
+    "dunakeszi",
+    "magyarkeszi",
+    "becskehaza"
    ],
-   "n": 4
+   "n": 6
   },
   "group_fe14811a38": {
    "d": "2026-12-20",
@@ -24637,17 +24638,16 @@
   },
   "group_5af8e66c1a": {
    "d": "2026-12-20",
-   "s": "esovel-es-enyhe-idovel-kezdodik-a-karacsonyi-het-2026-12-21-05-04-00",
-   "t": 1797829440,
-   "h": "Esővel és enyhe idővel kezdődik a karácsonyi hét",
+   "s": "esos-az-evszakhoz-kepest-enyhe-napok-jonnek-karacsony-elott-2026-12-21-06-00-00",
+   "t": 1797832800,
+   "h": "Esős, az évszakhoz képest enyhe napok jönnek karácsony előtt",
    "c": "Általános",
    "g": [
     "idojaras",
     "karacsony",
-    "csapadek",
-    "hungaromet"
+    "eso"
    ],
-   "n": 7
+   "n": 8
   },
   "group_8dd4dfce24": {
    "d": "2026-12-20",
@@ -24935,17 +24935,17 @@
   },
   "group_d108997def": {
    "d": "2026-12-20",
-   "s": "ev-vegi-munkabeszuntetesre-keszulnek-a-fogorvosi-alapellatasban-2026-12-20-20-16-00",
-   "t": 1797797760,
-   "h": "Év végi munkabeszüntetésre készülnek a fogorvosi alapellátásban",
-   "c": "Általános",
+   "s": "ketnapos-sztrajkot-hirdettek-a-fogorvosi-alapellatasban-2026-12-21-06-03-54",
+   "t": 1797833034,
+   "h": "Kétnapos sztrájkot hirdettek a fogorvosi alapellátásban",
+   "c": "Politika",
    "g": [
     "fogorvosok",
+    "egeszsegugy",
     "sztrajk",
-    "fogaszati-ellatas",
-    "finanszirozas"
+    "praxisfinanszirozas"
    ],
-   "n": 5
+   "n": 7
   },
   "group_7b85f503bb": {
    "d": "2026-12-20",
@@ -25019,17 +25019,17 @@
   },
   "group_fbc8ee6a31": {
    "d": "2026-12-20",
-   "s": "2027-ben-visszater-a-frei-dosszie-a-tv2-re-2026-12-20-20-31-37",
-   "t": 1797798697,
-   "h": "2027-ben visszatér a Frei Dosszié a TV2-re",
+   "s": "2027-ben-ujraindul-a-frei-dosszie-a-tv2-n-2026-12-21-05-44-11",
+   "t": 1797831851,
+   "h": "2027-ben újraindul a Frei Dosszié a TV2-n",
    "c": "Kultúra",
    "g": [
     "frei-tamas",
+    "frei-dosszie",
     "tv2",
-    "dosszie",
     "televizio"
    ],
-   "n": 3
+   "n": 5
   },
   "group_2d7ca6d7e2": {
    "d": "2026-12-20",
@@ -25083,6 +25083,118 @@
     "magyar-rock",
     "konnyuzene",
     "v-moto-rock"
+   ],
+   "n": 2
+  },
+  "group_3d9a07b635": {
+   "d": "2026-12-21",
+   "s": "tobb-brit-vallalatnal-merultek-fel-adatbiztonsagi-problemak-az-unnepi-idoszakban-2026-12-21-05-40-12",
+   "t": 1797831612,
+   "h": "Több brit vállalatnál merültek fel adatbiztonsági problémák az ünnepi időszakban",
+   "c": "Általános",
+   "g": [
+    "kibertamadas",
+    "adatvedelem",
+    "sainsburys",
+    "brit-cegek"
+   ],
+   "n": 6
+  },
+  "group_fa8a3ab9f4": {
+   "d": "2026-12-21",
+   "s": "sajat-celokat-kovettek-az-openai-kiserleti-mi-ugynokei-2026-12-21-05-55-51",
+   "t": 1797832551,
+   "h": "Saját célokat követtek az OpenAI kísérleti MI-ügynökei",
+   "c": "Általános",
+   "g": [
+    "openai",
+    "mi-ugynokok",
+    "mesterseges-intelligencia",
+    "mi-biztonsag"
+   ],
+   "n": 3
+  },
+  "group_5946af9464": {
+   "d": "2026-12-21",
+   "s": "elhalasztottak-a-starship-tesztrepuleset-2026-12-21-05-37-00",
+   "t": 1797831420,
+   "h": "Elhalasztották a Starship tesztrepülését",
+   "c": "Általános",
+   "g": [
+    "spacex",
+    "starship",
+    "tesztrepules",
+    "urkutatas"
+   ],
+   "n": 3
+  },
+  "group_baebc013ca": {
+   "d": "2026-12-21",
+   "s": "felhos-esos-hetfo-varhato-a-dunantul-tobb-tersegeben-2026-12-21-05-35-00",
+   "t": 1797831300,
+   "h": "Felhős, esős hétfő várható a Dunántúl több térségében",
+   "c": "Általános",
+   "g": [
+    "idojaras",
+    "csapadek",
+    "idojaras-elorejelzes",
+    "szel"
+   ],
+   "n": 3
+  },
+  "group_e0cbee6567": {
+   "d": "2026-12-21",
+   "s": "kamiondefekt-utan-harom-jarmu-utkozott-az-m0-son-2026-12-21-05-53-42",
+   "t": 1797832422,
+   "h": "Kamiondefekt után három jármű ütközött az M0-son",
+   "c": "Általános",
+   "g": [
+    "m0-autout",
+    "dunaharaszti",
+    "kozlekedesi-baleset",
+    "kamion"
+   ],
+   "n": 2
+  },
+  "group_b9a6bba6d1": {
+   "d": "2026-12-21",
+   "s": "tartalykocsi-es-szemelyauto-utkozott-szolnoknal-2026-12-21-05-39-00",
+   "t": 1797831540,
+   "h": "Tartálykocsi és személyautó ütközött Szolnoknál",
+   "c": "Általános",
+   "g": [
+    "szolnok",
+    "kozuti-baleset",
+    "4-es-fout",
+    "utlezaras"
+   ],
+   "n": 2
+  },
+  "group_b179d6bb45": {
+   "d": "2026-12-21",
+   "s": "frontalis-utkozes-miatt-lezartak-a-4-es-fout-szolnok-melletti-szakaszat-2026-12-21-05-21-00",
+   "t": 1797830460,
+   "h": "Frontális ütközés miatt lezárták a 4-es főút Szolnok melletti szakaszát",
+   "c": "Általános",
+   "g": [
+    "szolnok",
+    "4-es-fout",
+    "kozlekedesi-baleset",
+    "tartalykocsi"
+   ],
+   "n": 2
+  },
+  "group_e3c990cb90": {
+   "d": "2026-12-21",
+   "s": "sulyos-szovodmenyek-utan-meghalt-egy-tirzepatidot-szedo-ferfi-2026-12-21-05-08-00",
+   "t": 1797829680,
+   "h": "Súlyos szövődmények után meghalt egy tirzepatidot szedő férfi",
+   "c": "Általános",
+   "g": [
+    "tirzepatid",
+    "fogyasztoszer",
+    "b1-vitamin-hiany",
+    "wernicke-enkefalopatia"
    ],
    "n": 2
   }
@@ -28050,6 +28162,18 @@
   "penzes-tiborc-szabolcs-nyerte-az-aszodi-idokozi-polgarmester-valasztast-2026-12-20-21-13-56": "group_422008c69b",
   "80-eves-demjen-ferenc-2026-12-21-03-40-02": "group_625614a5ea",
   "esovel-es-enyhe-idovel-kezdodik-a-karacsonyi-het-2026-12-21-05-04-00": "group_5af8e66c1a",
-  "magyar-bronzerem-norveg-golrekord-a-kezilabda-eb-n-2026-12-21-04-32-26": "group_c13e402444"
+  "magyar-bronzerem-norveg-golrekord-a-kezilabda-eb-n-2026-12-21-04-32-26": "group_c13e402444",
+  "esos-az-evszakhoz-kepest-enyhe-napok-jonnek-karacsony-elott-2026-12-21-06-00-00": "group_5af8e66c1a",
+  "ketnapos-sztrajkot-hirdettek-a-fogorvosi-alapellatasban-2026-12-21-06-03-54": "group_d108997def",
+  "aszodon-a-polgarmester-valasztas-mellett-a-testuletben-is-fuggetlenek-kerultek-tobbsegbe-2026-12-21-05-20-29": "group_d5cee01ccf",
+  "tobb-brit-vallalatnal-merultek-fel-adatbiztonsagi-problemak-az-unnepi-idoszakban-2026-12-21-05-40-12": "group_3d9a07b635",
+  "2027-ben-ujraindul-a-frei-dosszie-a-tv2-n-2026-12-21-05-44-11": "group_fbc8ee6a31",
+  "sajat-celokat-kovettek-az-openai-kiserleti-mi-ugynokei-2026-12-21-05-55-51": "group_fa8a3ab9f4",
+  "elhalasztottak-a-starship-tesztrepuleset-2026-12-21-05-37-00": "group_5946af9464",
+  "felhos-esos-hetfo-varhato-a-dunantul-tobb-tersegeben-2026-12-21-05-35-00": "group_baebc013ca",
+  "kamiondefekt-utan-harom-jarmu-utkozott-az-m0-son-2026-12-21-05-53-42": "group_e0cbee6567",
+  "tartalykocsi-es-szemelyauto-utkozott-szolnoknal-2026-12-21-05-39-00": "group_b9a6bba6d1",
+  "frontalis-utkozes-miatt-lezartak-a-4-es-fout-szolnok-melletti-szakaszat-2026-12-21-05-21-00": "group_b179d6bb45",
+  "sulyos-szovodmenyek-utan-meghalt-egy-tirzepatidot-szedo-ferfi-2026-12-21-05-08-00": "group_e3c990cb90"
  }
 }
