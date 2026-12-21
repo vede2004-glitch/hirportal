@@ -2364,64 +2364,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_c9b5547d24",
-    "tags": [
-      "romania",
-      "idojaras",
-      "karacsony",
-      "lehules"
-    ],
-    "fingerprint": "2c57c49efb3a6f5cf3a3b818325a46a6",
-    "synth_links": [
-      "https://adevarul.ro/stiri-interne/meteo/de-la-17-grade-la-lapovita-in-saptamana-2580597.html",
-      "https://stirileprotv.ro/stiri/vremea/cum-va-fi-vremea-de-craciun-in-romania-anm-anunta-temperaturi-de-pana-la-9-grade.html",
-      "https://www.cancan.ro/temperaturi-neobisnuite-cu-doar-4-zile-inainte-de-craciun-maxime-de-18-grade-celsius-in-romania-21569081",
-      "https://www.g4media.ro/vremea-de-craciun-temperaturile-vor-fi-usor-peste-medie-dar-e-posibil-sa-ploua-prognoza-administratiei-de-meteorologie-pentru-urmatoarea-saptamana.html"
-    ],
-    "category": "Bulvár",
-    "image": "https://www.g4media.ro/wp-content/uploads/2022/04/multiple-people-waiting-transport-station-cars-road.jpeg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "De la 17 grade la lapoviță, în săptămâna Crăciunului. Unde ar putea ninge pe 25 decembrie, potrivit ANM",
-        "link": "https://adevarul.ro/stiri-interne/meteo/de-la-17-grade-la-lapovita-in-saptamana-2580597.html"
-      },
-      {
-        "source": "G4Media",
-        "title": "Vremea de Crăciun | Temperaturile vor fi ușor peste medie, dar e posibil să plouă / Prognoza Administrației de Meteorologie pentru următoarea săptămână",
-        "link": "https://www.g4media.ro/vremea-de-craciun-temperaturile-vor-fi-usor-peste-medie-dar-e-posibil-sa-ploua-prognoza-administratiei-de-meteorologie-pentru-urmatoarea-saptamana.html"
-      },
-      {
-        "source": "Cancan.ro",
-        "title": "Temperaturi neobișnuite cu doar 4 zile înainte de Crăciun. Maxime de 18 grade Celsius în România",
-        "link": "https://www.cancan.ro/temperaturi-neobisnuite-cu-doar-4-zile-inainte-de-craciun-maxime-de-18-grade-celsius-in-romania-21569081"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Cum va fi vremea de Crăciun în România. ANM anunță temperaturi de până la 9 grade",
-        "link": "https://stirileprotv.ro/stiri/vremea/cum-va-fi-vremea-de-craciun-in-romania-anm-anunta-temperaturi-de-pana-la-9-grade.html"
-      }
-    ],
-    "published_at": 1797798036,
-    "title_hu": "Tavaszias meleg után lehűlés várható karácsonyra Romániában",
-    "lead_hu": "Romániában a hét elején több mint 10 fokkal is az évszakos átlag fölé emelkedhetnek a hőmérsékletek, helyenként 17 fokot jeleznek előre. Karácsonyra lehűlés érkezik: a nappali csúcsok 3–9 fok között alakulhatnak, az éjszakák pedig több térségben fagyosak lehetnek.",
-    "content_hu": "• **Szokatlanul meleg hétkezdet** A hét elején az ország nagy részén 5–15 fokos maximumokra lehet számítani, egyes nyugati és délkeleti, valamint domb- és hegyvidéki térségekben pedig 17 fokot is mérhetnek. Több helyen 10 fokot meghaladó lehet az eltérés a sokéves átlagtól.\n\n• **A lehűlés csütörtöktől érkezhet** December 24-től az időjárás közelebb kerülhet az évszakos értékekhez; egyes régiókban mínusz 5 fokig süllyedhetnek a minimumok. Karácsonykor a nappali hőmérsékletek 3–9 fok között várhatók, a középső és északi országrészben pedig jellemzően fagypont alatti éjszakák lehetnek.\n\n• **Csapadék és erős széllökések is előfordulhatnak** Az ünnepi időszakban esőre is számítani lehet. A magashegyekben a széllökések elérhetik a 90 km/órát, a 1500 méter feletti gerinceken pedig a 100–110 km/órát is. A hegyvidéki hótakaró helyenként már meghaladja a 40 centimétert.\n\n• **A hét elején is változékony lesz az idő** A nyugati országrészben elszórtan gyenge eső, magasabban vegyes halmazállapotú csapadék fordulhat elő. A hegyekben 70–90 km/órás széllökések lehetnek, míg a Bánságban, a Körösvidéken és a tengerparton átmenetileg 40–55 km/órás szélerősödés várható.",
-    "title_ro": "După zile neobișnuit de calde, vremea se răcește de Crăciun în România",
-    "lead_ro": "La începutul săptămânii, temperaturile din mare parte a României pot depăși cu peste 10 grade valorile obișnuite, iar în unele zone sunt prognozate maxime de 17 grade. De Crăciun, vremea se răcește: temperaturile diurne vor fi de 3–9 grade, iar nopțile pot aduce îngheț în mai multe regiuni.",
-    "content_ro": "• **Căldură neobișnuită la începutul săptămânii** În primele zile, maximele vor fi în general de 5–15 grade, cu valori de până la 17 grade în unele regiuni din vest și sud-est, precum și în zonele deluroase și montane. În mai multe locuri, temperaturile pot depăși cu peste 10 grade mediile climatologice.\n\n• **Răcirea este așteptată începând de joi** Din 24 decembrie, valorile se vor apropia de cele specifice perioadei, iar în unele regiuni minimele pot coborî până la minus 5 grade. De Crăciun, maximele sunt prognozate între 3 și 9 grade; în centrul și nordul țării, temperaturile nocturne vor fi în general negative.\n\n• **Precipitații și rafale puternice de vânt** În perioada sărbătorilor sunt posibile ploi. La munte, rafalele pot atinge 90 km/h, iar pe crestele aflate la peste 1.500 de metri pot ajunge la 100–110 km/h. În unele zone montane, stratul de zăpadă depășește deja 40 de centimetri.\n\n• **Vreme schimbătoare și la începutul săptămânii** În vestul țării sunt posibile ploi slabe, izolate, iar la altitudini mari pot apărea precipitații mixte. La munte, vântul poate avea rafale de 70–90 km/h; intensificări temporare de 40–55 km/h sunt așteptate în Banat, Crișana și pe litoral.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 48.0,
-    "top_rank": 30,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_ea32dfaadb",
     "tags": [
       "ilie-bolojan",
@@ -2475,7 +2417,7 @@
       "wiki_en": "Ilie Bolojan"
     },
     "importance_score": 48.0,
-    "top_rank": 31,
+    "top_rank": 30,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2533,7 +2475,7 @@
       "wiki_en": "Benjamin Netanyahu"
     },
     "importance_score": 48.0,
-    "top_rank": 32,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2592,6 +2534,64 @@
       "wiki_en": "JD Vance"
     },
     "importance_score": 45.0,
+    "top_rank": 32,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_c9b5547d24",
+    "tags": [
+      "romania",
+      "idojaras",
+      "karacsony",
+      "lehules"
+    ],
+    "fingerprint": "2c57c49efb3a6f5cf3a3b818325a46a6",
+    "synth_links": [
+      "https://adevarul.ro/stiri-interne/meteo/de-la-17-grade-la-lapovita-in-saptamana-2580597.html",
+      "https://stirileprotv.ro/stiri/vremea/cum-va-fi-vremea-de-craciun-in-romania-anm-anunta-temperaturi-de-pana-la-9-grade.html",
+      "https://www.cancan.ro/temperaturi-neobisnuite-cu-doar-4-zile-inainte-de-craciun-maxime-de-18-grade-celsius-in-romania-21569081",
+      "https://www.g4media.ro/vremea-de-craciun-temperaturile-vor-fi-usor-peste-medie-dar-e-posibil-sa-ploua-prognoza-administratiei-de-meteorologie-pentru-urmatoarea-saptamana.html"
+    ],
+    "category": "Bulvár",
+    "image": "https://www.g4media.ro/wp-content/uploads/2022/04/multiple-people-waiting-transport-station-cars-road.jpeg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "De la 17 grade la lapoviță, în săptămâna Crăciunului. Unde ar putea ninge pe 25 decembrie, potrivit ANM",
+        "link": "https://adevarul.ro/stiri-interne/meteo/de-la-17-grade-la-lapovita-in-saptamana-2580597.html"
+      },
+      {
+        "source": "G4Media",
+        "title": "Vremea de Crăciun | Temperaturile vor fi ușor peste medie, dar e posibil să plouă / Prognoza Administrației de Meteorologie pentru următoarea săptămână",
+        "link": "https://www.g4media.ro/vremea-de-craciun-temperaturile-vor-fi-usor-peste-medie-dar-e-posibil-sa-ploua-prognoza-administratiei-de-meteorologie-pentru-urmatoarea-saptamana.html"
+      },
+      {
+        "source": "Cancan.ro",
+        "title": "Temperaturi neobișnuite cu doar 4 zile înainte de Crăciun. Maxime de 18 grade Celsius în România",
+        "link": "https://www.cancan.ro/temperaturi-neobisnuite-cu-doar-4-zile-inainte-de-craciun-maxime-de-18-grade-celsius-in-romania-21569081"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Cum va fi vremea de Crăciun în România. ANM anunță temperaturi de până la 9 grade",
+        "link": "https://stirileprotv.ro/stiri/vremea/cum-va-fi-vremea-de-craciun-in-romania-anm-anunta-temperaturi-de-pana-la-9-grade.html"
+      }
+    ],
+    "published_at": 1797798036,
+    "title_hu": "Tavaszias meleg után lehűlés várható karácsonyra Romániában",
+    "lead_hu": "Romániában a hét elején több mint 10 fokkal is az évszakos átlag fölé emelkedhetnek a hőmérsékletek, helyenként 17 fokot jeleznek előre. Karácsonyra lehűlés érkezik: a nappali csúcsok 3–9 fok között alakulhatnak, az éjszakák pedig több térségben fagyosak lehetnek.",
+    "content_hu": "• **Szokatlanul meleg hétkezdet** A hét elején az ország nagy részén 5–15 fokos maximumokra lehet számítani, egyes nyugati és délkeleti, valamint domb- és hegyvidéki térségekben pedig 17 fokot is mérhetnek. Több helyen 10 fokot meghaladó lehet az eltérés a sokéves átlagtól.\n\n• **A lehűlés csütörtöktől érkezhet** December 24-től az időjárás közelebb kerülhet az évszakos értékekhez; egyes régiókban mínusz 5 fokig süllyedhetnek a minimumok. Karácsonykor a nappali hőmérsékletek 3–9 fok között várhatók, a középső és északi országrészben pedig jellemzően fagypont alatti éjszakák lehetnek.\n\n• **Csapadék és erős széllökések is előfordulhatnak** Az ünnepi időszakban esőre is számítani lehet. A magashegyekben a széllökések elérhetik a 90 km/órát, a 1500 méter feletti gerinceken pedig a 100–110 km/órát is. A hegyvidéki hótakaró helyenként már meghaladja a 40 centimétert.\n\n• **A hét elején is változékony lesz az idő** A nyugati országrészben elszórtan gyenge eső, magasabban vegyes halmazállapotú csapadék fordulhat elő. A hegyekben 70–90 km/órás széllökések lehetnek, míg a Bánságban, a Körösvidéken és a tengerparton átmenetileg 40–55 km/órás szélerősödés várható.",
+    "title_ro": "După zile neobișnuit de calde, vremea se răcește de Crăciun în România",
+    "lead_ro": "La începutul săptămânii, temperaturile din mare parte a României pot depăși cu peste 10 grade valorile obișnuite, iar în unele zone sunt prognozate maxime de 17 grade. De Crăciun, vremea se răcește: temperaturile diurne vor fi de 3–9 grade, iar nopțile pot aduce îngheț în mai multe regiuni.",
+    "content_ro": "• **Căldură neobișnuită la începutul săptămânii** În primele zile, maximele vor fi în general de 5–15 grade, cu valori de până la 17 grade în unele regiuni din vest și sud-est, precum și în zonele deluroase și montane. În mai multe locuri, temperaturile pot depăși cu peste 10 grade mediile climatologice.\n\n• **Răcirea este așteptată începând de joi** Din 24 decembrie, valorile se vor apropia de cele specifice perioadei, iar în unele regiuni minimele pot coborî până la minus 5 grade. De Crăciun, maximele sunt prognozate între 3 și 9 grade; în centrul și nordul țării, temperaturile nocturne vor fi în general negative.\n\n• **Precipitații și rafale puternice de vânt** În perioada sărbătorilor sunt posibile ploi. La munte, rafalele pot atinge 90 km/h, iar pe crestele aflate la peste 1.500 de metri pot ajunge la 100–110 km/h. În unele zone montane, stratul de zăpadă depășește deja 40 de centimetri.\n\n• **Vreme schimbătoare și la începutul săptămânii** În vestul țării sunt posibile ploi slabe, izolate, iar la altitudini mari pot apărea precipitații mixte. La munte, vântul poate avea rafale de 70–90 km/h; intensificări temporare de 40–55 km/h sunt așteptate în Banat, Crișana și pe litoral.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 43.0,
     "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
@@ -3328,11 +3328,6 @@
     "title_ro": "Masacrul de la Bogdanovca a făcut zeci de mii de victime evreiești",
     "lead_ro": "Între 21 decembrie 1941 și 8 ianuarie 1942, la Bogdanovca, în Transnistria aflată sub administrație românească, a avut loc un masacru al evreilor. Numărul victimelor este estimat la cel puțin 48.000, iar unele surse indică până la 56.000 de morți.",
     "content_ro": "• **Între 21 decembrie 1941 și 8 ianuarie 1942**, la Bogdanovca, în Transnistria, au fost uciși în masă evrei.\n\n• **Cel puțin 48.000 de victime** au murit în masacru; raportul Comisiei Internaționale pentru Studierea Holocaustului în România indică aproximativ 48.000, iar memorialul Yad Vashem estimează 56.000.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": "Bogdanovka concentration camp",
-      "probak": 2
-    },
     "importance_score": 35.0,
     "top_rank": 46,
     "is_top_hero": false,
@@ -4505,52 +4500,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_a563f56c22",
-    "tags": [
-      "egeszsegugy",
-      "korhazak",
-      "alexandru-rogobete",
-      "atszervezes"
-    ],
-    "fingerprint": "b7eb5c086d6b65fa4ecc7019acde6f90",
-    "synth_links": [
-      "https://www.mediafax.ro/politic/alexandru-rogobete-reorganizarea-spitalelor-nu-inseamna-inchiderea-acestora-sau-concedierea-angajatilor-ce-modificari-pregateste-ministerul-sanatatii-23863561",
-      "https://www.news.ro/social/alexandru-rogobete-lucram-la-reorganizarea-spitalelor-asta-nu-inseamna-ca-se-inchid-spitale-si-ca-se-dau-oameni-afara-inseamna-reclasificarea-spitalelor-avem-o-birocratie-excesiva-1922401520482026122223073305"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8176893-mediafax_foto-alexandru_dobre-1200x800.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Alexandru Rogobete: Lucrăm la reorganizarea spitalelor. Asta nu înseamnă că se închid spitale şi că se dau oameni afară, înseamnă reclasificarea spitalelor / Avem o birocraţie excesivă",
-        "link": "https://www.news.ro/social/alexandru-rogobete-lucram-la-reorganizarea-spitalelor-asta-nu-inseamna-ca-se-inchid-spitale-si-ca-se-dau-oameni-afara-inseamna-reclasificarea-spitalelor-avem-o-birocratie-excesiva-1922401520482026122223073305"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Alexandru Rogobete: Reorganizarea spitalelor nu înseamnă închiderea acestora sau concedierea angajaților. Ce modificări pregătește Ministerul Sănătății",
-        "link": "https://www.mediafax.ro/politic/alexandru-rogobete-reorganizarea-spitalelor-nu-inseamna-inchiderea-acestora-sau-concedierea-angajatilor-ce-modificari-pregateste-ministerul-sanatatii-23863561"
-      }
-    ],
-    "published_at": 1797797748,
-    "title_hu": "Újrasorolnák a romániai kórházakat",
-    "lead_hu": "Alexandru Rogobete román egészségügyi miniszter szerint a kórházak tervezett átszervezése nem jár intézménybezárásokkal vagy elbocsátásokkal. A tárca a kórházi besorolások és a személyzeti szabályok módosításán dolgozik.",
-    "content_hu": "• **A kórházak új besorolása** Rogobete egészségügyi szakemberekkel és szakszervezeti képviselőkkel együtt dolgozik az intézmények átsorolásán. A miniszter szerint a terv nem tartalmaz kórházbezárást vagy elbocsátást.\n\n• **Egyszerűbb szabályozás** A jelenlegi rendszer nyolc kórházi kategóriát és eltérő finanszírozási díjakat alkalmaz. A miniszter szerint az előírások több mint 25 éve nem változtak, és a rendszer túlzott adminisztrációval jár.\n\n• **A tervezet további útja** A kórházak átsorolásáról szóló kormányhatározat-tervezet nyilvános egyeztetés alatt áll; elfogadására január elején kerülhet sor.\n\n• **Személyzeti szabályok** A minisztérium a kórházi dolgozók létszámának meghatározását is módosítaná. Rogobete szerint az új szabályokat szakmai szervezetekkel és szakszervezetekkel együtt készítik elő.",
-    "title_ro": "Spitalele din România ar putea fi reclasificate",
-    "lead_ro": "Ministrul Sănătății, Alexandru Rogobete, a declarat că reorganizarea pregătită nu presupune închiderea unor spitale sau concedieri. Ministerul lucrează la schimbarea clasificării unităților și a regulilor privind necesarul de personal.",
-    "content_ro": "• **Reclasificarea spitalelor** Rogobete pregătește schimbările împreună cu profesioniști din sănătate și reprezentanți sindicali. Potrivit ministrului, planul nu prevede închiderea unor unități sau concedieri.\n\n• **Simplificarea regulilor** Sistemul actual cuprinde opt categorii de spitale, fiecare cu tarife diferite. Ministrul a spus că reglementările nu au fost revizuite de peste 25 de ani și generează prea multă birocrație.\n\n• **Etapele proiectului** Proiectul de hotărâre privind reclasificarea spitalelor se află în transparență decizională, iar aprobarea sa ar putea avea loc la începutul lunii ianuarie.\n\n• **Normele de personal** Ministerul intenționează să modifice și regulile de stabilire a necesarului de angajați din spitale. Rogobete a precizat că propunerile sunt elaborate în colaborare cu organizații profesionale și sindicate.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 28.0,
-    "top_rank": 71,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_804952d975",
     "tags": [
       "andrew-hayes",
@@ -4592,7 +4541,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 72,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4638,7 +4587,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 73,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4684,7 +4633,7 @@
       "wiki_en": "Bucharest"
     },
     "importance_score": 28.0,
-    "top_rank": 74,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4731,7 +4680,7 @@
       "wiki_en": "United Kingdom"
     },
     "importance_score": 25.0,
-    "top_rank": 75,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4777,7 +4726,7 @@
       "wiki_en": "Gadi Eizenkot"
     },
     "importance_score": 25.0,
-    "top_rank": 76,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4824,7 +4773,7 @@
       "wiki_en": "Alexandru Nazare"
     },
     "importance_score": 25.0,
-    "top_rank": 77,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4870,7 +4819,7 @@
       "wiki_en": "Andy Burnham"
     },
     "importance_score": 25.0,
-    "top_rank": 78,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4916,7 +4865,7 @@
       "wiki_en": "Tirana"
     },
     "importance_score": 25.0,
-    "top_rank": 79,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4962,6 +4911,52 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
+    "top_rank": 79,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_a563f56c22",
+    "tags": [
+      "egeszsegugy",
+      "korhazak",
+      "alexandru-rogobete",
+      "atszervezes"
+    ],
+    "fingerprint": "b7eb5c086d6b65fa4ecc7019acde6f90",
+    "synth_links": [
+      "https://www.mediafax.ro/politic/alexandru-rogobete-reorganizarea-spitalelor-nu-inseamna-inchiderea-acestora-sau-concedierea-angajatilor-ce-modificari-pregateste-ministerul-sanatatii-23863561",
+      "https://www.news.ro/social/alexandru-rogobete-lucram-la-reorganizarea-spitalelor-asta-nu-inseamna-ca-se-inchid-spitale-si-ca-se-dau-oameni-afara-inseamna-reclasificarea-spitalelor-avem-o-birocratie-excesiva-1922401520482026122223073305"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8176893-mediafax_foto-alexandru_dobre-1200x800.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Alexandru Rogobete: Lucrăm la reorganizarea spitalelor. Asta nu înseamnă că se închid spitale şi că se dau oameni afară, înseamnă reclasificarea spitalelor / Avem o birocraţie excesivă",
+        "link": "https://www.news.ro/social/alexandru-rogobete-lucram-la-reorganizarea-spitalelor-asta-nu-inseamna-ca-se-inchid-spitale-si-ca-se-dau-oameni-afara-inseamna-reclasificarea-spitalelor-avem-o-birocratie-excesiva-1922401520482026122223073305"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Alexandru Rogobete: Reorganizarea spitalelor nu înseamnă închiderea acestora sau concedierea angajaților. Ce modificări pregătește Ministerul Sănătății",
+        "link": "https://www.mediafax.ro/politic/alexandru-rogobete-reorganizarea-spitalelor-nu-inseamna-inchiderea-acestora-sau-concedierea-angajatilor-ce-modificari-pregateste-ministerul-sanatatii-23863561"
+      }
+    ],
+    "published_at": 1797797748,
+    "title_hu": "Újrasorolnák a romániai kórházakat",
+    "lead_hu": "Alexandru Rogobete román egészségügyi miniszter szerint a kórházak tervezett átszervezése nem jár intézménybezárásokkal vagy elbocsátásokkal. A tárca a kórházi besorolások és a személyzeti szabályok módosításán dolgozik.",
+    "content_hu": "• **A kórházak új besorolása** Rogobete egészségügyi szakemberekkel és szakszervezeti képviselőkkel együtt dolgozik az intézmények átsorolásán. A miniszter szerint a terv nem tartalmaz kórházbezárást vagy elbocsátást.\n\n• **Egyszerűbb szabályozás** A jelenlegi rendszer nyolc kórházi kategóriát és eltérő finanszírozási díjakat alkalmaz. A miniszter szerint az előírások több mint 25 éve nem változtak, és a rendszer túlzott adminisztrációval jár.\n\n• **A tervezet további útja** A kórházak átsorolásáról szóló kormányhatározat-tervezet nyilvános egyeztetés alatt áll; elfogadására január elején kerülhet sor.\n\n• **Személyzeti szabályok** A minisztérium a kórházi dolgozók létszámának meghatározását is módosítaná. Rogobete szerint az új szabályokat szakmai szervezetekkel és szakszervezetekkel együtt készítik elő.",
+    "title_ro": "Spitalele din România ar putea fi reclasificate",
+    "lead_ro": "Ministrul Sănătății, Alexandru Rogobete, a declarat că reorganizarea pregătită nu presupune închiderea unor spitale sau concedieri. Ministerul lucrează la schimbarea clasificării unităților și a regulilor privind necesarul de personal.",
+    "content_ro": "• **Reclasificarea spitalelor** Rogobete pregătește schimbările împreună cu profesioniști din sănătate și reprezentanți sindicali. Potrivit ministrului, planul nu prevede închiderea unor unități sau concedieri.\n\n• **Simplificarea regulilor** Sistemul actual cuprinde opt categorii de spitale, fiecare cu tarife diferite. Ministrul a spus că reglementările nu au fost revizuite de peste 25 de ani și generează prea multă birocrație.\n\n• **Etapele proiectului** Proiectul de hotărâre privind reclasificarea spitalelor se află în transparență decizională, iar aprobarea sa ar putea avea loc la începutul lunii ianuarie.\n\n• **Normele de personal** Ministerul intenționează să modifice și regulile de stabilire a necesarului de angajați din spitale. Rogobete a precizat că propunerile sunt elaborate în colaborare cu organizații profesionale și sindicate.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 23.0,
     "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
