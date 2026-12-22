@@ -25130,17 +25130,17 @@
   },
   "group_baebc013ca": {
    "d": "2026-12-21",
-   "s": "enyhe-esos-hetfo-varhato-a-dunantul-tobb-reszen-2026-12-21-17-00-00",
-   "t": 1797872400,
-   "h": "Enyhe, esős hétfő várható a Dunántúl több részén",
+   "s": "esos-borult-kedd-varhato-delutan-eszak-fele-huzodik-a-csapadek-2026-12-22-05-17-09",
+   "t": 1797916629,
+   "h": "Esős, borult kedd várható, délután észak felé húzódik a csapadék",
    "c": "Általános",
    "g": [
     "idojaras",
     "eso",
-    "dunantul",
-    "tolna"
+    "keddi-elorejelzes",
+    "fronterzekenyseg"
    ],
-   "n": 4
+   "n": 3
   },
   "group_e0cbee6567": {
    "d": "2026-12-21",
@@ -27169,17 +27169,17 @@
   },
   "group_392c50f2b1": {
    "d": "2026-12-22",
-   "s": "enyhe-tobbnyire-borult-ido-varhato-karacsony-korul-2026-12-22-14-11-00",
-   "t": 1797948660,
-   "h": "Enyhe, többnyire borult idő várható karácsony körül",
+   "s": "frontok-alakitjak-a-karacsonyi-idojarast-a-hegyekben-ho-is-hullhat-2026-12-22-16-50-00",
+   "t": 1797958200,
+   "h": "Frontok alakítják a karácsonyi időjárást, a hegyekben hó is hullhat",
    "c": "Általános",
    "g": [
     "idojaras",
     "karacsony",
-    "elorejelzes",
-    "klimavaltozas"
+    "havazas",
+    "magyarorszag"
    ],
-   "n": 5
+   "n": 6
   },
   "group_fbe661595c": {
    "d": "2026-12-22",
@@ -27239,18 +27239,17 @@
   },
   "group_3967b442b4": {
    "d": "2026-12-22",
-   "s": "szigoritana-az-ai-chipek-exportellenorzeset-az-amerikai-torvenyhozas-2026-12-22-05-31-47",
-   "t": 1797917507,
-   "h": "Szigorítaná az AI-chipek exportellenőrzését az amerikai törvényhozás",
+   "s": "ujabb-amerikai-korlatozasok-zarhatjak-el-kinat-a-fejlett-mi-chipektol-2026-12-22-16-51-52",
+   "t": 1797958312,
+   "h": "Újabb amerikai korlátozások zárhatják el Kínát a fejlett MI-chipektől",
    "c": "Politika",
    "g": [
-    "ai-chipek",
-    "amerikai-kongresszus",
-    "exportellenorzes",
-    "nvidia",
-    "kina"
+    "ai-chip",
+    "kina",
+    "egyesult-allamok",
+    "exportkorlatozas"
    ],
-   "n": 2
+   "n": 4
   },
   "group_26660961be": {
    "d": "2026-12-22",
@@ -28591,17 +28590,17 @@
   },
   "group_81c61747c0": {
    "d": "2026-12-22",
-   "s": "veszelyes-helyzetbe-kerult-egy-latasserult-utas-a-g60-as-vonaton-2026-12-22-15-45-34",
+   "s": "nyitott-vonatajtonal-kerult-veszelybe-egy-latasserult-utas-2026-12-22-15-45-34",
    "t": 1797954334,
-   "h": "Veszélyes helyzetbe került egy látássérült utas a G60-as vonaton",
+   "h": "Nyitott vonatajtónál került veszélybe egy látássérült utas",
    "c": "Általános",
    "g": [
+    "vasut",
+    "latasserultseg",
     "mav",
-    "vonat",
-    "latasserult",
-    "vasutbiztonsag"
+    "vonatbaleset"
    ],
-   "n": 6
+   "n": 8
   },
   "group_970aeda632": {
    "d": "2026-12-22",
@@ -28712,6 +28711,91 @@
     "elrabolva",
     "film",
     "folytatas"
+   ],
+   "n": 2
+  },
+  "group_e240be5205": {
+   "d": "2026-12-22",
+   "s": "januartol-uj-vezerigazgato-iranyithatja-a-nemzeti-vizmuveket-2026-12-22-16-43-26",
+   "t": 1797957806,
+   "h": "Januártól új vezérigazgató irányíthatja a Nemzeti Vízműveket",
+   "c": "Politika",
+   "g": [
+    "gajdos-laszlo",
+    "nemzeti-vizmuvek",
+    "vezeto-valtas",
+    "nyilvanos-palyazat"
+   ],
+   "n": 4
+  },
+  "group_4253bc4326": {
+   "d": "2026-12-22",
+   "s": "elhunyt-fuzesy-zoltan-a-magyar-okolvivas-egykori-kivalosaga-2026-12-22-17-00-41",
+   "t": 1797958841,
+   "h": "Elhunyt Füzesy Zoltán, a magyar ökölvívás egykori kiválósága",
+   "c": "Általános",
+   "g": [
+    "fuzesy-zoltan",
+    "okolvivas",
+    "magyar-sport",
+    "sporttortenet"
+   ],
+   "n": 2
+  },
+  "group_9e899c2f92": {
+   "d": "2026-12-22",
+   "s": "gyogyszereszek-is-felirhatjak-egyes-kronikus-betegek-gyogyszereit-2026-12-22-16-33-00",
+   "t": 1797957180,
+   "h": "Gyógyszerészek is felírhatják egyes krónikus betegek gyógyszereit",
+   "c": "Politika",
+   "g": [
+    "egeszsegugy",
+    "gyogyszerfeliras",
+    "gyogyszereszek",
+    "torvenymodositas"
+   ],
+   "n": 2
+  },
+  "group_81fe86b995": {
+   "d": "2026-12-22",
+   "s": "ket-forinttal-emelkedett-a-benzin-es-a-gazolaj-atlagara-2026-12-22-16-30-57",
+   "t": 1797957057,
+   "h": "Két forinttal emelkedett a benzin és a gázolaj átlagára",
+   "c": "Gazdaság",
+   "g": [
+    "uzemanyagar",
+    "benzin",
+    "gazolaj",
+    "arak"
+   ],
+   "n": 2
+  },
+  "group_b6acc93e72": {
+   "d": "2026-12-22",
+   "s": "tobb-mint-84-ezer-etrend-kiegeszitot-foglalt-le-a-nav-es-a-nebih-2026-12-22-16-22-35",
+   "t": 1797956555,
+   "h": "Több mint 84 ezer étrend-kiegészítőt foglalt le a NAV és a Nébih",
+   "c": "Általános",
+   "g": [
+    "nav",
+    "nebih",
+    "etrend-kiegeszito",
+    "fogyasztovedelem"
+   ],
+   "n": 2
+  },
+  "group_794bf91bd4": {
+   "d": "2026-12-22",
+   "s": "ket-budapesti-vivoverseny-is-uj-helyszint-kap-2026-12-22-16-20-01",
+   "t": 1797956401,
+   "h": "Két budapesti vívóverseny is új helyszínt kap",
+   "c": "Sport",
+   "g": [
+    "vivas",
+    "budapest",
+    "eu-szankciok",
+    "kard-vilagkupa",
+    "parbajtor-grand-prix"
    ],
    "n": 2
   }
@@ -32028,6 +32112,16 @@
   "bekasi-sandor-vezeti-januartol-a-dunaujvarosi-korhazat-2026-12-22-15-27-29": "group_12fb1bfdfd",
   "eltero-unnepi-hangulatot-josolnak-a-csillagjegyeknek-2026-12-22-15-27-13": "group_15bacd35b0",
   "tobb-mint-6135-milliard-forint-volt-a-koltsegvetes-hianya-november-vegeig-2026-12-22-15-24-08": "group_332d7a65e9",
-  "liam-neeson-szerint-csak-egy-ujabb-emberrablas-hozhatna-vissza-az-elrabolva-filmeket-2026-12-22-15-16-28": "group_4d9536a128"
+  "liam-neeson-szerint-csak-egy-ujabb-emberrablas-hozhatna-vissza-az-elrabolva-filmeket-2026-12-22-15-16-28": "group_4d9536a128",
+  "nyitott-vonatajtonal-kerult-veszelybe-egy-latasserult-utas-2026-12-22-15-45-34": "group_81c61747c0",
+  "frontok-alakitjak-a-karacsonyi-idojarast-a-hegyekben-ho-is-hullhat-2026-12-22-16-50-00": "group_392c50f2b1",
+  "ujabb-amerikai-korlatozasok-zarhatjak-el-kinat-a-fejlett-mi-chipektol-2026-12-22-16-51-52": "group_3967b442b4",
+  "januartol-uj-vezerigazgato-iranyithatja-a-nemzeti-vizmuveket-2026-12-22-16-43-26": "group_e240be5205",
+  "elhunyt-fuzesy-zoltan-a-magyar-okolvivas-egykori-kivalosaga-2026-12-22-17-00-41": "group_4253bc4326",
+  "gyogyszereszek-is-felirhatjak-egyes-kronikus-betegek-gyogyszereit-2026-12-22-16-33-00": "group_9e899c2f92",
+  "ket-forinttal-emelkedett-a-benzin-es-a-gazolaj-atlagara-2026-12-22-16-30-57": "group_81fe86b995",
+  "tobb-mint-84-ezer-etrend-kiegeszitot-foglalt-le-a-nav-es-a-nebih-2026-12-22-16-22-35": "group_b6acc93e72",
+  "ket-budapesti-vivoverseny-is-uj-helyszint-kap-2026-12-22-16-20-01": "group_794bf91bd4",
+  "esos-borult-kedd-varhato-delutan-eszak-fele-huzodik-a-csapadek-2026-12-22-05-17-09": "group_baebc013ca"
  }
 }
