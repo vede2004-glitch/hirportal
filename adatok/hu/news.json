@@ -212,7 +212,7 @@
       "wiki": "Országgyűlés",
       "wiki_en": "National Assembly of Hungary"
     },
-    "importance_score": 103.0,
+    "importance_score": 98.0,
     "top_rank": 2,
     "is_top_hero": false,
     "is_top_list": true
@@ -2179,61 +2179,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_13e4bdc111",
-    "tags": [
-      "xbox",
-      "microsoft",
-      "xbox-live",
-      "szolgaltataskieses"
-    ],
-    "fingerprint": "856dfaa2141dd25f277c601b22986ff2",
-    "synth_links": [
-      "https://24.hu/tech/2026/12/22/leallas-xbox-live-microsoft/",
-      "https://444.hu/2026/12/22/elo-a-tarsasjatekokkal-leallt-az-xbox?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "https://hvg.hu/tudomany/20261222_microsoft-xbox-live-leallas-jatekok-indulas",
-      "https://telex.hu/after/2026/12/22/problema-az-xboxnal-jatekok-sem-indulnak"
-    ],
-    "category": "Általános",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c29106cb-855f-455b-89ce-792e4a5223e1.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Lehalt az Xbox, a felhasználók nem tudnak bejelentkezni, a játékok sem indulnak",
-        "link": "https://telex.hu/after/2026/12/22/problema-az-xboxnal-jatekok-sem-indulnak"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Teljesen leállt az Xbox",
-        "link": "https://24.hu/tech/2026/12/22/leallas-xbox-live-microsoft/"
-      },
-      {
-        "source": "444.hu",
-        "title": "Elő a társasjátékokkal: leállt az Xbox",
-        "link": "https://444.hu/2026/12/22/elo-a-tarsasjatekokkal-leallt-az-xbox?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      },
-      {
-        "source": "HVG - Tudomány & Tech",
-        "title": "Leállt az Xbox, nem indulnak el a játékok sem",
-        "link": "https://hvg.hu/tudomany/20261222_microsoft-xbox-live-leallas-jatekok-indulas"
-      }
-    ],
-    "published_at": 1797950062,
-    "title_hu": "Világszerte akadoztak az Xbox online szolgáltatásai",
-    "lead_hu": "December 22-én délelőtt világszerte problémák jelentkeztek az Xbox szolgáltatásaiban. A felhasználók egy része nem tudott bejelentkezni, ezért több játék és online funkció is elérhetetlenné vált.",
-    "content_hu": "• **A leállás kezdete** A Downdetectoron kedd délelőtt, 11 óra után, illetve dél előtt megszaporodtak az Xbox hibájáról szóló bejelentések.\n\n• **Érintett funkciók** A Microsoft a Fiók és profil szolgáltatásnál jelzett problémát. A bejelentkezési gondok miatt a legtöbb játék, alkalmazás és közösségi funkció sem volt használható.\n\n• **A hiba kiterjedése** A beszámolók szerint a kimaradás világszerte érintette az Xbox Live-ot és számos népszerű játékot.\n\n• **A Microsoft reakciója** A vállalat közölte, hogy vizsgálja a hibát és dolgozik a szolgáltatások helyreállításán. A kimaradás okáról és a helyreállítás várható időpontjáról nem adott tájékoztatást.",
-    "kep_kereses": {
-      "wiki": "Xbox",
-      "wiki_en": "Xbox"
-    },
-    "importance_score": 48.0,
-    "top_rank": 30,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_8d6e895625",
     "tags": [
       "banki-dijak",
@@ -2284,6 +2229,61 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
+    "top_rank": 30,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_13e4bdc111",
+    "tags": [
+      "xbox",
+      "microsoft",
+      "xbox-live",
+      "szolgaltataskieses"
+    ],
+    "fingerprint": "856dfaa2141dd25f277c601b22986ff2",
+    "synth_links": [
+      "https://24.hu/tech/2026/12/22/leallas-xbox-live-microsoft/",
+      "https://444.hu/2026/12/22/elo-a-tarsasjatekokkal-leallt-az-xbox?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "https://hvg.hu/tudomany/20261222_microsoft-xbox-live-leallas-jatekok-indulas",
+      "https://telex.hu/after/2026/12/22/problema-az-xboxnal-jatekok-sem-indulnak"
+    ],
+    "category": "Általános",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c29106cb-855f-455b-89ce-792e4a5223e1.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Lehalt az Xbox, a felhasználók nem tudnak bejelentkezni, a játékok sem indulnak",
+        "link": "https://telex.hu/after/2026/12/22/problema-az-xboxnal-jatekok-sem-indulnak"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Teljesen leállt az Xbox",
+        "link": "https://24.hu/tech/2026/12/22/leallas-xbox-live-microsoft/"
+      },
+      {
+        "source": "444.hu",
+        "title": "Elő a társasjátékokkal: leállt az Xbox",
+        "link": "https://444.hu/2026/12/22/elo-a-tarsasjatekokkal-leallt-az-xbox?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      },
+      {
+        "source": "HVG - Tudomány & Tech",
+        "title": "Leállt az Xbox, nem indulnak el a játékok sem",
+        "link": "https://hvg.hu/tudomany/20261222_microsoft-xbox-live-leallas-jatekok-indulas"
+      }
+    ],
+    "published_at": 1797950062,
+    "title_hu": "Világszerte akadoztak az Xbox online szolgáltatásai",
+    "lead_hu": "December 22-én délelőtt világszerte problémák jelentkeztek az Xbox szolgáltatásaiban. A felhasználók egy része nem tudott bejelentkezni, ezért több játék és online funkció is elérhetetlenné vált.",
+    "content_hu": "• **A leállás kezdete** A Downdetectoron kedd délelőtt, 11 óra után, illetve dél előtt megszaporodtak az Xbox hibájáról szóló bejelentések.\n\n• **Érintett funkciók** A Microsoft a Fiók és profil szolgáltatásnál jelzett problémát. A bejelentkezési gondok miatt a legtöbb játék, alkalmazás és közösségi funkció sem volt használható.\n\n• **A hiba kiterjedése** A beszámolók szerint a kimaradás világszerte érintette az Xbox Live-ot és számos népszerű játékot.\n\n• **A Microsoft reakciója** A vállalat közölte, hogy vizsgálja a hibát és dolgozik a szolgáltatások helyreállításán. A kimaradás okáról és a helyreállítás várható időpontjáról nem adott tájékoztatást.",
+    "kep_kereses": {
+      "wiki": "Xbox",
+      "wiki_en": "Xbox"
+    },
+    "importance_score": 43.0,
     "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
@@ -3113,49 +3113,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_e7b88c7812",
-    "tags": [
-      "zalatnay-sarolta",
-      "stroke",
-      "egeszseg",
-      "magyar-enekesno"
-    ],
-    "fingerprint": "90b6d50227113639ddc731d5c64f8df0",
-    "synth_links": [
-      "https://24.hu/elet-stilus/2026/12/22/zalatnay-sarolta-stroke-breaking/",
-      "https://telex.hu/after/2026/12/22/zalatnay-sarolta-stroke-korhaz-mento-surgossegi"
-    ],
-    "category": "Bulvár",
-    "image": "https://assets.telex.hu/images/20261222/1797959571-temp-5bdmamlb75v62pakadf_cimlap-normal.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Stroke-kal került kórházba Zalatnay Sarolta",
-        "link": "https://24.hu/elet-stilus/2026/12/22/zalatnay-sarolta-stroke-breaking/"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Stroke-ot kapott Zalatnay Sarolta",
-        "link": "https://telex.hu/after/2026/12/22/zalatnay-sarolta-stroke-korhaz-mento-surgossegi"
-      }
-    ],
-    "published_at": 1797960882,
-    "title_hu": "Stroke után lábadozik Zalatnay Sarolta",
-    "lead_hu": "Zalatnay Sarolta kedden közölte, hogy stroke-ot kapott, és kórházi, illetve sürgősségi ellátásra szorult. Az énekesnő beszámolója szerint időben felismerték a bajt; családja és barátai támogatják a felépülésben.",
-    "content_hu": "• **Kórházi ellátásra volt szüksége** Zalatnay Saroltának stroke miatt; mentő vitte be, és sürgősségi vizsgálaton is átesett.\n\n• **Időben észlelték a problémát** – írta az énekesnő, aki beszámolója szerint nagyon megijedt a történtektől.\n\n• **Családja és barátai támogatják** a lábadozásban; külön kiemelte lánya segítségét.\n\n• **Jövőre koncerteket tervez**: Zalatnay azt írta, vissza szeretne térni, és nagyobb fellépéseket is tervez.",
-    "kep_kereses": {
-      "wiki": "Zalatnay Sarolta",
-      "wiki_en": "Sarolta Zalatnay"
-    },
-    "importance_score": 35.0,
-    "top_rank": 50,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_dd482cb26f",
     "tags": [
       "m3-as-autopalya",
@@ -3194,7 +3151,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 51,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3237,7 +3194,7 @@
       "wiki_en": "United States Congress"
     },
     "importance_score": 33.0,
-    "top_rank": 52,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3280,7 +3237,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 53,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3330,7 +3287,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 33.0,
-    "top_rank": 54,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3379,7 +3336,7 @@
       "wiki_en": "István Kapitány"
     },
     "importance_score": 33.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3414,7 +3371,7 @@
     "lead_hu": "A város hivatalos tűzoltóit riasztották a helyszínre....",
     "content_hu": "A város hivatalos tűzoltóit riasztották a helyszínre.",
     "importance_score": 30.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3463,7 +3420,7 @@
       "wiki_en": "Jimmy Lai"
     },
     "importance_score": 30.0,
-    "top_rank": 57,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3512,6 +3469,49 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
+    "top_rank": 57,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_e7b88c7812",
+    "tags": [
+      "zalatnay-sarolta",
+      "stroke",
+      "egeszseg",
+      "magyar-enekesno"
+    ],
+    "fingerprint": "90b6d50227113639ddc731d5c64f8df0",
+    "synth_links": [
+      "https://24.hu/elet-stilus/2026/12/22/zalatnay-sarolta-stroke-breaking/",
+      "https://telex.hu/after/2026/12/22/zalatnay-sarolta-stroke-korhaz-mento-surgossegi"
+    ],
+    "category": "Bulvár",
+    "image": "https://assets.telex.hu/images/20261222/1797959571-temp-5bdmamlb75v62pakadf_cimlap-normal.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Stroke-kal került kórházba Zalatnay Sarolta",
+        "link": "https://24.hu/elet-stilus/2026/12/22/zalatnay-sarolta-stroke-breaking/"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Stroke-ot kapott Zalatnay Sarolta",
+        "link": "https://telex.hu/after/2026/12/22/zalatnay-sarolta-stroke-korhaz-mento-surgossegi"
+      }
+    ],
+    "published_at": 1797960882,
+    "title_hu": "Stroke után lábadozik Zalatnay Sarolta",
+    "lead_hu": "Zalatnay Sarolta kedden közölte, hogy stroke-ot kapott, és kórházi, illetve sürgősségi ellátásra szorult. Az énekesnő beszámolója szerint időben felismerték a bajt; családja és barátai támogatják a felépülésben.",
+    "content_hu": "• **Kórházi ellátásra volt szüksége** Zalatnay Saroltának stroke miatt; mentő vitte be, és sürgősségi vizsgálaton is átesett.\n\n• **Időben észlelték a problémát** – írta az énekesnő, aki beszámolója szerint nagyon megijedt a történtektől.\n\n• **Családja és barátai támogatják** a lábadozásban; külön kiemelte lánya segítségét.\n\n• **Jövőre koncerteket tervez**: Zalatnay azt írta, vissza szeretne térni, és nagyobb fellépéseket is tervez.",
+    "kep_kereses": {
+      "wiki": "Zalatnay Sarolta",
+      "wiki_en": "Sarolta Zalatnay"
+    },
+    "importance_score": 28.0,
     "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
@@ -4081,122 +4081,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_be034e6c6e",
-    "tags": [
-      "kekain",
-      "drogcsempeszet",
-      "bekes-megye",
-      "gyula"
-    ],
-    "fingerprint": "e2ed42da493de0f0f44b254f48e73a58",
-    "synth_links": [
-      "https://24.hu/belfold/2026/12/22/gyula-drogkereskedo-apa-es-fia-kokain/",
-      "https://www.beol.hu/helyi-kek-hirek/2026/12/kabitoszer-kereskedelem-kokain-gyula-mezobereny?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Általános",
-    "image": "https://s.24.hu/app/uploads/2026/12/kepernyokep-2026-12-22-134312-e1797944709783.png",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "BEOL (Békés)",
-        "title": "A szerszámosszekrény alsó fiókja alá rejtette a három kiló kokaint",
-        "link": "https://www.beol.hu/helyi-kek-hirek/2026/12/kabitoszer-kereskedelem-kokain-gyula-mezobereny?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Rejtélyes motorszállítás és repülőutak: három kiló kokainnal bukott le a külföldről drogot csempésző Békés megyei apa-fia páros",
-        "link": "https://24.hu/belfold/2026/12/22/gyula-drogkereskedo-apa-es-fia-kokain/"
-      }
-    ],
-    "published_at": 1797950360,
-    "title_hu": "Három férfit vettek őrizetbe egy háromkilós kokainfogás után",
-    "lead_hu": "Három Békés megyei férfit gyanúsítanak azzal, hogy külföldről szereztek be kábítószert magyarországi értékesítésre. A rendőrök egy gyulai ház garázsában három kilogramm, előzetes vizsgálat szerint kokaint találtak.",
-    "content_hu": "• **Három férfi őrizetben** A rendőrség egy 51 és egy 24 éves gyulai, valamint egy 26 éves mezőberényi férfit vett őrizetbe kábítószer-kereskedelem gyanújával.\n\n• **Három kilogrammnyi anyagot foglaltak le** A gyulai férfi garázsában, egy szerszámos szekrény alatt talált csomagokban a kezdeti vizsgálat kokaint azonosított.\n\n• **Külföldi beszerzőutakra gyanakodnak** A nyomozás adatai szerint a két idősebb férfi két európai országba utazott kábítószerért, a gyulai férfi Budapesten élő fia pedig segíthetett az üzletek lebonyolításában.\n\n• **Járműveket és eszközöket is lefoglaltak** A rendőrök négy autót, egy utánfutót, mobiltelefonokat, táblagépet és a feltételezett kábítószer-értékesítésből származó pénzt foglaltak le.",
-    "kep_kereses": {
-      "wiki": "Gyula",
-      "wiki_en": "Gyula"
-    },
-    "importance_score": 28.0,
-    "top_rank": 73,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_81c2bd5675",
-    "tags": [
-      "ukrajna",
-      "zelenszkij",
-      "ballisztikus-raketa",
-      "orosz-ukran-haboru"
-    ],
-    "fingerprint": "9545a8b842029aaa39cc5b921688a271",
-    "synth_links": [
-      "https://24.hu/kulfold/2026/12/22/ukrajna-zelenszkij-raketa-haboru/",
-      "https://444.hu/2026/12/22/volodimir-zelenszkij-ukrajna-eloszor-vetett-be-sajat-gyartmanyu-ballisztikus-raketat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-    ],
-    "category": "Politika",
-    "image": "https://s.24.hu/app/uploads/2026/12/000_d82c6uh-e1795257225440-768x433-1.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Videó: Ukrajna először vetett be saját gyártású ballisztikus rakétát orosz célpont ellen",
-        "link": "https://24.hu/kulfold/2026/12/22/ukrajna-zelenszkij-raketa-haboru/"
-      },
-      {
-        "source": "444.hu",
-        "title": "Volodimir Zelenszkij: Ukrajna először vetett be saját gyártmányú ballisztikus rakétát",
-        "link": "https://444.hu/2026/12/22/volodimir-zelenszkij-ukrajna-eloszor-vetett-be-sajat-gyartmanyu-ballisztikus-raketat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      }
-    ],
-    "published_at": 1797950137,
-    "title_hu": "Ukrajna saját gyártmányú ballisztikus rakétát vetett be orosz célpont ellen",
-    "lead_hu": "Volodimir Zelenszkij közlése szerint Ukrajna először használt saját gyártású ballisztikus rakétát orosz katonai célpont ellen. Az elnök az FP-7-es bevetését sikeresnek nevezte, és arról is beszámolt, hogy újraindult az FP-9-esek gyártása.",
-    "content_hu": "• **Első bevetés** Zelenszkij december 22-én arról számolt be, hogy az ukrán haderő saját gyártású FP-7-es ballisztikus rakétával támadott meg egy orosz katonai célpontot. Az elnök sikeresnek értékelte a műveletet.\n\n• **Az FP-7 képességei** A rakéta legfeljebb 800 kilogrammos robbanótöltetet hordozhat, hatótávolsága pedig elérheti a 850 kilométert.\n\n• **Újraindult az FP-9 gyártása** Ukrajna ismét előállítja az FP-9-es rakétákat, amelyek hatótávolsága elérheti az ezer kilométert. A gyártást korábban az előállító létesítmény elleni támadás miatt kellett leállítani.",
-    "kep_kereses": {
-      "wiki": "Ukrajna",
-      "wiki_en": "Ukraine"
-    },
-    "importance_score": 28.0,
-    "top_rank": 74,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_3953f1ddb6",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.kisalfold.hu/2026/12/4oignwdKFXCTw-Ts2gkLNbjjbhs1TPurTkQKsVR5xJ8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMjEvYzUwZDdkOTdlNzgxY2VlMTBmYTg4ODY0ZTE5YmJlZDljZmJiNjJjMDU4MDY3NTQ2NzUyNDU4YTYwZTdhY2VlNQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Kisalföld (Győr)",
-        "title": "Megteltek a szívek, a szentegyházi filivel megvalósult a magyar a karácsony Osliban",
-        "link": "https://www.kisalfold.hu/helyi-kozelet/2026/12/szentegyhazi-fili-osli-haaz-sandor-koncert-templom?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Maszol",
-        "title": "Közös adventi istentisztelettel hangolódtak a karácsonyra Szilágynagyfaluban",
-        "link": "https://maszol.ro/belfold/Kozos-adventi-istentisztelettel-hangolodtak-a-karacsonyra-Szilagynagyfaluban"
-      }
-    ],
-    "published_at": 1797950041,
-    "title_hu": "Megteltek a szívek, a szentegyházi filivel megvalósult a magyar a karácsony Osliban",
-    "lead_hu": "A szentegyházi fili adott adventi koncertet az osli templomban. A helyiek szeretettel várták őket.",
-    "content_hu": "A szentegyházi fili adott adventi koncertet az osli templomban. A helyiek szeretettel várták őket.",
-    "importance_score": 28.0,
-    "top_rank": 75,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_4fb111d1a5",
     "tags": [
       "tisza-part",
@@ -4235,7 +4119,7 @@
       "wiki_en": "Tisza Party"
     },
     "importance_score": 28.0,
-    "top_rank": 76,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4278,7 +4162,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 77,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4321,7 +4205,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 78,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4364,7 +4248,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 79,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4407,7 +4291,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 80,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4437,7 +4321,7 @@
     "lead_hu": "A helyszínre a hajdúszoboszlói hivatásos tűzoltók érkeztek.",
     "content_hu": "A helyszínre a hajdúszoboszlói hivatásos tűzoltók érkeztek.",
     "importance_score": 28.0,
-    "top_rank": 81,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4480,7 +4364,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 82,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4510,7 +4394,7 @@
     "lead_hu": "Elszólta magát az egyik kormánypárti képviselő: az ellenzéket akarják elhallgattatni.",
     "content_hu": "Elszólta magát az egyik kormánypárti képviselő: az ellenzéket akarják elhallgattatni.",
     "importance_score": 28.0,
-    "top_rank": 83,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4553,7 +4437,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 84,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4583,7 +4467,7 @@
     "lead_hu": "Baleset történt Zalaegerszegen.",
     "content_hu": "Baleset történt Zalaegerszegen.",
     "importance_score": 28.0,
-    "top_rank": 85,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4627,7 +4511,7 @@
       "wiki_en": "Jared Kushner"
     },
     "importance_score": 28.0,
-    "top_rank": 86,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4670,8 +4554,8 @@
       "wiki": "Norvég női kézilabda-válogatott",
       "wiki_en": "Norway women's national handball team"
     },
-    "importance_score": 28.0,
-    "top_rank": 87,
+    "importance_score": 25.0,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4714,7 +4598,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 88,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4757,7 +4641,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 89,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4796,7 +4680,7 @@
     "lead_hu": "Fejes Péter legfőbb ügyész az Országgyűlésben válaszolt Latorcai Csaba kérdésére, hogy miért marad letartóztatásban az NKA ügyében meggyanúsított volt államtitkár. A döntést a gyanú súlyával, az iratmegsemmisítés gyanújával és a tanúvallomások befolyásolásának veszélyével indokolta.",
     "content_hu": "• **Az ügyészség indokai** Fejes Péter szerint a gyanúsítottat érintő bűncselekmény kiemelkedő súlya és elhúzódó időtartama, valamint a minisztériumi iratmegsemmisítés és a vallomások befolyásolásában való feltételezett közreműködés is alátámasztja a letartóztatást.\n\n• **Latorcai kifogásai** A KDNP-s képviselő a volt államtitkár rendezett családi és egzisztenciális körülményeire hivatkozva vitatta a szökés veszélyét. Szerinte az iratok lefoglalása és a tanúk többségének kihallgatása miatt a bizonyítás veszélyeztetése sem indokolja a fogva tartást.\n\n• **Varga-Bajusz állításai** A volt államtitkár korábban nyilvánosságra hozott levelében politikai indíttatásúnak nevezte az eljárást, és a védelemhez való joga sérelméről, valamint burkolt fenyegetésről számolt be. Ezek az ő állításai; az ügyészségi gyanú szerint szakmai és bizalmi kapcsolata révén rálátása lehetett az NKA-támogatások elosztására.",
     "importance_score": 25.0,
-    "top_rank": 90,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4839,7 +4723,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 91,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4869,7 +4753,7 @@
     "lead_hu": "A baleset során egy ember könnyű sérüléseket szenvedett....",
     "content_hu": "A baleset során egy ember könnyű sérüléseket szenvedett.",
     "importance_score": 25.0,
-    "top_rank": 92,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4899,37 +4783,123 @@
     "lead_hu": "Mi változik és minek kellene változnia 2027-ben? Farkas András nyugdíjszakértő foglalta össze a legfontosabbakat.",
     "content_hu": "Mi változik és minek kellene változnia 2027-ben? Farkas András nyugdíjszakértő foglalta össze a legfontosabbakat.",
     "importance_score": 25.0,
-    "top_rank": 93,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_758c05165c",
+    "group_id": "group_be034e6c6e",
     "tags": [
-      "gazdasag"
+      "kekain",
+      "drogcsempeszet",
+      "bekes-megye",
+      "gyula"
     ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/p/a/r/parlament-879215.jpg",
+    "fingerprint": "e2ed42da493de0f0f44b254f48e73a58",
+    "synth_links": [
+      "https://24.hu/belfold/2026/12/22/gyula-drogkereskedo-apa-es-fia-kokain/",
+      "https://www.beol.hu/helyi-kek-hirek/2026/12/kabitoszer-kereskedelem-kokain-gyula-mezobereny?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/kepernyokep-2026-12-22-134312-e1797944709783.png",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "BEOL (Békés)",
+        "title": "A szerszámosszekrény alsó fiókja alá rejtette a három kiló kokaint",
+        "link": "https://www.beol.hu/helyi-kek-hirek/2026/12/kabitoszer-kereskedelem-kokain-gyula-mezobereny?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Rejtélyes motorszállítás és repülőutak: három kiló kokainnal bukott le a külföldről drogot csempésző Békés megyei apa-fia páros",
+        "link": "https://24.hu/belfold/2026/12/22/gyula-drogkereskedo-apa-es-fia-kokain/"
+      }
+    ],
+    "published_at": 1797950360,
+    "title_hu": "Három férfit vettek őrizetbe egy háromkilós kokainfogás után",
+    "lead_hu": "Három Békés megyei férfit gyanúsítanak azzal, hogy külföldről szereztek be kábítószert magyarországi értékesítésre. A rendőrök egy gyulai ház garázsában három kilogramm, előzetes vizsgálat szerint kokaint találtak.",
+    "content_hu": "• **Három férfi őrizetben** A rendőrség egy 51 és egy 24 éves gyulai, valamint egy 26 éves mezőberényi férfit vett őrizetbe kábítószer-kereskedelem gyanújával.\n\n• **Három kilogrammnyi anyagot foglaltak le** A gyulai férfi garázsában, egy szerszámos szekrény alatt talált csomagokban a kezdeti vizsgálat kokaint azonosított.\n\n• **Külföldi beszerzőutakra gyanakodnak** A nyomozás adatai szerint a két idősebb férfi két európai országba utazott kábítószerért, a gyulai férfi Budapesten élő fia pedig segíthetett az üzletek lebonyolításában.\n\n• **Járműveket és eszközöket is lefoglaltak** A rendőrök négy autót, egy utánfutót, mobiltelefonokat, táblagépet és a feltételezett kábítószer-értékesítésből származó pénzt foglaltak le.",
+    "kep_kereses": {
+      "wiki": "Gyula",
+      "wiki_en": "Gyula"
+    },
+    "importance_score": 23.0,
+    "top_rank": 91,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_81c2bd5675",
+    "tags": [
+      "ukrajna",
+      "zelenszkij",
+      "ballisztikus-raketa",
+      "orosz-ukran-haboru"
+    ],
+    "fingerprint": "9545a8b842029aaa39cc5b921688a271",
+    "synth_links": [
+      "https://24.hu/kulfold/2026/12/22/ukrajna-zelenszkij-raketa-haboru/",
+      "https://444.hu/2026/12/22/volodimir-zelenszkij-ukrajna-eloszor-vetett-be-sajat-gyartmanyu-ballisztikus-raketat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+    ],
+    "category": "Politika",
+    "image": "https://s.24.hu/app/uploads/2026/12/000_d82c6uh-e1795257225440-768x433-1.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Videó: Ukrajna először vetett be saját gyártású ballisztikus rakétát orosz célpont ellen",
+        "link": "https://24.hu/kulfold/2026/12/22/ukrajna-zelenszkij-raketa-haboru/"
+      },
+      {
+        "source": "444.hu",
+        "title": "Volodimir Zelenszkij: Ukrajna először vetett be saját gyártmányú ballisztikus rakétát",
+        "link": "https://444.hu/2026/12/22/volodimir-zelenszkij-ukrajna-eloszor-vetett-be-sajat-gyartmanyu-ballisztikus-raketat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      }
+    ],
+    "published_at": 1797950137,
+    "title_hu": "Ukrajna saját gyártmányú ballisztikus rakétát vetett be orosz célpont ellen",
+    "lead_hu": "Volodimir Zelenszkij közlése szerint Ukrajna először használt saját gyártású ballisztikus rakétát orosz katonai célpont ellen. Az elnök az FP-7-es bevetését sikeresnek nevezte, és arról is beszámolt, hogy újraindult az FP-9-esek gyártása.",
+    "content_hu": "• **Első bevetés** Zelenszkij december 22-én arról számolt be, hogy az ukrán haderő saját gyártású FP-7-es ballisztikus rakétával támadott meg egy orosz katonai célpontot. Az elnök sikeresnek értékelte a műveletet.\n\n• **Az FP-7 képességei** A rakéta legfeljebb 800 kilogrammos robbanótöltetet hordozhat, hatótávolsága pedig elérheti a 850 kilométert.\n\n• **Újraindult az FP-9 gyártása** Ukrajna ismét előállítja az FP-9-es rakétákat, amelyek hatótávolsága elérheti az ezer kilométert. A gyártást korábban az előállító létesítmény elleni támadás miatt kellett leállítani.",
+    "kep_kereses": {
+      "wiki": "Ukrajna",
+      "wiki_en": "Ukraine"
+    },
+    "importance_score": 23.0,
+    "top_rank": 92,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_3953f1ddb6",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.kisalfold.hu/2026/12/4oignwdKFXCTw-Ts2gkLNbjjbhs1TPurTkQKsVR5xJ8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMjEvYzUwZDdkOTdlNzgxY2VlMTBmYTg4ODY0ZTE5YmJlZDljZmJiNjJjMDU4MDY3NTQ2NzUyNDU4YTYwZTdhY2VlNQ.jpg",
     "is_synthesized": false,
     "sources_count": 2,
     "sources": [
       {
-        "source": "Portfolio - Gazdaság",
-        "title": "Tisza-kormány: Orbán Anita új gázforrásról tárgyalt, Magyar Péter miniszterelnökként tért vissza Bicskére",
-        "link": "https://www.portfolio.hu/gazdasag/20261221/tisza-kormany-orban-anita-uj-gazforrasrol-targyalt-magyar-peter-miniszterelnokkent-tert-vissza-bicskere-884903"
+        "source": "Kisalföld (Győr)",
+        "title": "Megteltek a szívek, a szentegyházi filivel megvalósult a magyar a karácsony Osliban",
+        "link": "https://www.kisalfold.hu/helyi-kozelet/2026/12/szentegyhazi-fili-osli-haaz-sandor-koncert-templom?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
       },
       {
         "source": "Maszol",
-        "title": "Megalapozták a magyar és a román külügyi tárcák közötti együttműködést",
-        "link": "https://maszol.ro/kulfold/Megalapoztak-a-magyar-es-a-roman-kulugyi-tarcak-kozotti-egyuttmukodest"
+        "title": "Közös adventi istentisztelettel hangolódtak a karácsonyra Szilágynagyfaluban",
+        "link": "https://maszol.ro/belfold/Kozos-adventi-istentisztelettel-hangolodtak-a-karacsonyra-Szilagynagyfaluban"
       }
     ],
-    "published_at": 1797885180,
-    "title_hu": "Tisza-kormány: Orbán Anita új gázforrásról tárgyalt, Magyar Péter miniszterelnökként tért vissza Bicskére",
-    "lead_hu": "Orbán Anita román kollégájával tárgyalt a fekete-tengeri gáz magyarországi piacra jutásáról, Magyar Péter pedig parlamenti felszólalása után a bicskei gyermekotthonba látogatott, ahol karácsonyi ajánd...",
-    "content_hu": "Orbán Anita román kollégájával tárgyalt a fekete-tengeri gáz magyarországi piacra jutásáról, Magyar Péter pedig parlamenti felszólalása után a bicskei gyermekotthonba látogatott, ahol karácsonyi ajándékokat adott át. Eközben több helyszínen is kutatást tartottak a nyomozók Orbán Viktor közösségi médiás szerződéseivel összefüggésben, és a kormány a vállalkozások hitelfelvételét érintő könnyítésekről is beszámolt. A hétfői belpolitikai fejleményekről folyamatosan frissülő cikkünkben számolunk be.",
-    "importance_score": 25.0,
-    "top_rank": 94,
+    "published_at": 1797950041,
+    "title_hu": "Megteltek a szívek, a szentegyházi filivel megvalósult a magyar a karácsony Osliban",
+    "lead_hu": "A szentegyházi fili adott adventi koncertet az osli templomban. A helyiek szeretettel várták őket.",
+    "content_hu": "A szentegyházi fili adott adventi koncertet az osli templomban. A helyiek szeretettel várták őket.",
+    "importance_score": 23.0,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4972,7 +4942,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 95,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5015,7 +4985,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 96,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5059,7 +5029,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 97,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5102,7 +5072,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 98,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5145,7 +5115,7 @@
       "wiki_en": "United Airlines"
     },
     "importance_score": 23.0,
-    "top_rank": 99,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5188,7 +5158,7 @@
       "wiki_en": "National Assembly (Hungary)"
     },
     "importance_score": 23.0,
-    "top_rank": 100,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5218,7 +5188,7 @@
     "lead_hu": "Tizenhatmilliárd eurónyi fegyvert és lőszert kér Kijev.",
     "content_hu": "Tizenhatmilliárd eurónyi fegyvert és lőszert kér Kijev.",
     "importance_score": 23.0,
-    "top_rank": 101,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5248,7 +5218,7 @@
     "lead_hu": "Zalacsány határában forgalmi akadályra kell számítani....",
     "content_hu": "Zalacsány határában forgalmi akadályra kell számítani.",
     "importance_score": 23.0,
-    "top_rank": 102,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5291,7 +5261,7 @@
       "wiki_en": "Törökszentmiklós"
     },
     "importance_score": 23.0,
-    "top_rank": 103,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5330,7 +5300,7 @@
     "lead_hu": "Az RTL 2027. január 4-én új, Összkép című politikai és közéleti műsort indít, amelyben Krizsó Szilvia is szerepet kap. A hétköznap esténként jelentkező adás elsőként az RTL Hírek YouTube-csatornáján lesz követhető.",
     "content_hu": "• **Indulás januárban** Az Összkép első adása 2027. január 4-én érkezik, ezt követően hétköznap esténként 20 órától élőben sugározzák az RTL Hírek YouTube-csatornáján.\n\n• **Televíziós megjelenés** Az online adást késő este az RTL televíziós csatornáján is bemutatják, friss hírösszefoglalóval.\n\n• **Műsorvezetők** Krizsó Szilvia Rábai Balázzsal és Kéri Barnával felváltva vezeti majd az új produkciót; Krizsó az RTL hírigazgatóságához csatlakozik.\n\n• **Témák és feldolgozás** A műsor politikai, gazdasági és társadalmi ügyeket vesz napirendre, többek között helyszíni riportokkal, stúdióbeszélgetésekkel és eltérő álláspontok bemutatásával.",
     "importance_score": 23.0,
-    "top_rank": 104,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5373,7 +5343,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 105,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5403,7 +5373,7 @@
     "lead_hu": "Falukarácsonyt tartottak Gutorföldén.",
     "content_hu": "Falukarácsonyt tartottak Gutorföldén.",
     "importance_score": 23.0,
-    "top_rank": 106,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5447,7 +5417,7 @@
       "wiki_en": "Intel"
     },
     "importance_score": 23.0,
-    "top_rank": 107,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5490,7 +5460,7 @@
       "wiki_en": "Respect and Freedom Party"
     },
     "importance_score": 23.0,
-    "top_rank": 108,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5533,7 +5503,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 109,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5563,7 +5533,7 @@
     "lead_hu": "December 28. és 31. között szünetel az ügyfélfogadás.",
     "content_hu": "December 28. és 31. között szünetel az ügyfélfogadás.",
     "importance_score": 23.0,
-    "top_rank": 110,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5606,7 +5576,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 111,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5652,7 +5622,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 112,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5682,7 +5652,7 @@
     "lead_hu": "Veszteglő kamion akadályozza a közlekedést az M7-es autópályán.",
     "content_hu": "Veszteglő kamion akadályozza a közlekedést az M7-es autópályán.",
     "importance_score": 23.0,
-    "top_rank": 113,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5725,7 +5695,7 @@
       "wiki_en": "Dávid Vitézy"
     },
     "importance_score": 23.0,
-    "top_rank": 114,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5768,7 +5738,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 115,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5811,7 +5781,7 @@
       "wiki_en": "IKEA"
     },
     "importance_score": 23.0,
-    "top_rank": 116,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5854,7 +5824,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 117,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5897,7 +5867,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 118,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5940,7 +5910,7 @@
       "wiki_en": "Hungarian State Opera"
     },
     "importance_score": 23.0,
-    "top_rank": 119,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5983,7 +5953,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 120,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6022,7 +5992,7 @@
     "lead_hu": "Az iCAUR több hazai rendezvényen ismertette meg a közönséggel a márkát és V27-es modelljét. A vállalat 2027-re tervezi a magyarországi értékesítés hivatalos elindítását.",
     "content_hu": "• **Rendezvénysorozat** Az iCAUR az elmúlt hetekben a GLAMOUR Beautyfesztiválon, a Lozar Fashion Show-n, a Padel Mikulás Kupán és a GLAMOUR AstroFesten mutatta be márkáját és V27-es modelljét.\n\n• **Szélesebb közönség** A bemutatkozásokkal a divat, a szépség, a sport és az életstílus iránt érdeklődőket is elérték az autóipari közönségen túl.\n\n• **Piaci fogadtatás** A rendezvényeken tapasztalt visszajelzések alapján érdeklődés mutatkozik a márka magyarországi megjelenése iránt; a V27 külseje több látogató figyelmét felkeltette.\n\n• **Értékesítés 2027-től** Az iCAUR ebben az évben tervezi hivatalosan megkezdeni magyarországi értékesítését. A bevezetés előkészítése folyamatban van, a márka hazai nagykövetét később jelentik be.",
     "importance_score": 23.0,
-    "top_rank": 121,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6065,7 +6035,7 @@
       "wiki_en": "Harghita County"
     },
     "importance_score": 23.0,
-    "top_rank": 122,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6108,7 +6078,7 @@
       "wiki_en": "Iceland"
     },
     "importance_score": 23.0,
-    "top_rank": 123,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6151,7 +6121,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 124,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6194,7 +6164,7 @@
       "wiki_en": "Britney Spears"
     },
     "importance_score": 23.0,
-    "top_rank": 125,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6224,7 +6194,7 @@
     "lead_hu": "Sok családi házban a garázs csak a beköltözést követő első hónapokban szolgál eredeti céljára. Aztán bekerülnek a kerékpárok, a fűnyíró, a tartalék gumiabroncsok, a teraszbútorok és a szerszámok, míg …",
     "content_hu": "Sok családi házban a garázs csak a beköltözést követő első hónapokban szolgál eredeti céljára. Aztán bekerülnek a kerékpárok, a fűnyíró, a tartalék gumiabroncsok, a teraszbútorok és a szerszámok, míg végül az autó a kocsibejárón marad. Télen ez reggeli jégkaparást jelent, nyáron pedig azt, hogy az ember a felforrósodott utastérbe ül be – pedig az udvaron ott a fedett parkolóhely.",
     "importance_score": 23.0,
-    "top_rank": 126,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6254,7 +6224,7 @@
     "lead_hu": "Az egykori szovjet vezető dédunokája Marx és Engels Kommunista kiáltványa kezdősorára utalva ír a Putyinnak feladott leckéről. Trump hamarosan nem béna, hanem döglött kacsa lesz, Európa kezdhet fellél...",
     "content_hu": "Az egykori szovjet vezető dédunokája Marx és Engels Kommunista kiáltványa kezdősorára utalva ír a Putyinnak feladott leckéről. Trump hamarosan nem béna, hanem döglött kacsa lesz, Európa kezdhet fellélegezni. Megy a kötélhúzás az USA és Európa közt Ukrajna miatt. Putyin tudja, hogy Európa stratégiailag hátrányos helyzetbe navigálta magát. Viták és vélemények.",
     "importance_score": 23.0,
-    "top_rank": 127,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6297,7 +6267,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 128,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6340,7 +6310,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 129,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6383,7 +6353,7 @@
       "wiki_en": "United States Congress"
     },
     "importance_score": 23.0,
-    "top_rank": 130,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6426,7 +6396,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 131,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6469,7 +6439,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 132,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6512,7 +6482,7 @@
       "wiki_en": "SpaceX"
     },
     "importance_score": 23.0,
-    "top_rank": 133,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6554,8 +6524,8 @@
       "wiki": "Állambiztonsági Szolgálatok Történeti Levéltára",
       "wiki_en": ""
     },
-    "importance_score": 23.0,
-    "top_rank": 134,
+    "importance_score": 20.0,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6598,8 +6568,8 @@
       "wiki": "Hankó Balázs",
       "wiki_en": ""
     },
-    "importance_score": 23.0,
-    "top_rank": 135,
+    "importance_score": 20.0,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6642,7 +6612,7 @@
       "wiki_en": "Neymar"
     },
     "importance_score": 20.0,
-    "top_rank": 136,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6672,7 +6642,7 @@
     "lead_hu": "Az ünnepi asztalon előételként is remekül mutat, ráadásul egyszerűen elkészíthető.",
     "content_hu": "Az ünnepi asztalon előételként is remekül mutat, ráadásul egyszerűen elkészíthető.",
     "importance_score": 20.0,
-    "top_rank": 137,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6715,7 +6685,7 @@
       "wiki_en": "Ákos Hadházy"
     },
     "importance_score": 20.0,
-    "top_rank": 138,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6758,7 +6728,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 139,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6788,7 +6758,7 @@
     "lead_hu": "Adventi koszorúról terjedtek szét a lángok egy szabolcsi családi házban.",
     "content_hu": "Adventi koszorúról terjedtek szét a lángok egy szabolcsi családi házban.",
     "importance_score": 20.0,
-    "top_rank": 140,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6831,7 +6801,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 20.0,
-    "top_rank": 141,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6861,7 +6831,7 @@
     "lead_hu": "Jelentősen, a júliusi 2,2 százalékról 3,9 százalékra emelte a 2027-es gazdasági növekedésre vonatkozó előrejelzését a dél-koreai pénzügyminisztérium a félvezetőipar töretlen fellendülésére alapozva - …",
     "content_hu": "Jelentősen, a júliusi 2,2 százalékról 3,9 százalékra emelte a 2027-es gazdasági növekedésre vonatkozó előrejelzését a dél-koreai pénzügyminisztérium a félvezetőipar töretlen fellendülésére alapozva - írja a Bloomberg.",
     "importance_score": 20.0,
-    "top_rank": 142,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6891,7 +6861,7 @@
     "lead_hu": "Vodkát itatott a lánnyal, majd marihuánát és kristály adott neki. The post Lakásába csalta, elkábította, majd videóra vette a kislányon elkövetett minősített szexuális erőszakot egy szentendrei férfi …",
     "content_hu": "Vodkát itatott a lánnyal, majd marihuánát és kristály adott neki. The post Lakásába csalta, elkábította, majd videóra vette a kislányon elkövetett minősített szexuális erőszakot egy szentendrei férfi first appeared on 24.hu.",
     "importance_score": 20.0,
-    "top_rank": 143,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6934,7 +6904,7 @@
       "wiki_en": "Catherine Pollard"
     },
     "importance_score": 20.0,
-    "top_rank": 144,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6977,7 +6947,7 @@
       "wiki_en": "Banca Transilvania"
     },
     "importance_score": 20.0,
-    "top_rank": 145,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7016,7 +6986,7 @@
     "lead_hu": "Az ENSZ Biztonsági Tanácsa Catherine Pollardot ajánlotta a világszervezet megbízott főtitkárának, miután nem sikerült megállapodnia az állandó utódról. A 66 éves guyanai diplomata január 1-jétől február végéig tölthetné be a tisztséget, a közgyűlés jóváhagyása után.",
     "content_hu": "• **Két hónapos megbízatás** A Biztonsági Tanács hétfőn egyhangúlag Catherine Pollardot javasolta megbízott főtitkárnak; a kinevezést az ENSZ Közgyűlésének is jóvá kell hagynia.\n\n• **Átmeneti megoldás az utódlási patthelyzetre** A testület nem tudott megállapodni az új, állandó főtitkár személyéről. Pollard megbízatása január 1-jétől február 28-ig tartana.\n\n• **Az első női vezető lehet** A kinevezés jóváhagyása esetén Pollard lenne az ENSZ történetének első női vezetője.\n\n• **ENSZ-es tapasztalat** A 66 éves guyanai diplomata 1989 óta dolgozik a világszervezetnél, jelenleg főtitkárhelyettesként a vezetési stratégiáért, a szakpolitikáért és a megfelelőségért felel, emellett az ENSZ költségvetését is felügyeli.\n\n• **A feladatkör részletei tisztázatlanok** A Biztonsági Tanács határozata nem határozza meg pontosan, milyen jogkörökkel járna az ideiglenes tisztség. A döntés azt is rögzíti, hogy Pollard nem indulhat a következő állandó főtitkári kinevezésért.",
     "importance_score": 20.0,
-    "top_rank": 146,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7046,7 +7016,7 @@
     "lead_hu": "",
     "content_hu": "",
     "importance_score": 20.0,
-    "top_rank": 147,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7076,7 +7046,7 @@
     "lead_hu": "Egy elvesztegetett negyedszázadról, a csodaígéretek áráról és Magyarország újabb történelmi esélyéről beszélgettünk vele....",
     "content_hu": "Egy elvesztegetett negyedszázadról, a csodaígéretek áráról és Magyarország újabb történelmi esélyéről beszélgettünk vele.",
     "importance_score": 20.0,
-    "top_rank": 148,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7119,7 +7089,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 20.0,
-    "top_rank": 149,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7162,7 +7132,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 150,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7192,7 +7162,7 @@
     "lead_hu": "Súlyos sérüléssel zárult a Ferencváros középpályása számára az Újpest elleni szombati derbi.",
     "content_hu": "Súlyos sérüléssel zárult a Ferencváros középpályása számára az Újpest elleni szombati derbi.",
     "importance_score": 20.0,
-    "top_rank": 151,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7235,7 +7205,7 @@
       "wiki_en": "Richard Portnow"
     },
     "importance_score": 20.0,
-    "top_rank": 152,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7278,7 +7248,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 153,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7308,7 +7278,7 @@
     "lead_hu": "Olyanokat, amik képesek csipeket tervezni és fontos kiberbiztonsági réseket feltárni. A programban elsőként a GPT-Ada válik elérhetővé.",
     "content_hu": "Olyanokat, amik képesek csipeket tervezni és fontos kiberbiztonsági réseket feltárni. A programban elsőként a GPT-Ada válik elérhetővé.",
     "importance_score": 20.0,
-    "top_rank": 154,
+    "top_rank": 153,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7351,7 +7321,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 155,
+    "top_rank": 154,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7381,7 +7351,7 @@
     "lead_hu": "Újabb szigorításokat fontolgat az Egyesült Államok a Kínába irányuló fejlett technológiai export területén.",
     "content_hu": "Újabb szigorításokat fontolgat az Egyesült Államok a Kínába irányuló fejlett technológiai export területén.",
     "importance_score": 20.0,
-    "top_rank": 156,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7426,7 +7396,7 @@
       "wiki_en": "Fidesz"
     },
     "importance_score": 20.0,
-    "top_rank": 157,
+    "top_rank": 156,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7469,7 +7439,7 @@
       "wiki_en": "Iran"
     },
     "importance_score": 20.0,
-    "top_rank": 158,
+    "top_rank": 157,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7512,7 +7482,7 @@
       "wiki_en": "Elon Musk"
     },
     "importance_score": 20.0,
-    "top_rank": 159,
+    "top_rank": 158,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7542,7 +7512,7 @@
     "lead_hu": "Megvan, hogy mikor nyithat ki utoljára a mezőberényi DM. A polgármester tájékoztatott a témában.",
     "content_hu": "Megvan, hogy mikor nyithat ki utoljára a mezőberényi DM. A polgármester tájékoztatott a témában.",
     "importance_score": 20.0,
-    "top_rank": 160,
+    "top_rank": 159,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7572,7 +7542,7 @@
     "lead_hu": "A jövő évi költségvetés aránytalanul terheli a magyar édesipari vállalkozásokat, és tovább fűti az inflációt.",
     "content_hu": "A jövő évi költségvetés aránytalanul terheli a magyar édesipari vállalkozásokat, és tovább fűti az inflációt.",
     "importance_score": 20.0,
-    "top_rank": 161,
+    "top_rank": 160,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7615,7 +7585,7 @@
       "wiki_en": "OpenAI"
     },
     "importance_score": 20.0,
-    "top_rank": 162,
+    "top_rank": 161,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7654,9 +7624,34 @@
     "lead_hu": "A chilei Vera C. Rubin Obszervatórium a következő tíz évben átfogó égboltfelmérést végez, amelyben 25 magyar kutató és szakember is közreműködik. A program többek között a galaxisok vizsgálatát és a sötét energia kutatását segítheti.",
     "content_hu": "• **Tízéves felmérés indul** A chilei Vera C. Rubin Obszervatórium a következő évtized során nagy mennyiségű csillagászati adatot gyűjt.\n\n• **Huszonöt magyar résztvevő** A nemzetközi program munkájában 25 magyar kutató és szakember vesz részt; az ELTE kutatói a galaxisok szerkezetének és alakjának vizsgálatához járulnak hozzá.\n\n• **Sokféle kutatási terület** Az adatgyűjtés a Naprendszer égitesteinek, a változó és robbanó objektumok, a sötét energia, valamint a Tejútrendszer fejlődésének tanulmányozását is támogathatja.",
     "importance_score": 20.0,
-    "top_rank": 163,
+    "top_rank": 162,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_c734e15c75",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-md/n/b/a/nba-kosarlabda-lebron-james-sport-forbes-reuters-vagyon-fizetes-szerzodes-dollar-839296.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Egyetlen üzleti döntés miatt bukhatja életre szóló szerződését LeBron James",
+        "link": "https://www.portfolio.hu/befektetes/20261222/egyetlen-uzleti-dontes-miatt-bukhatja-eletre-szolo-szerzodeset-lebron-james-885339"
+      }
+    ],
+    "published_at": 1797971700,
+    "title_hu": "Egyetlen üzleti döntés miatt bukhatja életre szóló szerződését LeBron James",
+    "lead_hu": "A Nike fontolóra vette, hogy megszakítja együttműködését LeBron Jamesszel, miután az NBA-sztár befektetett a riválisnak számító Futures Basketball League-be....",
+    "content_hu": "A Nike fontolóra vette, hogy megszakítja együttműködését LeBron Jamesszel, miután az NBA-sztár befektetett a riválisnak számító Futures Basketball League-be.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_db6da4d180",
@@ -7703,6 +7698,31 @@
     "title_hu": "Óriási bejelentés: ez a tévécsatorna közvetítheti a Forma-1 futamait Magyarországon 2027 után az M4 Sport helyett – visszatérhet a legendás kommentátor-páros",
     "lead_hu": "A közmédia egyelőre megtartotta a Forma-1 közvetítési jogait, de a TV2 már a következő lehetőségre készül....",
     "content_hu": "A közmédia egyelőre megtartotta a Forma-1 közvetítési jogait, de a TV2 már a következő lehetőségre készül.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_d932156ecb",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7305/73052/730522/73052237_b5301ba7aacc59b6fc3e758cd98f4bf8_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Titokban kés alá feküdt Király Linda, elárulta, mit csináltatott meg magán",
+        "link": "https://index.hu/mindekozben/poszt/2026/12/22/kiraly-linda-elarulta-milyen-plasztikai-muteten-esett-at/"
+      }
+    ],
+    "published_at": 1797971051,
+    "title_hu": "Titokban kés alá feküdt Király Linda, elárulta, mit csináltatott meg magán",
+    "lead_hu": "",
+    "content_hu": "",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -28303,106 +28323,6 @@
     "title_hu": "A Fraditól távozó magyar tornász Újpestre igazolt",
     "lead_hu": "Pikáns váltás! The post A Fraditól távozó magyar tornász Újpestre igazolt first appeared on 24.hu.",
     "content_hu": "Pikáns váltás! The post A Fraditól távozó magyar tornász Újpestre igazolt first appeared on 24.hu.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_8c8e38acb8",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "444.hu",
-        "title": "A vörösterror szervezőjét állítják példának az iskolásoknak Oroszországban, a vörösterrorról szó sem esik",
-        "link": "https://444.hu/2026/12/21/a-vorosterror-szervezojet-allitjak-peldanak-az-iskolasoknak-oroszorszagban-a-vorosterrorrol-szo-sem-esik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      }
-    ],
-    "published_at": 1797885625,
-    "title_hu": "A vörösterror szervezőjét állítják példának az iskolásoknak Oroszországban, a vörösterrorról szó sem esik",
-    "lead_hu": "A nyugatmajmoló Magyarországon bezzeg még mindig nincs Péter Gábor témanap.",
-    "content_hu": "A nyugatmajmoló Magyarországon bezzeg még mindig nincs Péter Gábor témanap.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_2d2be7890e",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8591c482-143a-44b8-aef0-479f0af6ca40.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HVG - Itthon",
-        "title": "Egyetemet kell váltaniuk az NKE pedagógushallgatóinak",
-        "link": "https://hvg.hu/itthon/20261221_nke-pedagogushallgatok-egyetemvaltas-oktatasi-gyermekugyi-miniszterium"
-      }
-    ],
-    "published_at": 1797885483,
-    "title_hu": "Egyetemet kell váltaniuk az NKE pedagógushallgatóinak",
-    "lead_hu": "A Nemeskürty István Tanárképző Kar egyes képzései nem rendelkeznek akkreditációval, az érintettek az oktatási tárca közlése szerint más egyetemen, akkreditált képzésben folytathatják tanulmányaikat.",
-    "content_hu": "A Nemeskürty István Tanárképző Kar egyes képzései nem rendelkeznek akkreditációval, az érintettek az oktatási tárca közlése szerint más egyetemen, akkreditált képzésben folytathatják tanulmányaikat.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_18e76c4c5e",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://kep.index.hu/1/0/7303/73031/730310/73031007_5379233_df5754e6d5715e900c7b958d98492ba4_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Trump bejelentette, hogy elkészült a félidős választási csalásokról szóló jelentés, de van egy bökkenő",
-        "link": "https://index.hu/kulfold/2026/12/21/egyesult-allamok-donald-trump-valasztasi-csalas/"
-      }
-    ],
-    "published_at": 1797885240,
-    "title_hu": "Trump bejelentette, hogy elkészült a félidős választási csalásokról szóló jelentés, de van egy bökkenő",
-    "lead_hu": "",
-    "content_hu": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_7be3b6d4f6",
-    "tags": [
-      "kultura"
-    ],
-    "category": "Kultúra",
-    "image": "https://maszol.ro/resized/2026_December/21/cikk_Fiamma_brasov.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Fellobbant a brassói téli ifjúsági olimpiai fesztivál lángja Rómában",
-        "link": "https://maszol.ro/sport/Fellobbant-a-brassoi-teli-ifjusagi-olimpiai-fesztival-langja-Romaban"
-      }
-    ],
-    "published_at": 1797885201,
-    "title_hu": "Fellobbant a brassói téli ifjúsági olimpiai fesztivál lángja Rómában",
-    "lead_hu": "Ötvenöt nap múlva kezdődik romániai seregszemle.",
-    "content_hu": "Ötvenöt nap múlva kezdődik romániai seregszemle.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
