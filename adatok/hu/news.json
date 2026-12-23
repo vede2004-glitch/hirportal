@@ -316,7 +316,7 @@
       "wiki": "Országgyűlés",
       "wiki_en": "National Assembly of Hungary"
     },
-    "importance_score": 98.0,
+    "importance_score": 95.0,
     "top_rank": 3,
     "is_top_hero": false,
     "is_top_list": true
@@ -2326,7 +2326,7 @@
       "wiki": "Xbox",
       "wiki_en": "Xbox"
     },
-    "importance_score": 43.0,
+    "importance_score": 40.0,
     "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
@@ -4936,7 +4936,7 @@
       "wiki": "Gyula",
       "wiki_en": "Gyula"
     },
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
@@ -4979,7 +4979,7 @@
       "wiki": "Ukrajna",
       "wiki_en": "Ukraine"
     },
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
@@ -5009,7 +5009,7 @@
     "title_hu": "Megteltek a szívek, a szentegyházi filivel megvalósult a magyar a karácsony Osliban",
     "lead_hu": "A szentegyházi fili adott adventi koncertet az osli templomban. A helyiek szeretettel várták őket.",
     "content_hu": "A szentegyházi fili adott adventi koncertet az osli templomban. A helyiek szeretettel várták őket.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
@@ -7537,6 +7537,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_ceceada54f",
+    "tags": [
+      "kultura"
+    ],
+    "category": "Kultúra",
+    "image": "https://raketa.hu/uploads/2026/12/likegomblila.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Rakéta.hu",
+        "title": "Rejtélyes új like jel tűnt fel a Facebookon, de még nem tudni, mi is lehet pontosan",
+        "link": "https://raketa.hu/lila-like-jel-super-meta/"
+      },
+      {
+        "source": "ATV",
+        "title": "Megjelent egy új gomb a Facebookon, jól jár az, aki ilyen like-ot kap",
+        "link": "https://www.atv.hu/kulfold/20261223/uj-gomb-facebook/"
+      }
+    ],
+    "published_at": 1797912212,
+    "title_hu": "Rejtélyes új like jel tűnt fel a Facebookon, de még nem tudni, mi is lehet pontosan",
+    "lead_hu": "Egyre több Facebook-felhasználó találkozik egy szokatlan, lila hüvelykujjal a megszokott Like gomb mellett, de egyelőre nem tiszta, pontosan kik és milyen feltételekkel használhatják.",
+    "content_hu": "Egyre több Facebook-felhasználó találkozik egy szokatlan, lila hüvelykujjal a megszokott Like gomb mellett, de egyelőre nem tiszta, pontosan kik és milyen feltételekkel használhatják.",
+    "importance_score": 20.0,
+    "top_rank": 159,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_1b6c6c7a64",
     "tags": [
       "altalanos"
@@ -7562,9 +7592,59 @@
     "lead_hu": "A jövő évi költségvetés aránytalanul terheli a magyar édesipari vállalkozásokat, és tovább fűti az inflációt.",
     "content_hu": "A jövő évi költségvetés aránytalanul terheli a magyar édesipari vállalkozásokat, és tovább fűti az inflációt.",
     "importance_score": 20.0,
-    "top_rank": 159,
+    "top_rank": 160,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_a30e351897",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-607434546-e1797993234472-1024x577.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Meghalt Clint Eastwood",
+        "link": "https://24.hu/elet-stilus/2026/12/23/meghalt-clint-eastwood/"
+      }
+    ],
+    "published_at": 1797993281,
+    "title_hu": "Meghalt Clint Eastwood",
+    "lead_hu": "96 éves volt, kaliforniai birtokán hunyt el. The post Meghalt Clint Eastwood first appeared on 24.hu....",
+    "content_hu": "96 éves volt, kaliforniai birtokán hunyt el. The post Meghalt Clint Eastwood first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_0e04bcc72a",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://s.24.hu/app/uploads/2026/12/afp__20161113__i23te__v1__highres__fblwc2018hunand-2-1024x576.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Politikus barátoktól a válogatott rekordig – 40 éves a magyar csúcstartó, Dzsudzsák Balázs",
+        "link": "https://24.hu/sport/foci/2026/12/23/dzsudzsak-balazs-40-eves-szuletesnapi-galeria/"
+      }
+    ],
+    "published_at": 1797993238,
+    "title_hu": "Politikus barátoktól a válogatott rekordig – 40 éves a magyar csúcstartó, Dzsudzsák Balázs",
+    "lead_hu": "Képgaléria a DVSC legendájáról, akit a politikusok és a szurkolók egyaránt kedveltek. The post Politikus barátoktól a válogatott rekordig – 40 éves a magyar csúcstartó, Dzsudzsák Balázs first appeared...",
+    "content_hu": "Képgaléria a DVSC legendájáról, akit a politikusok és a szurkolók egyaránt kedveltek. The post Politikus barátoktól a válogatott rekordig – 40 éves a magyar csúcstartó, Dzsudzsák Balázs first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_e83c2c675c",
@@ -27892,31 +27972,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_ceceada54f",
-    "tags": [
-      "kultura"
-    ],
-    "category": "Kultúra",
-    "image": "https://raketa.hu/uploads/2026/12/likegomblila.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Rakéta.hu",
-        "title": "Rejtélyes új like jel tűnt fel a Facebookon, de még nem tudni, mi is lehet pontosan",
-        "link": "https://raketa.hu/lila-like-jel-super-meta/"
-      }
-    ],
-    "published_at": 1797912212,
-    "title_hu": "Rejtélyes új like jel tűnt fel a Facebookon, de még nem tudni, mi is lehet pontosan",
-    "lead_hu": "Egyre több Facebook-felhasználó találkozik egy szokatlan, lila hüvelykujjal a megszokott Like gomb mellett, de egyelőre nem tiszta, pontosan kik és milyen feltételekkel használhatják.",
-    "content_hu": "Egyre több Facebook-felhasználó találkozik egy szokatlan, lila hüvelykujjal a megszokott Like gomb mellett, de egyelőre nem tiszta, pontosan kik és milyen feltételekkel használhatják.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_30fef5724f",
     "tags": [
       "altalanos"
@@ -28186,81 +28241,6 @@
     "title_hu": "Nádas György már nem mer színpadra állni Markos Györggyel",
     "lead_hu": "A legendás Markos-Nádas duó rajongói a mai napig reménykednek abban, hogy egyszer még együtt láthatják a két humoristát a színpadon. Nádas György azonban most elárulta, miért nem vállalna újabb közös …",
     "content_hu": "A legendás Markos-Nádas duó rajongói a mai napig reménykednek abban, hogy egyszer még együtt láthatják a két humoristát a színpadon. Nádas György azonban most elárulta, miért nem vállalna újabb közös fellépést. The post Nádas György már nem mer színpadra állni Markos Györggyel first appeared on nlc.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3ce7d8a071",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-150619889-e1797612431111-1024x577.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Így harcolta ki a szabadságát Mexikó",
-        "link": "https://24.hu/tudomany/2026/12/22/mexiko-szabadsagharc-spanyolorszag-gyarmat/"
-      }
-    ],
-    "published_at": 1797907205,
-    "title_hu": "Így harcolta ki a szabadságát Mexikó",
-    "lead_hu": "Másfél évtizedig folytak a harcok változó intenzitással a szabadságért küzdő mexikóiak és a spanyolok között. The post Így harcolta ki a szabadságát Mexikó first appeared on 24.hu.",
-    "content_hu": "Másfél évtizedig folytak a harcok változó intenzitással a szabadságért küzdő mexikóiak és a spanyolok között. The post Így harcolta ki a szabadságát Mexikó first appeared on 24.hu.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_8704df891d",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.youtube.com/embed/XzBYi_KdCqg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ATV",
-        "title": "Rozsdásodik a Hold, a tudósok kiderítették az okát",
-        "link": "https://www.atv.hu/kulfold/20261222/hold-rozsda-nasa/"
-      }
-    ],
-    "published_at": 1797906780,
-    "title_hu": "Rozsdásodik a Hold, a tudósok kiderítették az okát",
-    "lead_hu": "Egy különös tudományos felfedezés keltette fel egy brit prédikátor figyelmét: a Hold felszínén rozsdás ásványt találtak, amit ő a Biblia több könyvében szereplő, a Hold vérvörössé válásáról szóló jöve…",
-    "content_hu": "Egy különös tudományos felfedezés keltette fel egy brit prédikátor figyelmét: a Hold felszínén rozsdás ásványt találtak, amit ő a Biblia több könyvében szereplő, a Hold vérvörössé válásáról szóló jövendölésekkel kapcsolt össze.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_82373e2d5a",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "„Nagyon jó lenne, hogyha egy szakember tudnánk melléd\" - Oláh Ibolyát hiába próbálták pszichológushoz küldeni",
-        "link": "https://nlc.hu/sztarok/20261222/olah-ibolya-pszichologus/1gs17jr"
-      }
-    ],
-    "published_at": 1797906780,
-    "title_hu": "„Nagyon jó lenne, hogyha egy szakember tudnánk melléd\" - Oláh Ibolyát hiába próbálták pszichológushoz küldeni",
-    "lead_hu": "Oláh Ibolyának sokszor javasolta Anyácska, hogy kérje szakember segítségét, de az énekesnő számára ő a pszichológus. The post „Nagyon jó lenne, hogyha egy szakember tudnánk melléd\" - Oláh Ibolyát hiáb…",
-    "content_hu": "Oláh Ibolyának sokszor javasolta Anyácska, hogy kérje szakember segítségét, de az énekesnő számára ő a pszichológus. The post „Nagyon jó lenne, hogyha egy szakember tudnánk melléd\" - Oláh Ibolyát hiába próbálták pszichológushoz küldeni first appeared on nlc.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
