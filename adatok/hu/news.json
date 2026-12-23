@@ -2570,7 +2570,7 @@
     "kep_kereses": {
       "wiki": "Hell Energy",
       "wiki_en": "Hell Energy",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 55.0,
     "top_rank": 32,
@@ -2688,61 +2688,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_768c2122a3",
-    "tags": [
-      "united-airlines",
-      "tel-aviv",
-      "newark",
-      "jaratkeses"
-    ],
-    "fingerprint": "b9f6d9669783898ae5522ea4c9984b25",
-    "synth_links": [
-      "https://24.hu/tech/2026/12/22/repulogep-uzemmod-okostelefon-mobil-21-ora-keses/",
-      "https://hvg.hu/tudomany/20261222_united-airlines-jarat-keses-mobiltelefon-repulos-uzemmod",
-      "https://www.atv.hu/kulfold/20261223/repulo-uzemmod-telefon-kesett/",
-      "https://www.vadhajtasok.hu/2026/12/22/21-orat-kesett-egy-repulogep-mert-egy-utas-nem-volt-hajlando-repulogep-uzemmodba-kapcsolni-a-mobiljat"
-    ],
-    "category": "Általános",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2b4807d7-4929-4e8a-92a3-11efc7e598f7.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "21 órát késett egy repülőgép, mert egy utas nem volt hajlandó repülőgép üzemmódba kapcsolni a mobilját",
-        "link": "https://24.hu/tech/2026/12/22/repulogep-uzemmod-okostelefon-mobil-21-ora-keses/"
-      },
-      {
-        "source": "HVG - Tudomány & Tech",
-        "title": "21 órát késett a United Airlines járata, mert egy utas nem kapcsolta repülős módba a mobilját",
-        "link": "https://hvg.hu/tudomany/20261222_united-airlines-jarat-keses-mobiltelefon-repulos-uzemmod"
-      },
-      {
-        "source": "ATV",
-        "title": "Nem kapcsolta repülő üzemmódba a telefonját, emiatt 21 órát késett egy transzatlanti járat",
-        "link": "https://www.atv.hu/kulfold/20261223/repulo-uzemmod-telefon-kesett/"
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "21 órát késett egy repülőgép, mert egy utas nem volt hajlandó repülőgép-üzemmódba kapcsolni a mobilját",
-        "link": "https://www.vadhajtasok.hu/2026/12/22/21-orat-kesett-egy-repulogep-mert-egy-utas-nem-volt-hajlando-repulogep-uzemmodba-kapcsolni-a-mobiljat"
-      }
-    ],
-    "published_at": 1798020660,
-    "title_hu": "Egy utas miatt 21 órás késéssel indult el a United járata",
-    "lead_hu": "A United Airlines Tel-Avivból Newarkba tartó UA168-as járata december 21-én a tervezettnél mintegy 21 órával később szállt fel. A késést egy, a telefonja repülős üzemmódjáról kialakult vita, valamint a Ben Gurion repülőtér éjszakai korlátozásai okozták.",
-    "content_hu": "• **Vita a fedélzeten:** A Boeing 787-9-es gép már a kifutópálya felé tartott, amikor egy utas és a személyzet között nézeteltérés alakult ki, mert az utas nem állította repülős üzemmódra a telefonját. A gép visszatért a kapuhoz.\n\n• **Éjszakai felszállási korlátozás:** A Ben Gurion repülőtéren hajnali 1:40 és 5:50 között nem engedélyezett a felszállás, és a legtöbb napon 2:00 és 5:00 között teljesen szünetel a forgalom. Az eredeti, december 21-én 0:50-re tervezett indulás után már nem maradt elég idő a felszállásra a korlátozás előtt.\n\n• **A személyzet szolgálati ideje is számított:** A korlátozás reggeli lejártáig történő várakozás miatt a személyzet túlléphette volna az amerikai előírásokban meghatározott szolgálati időt.\n\n• **Este indult el a járat:** Az UA168-as végül december 21-én 21:50-kor szállt fel, körülbelül 21 órával az eredetileg tervezett időpont után. Az utasok létszámáról nem közöltek adatot, mivel őket egy korábban induló másik járatra foglalták át.\n\n• **A United szabályzata is előírja az utasítások betartását:** A légitársaság megtagadhatja az utazást attól, aki nem követi a személyzet utasításait vagy akadályozza a munkáját.",
-    "kep_kereses": {
-      "wiki": "United Airlines",
-      "wiki_en": "United Airlines"
-    },
-    "importance_score": 55.0,
-    "top_rank": 35,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_584465fc01",
     "tags": [
       "ukrajna",
@@ -2800,7 +2745,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 53.0,
-    "top_rank": 36,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2849,7 +2794,7 @@
       "wiki_en": ""
     },
     "importance_score": 50.0,
-    "top_rank": 37,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2935,6 +2880,61 @@
       "wiki_en": ""
     },
     "importance_score": 50.0,
+    "top_rank": 37,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_768c2122a3",
+    "tags": [
+      "united-airlines",
+      "tel-aviv",
+      "newark",
+      "jaratkeses"
+    ],
+    "fingerprint": "b9f6d9669783898ae5522ea4c9984b25",
+    "synth_links": [
+      "https://24.hu/tech/2026/12/22/repulogep-uzemmod-okostelefon-mobil-21-ora-keses/",
+      "https://hvg.hu/tudomany/20261222_united-airlines-jarat-keses-mobiltelefon-repulos-uzemmod",
+      "https://www.atv.hu/kulfold/20261223/repulo-uzemmod-telefon-kesett/",
+      "https://www.vadhajtasok.hu/2026/12/22/21-orat-kesett-egy-repulogep-mert-egy-utas-nem-volt-hajlando-repulogep-uzemmodba-kapcsolni-a-mobiljat"
+    ],
+    "category": "Általános",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2b4807d7-4929-4e8a-92a3-11efc7e598f7.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "21 órát késett egy repülőgép, mert egy utas nem volt hajlandó repülőgép üzemmódba kapcsolni a mobilját",
+        "link": "https://24.hu/tech/2026/12/22/repulogep-uzemmod-okostelefon-mobil-21-ora-keses/"
+      },
+      {
+        "source": "HVG - Tudomány & Tech",
+        "title": "21 órát késett a United Airlines járata, mert egy utas nem kapcsolta repülős módba a mobilját",
+        "link": "https://hvg.hu/tudomany/20261222_united-airlines-jarat-keses-mobiltelefon-repulos-uzemmod"
+      },
+      {
+        "source": "ATV",
+        "title": "Nem kapcsolta repülő üzemmódba a telefonját, emiatt 21 órát késett egy transzatlanti járat",
+        "link": "https://www.atv.hu/kulfold/20261223/repulo-uzemmod-telefon-kesett/"
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "21 órát késett egy repülőgép, mert egy utas nem volt hajlandó repülőgép-üzemmódba kapcsolni a mobilját",
+        "link": "https://www.vadhajtasok.hu/2026/12/22/21-orat-kesett-egy-repulogep-mert-egy-utas-nem-volt-hajlando-repulogep-uzemmodba-kapcsolni-a-mobiljat"
+      }
+    ],
+    "published_at": 1798020660,
+    "title_hu": "Egy utas miatt 21 órás késéssel indult el a United járata",
+    "lead_hu": "A United Airlines Tel-Avivból Newarkba tartó UA168-as járata december 21-én a tervezettnél mintegy 21 órával később szállt fel. A késést egy, a telefonja repülős üzemmódjáról kialakult vita, valamint a Ben Gurion repülőtér éjszakai korlátozásai okozták.",
+    "content_hu": "• **Vita a fedélzeten:** A Boeing 787-9-es gép már a kifutópálya felé tartott, amikor egy utas és a személyzet között nézeteltérés alakult ki, mert az utas nem állította repülős üzemmódra a telefonját. A gép visszatért a kapuhoz.\n\n• **Éjszakai felszállási korlátozás:** A Ben Gurion repülőtéren hajnali 1:40 és 5:50 között nem engedélyezett a felszállás, és a legtöbb napon 2:00 és 5:00 között teljesen szünetel a forgalom. Az eredeti, december 21-én 0:50-re tervezett indulás után már nem maradt elég idő a felszállásra a korlátozás előtt.\n\n• **A személyzet szolgálati ideje is számított:** A korlátozás reggeli lejártáig történő várakozás miatt a személyzet túlléphette volna az amerikai előírásokban meghatározott szolgálati időt.\n\n• **Este indult el a járat:** Az UA168-as végül december 21-én 21:50-kor szállt fel, körülbelül 21 órával az eredetileg tervezett időpont után. Az utasok létszámáról nem közöltek adatot, mivel őket egy korábban induló másik járatra foglalták át.\n\n• **A United szabályzata is előírja az utasítások betartását:** A légitársaság megtagadhatja az utazást attól, aki nem követi a személyzet utasításait vagy akadályozza a munkáját.",
+    "kep_kereses": {
+      "wiki": "United Airlines",
+      "wiki_en": "United Airlines"
+    },
+    "importance_score": 48.0,
     "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
@@ -4699,6 +4699,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_de2959b272",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.heol.hu/2026/12/jzpo00kJtK____h7h_HlIu0K14BOFoKrtGAHPQHEMD4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzIzL2JiMTZkMTVjNWMyMzkwYTA4MTAzMmZlMmM3YTgzYWVhNjU1NGEyNGIzYWRkOGUyOGUyMzVmY2JhYTU4ZDMxN2Q.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "Baleset Gyöngyös és Abasár között: kiderült, milyen állapotban vitték kórházba a sérülteket",
+        "link": "https://www.heol.hu/helyi-kek-hirek/2026/12/baleset-gyongyos-es-abasar-kozott-mentok-valasza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "HEOL (Heves)",
+        "title": "Súlyos baleset Gyöngyös és Abasár között: egy ember a roncsba szorult!",
+        "link": "https://www.heol.hu/helyi-kek-hirek/2026/12/baleset-motoros-szemelygepkocsi-mento-tuzolto-utlezaras?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798018945,
+    "title_hu": "Baleset Gyöngyös és Abasár között: kiderült, milyen állapotban vitték kórházba a sérülteket",
+    "lead_hu": "Összeütközött két személyautó Gyöngyös és Abasár között.",
+    "content_hu": "Összeütközött két személyautó Gyöngyös és Abasár között.",
+    "importance_score": 33.0,
+    "top_rank": 78,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_2cd231b6ac",
     "tags": [
       "cobwebs",
@@ -4737,7 +4767,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 78,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4781,7 +4811,7 @@
       "wiki_en": "European Commission"
     },
     "importance_score": 33.0,
-    "top_rank": 79,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4824,7 +4854,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 33.0,
-    "top_rank": 80,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4875,7 +4905,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 33.0,
-    "top_rank": 81,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4925,7 +4955,7 @@
       "wiki_en": "United States"
     },
     "importance_score": 30.0,
-    "top_rank": 82,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4960,7 +4990,7 @@
     "lead_hu": "A Sándor-palota a hatósági vizsgálat lezárultáig nem kívánja kommentálni a történteket.",
     "content_hu": "A Sándor-palota a hatósági vizsgálat lezárultáig nem kívánja kommentálni a történteket.",
     "importance_score": 30.0,
-    "top_rank": 83,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4995,7 +5025,7 @@
     "lead_hu": "Turbulencia és a viharosra erősödő szél miatt félbe kellett szakítani Magyar Péterrel készített interjút a repülőgépen, amikor vasárnap a nyugat-balkáni magyar békefenntartókat látogatta meg. A kormán…",
     "content_hu": "Turbulencia és a viharosra erősödő szél miatt félbe kellett szakítani Magyar Péterrel készített interjút a repülőgépen, amikor vasárnap a nyugat-balkáni magyar békefenntartókat látogatta meg. A kormányfő a koszovói és bosznia-hercegovinai magyar katonák munkájáról, a parlamenti vizsgálóbizottságokról és a minisztériumokban feltárt visszaélésekről is beszélt. A Paks 2 beruházás jövőjére vonatkozó kérdésre végül már hazafelé, a magyar légtérben válaszolt az ATV Híradónak a kormányfő.",
     "importance_score": 30.0,
-    "top_rank": 84,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5030,7 +5060,7 @@
     "lead_hu": "Ruhákkal, játékokkal és ajándékcsomagokkal segítettek a rászoruló családoknak.",
     "content_hu": "Ruhákkal, játékokkal és ajándékcsomagokkal segítettek a rászoruló családoknak.",
     "importance_score": 30.0,
-    "top_rank": 85,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5069,7 +5099,7 @@
     "lead_hu": "A Meta tájékoztatása szerint 2027. április 5. után hat hónap elteltével automatikusan törlődhetnek bizonyos Facebook-üzenetek. A változás az üzenetkérelmeket és a Marketplace-en folytatott beszélgetéseket érinti, a hagyományos csevegéseket nem.",
     "content_hu": "• **A változás kezdete** 2027. április 5. után az üzenetkérelmek és a Marketplace-beszélgetések hat hónap elteltével automatikusan törlődhetnek.\n\n• **Az időszak számítása** A hat hónapot a legutóbbi aktivitástól számítják; egy újabb üzenetváltás elindíthatja az időszakot elölről.\n\n• **Üzenetkérelmek** Azok a kérelmek is törlődhetnek, amelyeket a címzett hat hónapon belül nem fogad el.\n\n• **A többi beszélgetés** A szabály nem vonatkozik a hagyományos csevegésekre, amelyek inaktivitás esetén is megmaradnak. A Meta a törlés előtt lehetőséget ad az üzenetek másolatának letöltésére a fb.com/dyi oldalon.",
     "importance_score": 28.0,
-    "top_rank": 86,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5112,7 +5142,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 87,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5156,7 +5186,7 @@
       "wiki_en": "János Bóka"
     },
     "importance_score": 28.0,
-    "top_rank": 88,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5199,7 +5229,7 @@
       "wiki_en": "Bam Margera"
     },
     "importance_score": 28.0,
-    "top_rank": 89,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5242,7 +5272,7 @@
       "wiki_en": "Clint Eastwood"
     },
     "importance_score": 28.0,
-    "top_rank": 90,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5285,7 +5315,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 28.0,
-    "top_rank": 91,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5328,7 +5358,7 @@
       "wiki_en": "Mieza (ancient city)"
     },
     "importance_score": 28.0,
-    "top_rank": 92,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5371,7 +5401,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 93,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5415,7 +5445,37 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 94,
+    "top_rank": 95,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_d55cad4d0f",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://assets.telex.hu/images/20261223/1798012715-temp-706ult3k1hcv0ldnaib_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Kriptocégén keresztül százmilliók mentek Trump és családja számláira",
+        "link": "https://telex.hu/kulfold/2026/12/23/kriptocegen-keresztul-szazmilliok-mentek-trump-es-csaladja-szamlaira"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Kriptocégén keresztül százmilliók mentek Trump és családja számláira",
+        "link": "https://telex.hu/gazdasag/2026/12/23/kriptocegen-keresztul-szazmilliok-mentek-trump-es-csaladja-szamlaira"
+      }
+    ],
+    "published_at": 1798013973,
+    "title_hu": "Kriptocégén keresztül százmilliók mentek Trump és családja számláira",
+    "lead_hu": "A Trump és fiai által alapított World Liberty Financial nevű kriptovaluta-vállalkozás valóságos pénzcsatornaként működött.",
+    "content_hu": "A Trump és fiai által alapított World Liberty Financial nevű kriptovaluta-vállalkozás valóságos pénzcsatornaként működött.",
+    "importance_score": 28.0,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5445,7 +5505,7 @@
     "lead_hu": "Kedden este egy kőszegi társasház földszinti lakásában csaptak fel a lángok.",
     "content_hu": "Kedden este egy kőszegi társasház földszinti lakásában csaptak fel a lángok.",
     "importance_score": 28.0,
-    "top_rank": 95,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5475,7 +5535,7 @@
     "lead_hu": "Ajándékkoncert a zeneiskolásoktól.",
     "content_hu": "Ajándékkoncert a zeneiskolásoktól.",
     "importance_score": 28.0,
-    "top_rank": 96,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5514,7 +5574,7 @@
     "lead_hu": "Nyugati hírszerzési tisztviselők szerint orosz irányítású drónok okozhatták a december 12-i robbanásokat egy Belgrád közelében működő szerbiai lőszergyárban. Az érintettségre vonatkozó bizonyítékok még előzetesek, a támadás körülményei és végrehajtói nem ismertek.",
     "content_hu": "• **December 12-i robbanások** A Belgrád közelében, Baricsban található Prva Iskra hadiipari üzemben történt detonációk húsz ember halálát okozták, és több mint 1700-an megsérültek.\n\n• **A GRU-t gyanítják** Nyugati tisztviselők szerint a robbanásokat robbanóanyaggal felszerelt drónok válthatták ki, és az akció mögött az orosz katonai hírszerzés, a GRU állhatott.\n\n• **A részletek tisztázatlanok** A tisztviselők közlése szerint a bizonyítékok egyelőre előzetesek; azt sem tudni, kik indíthatták a drónokat, illetve honnan hajtották végre a műveletet.",
     "importance_score": 28.0,
-    "top_rank": 97,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5557,7 +5617,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 98,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5600,7 +5660,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 99,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5643,50 +5703,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 100,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_835c79114c",
-    "tags": [
-      "dunaujvaros",
-      "eltunes",
-      "baczoni-maria",
-      "rendori-felhivas"
-    ],
-    "fingerprint": "55ec8709467400ddc2a36add367306c5",
-    "synth_links": [
-      "https://www.duol.hu/helyi-kek-hirek/2026/12/eltunt-dunaujvaros-rendorseg-korozes-lasossagi-segitseg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.feol.hu/helyi-kek-hirek/2026/12/eltunes-miatt-keresnek-egy-dunaujvarosi-not?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.duol.hu/2026/12/NF5TdsP7TzNzE3YsEWcIsU5_qMayQk9iz6UV4S-9Ync/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1kdW9sL2ltYWdlcy8yMDI2LzEyLzIyLzk5OWFlNWM1YjgyY2U0NTg5MWM3MzFhMzk2N2VjZDU0NTIwZjZkNjBhZjBlMjhhNTBjZDlmYWY5NjRkZDE1Mzg.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "FEOL (Fejér)",
-        "title": "Eltűnés miatt keresnek egy dunaújvárosi nőt",
-        "link": "https://www.feol.hu/helyi-kek-hirek/2026/12/eltunes-miatt-keresnek-egy-dunaujvarosi-not?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "DUOL (Dunaújváros)",
-        "title": "Eltűnt egy 72 éves dunaújvárosi nő, már a rendőrség is keresi",
-        "link": "https://www.duol.hu/helyi-kek-hirek/2026/12/eltunt-dunaujvaros-rendorseg-korozes-lasossagi-segitseg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798009808,
-    "title_hu": "Eltűnt egy 72 éves dunaújvárosi nő",
-    "lead_hu": "Baczoni Mária december 17-én délelőtt távozott dunaújvárosi otthonából, azóta nem tudnak róla. A rendőrség december 22-én tett közzé felhívást az ügyben.",
-    "content_hu": "• **Eltűnésének ideje:** A 72 éves Baczoni Mária 2026. december 17-én délelőtt ismeretlen helyre ment dunaújvárosi lakóhelyéről.\n\n• **Személyleírás:** A nő 160 centiméter magas, vékony testalkatú, vállig érő szőke hajú; az eltűnésekor viselt ruházata nem ismert.\n\n• **Rendőrségi felhívás:** A Dunaújvárosi Rendőrkapitányság december 22-én kért segítséget a lakosságtól. Információt a 06-25/510-510-es telefonszámon, a 06-80-555-111-es Telefontanú-vonalon vagy a 112-es segélyhívón lehet bejelenteni.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 28.0,
-    "top_rank": 101,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5729,7 +5746,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 102,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5768,7 +5785,7 @@
     "lead_hu": "Volodimir Zelenszkij ukrán elnök azt mondta, Valerij Zaluzsnij londoni nagykövet nem tájékoztatta őt közvetlenül a lemondási szándékáról. Az államfő szerint a külügyminisztertől értesült a döntésről, és felvetette, hogy Zaluzsnij politikai szerepre készülhet.",
     "content_hu": "• **A távozási szándék jelzése** Zelenszkij elmondása szerint Zaluzsnij sem telefonon, sem üzenetben nem kereste meg; Andrij Szibiha külügyminiszter közölte vele, hogy a nagykövet a külügyminisztériumnak jelezte szándékát.\n\n• **A lemondás indoka** Az elnök azt mondta, nem ismeri Zaluzsnij döntésének okát; a benyújtott dokumentumok saját elhatározású távozásra hivatkoznak.\n\n• **Politikai találgatások** Zelenszkij valószínűnek nevezte, hogy Zaluzsnij más tevékenységbe kezdene, és úgy vélte, tanácsadói politikai szerepvállalásra biztatják.\n\n• **A londoni poszt utódlása** Az Index beszámolója szerint Andrij Janevszkij, Ukrajna korábbi dániai nagykövete veheti át Zaluzsnij londoni tisztségét.",
     "importance_score": 25.0,
-    "top_rank": 103,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5811,7 +5828,7 @@
       "wiki_en": "National Assembly of Hungary"
     },
     "importance_score": 25.0,
-    "top_rank": 104,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5854,7 +5871,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 105,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5897,7 +5914,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 106,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5940,7 +5957,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 107,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5983,7 +6000,50 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 108,
+    "top_rank": 109,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_835c79114c",
+    "tags": [
+      "dunaujvaros",
+      "eltunes",
+      "baczoni-maria",
+      "rendori-felhivas"
+    ],
+    "fingerprint": "55ec8709467400ddc2a36add367306c5",
+    "synth_links": [
+      "https://www.duol.hu/helyi-kek-hirek/2026/12/eltunt-dunaujvaros-rendorseg-korozes-lasossagi-segitseg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.feol.hu/helyi-kek-hirek/2026/12/eltunes-miatt-keresnek-egy-dunaujvarosi-not?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.duol.hu/2026/12/NF5TdsP7TzNzE3YsEWcIsU5_qMayQk9iz6UV4S-9Ync/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1kdW9sL2ltYWdlcy8yMDI2LzEyLzIyLzk5OWFlNWM1YjgyY2U0NTg5MWM3MzFhMzk2N2VjZDU0NTIwZjZkNjBhZjBlMjhhNTBjZDlmYWY5NjRkZDE1Mzg.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "FEOL (Fejér)",
+        "title": "Eltűnés miatt keresnek egy dunaújvárosi nőt",
+        "link": "https://www.feol.hu/helyi-kek-hirek/2026/12/eltunes-miatt-keresnek-egy-dunaujvarosi-not?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "DUOL (Dunaújváros)",
+        "title": "Eltűnt egy 72 éves dunaújvárosi nő, már a rendőrség is keresi",
+        "link": "https://www.duol.hu/helyi-kek-hirek/2026/12/eltunt-dunaujvaros-rendorseg-korozes-lasossagi-segitseg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798009808,
+    "title_hu": "Eltűnt egy 72 éves dunaújvárosi nő",
+    "lead_hu": "Baczoni Mária december 17-én délelőtt távozott dunaújvárosi otthonából, azóta nem tudnak róla. A rendőrség december 22-én tett közzé felhívást az ügyben.",
+    "content_hu": "• **Eltűnésének ideje:** A 72 éves Baczoni Mária 2026. december 17-én délelőtt ismeretlen helyre ment dunaújvárosi lakóhelyéről.\n\n• **Személyleírás:** A nő 160 centiméter magas, vékony testalkatú, vállig érő szőke hajú; az eltűnésekor viselt ruházata nem ismert.\n\n• **Rendőrségi felhívás:** A Dunaújvárosi Rendőrkapitányság december 22-én kért segítséget a lakosságtól. Információt a 06-25/510-510-es telefonszámon, a 06-80-555-111-es Telefontanú-vonalon vagy a 112-es segélyhívón lehet bejelenteni.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 23.0,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6027,7 +6087,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 109,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6070,7 +6130,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 110,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6113,7 +6173,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 111,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6143,7 +6203,7 @@
     "lead_hu": "Január 4-től több helyi autóbusz közlekedési útvonala változik a forgalomkolátozások miatt.",
     "content_hu": "Január 4-től több helyi autóbusz közlekedési útvonala változik a forgalomkolátozások miatt.",
     "importance_score": 23.0,
-    "top_rank": 112,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6186,7 +6246,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 113,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6229,7 +6289,7 @@
       "wiki_en": "BYD Company"
     },
     "importance_score": 20.0,
-    "top_rank": 114,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6259,7 +6319,7 @@
     "lead_hu": "Elkészült a négy negyeddöntős párosítás.",
     "content_hu": "Elkészült a négy negyeddöntős párosítás.",
     "importance_score": 20.0,
-    "top_rank": 115,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6302,7 +6362,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 116,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6345,7 +6405,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 117,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6388,7 +6448,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 118,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6418,7 +6478,7 @@
     "lead_hu": "A műsor mellett meglepetéssel is várták a nyugdíjasokat, megtelt a művelődési központ.",
     "content_hu": "A műsor mellett meglepetéssel is várták a nyugdíjasokat, megtelt a művelődési központ.",
     "importance_score": 20.0,
-    "top_rank": 119,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6448,7 +6508,7 @@
     "lead_hu": "Az Űrhajósok utcájába riasztották a tűzoltókat....",
     "content_hu": "Az Űrhajósok utcájába riasztották a tűzoltókat.",
     "importance_score": 20.0,
-    "top_rank": 120,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6491,7 +6551,7 @@
       "wiki_en": "Sarolta Zalatnay"
     },
     "importance_score": 20.0,
-    "top_rank": 121,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6521,7 +6581,7 @@
     "lead_hu": "A magyarok fele szükségesnek tart egy új atomerőmű megépítését, ugyanakkor többségük elutasítja az orosz kivitelezést és a projekt tízéves csúszását – derül ki a novemberben alapított KOINON Advisory …",
     "content_hu": "A magyarok fele szükségesnek tart egy új atomerőmű megépítését, ugyanakkor többségük elutasítja az orosz kivitelezést és a projekt tízéves csúszását – derül ki a novemberben alapított KOINON Advisory tanácsadó cég megbízásából készült reprezentatív kutatásból. A felmérés körüli vitát azonban tovább élezi a megrendelő háttere: a cég társalapítója és stratégiai igazgatója az a Tordai Bence, aki korábban aktív ellenzéki politikusként többször élesen bírálta a paksi bővítést.",
     "importance_score": 20.0,
-    "top_rank": 122,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6551,7 +6611,7 @@
     "lead_hu": "Ha látta ezt a fiatal lányt, hívja a rendőrséget!",
     "content_hu": "Ha látta ezt a fiatal lányt, hívja a rendőrséget!",
     "importance_score": 20.0,
-    "top_rank": 123,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6594,7 +6654,7 @@
       "wiki_en": "National Assembly (Hungary)"
     },
     "importance_score": 20.0,
-    "top_rank": 124,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6637,7 +6697,37 @@
       "wiki_en": "National Tax and Customs Administration (Hungary)"
     },
     "importance_score": 20.0,
-    "top_rank": 125,
+    "top_rank": 127,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_fda02bc2f4",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "A karácsony illata egyenesen a sütőből: így készül a házi spekulatius keksz",
+        "link": "https://nlc.hu/advent_unnepi_menu/20261213/spekulatius-karacsonyi-keksz-recept-advent/q0qm15s"
+      },
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "A karácsony illata egyenesen a sütőből: így készül a házi spekulatius keksz",
+        "link": "https://nlc.hu/gasztro/20261222/spekulatius-karacsonyi-keksz-recept/szw302f"
+      }
+    ],
+    "published_at": 1797955380,
+    "title_hu": "A karácsony illata egyenesen a sütőből: így készül a házi spekulatius keksz",
+    "lead_hu": "A spekulatius (speculoos) a német, belga és holland adventi időszak egyik legnépszerűbb süteménye. A fahéjas, karamelles ízű, ropogós karácsonyi keksz otthon is könnyen elkészíthető egy egyszerű recep…",
+    "content_hu": "A spekulatius (speculoos) a német, belga és holland adventi időszak egyik legnépszerűbb süteménye. A fahéjas, karamelles ízű, ropogós karácsonyi keksz otthon is könnyen elkészíthető egy egyszerű recepttel, ráadásul különleges sütőforma sem kell hozzá. Mutatjuk a házi spekulatius receptjét, a jellegzetes fűszerkeverék hozzávalóit és a tökéletesen ropogós állag titkát. A keksz formázásához dobd be a kreativitásod! The post A karácsony illata egyenesen a sütőből: így készül a házi spekulatius keksz first appeared on nlc.",
+    "importance_score": 20.0,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6667,7 +6757,7 @@
     "lead_hu": "A hálaadás és a karácsonyi vacsora egyik kedvelt kísérője a tőzegáfonyaszósz. Ez a gyümölcsös, fűszeres finomság a sült húsok mellé is remekül illik.",
     "content_hu": "A hálaadás és a karácsonyi vacsora egyik kedvelt kísérője a tőzegáfonyaszósz. Ez a gyümölcsös, fűszeres finomság a sült húsok mellé is remekül illik.",
     "importance_score": 20.0,
-    "top_rank": 126,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6697,7 +6787,7 @@
     "lead_hu": "A tülekedés helyett van kényelmesebb ajándékvadászat is.",
     "content_hu": "A tülekedés helyett van kényelmesebb ajándékvadászat is.",
     "importance_score": 20.0,
-    "top_rank": 127,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6740,7 +6830,7 @@
       "wiki_en": "The Legend of Zelda"
     },
     "importance_score": 20.0,
-    "top_rank": 128,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6783,7 +6873,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 129,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6826,7 +6916,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 130,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6869,7 +6959,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 131,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6899,7 +6989,7 @@
     "lead_hu": "A szentegyházi fili adott adventi koncertet az osli templomban. A helyiek szeretettel várták őket.",
     "content_hu": "A szentegyházi fili adott adventi koncertet az osli templomban. A helyiek szeretettel várták őket.",
     "importance_score": 20.0,
-    "top_rank": 132,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6942,7 +7032,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 133,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6985,7 +7075,7 @@
       "wiki_en": "National Assembly (Hungary)"
     },
     "importance_score": 20.0,
-    "top_rank": 134,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7015,7 +7105,7 @@
     "lead_hu": "Tizenhatmilliárd eurónyi fegyvert és lőszert kér Kijev.",
     "content_hu": "Tizenhatmilliárd eurónyi fegyvert és lőszert kér Kijev.",
     "importance_score": 20.0,
-    "top_rank": 135,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7045,7 +7135,7 @@
     "lead_hu": "Zalacsány határában forgalmi akadályra kell számítani....",
     "content_hu": "Zalacsány határában forgalmi akadályra kell számítani.",
     "importance_score": 20.0,
-    "top_rank": 136,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7088,7 +7178,7 @@
       "wiki_en": "Törökszentmiklós"
     },
     "importance_score": 20.0,
-    "top_rank": 137,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7168,6 +7258,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_a2d07164b9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.veol.hu/2026/12/cHJTubWhtaoILGYnHOYjywCt5kre3Ct7e9GR0Wjs4Gk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12ZW9sL2ltYWdlcy8yMDI2LzEyLzIzL2YyYjQ3NDI4ZjQ0NjZkNTViMjVhZDhhNTUxZmY4YzY5NDYyNzlkOWVhNGJjY2RjY2Y0OGViNmI0YTg0OTgyMjY.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "VEOL (Veszprém)",
+        "title": "Veszprém megye már Fejér sarkában – erre még nem volt példa az elmúlt 25 évben (+ ábrák)",
+        "link": "https://www.veol.hu/helyi-gazdasag/2026/12/veszprem-megye-gdp-adatok-2026-fejer?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798030812,
+    "title_hu": "Veszprém megye már Fejér sarkában – erre még nem volt példa az elmúlt 25 évben (+ ábrák)",
+    "lead_hu": "Tíz év alatt csaknem a harmadára csökkent a lemaradásunk a szomszédos megyéhez képest....",
+    "content_hu": "Tíz év alatt csaknem a harmadára csökkent a lemaradásunk a szomszédos megyéhez képest.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_98d8a3007c",
     "tags": [
       "altalanos"
@@ -7212,6 +7327,31 @@
     "title_hu": "Karácsonyi közmondásos kvíz: nagyszüleink még mind a hetet ismerték",
     "lead_hu": "Vajon kifog rajtad ez a kvíz?",
     "content_hu": "Vajon kifog rajtad ez a kvíz?",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f0c4c9440b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.feol.hu/2026/12/Ik_oWheCJz_mdXf07E1xwu9ggs6-R4ug7MqlDWiZsP0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1mZW9sL2ltYWdlcy8yMDI2LzEyLzIyLzUwZDNhYzg0MjIzYjgwNjVjN2Y2NzM3ZmE5M2Y3ZTlhMGNjM2E1ZWY5ODA0NjhkNmE2MzgyZWQ4NjFiZTlkMWM.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "FEOL (Fejér)",
+        "title": "„Büszke vagyok arra, hogy Sárosdon élek” – ezúttal különleges feladatot kaptak a polgárőrök",
+        "link": "https://www.feol.hu/helyi-kozelet/2026/12/jotekonysagi-fozes-sarosd-karacsony-polgarorok-adomany?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798030800,
+    "title_hu": "„Büszke vagyok arra, hogy Sárosdon élek” – ezúttal különleges feladatot kaptak a polgárőrök",
+    "lead_hu": "Negyven adag étellel indultak útnak a sárosdi polgárőrök karácsony előtt....",
+    "content_hu": "Negyven adag étellel indultak útnak a sárosdi polgárőrök karácsony előtt.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -7387,6 +7527,31 @@
     "title_hu": "Görbicz Anita: A tisztességem és a becsületem olyan érték, amelyből soha nem engedtem",
     "lead_hu": "A Győr távozó sportigazgatója nem tudja, hogy a csapat be tudja-e fejezni a szezont.",
     "content_hu": "A Győr távozó sportigazgatója nem tudja, hogy a csapat be tudja-e fejezni a szezont.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_52f9fde5f2",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.boon.hu/2026/12/yUPpeTkuOCezxf3vZblf6CuIBfT4oX-GHI-EmsqMi8Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib29uL2ltYWdlcy8yMDI2LzEyLzIzLzhmZDg5YzJkZmY3NzMzMDUwMWNmNGQ5M2JiYmE1MGZmMWY3ZTZkYjY1YTE5NDRhNjhkZTkyMjhkMzFhM2IyZWU.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BOON (Borsod)",
+        "title": "Durva balesetet okoztak Borsodban: kerítést szakított, rommá tört a Volvo, keresik a sofőrt",
+        "link": "https://www.boon.hu/helyi-kek-hirek/2026/12/baleset-rendorseg-tolvaj-miskolc?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798029939,
+    "title_hu": "Durva balesetet okoztak Borsodban: kerítést szakított, rommá tört a Volvo, keresik a sofőrt",
+    "lead_hu": "A rendőrség felhívást adott ki a tettes ellen....",
+    "content_hu": "A rendőrség felhívást adott ki a tettes ellen.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -11468,31 +11633,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_de2959b272",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.heol.hu/2026/12/jzpo00kJtK____h7h_HlIu0K14BOFoKrtGAHPQHEMD4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzIzL2JiMTZkMTVjNWMyMzkwYTA4MTAzMmZlMmM3YTgzYWVhNjU1NGEyNGIzYWRkOGUyOGUyMzVmY2JhYTU4ZDMxN2Q.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HEOL (Heves)",
-        "title": "Baleset Gyöngyös és Abasár között: kiderült, milyen állapotban vitték kórházba a sérülteket",
-        "link": "https://www.heol.hu/helyi-kek-hirek/2026/12/baleset-gyongyos-es-abasar-kozott-mentok-valasza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798018945,
-    "title_hu": "Baleset Gyöngyös és Abasár között: kiderült, milyen állapotban vitték kórházba a sérülteket",
-    "lead_hu": "Összeütközött két személyautó Gyöngyös és Abasár között.",
-    "content_hu": "Összeütközött két személyautó Gyöngyös és Abasár között.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_47b29d00ad",
     "tags": [
       "altalanos"
@@ -13712,31 +13852,6 @@
     "title_hu": "Lisztmentes klementintorta Nigella Lawson receptje alapján: másnapra még szaftosabb lesz",
     "lead_hu": "Nigella Lawson híres klementintortája mindössze 5 hozzávalóból készül.",
     "content_hu": "Nigella Lawson híres klementintortája mindössze 5 hozzávalóból készül.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d55cad4d0f",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261223/1798012715-temp-706ult3k1hcv0ldnaib_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Kriptocégén keresztül százmilliók mentek Trump és családja számláira",
-        "link": "https://telex.hu/kulfold/2026/12/23/kriptocegen-keresztul-szazmilliok-mentek-trump-es-csaladja-szamlaira"
-      }
-    ],
-    "published_at": 1798013973,
-    "title_hu": "Kriptocégén keresztül százmilliók mentek Trump és családja számláira",
-    "lead_hu": "A Trump és fiai által alapított World Liberty Financial nevű kriptovaluta-vállalkozás valóságos pénzcsatornaként működött.",
-    "content_hu": "A Trump és fiai által alapított World Liberty Financial nevű kriptovaluta-vállalkozás valóságos pénzcsatornaként működött.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -23418,31 +23533,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_fda02bc2f4",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "A karácsony illata egyenesen a sütőből: így készül a házi spekulatius keksz",
-        "link": "https://nlc.hu/advent_unnepi_menu/20261213/spekulatius-karacsonyi-keksz-recept-advent/q0qm15s"
-      }
-    ],
-    "published_at": 1797955380,
-    "title_hu": "A karácsony illata egyenesen a sütőből: így készül a házi spekulatius keksz",
-    "lead_hu": "A spekulatius (speculoos) a német, belga és holland adventi időszak egyik legnépszerűbb süteménye. A fahéjas, karamelles ízű, ropogós karácsonyi keksz otthon is könnyen elkészíthető egy egyszerű recep…",
-    "content_hu": "A spekulatius (speculoos) a német, belga és holland adventi időszak egyik legnépszerűbb süteménye. A fahéjas, karamelles ízű, ropogós karácsonyi keksz otthon is könnyen elkészíthető egy egyszerű recepttel, ráadásul különleges sütőforma sem kell hozzá. Mutatjuk a házi spekulatius receptjét, a jellegzetes fűszerkeverék hozzávalóit és a tökéletesen ropogós állag titkát. A keksz formázásához dobd be a kreativitásod! The post A karácsony illata egyenesen a sütőből: így készül a házi spekulatius keksz first appeared on nlc.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_908c1d9bf9",
     "tags": [
       "kultura"
@@ -27387,31 +27477,6 @@
     "title_hu": "Váratlan fordulat, a mesterséges intelligencia hozhatja vissza a papír korszakát",
     "lead_hu": "Egészen váratlan helyen teremt új üzleti lehetőséget a mesterséges intelligencia terjedése. A technológia segítségével végrehajtott kibertámadások miatt egyes vállalatok ismét papíron tárolják a működ…",
     "content_hu": "Egészen váratlan helyen teremt új üzleti lehetőséget a mesterséges intelligencia terjedése. A technológia segítségével végrehajtott kibertámadások miatt egyes vállalatok ismét papíron tárolják a működésükhöz nélkülözhetetlen információkat, ami új reményt adhat az évek óta hanyatló nyomtatóiparnak. A hírre hétfőn közel 43 százalékkal emelkedett a Xerox részvényárfolyama.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_faa06fa630",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7305/73051/730514/73051445_5380705_4f7b89336bbebb32368d3dfe398abf2f_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Az UEFA elnöke felháborodott az Európai Unió döntésén, kiállt az orosz sportolók mellett",
-        "link": "https://index.hu/sport/futball/2026/12/22/uefa-europai-unio-oroszorszag-orosz-sportolok-kitiltasa/"
-      }
-    ],
-    "published_at": 1797944880,
-    "title_hu": "Az UEFA elnöke felháborodott az Európai Unió döntésén, kiállt az orosz sportolók mellett",
-    "lead_hu": "Megdöbbentette a politikusok tudatlansága.",
-    "content_hu": "Megdöbbentette a politikusok tudatlansága.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
