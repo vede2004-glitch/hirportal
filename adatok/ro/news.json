@@ -989,7 +989,7 @@
       "wiki": "SS Lazio",
       "wiki_en": "S.S. Lazio"
     },
-    "importance_score": 145.0,
+    "importance_score": 138.0,
     "top_rank": 6,
     "is_top_hero": false,
     "is_top_list": true
@@ -1577,7 +1577,7 @@
       "wiki": "Zaporizzsja",
       "wiki_en": "Zaporizhzhia"
     },
-    "importance_score": 105.0,
+    "importance_score": 98.0,
     "top_rank": 12,
     "is_top_hero": false,
     "is_top_list": true
@@ -3881,58 +3881,43 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_bf4c74b8a7",
+    "group_id": "group_e51691ff37",
     "tags": [
-      "romania",
-      "nagykereskedelem",
-      "kereskedelem",
-      "statisztika"
-    ],
-    "fingerprint": "97d0edf41654b7976d771f88c33f8402",
-    "synth_links": [
-      "https://adevarul.ro/economie/noua-luni-din-zece-pe-minus-pentru-comertul-angro-2581325.html",
-      "https://www.news.ro/economic/ins-cifra-de-afaceri-din-comertul-cu-ridicata-a-scazut-in-octombrie-fata-de-septembrie-cu-1-9-ca-serie-bruta-avans-de-0-2-la-zece-luni-1922400623462026121023080898",
-      "https://www.sfin.ro/comertul-cu-ridicata-cifra-de-afaceri/",
-      "https://www.zf.ro/companii/retail-agrobusiness/ins-afacerile-din-comertul-cu-ridicata-au-crescut-in-octombrie-cu-0-7-an-an-dar-au-scazut-cu-1-9-fata-de-luna-precedenta-in-primele-zece-luni-din-2026-cresterea-a-fost-de-doar-0-2-23315198"
+      "gazdasag"
     ],
     "category": "Gazdaság",
-    "image": "http://i0.1616.ro/media/2/2701/33613/23080898/1/ins.png?width=800",
-    "is_synthesized": true,
-    "rejected": false,
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/21335/23313223/40/tudor-manea.jpg?width=700",
+    "is_synthesized": false,
     "sources_count": 4,
     "sources": [
       {
-        "source": "Săptămâna Financiară",
-        "title": "Cifra de afaceri din comerțul cu ridicata a scăzut cu 1,9% în octombrie, dar a crescut cu 0,2% la zece luni",
-        "link": "https://www.sfin.ro/comertul-cu-ridicata-cifra-de-afaceri/"
-      },
-      {
-        "source": "News.ro",
-        "title": "INS: Cifra de afaceri din comerţul cu ridicata a scăzut, în octombrie, faţă de septembrie, cu 1,9%, ca serie brută/Avans de 0,2%, la zece luni",
-        "link": "https://www.news.ro/economic/ins-cifra-de-afaceri-din-comertul-cu-ridicata-a-scazut-in-octombrie-fata-de-septembrie-cu-1-9-ca-serie-bruta-avans-de-0-2-la-zece-luni-1922400623462026121023080898"
+        "source": "Ziarul Financiar",
+        "title": "100 Cele mai valoroase companii din România 2026: 9 - Dante Internaţional",
+        "link": "https://www.zf.ro/suplimente/100-cele-mai-valoroase-companii-din-romania-2026-9-dante-international-23313223"
       },
       {
         "source": "Ziarul Financiar",
-        "title": "INS: Afacerile din comerţul cu ridicata au crescut în octombrie cu 0,7% an/an, dar au scăzut cu 1,9% faţă de luna precedentă. În primele zece luni din 2026, creşterea a fost de doar 0,2%",
-        "link": "https://www.zf.ro/companii/retail-agrobusiness/ins-afacerile-din-comertul-cu-ridicata-au-crescut-in-octombrie-cu-0-7-an-an-dar-au-scazut-cu-1-9-fata-de-luna-precedenta-in-primele-zece-luni-din-2026-cresterea-a-fost-de-doar-0-2-23315198"
+        "title": "100 Cele mai valoroase companii din România 2026: 6 - UiPath",
+        "link": "https://www.zf.ro/suplimente/100-cele-mai-valoroase-companii-din-romania-2026-6-uipath-23313134"
       },
       {
-        "source": "Adevărul",
-        "title": "Nouă luni din zece pe minus pentru comerțul angro cu alimente, băuturi și tutun. Ce produse au înregistrat creșteri de două cifre",
-        "link": "https://adevarul.ro/economie/noua-luni-din-zece-pe-minus-pentru-comertul-angro-2581325.html"
+        "source": "Ziarul Financiar",
+        "title": "100 Cele mai valoroase companii din România 2026: 8 - BRD Soc-Gen",
+        "link": "https://www.zf.ro/suplimente/100-cele-mai-valoroase-companii-din-romania-2026-8-brd-soc-gen-23313221"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "100 Cele mai valoroase companii din România 2026: 10 - Soc. Naţ. Nuclearelectrica",
+        "link": "https://www.zf.ro/suplimente/100-cele-mai-valoroase-companii-din-romania-2026-10-soc-nat-nuclearelectrica-23313233"
       }
     ],
-    "published_at": 1798024950,
-    "title_hu": "Mérsékelt éves bővülés, éles eltérések a román nagykereskedelemben",
-    "lead_hu": "Romániában 2026 októberében éves alapon 0,7 százalékkal nőtt a gépjármű- és motorkerékpár-kereskedelem nélküli nagykereskedelmi forgalom, szeptemberhez viszonyítva viszont 1,9 százalékos visszaesést mértek a nyers adatok szerint. Az év első tíz hónapjának növekedése mindössze 0,2 százalék volt, miközben az élelmiszerek, italok és dohányáruk, illetve a nem élelmiszer jellegű fogyasztási cikkek forgalma ellentétes irányban változott.",
-    "content_hu": "• **Októberi összkép:** A román nagykereskedelmi forgalom nyers adatok szerint 0,7 százalékkal haladta meg a 2025. októberit, az előző hónaphoz képest azonban 1,9 százalékkal csökkent. A szezonális és munkanaphatással korrigált mutató szeptemberhez viszonyítva 1,6 százalékos emelkedést jelzett.\n\n• **Éves ágazati eltérések:** Októberben a nyers mezőgazdasági termékek és élő állatok nagykereskedelme 13 százalékkal, a nem élelmiszer jellegű fogyasztási cikkeké 11,8 százalékkal bővült éves összevetésben. A szakosodott egyéb termékek forgalma 5,5, az egyéb gépeké, berendezéseké és kellékeké 1,1 százalékkal nőtt; a nem szakosodott nagykereskedelem viszont 19,2, a közvetítői tevékenység 14,5, az informatikai és távközlési eszközöké 9,7, az élelmiszereké, italoké és dohányáruké pedig 3,3 százalékkal esett vissza.\n\n• **Szeptemberhez mért változások:** Az összesített havi csökkenéshez többek között a mezőgazdasági termékek és élő állatok forgalmának 5,2 százalékos, valamint az élelmiszerek, italok és dohányáruk, illetve a nagykereskedelmi közvetítés 3,9–3,9 százalékos visszaesése járult hozzá. Ezzel szemben az informatikai és távközlési eszközök forgalma 7,3 százalékkal emelkedett.\n\n• **Tíz hónap mérlege:** 2026 januárja és októbere között a nagykereskedelmi forgalom nyers és korrigált adatok alapján egyaránt 0,2 százalékkal múlta felül az előző év azonos időszakát. A vizsgált nyolc ágazati csoport közül ötben csökkent a forgalom.\n\n• **Élelmiszer és nem élelmiszer:** Az élelmiszerek, italok és dohányáruk nagykereskedelme az első tíz hónapból kilencben éves visszaesést mutatott; összesített forgalma 4 százalékkal maradt el az egy évvel korábbitól. A nem élelmiszer jellegű fogyasztási cikkek forgalma ezzel szemben minden hónapban nőtt, tíz hónap alatt 9,2 százalékkal bővült; júniustól októberig minden hónapban legalább 10 százalékos éves növekedést mértek.",
-    "title_ro": "Creștere anuală modestă și evoluții divergente în comerțul angro din România",
-    "lead_ro": "În octombrie 2026, cifra de afaceri din comerțul angro din România, fără activitățile cu autovehicule și motociclete, a fost cu 0,7% peste nivelul din aceeași lună a anului precedent, dar cu 1,9% sub cel din septembrie, potrivit seriei brute. În primele zece luni, avansul a fost de numai 0,2%, iar evoluția produselor alimentare și a bunurilor de consum nealimentare a fost în sensuri opuse.",
-    "content_ro": "• **Rezultatul din octombrie:** Seria brută a cifrei de afaceri din comerțul angro a indicat o creștere anuală de 0,7%, dar o reducere lunară de 1,9%. După ajustarea pentru sezonalitate și zile lucrătoare, indicatorul a urcat cu 1,6% față de septembrie.\n\n• **Diferențe între segmente:** Față de octombrie 2025, comerțul angro cu produse agricole brute și animale vii a crescut cu 13%, iar cel cu bunuri de consum nealimentare cu 11,8%. Au avansat și vânzările specializate de alte produse, cu 5,5%, respectiv cele de alte mașini și echipamente, cu 1,1%. În schimb, comerțul nespecializat a scăzut cu 19,2%, intermedierile cu 14,5%, echipamentele informatice și de telecomunicații cu 9,7%, iar alimentele, băuturile și tutunul cu 3,3%.\n\n• **Evoluția față de septembrie:** Scăderea lunară a fost însoțită, între altele, de diminuarea cu 5,2% a comerțului cu produse agricole brute și animale vii. Intermedierile și vânzările angro de alimente, băuturi și tutun au coborât fiecare cu 3,9%. În sens contrar, segmentul echipamentelor informatice și de telecomunicații a consemnat un plus de 7,3%.\n\n• **Bilanțul primelor zece luni:** În perioada ianuarie–octombrie 2026, cifra de afaceri a depășit cu 0,2% nivelul corespunzător din 2025, atât în seria brută, cât și în cea ajustată. Cinci dintre cele opt segmente analizate au înregistrat scăderi.\n\n• **Alimente comparativ cu bunurile nealimentare:** Comerțul angro cu alimente, băuturi și tutun a avut scăderi anuale în nouă dintre primele zece luni, iar rezultatul cumulat a fost cu 4% mai mic. Vânzările de bunuri de consum nealimentare au crescut în fiecare lună, însumând un avans de 9,2%; în toate cele cinci luni dintre iunie și octombrie, creșterea anuală a fost de cel puțin 10%.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": "National Institute of Statistics (Romania)"
-    },
+    "published_at": 1798029000,
+    "title_hu": "100 Cele mai valoroase companii din România 2026: 9 - Dante Internaţional",
+    "lead_hu": "Dante Internaţional, compania care operează eMAG, cel mai mare retailer online din România, a trecut în 2026 printr-o schimbare de acţionariat: antreprenorul Iulian Stanciu şi-a vândut pachetul de 11,…",
+    "content_hu": "Dante Internaţional, compania care operează eMAG, cel mai mare retailer online din România, a trecut în 2026 printr-o schimbare de acţionariat: antreprenorul Iulian Stanciu şi-a vândut pachetul de 11,77% către grupul Prosus, acţionarul majoritar, la 17 ani după ce a preluat compania.",
+    "title_ro": "100 Cele mai valoroase companii din România 2026: 9 - Dante Internaţional",
+    "lead_ro": "Dante Internaţional, compania care operează eMAG, cel mai mare retailer online din România, a trecut în 2026 printr-o schimbare de acţionariat: antreprenorul Iulian Stanciu şi-a vândut pachetul de 11,…",
+    "content_ro": "Dante Internaţional, compania care operează eMAG, cel mai mare retailer online din România, a trecut în 2026 printr-o schimbare de acţionariat: antreprenorul Iulian Stanciu şi-a vândut pachetul de 11,77% către grupul Prosus, acţionarul majoritar, la 17 ani după ce a preluat compania.",
     "importance_score": 55.0,
     "top_rank": 46,
     "is_top_hero": false,
@@ -4481,6 +4466,64 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_bf4c74b8a7",
+    "tags": [
+      "romania",
+      "nagykereskedelem",
+      "kereskedelem",
+      "statisztika"
+    ],
+    "fingerprint": "97d0edf41654b7976d771f88c33f8402",
+    "synth_links": [
+      "https://adevarul.ro/economie/noua-luni-din-zece-pe-minus-pentru-comertul-angro-2581325.html",
+      "https://www.news.ro/economic/ins-cifra-de-afaceri-din-comertul-cu-ridicata-a-scazut-in-octombrie-fata-de-septembrie-cu-1-9-ca-serie-bruta-avans-de-0-2-la-zece-luni-1922400623462026121023080898",
+      "https://www.sfin.ro/comertul-cu-ridicata-cifra-de-afaceri/",
+      "https://www.zf.ro/companii/retail-agrobusiness/ins-afacerile-din-comertul-cu-ridicata-au-crescut-in-octombrie-cu-0-7-an-an-dar-au-scazut-cu-1-9-fata-de-luna-precedenta-in-primele-zece-luni-din-2026-cresterea-a-fost-de-doar-0-2-23315198"
+    ],
+    "category": "Gazdaság",
+    "image": "http://i0.1616.ro/media/2/2701/33613/23080898/1/ins.png?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Cifra de afaceri din comerțul cu ridicata a scăzut cu 1,9% în octombrie, dar a crescut cu 0,2% la zece luni",
+        "link": "https://www.sfin.ro/comertul-cu-ridicata-cifra-de-afaceri/"
+      },
+      {
+        "source": "News.ro",
+        "title": "INS: Cifra de afaceri din comerţul cu ridicata a scăzut, în octombrie, faţă de septembrie, cu 1,9%, ca serie brută/Avans de 0,2%, la zece luni",
+        "link": "https://www.news.ro/economic/ins-cifra-de-afaceri-din-comertul-cu-ridicata-a-scazut-in-octombrie-fata-de-septembrie-cu-1-9-ca-serie-bruta-avans-de-0-2-la-zece-luni-1922400623462026121023080898"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "INS: Afacerile din comerţul cu ridicata au crescut în octombrie cu 0,7% an/an, dar au scăzut cu 1,9% faţă de luna precedentă. În primele zece luni din 2026, creşterea a fost de doar 0,2%",
+        "link": "https://www.zf.ro/companii/retail-agrobusiness/ins-afacerile-din-comertul-cu-ridicata-au-crescut-in-octombrie-cu-0-7-an-an-dar-au-scazut-cu-1-9-fata-de-luna-precedenta-in-primele-zece-luni-din-2026-cresterea-a-fost-de-doar-0-2-23315198"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Nouă luni din zece pe minus pentru comerțul angro cu alimente, băuturi și tutun. Ce produse au înregistrat creșteri de două cifre",
+        "link": "https://adevarul.ro/economie/noua-luni-din-zece-pe-minus-pentru-comertul-angro-2581325.html"
+      }
+    ],
+    "published_at": 1798024950,
+    "title_hu": "Mérsékelt éves bővülés, éles eltérések a román nagykereskedelemben",
+    "lead_hu": "Romániában 2026 októberében éves alapon 0,7 százalékkal nőtt a gépjármű- és motorkerékpár-kereskedelem nélküli nagykereskedelmi forgalom, szeptemberhez viszonyítva viszont 1,9 százalékos visszaesést mértek a nyers adatok szerint. Az év első tíz hónapjának növekedése mindössze 0,2 százalék volt, miközben az élelmiszerek, italok és dohányáruk, illetve a nem élelmiszer jellegű fogyasztási cikkek forgalma ellentétes irányban változott.",
+    "content_hu": "• **Októberi összkép:** A román nagykereskedelmi forgalom nyers adatok szerint 0,7 százalékkal haladta meg a 2025. októberit, az előző hónaphoz képest azonban 1,9 százalékkal csökkent. A szezonális és munkanaphatással korrigált mutató szeptemberhez viszonyítva 1,6 százalékos emelkedést jelzett.\n\n• **Éves ágazati eltérések:** Októberben a nyers mezőgazdasági termékek és élő állatok nagykereskedelme 13 százalékkal, a nem élelmiszer jellegű fogyasztási cikkeké 11,8 százalékkal bővült éves összevetésben. A szakosodott egyéb termékek forgalma 5,5, az egyéb gépeké, berendezéseké és kellékeké 1,1 százalékkal nőtt; a nem szakosodott nagykereskedelem viszont 19,2, a közvetítői tevékenység 14,5, az informatikai és távközlési eszközöké 9,7, az élelmiszereké, italoké és dohányáruké pedig 3,3 százalékkal esett vissza.\n\n• **Szeptemberhez mért változások:** Az összesített havi csökkenéshez többek között a mezőgazdasági termékek és élő állatok forgalmának 5,2 százalékos, valamint az élelmiszerek, italok és dohányáruk, illetve a nagykereskedelmi közvetítés 3,9–3,9 százalékos visszaesése járult hozzá. Ezzel szemben az informatikai és távközlési eszközök forgalma 7,3 százalékkal emelkedett.\n\n• **Tíz hónap mérlege:** 2026 januárja és októbere között a nagykereskedelmi forgalom nyers és korrigált adatok alapján egyaránt 0,2 százalékkal múlta felül az előző év azonos időszakát. A vizsgált nyolc ágazati csoport közül ötben csökkent a forgalom.\n\n• **Élelmiszer és nem élelmiszer:** Az élelmiszerek, italok és dohányáruk nagykereskedelme az első tíz hónapból kilencben éves visszaesést mutatott; összesített forgalma 4 százalékkal maradt el az egy évvel korábbitól. A nem élelmiszer jellegű fogyasztási cikkek forgalma ezzel szemben minden hónapban nőtt, tíz hónap alatt 9,2 százalékkal bővült; júniustól októberig minden hónapban legalább 10 százalékos éves növekedést mértek.",
+    "title_ro": "Creștere anuală modestă și evoluții divergente în comerțul angro din România",
+    "lead_ro": "În octombrie 2026, cifra de afaceri din comerțul angro din România, fără activitățile cu autovehicule și motociclete, a fost cu 0,7% peste nivelul din aceeași lună a anului precedent, dar cu 1,9% sub cel din septembrie, potrivit seriei brute. În primele zece luni, avansul a fost de numai 0,2%, iar evoluția produselor alimentare și a bunurilor de consum nealimentare a fost în sensuri opuse.",
+    "content_ro": "• **Rezultatul din octombrie:** Seria brută a cifrei de afaceri din comerțul angro a indicat o creștere anuală de 0,7%, dar o reducere lunară de 1,9%. După ajustarea pentru sezonalitate și zile lucrătoare, indicatorul a urcat cu 1,6% față de septembrie.\n\n• **Diferențe între segmente:** Față de octombrie 2025, comerțul angro cu produse agricole brute și animale vii a crescut cu 13%, iar cel cu bunuri de consum nealimentare cu 11,8%. Au avansat și vânzările specializate de alte produse, cu 5,5%, respectiv cele de alte mașini și echipamente, cu 1,1%. În schimb, comerțul nespecializat a scăzut cu 19,2%, intermedierile cu 14,5%, echipamentele informatice și de telecomunicații cu 9,7%, iar alimentele, băuturile și tutunul cu 3,3%.\n\n• **Evoluția față de septembrie:** Scăderea lunară a fost însoțită, între altele, de diminuarea cu 5,2% a comerțului cu produse agricole brute și animale vii. Intermedierile și vânzările angro de alimente, băuturi și tutun au coborât fiecare cu 3,9%. În sens contrar, segmentul echipamentelor informatice și de telecomunicații a consemnat un plus de 7,3%.\n\n• **Bilanțul primelor zece luni:** În perioada ianuarie–octombrie 2026, cifra de afaceri a depășit cu 0,2% nivelul corespunzător din 2025, atât în seria brută, cât și în cea ajustată. Cinci dintre cele opt segmente analizate au înregistrat scăderi.\n\n• **Alimente comparativ cu bunurile nealimentare:** Comerțul angro cu alimente, băuturi și tutun a avut scăderi anuale în nouă dintre primele zece luni, iar rezultatul cumulat a fost cu 4% mai mic. Vânzările de bunuri de consum nealimentare au crescut în fiecare lună, însumând un avans de 9,2%; în toate cele cinci luni dintre iunie și octombrie, creșterea anuală a fost de cel puțin 10%.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": "National Institute of Statistics (Romania)"
+    },
+    "importance_score": 48.0,
+    "top_rank": 56,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_e2f3b90fa9",
     "tags": [
       "litvania",
@@ -4535,7 +4578,7 @@
       "wiki_en": "Lithuania"
     },
     "importance_score": 48.0,
-    "top_rank": 56,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4593,7 +4636,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 57,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4652,7 +4695,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 58,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4711,7 +4754,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 48.0,
-    "top_rank": 59,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4770,7 +4813,45 @@
       "wiki_en": "International Fencing Federation"
     },
     "importance_score": 48.0,
-    "top_rank": 60,
+    "top_rank": 61,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_797ecb74e0",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33598/23082344/1/ciocanel.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Procurorii Gigi Valentin Ştefan şi Teodor Niţă de la Parchetul Curţii de Apel Constanţa, sub control judiciar/ Decizia Înaltei Curţi de Casaţie şi Justiţie este definitivă",
+        "link": "https://www.news.ro/justitie/procurorii-gigi-valentin-stefan-si-teodor-nita-de-la-parchetul-curtii-de-apel-constanta-sub-control-judiciar-decizia-inaltei-curti-de-casatie-si-justitie-este-definitiva-1922400123102026121623082344"
+      },
+      {
+        "source": "G4Media",
+        "title": "Procurorii Gigi Ştefan şi Teodor Niţă, plasați sub control judiciar în urma unei decizii a Înaltei Curți de Casaţie şi Justiţie",
+        "link": "https://www.g4media.ro/procurorii-gigi-stefan-si-teodor-nita-plasati-sub-control-judiciar-in-urma-unei-decizii-a-inaltei-curti-de-casatie-si-justitie.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Procurorii Gigi Ștefan și Teodor Niță, plasați sub control judiciar. Decizia Înaltei Curți este definitivă",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/procurorii-gigi-stefan-si-teodor-nita-plasati-sub-2581405.html"
+      }
+    ],
+    "published_at": 1798034470,
+    "title_hu": "Procurorii Gigi Valentin Ştefan şi Teodor Niţă de la Parchetul Curţii de Apel Constanţa, sub control judiciar/ Decizia Înaltei Curţi de Casaţie şi Justiţie este definitivă",
+    "lead_hu": "Procurorii Gigi Valentin Ştefan şi Teodor Niţă, de la Parchetul Curţii de Apel Constanţa, trimişi în judecată pentru fapte de corupţie, au fost eliberaţi din arestul la domiciliu, măsura fiind înlocui…",
+    "content_hu": "Procurorii Gigi Valentin Ştefan şi Teodor Niţă, de la Parchetul Curţii de Apel Constanţa, trimişi în judecată pentru fapte de corupţie, au fost eliberaţi din arestul la domiciliu, măsura fiind înlocuită cu controlul judiciar, a decis Înalta Curte de Casaţie şi Justiţie. Aceeaşi decizie a fost luată şi în cazul fostului consilier judeţean Dumitru Learciu, judecat în acelaşi dosar pentru cumpărare de influenţă. Decizia instanţei este definitivă.",
+    "title_ro": "Procurorii Gigi Valentin Ştefan şi Teodor Niţă de la Parchetul Curţii de Apel Constanţa, sub control judiciar/ Decizia Înaltei Curţi de Casaţie şi Justiţie este definitivă",
+    "lead_ro": "Procurorii Gigi Valentin Ştefan şi Teodor Niţă, de la Parchetul Curţii de Apel Constanţa, trimişi în judecată pentru fapte de corupţie, au fost eliberaţi din arestul la domiciliu, măsura fiind înlocui…",
+    "content_ro": "Procurorii Gigi Valentin Ştefan şi Teodor Niţă, de la Parchetul Curţii de Apel Constanţa, trimişi în judecată pentru fapte de corupţie, au fost eliberaţi din arestul la domiciliu, măsura fiind înlocuită cu controlul judiciar, a decis Înalta Curte de Casaţie şi Justiţie. Aceeaşi decizie a fost luată şi în cazul fostului consilier judeţean Dumitru Learciu, judecat în acelaşi dosar pentru cumpărare de influenţă. Decizia instanţei este definitivă.",
+    "importance_score": 45.0,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4822,7 +4903,7 @@
       "wiki_en": "Dmitry Peskov"
     },
     "importance_score": 45.0,
-    "top_rank": 61,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4876,7 +4957,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 45.0,
-    "top_rank": 62,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4928,7 +5009,7 @@
       "wiki_en": "Electrica"
     },
     "importance_score": 45.0,
-    "top_rank": 63,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4981,7 +5062,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 64,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5034,7 +5115,7 @@
       "wiki_en": "Volodymyr Zelenskyy"
     },
     "importance_score": 45.0,
-    "top_rank": 65,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5086,45 +5167,7 @@
       "wiki_en": "Otopeni"
     },
     "importance_score": 45.0,
-    "top_rank": 66,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_e51691ff37",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/21335/23313223/40/tudor-manea.jpg?width=700",
-    "is_synthesized": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "100 Cele mai valoroase companii din România 2026: 9 - Dante Internaţional",
-        "link": "https://www.zf.ro/suplimente/100-cele-mai-valoroase-companii-din-romania-2026-9-dante-international-23313223"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "100 Cele mai valoroase companii din România 2026: 6 - UiPath",
-        "link": "https://www.zf.ro/suplimente/100-cele-mai-valoroase-companii-din-romania-2026-6-uipath-23313134"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "100 Cele mai valoroase companii din România 2026: 8 - BRD Soc-Gen",
-        "link": "https://www.zf.ro/suplimente/100-cele-mai-valoroase-companii-din-romania-2026-8-brd-soc-gen-23313221"
-      }
-    ],
-    "published_at": 1798029000,
-    "title_hu": "100 Cele mai valoroase companii din România 2026: 9 - Dante Internaţional",
-    "lead_hu": "Dante Internaţional, compania care operează eMAG, cel mai mare retailer online din România, a trecut în 2026 printr-o schimbare de acţionariat: antreprenorul Iulian Stanciu şi-a vândut pachetul de 11,…",
-    "content_hu": "Dante Internaţional, compania care operează eMAG, cel mai mare retailer online din România, a trecut în 2026 printr-o schimbare de acţionariat: antreprenorul Iulian Stanciu şi-a vândut pachetul de 11,77% către grupul Prosus, acţionarul majoritar, la 17 ani după ce a preluat compania.",
-    "title_ro": "100 Cele mai valoroase companii din România 2026: 9 - Dante Internaţional",
-    "lead_ro": "Dante Internaţional, compania care operează eMAG, cel mai mare retailer online din România, a trecut în 2026 printr-o schimbare de acţionariat: antreprenorul Iulian Stanciu şi-a vândut pachetul de 11,…",
-    "content_ro": "Dante Internaţional, compania care operează eMAG, cel mai mare retailer online din România, a trecut în 2026 printr-o schimbare de acţionariat: antreprenorul Iulian Stanciu şi-a vândut pachetul de 11,77% către grupul Prosus, acţionarul majoritar, la 17 ani după ce a preluat compania.",
-    "importance_score": 45.0,
-    "top_rank": 67,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5176,7 +5219,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 68,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5234,7 +5277,7 @@
       "wiki_en": "Istanbul"
     },
     "importance_score": 45.0,
-    "top_rank": 69,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5286,7 +5329,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 70,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5344,7 +5387,7 @@
       "wiki_en": "A7 motorway (Romania)"
     },
     "importance_score": 43.0,
-    "top_rank": 71,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5402,7 +5445,7 @@
       "wiki_en": "Mihai Fifor"
     },
     "importance_score": 43.0,
-    "top_rank": 72,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5461,7 +5504,7 @@
       "wiki_en": "International Monetary Fund"
     },
     "importance_score": 43.0,
-    "top_rank": 73,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5507,7 +5550,7 @@
       "wiki_en": "Sorin Grindeanu"
     },
     "importance_score": 40.0,
-    "top_rank": 74,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5553,7 +5596,7 @@
       "wiki_en": "Las Vegas"
     },
     "importance_score": 40.0,
-    "top_rank": 75,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5599,7 +5642,7 @@
       "wiki_en": "Spain"
     },
     "importance_score": 40.0,
-    "top_rank": 76,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5645,7 +5688,7 @@
       "wiki_en": "Kyiv"
     },
     "importance_score": 40.0,
-    "top_rank": 77,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5691,7 +5734,7 @@
       "wiki_en": "Luca Niculescu"
     },
     "importance_score": 40.0,
-    "top_rank": 78,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5733,7 +5776,7 @@
     "lead_ro": "Consiliul Local din Odorheiu Secuiesc a decis, în ultima ședință ordinară a anului, taxele pentru anul următor și mai multe investiții municipale. În sezonul de încălzire, prețul energiei termice va scădea cu 5,7%, iar studenții vor beneficia de abonamente de autobuz cu reducere.",
     "content_ro": "• **Majoritatea taxelor locale vor rămâne neschimbate:** În 2027, taxele nu vor fi majorate, iar indexarea prevăzută de lege se aplică doar unor categorii de vehicule, taxe și amenzi.\n\n• **Energia termică va fi mai ieftină în sezonul de încălzire:** Prețul va scădea cu 5,7% și va fi de 741,73 lei pe megawatt-oră, fără TVA, până la 31 martie.\n\n• **Studenții vor primi o reducere:** Abonamentele locale de autobuz vor avea o reducere de 10%, pentru care s-au alocat 21.500 de lei.\n\n• **Vor fi modernizate rețelele electrice și iluminatul public:** Municipalitatea intenționează să investească aproximativ cinci milioane de lei în zona Széldomb și pe strada Lejtő, cu finanțare prin proiect.\n\n• **Au primit finanțare noi proiecte de reabilitare termică:** Pentru blocurile 1, 3 și 5 de pe strada December 1 și blocul 1A de pe strada Forrás sunt prevăzute investiții de peste 10,8 milioane de lei.\n\n• **Municipalitatea va apela la servicii juridice:** Avocați din exterior vor analiza responsabilitățile pentru neregulile constatate la proiectele PNRR și vor ajuta la soluționarea disputelor contractuale legate de două reabilitări energetice.",
     "importance_score": 40.0,
-    "top_rank": 79,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5779,7 +5822,7 @@
       "wiki_en": "Yakutsk"
     },
     "importance_score": 40.0,
-    "top_rank": 80,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5825,7 +5868,7 @@
       "wiki_en": "Luca Niculescu"
     },
     "importance_score": 40.0,
-    "top_rank": 81,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5883,7 +5926,47 @@
       "wiki_en": "United States"
     },
     "importance_score": 40.0,
-    "top_rank": 82,
+    "top_rank": 83,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_bf63a147b5",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8054767-mediafax_foto-alexandru_dobre-1200x800.jpg",
+    "is_synthesized": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Florin Manole, despre relația cu Alexandru Nazare: Suntem împreună solidar responsabili",
+        "link": "https://www.mediafax.ro/stirile-zilei/florin-manole-despre-relatia-cu-alexandru-nazare-suntem-impreuna-solidar-responsabili-23864543"
+      },
+      {
+        "source": "Cancan.ro",
+        "title": "Ioana și Ilie Năstase au divorțat! Judecătoria Constanța a pronunțat decizia",
+        "link": "https://www.cancan.ro/ioana-si-ilie-nastase-au-divortat-judecatoria-constanta-a-pronuntat-decizia-21570052"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Cadouri de Crăciun cu eticheta „made in Romania”. Cinci idei de cadouri de la branduri româneşti, care vin la pachet cu o poveste de antreprenoriat",
+        "link": "https://www.zf.ro/zf-gen-z/cadouri-de-craciun-cu-eticheta-made-in-romania-cinci-idei-de-cadouri-de-la-branduri-romanesti-care-vin-la-pachet-cu-o-poveste-de-antreprenoriat-23315094"
+      },
+      {
+        "source": "News.ro",
+        "title": "PSD Iaşi reacţionează după ce şeful CJ Iaşi a criticat Guvernul că nu alocă bani pentru centura de la Podu Iloaiei: Costel Alexe a prins glas. De ce a insistat să ia centura de la Ministerul Transporturilor?",
+        "link": "https://www.news.ro/politic-intern/psd-iasi-reactioneaza-dupa-seful-cj-iasi-criticat-guvernul-aloca-bani-centura-podu-iloaiei-costel-alexe-prins-glas-insistat-ia-centura-ministerul-transporturilor-1922405823572026121323081806"
+      }
+    ],
+    "published_at": 1797970026,
+    "title_hu": "Florin Manole, despre relația cu Alexandru Nazare: Suntem împreună solidar responsabili",
+    "lead_hu": "Ministrul Muncii, Florin Manole, a vorbit marți despre relația cu ministrul Finanțelor, Alexandru Nazare, subliniind că a avut mai multe dezacorduri cu acesta, însă între cei doi există o relație de „...",
+    "content_hu": "Ministrul Muncii, Florin Manole, a vorbit marți despre relația cu ministrul Finanțelor, Alexandru Nazare, subliniind că a avut mai multe dezacorduri cu acesta, însă între cei doi există o relație de „responsabilitate și solidaritate” față de modul de funcționare al Guvernului.",
+    "importance_score": 40.0,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5941,7 +6024,7 @@
       "wiki_en": "OpenAI"
     },
     "importance_score": 40.0,
-    "top_rank": 83,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6000,7 +6083,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 84,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6053,7 +6136,37 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 85,
+    "top_rank": 87,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_fffe51eef9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Doi morţi, doi răniţi şi 50 de persoane evacuate la Paris, în urma unui incendiu într-o cameră de serviciu la ultimul etaj al unui imobil locuit în arondismentul al XVi-lea",
+        "link": "https://www.news.ro/externe/doi-morti-doi-raniti-si-50-de-persoane-evacuate-la-paris-in-urma-unui-incendiu-intr-o-camera-de-serviciu-la-ultimul-etaj-al-unui-imobil-locuit-in-arondismentul-al-xvi-lea-1922401723532026121623082346"
+      },
+      {
+        "source": "News.ro",
+        "title": "Doi morţi, doi răniţi şi 50 de persoane evacuate la Paris, în urma unui incendiu într-o cameră de serviciu la ultimul etaj al unui imobil locuit în arondismentul al XVi-lea",
+        "link": "https://www.news.ro/externe/doi-morti-doi-raniti-si-50-de-persoane-evacuate-la-paris-in-urma-unui-incendiu-intr-o-camera-de-serviciu-la-ultimul-etaj-al-unui-imobil-locuit-in-arondismentul-al-xvi-lea-1922401723002026121623082346"
+      }
+    ],
+    "published_at": 1798035473,
+    "title_hu": "Doi morţi, doi răniţi şi 50 de persoane evacuate la Paris, în urma unui incendiu într-o cameră de serviciu la ultimul etaj al unui imobil locuit în arondismentul al XVi-lea",
+    "lead_hu": "Două persoane au murit într-un incendiu într-o cameră de serviciu, la ultimul etaj al unui imobil situat în arondismentul al XVI-lea, la Paris, în noaptea de luni spre marţi, anunţă miercuri o sursă d...",
+    "content_hu": "Două persoane au murit într-un incendiu într-o cameră de serviciu, la ultimul etaj al unui imobil situat în arondismentul al XVI-lea, la Paris, în noaptea de luni spre marţi, anunţă miercuri o sursă din cadrul poliţiei şi pompierii, care confirmă informaţii publicate de Le Parisien, relatează AFP.",
+    "importance_score": 35.0,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6086,40 +6199,7 @@
     "lead_ro": "(P) Cum previi infecțiile urinare?",
     "content_ro": "(P) Cum previi infecțiile urinare?",
     "importance_score": 35.0,
-    "top_rank": 86,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_797ecb74e0",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33598/23082344/1/ciocanel.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Procurorii Gigi Valentin Ştefan şi Teodor Niţă de la Parchetul Curţii de Apel Constanţa, sub control judiciar/ Decizia Înaltei Curţi de Casaţie şi Justiţie este definitivă",
-        "link": "https://www.news.ro/justitie/procurorii-gigi-valentin-stefan-si-teodor-nita-de-la-parchetul-curtii-de-apel-constanta-sub-control-judiciar-decizia-inaltei-curti-de-casatie-si-justitie-este-definitiva-1922400123102026121623082344"
-      },
-      {
-        "source": "G4Media",
-        "title": "Procurorii Gigi Ştefan şi Teodor Niţă, plasați sub control judiciar în urma unei decizii a Înaltei Curți de Casaţie şi Justiţie",
-        "link": "https://www.g4media.ro/procurorii-gigi-stefan-si-teodor-nita-plasati-sub-control-judiciar-in-urma-unei-decizii-a-inaltei-curti-de-casatie-si-justitie.html"
-      }
-    ],
-    "published_at": 1798034470,
-    "title_hu": "Procurorii Gigi Valentin Ştefan şi Teodor Niţă de la Parchetul Curţii de Apel Constanţa, sub control judiciar/ Decizia Înaltei Curţi de Casaţie şi Justiţie este definitivă",
-    "lead_hu": "Procurorii Gigi Valentin Ştefan şi Teodor Niţă, de la Parchetul Curţii de Apel Constanţa, trimişi în judecată pentru fapte de corupţie, au fost eliberaţi din arestul la domiciliu, măsura fiind înlocui…",
-    "content_hu": "Procurorii Gigi Valentin Ştefan şi Teodor Niţă, de la Parchetul Curţii de Apel Constanţa, trimişi în judecată pentru fapte de corupţie, au fost eliberaţi din arestul la domiciliu, măsura fiind înlocuită cu controlul judiciar, a decis Înalta Curte de Casaţie şi Justiţie. Aceeaşi decizie a fost luată şi în cazul fostului consilier judeţean Dumitru Learciu, judecat în acelaşi dosar pentru cumpărare de influenţă. Decizia instanţei este definitivă.",
-    "title_ro": "Procurorii Gigi Valentin Ştefan şi Teodor Niţă de la Parchetul Curţii de Apel Constanţa, sub control judiciar/ Decizia Înaltei Curţi de Casaţie şi Justiţie este definitivă",
-    "lead_ro": "Procurorii Gigi Valentin Ştefan şi Teodor Niţă, de la Parchetul Curţii de Apel Constanţa, trimişi în judecată pentru fapte de corupţie, au fost eliberaţi din arestul la domiciliu, măsura fiind înlocui…",
-    "content_ro": "Procurorii Gigi Valentin Ştefan şi Teodor Niţă, de la Parchetul Curţii de Apel Constanţa, trimişi în judecată pentru fapte de corupţie, au fost eliberaţi din arestul la domiciliu, măsura fiind înlocuită cu controlul judiciar, a decis Înalta Curte de Casaţie şi Justiţie. Aceeaşi decizie a fost luată şi în cazul fostului consilier judeţean Dumitru Learciu, judecat în acelaşi dosar pentru cumpărare de influenţă. Decizia instanţei este definitivă.",
-    "importance_score": 35.0,
-    "top_rank": 87,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6165,7 +6245,40 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 88,
+    "top_rank": 90,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_c894999c74",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-f/fad694f0-a109-43f0-936a-30ecb9949cdb/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "„Terminalul”, varianta reală: o mamă și fiica ei de patru ani sunt blocate de săptămâni pe un aeroport din Germania. De ce nu pot pleca",
+        "link": "https://adevarul.ro/stiri-externe/europa/terminalul-varianta-reala-o-mama-si-fiica-ei-2581391.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "O mamă și fiica sa de 4 ani sunt blocate de șase săptămâni pe aeroportul din München. De ce nu pot pleca",
+        "link": "https://stirileprotv.ro/stiri/international/o-mama-si-fiica-sa-de-4-ani-sunt-blocate-de-sase-saptamani-pe-aeroportul-din-munchen-de-ce-nu-pot-pleca.html"
+      }
+    ],
+    "published_at": 1798034302,
+    "title_hu": "„Terminalul”, varianta reală: o mamă și fiica ei de patru ani sunt blocate de săptămâni pe un aeroport din Germania. De ce nu pot pleca",
+    "lead_hu": "O poveste care amintește de filmul „Terminalul”, în care personajul interpretat de Tom Hanks rămâne blocat într-un aeroport, se desfășoară în realitate pe aeroportul din München, Germania.",
+    "content_hu": "O poveste care amintește de filmul „Terminalul”, în care personajul interpretat de Tom Hanks rămâne blocat într-un aeroport, se desfășoară în realitate pe aeroportul din München, Germania.",
+    "title_ro": "„Terminalul”, varianta reală: o mamă și fiica ei de patru ani sunt blocate de săptămâni pe un aeroport din Germania. De ce nu pot pleca",
+    "lead_ro": "O poveste care amintește de filmul „Terminalul”, în care personajul interpretat de Tom Hanks rămâne blocat într-un aeroport, se desfășoară în realitate pe aeroportul din München, Germania.",
+    "content_ro": "O poveste care amintește de filmul „Terminalul”, în care personajul interpretat de Tom Hanks rămâne blocat într-un aeroport, se desfășoară în realitate pe aeroportul din München, Germania.",
+    "importance_score": 35.0,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6211,7 +6324,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 89,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6257,7 +6370,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 90,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6303,7 +6416,7 @@
       "wiki_en": "Ploiești"
     },
     "importance_score": 35.0,
-    "top_rank": 91,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6336,7 +6449,7 @@
     "lead_ro": "Peste 4.500 de pompieri vor fi mobilizaţi zilnic, la nivel naţional, în perioada sărbătorilor, pentru un „răspuns promt” la solicitările cetăţenilor şi pentru intervenţii rapide în cazul unor situaţii…",
     "content_ro": "Peste 4.500 de pompieri vor fi mobilizaţi zilnic, la nivel naţional, în perioada sărbătorilor, pentru un „răspuns promt” la solicitările cetăţenilor şi pentru intervenţii rapide în cazul unor situaţii de urgenţă, cu peste 900 de autospeciale de stingere, 120 de echipaje de descarcerare şi mai bine de 500 de echipaje SMURD. Totodată, pentru prevenirea incendiilor, pe toată perioada sezonului rece, au loc controale şi verificări la unităţi turistice şi de agrement, spaţii comerciale, lăcaşuri de cult, ansambluri monahale, târguri tematice de sezon, precum şi în alte obiective cu un număr mare de persoane.",
     "importance_score": 35.0,
-    "top_rank": 92,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6382,7 +6495,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 93,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6428,7 +6541,7 @@
       "wiki_en": "Mureș County"
     },
     "importance_score": 35.0,
-    "top_rank": 94,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6474,7 +6587,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 95,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6520,7 +6633,7 @@
       "wiki_en": "UEFA"
     },
     "importance_score": 35.0,
-    "top_rank": 96,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6553,7 +6666,40 @@
     "lead_ro": "Nu ratați o ediție explozivă din Best of Marius Tucă Show, retrospective anului 2026. Cele mai intense dezvăluiri, cele mai memorabile schimburi de replici și cele mai aprinse discuții care au redefin…",
     "content_ro": "Nu ratați o ediție explozivă din Best of Marius Tucă Show, retrospective anului 2026. Cele mai intense dezvăluiri, cele mai memorabile schimburi de replici și cele mai aprinse discuții care au redefinit serile într-un talk-show mereu actual. Cele mai puternice momente, analize tăioase și concluzii fără ocolișuri despre un an care a zguduit scena politică […]",
     "importance_score": 35.0,
-    "top_rank": 97,
+    "top_rank": 100,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_6a765cef1e",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "http://i0.1616.ro/media/2/2701/33670/23082243/1/lpf.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "LPF, mesaj pentru FRF: Autonomia Ligii şi banii cluburilor nu se negociază / Liga cere “îndreptarea licenţierii, a arbitrajului şi a justiţiei sportive”",
+        "link": "https://www.news.ro/sport/lpf-mesaj-pentru-frf-autonomia-ligii-si-banii-cluburilor-nu-se-negociaza-liga-cere-indreptarea-licentierii-a-arbitrajului-si-a-justitiei-sportive-1922403423392026121523082243"
+      },
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "LPF duce războiul cu FRF la un alt nivel: „Vom începe procedurile pentru oprirea acestui demers nelegal”",
+        "link": "https://www.gsp.ro/fotbal/liga-1/lpf-comunicat-oficial-acuzatii-frf-1012011.html"
+      }
+    ],
+    "published_at": 1798032879,
+    "title_hu": "LPF, mesaj pentru FRF: Autonomia Ligii şi banii cluburilor nu se negociază / Liga cere “îndreptarea licenţierii, a arbitrajului şi a justiţiei sportive”",
+    "lead_hu": "Liga Profesionistă de Fotbal a anunţat, miercuri, că luat act de poziţia manifestată public de Federaţia Română de Fotbal la data de 18 decembrie 2026 şi că răspunde acestei poziţii în numele fotbalul…",
+    "content_hu": "Liga Profesionistă de Fotbal a anunţat, miercuri, că luat act de poziţia manifestată public de Federaţia Română de Fotbal la data de 18 decembrie 2026 şi că răspunde acestei poziţii în numele fotbalului profesionist şi al cluburilor membre. Liga cere “îndreptarea licenţierii, a arbitrajului şi a justiţiei sportive şi anunţă ce va face în perioada următoare”. “Noi şi cluburile membre avem, la rândul nostru, nemulţumiri în legătură cu mai multe decizii şi practici prejudiciabile ale Federaţiei şi vom face tot ce ne stă în putinţă pentru ca lucrurile să ajungă pe un făgaş normal”, precizează forul.",
+    "title_ro": "LPF, mesaj pentru FRF: Autonomia Ligii şi banii cluburilor nu se negociază / Liga cere “îndreptarea licenţierii, a arbitrajului şi a justiţiei sportive”",
+    "lead_ro": "Liga Profesionistă de Fotbal a anunţat, miercuri, că luat act de poziţia manifestată public de Federaţia Română de Fotbal la data de 18 decembrie 2026 şi că răspunde acestei poziţii în numele fotbalul…",
+    "content_ro": "Liga Profesionistă de Fotbal a anunţat, miercuri, că luat act de poziţia manifestată public de Federaţia Română de Fotbal la data de 18 decembrie 2026 şi că răspunde acestei poziţii în numele fotbalului profesionist şi al cluburilor membre. Liga cere “îndreptarea licenţierii, a arbitrajului şi a justiţiei sportive şi anunţă ce va face în perioada următoare”. “Noi şi cluburile membre avem, la rândul nostru, nemulţumiri în legătură cu mai multe decizii şi practici prejudiciabile ale Federaţiei şi vom face tot ce ne stă în putinţă pentru ca lucrurile să ajungă pe un făgaş normal”, precizează forul.",
+    "importance_score": 35.0,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6586,7 +6732,7 @@
     "lead_ro": "Un fost jurnalist colaborator al postului Radio Europa Liberă în Rusia a fost condamnat la 13 ani de închisoare pentru trădare în favoarea Ucrainei, a anunţat miercuri Serviciul Federal de Securitate …",
     "content_ro": "Un fost jurnalist colaborator al postului Radio Europa Liberă în Rusia a fost condamnat la 13 ani de închisoare pentru trădare în favoarea Ucrainei, a anunţat miercuri Serviciul Federal de Securitate rus (FSB), relatează agenția de știri Reuters, citată de Agerpres. FSB a precizat că Aleksandr Andreev a transmis informaţii prin intermediul aplicaţiei de mesagerie […] © G4Media.ro.",
     "importance_score": 35.0,
-    "top_rank": 98,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6632,7 +6778,7 @@
       "wiki_en": "Quincy Promes"
     },
     "importance_score": 35.0,
-    "top_rank": 99,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6678,7 +6824,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 100,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6725,7 +6871,7 @@
       "wiki_en": "Variety (magazine)"
     },
     "importance_score": 35.0,
-    "top_rank": 101,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6771,7 +6917,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 102,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6818,7 +6964,7 @@
       "wiki_en": "Romgaz"
     },
     "importance_score": 35.0,
-    "top_rank": 103,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6864,7 +7010,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 104,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6910,7 +7056,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 105,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6956,7 +7102,40 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 106,
+    "top_rank": 110,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_24d7576db9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2025/12/21/220000/62601079.jpg?fm=jpg&q=80&fit=crop&crop=4900%2C3260%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Belgia trimite în România o companie de infanterie și un pluton cu sisteme antiaeriene Mistral. Ce prevede planul NATO",
+        "link": "https://stirileprotv.ro/stiri/international/belgia-trimite-in-romania-o-companie-de-infanterie-si-un-pluton-cu-sisteme-antiaeriene-mistral-ce-prevede-planul-nato.html"
+      },
+      {
+        "source": "G4Media",
+        "title": "Belgia va desfăşura noi capacităţi militare în 2027, inclusiv pentru sprijinirea operaţiunilor NATO în Europa de Est / În România vor fi trimise o companie de infanterie şi un pluton echipat cu sisteme de apărare antiaeriană Mistral",
+        "link": "https://www.g4media.ro/belgia-va-desfasura-noi-capacitati-militare-in-2027-inclusiv-pentru-sprijinirea-operatiunilor-nato-in-europa-de-est-in-romania-vor-fi-trimise-o-companie-de-infanterie-si-un-pluton-echipat-cu-sistem.html"
+      }
+    ],
+    "published_at": 1798028267,
+    "title_hu": "Belgia trimite în România o companie de infanterie și un pluton cu sisteme antiaeriene Mistral. Ce prevede planul NATO",
+    "lead_hu": "Belgia va trimite în România, în 2027, o companie de infanterie şi un pluton dotat cu sisteme de apărare antiaeriană Mistral, în sprijinul operaţiunilor NATO în Europa de Est, transmite agenţia Anadol…",
+    "content_hu": "Belgia va trimite în România, în 2027, o companie de infanterie şi un pluton dotat cu sisteme de apărare antiaeriană Mistral, în sprijinul operaţiunilor NATO în Europa de Est, transmite agenţia Anadolu.",
+    "title_ro": "Belgia trimite în România o companie de infanterie și un pluton cu sisteme antiaeriene Mistral. Ce prevede planul NATO",
+    "lead_ro": "Belgia va trimite în România, în 2027, o companie de infanterie şi un pluton dotat cu sisteme de apărare antiaeriană Mistral, în sprijinul operaţiunilor NATO în Europa de Est, transmite agenţia Anadol…",
+    "content_ro": "Belgia va trimite în România, în 2027, o companie de infanterie şi un pluton dotat cu sisteme de apărare antiaeriană Mistral, în sprijinul operaţiunilor NATO în Europa de Est, transmite agenţia Anadolu.",
+    "importance_score": 35.0,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7002,7 +7181,7 @@
       "wiki_en": "Tudor Chirilă"
     },
     "importance_score": 35.0,
-    "top_rank": 107,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7048,7 +7227,7 @@
       "wiki_en": "Raphinha"
     },
     "importance_score": 35.0,
-    "top_rank": 108,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7094,7 +7273,7 @@
       "wiki_en": "Brazil"
     },
     "importance_score": 35.0,
-    "top_rank": 109,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7140,7 +7319,7 @@
       "wiki_en": "Târgu Mureș"
     },
     "importance_score": 35.0,
-    "top_rank": 110,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7187,7 +7366,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 111,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7233,7 +7412,7 @@
       "wiki_en": "Nicolae Ceaușescu"
     },
     "importance_score": 35.0,
-    "top_rank": 112,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7279,7 +7458,7 @@
       "wiki_en": "Kaufland"
     },
     "importance_score": 35.0,
-    "top_rank": 113,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7312,40 +7491,7 @@
     "lead_ro": "Trei persoane din județul Szatmárnémeti, doi bărbați și o femeie, au fost depistate de polițiști cu peste 20 de kilograme de articole pirotehnice deținute fără drept. Întreaga cantitate a fost ridicat…",
     "content_ro": "Trei persoane din județul Szatmárnémeti, doi bărbați și o femeie, au fost depistate de polițiști cu peste 20 de kilograme de articole pirotehnice deținute fără drept. Întreaga cantitate a fost ridicată de oamenii legii, iar cercetările continuă în acest caz. Acțiu…",
     "importance_score": 35.0,
-    "top_rank": 114,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_7998ab3d1a",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "https://www.presasm.ro/uploads/2026/12/accident-trecere-de-pietoni-ambulanta.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "PresaSM (Szatmár)",
-        "title": "Tânără sătmăreancă la spital după ce a fost lovită de mașină. Totul s-a petrecut pe trecerea de pietoni",
-        "link": "https://www.presasm.ro/tanara-satmareanca-la-spital-dupa-ce-a-fost-lovita-de-masina-totul-s-a-petrecut-pe-trecerea-de/54961"
-      },
-      {
-        "source": "PresaSM (Szatmár)",
-        "title": "Accident pe o trecere de pietoni din Satu Mare. O femeie de 72 de ani, lovită de o mașină",
-        "link": "https://www.presasm.ro/accident-pe-o-trecere-de-pietoni-din-satu-mare-o-femeie-de-72-de-ani-lovita-de-o-masina/54959"
-      }
-    ],
-    "published_at": 1798025520,
-    "title_hu": "Tânără sătmăreancă la spital după ce a fost lovită de mașină. Totul s-a petrecut pe trecerea de pietoni",
-    "lead_hu": "Un nou accident rutier în județul Szatmárnémeti, în care a fost implicat un pieton. O tânără în vârstă de 20 de ani a fost lovită de un autoturism, marți dimineață, în timp ce traversa strada pe trece…",
-    "content_hu": "Un nou accident rutier în județul Szatmárnémeti, în care a fost implicat un pieton. O tânără în vârstă de 20 de ani a fost lovită de un autoturism, marți dimineață, în timp ce traversa strada pe trecerea pentru pietoni, în localitatea Ambud. Victima a ajuns la spi…",
-    "title_ro": "Tânără sătmăreancă la spital după ce a fost lovită de mașină. Totul s-a petrecut pe trecerea de pietoni",
-    "lead_ro": "Un nou accident rutier în județul Szatmárnémeti, în care a fost implicat un pieton. O tânără în vârstă de 20 de ani a fost lovită de un autoturism, marți dimineață, în timp ce traversa strada pe trece…",
-    "content_ro": "Un nou accident rutier în județul Szatmárnémeti, în care a fost implicat un pieton. O tânără în vârstă de 20 de ani a fost lovită de un autoturism, marți dimineață, în timp ce traversa strada pe trecerea pentru pietoni, în localitatea Ambud. Victima a ajuns la spi…",
-    "importance_score": 35.0,
-    "top_rank": 115,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7391,7 +7537,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 116,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7437,7 +7583,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 33.0,
-    "top_rank": 117,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7483,7 +7629,7 @@
       "wiki_en": "50 Cent"
     },
     "importance_score": 33.0,
-    "top_rank": 118,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7529,7 +7675,7 @@
       "wiki_en": "Cluj-Napoca"
     },
     "importance_score": 33.0,
-    "top_rank": 119,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7575,7 +7721,7 @@
       "wiki_en": "Poland"
     },
     "importance_score": 33.0,
-    "top_rank": 120,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7621,7 +7767,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 121,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7663,7 +7809,7 @@
     "lead_ro": "Guvernul australian a aprobat în principiu introducerea rapidă a unor măsuri de protecție pentru parlamentari, după atacul asupra lui Helen Haines. Planul prevede alarme personale, îmbunătățirea securității locuințelor și protejarea sporită a birourilor electorale.",
     "content_ro": "• **Noi măsuri de protecție** Ministrul de stat Don Farrell a anunțat miercuri că guvernul susține, în principiu, aplicarea rapidă a unor măsuri de securitate suplimentare.\n\n• **Alarme și protecția locuințelor** Parlamentarii urmează să primească alarme personale pentru situații de urgență și un nivel de bază de protecție pentru locuințe. Securitatea birourilor electorale va fi, de asemenea, îmbunătățită.\n\n• **Protecție pentru familii și personal** Planul include introducerea sau consolidarea măsurilor de siguranță pentru familiile parlamentarilor și angajații birourilor electorale. În aceeași perioadă, politicienii au semnalat o creștere a amenințărilor cu moartea, a intimidărilor și a abuzurilor.\n\n• **Atacul asupra lui Helen Haines** Deputata independentă a fost lovită de un vehicul în octombrie, în fața biroului său electoral, în apropiere de Melbourne. I-au fost amputate ambele picioare, iar poliția consideră că atacul a fost deliberat.\n\n• **Procedura judiciară** Șoferul, în vârstă de 43 de ani, este acuzat, între altele, de provocarea intenționată de vătămări corporale grave și de agresarea unui oficial public. El se află în arest, iar următoarea înfățișare în instanță este programată pentru februarie.",
     "importance_score": 33.0,
-    "top_rank": 122,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7709,7 +7855,7 @@
       "wiki_en": "Thailand"
     },
     "importance_score": 33.0,
-    "top_rank": 123,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7755,7 +7901,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 33.0,
-    "top_rank": 124,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7802,86 +7948,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 125,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_467597ba08",
-    "tags": [
-      "ferrari",
-      "christian-horner",
-      "formula-1",
-      "scuderia-ferrari"
-    ],
-    "fingerprint": "c44ac8fa96809845c7425863f6b3316d",
-    "synth_links": [
-      "https://www.g4media.ro/ferrari-a-reluat-discutiile-cu-christian-horner-pentru-conducerea-scuderiei.html",
-      "https://www.gsp.ro/sporturi/formula-1/christian-horner-negocieri-revenire-formula-1-ferrari-1011809.html"
-    ],
-    "category": "Általános",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/10072025/acf5fcb3-ead7-401d-80a7-e7c7f5428a06.jpg?width=290&height=208",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Ferrari a reluat discuțiile cu Christian Horner pentru conducerea Scuderiei",
-        "link": "https://www.g4media.ro/ferrari-a-reluat-discutiile-cu-christian-horner-pentru-conducerea-scuderiei.html"
-      },
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Christian Horner, în cursă pentru revenirea în Formula 1: „Contacte directe”",
-        "link": "https://www.gsp.ro/sporturi/formula-1/christian-horner-negocieri-revenire-formula-1-ferrari-1011809.html"
-      }
-    ],
-    "published_at": 1798014696,
-    "title_hu": "Ferrari újra tárgyal Christian Hornerrel a csapatfőnöki posztról",
-    "lead_hu": "John Elkann és Christian Horner ismét egyeztet a Ferrari csapatfőnöki posztjáról. A megbeszélések Fred Vasseur december 14-i távozása után indultak újra; a lehetséges feltételek között a döntési önállóság és a szerződés időtartama is szerepel.",
-    "content_hu": "• **Újraindultak a tárgyalások:** John Elkann, a Ferrari vezetője ismét egyeztet Christian Hornerrel arról, hogy a korábbi Red Bull-csapatfőnök átvegye a Scuderia irányítását.\n\n• **Vasseur távozott:** Fred Vasseur december 14-én személyes okokra hivatkozva mondott le a posztról, így a Ferrari új vezetőt keres.\n\n• **A feltételekről is szó esik:** A beszámolók szerint a kezdeti egyeztetéseken Horner döntési önállóságáról és a szerződés hosszáról tárgyalnak.\n\n• **Horner korábbi eredményei:** A szakember 2005-től 2025-ig vezette a Red Bull Forma–1-es csapatát; irányítása alatt nyolc egyéni és hat konstruktőri világbajnoki címet nyertek.",
-    "title_ro": "Ferrari a reluat discuțiile cu Christian Horner pentru postul de șef al echipei",
-    "lead_ro": "John Elkann și Christian Horner au reluat discuțiile privind postul de conducere al echipei Ferrari. Negocierile au fost relansate după plecarea lui Fred Vasseur, pe 14 decembrie, iar printre subiectele abordate se numără autonomia decizională și durata contractului.",
-    "content_ro": "• **Discuțiile au fost reluate:** John Elkann, conducătorul Ferrari, discută din nou cu Christian Horner despre posibilitatea ca fostul șef al Red Bull să preia conducerea Scuderiei.\n\n• **Vasseur a plecat din funcție:** Fred Vasseur și-a dat demisia pe 14 decembrie, invocând motive personale, iar Ferrari caută un nou conducător al echipei.\n\n• **Sunt analizate condițiile:** Potrivit relatărilor, primele discuții vizează autonomia deciziilor lui Horner și durata contractului.\n\n• **Rezultatele anterioare ale lui Horner:** Acesta a condus echipa Red Bull de Formula 1 din 2005 până în 2025; în perioada respectivă, formația a câștigat opt titluri la piloți și șase la constructori.",
-    "kep_kereses": {
-      "wiki": "Christian Horner",
-      "wiki_en": "Christian Horner"
-    },
-    "importance_score": 33.0,
-    "top_rank": 126,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_d5e0de913d",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.pontmaros.ro/wp-content/uploads/2026/12/calculator-venituri-taxe-calcule-salarii-pixabaycom_-e1673367967585-768x512-1-555x370-1.webp",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Pontmaros",
-        "title": "Marosvásárhelyen mégsem emelik az adókat: elvetették a 7,3 százalékos inflációkövető növelést",
-        "link": "https://www.pontmaros.ro/marosvasarhelyen-megsem-emelik-az-adokat-elvetettek-a-73-szazalekos-inflaciokoveto-novelest/"
-      },
-      {
-        "source": "PresaSM (Szatmár)",
-        "title": "E OFICIAL. Impozitele pe clădiri, teren și mijloace de transport NU cresc în municipiul Satu Mare",
-        "link": "https://www.presasm.ro/e-oficial-impozitele-pe-cladiri-teren-si-mijloace-de-transport-nu-cresc-in-municipiul-satu-mare/54958"
-      }
-    ],
-    "published_at": 1798014670,
-    "title_hu": "Marosvásárhelyen mégsem emelik az adókat: elvetették a 7,3 százalékos inflációkövető növelést",
-    "lead_hu": "A marosvásárhelyi önkormányzati képviselő-testület jóváhagyta a 2027-re érvényes helyi adókat és illetékeket. A polgármesteri hivatal eredeti javaslata az inflációs rátával, vagyis 7,3 százalékkal növ…",
-    "content_hu": "A marosvásárhelyi önkormányzati képviselő-testület jóváhagyta a 2027-re érvényes helyi adókat és illetékeket. A polgármesteri hivatal eredeti javaslata az inflációs rátával, vagyis 7,3 százalékkal növelte volna …",
-    "title_ro": "Marosvásárhelyen mégsem emelik az adókat: elvetették a 7,3 százalékos inflációkövető növelést",
-    "lead_ro": "A marosvásárhelyi önkormányzati képviselő-testület jóváhagyta a 2027-re érvényes helyi adókat és illetékeket. A polgármesteri hivatal eredeti javaslata az inflációs rátával, vagyis 7,3 százalékkal növ…",
-    "content_ro": "A marosvásárhelyi önkormányzati képviselő-testület jóváhagyta a 2027-re érvényes helyi adókat és illetékeket. A polgármesteri hivatal eredeti javaslata az inflációs rátával, vagyis 7,3 százalékkal növelte volna …",
-    "importance_score": 33.0,
-    "top_rank": 127,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7933,7 +8000,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 128,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7986,7 +8053,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 129,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8021,7 +8088,7 @@
     "lead_hu": "Pavel Bartoș a dezvăluit, pentru CANCAN.RO, cum a ajuns să prezinte „Vocea României”, dar și cum se înțelege, de fapt, cu Smiley atunci când se opresc camerele de filmat. Ei bine, culisele acestei col...",
     "content_hu": "Pavel Bartoș a dezvăluit, pentru CANCAN.RO, cum a ajuns să prezinte „Vocea României”, dar și cum se înțelege, de fapt, cu Smiley atunci când se opresc camerele de filmat. Ei bine, culisele acestei colaborări ascund niște povești la care, probabil, nici cei mai înfocați admiratori ai celor doi nu s-ar fi gândit. Puțini sunt cei […]",
     "importance_score": 30.0,
-    "top_rank": 130,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8073,7 +8140,7 @@
       "wiki_en": "Alexandru Nazare"
     },
     "importance_score": 30.0,
-    "top_rank": 131,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8125,7 +8192,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 132,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8177,7 +8244,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 133,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8225,7 +8292,7 @@
     "lead_ro": "Biserica Ortodoxă Română a criticat propunerea ca educația pentru sănătate, care include și teme de educație sexuală, să devină obligatorie în școli. Patriarhia a cerut respingerea inițiativei aflate în dezbaterea Senatului și susține păstrarea unor cursuri opționale, cu acordul prealabil al părinților.",
     "content_ro": "• **Propunerea este în dezbaterea Senatului**: Inițiativa legislativă ar include disciplina Educație pentru sănătate în trunchiul comun al planurilor de învățământ preuniversitar.\n\n• **Patriarhia cere respingerea proiectului**: Biserica Ortodoxă Română a transmis solicitări oficiale în acest sens și susține ca orele de educație pentru viață să rămână opționale, cu acordul prealabil al părinților.\n\n• **Sunt invocate drepturile părinților**: Potrivit poziției Patriarhiei, obligativitatea ar putea încălca dreptul constituțional al părinților de a-și educa copiii conform propriilor convingeri. Comunicatul avertizează și împotriva folosirii educației pentru sănătate ca mijloc de promovare a unor modele ideologice.\n\n• **Teme de sănătate există deja în programa școlară**: Patriarhia afirmă că asemenea conținuturi se regăsesc în curriculum, de la învățământul primar până la cel liceal.",
     "importance_score": 30.0,
-    "top_rank": 134,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8277,7 +8344,7 @@
       "wiki_en": "Aleksandar Šapić"
     },
     "importance_score": 30.0,
-    "top_rank": 135,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8329,7 +8396,7 @@
       "wiki_en": "Estonia"
     },
     "importance_score": 30.0,
-    "top_rank": 136,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8381,7 +8448,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 137,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8433,7 +8500,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 138,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8471,7 +8538,40 @@
     "lead_ro": "Prețul unei mese la restaurant s-a dublat în București, Kolozsvár și Iași în mai puțin de cinci ani. În Constanța, 20 de prânzuri în oraș ar consuma 27% din salariul mediu net.",
     "content_ro": "Prețul unei mese la restaurant s-a dublat în București, Kolozsvár și Iași în mai puțin de cinci ani. În Constanța, 20 de prânzuri în oraș ar consuma 27% din salariul mediu net.",
     "importance_score": 30.0,
-    "top_rank": 139,
+    "top_rank": 141,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_7998ab3d1a",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "https://www.presasm.ro/uploads/2026/12/accident-trecere-de-pietoni-ambulanta.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "PresaSM (Szatmár)",
+        "title": "Tânără sătmăreancă la spital după ce a fost lovită de mașină. Totul s-a petrecut pe trecerea de pietoni",
+        "link": "https://www.presasm.ro/tanara-satmareanca-la-spital-dupa-ce-a-fost-lovita-de-masina-totul-s-a-petrecut-pe-trecerea-de/54961"
+      },
+      {
+        "source": "PresaSM (Szatmár)",
+        "title": "Accident pe o trecere de pietoni din Satu Mare. O femeie de 72 de ani, lovită de o mașină",
+        "link": "https://www.presasm.ro/accident-pe-o-trecere-de-pietoni-din-satu-mare-o-femeie-de-72-de-ani-lovita-de-o-masina/54959"
+      }
+    ],
+    "published_at": 1798025520,
+    "title_hu": "Tânără sătmăreancă la spital după ce a fost lovită de mașină. Totul s-a petrecut pe trecerea de pietoni",
+    "lead_hu": "Un nou accident rutier în județul Szatmárnémeti, în care a fost implicat un pieton. O tânără în vârstă de 20 de ani a fost lovită de un autoturism, marți dimineață, în timp ce traversa strada pe trece…",
+    "content_hu": "Un nou accident rutier în județul Szatmárnémeti, în care a fost implicat un pieton. O tânără în vârstă de 20 de ani a fost lovită de un autoturism, marți dimineață, în timp ce traversa strada pe trecerea pentru pietoni, în localitatea Ambud. Victima a ajuns la spi…",
+    "title_ro": "Tânără sătmăreancă la spital după ce a fost lovită de mașină. Totul s-a petrecut pe trecerea de pietoni",
+    "lead_ro": "Un nou accident rutier în județul Szatmárnémeti, în care a fost implicat un pieton. O tânără în vârstă de 20 de ani a fost lovită de un autoturism, marți dimineață, în timp ce traversa strada pe trece…",
+    "content_ro": "Un nou accident rutier în județul Szatmárnémeti, în care a fost implicat un pieton. O tânără în vârstă de 20 de ani a fost lovită de un autoturism, marți dimineață, în timp ce traversa strada pe trecerea pentru pietoni, în localitatea Ambud. Victima a ajuns la spi…",
+    "importance_score": 28.0,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8517,7 +8617,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 140,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8550,7 +8650,7 @@
     "lead_ro": "Coreea de Nord ameninţă că Japonia poate deveni o ţintă, din cauza unei consolidări ”imprudente” a capacităţilor sale militare, potrivit agenţiei oficiale nord-coreene de presă KCNA, relatează AFP.",
     "content_ro": "Coreea de Nord ameninţă că Japonia poate deveni o ţintă, din cauza unei consolidări ”imprudente” a capacităţilor sale militare, potrivit agenţiei oficiale nord-coreene de presă KCNA, relatează AFP.",
     "importance_score": 28.0,
-    "top_rank": 141,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8583,7 +8683,7 @@
     "lead_ro": "Napolact, unul dintre cele mai vândute branduri de lapte din România, ur­mează să treacă de la grupul olandez FrieslandCampina la Fabrica de Lapte Braşov, producătorul lactatelor Olympus, controlat de…",
     "content_ro": "Napolact, unul dintre cele mai vândute branduri de lapte din România, ur­mează să treacă de la grupul olandez FrieslandCampina la Fabrica de Lapte Braşov, producătorul lactatelor Olympus, controlat de grupul grec Hellenic Dairies, după ce cele două companii au semnat pe 8 decembrie un acord de preluare.",
     "importance_score": 28.0,
-    "top_rank": 142,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8629,7 +8729,7 @@
       "wiki_en": "Kenya"
     },
     "importance_score": 28.0,
-    "top_rank": 143,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8675,7 +8775,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 28.0,
-    "top_rank": 144,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8721,7 +8821,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 145,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8767,7 +8867,7 @@
       "wiki_en": "Romanian Football Federation"
     },
     "importance_score": 28.0,
-    "top_rank": 146,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8813,7 +8913,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 147,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8843,7 +8943,7 @@
     "lead_hu": "A karácsonyi díszítésű autóbusz továbbra is járja a várost....",
     "content_hu": "A karácsonyi díszítésű autóbusz továbbra is járja a várost.",
     "importance_score": 28.0,
-    "top_rank": 148,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8890,7 +8990,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 149,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8936,7 +9036,7 @@
       "wiki_en": "Arad"
     },
     "importance_score": 28.0,
-    "top_rank": 150,
+    "top_rank": 153,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8983,7 +9083,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 28.0,
-    "top_rank": 151,
+    "top_rank": 154,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9029,7 +9129,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 152,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9076,7 +9176,7 @@
       "wiki_en": "Gadi Eisenkot"
     },
     "importance_score": 28.0,
-    "top_rank": 153,
+    "top_rank": 156,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9109,7 +9209,7 @@
     "lead_ro": "Programul „Cornul și laptele” a ajuns într-un punct mort la nivelul județului Szatmárnémeti. Contractele de furnizare a produselor destinate elevilor au fost sistate, atât din cauza nemulțumirilor fur…",
     "content_ro": "Programul „Cornul și laptele” a ajuns într-un punct mort la nivelul județului Szatmárnémeti. Contractele de furnizare a produselor destinate elevilor au fost sistate, atât din cauza nemulțumirilor furnizorilor legate de prețurile stabilite de Guvern, cât și pe fon…",
     "importance_score": 28.0,
-    "top_rank": 154,
+    "top_rank": 157,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9142,7 +9242,7 @@
     "lead_ro": "",
     "content_ro": "",
     "importance_score": 28.0,
-    "top_rank": 155,
+    "top_rank": 158,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9189,7 +9289,7 @@
       "wiki_en": "Basel"
     },
     "importance_score": 28.0,
-    "top_rank": 156,
+    "top_rank": 159,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9235,7 +9335,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 157,
+    "top_rank": 160,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9281,7 +9381,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 158,
+    "top_rank": 161,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9314,7 +9414,7 @@
     "lead_ro": "Obezitatea afectează milioane de români, însă pentru mulți dintre ei drumul către diagnostic și tratament rămâne dificil. Prejudecățile, percepția că obezitatea este o problemă de voință, lipsa inform…",
     "content_ro": "Obezitatea afectează milioane de români, însă pentru mulți dintre ei drumul către diagnostic și tratament rămâne dificil. Prejudecățile, percepția că obezitatea este o problemă de voință, lipsa informațiilor despre opțiunile medicale disponibile și accesul limitat la servicii specializate sunt printre obstacolele care îi țin pe mulți pacienți departe de îngrijirea de care au nevoie. Deși …",
     "importance_score": 28.0,
-    "top_rank": 159,
+    "top_rank": 162,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9361,7 +9461,7 @@
       "wiki_en": "Mieza (Macedonia)"
     },
     "importance_score": 28.0,
-    "top_rank": 160,
+    "top_rank": 163,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9407,7 +9507,86 @@
       "wiki_en": "CSM Oradea"
     },
     "importance_score": 28.0,
-    "top_rank": 161,
+    "top_rank": 164,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_467597ba08",
+    "tags": [
+      "ferrari",
+      "christian-horner",
+      "formula-1",
+      "scuderia-ferrari"
+    ],
+    "fingerprint": "c44ac8fa96809845c7425863f6b3316d",
+    "synth_links": [
+      "https://www.g4media.ro/ferrari-a-reluat-discutiile-cu-christian-horner-pentru-conducerea-scuderiei.html",
+      "https://www.gsp.ro/sporturi/formula-1/christian-horner-negocieri-revenire-formula-1-ferrari-1011809.html"
+    ],
+    "category": "Általános",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/10072025/acf5fcb3-ead7-401d-80a7-e7c7f5428a06.jpg?width=290&height=208",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "Ferrari a reluat discuțiile cu Christian Horner pentru conducerea Scuderiei",
+        "link": "https://www.g4media.ro/ferrari-a-reluat-discutiile-cu-christian-horner-pentru-conducerea-scuderiei.html"
+      },
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Christian Horner, în cursă pentru revenirea în Formula 1: „Contacte directe”",
+        "link": "https://www.gsp.ro/sporturi/formula-1/christian-horner-negocieri-revenire-formula-1-ferrari-1011809.html"
+      }
+    ],
+    "published_at": 1798014696,
+    "title_hu": "Ferrari újra tárgyal Christian Hornerrel a csapatfőnöki posztról",
+    "lead_hu": "John Elkann és Christian Horner ismét egyeztet a Ferrari csapatfőnöki posztjáról. A megbeszélések Fred Vasseur december 14-i távozása után indultak újra; a lehetséges feltételek között a döntési önállóság és a szerződés időtartama is szerepel.",
+    "content_hu": "• **Újraindultak a tárgyalások:** John Elkann, a Ferrari vezetője ismét egyeztet Christian Hornerrel arról, hogy a korábbi Red Bull-csapatfőnök átvegye a Scuderia irányítását.\n\n• **Vasseur távozott:** Fred Vasseur december 14-én személyes okokra hivatkozva mondott le a posztról, így a Ferrari új vezetőt keres.\n\n• **A feltételekről is szó esik:** A beszámolók szerint a kezdeti egyeztetéseken Horner döntési önállóságáról és a szerződés hosszáról tárgyalnak.\n\n• **Horner korábbi eredményei:** A szakember 2005-től 2025-ig vezette a Red Bull Forma–1-es csapatát; irányítása alatt nyolc egyéni és hat konstruktőri világbajnoki címet nyertek.",
+    "title_ro": "Ferrari a reluat discuțiile cu Christian Horner pentru postul de șef al echipei",
+    "lead_ro": "John Elkann și Christian Horner au reluat discuțiile privind postul de conducere al echipei Ferrari. Negocierile au fost relansate după plecarea lui Fred Vasseur, pe 14 decembrie, iar printre subiectele abordate se numără autonomia decizională și durata contractului.",
+    "content_ro": "• **Discuțiile au fost reluate:** John Elkann, conducătorul Ferrari, discută din nou cu Christian Horner despre posibilitatea ca fostul șef al Red Bull să preia conducerea Scuderiei.\n\n• **Vasseur a plecat din funcție:** Fred Vasseur și-a dat demisia pe 14 decembrie, invocând motive personale, iar Ferrari caută un nou conducător al echipei.\n\n• **Sunt analizate condițiile:** Potrivit relatărilor, primele discuții vizează autonomia deciziilor lui Horner și durata contractului.\n\n• **Rezultatele anterioare ale lui Horner:** Acesta a condus echipa Red Bull de Formula 1 din 2005 până în 2025; în perioada respectivă, formația a câștigat opt titluri la piloți și șase la constructori.",
+    "kep_kereses": {
+      "wiki": "Christian Horner",
+      "wiki_en": "Christian Horner"
+    },
+    "importance_score": 28.0,
+    "top_rank": 165,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_d5e0de913d",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.pontmaros.ro/wp-content/uploads/2026/12/calculator-venituri-taxe-calcule-salarii-pixabaycom_-e1673367967585-768x512-1-555x370-1.webp",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Pontmaros",
+        "title": "Marosvásárhelyen mégsem emelik az adókat: elvetették a 7,3 százalékos inflációkövető növelést",
+        "link": "https://www.pontmaros.ro/marosvasarhelyen-megsem-emelik-az-adokat-elvetettek-a-73-szazalekos-inflaciokoveto-novelest/"
+      },
+      {
+        "source": "PresaSM (Szatmár)",
+        "title": "E OFICIAL. Impozitele pe clădiri, teren și mijloace de transport NU cresc în municipiul Satu Mare",
+        "link": "https://www.presasm.ro/e-oficial-impozitele-pe-cladiri-teren-si-mijloace-de-transport-nu-cresc-in-municipiul-satu-mare/54958"
+      }
+    ],
+    "published_at": 1798014670,
+    "title_hu": "Marosvásárhelyen mégsem emelik az adókat: elvetették a 7,3 százalékos inflációkövető növelést",
+    "lead_hu": "A marosvásárhelyi önkormányzati képviselő-testület jóváhagyta a 2027-re érvényes helyi adókat és illetékeket. A polgármesteri hivatal eredeti javaslata az inflációs rátával, vagyis 7,3 százalékkal növ…",
+    "content_hu": "A marosvásárhelyi önkormányzati képviselő-testület jóváhagyta a 2027-re érvényes helyi adókat és illetékeket. A polgármesteri hivatal eredeti javaslata az inflációs rátával, vagyis 7,3 százalékkal növelte volna …",
+    "title_ro": "Marosvásárhelyen mégsem emelik az adókat: elvetették a 7,3 százalékos inflációkövető növelést",
+    "lead_ro": "A marosvásárhelyi önkormányzati képviselő-testület jóváhagyta a 2027-re érvényes helyi adókat és illetékeket. A polgármesteri hivatal eredeti javaslata az inflációs rátával, vagyis 7,3 százalékkal növ…",
+    "content_ro": "A marosvásárhelyi önkormányzati képviselő-testület jóváhagyta a 2027-re érvényes helyi adókat és illetékeket. A polgármesteri hivatal eredeti javaslata az inflációs rátával, vagyis 7,3 százalékkal növelte volna …",
+    "importance_score": 28.0,
+    "top_rank": 166,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9453,7 +9632,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 28.0,
-    "top_rank": 162,
+    "top_rank": 167,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9499,7 +9678,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 163,
+    "top_rank": 168,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9545,7 +9724,7 @@
       "wiki_en": "Pakistan"
     },
     "importance_score": 28.0,
-    "top_rank": 164,
+    "top_rank": 169,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9591,7 +9770,7 @@
       "wiki_en": "Tokyo"
     },
     "importance_score": 28.0,
-    "top_rank": 165,
+    "top_rank": 170,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9637,7 +9816,7 @@
       "wiki_en": "Nvidia"
     },
     "importance_score": 28.0,
-    "top_rank": 166,
+    "top_rank": 171,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9683,7 +9862,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 167,
+    "top_rank": 172,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9729,7 +9908,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 168,
+    "top_rank": 173,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9776,7 +9955,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 25.0,
-    "top_rank": 169,
+    "top_rank": 174,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9822,7 +10001,7 @@
       "wiki_en": "Pete Hegseth"
     },
     "importance_score": 25.0,
-    "top_rank": 170,
+    "top_rank": 175,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9868,7 +10047,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 171,
+    "top_rank": 176,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9914,7 +10093,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 172,
+    "top_rank": 177,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9960,7 +10139,7 @@
       "wiki_en": "Giorgia Meloni"
     },
     "importance_score": 25.0,
-    "top_rank": 173,
+    "top_rank": 178,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10007,7 +10186,7 @@
       "wiki_en": "Karol Nawrocki"
     },
     "importance_score": 25.0,
-    "top_rank": 174,
+    "top_rank": 179,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10053,7 +10232,7 @@
       "wiki_en": "Rjukan"
     },
     "importance_score": 23.0,
-    "top_rank": 175,
+    "top_rank": 180,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10086,7 +10265,7 @@
     "lead_ro": "Mai multe persoane au fost rănite miercuri, la Tokyo, în deraierea unui tren, potrivit presei japoneze, iar salvatorii anunţă că au fost trimişi la faţa locului, relatează AFP.",
     "content_ro": "Mai multe persoane au fost rănite miercuri, la Tokyo, în deraierea unui tren, potrivit presei japoneze, iar salvatorii anunţă că au fost trimişi la faţa locului, relatează AFP.",
     "importance_score": 23.0,
-    "top_rank": 176,
+    "top_rank": 181,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10134,7 +10313,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 23.0,
-    "top_rank": 177,
+    "top_rank": 182,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10180,7 +10359,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 178,
+    "top_rank": 183,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10226,7 +10405,7 @@
       "wiki_en": "Diego Maradona"
     },
     "importance_score": 23.0,
-    "top_rank": 179,
+    "top_rank": 184,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10259,7 +10438,7 @@
     "lead_ro": "Oficiali europeni critică declarațiile lui Jared Kushner, potrivit cărora garanțiile de securitate pentru Ucraina depind de un nou „cadru” între Europa și Rusia, relatează POLITICO.",
     "content_ro": "Oficiali europeni critică declarațiile lui Jared Kushner, potrivit cărora garanțiile de securitate pentru Ucraina depind de un nou „cadru” între Europa și Rusia, relatează POLITICO.",
     "importance_score": 23.0,
-    "top_rank": 180,
+    "top_rank": 185,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10305,7 +10484,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 181,
+    "top_rank": 186,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10351,7 +10530,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 182,
+    "top_rank": 187,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10384,7 +10563,7 @@
     "lead_ro": "„Găsea mereu un nou mod de a mă inspira”, spune Arnold Schwarzenegger despre Clint Eastwood, decedat la vârsta de 96 de ani. „Pe măsură ce timpul va trece, îmi va lipsi din ce în ce mai mult”, a decla…",
     "content_ro": "„Găsea mereu un nou mod de a mă inspira”, spune Arnold Schwarzenegger despre Clint Eastwood, decedat la vârsta de 96 de ani. „Pe măsură ce timpul va trece, îmi va lipsi din ce în ce mai mult”, a declarat, la rândul său, regizorul Steven Spielberg. „Clint nu a fost doar un cineast legendar, ci şi un prieten. Am avut privilegiul de a lucra cu el şi de a-i cunoaşte îndeaproape talentul remarcabil, înţelepciunea discretă şi generozitatea sufletească”, a transmis Morgan Freeman, care i-a fost partener în filme.",
     "importance_score": 23.0,
-    "top_rank": 183,
+    "top_rank": 188,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10430,7 +10609,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 184,
+    "top_rank": 189,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10476,7 +10655,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 185,
+    "top_rank": 190,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10522,7 +10701,7 @@
       "wiki_en": "Russia"
     },
     "importance_score": 23.0,
-    "top_rank": 186,
+    "top_rank": 191,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10568,7 +10747,7 @@
       "wiki_en": "Sibiu"
     },
     "importance_score": 23.0,
-    "top_rank": 187,
+    "top_rank": 192,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10614,7 +10793,7 @@
       "wiki_en": "Anthropic"
     },
     "importance_score": 23.0,
-    "top_rank": 188,
+    "top_rank": 193,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10660,7 +10839,7 @@
       "wiki_en": "Romanian Revolution"
     },
     "importance_score": 23.0,
-    "top_rank": 189,
+    "top_rank": 194,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10706,7 +10885,7 @@
       "wiki_en": "Nvidia"
     },
     "importance_score": 23.0,
-    "top_rank": 190,
+    "top_rank": 195,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10754,7 +10933,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 191,
+    "top_rank": 196,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10800,7 +10979,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 192,
+    "top_rank": 197,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10846,7 +11025,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 193,
+    "top_rank": 198,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10892,7 +11071,7 @@
       "wiki_en": "Valerii Zaluzhnyi"
     },
     "importance_score": 23.0,
-    "top_rank": 194,
+    "top_rank": 199,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10922,7 +11101,7 @@
     "lead_hu": "Moscova își schimbă metodele de recrutare și apelează tot mai des la persoane cu pregătire și experiență infracțională pentru operațiuni de sabotaj împotriva infrastructurii critice, susține ministrul...",
     "content_hu": "Moscova își schimbă metodele de recrutare și apelează tot mai des la persoane cu pregătire și experiență infracțională pentru operațiuni de sabotaj împotriva infrastructurii critice, susține ministrul polonez responsabil de serviciile secrete.",
     "importance_score": 23.0,
-    "top_rank": 195,
+    "top_rank": 200,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10968,7 +11147,7 @@
       "wiki_en": "United States Armed Forces"
     },
     "importance_score": 23.0,
-    "top_rank": 196,
+    "top_rank": 201,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11016,7 +11195,7 @@
       "wiki_en": "Poșta Română"
     },
     "importance_score": 23.0,
-    "top_rank": 197,
+    "top_rank": 202,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11058,7 +11237,7 @@
     "lead_ro": "Cotațiile Brent și WTI au crescut cu peste 3%, după ce rebelii houthi au anunțat atacuri asupra unor obiective energetice din Arabia Saudită, iar în regiune au fost raportate incidente care au vizat petroliere. Potrivit celor două relatări, Brentul a fost cotat între 93,35 și 93,68 de dolari pe baril.",
     "content_ro": "• **Creștere de peste 3%:** Brentul s-a apreciat cu 3,4%, până la 93,68 de dolari pe baril, potrivit uneia dintre relatări, iar WTI a avansat cu 3,2%, la 84,30 de dolari.\n\n• **Atacuri houthi în Arabia Saudită:** Rebelii yemeniți au revendicat lovituri asupra portului Jazan, a instalației de procesare a gazelor Uthmaniyah și a unor obiective Saudi Aramco din Riad.\n\n• **Incidente în transportul petrolier:** Cel puțin patru petroliere au fost vizate în atacuri separate în apropierea Irakului și a Emiratelor Arabe Unite. Gardienii Revoluției din Iran au raportat, de asemenea, că patru nave au luat foc în Strâmtoarea Ormuz.",
     "importance_score": 23.0,
-    "top_rank": 198,
+    "top_rank": 203,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11104,7 +11283,7 @@
       "wiki_en": "Nicolae Ceaușescu"
     },
     "importance_score": 20.0,
-    "top_rank": 199,
+    "top_rank": 204,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11150,7 +11329,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 200,
+    "top_rank": 205,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11180,7 +11359,7 @@
     "lead_hu": "Inter, echipa lui Cristi Chivu, nu a reușit să facă „tripla” internă și a pierdut marți seara Supercupa Italiei, scor 1-2, pe teren propriu, contra liderului din Serie A, Lazio, care aduce trofeul în ...",
     "content_hu": "Inter, echipa lui Cristi Chivu, nu a reușit să facă „tripla” internă și a pierdut marți seara Supercupa Italiei, scor 1-2, pe teren propriu, contra liderului din Serie A, Lazio, care aduce trofeul în Capitală după o pauză de 7 ani! De partea cealaltă, pentru Inter este al treilea an la rând când nu reușește să își adjudece distincția. Cristi Chivu, desemnat Antrenorul Anului în ancheta GSP, a irosit șansa să își adjudece al treilea trofeu pe banca lui Inter. ...",
     "importance_score": 20.0,
-    "top_rank": 201,
+    "top_rank": 206,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11213,7 +11392,7 @@
     "lead_ro": "Polska Grupa Zbrojeniowa, în traducere Grupul Polonez al Industriei de Apărare, sau mai simplu PGZ, era considerată până acum câţiva ani o companie greoaie, letargică şi cu o structură întortocheată.",
     "content_ro": "Polska Grupa Zbrojeniowa, în traducere Grupul Polonez al Industriei de Apărare, sau mai simplu PGZ, era considerată până acum câţiva ani o companie greoaie, letargică şi cu o structură întortocheată.",
     "importance_score": 20.0,
-    "top_rank": 202,
+    "top_rank": 207,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11260,7 +11439,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 203,
+    "top_rank": 208,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11306,7 +11485,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 204,
+    "top_rank": 209,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11352,7 +11531,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 20.0,
-    "top_rank": 205,
+    "top_rank": 210,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11394,7 +11573,7 @@
     "lead_ro": "Ministrul Energiei, Cristian Bușoi, a declarat că armata și instituțiile responsabile de securitate sunt pregătite să protejeze infrastructura energetică din zona Mării Negre. Proiectul Neptun Deep este în grafic, iar extracția ar putea începe în prima jumătate a anului viitor.",
     "content_ro": "• **Pregătirea pentru apărare** Bușoi consideră că Armata Română, structurile Ministerului de Interne și celelalte instituții competente pot contracara atacuri asupra infrastructurii energetice a țării.\n\n• **Riscurile din Marea Neagră** Potrivit ministrului, războiul din Ucraina face ca pericolele de securitate din regiune să nu mai poată fi tratate drept simple ipoteze.\n\n• **Securitatea cibernetică** Bușoi a spus că sunt necesare investiții suplimentare, dar a apreciat că România are rezultate bune la nivel instituțional în comparație cu alte state europene.\n\n• **Neptun Deep și aprovizionarea cu gaze** Proiectul ar putea dubla producția de gaze naturale a României, ceea ce, potrivit ministrului, ar permite înlocuirea importurilor și reducerea prețurilor. În ultimii ani, producția internă a acoperit în medie aproximativ 90% din consumul casnic și industrial, iar diferența a provenit, de regulă, din importuri la prețuri spot mai ridicate.\n\n• **Calendarul extracției** Citând informații prezentate de OMV Petrom și Romgaz, Bușoi a afirmat că proiectul se desfășoară conform planului, iar primele cantități de gaze ar putea fi extrase în prima jumătate a anului viitor. După acoperirea cererii interne, o parte din producție ar putea fi exportată și ar aduce venituri suplimentare la bugetul de stat.",
     "importance_score": 20.0,
-    "top_rank": 206,
+    "top_rank": 211,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11440,7 +11619,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 207,
+    "top_rank": 212,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11473,7 +11652,7 @@
     "lead_ro": "Horoscop 23 decembrie 2026, prezentat de Neti Sandu la Știrile PRO TV. O zi frumoasă. Multă treabă contracronometru, dar cu soluții, cu rezolvări de top.",
     "content_ro": "Horoscop 23 decembrie 2026, prezentat de Neti Sandu la Știrile PRO TV. O zi frumoasă. Multă treabă contracronometru, dar cu soluții, cu rezolvări de top.",
     "importance_score": 20.0,
-    "top_rank": 208,
+    "top_rank": 213,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11519,7 +11698,7 @@
       "wiki_en": "El Niño"
     },
     "importance_score": 20.0,
-    "top_rank": 209,
+    "top_rank": 214,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11565,7 +11744,7 @@
       "wiki_en": "Akira Santillan"
     },
     "importance_score": 20.0,
-    "top_rank": 210,
+    "top_rank": 215,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11613,7 +11792,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 211,
+    "top_rank": 216,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11659,7 +11838,7 @@
       "wiki_en": "Cristian Bușoi"
     },
     "importance_score": 20.0,
-    "top_rank": 212,
+    "top_rank": 217,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11706,7 +11885,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 20.0,
-    "top_rank": 213,
+    "top_rank": 218,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11739,7 +11918,7 @@
     "lead_ro": "Administrația Națională de Meteorologie (ANM) a emis, luni seara, avertizări nowcasting Cod galben de ceață pentru București și mai multe zone din țară.",
     "content_ro": "Administrația Națională de Meteorologie (ANM) a emis, luni seara, avertizări nowcasting Cod galben de ceață pentru București și mai multe zone din țară.",
     "importance_score": 20.0,
-    "top_rank": 214,
+    "top_rank": 219,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11785,7 +11964,7 @@
       "wiki_en": "Social Democratic Party (Romania)"
     },
     "importance_score": 20.0,
-    "top_rank": 215,
+    "top_rank": 220,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11818,7 +11997,7 @@
     "lead_ro": "",
     "content_ro": "",
     "importance_score": 20.0,
-    "top_rank": 216,
+    "top_rank": 221,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11864,7 +12043,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 217,
+    "top_rank": 222,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11911,7 +12090,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 218,
+    "top_rank": 223,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11957,7 +12136,7 @@
       "wiki_en": "Alex Bologa"
     },
     "importance_score": 20.0,
-    "top_rank": 219,
+    "top_rank": 224,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12003,7 +12182,7 @@
       "wiki_en": "Craiova International Airport"
     },
     "importance_score": 20.0,
-    "top_rank": 220,
+    "top_rank": 225,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12049,7 +12228,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 221,
+    "top_rank": 226,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12095,7 +12274,7 @@
       "wiki_en": "Alliance for the Union of Romanians"
     },
     "importance_score": 20.0,
-    "top_rank": 222,
+    "top_rank": 227,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12141,7 +12320,7 @@
       "wiki_en": "U-BT Cluj-Napoca"
     },
     "importance_score": 20.0,
-    "top_rank": 223,
+    "top_rank": 228,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12187,7 +12366,7 @@
       "wiki_en": "Bucharest"
     },
     "importance_score": 20.0,
-    "top_rank": 224,
+    "top_rank": 229,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12220,7 +12399,7 @@
     "lead_ro": "Cu mult înainte de apariția internetului, oamenii trăiau sub presiunea opiniei publice. În satele medievale românești, o acuzație, o aventură amoroasă sau o ceartă la cârciumă puteau compromite reputa…",
     "content_ro": "Cu mult înainte de apariția internetului, oamenii trăiau sub presiunea opiniei publice. În satele medievale românești, o acuzație, o aventură amoroasă sau o ceartă la cârciumă puteau compromite reputația unei familii pentru mai multe generații. Gura satului, rețeaua socială a Evului Mediu Descoperă lumea în care au trăit strămoșii noștri și istoria formării societății românești […]",
     "importance_score": 20.0,
-    "top_rank": 225,
+    "top_rank": 230,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12266,7 +12445,7 @@
       "wiki_en": "France"
     },
     "importance_score": 20.0,
-    "top_rank": 226,
+    "top_rank": 231,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12312,7 +12491,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 227,
+    "top_rank": 232,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -12358,58 +12537,12 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 228,
+    "top_rank": 233,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_9ca405f7e6",
-    "tags": [
-      "bukarest",
-      "sectorul-3",
-      "gyermekbantalmazas",
-      "rendorsegi-nyomozas"
-    ],
-    "fingerprint": "ae9335b78c87bf1e4b8a99af4dc1d312",
-    "synth_links": [
-      "https://adevarul.ro/stiri-locale/bucuresti/copil-de-2-ani-lovit-in-cap-de-un-barbat-pe-o-2581129.html",
-      "https://stirileprotv.ro/stiri/actualitate/un-barbat-ar-fi-lovit-cu-palmele-si-pumnii-in-cap-un-copil-de-2-ani-in-capitala-anterior-ar-fi-atacat-o-mama-si-pe-fiica-ei.html"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-8/85ee3e6f-14f1-4754-9df4-d2c190dbc2d1/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Copil de 2 ani, lovit în cap de un bărbat, pe o stradă din București. Același individ atacase anterior o fetiță de 9 ani și pe mama acesteia",
-        "link": "https://adevarul.ro/stiri-locale/bucuresti/copil-de-2-ani-lovit-in-cap-de-un-barbat-pe-o-2581129.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Un bărbat ar fi lovit cu palmele și pumnii în cap un copil de 2 ani, în Capitală. Anterior ar fi atacat o mamă și pe fiica ei",
-        "link": "https://stirileprotv.ro/stiri/actualitate/un-barbat-ar-fi-lovit-cu-palmele-si-pumnii-in-cap-un-copil-de-2-ani-in-capitala-anterior-ar-fi-atacat-o-mama-si-pe-fiica-ei.html"
-      }
-    ],
-    "published_at": 1797949660,
-    "title_hu": "Három embert támadhatott meg egy férfi Bukarestben",
-    "lead_hu": "A bukaresti Sectorul 3 kerületben egy 34 éves férfit gyanúsítanak azzal, hogy december 22-én két, körülbelül egyórás különbséggel történt incidensben három embert bántalmazott. Az érintettek között egy kétéves és egy kilencéves gyermek is van.",
-    "content_hu": "• **Két incidens egy délelőtt alatt:** A rendőrség adatai szerint a férfi először, körülbelül 10:30-kor egy nőt és annak kilencéves lányát támadhatta meg a bukaresti Sectorul 3 egyik utcáján.\n\n• **Egy kétéves gyermek is érintett:** Mintegy egy órával később egy anyával sétáló kétéves kisfiút érhetett támadás; a gyanú szerint a férfi a gyermek fejét ütötte meg.\n\n• **A gyanúsítottat előállították:** A 34 éves férfit a közelben azonosították, majd kihallgatásra a rendőrségre vitték.\n\n• **Folytatódik a nyomozás:** Az ügyben a Sectorul 3-i bíróság melletti ügyészség felügyeletével vizsgálják a bántalmazás gyanúját.",
-    "title_ro": "Un bărbat ar fi agresat trei persoane în București",
-    "lead_ro": "Un bărbat de 34 de ani este suspectat că a agresat trei persoane în două incidente petrecute pe 22 decembrie, în Sectorul 3 din București, la aproximativ o oră distanță. Printre persoanele vizate se numără doi copii, de 2 și 9 ani.",
-    "content_ro": "• **Două incidente în aceeași dimineață:** Potrivit poliției, în jurul orei 10:30, bărbatul ar fi atacat o femeie și pe fiica acesteia, în vârstă de 9 ani, pe o stradă din Sectorul 3.\n\n• **A fost vizat și un copil de 2 ani:** Aproximativ o oră mai târziu, un băiețel care se afla alături de mama sa ar fi fost lovit în zona capului.\n\n• **Suspectul a fost dus la audieri:** Bărbatul, în vârstă de 34 de ani, a fost identificat în apropiere și condus la sediul poliției.\n\n• **Ancheta continuă:** Polițiștii cercetează cazul sub supravegherea Parchetului de pe lângă Judecătoria Sectorului 3, pentru fapte de lovire sau alte violențe.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 20.0,
-    "top_rank": 229,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_fffe51eef9",
+    "group_id": "group_53888786bf",
     "tags": [
       "altalanos"
     ],
@@ -12419,15 +12552,140 @@
     "sources_count": 1,
     "sources": [
       {
-        "source": "News.ro",
-        "title": "Doi morţi, doi răniţi şi 50 de persoane evacuate la Paris, în urma unui incendiu într-o cameră de serviciu la ultimul etaj al unui imobil locuit în arondismentul al XVi-lea",
-        "link": "https://www.news.ro/externe/doi-morti-doi-raniti-si-50-de-persoane-evacuate-la-paris-in-urma-unui-incendiu-intr-o-camera-de-serviciu-la-ultimul-etaj-al-unui-imobil-locuit-in-arondismentul-al-xvi-lea-1922401723532026121623082346"
+        "source": "HotNews.ro",
+        "title": "Hemoroizi în sarcină: cum se manifestă, cauze și soluții",
+        "link": "https://hotnews.ro/hemoroizi-in-sarcina-cum-se-manifesta-cauze-si-solutii-2440844"
       }
     ],
-    "published_at": 1798035473,
-    "title_hu": "Doi morţi, doi răniţi şi 50 de persoane evacuate la Paris, în urma unui incendiu într-o cameră de serviciu la ultimul etaj al unui imobil locuit în arondismentul al XVi-lea",
-    "lead_hu": "Două persoane au murit într-un incendiu într-o cameră de serviciu, la ultimul etaj al unui imobil situat în arondismentul al XVI-lea, la Paris, în noaptea de luni spre marţi, anunţă miercuri o sursă d...",
-    "content_hu": "Două persoane au murit într-un incendiu într-o cameră de serviciu, la ultimul etaj al unui imobil situat în arondismentul al XVI-lea, la Paris, în noaptea de luni spre marţi, anunţă miercuri o sursă din cadrul poliţiei şi pompierii, care confirmă informaţii publicate de Le Parisien, relatează AFP.",
+    "published_at": 1798036282,
+    "title_hu": "Hemoroizi în sarcină: cum se manifestă, cauze și soluții",
+    "lead_hu": "Sarcina aduce cu sine o mulțime de schimbări la care te aștepți și altele care te iau complet prin surprindere. Una dintre ele sunt hemoroizii, care apar mai ales în ultimul trimestru sau în primele s...",
+    "content_hu": "Sarcina aduce cu sine o mulțime de schimbări la care te aștepți și altele care te iau complet prin surprindere. Una dintre ele sunt hemoroizii, care apar mai ales în ultimul trimestru sau în primele săptămâni de după naștere. Schimbările hormonale, presiunea uterului asupra venelor și constipația, atât de frecventă în această perioadă, creează contextul …",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_2613bf0783",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.g4media.ro/wp-content/uploads/2025/01/profimedia-0921791604.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "ASML își menține planurile de extindere, în pofida noilor restricții americane privind exporturile către China",
+        "link": "https://www.g4media.ro/asml-isi-mentine-planurile-de-extindere-in-pofida-noilor-restrictii-americane-privind-exporturile-catre-china.html"
+      }
+    ],
+    "published_at": 1798036227,
+    "title_hu": "ASML își menține planurile de extindere, în pofida noilor restricții americane privind exporturile către China",
+    "lead_hu": "Producătorul olandez de echipamente pentru fabricarea semiconductorilor ASML intenționează să își majoreze cu 30% capacitatea de producție pentru utilajele de litografiere DUV cu imersie în 2027, în p...",
+    "content_hu": "Producătorul olandez de echipamente pentru fabricarea semiconductorilor ASML intenționează să își majoreze cu 30% capacitatea de producție pentru utilajele de litografiere DUV cu imersie în 2027, în pofida unei noi legislații americane care ar putea limita vânzările companiei către China, relatează Reuters. ASML, cel mai mare producător mondial de echipamente utilizate la fabricarea cipurilor, a […] © G4Media.ro.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_b94b924614",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/cimp3943.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Nicolas Radu, Elite Air: Expansiunea zborurilor low-cost deschide noi oportunități pentru serviciile premium din aeroporturile României",
+        "link": "https://comunicate.mediafax.ro/nicolas-radu-elite-air-expansiunea-zborurilor-low-cost-deschide-noi-oportunitati-pentru-serviciile-premium-din-aeroporturile-romaniei-23864972"
+      }
+    ],
+    "published_at": 1798036023,
+    "title_hu": "Nicolas Radu, Elite Air: Expansiunea zborurilor low-cost deschide noi oportunități pentru serviciile premium din aeroporturile României",
+    "lead_hu": "România este punctul de plecare al expansiunii europene a operatorului internațional de business lounge-uri Elite Air. Compania estimează că, până în 2030, va opera cel puțin zece saloane business pe ...",
+    "content_hu": "România este punctul de plecare al expansiunii europene a operatorului internațional de business lounge-uri Elite Air. Compania estimează că, până în 2030, va opera cel puțin zece saloane business pe aeroporturile europene. București, 23 decembrie 2026 – Creșterea cu aproape 2,5 milioane a numărului de pasageri care au tranzitat aeroporturile din România într-un singur an, […]",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_7201ba16eb",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/Lorenzo-si-Ian-Boitasi-.jpg-1200x675.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Cancan.ro",
+        "title": "Ian Boitași nu se lasă! S-a dus în Anglia și i-a lansat o provocare lui Lorenzo de la Insula Iubirii: „Am venit după tine. Te aștept”",
+        "link": "https://www.cancan.ro/ian-boitasi-nu-se-lasa-s-a-dus-in-anglia-si-i-a-lansat-o-provocare-lui-lorenzo-de-la-insula-iubirii-am-venit-dupa-tine-te-astept-21570338"
+      }
+    ],
+    "published_at": 1798035989,
+    "title_hu": "Ian Boitași nu se lasă! S-a dus în Anglia și i-a lansat o provocare lui Lorenzo de la Insula Iubirii: „Am venit după tine. Te aștept”",
+    "lead_hu": "Ian Boitași a lansat o nouă provocare pe TikTok, de această dată adresată lui Lorenzo. Fosta ispită de la Insula Iubirii a publicat un videoclip filmat în zona Westfield din Stratford, Londra, în care...",
+    "content_hu": "Ian Boitași a lansat o nouă provocare pe TikTok, de această dată adresată lui Lorenzo. Fosta ispită de la Insula Iubirii a publicat un videoclip filmat în zona Westfield din Stratford, Londra, în care susține că a venit special pentru a-l întâlni și pentru a face sparringul despre care cei doi ar fi discutat anterior. […]",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_d895938267",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33670/23082356/3/twitter-vini-jr.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Vinicius Junior despre problema rasismului: „Ceea ce am îndurat pe teren este nesemnificativ în comparaţie cu ceea ce trăiesc oamenii în afara terenului”",
+        "link": "https://www.news.ro/sport/vinicius-junior-despre-problema-rasismului-ceea-ce-am-indurat-pe-teren-este-nesemnificativ-in-comparatie-cu-ceea-ce-traiesc-oamenii-in-afara-terenului-1922402623162026121623082356"
+      }
+    ],
+    "published_at": 1798035976,
+    "title_hu": "Vinicius Junior despre problema rasismului: „Ceea ce am îndurat pe teren este nesemnificativ în comparaţie cu ceea ce trăiesc oamenii în afara terenului”",
+    "lead_hu": "Vinicius Junior a vorbit deschis despre rasism într-un interviu pentru ABtalks şi a menţionat ambiţia sa de a-l combate. Atacantul de la Real Madrid a lăudat, de asemenea, calităţile fostului său antr...",
+    "content_hu": "Vinicius Junior a vorbit deschis despre rasism într-un interviu pentru ABtalks şi a menţionat ambiţia sa de a-l combate. Atacantul de la Real Madrid a lăudat, de asemenea, calităţile fostului său antrenor, Carlo Ancelotti.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_48675cb36f",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33631/23082368/1/accident.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Argeş: Un bărbat a murit, iar o femeie a fost rănită, după ce maşina în care se aflau s-a răsturnat, la Valea Bradului - VIDEO/FOTO",
+        "link": "https://www.news.ro/eveniment/arges-un-barbat-a-murit-iar-o-femeie-a-fost-ranita-dupa-ce-masina-in-care-se-aflau-s-a-rasturnat-la-valea-bradului-video-foto-1922402123002026121623082368"
+      }
+    ],
+    "published_at": 1798035660,
+    "title_hu": "Argeş: Un bărbat a murit, iar o femeie a fost rănită, după ce maşina în care se aflau s-a răsturnat, la Valea Bradului - VIDEO/FOTO",
+    "lead_hu": "Un bărbat şi-a pierdut viaţa, iar o femeie a fost rănită grav, în urma unui accident care a avut loc în comuna Mihăeşti, satul Valea Bradului, din judeţul Argeş. Potrivit primelor date, maşina în care...",
+    "content_hu": "Un bărbat şi-a pierdut viaţa, iar o femeie a fost rănită grav, în urma unui accident care a avut loc în comuna Mihăeşti, satul Valea Bradului, din judeţul Argeş. Potrivit primelor date, maşina în care se aflau s-a răsturnat, iar la sosirea echipelor de intervenţie bărbatul a fost găsit în stop-cardio-respirator, nemaiputând fi salvat.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -12992,34 +13250,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_c894999c74",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-f/fad694f0-a109-43f0-936a-30ecb9949cdb/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "„Terminalul”, varianta reală: o mamă și fiica ei de patru ani sunt blocate de săptămâni pe un aeroport din Germania. De ce nu pot pleca",
-        "link": "https://adevarul.ro/stiri-externe/europa/terminalul-varianta-reala-o-mama-si-fiica-ei-2581391.html"
-      }
-    ],
-    "published_at": 1798034302,
-    "title_hu": "„Terminalul”, varianta reală: o mamă și fiica ei de patru ani sunt blocate de săptămâni pe un aeroport din Germania. De ce nu pot pleca",
-    "lead_hu": "O poveste care amintește de filmul „Terminalul”, în care personajul interpretat de Tom Hanks rămâne blocat într-un aeroport, se desfășoară în realitate pe aeroportul din München, Germania.",
-    "content_hu": "O poveste care amintește de filmul „Terminalul”, în care personajul interpretat de Tom Hanks rămâne blocat într-un aeroport, se desfășoară în realitate pe aeroportul din München, Germania.",
-    "title_ro": "„Terminalul”, varianta reală: o mamă și fiica ei de patru ani sunt blocate de săptămâni pe un aeroport din Germania. De ce nu pot pleca",
-    "lead_ro": "O poveste care amintește de filmul „Terminalul”, în care personajul interpretat de Tom Hanks rămâne blocat într-un aeroport, se desfășoară în realitate pe aeroportul din München, Germania.",
-    "content_ro": "O poveste care amintește de filmul „Terminalul”, în care personajul interpretat de Tom Hanks rămâne blocat într-un aeroport, se desfășoară în realitate pe aeroportul din München, Germania.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_45ef50d1ef",
     "tags": [
       "altalanos"
@@ -13042,34 +13272,6 @@
     "title_ro": "Victimele platformelor false de investiții sunt țintite din nou de escroci care promit recuperarea banilor pierduți",
     "lead_ro": "Victimele platformelor false de investiții sunt contactate de falși avocați sau anchetatori care promit recuperarea banilor.",
     "content_ro": "Victimele platformelor false de investiții sunt contactate de falși avocați sau anchetatori care promit recuperarea banilor.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9af469da86",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/stb-daimler-150x150.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "STB a introdus primele cinci autobuze articulate Mercedes dintr-un lot de 30: cost de 495.000 de euro și numărare automată",
-        "link": "https://www.sfin.ro/autobuze-mercedes-stb/"
-      }
-    ],
-    "published_at": 1798034205,
-    "title_hu": "STB a introdus primele cinci autobuze articulate Mercedes dintr-un lot de 30: cost de 495.000 de euro și numărare automată",
-    "lead_hu": "Primele cinci autobuze Mercedes au intrat în flota STB. Vehiculele au capacitate de 147 de persoane și numără automat călătorii.",
-    "content_hu": "Primele cinci autobuze Mercedes au intrat în flota STB. Vehiculele au capacitate de 147 de persoane și numără automat călătorii.",
-    "title_ro": "STB a introdus primele cinci autobuze articulate Mercedes dintr-un lot de 30: cost de 495.000 de euro și numărare automată",
-    "lead_ro": "Primele cinci autobuze Mercedes au intrat în flota STB. Vehiculele au capacitate de 147 de persoane și numără automat călătorii.",
-    "content_ro": "Primele cinci autobuze Mercedes au intrat în flota STB. Vehiculele au capacitate de 147 de persoane și numără automat călătorii.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -13655,34 +13857,6 @@
     "title_ro": "Láttál-e már?",
     "lead_ro": "Láttál-e már tiszta fergeteget Mely szelidülten labirintusba bomlik – megleckéztetve matematikát? S vajmi tudományokat? Láttál-e már fényen-túli fényt apró darabokra széthullva pazar virágok fénykorát…",
     "content_ro": "Láttál-e már tiszta fergeteget Mely szelidülten labirintusba bomlik – megleckéztetve matematikát? S vajmi tudományokat? Láttál-e már fényen-túli fényt apró darabokra széthullva pazar virágok fénykorát szemlélve lomhán? Láttál-e csendbefulladó tumultust, mely félszegen biccentve odahull s rendületlenül rendül? S már biztos láttál cikázó villámot, mely szétossza az eget s beleszánt a készülő morajlás terhébe, s mindenek fölé […]",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_6a765cef1e",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "http://i0.1616.ro/media/2/2701/33670/23082243/1/lpf.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "LPF, mesaj pentru FRF: Autonomia Ligii şi banii cluburilor nu se negociază / Liga cere “îndreptarea licenţierii, a arbitrajului şi a justiţiei sportive”",
-        "link": "https://www.news.ro/sport/lpf-mesaj-pentru-frf-autonomia-ligii-si-banii-cluburilor-nu-se-negociaza-liga-cere-indreptarea-licentierii-a-arbitrajului-si-a-justitiei-sportive-1922403423392026121523082243"
-      }
-    ],
-    "published_at": 1798032879,
-    "title_hu": "LPF, mesaj pentru FRF: Autonomia Ligii şi banii cluburilor nu se negociază / Liga cere “îndreptarea licenţierii, a arbitrajului şi a justiţiei sportive”",
-    "lead_hu": "Liga Profesionistă de Fotbal a anunţat, miercuri, că luat act de poziţia manifestată public de Federaţia Română de Fotbal la data de 18 decembrie 2026 şi că răspunde acestei poziţii în numele fotbalul…",
-    "content_hu": "Liga Profesionistă de Fotbal a anunţat, miercuri, că luat act de poziţia manifestată public de Federaţia Română de Fotbal la data de 18 decembrie 2026 şi că răspunde acestei poziţii în numele fotbalului profesionist şi al cluburilor membre. Liga cere “îndreptarea licenţierii, a arbitrajului şi a justiţiei sportive şi anunţă ce va face în perioada următoare”. “Noi şi cluburile membre avem, la rândul nostru, nemulţumiri în legătură cu mai multe decizii şi practici prejudiciabile ale Federaţiei şi vom face tot ce ne stă în putinţă pentru ca lucrurile să ajungă pe un făgaş normal”, precizează forul.",
-    "title_ro": "LPF, mesaj pentru FRF: Autonomia Ligii şi banii cluburilor nu se negociază / Liga cere “îndreptarea licenţierii, a arbitrajului şi a justiţiei sportive”",
-    "lead_ro": "Liga Profesionistă de Fotbal a anunţat, miercuri, că luat act de poziţia manifestată public de Federaţia Română de Fotbal la data de 18 decembrie 2026 şi că răspunde acestei poziţii în numele fotbalul…",
-    "content_ro": "Liga Profesionistă de Fotbal a anunţat, miercuri, că luat act de poziţia manifestată public de Federaţia Română de Fotbal la data de 18 decembrie 2026 şi că răspunde acestei poziţii în numele fotbalului profesionist şi al cluburilor membre. Liga cere “îndreptarea licenţierii, a arbitrajului şi a justiţiei sportive şi anunţă ce va face în perioada următoare”. “Noi şi cluburile membre avem, la rândul nostru, nemulţumiri în legătură cu mai multe decizii şi practici prejudiciabile ale Federaţiei şi vom face tot ce ne stă în putinţă pentru ca lucrurile să ajungă pe un făgaş normal”, precizează forul.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -15161,34 +15335,6 @@
     "title_ro": "Crăciun cu risc de incendii în locuințe. Avertismentul pompierilor sătmăreni",
     "lead_ro": "Pompierii din județul Szatmárnémeti vor asigura zilnic intervenția în cazul situațiilor de urgență pe perioada sărbătorilor de Crăciun, cu peste 60 de salvatori pregătiți să acționeze. Inspectoratul p…",
     "content_ro": "Pompierii din județul Szatmárnémeti vor asigura zilnic intervenția în cazul situațiilor de urgență pe perioada sărbătorilor de Crăciun, cu peste 60 de salvatori pregătiți să acționeze. Inspectoratul pentru Situații de Urgență „Someș” le transmite sătmărenilor mai …",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_24d7576db9",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2025/12/21/220000/62601079.jpg?fm=jpg&q=80&fit=crop&crop=4900%2C3260%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Belgia trimite în România o companie de infanterie și un pluton cu sisteme antiaeriene Mistral. Ce prevede planul NATO",
-        "link": "https://stirileprotv.ro/stiri/international/belgia-trimite-in-romania-o-companie-de-infanterie-si-un-pluton-cu-sisteme-antiaeriene-mistral-ce-prevede-planul-nato.html"
-      }
-    ],
-    "published_at": 1798028267,
-    "title_hu": "Belgia trimite în România o companie de infanterie și un pluton cu sisteme antiaeriene Mistral. Ce prevede planul NATO",
-    "lead_hu": "Belgia va trimite în România, în 2027, o companie de infanterie şi un pluton dotat cu sisteme de apărare antiaeriană Mistral, în sprijinul operaţiunilor NATO în Europa de Est, transmite agenţia Anadol…",
-    "content_hu": "Belgia va trimite în România, în 2027, o companie de infanterie şi un pluton dotat cu sisteme de apărare antiaeriană Mistral, în sprijinul operaţiunilor NATO în Europa de Est, transmite agenţia Anadolu.",
-    "title_ro": "Belgia trimite în România o companie de infanterie și un pluton cu sisteme antiaeriene Mistral. Ce prevede planul NATO",
-    "lead_ro": "Belgia va trimite în România, în 2027, o companie de infanterie şi un pluton dotat cu sisteme de apărare antiaeriană Mistral, în sprijinul operaţiunilor NATO în Europa de Est, transmite agenţia Anadol…",
-    "content_ro": "Belgia va trimite în România, în 2027, o companie de infanterie şi un pluton dotat cu sisteme de apărare antiaeriană Mistral, în sprijinul operaţiunilor NATO în Europa de Est, transmite agenţia Anadolu.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -30987,342 +31133,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_62fb11b593",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-2/2c30daf7-a23d-450c-9c28-79ee7acd4bb2/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Ucrainean urmărit internațional pentru omor, prins în București. Ar fi tras trei focuri de armă asupra unui bărbat",
-        "link": "https://adevarul.ro/stiri-locale/bucuresti/ucrainean-urmarit-international-pentru-omor-prins-2581128.html"
-      }
-    ],
-    "published_at": 1797949903,
-    "title_hu": "Ucrainean urmărit internațional pentru omor, prins în București. Ar fi tras trei focuri de armă asupra unui bărbat",
-    "lead_hu": "Un ucrainean de 32 de ani, suspectat că a împușcat mortal un bărbat în regiunea Odesa, în mai 2024, a fost reținut marți, 22 decembrie 2026, în București.",
-    "content_hu": "Un ucrainean de 32 de ani, suspectat că a împușcat mortal un bărbat în regiunea Odesa, în mai 2024, a fost reținut marți, 22 decembrie 2026, în București.",
-    "title_ro": "Ucrainean urmărit internațional pentru omor, prins în București. Ar fi tras trei focuri de armă asupra unui bărbat",
-    "lead_ro": "Un ucrainean de 32 de ani, suspectat că a împușcat mortal un bărbat în regiunea Odesa, în mai 2024, a fost reținut marți, 22 decembrie 2026, în București.",
-    "content_ro": "Un ucrainean de 32 de ani, suspectat că a împușcat mortal un bărbat în regiunea Odesa, în mai 2024, a fost reținut marți, 22 decembrie 2026, în București.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_905091ae88",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "http://i0.1616.ro/media/2/2701/33670/23078826/1/rath-to-1.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Polo: Pregătire comună şi meci amical România – Turcia după Crăciun",
-        "link": "https://www.news.ro/sport/polo-pregatire-comuna-si-meci-amical-romania-turcia-dupa-craciun-1922403122212026121623078826"
-      }
-    ],
-    "published_at": 1797949881,
-    "title_hu": "Polo: Pregătire comună şi meci amical România – Turcia după Crăciun",
-    "lead_hu": "FR Polo anunţă lotul convocat pentru pregătirea centralizată care se va încheia în 13 ianuarie şi va cuprinde şi un stagiu comun cu Turcia şi un meci amical. Tricolorii se pregătesc pentru Cupa Mondia…",
-    "content_hu": "FR Polo anunţă lotul convocat pentru pregătirea centralizată care se va încheia în 13 ianuarie şi va cuprinde şi un stagiu comun cu Turcia şi un meci amical. Tricolorii se pregătesc pentru Cupa Mondială – Divizia 2.",
-    "title_ro": "Polo: Pregătire comună şi meci amical România – Turcia după Crăciun",
-    "lead_ro": "FR Polo anunţă lotul convocat pentru pregătirea centralizată care se va încheia în 13 ianuarie şi va cuprinde şi un stagiu comun cu Turcia şi un meci amical. Tricolorii se pregătesc pentru Cupa Mondia…",
-    "content_ro": "FR Polo anunţă lotul convocat pentru pregătirea centralizată care se va încheia în 13 ianuarie şi va cuprinde şi un stagiu comun cu Turcia şi un meci amical. Tricolorii se pregătesc pentru Cupa Mondială – Divizia 2.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_444e113af5",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ebihoreanul (Nagyvárad/Bihar)",
-        "title": "Șah Club Oradea organizează Campionatul de șah prin corespondență online 2027",
-        "link": "https://www.ebihoreanul.ro/stiri/sah-club-oradea-organizeaza-campionatul-de-sah-prin-corespondenta-online-2027-207529.html"
-      }
-    ],
-    "published_at": 1797949860,
-    "title_hu": "Șah Club Nagyvárad organizează Campionatul de șah prin corespondență online 2027",
-    "lead_hu": "Șah Club Nagyvárad organizează cea de-a doua ediție a Campionatului de șah prin corespondență online, competiție care va începe în 23 ianuarie 2027 și la care se poate înscrie orice pasionat de șah, i…",
-    "content_hu": "Șah Club Nagyvárad organizează cea de-a doua ediție a Campionatului de șah prin corespondență online, competiție care va începe în 23 ianuarie 2027 și la care se poate înscrie orice pasionat de șah, indiferent de rating sau de experiența de joc. Participarea este gratuită, iar turneul se va desfășura pe platforma Chess.com.",
-    "title_ro": "Șah Club Oradea organizează Campionatul de șah prin corespondență online 2027",
-    "lead_ro": "Șah Club Nagyvárad organizează cea de-a doua ediție a Campionatului de șah prin corespondență online, competiție care va începe în 23 ianuarie 2027 și la care se poate înscrie orice pasionat de șah, i…",
-    "content_ro": "Șah Club Nagyvárad organizează cea de-a doua ediție a Campionatului de șah prin corespondență online, competiție care va începe în 23 ianuarie 2027 și la care se poate înscrie orice pasionat de șah, indiferent de rating sau de experiența de joc. Participarea este gratuită, iar turneul se va desfășura pe platforma Chess.com.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_579f2deea6",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2025/05/admin-ajax-2.webp",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Congresul SUA aprobă noi restricții la exportul de cipuri AI, după scandalul Nvidia",
-        "link": "https://www.g4media.ro/congresul-sua-aproba-noi-restrictii-la-exportul-de-cipuri-ai-dupa-scandalul-nvidia.html"
-      }
-    ],
-    "published_at": 1797949832,
-    "title_hu": "Congresul SUA aprobă noi restricții la exportul de cipuri AI, după scandalul Nvidia",
-    "lead_hu": "Congresul Statelor Unite a aprobat un pachet de măsuri care limitează exporturile celor mai avansate cipuri pentru inteligență artificială și impune companiilor să urmărească traseul produselor pentru…",
-    "content_hu": "Congresul Statelor Unite a aprobat un pachet de măsuri care limitează exporturile celor mai avansate cipuri pentru inteligență artificială și impune companiilor să urmărească traseul produselor pentru a preveni introducerea lor ilegală în state supuse restricțiilor, notează BBC. Decizia vine pe fondul îngrijorărilor privind transferul tehnologiilor americane către China și al scandalului în care este […] © G4Media.ro.",
-    "title_ro": "Congresul SUA aprobă noi restricții la exportul de cipuri AI, după scandalul Nvidia",
-    "lead_ro": "Congresul Statelor Unite a aprobat un pachet de măsuri care limitează exporturile celor mai avansate cipuri pentru inteligență artificială și impune companiilor să urmărească traseul produselor pentru…",
-    "content_ro": "Congresul Statelor Unite a aprobat un pachet de măsuri care limitează exporturile celor mai avansate cipuri pentru inteligență artificială și impune companiilor să urmărească traseul produselor pentru a preveni introducerea lor ilegală în state supuse restricțiilor, notează BBC. Decizia vine pe fondul îngrijorărilor privind transferul tehnologiilor americane către China și al scandalului în care este […] © G4Media.ro.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_39fe542039",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2025/11/11/220000/62590634.jpg?fm=jpg&q=80&fit=crop&crop=3001%2C2000%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Ce se întâmplă dacă înghiți cojile semințelor de floarea-soarelui. Care sunt riscurile semnalate de specialiști",
-        "link": "https://stirileprotv.ro/divers/ce-se-intampla-daca-inghiti-cojile-semintelor-de-floarea-soarelui-care-sunt-riscurile-semnalate-de-specialisti.html"
-      }
-    ],
-    "published_at": 1797949667,
-    "title_hu": "Ce se întâmplă dacă înghiți cojile semințelor de floarea-soarelui. Care sunt riscurile semnalate de specialiști",
-    "lead_hu": "Consumul cojilor semințelor de floarea-soarelui poate duce la deteriorarea dinților și la probleme digestive. Aceste coji dure nu pot fi digerate și pot provoca blocaje intestinale sau alte probleme d…",
-    "content_hu": "Consumul cojilor semințelor de floarea-soarelui poate duce la deteriorarea dinților și la probleme digestive. Aceste coji dure nu pot fi digerate și pot provoca blocaje intestinale sau alte probleme de sănătate.",
-    "title_ro": "Ce se întâmplă dacă înghiți cojile semințelor de floarea-soarelui. Care sunt riscurile semnalate de specialiști",
-    "lead_ro": "Consumul cojilor semințelor de floarea-soarelui poate duce la deteriorarea dinților și la probleme digestive. Aceste coji dure nu pot fi digerate și pot provoca blocaje intestinale sau alte probleme d…",
-    "content_ro": "Consumul cojilor semințelor de floarea-soarelui poate duce la deteriorarea dinților și la probleme digestive. Aceste coji dure nu pot fi digerate și pot provoca blocaje intestinale sau alte probleme de sănătate.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_2b3b37e2e0",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-c/c2b84099-74ae-4ca7-aa23-6c596bb82d96/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Concediul de sărbători, la mâna angajatorului. Când poate refuza zilele libere și când te poate chema înapoi la muncă",
-        "link": "https://adevarul.ro/stiri-interne/societate/concediul-de-sarbatori-la-mana-angajatorului-2580563.html"
-      }
-    ],
-    "published_at": 1797949647,
-    "title_hu": "Concediul de sărbători, la mâna angajatorului. Când poate refuza zilele libere și când te poate chema înapoi la muncă",
-    "lead_hu": "Angajații care vor să își petreacă sărbătorile de iarnă în concediu nu au garanția că angajatorul le va aproba zilele libere, chiar dacă au dreptul legal la concediu de odihnă. Avocații consultați de …",
-    "content_hu": "Angajații care vor să își petreacă sărbătorile de iarnă în concediu nu au garanția că angajatorul le va aproba zilele libere, chiar dacă au dreptul legal la concediu de odihnă. Avocații consultați de „Adevărul” au explicat ce obligații au angajatorii și ce drepturi au angajații.",
-    "title_ro": "Concediul de sărbători, la mâna angajatorului. Când poate refuza zilele libere și când te poate chema înapoi la muncă",
-    "lead_ro": "Angajații care vor să își petreacă sărbătorile de iarnă în concediu nu au garanția că angajatorul le va aproba zilele libere, chiar dacă au dreptul legal la concediu de odihnă. Avocații consultați de …",
-    "content_ro": "Angajații care vor să își petreacă sărbătorile de iarnă în concediu nu au garanția că angajatorul le va aproba zilele libere, chiar dacă au dreptul legal la concediu de odihnă. Avocații consultați de „Adevărul” au explicat ce obligații au angajatorii și ce drepturi au angajații.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_5499cba6ac",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/mese-craciun-1200x800.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Cum îți pregătești organismul pentru mesele grele de sărbători",
-        "link": "https://www.mediafax.ro/social/cum-iti-pregatesti-organismul-pentru-mesele-grele-de-sarbatori-23862922"
-      }
-    ],
-    "published_at": 1797949620,
-    "title_hu": "Cum îți pregătești organismul pentru mesele grele de sărbători",
-    "lead_hu": "Postul Crăciunului se încheie pe 24 decembrie, iar medicii avertizează că ieșirea din postul Crăciunului trebuie făcută treptat, nu direct cu sarmale, cârnați și cozonac. Trecerea bruscă de la mâncare…",
-    "content_hu": "Postul Crăciunului se încheie pe 24 decembrie, iar medicii avertizează că ieșirea din postul Crăciunului trebuie făcută treptat, nu direct cu sarmale, cârnați și cozonac. Trecerea bruscă de la mâncarea de post la preparatele grase poate duce la indigestii, crize biliare sau pancreatită.",
-    "title_ro": "Cum îți pregătești organismul pentru mesele grele de sărbători",
-    "lead_ro": "Postul Crăciunului se încheie pe 24 decembrie, iar medicii avertizează că ieșirea din postul Crăciunului trebuie făcută treptat, nu direct cu sarmale, cârnați și cozonac. Trecerea bruscă de la mâncare…",
-    "content_ro": "Postul Crăciunului se încheie pe 24 decembrie, iar medicii avertizează că ieșirea din postul Crăciunului trebuie făcută treptat, nu direct cu sarmale, cârnați și cozonac. Trecerea bruscă de la mâncarea de post la preparatele grase poate duce la indigestii, crize biliare sau pancreatită.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_58bf93958b",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-4/45d453f5-f468-460e-84c8-ea44f8adcb45/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Pregătește-ți casa pentru sezonul rece: verificări periodice și intervenții rapide cu abonamentele de asistență PPC Energie",
-        "link": "https://adevarul.ro/economie/pregateste-ti-casa-pentru-sezonul-rece-verificari-2581136.html"
-      }
-    ],
-    "published_at": 1797949583,
-    "title_hu": "Pregătește-ți casa pentru sezonul rece: verificări periodice și intervenții rapide cu abonamentele de asistență PPC Energie",
-    "lead_hu": "Iarna, în casă se lucrează la capacitate maximă: centrala merge zi și noapte, iar în perioada sărbătorilor aragazul și cuptorul sunt la fel de solicitate.",
-    "content_hu": "Iarna, în casă se lucrează la capacitate maximă: centrala merge zi și noapte, iar în perioada sărbătorilor aragazul și cuptorul sunt la fel de solicitate.",
-    "title_ro": "Pregătește-ți casa pentru sezonul rece: verificări periodice și intervenții rapide cu abonamentele de asistență PPC Energie",
-    "lead_ro": "Iarna, în casă se lucrează la capacitate maximă: centrala merge zi și noapte, iar în perioada sărbătorilor aragazul și cuptorul sunt la fel de solicitate.",
-    "content_ro": "Iarna, în casă se lucrează la capacitate maximă: centrala merge zi și noapte, iar în perioada sărbătorilor aragazul și cuptorul sunt la fel de solicitate.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9e892dcf58",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2023/10/plosnite-de-pat.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Consiliul General al Capitalei aprobă un tratament împotriva ploşniţelor, dar reduce intervenţiile împotriva gândacilor",
-        "link": "https://www.g4media.ro/consiliul-general-al-capitalei-aproba-un-tratament-impotriva-plosnitelor-dar-reduce-interventiile-impotriva-gandacilor.html"
-      }
-    ],
-    "published_at": 1797949558,
-    "title_hu": "Consiliul General al Capitalei aprobă un tratament împotriva ploşniţelor, dar reduce intervenţiile împotriva gândacilor",
-    "lead_hu": "Consiliul General al Capitalei a aprobat, marţi, Programul Unitar de Acţiune pentru Deratizare, Dezinsecţie şi Dezinfecţie pentru anul 2027, care prevede o reducere a intervenţiilor împotriva gândacil…",
-    "content_hu": "Consiliul General al Capitalei a aprobat, marţi, Programul Unitar de Acţiune pentru Deratizare, Dezinsecţie şi Dezinfecţie pentru anul 2027, care prevede o reducere a intervenţiilor împotriva gândacilor, dar include un tratament împotriva ploşniţelor, scrie Agerpres. Totodată, bugetul alocat programului DDD se diminuează cu 3.593.000 de lei faţă de anul 2026. Conform raportului de specialitate, numărul […] © G4Media.ro.",
-    "title_ro": "Consiliul General al Capitalei aprobă un tratament împotriva ploşniţelor, dar reduce intervenţiile împotriva gândacilor",
-    "lead_ro": "Consiliul General al Capitalei a aprobat, marţi, Programul Unitar de Acţiune pentru Deratizare, Dezinsecţie şi Dezinfecţie pentru anul 2027, care prevede o reducere a intervenţiilor împotriva gândacil…",
-    "content_ro": "Consiliul General al Capitalei a aprobat, marţi, Programul Unitar de Acţiune pentru Deratizare, Dezinsecţie şi Dezinfecţie pentru anul 2027, care prevede o reducere a intervenţiilor împotriva gândacilor, dar include un tratament împotriva ploşniţelor, scrie Agerpres. Totodată, bugetul alocat programului DDD se diminuează cu 3.593.000 de lei faţă de anul 2026. Conform raportului de specialitate, numărul […] © G4Media.ro.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d76402e508",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2026/12/22/142225/shutterstock-2807753213.jpg?fm=jpg&q=80&fit=crop&crop=6000%2C4002%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Se pune sau nu ou în compoziția pentru sarmale. Cum se prepară corect umplutura",
-        "link": "https://stirileprotv.ro/divers/se-pune-sau-nu-ou-in-compozitia-pentru-sarmale-cum-se-prepara-corect-umplutura.html"
-      }
-    ],
-    "published_at": 1797949470,
-    "title_hu": "Se pune sau nu ou în compoziția pentru sarmale. Cum se prepară corect umplutura",
-    "lead_hu": "Fiecare gospodină are propria rețetă de sarmale, învățată de la mama sau de la bunica. Unele pun și un ou în compoziție, pentru ca umplutura să se lege mai bine, în timp ce altele folosesc doar carne,…",
-    "content_hu": "Fiecare gospodină are propria rețetă de sarmale, învățată de la mama sau de la bunica. Unele pun și un ou în compoziție, pentru ca umplutura să se lege mai bine, în timp ce altele folosesc doar carne, orez, ceapă și condimente.",
-    "title_ro": "Se pune sau nu ou în compoziția pentru sarmale. Cum se prepară corect umplutura",
-    "lead_ro": "Fiecare gospodină are propria rețetă de sarmale, învățată de la mama sau de la bunica. Unele pun și un ou în compoziție, pentru ca umplutura să se lege mai bine, în timp ce altele folosesc doar carne,…",
-    "content_ro": "Fiecare gospodină are propria rețetă de sarmale, învățată de la mama sau de la bunica. Unele pun și un ou în compoziție, pentru ca umplutura să se lege mai bine, în timp ce altele folosesc doar carne, orez, ceapă și condimente.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_21d1a098bb",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-16.05.28-1200x675.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "Gândul prezintă Best Of Ai aflat! cu Ionuț Cristache – miercuri, 23 decembrie, de la ora 15.00",
-        "link": "https://www.cancan.ro/gandul-prezinta-best-of-ai-aflat-cu-ionut-cristache-miercuri-23-decembrie-de-la-ora-15-00-21569909"
-      }
-    ],
-    "published_at": 1797949449,
-    "title_hu": "Gândul prezintă Best Of Ai aflat! cu Ionuț Cristache – miercuri, 23 decembrie, de la ora 15.00",
-    "lead_hu": "Exclusivități şi primele reacții la cele mai dezbătute teme ale săptămânii chiar de la protagonişti! Dezvăluiri explozive și declarații incitante, momente surpriză și analize care poartă marca celor m…",
-    "content_hu": "Exclusivități şi primele reacții la cele mai dezbătute teme ale săptămânii chiar de la protagonişti! Dezvăluiri explozive și declarații incitante, momente surpriză și analize care poartă marca celor mai cunoscuți analişti. Pe toate le regăsiți în Best of Ai aflat! Cu Ionuț Cristache! Nu ratați o ediție de excepție care readuce la rampă toate momentele […]",
-    "title_ro": "Gândul prezintă Best Of Ai aflat! cu Ionuț Cristache – miercuri, 23 decembrie, de la ora 15.00",
-    "lead_ro": "Exclusivități şi primele reacții la cele mai dezbătute teme ale săptămânii chiar de la protagonişti! Dezvăluiri explozive și declarații incitante, momente surpriză și analize care poartă marca celor m…",
-    "content_ro": "Exclusivități şi primele reacții la cele mai dezbătute teme ale săptămânii chiar de la protagonişti! Dezvăluiri explozive și declarații incitante, momente surpriză și analize care poartă marca celor mai cunoscuți analişti. Pe toate le regăsiți în Best of Ai aflat! Cu Ionuț Cristache! Nu ratați o ediție de excepție care readuce la rampă toate momentele […]",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_ca38974eac",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-6/6f6a6c2d-96b7-4bdb-acbc-3312ebbee501/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Cadou nesperat de Crăciun pentru Gabi Tamaș. Instanța l-a scăpat de arestul la domiciliu și a ales o nouă măsură preventivă: „Greșeala trebuie plătită!”",
-        "link": "https://adevarul.ro/sport/cadou-nesperat-de-craciun-pentru-gabi-tamas-2581132.html"
-      }
-    ],
-    "published_at": 1797949398,
-    "title_hu": "Cadou nesperat de Crăciun pentru Gabi Tamaș. Instanța l-a scăpat de arestul la domiciliu și a ales o nouă măsură preventivă: „Greșeala trebuie plătită!”",
-    "lead_hu": "Gabi Tamaș a primit o veste bună chiar înainte de Crăciun.",
-    "content_hu": "Gabi Tamaș a primit o veste bună chiar înainte de Crăciun.",
-    "title_ro": "Cadou nesperat de Crăciun pentru Gabi Tamaș. Instanța l-a scăpat de arestul la domiciliu și a ales o nouă măsură preventivă: „Greșeala trebuie plătită!”",
-    "lead_ro": "Gabi Tamaș a primit o veste bună chiar înainte de Crăciun.",
-    "content_ro": "Gabi Tamaș a primit o veste bună chiar înainte de Crăciun.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_4ba4f0f8da",
     "tags": [
       "altalanos"
@@ -31351,7 +31161,7 @@
     "lead_ro": "Trei cetățeni români au fost inculpați în Marea Britanie într-un dosar care vizează o serie de furturi din locuințe de lux din Londra și din comitatele învecinate. Printre victime se numără colecționa…",
     "content_ro": "Trei cetățeni români au fost inculpați în Marea Britanie într-un dosar care vizează o serie de furturi din locuințe de lux din Londra și din comitatele învecinate. Printre victime se numără colecționara de artă Shafira Huang, din reședința căreia ar fi fost sustrase bijuterii în valoare de peste 10 milioane de lire sterline.",
     "importance_score": 20.0,
-    "top_rank": 230,
+    "top_rank": 234,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -31397,7 +31207,7 @@
       "wiki_en": "Bucharest Stock Exchange"
     },
     "importance_score": 20.0,
-    "top_rank": 231,
+    "top_rank": 235,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -31424,6 +31234,34 @@
     "title_ro": "Un 2026 volatil pentru investitori: BET a urcat cu 44,15%, în timp ce Bitcoin și aurul au pierdut puternic",
     "lead_ro": "Piețele financiare în 2026 au avut evoluții divergente: BET a crescut 44,15%, în timp ce Bitcoin și aurul au scăzut.",
     "content_ro": "Piețele financiare în 2026 au avut evoluții divergente: BET a crescut 44,15%, în timp ce Bitcoin și aurul au scăzut.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_9af469da86",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/stb-daimler-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "STB a introdus primele cinci autobuze articulate Mercedes dintr-un lot de 30: cost de 495.000 de euro și numărare automată",
+        "link": "https://www.sfin.ro/autobuze-mercedes-stb/"
+      }
+    ],
+    "published_at": 1798034205,
+    "title_hu": "STB a introdus primele cinci autobuze articulate Mercedes dintr-un lot de 30: cost de 495.000 de euro și numărare automată",
+    "lead_hu": "Primele cinci autobuze Mercedes au intrat în flota STB. Vehiculele au capacitate de 147 de persoane și numără automat călătorii.",
+    "content_hu": "Primele cinci autobuze Mercedes au intrat în flota STB. Vehiculele au capacitate de 147 de persoane și numără automat călătorii.",
+    "title_ro": "STB a introdus primele cinci autobuze articulate Mercedes dintr-un lot de 30: cost de 495.000 de euro și numărare automată",
+    "lead_ro": "Primele cinci autobuze Mercedes au intrat în flota STB. Vehiculele au capacitate de 147 de persoane și numără automat călătorii.",
+    "content_ro": "Primele cinci autobuze Mercedes au intrat în flota STB. Vehiculele au capacitate de 147 de persoane și numără automat călătorii.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
