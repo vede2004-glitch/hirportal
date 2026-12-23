@@ -483,7 +483,7 @@
     "title_hu": "Egyszerre terjed a Covid és az influenza Magyarországon",
     "lead_hu": "December 7. és 13. között 273 900 ember fordult orvoshoz akut légúti panaszokkal, közülük 46 ezren influenzaszerű tünetekkel. A vizsgált mintákban mind a koronavírust, mind az influenzát kimutatták; a hatóság a veszélyeztetettek oltását és a fertőzés továbbadásának megelőzését hangsúlyozza.",
     "content_hu": "• **Az 50. heti betegforgalom** 273 900 akut légúti tünetekkel orvoshoz forduló embert jelentett; közülük 46 ezren influenzaszerű megbetegedés miatt kértek ellátást.\n\n• **A laboreredmények** szerint a vizsgált légúti minták 23,9 százalékában SARS-CoV-2-t, 16,9 százalékában influenzavírust találtak. Ezek az arányok a laborba küldött mintákra vonatkoznak, nem a teljes lakosságra vagy valamennyi légúti betegre, és más kórokozók is okozhatnak hasonló tüneteket.\n\n• **A két vírus egyidejű terjedése** a kórházi ellátásban lévő betegeket és az egészségügyi dolgozókat is érinti. November eleje óta hetente átlagosan öt kórházi osztályon jelentettek járványt; az 50. héten négy koronavírus-járványt, egy influenzajárványt és egy mindkét vírust érintő kitörést regisztráltak.\n\n• **A súlyos megbetegedés kockázata** az idősek, a krónikus betegek és a legyengült immunrendszerű emberek körében nagyobb. A védőoltások mérsékelhetik a súlyos lefolyás esélyét; az idei influenza- és Covid-19-vakcinákról a háziorvosok adnak tájékoztatást.\n\n• **A fertőzés továbbadásának megelőzésére** a légúti tüneteket tapasztalóknak érdemes távol maradniuk a közösségi rendezvényektől és elhalasztaniuk a családi látogatásokat. Enyhe panaszokkal se keressék fel a kórházban ápoltakat vagy az idősotthonok lakóit, a veszélyeztetett családtagokkal való találkozót pedig célszerű későbbre tenni.",
-    "importance_score": 83.0,
+    "importance_score": 80.0,
     "top_rank": 5,
     "is_top_hero": false,
     "is_top_list": true
@@ -575,7 +575,7 @@
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 83.0,
+    "importance_score": 80.0,
     "top_rank": 6,
     "is_top_hero": false,
     "is_top_list": true
@@ -4721,7 +4721,7 @@
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
@@ -4764,7 +4764,7 @@
       "wiki": "The Legend of Zelda",
       "wiki_en": "The Legend of Zelda"
     },
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
@@ -7580,6 +7580,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_dce41a17d7",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7303/73037/730379/73037963_5379703_a5d861eee1a204405d8013b8c28cc8d1_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Mózes bibliai történetéhez köthető szarkofágokra bukkantak Egyiptomban",
+        "link": "https://index.hu/tudomany/2026/12/22/egyiptom-mozes-biblia-szarkofag-lelet-regeszet/"
+      },
+      {
+        "source": "ATV",
+        "title": "Évezredes titokra bukkantak Egyiptomban, egy régóta keresett fáraófiú sírját találhatták meg",
+        "link": "https://www.atv.hu/kulfold/20261223/egyiptom-faraofiu-sir-talalhat/"
+      }
+    ],
+    "published_at": 1797916680,
+    "title_hu": "Mózes bibliai történetéhez köthető szarkofágokra bukkantak Egyiptomban",
+    "lead_hu": "Kettő Haemuaszet herceg, egy pedig I. Iszetnofret királyné nevét viseli.",
+    "content_hu": "Kettő Haemuaszet herceg, egy pedig I. Iszetnofret királyné nevét viseli.",
+    "importance_score": 20.0,
+    "top_rank": 160,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_79ccc47a6f",
     "tags": [
       "gazdasag"
@@ -7605,30 +7635,55 @@
     "lead_hu": "Megvan, hogy mikor nyithat ki utoljára a mezőberényi DM. A polgármester tájékoztatott a témában.",
     "content_hu": "Megvan, hogy mikor nyithat ki utoljára a mezőberényi DM. A polgármester tájékoztatott a témában.",
     "importance_score": 20.0,
-    "top_rank": 160,
+    "top_rank": 161,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_0324be0ed4",
+    "group_id": "group_2f462f52a2",
     "tags": [
       "altalanos"
     ],
     "category": "Általános",
-    "image": "https://cdn.magyarnemzet.hu/2026/12/FfITBMHb9f3oN8CQzXrWfudPyw2lBeKqAxvtKsngMZc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMjIvZWNiNzljMGQ4ZWFhZDY1ZTNlNmE5MTdmMmZkODk1YWFiYWM2Mzg1MWRmZDkwMjkyZTE0ZGYyNzQ0Y2QzY2MzZg.jpg",
+    "image": "https://cdn.magyarnemzet.hu/2026/12/lvtrlGugk2NBPgcTqjfwi_TqDI-aVmMwluM3Gelwvr8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMjEvMTVmODVjZGQ1MTBiN2M0OWMwNDRiMmJkMjk3ZmMxNGQzNTY4ZTc2ZTI1OTlmMTAxMmJiZTU0OGQzMjg4NTM0NQ.jpg",
     "is_synthesized": false,
     "sources_count": 1,
     "sources": [
       {
         "source": "Magyar Nemzet",
-        "title": "A ma 40 éves Dzsudzsák Balázs karrierjében nem az Anzsi-szerződés a legfájóbb kérdőjel",
-        "link": "https://magyarnemzet.hu/sport/2026/12/dzsudzsak-balazs-40-eves-karrier-legnagyobb-kerdojel?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+        "title": "Súlyos következményei lehetnek a balatonakarattyai ingatlanvásárlásnak: a MNV számos problémára hívta fel a figyelmet",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/sulyos-kovetkezmenyei-lehetnek-a-balatonakarattyai-ingatlanvasarlasnak-a-mnv-szamos-problemara-hivta-fel-a-figyelmet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
       }
     ],
-    "published_at": 1797997200,
-    "title_hu": "A ma 40 éves Dzsudzsák Balázs karrierjében nem az Anzsi-szerződés a legfájóbb kérdőjel",
-    "lead_hu": "Sokan a mahacskalai szerződés miatt kárhoztatják, de egy másik döntését nehezebb megérteni a ma 40 éves rekordernek....",
-    "content_hu": "Sokan a mahacskalai szerződés miatt kárhoztatják, de egy másik döntését nehezebb megérteni a ma 40 éves rekordernek.",
+    "published_at": 1797997800,
+    "title_hu": "Súlyos következményei lehetnek a balatonakarattyai ingatlanvásárlásnak: a MNV számos problémára hívta fel a figyelmet",
+    "lead_hu": "A központi utasításra hivatkozás nem mentesíti az előkészítő és végrehajtó szerveket a jogszabályi és szakmai kötelezettségeik teljesítése alól – mondta Ifjabb Lomnici Zoltán a Magyar Nemzetnek....",
+    "content_hu": "A központi utasításra hivatkozás nem mentesíti az előkészítő és végrehajtó szerveket a jogszabályi és szakmai kötelezettségeik teljesítése alól – mondta Ifjabb Lomnici Zoltán a Magyar Nemzetnek.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_199672e336",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.magyarnemzet.hu/2026/12/f2jPAcw_JLbdoeO0mHdWgqsapmlXcd-PMNk5FOJusZk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMjIvODNmNjJlZjYzYjkzZDg3YTQ5YWI5NjcwN2NkZjMxZDg0ZWUxZjQ5Yjc0MzYyYTY1OTRlNGRmNmQ0MDJmZWE2ZA.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Nem lesz krokodiloktól hemzsegő vizesárok az izraeli börtön körül",
+        "link": "https://magyarnemzet.hu/kulfold/2026/12/nem-lesz-krokodiloktol-hemzsego-vizesarok-az-izraeli-borton-korul?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1797997540,
+    "title_hu": "Nem lesz krokodiloktól hemzsegő vizesárok az izraeli börtön körül",
+    "lead_hu": "Az előző izraeli kormány miniszterének terveit keresztülhúzta utódja....",
+    "content_hu": "Az előző izraeli kormány miniszterének terveit keresztülhúzta utódja.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -27235,31 +27290,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_dce41a17d7",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7303/73037/730379/73037963_5379703_a5d861eee1a204405d8013b8c28cc8d1_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Mózes bibliai történetéhez köthető szarkofágokra bukkantak Egyiptomban",
-        "link": "https://index.hu/tudomany/2026/12/22/egyiptom-mozes-biblia-szarkofag-lelet-regeszet/"
-      }
-    ],
-    "published_at": 1797916680,
-    "title_hu": "Mózes bibliai történetéhez köthető szarkofágokra bukkantak Egyiptomban",
-    "lead_hu": "Kettő Haemuaszet herceg, egy pedig I. Iszetnofret királyné nevét viseli.",
-    "content_hu": "Kettő Haemuaszet herceg, egy pedig I. Iszetnofret királyné nevét viseli.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_f2127b5213",
     "tags": [
       "altalanos"
@@ -28160,50 +28190,25 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_8b3b24f794",
+    "group_id": "group_0324be0ed4",
     "tags": [
       "altalanos"
     ],
     "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261221/1797872062-temp-01vb8cf46fb20gchill_cimlap-normal.jpg",
+    "image": "https://cdn.magyarnemzet.hu/2026/12/FfITBMHb9f3oN8CQzXrWfudPyw2lBeKqAxvtKsngMZc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMjIvZWNiNzljMGQ4ZWFhZDY1ZTNlNmE5MTdmMmZkODk1YWFiYWM2Mzg1MWRmZDkwMjkyZTE0ZGYyNzQ0Y2QzY2MzZg.jpg",
     "is_synthesized": false,
     "sources_count": 1,
     "sources": [
       {
-        "source": "Telex - Belföld",
-        "title": "Zsiday Viktor szerint a populizmusnak hosszú árnyéka van, ezért is nehéz kivezetni a rezsicsökkentést",
-        "link": "https://telex.hu/gazdasag/2026/12/22/zsiday-viktor-2026-evertekelo-gazdasag"
+        "source": "Magyar Nemzet",
+        "title": "A ma 40 éves Dzsudzsák Balázs karrierjében nem az Anzsi-szerződés a legfájóbb kérdőjel",
+        "link": "https://magyarnemzet.hu/sport/2026/12/dzsudzsak-balazs-40-eves-karrier-legnagyobb-kerdojel?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
       }
     ],
-    "published_at": 1797911404,
-    "title_hu": "Zsiday Viktor szerint a populizmusnak hosszú árnyéka van, ezért is nehéz kivezetni a rezsicsökkentést",
-    "lead_hu": "A közgazdász a Vízió című műsorunkban értékelte 2026-ot. Szerinte a költségvetés hihető és meggyőzte a pénzpiacokat, de a katával és a vagyonadóval nem ért egyet ebben a formájában.",
-    "content_hu": "A közgazdász a Vízió című műsorunkban értékelte 2026-ot. Szerinte a költségvetés hihető és meggyőzte a pénzpiacokat, de a katával és a vagyonadóval nem ért egyet ebben a formájában.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_35e31f75ea",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261206/1796587413-temp-858mvt4td6rv3ipendd_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Térképre vittük a bölcsődei fejlesztések nyerteseit és veszteseit",
-        "link": "https://telex.hu/g7/adat/2026/12/22/ovoda-bolcsode-unios-tamogatas-bovites-fejlesztes"
-      }
-    ],
-    "published_at": 1797911404,
-    "title_hu": "Térképre vittük a bölcsődei fejlesztések nyerteseit és veszteseit",
-    "lead_hu": "2017 és 2025 között nagyot nőtt a bölcsődei férőhelyek száma, de járásonként elég eltérő mértékben. Az óvodáknál főleg felújításokra költötték az uniós forrásokat.",
-    "content_hu": "2017 és 2025 között nagyot nőtt a bölcsődei férőhelyek száma, de járásonként elég eltérő mértékben. Az óvodáknál főleg felújításokra költötték az uniós forrásokat.",
+    "published_at": 1797997200,
+    "title_hu": "A ma 40 éves Dzsudzsák Balázs karrierjében nem az Anzsi-szerződés a legfájóbb kérdőjel",
+    "lead_hu": "Sokan a mahacskalai szerződés miatt kárhoztatják, de egy másik döntését nehezebb megérteni a ma 40 éves rekordernek....",
+    "content_hu": "Sokan a mahacskalai szerződés miatt kárhoztatják, de egy másik döntését nehezebb megérteni a ma 40 éves rekordernek.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
