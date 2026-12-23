@@ -846,11 +846,6 @@
     "title_ro": "Cel puțin 14 morți în atacurile rusești înaintea armistițiului de Crăciun",
     "lead_ro": "La Kiev au fost raportate șase decese și cel puțin 30 de persoane rănite după atacurile rusești, un bilanț mai ridicat decât cel anunțat anterior. Sediul Comitetului Internațional al Crucii Roșii din capitală a fost cuprins de flăcări cu câteva ore înainte de începerea armistițiului de Crăciun.",
     "content_ro": "• **Cel puțin 14 persoane au murit:** Cele mai recente informații din Kiev indică șase decese și cel puțin 30 de răniți, printre care doi copii. În Zaporijjia au murit șapte persoane, inclusiv un copil, iar în regiunea Dnipropetrovsk a decedat o femeie de 58 de ani. Datele anterioare despre Kiev menționau două decese și 18 răniți.\n\n• **Incendiu la sediul Crucii Roșii din Kiev:** Resturi de dronă căzute au declanșat focul într-o clădire administrativă cu două etaje, aflată în centrul capitalei. Imobilul, cu o suprafață de aproximativ 800 de metri pătrați, a suferit avarii grave, iar elementele din lemn au favorizat extinderea rapidă a incendiului. Mașinile parcate în apropiere au îngreunat accesul pompierilor, astfel că trecătorii le-au mutat. Comitetul Internațional al Crucii Roșii a anunțat că o persoană a fost rănită ușor; angajații organizației s-au adăpostit și nu au fost răniți.\n\n• **Pagube raportate și în Zaporijjia și Kiev:** În Zaporijjia, atacurile desfășurate timp de aproape trei ore au avariat două clădiri rezidențiale, un magazin, cinci vehicule și un sediu al Crucii Roșii. Cel puțin cinci persoane au fost rănite, inclusiv o fată de 13 ani. La Kiev au fost afectate locuințe și alte obiective de infrastructură. Peste 330.000 de gospodării au rămas fără electricitate, alimentarea cu energie, căldură și apă a fost perturbată în zonele de pe malul stâng, iar troleibuzele au fost oprite.\n\n• **Condamnări după lovirea sediului umanitar:** Ministrul ucrainean de externe, Andrii Sîbiha, a declarat că imobilul organizației din Kiev a fost grav avariat. Președinta Comitetului Internațional al Crucii Roșii a subliniat obligația de a proteja civilii și infrastructura civilă. Președintele francez Emmanuel Macron a criticat, de asemenea, atacul, care s-a produs cu doar câteva ore înainte de armistițiul de Crăciun.\n\n• **Atacurile au precedat încetarea focului:** Armistițiul de Crăciun, cu o durată de 48 de ore, urma să înceapă miercuri la ora 21:01 GMT. Volodimir Zelenski descrisese anterior atacurile drept acte de cruzime îndreptate împotriva vieților omenești. Ministerul rus al Apărării a susținut că în cursul nopții a doborât 852 de drone ucrainene, dintre care aproximativ 50 în zona Moscovei.",
-    "kep_kereses": {
-      "wiki": "Zaporizzsja",
-      "wiki_en": "Zaporizhzhia",
-      "probak": 2
-    },
     "importance_score": 135.0,
     "top_rank": 5,
     "is_top_hero": false,
@@ -2896,65 +2891,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_e7f62ebd27",
-    "tags": [
-      "nvidia",
-      "hitelminosites",
-      "exportkorlatozas",
-      "vallalatiranyitas",
-      "ai-chipek"
-    ],
-    "fingerprint": "87f43d150ae4db70c4bc88d3818e48b2",
-    "synth_links": [
-      "https://adevarul.ro/economie/lovitura-pentru-nvidia-motivul-pentru-care-una-2581463.html",
-      "https://www.mediafax.ro/tehnologie/ratingul-nvidia-retrogradat-de-sp-sunt-invocate-deficiente-de-supraveghere-din-partea-conducerii-23864637",
-      "https://www.news.ro/economic/s-p-retrogradeaza-ratingul-nvidia-invocand-posibile-incalcari-ale-restrictiilor-la-export-si-deficiente-de-guvernanta-1922404723002026120523080014",
-      "https://www.sfin.ro/ratingul-nvidia-retrogradat/"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33613/23080014/1/nvidia-afp.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "S&P Global Ratings coboară ratingul Nvidia la AA- și indică posibile încălcări ale restricțiilor la export",
-        "link": "https://www.sfin.ro/ratingul-nvidia-retrogradat/"
-      },
-      {
-        "source": "News.ro",
-        "title": "S&P retrogradează ratingul Nvidia, invocând posibile încălcări ale restricţiilor la export şi deficienţe de guvernanţă",
-        "link": "https://www.news.ro/economic/s-p-retrogradeaza-ratingul-nvidia-invocand-posibile-incalcari-ale-restrictiilor-la-export-si-deficiente-de-guvernanta-1922404723002026120523080014"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Lovitură pentru Nvidia. Motivul pentru care una dintre marile agenții de rating a retrogradat gigantul american",
-        "link": "https://adevarul.ro/economie/lovitura-pentru-nvidia-motivul-pentru-care-una-2581463.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Ratingul Nvidia, retrogradat de S&P. Sunt invocate deficiențe de supraveghere din partea conducerii",
-        "link": "https://www.mediafax.ro/tehnologie/ratingul-nvidia-retrogradat-de-sp-sunt-invocate-deficiente-de-supraveghere-din-partea-conducerii-23864637"
-      }
-    ],
-    "published_at": 1798050044,
-    "title_hu": "Az export- és irányítási kockázatok miatt rontották a Nvidia besorolását",
-    "lead_hu": "Az S&P Global Ratings december 22-én AA-ról AA−-ra csökkentette a Nvidia hosszú távú hitelminősítését, és negatív kilátást adott. A döntésben az exportkorlátozásokkal kapcsolatos vizsgálatok mellett a vállalat belső ellenőrzési és vezetői felügyeleti problémái is szerepet játszottak.",
-    "content_hu": "• **Egy fokozattal alacsonyabb hosszú távú besorolás** Az S&P Global Ratings december 22-én AA-ról AA−-ra módosította a Nvidia hitelminősítését, a kilátást negatívra változtatta. A rövid távú besorolás A-1+ maradt.\n\n• **Hiányosságok a belső ellenőrzésben** A vállalat negyedéves jelentése szerint a felső vezetés egyes tagjai nem jeleztek bizonyos, az összeférhetetlenségi szabályok szempontjából fontos kapcsolatokat. Emellett korábbi, egy volt vezető tisztségviselőt érintő belső bejelentések nem jutottak el az ügyek vizsgálatáért felelős személyekhez.\n\n• **Folyamatban lévő vizsgálatok és exportkockázatok** Az S&P a belső kontrollok mellett az exportkorlátozások esetleges megsértésével összefüggő vizsgálatokat, a független igazgatósági vizsgálatot és a kongresszusi figyelmet is kockázatként értékelte. A Nvidia szerint a feltárt problémák korábban nem okoztak hibát a közzétett pénzügyi adatokban, de később megnehezíthetik a jelentős hibák megelőzését vagy időbeni felismerését.\n\n• **További leminősítés is lehetséges** Az S&P a vállalat erős pénzügyi helyzete és piaci pozíciója ellenére jelezte, hogy újabb besoroláscsökkentés következhet. Ennek hatására emelkedhetnek a Nvidia hitelfelvételi költségei, és azok a cégek is érintettek lehetnek, amelyek pénzügyi támogatást várnak tőle; a jelenlegi változás a finanszírozási megállapodásokat várhatóan nem érinti azonnal.\n\n• **Közel öt százalékos részvényárfolyam-esés** A Nvidia részvényei kedden csaknem 5 százalékkal gyengültek, miután az amerikai képviselőház jóváhagyott egy, a Kínába irányuló AI-chipexport korlátozásait szigorító törvényt. A vállalat besorolása továbbra is a befektetésre ajánlott kategóriában van.",
-    "title_ro": "Riscurile privind exporturile și guvernanța au dus la retrogradarea ratingului Nvidia",
-    "lead_ro": "Pe 22 decembrie, S&P Global Ratings a redus ratingul pe termen lung al Nvidia de la AA la AA− și i-a atribuit o perspectivă negativă. Decizia ține cont atât de investigațiile legate de restricțiile la export, cât și de problemele identificate în controalele interne și supravegherea conducerii.",
-    "content_ro": "• **Ratingul pe termen lung a fost coborât cu o treaptă** Pe 22 decembrie, S&P Global Ratings a modificat calificativul Nvidia de la AA la AA− și a stabilit o perspectivă negativă. Ratingul pe termen scurt a rămas A-1+.\n\n• **Probleme ale controalelor interne** Într-un raport trimestrial, compania a arătat că unii membri ai conducerii superioare nu au declarat anumite relații relevante pentru regulile privind conflictele de interese. De asemenea, sesizări interne anterioare referitoare la un fost executiv nu au ajuns la persoanele însărcinate cu analizarea lor.\n\n• **Investigații în curs și riscuri legate de exporturi** Pe lângă deficiențele controalelor interne, S&P a menționat anchetele privind posibile încălcări ale restricțiilor la export, verificarea independentă realizată la nivelul consiliului de administrație și atenția Congresului. Nvidia a precizat că problemele descoperite nu au generat erori în situațiile financiare publicate anterior, dar ar putea îngreuna prevenirea sau identificarea la timp a unor erori importante în viitor.\n\n• **O nouă retrogradare rămâne posibilă** S&P a semnalat că ratingul ar putea fi redus din nou, deși poziția financiară și cea de pe piață ale companiei sunt solide. O asemenea evoluție ar putea majora costurile de finanțare ale Nvidia și ar putea afecta firmele care se bazează pe sprijinul său financiar; schimbarea actuală nu este de așteptat să afecteze imediat acordurile de finanțare.\n\n• **Acțiunile au pierdut aproape 5%** Marți, titlurile Nvidia au scăzut cu aproape 5%, după ce Camera Reprezentanților din SUA a aprobat o lege care înăsprește restricțiile privind exportul de cipuri AI către China. Ratingul companiei se menține în continuare în categoria recomandată pentru investiții.",
-    "kep_kereses": {
-      "wiki": "Nvidia",
-      "wiki_en": "Nvidia"
-    },
-    "importance_score": 60.0,
-    "top_rank": 32,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_07750da4cf",
     "tags": [
       "romania",
@@ -3014,7 +2950,7 @@
       "wiki_en": ""
     },
     "importance_score": 58.0,
-    "top_rank": 33,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3078,7 +3014,359 @@
       "wiki_en": "Cristian Bușoi"
     },
     "importance_score": 58.0,
+    "top_rank": 33,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_606d54435e",
+    "tags": [
+      "ro-alert",
+      "nicoleta-pauliuc",
+      "roman-szenatus",
+      "lakossagi-riasztas"
+    ],
+    "fingerprint": "3a5b93fc33629b19adf3877abede7c05",
+    "synth_links": [
+      "https://maszol.ro/belfold/Atalakitanak-a-RO-Alert-rendszert-otfele-riasztast-javasolnak",
+      "https://stirileprotv.ro/stiri/actualitate/proiect-ro-alert-ar-putea-fi-impartit-in-cinci-categorii-de-alerte-unele-telefoane-nu-vor-mai-suna-la-fel.html",
+      "https://www.digi24.ro/stiri/actualitate/noi-reguli-pentru-mesajele-ro-alert-ar-putea-avea-cinci-niveluri-de-alerta-ce-prevede-proiectul-depus-la-senat-4092541",
+      "https://www.news.ro/politic-intern/proiect-depus-in-parlament-ro-alert-va-avea-cinci-niveluri-de-alerta-si-un-mesaj-obligatoriu-cand-pericolul-a-trecut-1922403823312026121523082068"
+    ],
+    "category": "Politika",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIzJTJGMzE0MTc3NF8zMTQx/Nzc0X0NvcHktb2YtVW50aXRsZWQtMjYu/cG5nJmhhc2g9MTI3YmNkYmEzNmIxMmRmNzk2NmM5NzcxNjQyZTQwMTg=.png",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Proiect depus în Parlament: RO-ALERT va avea cinci niveluri de alertă şi un mesaj obligatoriu când pericolul a trecut",
+        "link": "https://www.news.ro/politic-intern/proiect-depus-in-parlament-ro-alert-va-avea-cinci-niveluri-de-alerta-si-un-mesaj-obligatoriu-cand-pericolul-a-trecut-1922403823312026121523082068"
+      },
+      {
+        "source": "Digi24",
+        "title": "Noi reguli pentru mesajele RO-Alert: ar putea avea cinci niveluri de alertă. Ce prevede proiectul depus la Senat",
+        "link": "https://www.digi24.ro/stiri/actualitate/noi-reguli-pentru-mesajele-ro-alert-ar-putea-avea-cinci-niveluri-de-alerta-ce-prevede-proiectul-depus-la-senat-4092541"
+      },
+      {
+        "source": "Maszol",
+        "title": "Átalakítanák a RO-Alert rendszert, ötféle riasztást javasolnak",
+        "link": "https://maszol.ro/belfold/Atalakitanak-a-RO-Alert-rendszert-otfele-riasztast-javasolnak"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Proiect: RO-ALERT ar putea fi împărțit în cinci categorii de alerte. Unele telefoane nu vor mai suna la fel",
+        "link": "https://stirileprotv.ro/stiri/actualitate/proiect-ro-alert-ar-putea-fi-impartit-in-cinci-categorii-de-alerte-unele-telefoane-nu-vor-mai-suna-la-fel.html"
+      }
+    ],
+    "published_at": 1798050420,
+    "title_hu": "Öt kategóriába sorolnák a RO-Alert riasztásait",
+    "lead_hu": "Nicoleta Pauliuc, a Nemzeti Liberális Párt szenátora a RO-Alert működését szabályozó törvény módosítását kezdeményezte. A tervezet öt riasztási szintet határozna meg, és részletesebben szabályozná az üzenetek küldését, feloldását, valamint a légi és tengeri incidensek kezelését.",
+    "content_hu": "• **Ötféle riasztási szintet vezetnének be** Nicoleta Pauliuc PNL-szenátor szerdán terjesztette a szenátus elé a RO-Alert rendszerre vonatkozó szabályozás módosítását célzó javaslatát.\n\n• **Csak indokolt esetben küldenének értesítést** A tervezet szerint akkor használhatnák a rendszert, ha az embereknek intézkedniük kell a saját védelmükért vagy a veszély hatásainak csökkentéséért, és más tájékoztatási mód nem biztosítaná az időbeni, pontos információt. A riasztás szintjét, területi hatályát és ismétlődését a szükséges minimumhoz igazítanák.\n\n• **A veszély súlyossága szabná meg a jelzés módját** A közvetlen veszélyre és a szélsőséges veszélyre figyelmeztető üzenet erős hangjelzést kapna; az előbbi olyan fenyegetésekre vonatkozna, amelyek akár egy órán belül életveszélyt okozhatnak, például légitámadásra, robbanásra, gátszakadásra vagy cunamira. A súlyos riasztás halkabb hanggal jelezne helyi veszélyeket, például lezuhant vagy lakott terület felé tartó légi eszközöket. A közbiztonsági értesítés hang nélkül jelenne meg, hogy ne fedje fel a rejtőzködők helyét, és menedékhelyekről vagy védelmi teendőkről is szólhatna. Az ötödik kategória eltűnt gyermekekre és más személyekre vonatkozna. Az első két szintet nem lehetne kikapcsolni; a készülék adottságaitól függően némított telefonon is megszólalnának, a többi kategóriát pedig a felhasználók letilthatnák.\n\n• **Az üzenetben négy alapvető információnak kellene szerepelnie** A riasztásnak meg kellene neveznie a fenyegetést és annak helyét, közölnie kellene a szükséges teendőt, valamint a veszély várható időtartamát. A helyzet megszűnése után legfeljebb 30 percen belül értesítést kellene küldeni a riasztás feloldásáról; az eltűnt személyek ügyei kivételt jelentenének.\n\n• **Légi és tengeri eseményeknél gyors hatósági eljárást írnának elő** A védelmi minisztérium adná át az információkat, és javaslatot tenne a riasztási szintre. Az IGSU-nak az adatok megérkezésétől számított öt perc alatt kellene kiküldenie az értesítést. A riasztás lezárását követően a minisztériumnak 12 órán belül tájékoztatást kellene közzétennie az esetről, a titkos adatokra vonatkozó szabályok betartásával.\n\n• **A javaslat előzménye egy 2026. december 15-i riasztás volt** Több megye lakói drónok feltételezett behatolása miatt kaptak értesítést. A későbbi hatósági vizsgálat léggömbként azonosította az észlelt tárgyakat, amelyekről azt közölték, hogy nem jelentettek veszélyt.",
+    "title_ro": "Proiectul propune cinci categorii de alerte pentru RO-Alert",
+    "lead_ro": "Senatoarea PNL Nicoleta Pauliuc a inițiat modificarea legislației care reglementează sistemul RO-Alert. Propunerea stabilește cinci niveluri de alertare și reguli mai detaliate privind transmiterea mesajelor, închiderea alertelor și gestionarea incidentelor aeriene sau maritime.",
+    "content_ro": "• **Sistemul ar urma să aibă cinci niveluri de alertare** Nicoleta Pauliuc, senatoare a Partidului Național Liberal, a depus miercuri la Senat o inițiativă de modificare a regulilor aplicabile RO-Alert.\n\n• **Mesajele ar fi rezervate situațiilor în care oamenii trebuie să acționeze** Proiectul permite utilizarea sistemului când populația trebuie să se protejeze ori să reducă efectele unui pericol, iar alte canale nu pot oferi informații corecte la timp. Nivelul, aria vizată și repetarea alertelor ar trebui limitate la ceea ce este necesar.\n\n• **Gravitatea pericolului ar determina tipul semnalului** Alertele de pericol iminent și cele extreme ar avea un sunet puternic. Prima categorie ar viza amenințări care pot pune vieți în pericol într-un interval de cel mult o oră, precum atacuri aeriene, explozii, cedări de baraje sau tsunami. Pentru alerta severă, destinată unor incidente locale, inclusiv resturi de aeronave sau drone căzute ori îndreptate spre zone locuite, semnalul ar fi mai discret. Alerta de siguranță publică ar apărea pe ecran fără sunet, inclusiv în situații în care un semnal ar putea dezvălui locul persoanelor ascunse; aceasta ar putea cuprinde și recomandări de protecție sau informații despre adăposturi. A cincea categorie ar privi copiii și alte persoane dispărute. Primele două niveluri nu ar putea fi dezactivate și ar putea emite sunet chiar dacă telefonul este pe silențios, în funcție de caracteristicile aparatului; celelalte ar putea fi oprite de utilizatori.\n\n• **Fiecare mesaj ar trebui să răspundă la patru întrebări** Alerta ar preciza natura pericolului, locul vizat, acțiunile recomandate și durata estimată a situației. După încetarea pericolului, autoritățile ar avea cel mult 30 de minute pentru a anunța închiderea alertei, cu excepția cazurilor de persoane dispărute.\n\n• **Pentru incidente aeriene și maritime ar exista termene scurte de intervenție** Ministerul Apărării ar furniza datele necesare și ar recomanda nivelul de alertă. IGSU ar trebui să trimită mesajul în cel mult cinci minute de la primirea informațiilor. În maximum 12 ore de la închiderea alertei, ministerul ar publica detalii despre incident, respectând normele privind informațiile clasificate.\n\n• **Inițiativa vine după alerta din 15 decembrie 2026** Locuitori din mai multe județe au primit atunci un mesaj despre o posibilă pătrundere a unor drone. Verificările ulterioare au identificat obiectele ca fiind baloane, iar autoritățile au transmis că acestea nu reprezentau un pericol.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 55.0,
     "top_rank": 34,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_5260092312",
+    "tags": [
+      "valentin-cretu",
+      "fc-voluntari",
+      "fcsb",
+      "roman-labdarugas"
+    ],
+    "fingerprint": "6abf5f432c066c649dadb368a9432dc4",
+    "synth_links": [
+      "https://www.g4media.ro/cel-mai-vechi-fotbalist-al-fcsb-transferat-si-prezentat-sub-forma-unui-cadou-de-craciun-la-voluntari.html",
+      "https://www.gsp.ro/fotbal/liga-1/valentin-cretu-plecare-fcsb-voluntari-1012004.html",
+      "https://www.mediafax.ro/sport/valentin-cretu-pleaca-de-la-fcsb-la-ce-echipa-din-superliga-va-evolua-fundasul-23865043",
+      "https://www.news.ro/sport/valentin-cretu-s-a-despartit-de-fcsb-si-a-semnat-cu-fc-voluntari-1922404923562026121823083004"
+    ],
+    "category": "Általános",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/23122026/905ed75b-5da8-4cf4-a802-6139a1e08408.jpg?width=290&height=208",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "Cel mai vechi jucător al FCSB, transferat și prezentat sub forma unui „Cadou de Crăciun” la Voluntari",
+        "link": "https://www.g4media.ro/cel-mai-vechi-fotbalist-al-fcsb-transferat-si-prezentat-sub-forma-unui-cadou-de-craciun-la-voluntari.html"
+      },
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Valentin Crețu, „cadou de Crăciun” la clubul din Superligă! Cum a fost anunțată mutarea",
+        "link": "https://www.gsp.ro/fotbal/liga-1/valentin-cretu-plecare-fcsb-voluntari-1012004.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Valentin Crețu pleacă de la FCSB. La ce echipă din Superligă va evolua fundașul",
+        "link": "https://www.mediafax.ro/sport/valentin-cretu-pleaca-de-la-fcsb-la-ce-echipa-din-superliga-va-evolua-fundasul-23865043"
+      },
+      {
+        "source": "News.ro",
+        "title": "Valentin Creţu s-a despărţit de FCSB şi a semnat cu FC Voluntari",
+        "link": "https://www.news.ro/sport/valentin-cretu-s-a-despartit-de-fcsb-si-a-semnat-cu-fc-voluntari-1922404923562026121823083004"
+      }
+    ],
+    "published_at": 1798050260,
+    "title_hu": "Valentin Crețu másfél évre a Voluntarihoz igazolt",
+    "lead_hu": "A 37 éves jobbhátvéd az FCSB-től az FC Voluntarihoz szerződött, a megállapodás másfél évre szól. Crețu hat és fél idényt töltött a bukaresti klubnál, amellyel öt trófeát nyert.",
+    "content_hu": "• **Új klub:** Valentin Crețu az FCSB-től az FC Voluntarihoz igazolt, szerződése másfél évre szól.\n\n• **FCSB-s időszak:** A jobbhátvéd hat és fél idényen át szerepelt a bukaresti csapatban; 2019 óta 263 mérkőzésen lépett pályára, egy gólt szerzett és 24 gólpasszt adott.\n\n• **Trófeák:** Az FCSB-vel 2024-ben és 2025-ben bajnoki címet, 2020-ban Román Kupát, 2025-ben és 2026-ban pedig Szuperkupát nyert.\n\n• **Korábbi csapatok:** Crețu pályafutása során a Gaz Metan Mediaș, a Concordia Chiajna és a Poli Temesvár játékosa is volt.\n\n• **Életkor:** A jelenleg 37 éves védő 2027. január 2-án tölti be a 38. életévét.",
+    "title_ro": "Valentin Crețu a semnat cu FC Voluntari pentru un an și jumătate",
+    "lead_ro": "Fundașul dreapta în vârstă de 37 de ani a plecat de la FCSB și a semnat cu FC Voluntari un contract valabil un an și jumătate. Crețu a petrecut șase sezoane și jumătate la echipa bucureșteană, alături de care a câștigat cinci trofee.",
+    "content_ro": "• **Noua echipă:** Valentin Crețu a trecut de la FCSB la FC Voluntari, cu care a semnat un contract pe un an și jumătate.\n\n• **Perioada la FCSB:** Fundașul dreapta a jucat șase sezoane și jumătate pentru formația bucureșteană; din 2019, a adunat 263 de meciuri, un gol și 24 de pase decisive.\n\n• **Trofee:** Cu FCSB, Crețu a câștigat titlurile de campion din 2024 și 2025, Cupa României în 2020 și Supercupele din 2025 și 2026.\n\n• **Echipe anterioare:** În carieră, fotbalistul a evoluat și pentru Gaz Metan Mediaș, Concordia Chiajna și Poli Timișoara.\n\n• **Vârsta:** Crețu are 37 de ani și va împlini 38 la 2 ianuarie 2027.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 55.0,
+    "top_rank": 35,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_e7f62ebd27",
+    "tags": [
+      "nvidia",
+      "hitelminosites",
+      "exportkorlatozas",
+      "vallalatiranyitas",
+      "ai-chipek"
+    ],
+    "fingerprint": "87f43d150ae4db70c4bc88d3818e48b2",
+    "synth_links": [
+      "https://adevarul.ro/economie/lovitura-pentru-nvidia-motivul-pentru-care-una-2581463.html",
+      "https://www.mediafax.ro/tehnologie/ratingul-nvidia-retrogradat-de-sp-sunt-invocate-deficiente-de-supraveghere-din-partea-conducerii-23864637",
+      "https://www.news.ro/economic/s-p-retrogradeaza-ratingul-nvidia-invocand-posibile-incalcari-ale-restrictiilor-la-export-si-deficiente-de-guvernanta-1922404723002026120523080014",
+      "https://www.sfin.ro/ratingul-nvidia-retrogradat/"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33613/23080014/1/nvidia-afp.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "S&P Global Ratings coboară ratingul Nvidia la AA- și indică posibile încălcări ale restricțiilor la export",
+        "link": "https://www.sfin.ro/ratingul-nvidia-retrogradat/"
+      },
+      {
+        "source": "News.ro",
+        "title": "S&P retrogradează ratingul Nvidia, invocând posibile încălcări ale restricţiilor la export şi deficienţe de guvernanţă",
+        "link": "https://www.news.ro/economic/s-p-retrogradeaza-ratingul-nvidia-invocand-posibile-incalcari-ale-restrictiilor-la-export-si-deficiente-de-guvernanta-1922404723002026120523080014"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Lovitură pentru Nvidia. Motivul pentru care una dintre marile agenții de rating a retrogradat gigantul american",
+        "link": "https://adevarul.ro/economie/lovitura-pentru-nvidia-motivul-pentru-care-una-2581463.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Ratingul Nvidia, retrogradat de S&P. Sunt invocate deficiențe de supraveghere din partea conducerii",
+        "link": "https://www.mediafax.ro/tehnologie/ratingul-nvidia-retrogradat-de-sp-sunt-invocate-deficiente-de-supraveghere-din-partea-conducerii-23864637"
+      }
+    ],
+    "published_at": 1798050044,
+    "title_hu": "Az export- és irányítási kockázatok miatt rontották a Nvidia besorolását",
+    "lead_hu": "Az S&P Global Ratings december 22-én AA-ról AA−-ra csökkentette a Nvidia hosszú távú hitelminősítését, és negatív kilátást adott. A döntésben az exportkorlátozásokkal kapcsolatos vizsgálatok mellett a vállalat belső ellenőrzési és vezetői felügyeleti problémái is szerepet játszottak.",
+    "content_hu": "• **Egy fokozattal alacsonyabb hosszú távú besorolás** Az S&P Global Ratings december 22-én AA-ról AA−-ra módosította a Nvidia hitelminősítését, a kilátást negatívra változtatta. A rövid távú besorolás A-1+ maradt.\n\n• **Hiányosságok a belső ellenőrzésben** A vállalat negyedéves jelentése szerint a felső vezetés egyes tagjai nem jeleztek bizonyos, az összeférhetetlenségi szabályok szempontjából fontos kapcsolatokat. Emellett korábbi, egy volt vezető tisztségviselőt érintő belső bejelentések nem jutottak el az ügyek vizsgálatáért felelős személyekhez.\n\n• **Folyamatban lévő vizsgálatok és exportkockázatok** Az S&P a belső kontrollok mellett az exportkorlátozások esetleges megsértésével összefüggő vizsgálatokat, a független igazgatósági vizsgálatot és a kongresszusi figyelmet is kockázatként értékelte. A Nvidia szerint a feltárt problémák korábban nem okoztak hibát a közzétett pénzügyi adatokban, de később megnehezíthetik a jelentős hibák megelőzését vagy időbeni felismerését.\n\n• **További leminősítés is lehetséges** Az S&P a vállalat erős pénzügyi helyzete és piaci pozíciója ellenére jelezte, hogy újabb besoroláscsökkentés következhet. Ennek hatására emelkedhetnek a Nvidia hitelfelvételi költségei, és azok a cégek is érintettek lehetnek, amelyek pénzügyi támogatást várnak tőle; a jelenlegi változás a finanszírozási megállapodásokat várhatóan nem érinti azonnal.\n\n• **Közel öt százalékos részvényárfolyam-esés** A Nvidia részvényei kedden csaknem 5 százalékkal gyengültek, miután az amerikai képviselőház jóváhagyott egy, a Kínába irányuló AI-chipexport korlátozásait szigorító törvényt. A vállalat besorolása továbbra is a befektetésre ajánlott kategóriában van.",
+    "title_ro": "Riscurile privind exporturile și guvernanța au dus la retrogradarea ratingului Nvidia",
+    "lead_ro": "Pe 22 decembrie, S&P Global Ratings a redus ratingul pe termen lung al Nvidia de la AA la AA− și i-a atribuit o perspectivă negativă. Decizia ține cont atât de investigațiile legate de restricțiile la export, cât și de problemele identificate în controalele interne și supravegherea conducerii.",
+    "content_ro": "• **Ratingul pe termen lung a fost coborât cu o treaptă** Pe 22 decembrie, S&P Global Ratings a modificat calificativul Nvidia de la AA la AA− și a stabilit o perspectivă negativă. Ratingul pe termen scurt a rămas A-1+.\n\n• **Probleme ale controalelor interne** Într-un raport trimestrial, compania a arătat că unii membri ai conducerii superioare nu au declarat anumite relații relevante pentru regulile privind conflictele de interese. De asemenea, sesizări interne anterioare referitoare la un fost executiv nu au ajuns la persoanele însărcinate cu analizarea lor.\n\n• **Investigații în curs și riscuri legate de exporturi** Pe lângă deficiențele controalelor interne, S&P a menționat anchetele privind posibile încălcări ale restricțiilor la export, verificarea independentă realizată la nivelul consiliului de administrație și atenția Congresului. Nvidia a precizat că problemele descoperite nu au generat erori în situațiile financiare publicate anterior, dar ar putea îngreuna prevenirea sau identificarea la timp a unor erori importante în viitor.\n\n• **O nouă retrogradare rămâne posibilă** S&P a semnalat că ratingul ar putea fi redus din nou, deși poziția financiară și cea de pe piață ale companiei sunt solide. O asemenea evoluție ar putea majora costurile de finanțare ale Nvidia și ar putea afecta firmele care se bazează pe sprijinul său financiar; schimbarea actuală nu este de așteptat să afecteze imediat acordurile de finanțare.\n\n• **Acțiunile au pierdut aproape 5%** Marți, titlurile Nvidia au scăzut cu aproape 5%, după ce Camera Reprezentanților din SUA a aprobat o lege care înăsprește restricțiile privind exportul de cipuri AI către China. Ratingul companiei se menține în continuare în categoria recomandată pentru investiții.",
+    "kep_kereses": {
+      "wiki": "Nvidia",
+      "wiki_en": "Nvidia"
+    },
+    "importance_score": 53.0,
+    "top_rank": 36,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_c9258610c1",
+    "tags": [
+      "romania",
+      "buget-2027",
+      "deficit-bugetar",
+      "datorie-publica",
+      "aur"
+    ],
+    "fingerprint": "81372f01cc5c6159b70cc19feb4ec2ba",
+    "synth_links": [
+      "https://adevarul.ro/economie/paradoxul-bugetului-pe-2027-deficit-mai-mic-2581330.html",
+      "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-2027-aduce-noi-restrictii-la-angajarile-in-mai-si-mentine-plafonarea-veniturilor-aur-avertizeaza-asupra-riscurilor-pentru-siguranta-cetat-23864872",
+      "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-2027-construit-pe-prognoze-optimiste-si-inghetarea-veniturilor-populatiei-aur-avertizeaza-ca-guvernul-niculescu-risca-sa-rateze-tinta-de-23864926",
+      "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-2027-construit-pe-prognoze-optimiste-si-inghetarea-veniturilor-populatiei-aur-avertizeaza-ca-guvernul-niculescu-risca-sa-rateze-tinta-de-deficit-si-propun-23864926",
+      "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-2027-prevede-masuri-de-austeritate-de-aproape-9-miliarde-de-lei-aur-avertizeaza-ca-majorarile-de-venituri-promise-de-guvern-risca-sa-fie-23864851",
+      "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-investitii-publice-in-2027-redus-cu-38-8-miliarde-de-lei-aur-avertizeaza-asupra-riscului-blocarii-santierelor-si-intarzierii-platilor-cat-23864732"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/10/aur-sigla-ok-2048x1152-1-1024x576.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Paradoxul bugetului pe 2027: deficit mai mic, datorie mai mare. „Orice derapaj poate duce la retrogradarea României“",
+        "link": "https://adevarul.ro/economie/paradoxul-bugetului-pe-2027-deficit-mai-mic-2581330.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "COMUNICAT DE PRESĂ: Bugetul României pentru 2027, construit pe prognoze optimiste și înghețarea veniturilor populației. AUR avertizează că Guvernul Niculescu riscă să rateze ținta de deficit și propune reindustrializarea economiei naționale",
+        "link": "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-2027-construit-pe-prognoze-optimiste-si-inghetarea-veniturilor-populatiei-aur-avertizeaza-ca-guvernul-niculescu-risca-sa-rateze-tinta-de-23864926"
+      },
+      {
+        "source": "Mediafax",
+        "title": "COMUNICAT DE PRESĂ: Bugetul României pentru 2027 prevede măsuri de austeritate de aproape 9 miliarde de lei. AUR avertizează că majorările de venituri promise de Guvern riscă să fie anulate de inflație",
+        "link": "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-2027-prevede-masuri-de-austeritate-de-aproape-9-miliarde-de-lei-aur-avertizeaza-ca-majorarile-de-venituri-promise-de-guvern-risca-sa-fie-23864851"
+      },
+      {
+        "source": "Mediafax",
+        "title": "COMUNICAT DE PRESĂ: Bugetul României pentru investiții publice în 2027, redus cu 38,8 miliarde de lei. AUR avertizează asupra riscului blocării șantierelor și întârzierii plăților către antreprenorii români",
+        "link": "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-investitii-publice-in-2027-redus-cu-38-8-miliarde-de-lei-aur-avertizeaza-asupra-riscului-blocarii-santierelor-si-intarzierii-platilor-cat-23864732"
+      }
+    ],
+    "published_at": 1798047274,
+    "title_hu": "A 2027-es román költségvetés kisebb hiánnyal, de növekvő államadóssággal számol",
+    "lead_hu": "A román kormány 2027-re a GDP 5,3 százalékára mérsékelné a költségvetési hiányt, miközben az államadósság a gazdaság teljesítményének 62,8 százalékára emelkedhet. Az AUR a bevételi előrejelzéseket és a beruházási források csökkenését is bírálja.",
+    "content_hu": "• **A hiány csökkenhet, az adósság tovább nőhet:** A költségvetési tervezet 2027-re a GDP 5,3 százalékának megfelelő hiánnyal számol a 2026-ra jelzett 6,2 százalék után. A bruttó államadósság ugyanakkor az év végére elérheti a GDP 62,8 százalékát.\n\n• **Az AUR vitatja a bevételi várakozásokat:** A párt szerint a tervezet optimista gazdasági növekedési és adóbevételi becslésekre épít, miközben a közszférában tervezett bérek befagyasztása visszafoghatja a vásárlóerőt és a fogyasztást.\n\n• **A megszorítások értékét 8,8 milliárd lejre teszik:** A pénzügyi tárca ekkora költségvetési kiigazítással számol 2027-ben. A tervezet emellett a minimálbér bruttó 4600 lejre emelését irányozza elő július 1-jétől; az AUR szerint kérdéses, hogy a bejelentett jövedelemnövelő intézkedések finanszírozása biztosított-e.\n\n• **Csökkenhet a beruházások súlya:** Az AUR elemzése szerint a beruházások részesedése a költségvetési kiadásokból a 2026-os 19,6 százalékról 2027-ben 15,2 százalékra mérséklődhet. Az uniós forrásokból származó bevételt 66,9 milliárd lejre becsülik, szemben a 2026-ra várt 93,2 milliárddal.",
+    "title_ro": "Bugetul României pentru 2027 mizează pe un deficit mai mic, dar pe o datorie publică în creștere",
+    "lead_ro": "Guvernul României estimează pentru 2027 un deficit bugetar de 5,3% din PIB, în timp ce datoria publică ar putea ajunge la 62,8% din PIB. AUR contestă prognozele privind veniturile și critică reducerea resurselor destinate investițiilor.",
+    "content_ro": "• **Deficitul ar putea scădea, iar datoria ar continua să crească:** Proiectul bugetar prevede pentru 2027 un deficit de 5,3% din PIB, față de 6,2% estimat pentru 2026. Datoria publică brută ar putea ajunge la 62,8% din PIB la sfârșitul anului.\n\n• **AUR contestă estimările privind încasările:** Formațiunea susține că proiectul se bazează pe prognoze optimiste de creștere economică și venituri fiscale, în timp ce înghețarea salariilor din sectorul public ar putea reduce puterea de cumpărare și consumul.\n\n• **Ajustarea bugetară este estimată la 8,8 miliarde de lei:** Ministerul Finanțelor prevede o astfel de ajustare pentru 2027. Proiectul include și majorarea salariului minim brut la 4.600 de lei de la 1 iulie; AUR afirmă că finanțarea măsurilor anunțate pentru creșterea veniturilor rămâne incertă.\n\n• **Investițiile ar putea avea o pondere mai mică:** Potrivit analizei AUR, investițiile ar urma să reprezinte 15,2% din cheltuielile bugetare în 2027, față de 19,6% în 2026. Veniturile din fonduri europene sunt estimate la 66,9 miliarde de lei, comparativ cu 93,2 miliarde de lei în 2026.",
+    "kep_kereses": {
+      "wiki": "Románia",
+      "wiki_en": "Romania"
+    },
+    "importance_score": 53.0,
+    "top_rank": 37,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_7d762095c0",
+    "tags": [
+      "romsilva",
+      "erdogazdalkodas",
+      "szakszervezet",
+      "birosag"
+    ],
+    "fingerprint": "beaabb1a5b73adb62aba9c00816b9f30",
+    "synth_links": [
+      "https://www.g4media.ro/reorganizarea-romsilva-validata-de-curtea-de-apel-bucuresti-instanta-a-respins-cererea-de-anulare-depusa-de-federatia-silva-decizia-nu-este-definitiva.html",
+      "https://www.mediafax.ro/justitie/reorganizarea-romsilva-validata-in-prima-instanta-curtea-de-apel-bucuresti-respinge-cererea-de-anulare-depusa-de-federatia-silva-23864943",
+      "https://www.news.ro/justitie/fostul-ministru-al-mediului-diana-buzoianu-anunta-ca-federatia-silva-a-pierdut-in-prima-instanta-procesul-prin-care-cerea-anularea-reorganizarii-romsilva-1922401723322026121823082875",
+      "https://www.sfin.ro/reorganizarea-romsilva-procese-federatia-silva/"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/sediul-regiei-nationale-a-padurilor-romsilva-din-bucuresti-1-1200x675.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "Reorganizarea Romsilva, validată de Curtea de Apel București / Instanța a respins cererea de anulare depusă de Federația Silva / Decizia nu este definitivă",
+        "link": "https://www.g4media.ro/reorganizarea-romsilva-validata-de-curtea-de-apel-bucuresti-instanta-a-respins-cererea-de-anulare-depusa-de-federatia-silva-decizia-nu-este-definitiva.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Reorganizarea Romsilva, validată în primă instanță. Curtea de Apel București respinge cererea de anulare depusă de Federația Silva",
+        "link": "https://www.mediafax.ro/justitie/reorganizarea-romsilva-validata-in-prima-instanta-curtea-de-apel-bucuresti-respinge-cererea-de-anulare-depusa-de-federatia-silva-23864943"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Federația Silva pierde în primă instanță procesele privind suspendarea și anularea reorganizării Romsilva",
+        "link": "https://www.sfin.ro/reorganizarea-romsilva-procese-federatia-silva/"
+      },
+      {
+        "source": "News.ro",
+        "title": "Fostul ministru al Mediului Diana Buzoianu anunţă că Federaţia Silva a pierdut, în primă instanţă, procesul prin care cerea anularea reorganizării Romsilva",
+        "link": "https://www.news.ro/justitie/fostul-ministru-al-mediului-diana-buzoianu-anunta-ca-federatia-silva-a-pierdut-in-prima-instanta-procesul-prin-care-cerea-anularea-reorganizarii-romsilva-1922401723322026121823082875"
+      }
+    ],
+    "published_at": 1798045364,
+    "title_hu": "Első fokon elutasították a Silva Szövetség Romsilva-átalakítás elleni keresetét",
+    "lead_hu": "A bukaresti ítélőtábla első fokon elutasította a Silva Szövetség keresetét, amely a Romsilva átszervezésének érvénytelenítését célozta. Diana Buzoianu volt környezetvédelmi miniszter közlése szerint a szakszervezet külön eljárásban az átszervezésről szóló kormányhatározat felfüggesztését is kérte, de azt a kérelmet is elutasították.",
+    "content_hu": "• **Első fokon elutasították a keresetet:** A bukaresti ítélőtábla 2026. december 23-án megalapozatlannak találta a Silva Szövetség kérelmét, amely a 2026. március 5-i, 123-as számú kormányhatározat alapján elrendelt átszervezés megsemmisítésére irányult.\n\n• **Két külön eljárás zajlott:** A szakszervezet korábban a kormányhatározat végrehajtásának felfüggesztését is kérte, ám ezt a keresetet szintén elutasították. Mindkét döntés első fokon született, így fellebbezhető.\n\n• **Regionális igazgatóságokat alakítanának ki:** A reform a Romsilva erdészeti igazgatóságainak számát 41-ről 19-re csökkentené. A tervek a vezetői posztok mérséklését, a vezetők versenyvizsgával való kiválasztását és teljesítményalapú elvárások bevezetését is tartalmazzák.\n\n• **A szakszervezet több változtatást javasolt:** A Silva Szövetség nem utasította el általában a reformot, de vitatta a tervezetet, és hat módosítási javaslatot ismertetett. Ezek között szerepelt a 41 megyei igazgatóság megtartása egy esetleges romániai közigazgatási átalakításig, a gazdasági tevékenységek és a munkáscsapatok erdészeti hivataloknál való megőrzése, valamint a Romsilva vezetői önállóságának tiszteletben tartása.\n\n• **Diana Buzoianu jelentette be az ítéleteket:** A volt környezetvédelmi, vízügyi és erdészeti miniszter a közösségi médiában számolt be arról, hogy a bíróság elutasította az átszervezés érvénytelenítésére irányuló kérelmet.",
+    "title_ro": "Federația Silva a pierdut în primă instanță procesul privind reorganizarea Romsilva",
+    "lead_ro": "Curtea de Apel București a respins în primă instanță cererea Federației Silva de anulare a reorganizării Romsilva. Fosta ministră a Mediului Diana Buzoianu a precizat că sindicatul a pierdut și un proces separat, în care solicitase suspendarea hotărârii de guvern.",
+    "content_ro": "• **Cererea de anulare a fost respinsă în primă instanță:** La 23 decembrie 2026, Curtea de Apel București a respins ca neîntemeiată solicitarea Federației Silva de anulare a reorganizării aprobate prin Hotărârea de Guvern nr. 123 din 5 martie 2026.\n\n• **Au existat două procese distincte:** Sindicatul ceruse anterior și suspendarea hotărârii de guvern privind reorganizarea, însă și această acțiune a fost respinsă. Ambele hotărâri sunt pronunțate în primă instanță și pot fi atacate.\n\n• **Planul prevede direcții regionale:** Reforma ar urma să reducă numărul direcțiilor silvice ale Romsilva de la 41 la 19. Proiectul include și diminuarea numărului de funcții de conducere, selectarea managerilor prin concurs și introducerea unor criterii de performanță.\n\n• **Sindicatul a propus mai multe modificări:** Federația Silva nu s-a opus reformei în ansamblu, dar a contestat proiectul și a prezentat șase propuneri. Printre acestea se numără menținerea celor 41 de direcții județene până la o eventuală reorganizare administrativ-teritorială a României, păstrarea activităților economice și a echipelor de muncitori la nivelul ocoalelor silvice, precum și respectarea autonomiei manageriale a Romsilva.\n\n• **Diana Buzoianu a făcut publice hotărârile:** Fosta ministră a Mediului, Apelor și Pădurilor a anunțat pe rețelele sociale că instanța a respins cererea de anulare a reorganizării.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 53.0,
+    "top_rank": 38,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_aa12371216",
+    "tags": [
+      "donald-trump",
+      "voroskereszt",
+      "washington",
+      "gsa"
+    ],
+    "fingerprint": "771e781b1f63176af37dbdbea9d8fd90",
+    "synth_links": [
+      "https://adevarul.ro/stiri-externe/sua/trump-vrea-sa-cumpere-cu-25-de-milioane-de-dolari-2581410.html",
+      "https://hotnews.ro/donald-trump-vinde-sediul-istoric-al-crucii-rosii-catre-propria-fundatie-cu-25-000-000-de-dolari-democratii-acuza-un-furt-2440460",
+      "https://www.g4media.ro/trump-vrea-sa-cumpere-sediul-crucii-rosii-din-washington-cu-25-de-milioane-de-dolari-proprietatea-evaluata-la-peste-110-milioane-de-dolari.html",
+      "https://www.news.ro/externe/trump-confirma-acordul-privind-vanzarea-sediului-istoric-al-crucii-rosii-americane-din-apropierea-casei-albe-catre-fundatia-bibliotecii-sale-prezidentiale-1922402323192026120623080450"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33639/23080450/1/trump-amenintator.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "HotNews.ro",
+        "title": "Donald Trump vinde sediul istoric al Crucii Roșii către propria fundație, cu 25.000.000 de dolari. Democrații acuză un „furt”",
+        "link": "https://hotnews.ro/donald-trump-vinde-sediul-istoric-al-crucii-rosii-catre-propria-fundatie-cu-25-000-000-de-dolari-democratii-acuza-un-furt-2440460"
+      },
+      {
+        "source": "News.ro",
+        "title": "Trump confirmă acordul privind vânzarea sediului istoric al Crucii Roşii Americane din apropierea Casei Albe către fundaţia bibliotecii sale prezidenţiale",
+        "link": "https://www.news.ro/externe/trump-confirma-acordul-privind-vanzarea-sediului-istoric-al-crucii-rosii-americane-din-apropierea-casei-albe-catre-fundatia-bibliotecii-sale-prezidentiale-1922402323192026120623080450"
+      },
+      {
+        "source": "G4Media",
+        "title": "Trump vrea să cumpere sediul Crucii Roșii din Washington cu 25 de milioane de dolari / Proprietatea, evaluată la peste 110 milioane de dolari",
+        "link": "https://www.g4media.ro/trump-vrea-sa-cumpere-sediul-crucii-rosii-din-washington-cu-25-de-milioane-de-dolari-proprietatea-evaluata-la-peste-110-milioane-de-dolari.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Trump vrea să cumpere cu 25 de milioane de dolari sediului Crucii Roșii, o proprietate evaluată la peste 111 milioane. Scandal cu acuzații de corupție",
+        "link": "https://adevarul.ro/stiri-externe/sua/trump-vrea-sa-cumpere-cu-25-de-milioane-de-dolari-2581410.html"
+      }
+    ],
+    "published_at": 1798042822,
+    "title_hu": "Trump alapítványa 25 millió dollárért szerezheti meg a Vöröskereszt washingtoni székházát",
+    "lead_hu": "Az amerikai kormány megállapodott az Amerikai Vöröskereszt washingtoni ingatlanának eladásáról Donald Trump elnöki könyvtárának alapítványa számára. A 25 millió dolláros ár jóval alacsonyabb a 2027-re megállapított 111,8 millió dolláros adóértéknél; az ügyletet demokraták bírálják.",
+    "content_hu": "• **25 millió dolláros megállapodás** A kormányzati ingatlanokat kezelő GSA elfogadta, hogy a Fehér Ház közelében fekvő, három épületből álló ingatlanegyüttest Trump elnöki könyvtárának alapítványa vásárolja meg. A megállapodás végrehajtása a sajtóértesülések szerint 90 napon belül zárulhat le.\n\n• **Jelentős különbség az adóértékhez képest** Washington hatóságai 2027-re 111,8 millió dollárra értékelték a teljes ingatlant: a telek becsült értéke 78,5 millió, az épületeké 33,3 millió dollár. A 25 milliós vételár ennek kevesebb mint negyede, bár az adóérték nem feltétlenül azonos a piaci árral.\n\n• **A Fehér Ház bővítésére használnák** Trump szerint az ingatlan irodáknak és konferenciáknak adna helyet, és a Fehér Ház komplexumának kiterjesztését szolgálná. Az elnök a fenntartási és javítási költségekkel indokolta az ügyletet, majd azt mondta, 2029-ben, hivatali ideje végén visszaadná az ingatlant a szövetségi kormánynak.\n\n• **Demokrata kifogások és a GSA álláspontja** Kongresszusi demokraták a nyilvános licit hiányát kifogásolták, és az ügylet megakadályozását ígérték; a Vöröskereszt vezetője jogi aggályokat vetett fel. A GSA szerint a megállapodás megfelel a jogszabályoknak. Az ügynökség vezetőjét Trump nevezte ki, a könyvtári alapítvány igazgatótanácsában pedig Eric Trump is tag.",
+    "title_ro": "Fundația bibliotecii prezidențiale a lui Trump ar putea cumpăra sediul Crucii Roșii din Washington cu 25 de milioane de dolari",
+    "lead_ro": "Administrația americană a convenit să vândă fundației bibliotecii prezidențiale a lui Donald Trump proprietatea Crucii Roșii Americane din Washington. Prețul de 25 de milioane de dolari este mult sub evaluarea fiscală de 111,8 milioane de dolari stabilită pentru 2027, iar tranzacția este contestată de democrați.",
+    "content_ro": "• **Acord pentru 25 de milioane de dolari** GSA, agenția care administrează proprietățile federale, a acceptat vânzarea complexului din apropierea Casei Albe către fundația bibliotecii prezidențiale a lui Trump. Proprietatea cuprinde trei clădiri, iar presa estimează că tranzacția s-ar putea încheia în 90 de zile.\n\n• **Diferență mare față de evaluarea fiscală** Autoritățile din Washington au evaluat proprietatea la 111,8 milioane de dolari pentru 2027: 78,5 milioane pentru teren și 33,3 milioane pentru clădiri. Prețul convenit reprezintă mai puțin de un sfert din această valoare, deși evaluarea fiscală nu coincide neapărat cu prețul de piață.\n\n• **Utilizare pentru extinderea Casei Albe** Trump a spus că imobilele ar urma să găzduiască birouri și săli de conferințe și să extindă complexul prezidențial. El a invocat cheltuielile de întreținere și reparații, afirmând totodată că va restitui proprietatea guvernului federal în 2029, la finalul mandatului său.\n\n• **Critici democratice și poziția GSA** Democrații din Congres au criticat lipsa unei licitații publice și au promis să blocheze acordul, iar conducerea Crucii Roșii a ridicat probleme juridice. GSA susține că înțelegerea respectă legislația. Agenția este condusă de un oficial numit de Trump, iar Eric Trump face parte din consiliul fundației bibliotecii.",
+    "kep_kereses": {
+      "wiki": "Donald Trump",
+      "wiki_en": "Donald Trump"
+    },
+    "importance_score": 53.0,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3142,359 +3430,8 @@
       "wiki": "Volodimir Zelenszkij",
       "wiki_en": "Volodymyr Zelenskyy"
     },
-    "importance_score": 58.0,
-    "top_rank": 35,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_606d54435e",
-    "tags": [
-      "ro-alert",
-      "nicoleta-pauliuc",
-      "roman-szenatus",
-      "lakossagi-riasztas"
-    ],
-    "fingerprint": "3a5b93fc33629b19adf3877abede7c05",
-    "synth_links": [
-      "https://maszol.ro/belfold/Atalakitanak-a-RO-Alert-rendszert-otfele-riasztast-javasolnak",
-      "https://stirileprotv.ro/stiri/actualitate/proiect-ro-alert-ar-putea-fi-impartit-in-cinci-categorii-de-alerte-unele-telefoane-nu-vor-mai-suna-la-fel.html",
-      "https://www.digi24.ro/stiri/actualitate/noi-reguli-pentru-mesajele-ro-alert-ar-putea-avea-cinci-niveluri-de-alerta-ce-prevede-proiectul-depus-la-senat-4092541",
-      "https://www.news.ro/politic-intern/proiect-depus-in-parlament-ro-alert-va-avea-cinci-niveluri-de-alerta-si-un-mesaj-obligatoriu-cand-pericolul-a-trecut-1922403823312026121523082068"
-    ],
-    "category": "Politika",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIzJTJGMzE0MTc3NF8zMTQx/Nzc0X0NvcHktb2YtVW50aXRsZWQtMjYu/cG5nJmhhc2g9MTI3YmNkYmEzNmIxMmRmNzk2NmM5NzcxNjQyZTQwMTg=.png",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Proiect depus în Parlament: RO-ALERT va avea cinci niveluri de alertă şi un mesaj obligatoriu când pericolul a trecut",
-        "link": "https://www.news.ro/politic-intern/proiect-depus-in-parlament-ro-alert-va-avea-cinci-niveluri-de-alerta-si-un-mesaj-obligatoriu-cand-pericolul-a-trecut-1922403823312026121523082068"
-      },
-      {
-        "source": "Digi24",
-        "title": "Noi reguli pentru mesajele RO-Alert: ar putea avea cinci niveluri de alertă. Ce prevede proiectul depus la Senat",
-        "link": "https://www.digi24.ro/stiri/actualitate/noi-reguli-pentru-mesajele-ro-alert-ar-putea-avea-cinci-niveluri-de-alerta-ce-prevede-proiectul-depus-la-senat-4092541"
-      },
-      {
-        "source": "Maszol",
-        "title": "Átalakítanák a RO-Alert rendszert, ötféle riasztást javasolnak",
-        "link": "https://maszol.ro/belfold/Atalakitanak-a-RO-Alert-rendszert-otfele-riasztast-javasolnak"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Proiect: RO-ALERT ar putea fi împărțit în cinci categorii de alerte. Unele telefoane nu vor mai suna la fel",
-        "link": "https://stirileprotv.ro/stiri/actualitate/proiect-ro-alert-ar-putea-fi-impartit-in-cinci-categorii-de-alerte-unele-telefoane-nu-vor-mai-suna-la-fel.html"
-      }
-    ],
-    "published_at": 1798050420,
-    "title_hu": "Öt kategóriába sorolnák a RO-Alert riasztásait",
-    "lead_hu": "Nicoleta Pauliuc, a Nemzeti Liberális Párt szenátora a RO-Alert működését szabályozó törvény módosítását kezdeményezte. A tervezet öt riasztási szintet határozna meg, és részletesebben szabályozná az üzenetek küldését, feloldását, valamint a légi és tengeri incidensek kezelését.",
-    "content_hu": "• **Ötféle riasztási szintet vezetnének be** Nicoleta Pauliuc PNL-szenátor szerdán terjesztette a szenátus elé a RO-Alert rendszerre vonatkozó szabályozás módosítását célzó javaslatát.\n\n• **Csak indokolt esetben küldenének értesítést** A tervezet szerint akkor használhatnák a rendszert, ha az embereknek intézkedniük kell a saját védelmükért vagy a veszély hatásainak csökkentéséért, és más tájékoztatási mód nem biztosítaná az időbeni, pontos információt. A riasztás szintjét, területi hatályát és ismétlődését a szükséges minimumhoz igazítanák.\n\n• **A veszély súlyossága szabná meg a jelzés módját** A közvetlen veszélyre és a szélsőséges veszélyre figyelmeztető üzenet erős hangjelzést kapna; az előbbi olyan fenyegetésekre vonatkozna, amelyek akár egy órán belül életveszélyt okozhatnak, például légitámadásra, robbanásra, gátszakadásra vagy cunamira. A súlyos riasztás halkabb hanggal jelezne helyi veszélyeket, például lezuhant vagy lakott terület felé tartó légi eszközöket. A közbiztonsági értesítés hang nélkül jelenne meg, hogy ne fedje fel a rejtőzködők helyét, és menedékhelyekről vagy védelmi teendőkről is szólhatna. Az ötödik kategória eltűnt gyermekekre és más személyekre vonatkozna. Az első két szintet nem lehetne kikapcsolni; a készülék adottságaitól függően némított telefonon is megszólalnának, a többi kategóriát pedig a felhasználók letilthatnák.\n\n• **Az üzenetben négy alapvető információnak kellene szerepelnie** A riasztásnak meg kellene neveznie a fenyegetést és annak helyét, közölnie kellene a szükséges teendőt, valamint a veszély várható időtartamát. A helyzet megszűnése után legfeljebb 30 percen belül értesítést kellene küldeni a riasztás feloldásáról; az eltűnt személyek ügyei kivételt jelentenének.\n\n• **Légi és tengeri eseményeknél gyors hatósági eljárást írnának elő** A védelmi minisztérium adná át az információkat, és javaslatot tenne a riasztási szintre. Az IGSU-nak az adatok megérkezésétől számított öt perc alatt kellene kiküldenie az értesítést. A riasztás lezárását követően a minisztériumnak 12 órán belül tájékoztatást kellene közzétennie az esetről, a titkos adatokra vonatkozó szabályok betartásával.\n\n• **A javaslat előzménye egy 2026. december 15-i riasztás volt** Több megye lakói drónok feltételezett behatolása miatt kaptak értesítést. A későbbi hatósági vizsgálat léggömbként azonosította az észlelt tárgyakat, amelyekről azt közölték, hogy nem jelentettek veszélyt.",
-    "title_ro": "Proiectul propune cinci categorii de alerte pentru RO-Alert",
-    "lead_ro": "Senatoarea PNL Nicoleta Pauliuc a inițiat modificarea legislației care reglementează sistemul RO-Alert. Propunerea stabilește cinci niveluri de alertare și reguli mai detaliate privind transmiterea mesajelor, închiderea alertelor și gestionarea incidentelor aeriene sau maritime.",
-    "content_ro": "• **Sistemul ar urma să aibă cinci niveluri de alertare** Nicoleta Pauliuc, senatoare a Partidului Național Liberal, a depus miercuri la Senat o inițiativă de modificare a regulilor aplicabile RO-Alert.\n\n• **Mesajele ar fi rezervate situațiilor în care oamenii trebuie să acționeze** Proiectul permite utilizarea sistemului când populația trebuie să se protejeze ori să reducă efectele unui pericol, iar alte canale nu pot oferi informații corecte la timp. Nivelul, aria vizată și repetarea alertelor ar trebui limitate la ceea ce este necesar.\n\n• **Gravitatea pericolului ar determina tipul semnalului** Alertele de pericol iminent și cele extreme ar avea un sunet puternic. Prima categorie ar viza amenințări care pot pune vieți în pericol într-un interval de cel mult o oră, precum atacuri aeriene, explozii, cedări de baraje sau tsunami. Pentru alerta severă, destinată unor incidente locale, inclusiv resturi de aeronave sau drone căzute ori îndreptate spre zone locuite, semnalul ar fi mai discret. Alerta de siguranță publică ar apărea pe ecran fără sunet, inclusiv în situații în care un semnal ar putea dezvălui locul persoanelor ascunse; aceasta ar putea cuprinde și recomandări de protecție sau informații despre adăposturi. A cincea categorie ar privi copiii și alte persoane dispărute. Primele două niveluri nu ar putea fi dezactivate și ar putea emite sunet chiar dacă telefonul este pe silențios, în funcție de caracteristicile aparatului; celelalte ar putea fi oprite de utilizatori.\n\n• **Fiecare mesaj ar trebui să răspundă la patru întrebări** Alerta ar preciza natura pericolului, locul vizat, acțiunile recomandate și durata estimată a situației. După încetarea pericolului, autoritățile ar avea cel mult 30 de minute pentru a anunța închiderea alertei, cu excepția cazurilor de persoane dispărute.\n\n• **Pentru incidente aeriene și maritime ar exista termene scurte de intervenție** Ministerul Apărării ar furniza datele necesare și ar recomanda nivelul de alertă. IGSU ar trebui să trimită mesajul în cel mult cinci minute de la primirea informațiilor. În maximum 12 ore de la închiderea alertei, ministerul ar publica detalii despre incident, respectând normele privind informațiile clasificate.\n\n• **Inițiativa vine după alerta din 15 decembrie 2026** Locuitori din mai multe județe au primit atunci un mesaj despre o posibilă pătrundere a unor drone. Verificările ulterioare au identificat obiectele ca fiind baloane, iar autoritățile au transmis că acestea nu reprezentau un pericol.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 55.0,
-    "top_rank": 36,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_5260092312",
-    "tags": [
-      "valentin-cretu",
-      "fc-voluntari",
-      "fcsb",
-      "roman-labdarugas"
-    ],
-    "fingerprint": "6abf5f432c066c649dadb368a9432dc4",
-    "synth_links": [
-      "https://www.g4media.ro/cel-mai-vechi-fotbalist-al-fcsb-transferat-si-prezentat-sub-forma-unui-cadou-de-craciun-la-voluntari.html",
-      "https://www.gsp.ro/fotbal/liga-1/valentin-cretu-plecare-fcsb-voluntari-1012004.html",
-      "https://www.mediafax.ro/sport/valentin-cretu-pleaca-de-la-fcsb-la-ce-echipa-din-superliga-va-evolua-fundasul-23865043",
-      "https://www.news.ro/sport/valentin-cretu-s-a-despartit-de-fcsb-si-a-semnat-cu-fc-voluntari-1922404923562026121823083004"
-    ],
-    "category": "Általános",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/23122026/905ed75b-5da8-4cf4-a802-6139a1e08408.jpg?width=290&height=208",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Cel mai vechi jucător al FCSB, transferat și prezentat sub forma unui „Cadou de Crăciun” la Voluntari",
-        "link": "https://www.g4media.ro/cel-mai-vechi-fotbalist-al-fcsb-transferat-si-prezentat-sub-forma-unui-cadou-de-craciun-la-voluntari.html"
-      },
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Valentin Crețu, „cadou de Crăciun” la clubul din Superligă! Cum a fost anunțată mutarea",
-        "link": "https://www.gsp.ro/fotbal/liga-1/valentin-cretu-plecare-fcsb-voluntari-1012004.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Valentin Crețu pleacă de la FCSB. La ce echipă din Superligă va evolua fundașul",
-        "link": "https://www.mediafax.ro/sport/valentin-cretu-pleaca-de-la-fcsb-la-ce-echipa-din-superliga-va-evolua-fundasul-23865043"
-      },
-      {
-        "source": "News.ro",
-        "title": "Valentin Creţu s-a despărţit de FCSB şi a semnat cu FC Voluntari",
-        "link": "https://www.news.ro/sport/valentin-cretu-s-a-despartit-de-fcsb-si-a-semnat-cu-fc-voluntari-1922404923562026121823083004"
-      }
-    ],
-    "published_at": 1798050260,
-    "title_hu": "Valentin Crețu másfél évre a Voluntarihoz igazolt",
-    "lead_hu": "A 37 éves jobbhátvéd az FCSB-től az FC Voluntarihoz szerződött, a megállapodás másfél évre szól. Crețu hat és fél idényt töltött a bukaresti klubnál, amellyel öt trófeát nyert.",
-    "content_hu": "• **Új klub:** Valentin Crețu az FCSB-től az FC Voluntarihoz igazolt, szerződése másfél évre szól.\n\n• **FCSB-s időszak:** A jobbhátvéd hat és fél idényen át szerepelt a bukaresti csapatban; 2019 óta 263 mérkőzésen lépett pályára, egy gólt szerzett és 24 gólpasszt adott.\n\n• **Trófeák:** Az FCSB-vel 2024-ben és 2025-ben bajnoki címet, 2020-ban Román Kupát, 2025-ben és 2026-ban pedig Szuperkupát nyert.\n\n• **Korábbi csapatok:** Crețu pályafutása során a Gaz Metan Mediaș, a Concordia Chiajna és a Poli Temesvár játékosa is volt.\n\n• **Életkor:** A jelenleg 37 éves védő 2027. január 2-án tölti be a 38. életévét.",
-    "title_ro": "Valentin Crețu a semnat cu FC Voluntari pentru un an și jumătate",
-    "lead_ro": "Fundașul dreapta în vârstă de 37 de ani a plecat de la FCSB și a semnat cu FC Voluntari un contract valabil un an și jumătate. Crețu a petrecut șase sezoane și jumătate la echipa bucureșteană, alături de care a câștigat cinci trofee.",
-    "content_ro": "• **Noua echipă:** Valentin Crețu a trecut de la FCSB la FC Voluntari, cu care a semnat un contract pe un an și jumătate.\n\n• **Perioada la FCSB:** Fundașul dreapta a jucat șase sezoane și jumătate pentru formația bucureșteană; din 2019, a adunat 263 de meciuri, un gol și 24 de pase decisive.\n\n• **Trofee:** Cu FCSB, Crețu a câștigat titlurile de campion din 2024 și 2025, Cupa României în 2020 și Supercupele din 2025 și 2026.\n\n• **Echipe anterioare:** În carieră, fotbalistul a evoluat și pentru Gaz Metan Mediaș, Concordia Chiajna și Poli Timișoara.\n\n• **Vârsta:** Crețu are 37 de ani și va împlini 38 la 2 ianuarie 2027.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 55.0,
-    "top_rank": 37,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_88390009c1",
-    "tags": [
-      "ceausescu",
-      "romania",
-      "1989-es-forradalom",
-      "cnsas"
-    ],
-    "fingerprint": "398a916ac460c892ee57a27949174bd3",
-    "synth_links": [
-      "https://adevarul.ro/stiri-interne/evenimente/ultimele-zile-ale-sotilor-ceausescu-povestite-de-2581368.html",
-      "https://www.digi24.ro/stiri/ordin-sa-i-omor-cum-au-fost-capturati-dictatorii-ceausescu-marturia-militianului-care-i-a-pacalit-sa-mearga-cu-el-catre-executie-4092249",
-      "https://www.g4media.ro/in-timp-ce-stateam-impreuna-cu-tiranii-in-autoturism-a-aparut-un-vulpoi-de-toata-frumusetea-ne-a-studiat-citeva-minute-dupa-care-a-plecat-cnsas-publica-declaratia-unuia-dintre-militienii-care-i.html",
-      "https://www.mediafax.ro/istorie/ultimele-patru-zile-din-viata-sotilor-ceausescu-marturia-romanului-care-i-a-capturat-si-i-a-pazit-pana-in-ziua-de-craciun-23865023"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIyJTJGMzE0MDc2Ml8zMTQw/NzYyX2NlYXVzZXN0aWkuanBnJmhhc2g9/ODA0NTA2NjFjNDc1OTQ1NWM1YTlmODM2YzZhMzMzNTA=.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "„În timp ce stăteam împreună cu TIRANII în autoturism a apărut un vulpoi de toată frumusețea, ne-a studiat cîteva minute după care a plecat”: CNSAS publică declarația unuia dintre milițienii care i-au capturat pe Nicolae și Elena Ceaușescu la 22 decembrie",
-        "link": "https://www.g4media.ro/in-timp-ce-stateam-impreuna-cu-tiranii-in-autoturism-a-aparut-un-vulpoi-de-toata-frumusetea-ne-a-studiat-citeva-minute-dupa-care-a-plecat-cnsas-publica-declaratia-unuia-dintre-militienii-care-i.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "„Ordin să-i omor”. Cum au fost capturați dictatorii Ceaușescu: mărturia milițianului care i-a păcălit să meargă cu el către execuție",
-        "link": "https://www.digi24.ro/stiri/ordin-sa-i-omor-cum-au-fost-capturati-dictatorii-ceausescu-marturia-militianului-care-i-a-pacalit-sa-mearga-cu-el-catre-executie-4092249"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Ultimele patru zile din viața soților Ceaușescu. Mărturia românului care i-a capturat și i-a păzit până în ziua de Crăciun",
-        "link": "https://www.mediafax.ro/istorie/ultimele-patru-zile-din-viata-sotilor-ceausescu-marturia-romanului-care-i-a-capturat-si-i-a-pazit-pana-in-ziua-de-craciun-23865023"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Ultimele zile ale soților Ceaușescu, povestite de milițianul care i-a păzit: de ce se certau și ce i-a promis fostul dictator ca să-i scoată din unitate",
-        "link": "https://adevarul.ro/stiri-interne/evenimente/ultimele-zile-ale-sotilor-ceausescu-povestite-de-2581368.html"
-      }
-    ],
-    "published_at": 1798049843,
-    "title_hu": "Új részletek derültek ki a Ceaușescu házaspár târgoviștei elfogásáról",
-    "lead_hu": "A CNSAS nyilvánosságra hozott egy, a târgoviștei milícia egyik alkalmazottjától származó feljegyzést Nicolae és Elena Ceaușescu 1989. decemberi elfogásáról és őrzéséről. A dokumentum szerint a férfi fegyvertelenül, egy sofőrrel indult a házaspár keresésére, miután az intézmény vezetői nem vállalták a közbelépést.",
-    "content_hu": "• **A dokumentum eredete** A CNSAS által közzétett kéziratos feljegyzés az intézmény MApN-gyűjteményéből, a Nicolae Ceaușescu kabinetjéhez kapcsolódó 50-es dossziéból származik. A szerző a Dâmbovița megyei milícia operatív csoportjának tagjaként dolgozott.\n\n• **A keresés kezdete** 1989. december 22-én a milícia alkalmazottai a televízióban követték a bukaresti eseményeket, amikor Ion Caramitru bejelentette Ceaușescu menekülését. Nem sokkal később egy ismeretlen telefonáló azt közölte a diszpécserrel, hogy a volt vezetőt a târgoviștei acélmű közelében látták.\n\n• **A milicista döntése** A visszaemlékezés szerzője úgy ítélte meg, hogy a vezetők nem akarnak intézkedni, ezért egy milíciás gépkocsi sofőrjével indult el. Egyikük sem vitt magával fegyvert, és előre kidolgozott tervük sem volt.\n\n• **A házaspár megtalálása** A férfi a vetőmag-válogató központnál bukkant Nicolae és Elena Ceaușescura. A korábbi beszámolója szerint kíséretet és védelmet ajánlott nekik; az új dokumentum arról is beszámol, hogy Ceaușescu később ígérettel próbálta rávenni az őrt, vigye ki őket a katonai egységből, az ígéret részletei azonban nem szerepelnek a közölt részletben.\n\n• **Az őrzés későbbi napjai** A házaspár üldöző járművek elől egy Gheboasa melletti erdőben is rejtőzött. December 24-én páncélozott szállító járműbe kerültek; a milicista vallomása szerint parancsot kapott arra, hogy ölje meg őket, ha a helyzet irányíthatatlanná válik.",
-    "title_ro": "Noi detalii despre capturarea soților Ceaușescu la Târgoviște",
-    "lead_ro": "CNSAS a făcut publică o notă a unui angajat al Miliției din Târgoviște despre capturarea și paza soților Nicolae și Elena Ceaușescu în decembrie 1989. Potrivit documentului, acesta a pornit în căutarea lor neînarmat, alături de șoferul unei mașini a Miliției, după ce conducerea instituției nu a intervenit.",
-    "content_ro": "• **Proveniența documentului** Nota manuscrisă publicată de CNSAS provine din fondul MApN al instituției, din dosarul 50 al Cabinetului Nicolae Ceaușescu. Autorul făcea parte din grupa operativă a Miliției din județul Dâmbovița.\n\n• **Începutul căutării** Pe 22 decembrie 1989, angajații Miliției urmăreau la televizor evenimentele din București, iar Ion Caramitru a anunțat fuga lui Ceaușescu. La scurt timp, dispeceratul a primit un apel anonim potrivit căruia fostul lider fusese văzut în apropierea combinatului de oțeluri din Târgoviște.\n\n• **Decizia milițianului** Autorul mărturiei a considerat că superiorii evitau să intervină și a plecat împreună cu șoferul unui autoturism al Miliției. Niciunul nu era înarmat, iar cei doi nu aveau un plan stabilit dinainte.\n\n• **Găsirea soților Ceaușescu** Milițianul i-a descoperit pe Nicolae și Elena Ceaușescu lângă Centrul de Selecție a Semințelor. Potrivit relatării prezentate anterior, le-a oferit escortă și protecție; noul document menționează și că fostul lider a încercat ulterior să-l convingă pe paznic să-i scoată din unitatea militară, făcându-i o promisiune al cărei conținut nu apare în fragmentul publicat.\n\n• **Zilele următoare** Cei doi s-au ascuns într-o pădure de lângă Gheboasa pentru a evita vehiculele care îi urmăreau. Pe 24 decembrie au fost mutați într-un transportor blindat; conform mărturiei, milițianul primise ordin să-i omoare dacă situația îi scăpa de sub control.",
-    "kep_kereses": {
-      "wiki": "Nicolae Ceaușescu",
-      "wiki_en": "Nicolae Ceaușescu"
-    },
-    "importance_score": 55.0,
-    "top_rank": 38,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_c9258610c1",
-    "tags": [
-      "romania",
-      "buget-2027",
-      "deficit-bugetar",
-      "datorie-publica",
-      "aur"
-    ],
-    "fingerprint": "81372f01cc5c6159b70cc19feb4ec2ba",
-    "synth_links": [
-      "https://adevarul.ro/economie/paradoxul-bugetului-pe-2027-deficit-mai-mic-2581330.html",
-      "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-2027-aduce-noi-restrictii-la-angajarile-in-mai-si-mentine-plafonarea-veniturilor-aur-avertizeaza-asupra-riscurilor-pentru-siguranta-cetat-23864872",
-      "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-2027-construit-pe-prognoze-optimiste-si-inghetarea-veniturilor-populatiei-aur-avertizeaza-ca-guvernul-niculescu-risca-sa-rateze-tinta-de-23864926",
-      "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-2027-construit-pe-prognoze-optimiste-si-inghetarea-veniturilor-populatiei-aur-avertizeaza-ca-guvernul-niculescu-risca-sa-rateze-tinta-de-deficit-si-propun-23864926",
-      "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-2027-prevede-masuri-de-austeritate-de-aproape-9-miliarde-de-lei-aur-avertizeaza-ca-majorarile-de-venituri-promise-de-guvern-risca-sa-fie-23864851",
-      "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-investitii-publice-in-2027-redus-cu-38-8-miliarde-de-lei-aur-avertizeaza-asupra-riscului-blocarii-santierelor-si-intarzierii-platilor-cat-23864732"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/10/aur-sigla-ok-2048x1152-1-1024x576.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Paradoxul bugetului pe 2027: deficit mai mic, datorie mai mare. „Orice derapaj poate duce la retrogradarea României“",
-        "link": "https://adevarul.ro/economie/paradoxul-bugetului-pe-2027-deficit-mai-mic-2581330.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "COMUNICAT DE PRESĂ: Bugetul României pentru 2027, construit pe prognoze optimiste și înghețarea veniturilor populației. AUR avertizează că Guvernul Niculescu riscă să rateze ținta de deficit și propune reindustrializarea economiei naționale",
-        "link": "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-2027-construit-pe-prognoze-optimiste-si-inghetarea-veniturilor-populatiei-aur-avertizeaza-ca-guvernul-niculescu-risca-sa-rateze-tinta-de-23864926"
-      },
-      {
-        "source": "Mediafax",
-        "title": "COMUNICAT DE PRESĂ: Bugetul României pentru 2027 prevede măsuri de austeritate de aproape 9 miliarde de lei. AUR avertizează că majorările de venituri promise de Guvern riscă să fie anulate de inflație",
-        "link": "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-2027-prevede-masuri-de-austeritate-de-aproape-9-miliarde-de-lei-aur-avertizeaza-ca-majorarile-de-venituri-promise-de-guvern-risca-sa-fie-23864851"
-      },
-      {
-        "source": "Mediafax",
-        "title": "COMUNICAT DE PRESĂ: Bugetul României pentru investiții publice în 2027, redus cu 38,8 miliarde de lei. AUR avertizează asupra riscului blocării șantierelor și întârzierii plăților către antreprenorii români",
-        "link": "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-investitii-publice-in-2027-redus-cu-38-8-miliarde-de-lei-aur-avertizeaza-asupra-riscului-blocarii-santierelor-si-intarzierii-platilor-cat-23864732"
-      }
-    ],
-    "published_at": 1798047274,
-    "title_hu": "A 2027-es román költségvetés kisebb hiánnyal, de növekvő államadóssággal számol",
-    "lead_hu": "A román kormány 2027-re a GDP 5,3 százalékára mérsékelné a költségvetési hiányt, miközben az államadósság a gazdaság teljesítményének 62,8 százalékára emelkedhet. Az AUR a bevételi előrejelzéseket és a beruházási források csökkenését is bírálja.",
-    "content_hu": "• **A hiány csökkenhet, az adósság tovább nőhet:** A költségvetési tervezet 2027-re a GDP 5,3 százalékának megfelelő hiánnyal számol a 2026-ra jelzett 6,2 százalék után. A bruttó államadósság ugyanakkor az év végére elérheti a GDP 62,8 százalékát.\n\n• **Az AUR vitatja a bevételi várakozásokat:** A párt szerint a tervezet optimista gazdasági növekedési és adóbevételi becslésekre épít, miközben a közszférában tervezett bérek befagyasztása visszafoghatja a vásárlóerőt és a fogyasztást.\n\n• **A megszorítások értékét 8,8 milliárd lejre teszik:** A pénzügyi tárca ekkora költségvetési kiigazítással számol 2027-ben. A tervezet emellett a minimálbér bruttó 4600 lejre emelését irányozza elő július 1-jétől; az AUR szerint kérdéses, hogy a bejelentett jövedelemnövelő intézkedések finanszírozása biztosított-e.\n\n• **Csökkenhet a beruházások súlya:** Az AUR elemzése szerint a beruházások részesedése a költségvetési kiadásokból a 2026-os 19,6 százalékról 2027-ben 15,2 százalékra mérséklődhet. Az uniós forrásokból származó bevételt 66,9 milliárd lejre becsülik, szemben a 2026-ra várt 93,2 milliárddal.",
-    "title_ro": "Bugetul României pentru 2027 mizează pe un deficit mai mic, dar pe o datorie publică în creștere",
-    "lead_ro": "Guvernul României estimează pentru 2027 un deficit bugetar de 5,3% din PIB, în timp ce datoria publică ar putea ajunge la 62,8% din PIB. AUR contestă prognozele privind veniturile și critică reducerea resurselor destinate investițiilor.",
-    "content_ro": "• **Deficitul ar putea scădea, iar datoria ar continua să crească:** Proiectul bugetar prevede pentru 2027 un deficit de 5,3% din PIB, față de 6,2% estimat pentru 2026. Datoria publică brută ar putea ajunge la 62,8% din PIB la sfârșitul anului.\n\n• **AUR contestă estimările privind încasările:** Formațiunea susține că proiectul se bazează pe prognoze optimiste de creștere economică și venituri fiscale, în timp ce înghețarea salariilor din sectorul public ar putea reduce puterea de cumpărare și consumul.\n\n• **Ajustarea bugetară este estimată la 8,8 miliarde de lei:** Ministerul Finanțelor prevede o astfel de ajustare pentru 2027. Proiectul include și majorarea salariului minim brut la 4.600 de lei de la 1 iulie; AUR afirmă că finanțarea măsurilor anunțate pentru creșterea veniturilor rămâne incertă.\n\n• **Investițiile ar putea avea o pondere mai mică:** Potrivit analizei AUR, investițiile ar urma să reprezinte 15,2% din cheltuielile bugetare în 2027, față de 19,6% în 2026. Veniturile din fonduri europene sunt estimate la 66,9 miliarde de lei, comparativ cu 93,2 miliarde de lei în 2026.",
-    "kep_kereses": {
-      "wiki": "Románia",
-      "wiki_en": "Romania"
-    },
-    "importance_score": 53.0,
-    "top_rank": 39,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_7d762095c0",
-    "tags": [
-      "romsilva",
-      "erdogazdalkodas",
-      "szakszervezet",
-      "birosag"
-    ],
-    "fingerprint": "beaabb1a5b73adb62aba9c00816b9f30",
-    "synth_links": [
-      "https://www.g4media.ro/reorganizarea-romsilva-validata-de-curtea-de-apel-bucuresti-instanta-a-respins-cererea-de-anulare-depusa-de-federatia-silva-decizia-nu-este-definitiva.html",
-      "https://www.mediafax.ro/justitie/reorganizarea-romsilva-validata-in-prima-instanta-curtea-de-apel-bucuresti-respinge-cererea-de-anulare-depusa-de-federatia-silva-23864943",
-      "https://www.news.ro/justitie/fostul-ministru-al-mediului-diana-buzoianu-anunta-ca-federatia-silva-a-pierdut-in-prima-instanta-procesul-prin-care-cerea-anularea-reorganizarii-romsilva-1922401723322026121823082875",
-      "https://www.sfin.ro/reorganizarea-romsilva-procese-federatia-silva/"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/sediul-regiei-nationale-a-padurilor-romsilva-din-bucuresti-1-1200x675.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Reorganizarea Romsilva, validată de Curtea de Apel București / Instanța a respins cererea de anulare depusă de Federația Silva / Decizia nu este definitivă",
-        "link": "https://www.g4media.ro/reorganizarea-romsilva-validata-de-curtea-de-apel-bucuresti-instanta-a-respins-cererea-de-anulare-depusa-de-federatia-silva-decizia-nu-este-definitiva.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Reorganizarea Romsilva, validată în primă instanță. Curtea de Apel București respinge cererea de anulare depusă de Federația Silva",
-        "link": "https://www.mediafax.ro/justitie/reorganizarea-romsilva-validata-in-prima-instanta-curtea-de-apel-bucuresti-respinge-cererea-de-anulare-depusa-de-federatia-silva-23864943"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Federația Silva pierde în primă instanță procesele privind suspendarea și anularea reorganizării Romsilva",
-        "link": "https://www.sfin.ro/reorganizarea-romsilva-procese-federatia-silva/"
-      },
-      {
-        "source": "News.ro",
-        "title": "Fostul ministru al Mediului Diana Buzoianu anunţă că Federaţia Silva a pierdut, în primă instanţă, procesul prin care cerea anularea reorganizării Romsilva",
-        "link": "https://www.news.ro/justitie/fostul-ministru-al-mediului-diana-buzoianu-anunta-ca-federatia-silva-a-pierdut-in-prima-instanta-procesul-prin-care-cerea-anularea-reorganizarii-romsilva-1922401723322026121823082875"
-      }
-    ],
-    "published_at": 1798045364,
-    "title_hu": "Első fokon elutasították a Silva Szövetség Romsilva-átalakítás elleni keresetét",
-    "lead_hu": "A bukaresti ítélőtábla első fokon elutasította a Silva Szövetség keresetét, amely a Romsilva átszervezésének érvénytelenítését célozta. Diana Buzoianu volt környezetvédelmi miniszter közlése szerint a szakszervezet külön eljárásban az átszervezésről szóló kormányhatározat felfüggesztését is kérte, de azt a kérelmet is elutasították.",
-    "content_hu": "• **Első fokon elutasították a keresetet:** A bukaresti ítélőtábla 2026. december 23-án megalapozatlannak találta a Silva Szövetség kérelmét, amely a 2026. március 5-i, 123-as számú kormányhatározat alapján elrendelt átszervezés megsemmisítésére irányult.\n\n• **Két külön eljárás zajlott:** A szakszervezet korábban a kormányhatározat végrehajtásának felfüggesztését is kérte, ám ezt a keresetet szintén elutasították. Mindkét döntés első fokon született, így fellebbezhető.\n\n• **Regionális igazgatóságokat alakítanának ki:** A reform a Romsilva erdészeti igazgatóságainak számát 41-ről 19-re csökkentené. A tervek a vezetői posztok mérséklését, a vezetők versenyvizsgával való kiválasztását és teljesítményalapú elvárások bevezetését is tartalmazzák.\n\n• **A szakszervezet több változtatást javasolt:** A Silva Szövetség nem utasította el általában a reformot, de vitatta a tervezetet, és hat módosítási javaslatot ismertetett. Ezek között szerepelt a 41 megyei igazgatóság megtartása egy esetleges romániai közigazgatási átalakításig, a gazdasági tevékenységek és a munkáscsapatok erdészeti hivataloknál való megőrzése, valamint a Romsilva vezetői önállóságának tiszteletben tartása.\n\n• **Diana Buzoianu jelentette be az ítéleteket:** A volt környezetvédelmi, vízügyi és erdészeti miniszter a közösségi médiában számolt be arról, hogy a bíróság elutasította az átszervezés érvénytelenítésére irányuló kérelmet.",
-    "title_ro": "Federația Silva a pierdut în primă instanță procesul privind reorganizarea Romsilva",
-    "lead_ro": "Curtea de Apel București a respins în primă instanță cererea Federației Silva de anulare a reorganizării Romsilva. Fosta ministră a Mediului Diana Buzoianu a precizat că sindicatul a pierdut și un proces separat, în care solicitase suspendarea hotărârii de guvern.",
-    "content_ro": "• **Cererea de anulare a fost respinsă în primă instanță:** La 23 decembrie 2026, Curtea de Apel București a respins ca neîntemeiată solicitarea Federației Silva de anulare a reorganizării aprobate prin Hotărârea de Guvern nr. 123 din 5 martie 2026.\n\n• **Au existat două procese distincte:** Sindicatul ceruse anterior și suspendarea hotărârii de guvern privind reorganizarea, însă și această acțiune a fost respinsă. Ambele hotărâri sunt pronunțate în primă instanță și pot fi atacate.\n\n• **Planul prevede direcții regionale:** Reforma ar urma să reducă numărul direcțiilor silvice ale Romsilva de la 41 la 19. Proiectul include și diminuarea numărului de funcții de conducere, selectarea managerilor prin concurs și introducerea unor criterii de performanță.\n\n• **Sindicatul a propus mai multe modificări:** Federația Silva nu s-a opus reformei în ansamblu, dar a contestat proiectul și a prezentat șase propuneri. Printre acestea se numără menținerea celor 41 de direcții județene până la o eventuală reorganizare administrativ-teritorială a României, păstrarea activităților economice și a echipelor de muncitori la nivelul ocoalelor silvice, precum și respectarea autonomiei manageriale a Romsilva.\n\n• **Diana Buzoianu a făcut publice hotărârile:** Fosta ministră a Mediului, Apelor și Pădurilor a anunțat pe rețelele sociale că instanța a respins cererea de anulare a reorganizării.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
     "importance_score": 53.0,
     "top_rank": 40,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_aa12371216",
-    "tags": [
-      "donald-trump",
-      "voroskereszt",
-      "washington",
-      "gsa"
-    ],
-    "fingerprint": "771e781b1f63176af37dbdbea9d8fd90",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/sua/trump-vrea-sa-cumpere-cu-25-de-milioane-de-dolari-2581410.html",
-      "https://hotnews.ro/donald-trump-vinde-sediul-istoric-al-crucii-rosii-catre-propria-fundatie-cu-25-000-000-de-dolari-democratii-acuza-un-furt-2440460",
-      "https://www.g4media.ro/trump-vrea-sa-cumpere-sediul-crucii-rosii-din-washington-cu-25-de-milioane-de-dolari-proprietatea-evaluata-la-peste-110-milioane-de-dolari.html",
-      "https://www.news.ro/externe/trump-confirma-acordul-privind-vanzarea-sediului-istoric-al-crucii-rosii-americane-din-apropierea-casei-albe-catre-fundatia-bibliotecii-sale-prezidentiale-1922402323192026120623080450"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33639/23080450/1/trump-amenintator.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "Donald Trump vinde sediul istoric al Crucii Roșii către propria fundație, cu 25.000.000 de dolari. Democrații acuză un „furt”",
-        "link": "https://hotnews.ro/donald-trump-vinde-sediul-istoric-al-crucii-rosii-catre-propria-fundatie-cu-25-000-000-de-dolari-democratii-acuza-un-furt-2440460"
-      },
-      {
-        "source": "News.ro",
-        "title": "Trump confirmă acordul privind vânzarea sediului istoric al Crucii Roşii Americane din apropierea Casei Albe către fundaţia bibliotecii sale prezidenţiale",
-        "link": "https://www.news.ro/externe/trump-confirma-acordul-privind-vanzarea-sediului-istoric-al-crucii-rosii-americane-din-apropierea-casei-albe-catre-fundatia-bibliotecii-sale-prezidentiale-1922402323192026120623080450"
-      },
-      {
-        "source": "G4Media",
-        "title": "Trump vrea să cumpere sediul Crucii Roșii din Washington cu 25 de milioane de dolari / Proprietatea, evaluată la peste 110 milioane de dolari",
-        "link": "https://www.g4media.ro/trump-vrea-sa-cumpere-sediul-crucii-rosii-din-washington-cu-25-de-milioane-de-dolari-proprietatea-evaluata-la-peste-110-milioane-de-dolari.html"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Trump vrea să cumpere cu 25 de milioane de dolari sediului Crucii Roșii, o proprietate evaluată la peste 111 milioane. Scandal cu acuzații de corupție",
-        "link": "https://adevarul.ro/stiri-externe/sua/trump-vrea-sa-cumpere-cu-25-de-milioane-de-dolari-2581410.html"
-      }
-    ],
-    "published_at": 1798042822,
-    "title_hu": "Trump alapítványa 25 millió dollárért szerezheti meg a Vöröskereszt washingtoni székházát",
-    "lead_hu": "Az amerikai kormány megállapodott az Amerikai Vöröskereszt washingtoni ingatlanának eladásáról Donald Trump elnöki könyvtárának alapítványa számára. A 25 millió dolláros ár jóval alacsonyabb a 2027-re megállapított 111,8 millió dolláros adóértéknél; az ügyletet demokraták bírálják.",
-    "content_hu": "• **25 millió dolláros megállapodás** A kormányzati ingatlanokat kezelő GSA elfogadta, hogy a Fehér Ház közelében fekvő, három épületből álló ingatlanegyüttest Trump elnöki könyvtárának alapítványa vásárolja meg. A megállapodás végrehajtása a sajtóértesülések szerint 90 napon belül zárulhat le.\n\n• **Jelentős különbség az adóértékhez képest** Washington hatóságai 2027-re 111,8 millió dollárra értékelték a teljes ingatlant: a telek becsült értéke 78,5 millió, az épületeké 33,3 millió dollár. A 25 milliós vételár ennek kevesebb mint negyede, bár az adóérték nem feltétlenül azonos a piaci árral.\n\n• **A Fehér Ház bővítésére használnák** Trump szerint az ingatlan irodáknak és konferenciáknak adna helyet, és a Fehér Ház komplexumának kiterjesztését szolgálná. Az elnök a fenntartási és javítási költségekkel indokolta az ügyletet, majd azt mondta, 2029-ben, hivatali ideje végén visszaadná az ingatlant a szövetségi kormánynak.\n\n• **Demokrata kifogások és a GSA álláspontja** Kongresszusi demokraták a nyilvános licit hiányát kifogásolták, és az ügylet megakadályozását ígérték; a Vöröskereszt vezetője jogi aggályokat vetett fel. A GSA szerint a megállapodás megfelel a jogszabályoknak. Az ügynökség vezetőjét Trump nevezte ki, a könyvtári alapítvány igazgatótanácsában pedig Eric Trump is tag.",
-    "title_ro": "Fundația bibliotecii prezidențiale a lui Trump ar putea cumpăra sediul Crucii Roșii din Washington cu 25 de milioane de dolari",
-    "lead_ro": "Administrația americană a convenit să vândă fundației bibliotecii prezidențiale a lui Donald Trump proprietatea Crucii Roșii Americane din Washington. Prețul de 25 de milioane de dolari este mult sub evaluarea fiscală de 111,8 milioane de dolari stabilită pentru 2027, iar tranzacția este contestată de democrați.",
-    "content_ro": "• **Acord pentru 25 de milioane de dolari** GSA, agenția care administrează proprietățile federale, a acceptat vânzarea complexului din apropierea Casei Albe către fundația bibliotecii prezidențiale a lui Trump. Proprietatea cuprinde trei clădiri, iar presa estimează că tranzacția s-ar putea încheia în 90 de zile.\n\n• **Diferență mare față de evaluarea fiscală** Autoritățile din Washington au evaluat proprietatea la 111,8 milioane de dolari pentru 2027: 78,5 milioane pentru teren și 33,3 milioane pentru clădiri. Prețul convenit reprezintă mai puțin de un sfert din această valoare, deși evaluarea fiscală nu coincide neapărat cu prețul de piață.\n\n• **Utilizare pentru extinderea Casei Albe** Trump a spus că imobilele ar urma să găzduiască birouri și săli de conferințe și să extindă complexul prezidențial. El a invocat cheltuielile de întreținere și reparații, afirmând totodată că va restitui proprietatea guvernului federal în 2029, la finalul mandatului său.\n\n• **Critici democratice și poziția GSA** Democrații din Congres au criticat lipsa unei licitații publice și au promis să blocheze acordul, iar conducerea Crucii Roșii a ridicat probleme juridice. GSA susține că înțelegerea respectă legislația. Agenția este condusă de un oficial numit de Trump, iar Eric Trump face parte din consiliul fundației bibliotecii.",
-    "kep_kereses": {
-      "wiki": "Donald Trump",
-      "wiki_en": "Donald Trump"
-    },
-    "importance_score": 53.0,
-    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3558,7 +3495,7 @@
       "wiki_en": "Electrica"
     },
     "importance_score": 53.0,
-    "top_rank": 42,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3622,7 +3559,7 @@
       "wiki_en": "Tulcea"
     },
     "importance_score": 53.0,
-    "top_rank": 43,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3686,7 +3623,7 @@
       "wiki_en": ""
     },
     "importance_score": 53.0,
-    "top_rank": 44,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3751,7 +3688,7 @@
       "wiki_en": "Port of Constanța"
     },
     "importance_score": 53.0,
-    "top_rank": 45,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3816,7 +3753,7 @@
       "wiki_en": ""
     },
     "importance_score": 53.0,
-    "top_rank": 46,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3881,7 +3818,7 @@
       "wiki_en": "George Simion"
     },
     "importance_score": 53.0,
-    "top_rank": 47,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3933,6 +3870,64 @@
       "wiki_en": "Hezbollah"
     },
     "importance_score": 50.0,
+    "top_rank": 47,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_88390009c1",
+    "tags": [
+      "ceausescu",
+      "romania",
+      "1989-es-forradalom",
+      "cnsas"
+    ],
+    "fingerprint": "398a916ac460c892ee57a27949174bd3",
+    "synth_links": [
+      "https://adevarul.ro/stiri-interne/evenimente/ultimele-zile-ale-sotilor-ceausescu-povestite-de-2581368.html",
+      "https://www.digi24.ro/stiri/ordin-sa-i-omor-cum-au-fost-capturati-dictatorii-ceausescu-marturia-militianului-care-i-a-pacalit-sa-mearga-cu-el-catre-executie-4092249",
+      "https://www.g4media.ro/in-timp-ce-stateam-impreuna-cu-tiranii-in-autoturism-a-aparut-un-vulpoi-de-toata-frumusetea-ne-a-studiat-citeva-minute-dupa-care-a-plecat-cnsas-publica-declaratia-unuia-dintre-militienii-care-i.html",
+      "https://www.mediafax.ro/istorie/ultimele-patru-zile-din-viata-sotilor-ceausescu-marturia-romanului-care-i-a-capturat-si-i-a-pazit-pana-in-ziua-de-craciun-23865023"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIyJTJGMzE0MDc2Ml8zMTQw/NzYyX2NlYXVzZXN0aWkuanBnJmhhc2g9/ODA0NTA2NjFjNDc1OTQ1NWM1YTlmODM2YzZhMzMzNTA=.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "„În timp ce stăteam împreună cu TIRANII în autoturism a apărut un vulpoi de toată frumusețea, ne-a studiat cîteva minute după care a plecat”: CNSAS publică declarația unuia dintre milițienii care i-au capturat pe Nicolae și Elena Ceaușescu la 22 decembrie",
+        "link": "https://www.g4media.ro/in-timp-ce-stateam-impreuna-cu-tiranii-in-autoturism-a-aparut-un-vulpoi-de-toata-frumusetea-ne-a-studiat-citeva-minute-dupa-care-a-plecat-cnsas-publica-declaratia-unuia-dintre-militienii-care-i.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "„Ordin să-i omor”. Cum au fost capturați dictatorii Ceaușescu: mărturia milițianului care i-a păcălit să meargă cu el către execuție",
+        "link": "https://www.digi24.ro/stiri/ordin-sa-i-omor-cum-au-fost-capturati-dictatorii-ceausescu-marturia-militianului-care-i-a-pacalit-sa-mearga-cu-el-catre-executie-4092249"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Ultimele patru zile din viața soților Ceaușescu. Mărturia românului care i-a capturat și i-a păzit până în ziua de Crăciun",
+        "link": "https://www.mediafax.ro/istorie/ultimele-patru-zile-din-viata-sotilor-ceausescu-marturia-romanului-care-i-a-capturat-si-i-a-pazit-pana-in-ziua-de-craciun-23865023"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Ultimele zile ale soților Ceaușescu, povestite de milițianul care i-a păzit: de ce se certau și ce i-a promis fostul dictator ca să-i scoată din unitate",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/ultimele-zile-ale-sotilor-ceausescu-povestite-de-2581368.html"
+      }
+    ],
+    "published_at": 1798049843,
+    "title_hu": "Új részletek derültek ki a Ceaușescu házaspár târgoviștei elfogásáról",
+    "lead_hu": "A CNSAS nyilvánosságra hozott egy, a târgoviștei milícia egyik alkalmazottjától származó feljegyzést Nicolae és Elena Ceaușescu 1989. decemberi elfogásáról és őrzéséről. A dokumentum szerint a férfi fegyvertelenül, egy sofőrrel indult a házaspár keresésére, miután az intézmény vezetői nem vállalták a közbelépést.",
+    "content_hu": "• **A dokumentum eredete** A CNSAS által közzétett kéziratos feljegyzés az intézmény MApN-gyűjteményéből, a Nicolae Ceaușescu kabinetjéhez kapcsolódó 50-es dossziéból származik. A szerző a Dâmbovița megyei milícia operatív csoportjának tagjaként dolgozott.\n\n• **A keresés kezdete** 1989. december 22-én a milícia alkalmazottai a televízióban követték a bukaresti eseményeket, amikor Ion Caramitru bejelentette Ceaușescu menekülését. Nem sokkal később egy ismeretlen telefonáló azt közölte a diszpécserrel, hogy a volt vezetőt a târgoviștei acélmű közelében látták.\n\n• **A milicista döntése** A visszaemlékezés szerzője úgy ítélte meg, hogy a vezetők nem akarnak intézkedni, ezért egy milíciás gépkocsi sofőrjével indult el. Egyikük sem vitt magával fegyvert, és előre kidolgozott tervük sem volt.\n\n• **A házaspár megtalálása** A férfi a vetőmag-válogató központnál bukkant Nicolae és Elena Ceaușescura. A korábbi beszámolója szerint kíséretet és védelmet ajánlott nekik; az új dokumentum arról is beszámol, hogy Ceaușescu később ígérettel próbálta rávenni az őrt, vigye ki őket a katonai egységből, az ígéret részletei azonban nem szerepelnek a közölt részletben.\n\n• **Az őrzés későbbi napjai** A házaspár üldöző járművek elől egy Gheboasa melletti erdőben is rejtőzött. December 24-én páncélozott szállító járműbe kerültek; a milicista vallomása szerint parancsot kapott arra, hogy ölje meg őket, ha a helyzet irányíthatatlanná válik.",
+    "title_ro": "Noi detalii despre capturarea soților Ceaușescu la Târgoviște",
+    "lead_ro": "CNSAS a făcut publică o notă a unui angajat al Miliției din Târgoviște despre capturarea și paza soților Nicolae și Elena Ceaușescu în decembrie 1989. Potrivit documentului, acesta a pornit în căutarea lor neînarmat, alături de șoferul unei mașini a Miliției, după ce conducerea instituției nu a intervenit.",
+    "content_ro": "• **Proveniența documentului** Nota manuscrisă publicată de CNSAS provine din fondul MApN al instituției, din dosarul 50 al Cabinetului Nicolae Ceaușescu. Autorul făcea parte din grupa operativă a Miliției din județul Dâmbovița.\n\n• **Începutul căutării** Pe 22 decembrie 1989, angajații Miliției urmăreau la televizor evenimentele din București, iar Ion Caramitru a anunțat fuga lui Ceaușescu. La scurt timp, dispeceratul a primit un apel anonim potrivit căruia fostul lider fusese văzut în apropierea combinatului de oțeluri din Târgoviște.\n\n• **Decizia milițianului** Autorul mărturiei a considerat că superiorii evitau să intervină și a plecat împreună cu șoferul unui autoturism al Miliției. Niciunul nu era înarmat, iar cei doi nu aveau un plan stabilit dinainte.\n\n• **Găsirea soților Ceaușescu** Milițianul i-a descoperit pe Nicolae și Elena Ceaușescu lângă Centrul de Selecție a Semințelor. Potrivit relatării prezentate anterior, le-a oferit escortă și protecție; noul document menționează și că fostul lider a încercat ulterior să-l convingă pe paznic să-i scoată din unitatea militară, făcându-i o promisiune al cărei conținut nu apare în fragmentul publicat.\n\n• **Zilele următoare** Cei doi s-au ascuns într-o pădure de lângă Gheboasa pentru a evita vehiculele care îi urmăreau. Pe 24 decembrie au fost mutați într-un transportor blindat; conform mărturiei, milițianul primise ordin să-i omoare dacă situația îi scăpa de sub control.",
+    "kep_kereses": {
+      "wiki": "Nicolae Ceaușescu",
+      "wiki_en": "Nicolae Ceaușescu"
+    },
+    "importance_score": 48.0,
     "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
@@ -5431,58 +5426,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_b91ad05332",
-    "tags": [
-      "egeszsegugy",
-      "romania",
-      "egeszsegbiztositas",
-      "alexandru-nazare"
-    ],
-    "fingerprint": "f61ebfcb86e741a565616f749896d2ae",
-    "synth_links": [
-      "https://www.digi24.ro/stiri/economie/alexandru-nazare-anunta-suplimentarea-cu-un-miliard-de-lei-a-bugetului-pentru-sanatate-inainte-de-finalul-anului-4092793",
-      "https://www.news.ro/economic/alexandru-nazare-am-identificat-resursele-necesare-pentru-suplimentarea-cu-inca-un-miliard-de-lei-a-bugetului-fondului-national-unic-de-asigurari-sociale-de-sanatate-in-aceste-ultime-zile-ale-anului-1922404623372026121623082504",
-      "https://www.news.ro/economic/update-nazare-identificat-resursele-suplimentarea-miliard-lei-bugetului-fondului-asigurari-sociale-sanatate-rogobete-banii-plata-medicamentelor-compensate-gratuite-concediilor-medicale-1922404623002026121623082504"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33613/23082504/1/779158358-1636938797993140-3120217103205556004-n.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Alexandru Nazare anunță suplimentarea cu un miliard de lei a bugetului pentru Sănătate, înainte de finalul anului",
-        "link": "https://www.digi24.ro/stiri/economie/alexandru-nazare-anunta-suplimentarea-cu-un-miliard-de-lei-a-bugetului-pentru-sanatate-inainte-de-finalul-anului-4092793"
-      },
-      {
-        "source": "News.ro",
-        "title": "Alexandru Nazare: Am identificat resursele necesare pentru suplimentarea cu încă un miliard de lei a bugetului Fondului naţional unic de asigurări sociale de sănătate, în aceste ultime zile ale anului",
-        "link": "https://www.news.ro/economic/alexandru-nazare-am-identificat-resursele-necesare-pentru-suplimentarea-cu-inca-un-miliard-de-lei-a-bugetului-fondului-national-unic-de-asigurari-sociale-de-sanatate-in-aceste-ultime-zile-ale-anului-1922404623372026121623082504"
-      },
-      {
-        "source": "News.ro",
-        "title": "UPDATE - Nazare: Am identificat resursele pentru suplimentarea cu încă un miliard de lei a bugetului Fondului de asigurări sociale de sănătate / Rogobete: Banii, pentru plata medicamentelor compensate şi gratuite şi a concediilor medicale",
-        "link": "https://www.news.ro/economic/update-nazare-identificat-resursele-suplimentarea-miliard-lei-bugetului-fondului-asigurari-sociale-sanatate-rogobete-banii-plata-medicamentelor-compensate-gratuite-concediilor-medicale-1922404623002026121623082504"
-      }
-    ],
-    "published_at": 1798039136,
-    "title_hu": "Egymilliárd lejjel növelhetik a román egészségbiztosítási alap keretét",
-    "lead_hu": "Alexandru Nazare román pénzügyminiszter közölte, hogy megtalálták az egészségbiztosítási alap keretének egymilliárd lejjel történő kiegészítéséhez szükséges forrásokat. Az összeget többek között egészségügyi szolgáltatásokra, gyógyszerekre és táppénzekre fordíthatják.",
-    "content_hu": "• **Egymilliárd lejes kiegészítés:** Alexandru Nazare pénzügyminiszter bejelentette, hogy rendelkezésre állnak a források a román Országos Egészségbiztosítási Alap költségvetésének növelésére.\n\n• **A forrás felhasználása:** A pénz az egészségügyi szolgáltatások és orvosi anyagok térítését, valamint a támogatott és ingyenes gyógyszerek kifizetését fedezheti.\n\n• **Táppénzek és juttatások:** Az összegből az orvosi szabadságok kifizetésére és az egészségbiztosítási ellátásokra is jutna.",
-    "title_ro": "Bugetul asigurărilor de sănătate ar putea fi suplimentat cu un miliard de lei",
-    "lead_ro": "Ministrul Finanțelor, Alexandru Nazare, a anunțat că au fost identificate resurse pentru suplimentarea bugetului Fondului național unic de asigurări sociale de sănătate cu un miliard de lei. Banii ar urma să acopere, între altele, servicii medicale, medicamente și concedii medicale.",
-    "content_ro": "• **Suplimentare cu un miliard de lei:** Ministrul Finanțelor, Alexandru Nazare, a declarat că există resursele necesare pentru majorarea bugetului Fondului național unic de asigurări sociale de sănătate.\n\n• **Destinația fondurilor:** Suma poate acoperi decontarea serviciilor și materialelor medicale, precum și plata medicamentelor compensate și gratuite.\n\n• **Concedii și indemnizații:** Fondurile ar urma să fie folosite și pentru plata concediilor medicale și a indemnizațiilor de asigurări sociale de sănătate.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": "Alexandru Nazare"
-    },
-    "importance_score": 38.0,
-    "top_rank": 76,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_deb3381d2c",
     "tags": [
       "uefa",
@@ -5531,7 +5474,7 @@
       "wiki_en": "Aleksander Čeferin"
     },
     "importance_score": 38.0,
-    "top_rank": 77,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5584,7 +5527,7 @@
       "wiki_en": "Fatih Birol"
     },
     "importance_score": 38.0,
-    "top_rank": 78,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5636,7 +5579,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 79,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5682,7 +5625,7 @@
       "wiki_en": "Răzvan Marin"
     },
     "importance_score": 35.0,
-    "top_rank": 80,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5728,7 +5671,7 @@
       "wiki_en": "Iran"
     },
     "importance_score": 35.0,
-    "top_rank": 81,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5761,7 +5704,7 @@
     "lead_ro": "Comandorul în rezervă Sandu-Valentin Mateiu a declarat, miercuri, la Digi24, că informația scursă în presă referitoare la un posibil atac cu drone ordonat de Rusia asupra fabricii de explozibili din S…",
     "content_ro": "Comandorul în rezervă Sandu-Valentin Mateiu a declarat, miercuri, la Digi24, că informația scursă în presă referitoare la un posibil atac cu drone ordonat de Rusia asupra fabricii de explozibili din Serbia este cel mai probabil adevărată, deoarece în astfel de situații serviciile de informații au date precise. El consideră că Moscova a riscat să atace o facilitate de producție a muniției, care livra și în Ucraina, aflată pe teritoriul unui stat prieten. „De la început a apărut această întrebare: Până unde va merge Rusia?”, mai precizează Mateiu.",
     "importance_score": 35.0,
-    "top_rank": 82,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5808,7 +5751,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 35.0,
-    "top_rank": 83,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5854,7 +5797,7 @@
       "wiki_en": "Hu Henghua"
     },
     "importance_score": 35.0,
-    "top_rank": 84,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5902,7 +5845,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 35.0,
-    "top_rank": 85,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5948,7 +5891,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 86,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5994,7 +5937,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 87,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6024,7 +5967,7 @@
     "lead_hu": "Horoscop 24 decembrie 2026, prezentat de Neti Sandu la Știrile PRO TV. O zi specială. E Ajun, cu așteptări febrile, și o s-avem parte de surprize plăcute, de vești bune, de prezențe agreabile și de ca...",
     "content_hu": "Horoscop 24 decembrie 2026, prezentat de Neti Sandu la Știrile PRO TV. O zi specială. E Ajun, cu așteptări febrile, și o s-avem parte de surprize plăcute, de vești bune, de prezențe agreabile și de cadouri, care mai de care.",
     "importance_score": 35.0,
-    "top_rank": 88,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6070,7 +6013,7 @@
       "wiki_en": "Cristiano Ronaldo"
     },
     "importance_score": 35.0,
-    "top_rank": 89,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6116,7 +6059,7 @@
       "wiki_en": "Alberto Soro"
     },
     "importance_score": 35.0,
-    "top_rank": 90,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6158,7 +6101,7 @@
     "lead_ro": "CSM Corona Brașov și FC Argeș au încheiat la egalitate, 92-92, partida din optimile Cupei României. În ultimele minute, un conflict de pe teren s-a soldat cu eliminarea a câte doi jucători din fiecare echipă.",
     "content_ro": "• **Egal în prima manșă:** CSM Corona Brașov și FC Argeș au terminat 92-92 meciul din optimile Cupei României, disputat în 23 decembrie 2026.\n\n• **Patru eliminări:** După un conflict izbucnit spre finalul partidei, de la gazde au fost eliminați Mike Okauru și Ștefan Gribinic, iar de la oaspeți Nicolas Vanel și Darryl Morsell.\n\n• **Scorul a fost egalat după reluare:** După întreruperea jocului și deciziile arbitrilor, Zavian McLean a înscris patru puncte, ducând scorul la 90-90.",
     "importance_score": 35.0,
-    "top_rank": 91,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6204,100 +6147,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 92,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_d340a784a7",
-    "tags": [
-      "ukrajna",
-      "orosz-hadsereg",
-      "drontamadas",
-      "dmitrij-mihajlov"
-    ],
-    "fingerprint": "64632d95ecf7a2d02996a34d3b1f17af",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/rusia/dezinformat-de-propriii-subordonati-un-general-2581461.html",
-      "https://www.digi24.ro/stiri/externe/rusia/un-general-rus-grav-ranit-dupa-ce-a-confundat-linia-frontului-cu-spatele-propriilor-trupe-subordonatii-sai-l-ar-fi-mintit-sistematic-4092891"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIzJTJGMzE0MjA0Nl8zMTQy/MDQ2X2dlbi5qcGcmaGFzaD02MWFlOWFk/OGE1N2EwZjU0MTAxZmUzZjI4ZDU0MTVmYw==.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Dezinformat de propriii subordonați, un general rus a ajuns din greșeală pe linia frontului și a fost lovit de dronele ucrainene",
-        "link": "https://adevarul.ro/stiri-externe/rusia/dezinformat-de-propriii-subordonati-un-general-2581461.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Un general rus, grav rănit după ce a confundat linia frontului cu spatele propriilor trupe. Subordonații săi l-ar fi mințit sistematic",
-        "link": "https://www.digi24.ro/stiri/externe/rusia/un-general-rus-grav-ranit-dupa-ce-a-confundat-linia-frontului-cu-spatele-propriilor-trupe-subordonatii-sai-l-ar-fi-mintit-sistematic-4092891"
-      }
-    ],
-    "published_at": 1798049902,
-    "title_hu": "Súlyosan megsebesült egy orosz tábornok, miután a frontvonalra jutott",
-    "lead_hu": "Dmitrij Mihajlov orosz vezérőrnagy egy ukrán támadásban súlyosan megsebesült, miután a saját csapatai mögötti területnek hitte a front közelében fekvő helyszínt. Az ukrán katonai vezetés szerint beosztottjai téves jelentései vezették félre.",
-    "content_hu": "• **Súlyos sérülés:** Dmitrij Mihajlov, a 144. gépesített lövészhadosztály parancsnoka júliusban sebesült meg egy ukrán dróntámadásban.\n\n• **Téves helyzetértékelés:** Az ukrán katonai vezetés közlése szerint Mihajlov azt hitte, hogy saját csapatai mögött tartózkodik, holott a frontvonal már elérte a helyszínt.\n\n• **Hamis jelentések:** Az ukrán beszámoló szerint a tábornok beosztottjai rendszeresen valótlanságokat jelentettek a harctéri előrehaladásról.\n\n• **Moszkvába szállítás:** Mihajlovot a sérülése után evakuálták Moszkvába.",
-    "title_ro": "Un general rus a fost grav rănit după ce a ajuns pe linia frontului",
-    "lead_ro": "Generalul-maior rus Dmitri Mihailov a fost grav rănit într-un atac ucrainean, după ce a crezut că se află în spatele propriilor trupe, deși ajunsese aproape de linia frontului. Potrivit comandamentului ucrainean, rapoartele false ale subordonaților săi l-au indus în eroare.",
-    "content_ro": "• **Rănire gravă:** Dmitri Mihailov, comandantul Diviziei 144 de infanterie motorizată, a fost rănit în luna iulie într-un atac ucrainean cu drone.\n\n• **Evaluare greșită a situației:** Potrivit comandamentului militar ucrainean, Mihailov credea că se află în spatele propriilor trupe, deși linia frontului ajunsese deja în zonă.\n\n• **Rapoarte false:** Conform relatării ucrainene, subordonații generalului au transmis în mod repetat informații neadevărate despre evoluția de pe câmpul de luptă.\n\n• **Evacuare la Moscova:** După ce a fost rănit, Mihailov a fost evacuat la Moscova.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 35.0,
-    "top_rank": 93,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_5e208006bb",
-    "tags": [
-      "kod",
-      "kozlekedesbiztonsag",
-      "romania",
-      "latasi-viszonyok"
-    ],
-    "fingerprint": "1b1489773462f76849e7e0fb43623208",
-    "synth_links": [
-      "https://www.mediafax.ro/stirile-zilei/ceata-reduce-vizibilitatea-sub-50-de-metri-in-aproape-toata-tara-avertisment-pentru-soferi-23865041",
-      "https://www.news.ro/eveniment/ceata-densa-pe-arterele-rutiere-din-majoritatea-judetelor-tarii-recomandarile-politistilor-1922400823002026122023083266",
-      "https://www.news.ro/eveniment/ceata-densa-pe-arterele-rutiere-din-majoritatea-judetelor-tarii-recomandarile-politistilor-1922400823032026122023083266"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2025/10/7550430-mediafax_group-emanuel_titus_iliesi-1-1024x683.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Ceața reduce vizibilitatea sub 50 de metri în aproape toata țară. Avertisment pentru șoferi",
-        "link": "https://www.mediafax.ro/stirile-zilei/ceata-reduce-vizibilitatea-sub-50-de-metri-in-aproape-toata-tara-avertisment-pentru-soferi-23865041"
-      },
-      {
-        "source": "News.ro",
-        "title": "Ceaţă densă pe arterele rutiere din majoritatea judeţelor ţării / Recomandările poliţiştilor",
-        "link": "https://www.news.ro/eveniment/ceata-densa-pe-arterele-rutiere-din-majoritatea-judetelor-tarii-recomandarile-politistilor-1922400823032026122023083266"
-      }
-    ],
-    "published_at": 1798049709,
-    "title_hu": "Sűrű köd nehezíti a közlekedést Románia nagy részén",
-    "lead_hu": "Szerda este 20 órakor Románia legtöbb megyéjének közútjain 200 méter alá csökkent a látótávolság, egyes helyeken pedig 50 méternél is kevesebb volt. A rendőrség fokozott óvatosságra intette az autósokat és a gyalogosokat.",
-    "content_hu": "• **Látási viszonyok:** Szerda este 20 órakor a köd az ország legtöbb megyéjének útjain 200 méter alá rontotta a látótávolságot; helyenként 50 méternél is kevesebbet lehetett látni.\n\n• **Tanácsok az autósoknak:** A rendőrség ködlámpák és megfelelő világítás használatát, a sebesség csökkentését, a követési távolság növelését, valamint a páramentesítő bekapcsolását javasolta. A veszélyes manőverek kerülésére és fokozott figyelemre is felhívta a figyelmet.\n\n• **Gyalogosok és riasztások:** A gyalogosokat arra kérték, hogy kijelölt átkelőhelyen menjenek át, és ne közlekedjenek az úttesten. Az ANM több sárga ködriasztást adott ki, amelyek szerda 23 óráig voltak érvényben.",
-    "title_ro": "Ceața densă îngreunează circulația în majoritatea județelor din România",
-    "lead_ro": "Miercuri, la ora 20:00, ceața a redus vizibilitatea sub 200 de metri pe drumurile din majoritatea județelor, iar în unele locuri aceasta a coborât sub 50 de metri. Poliția le-a recomandat șoferilor și pietonilor să circule cu prudență sporită.",
-    "content_ro": "• **Vizibilitate redusă:** Miercuri, la ora 20:00, ceața a coborât vizibilitatea sub 200 de metri pe arterele rutiere din majoritatea județelor țării; local, aceasta a fost mai mică de 50 de metri.\n\n• **Recomandări pentru șoferi:** Poliția a indicat folosirea luminilor de ceață și a sistemelor de dezaburire, reducerea vitezei și păstrarea unei distanțe mai mari între vehicule. Șoferii au fost îndemnați să evite manevrele riscante și să fie atenți pe tot parcursul deplasării.\n\n• **Pietoni și avertizări:** Pietonii au fost sfătuiți să traverseze numai prin locuri marcate și să nu circule pe carosabil. ANM a emis mai multe avertizări cod galben de ceață, valabile până miercuri la ora 23:00.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 35.0,
-    "top_rank": 94,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6343,7 +6193,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 33.0,
-    "top_rank": 95,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6389,7 +6239,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 96,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6435,7 +6285,7 @@
       "wiki_en": "Cristian Bușoi"
     },
     "importance_score": 33.0,
-    "top_rank": 97,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6481,7 +6331,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 98,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6527,7 +6377,59 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 99,
+    "top_rank": 96,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_b91ad05332",
+    "tags": [
+      "egeszsegugy",
+      "romania",
+      "egeszsegbiztositas",
+      "alexandru-nazare"
+    ],
+    "fingerprint": "f61ebfcb86e741a565616f749896d2ae",
+    "synth_links": [
+      "https://www.digi24.ro/stiri/economie/alexandru-nazare-anunta-suplimentarea-cu-un-miliard-de-lei-a-bugetului-pentru-sanatate-inainte-de-finalul-anului-4092793",
+      "https://www.news.ro/economic/alexandru-nazare-am-identificat-resursele-necesare-pentru-suplimentarea-cu-inca-un-miliard-de-lei-a-bugetului-fondului-national-unic-de-asigurari-sociale-de-sanatate-in-aceste-ultime-zile-ale-anului-1922404623372026121623082504",
+      "https://www.news.ro/economic/update-nazare-identificat-resursele-suplimentarea-miliard-lei-bugetului-fondului-asigurari-sociale-sanatate-rogobete-banii-plata-medicamentelor-compensate-gratuite-concediilor-medicale-1922404623002026121623082504"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33613/23082504/1/779158358-1636938797993140-3120217103205556004-n.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Alexandru Nazare anunță suplimentarea cu un miliard de lei a bugetului pentru Sănătate, înainte de finalul anului",
+        "link": "https://www.digi24.ro/stiri/economie/alexandru-nazare-anunta-suplimentarea-cu-un-miliard-de-lei-a-bugetului-pentru-sanatate-inainte-de-finalul-anului-4092793"
+      },
+      {
+        "source": "News.ro",
+        "title": "Alexandru Nazare: Am identificat resursele necesare pentru suplimentarea cu încă un miliard de lei a bugetului Fondului naţional unic de asigurări sociale de sănătate, în aceste ultime zile ale anului",
+        "link": "https://www.news.ro/economic/alexandru-nazare-am-identificat-resursele-necesare-pentru-suplimentarea-cu-inca-un-miliard-de-lei-a-bugetului-fondului-national-unic-de-asigurari-sociale-de-sanatate-in-aceste-ultime-zile-ale-anului-1922404623372026121623082504"
+      },
+      {
+        "source": "News.ro",
+        "title": "UPDATE - Nazare: Am identificat resursele pentru suplimentarea cu încă un miliard de lei a bugetului Fondului de asigurări sociale de sănătate / Rogobete: Banii, pentru plata medicamentelor compensate şi gratuite şi a concediilor medicale",
+        "link": "https://www.news.ro/economic/update-nazare-identificat-resursele-suplimentarea-miliard-lei-bugetului-fondului-asigurari-sociale-sanatate-rogobete-banii-plata-medicamentelor-compensate-gratuite-concediilor-medicale-1922404623002026121623082504"
+      }
+    ],
+    "published_at": 1798039136,
+    "title_hu": "Egymilliárd lejjel növelhetik a román egészségbiztosítási alap keretét",
+    "lead_hu": "Alexandru Nazare román pénzügyminiszter közölte, hogy megtalálták az egészségbiztosítási alap keretének egymilliárd lejjel történő kiegészítéséhez szükséges forrásokat. Az összeget többek között egészségügyi szolgáltatásokra, gyógyszerekre és táppénzekre fordíthatják.",
+    "content_hu": "• **Egymilliárd lejes kiegészítés:** Alexandru Nazare pénzügyminiszter bejelentette, hogy rendelkezésre állnak a források a román Országos Egészségbiztosítási Alap költségvetésének növelésére.\n\n• **A forrás felhasználása:** A pénz az egészségügyi szolgáltatások és orvosi anyagok térítését, valamint a támogatott és ingyenes gyógyszerek kifizetését fedezheti.\n\n• **Táppénzek és juttatások:** Az összegből az orvosi szabadságok kifizetésére és az egészségbiztosítási ellátásokra is jutna.",
+    "title_ro": "Bugetul asigurărilor de sănătate ar putea fi suplimentat cu un miliard de lei",
+    "lead_ro": "Ministrul Finanțelor, Alexandru Nazare, a anunțat că au fost identificate resurse pentru suplimentarea bugetului Fondului național unic de asigurări sociale de sănătate cu un miliard de lei. Banii ar urma să acopere, între altele, servicii medicale, medicamente și concedii medicale.",
+    "content_ro": "• **Suplimentare cu un miliard de lei:** Ministrul Finanțelor, Alexandru Nazare, a declarat că există resursele necesare pentru majorarea bugetului Fondului național unic de asigurări sociale de sănătate.\n\n• **Destinația fondurilor:** Suma poate acoperi decontarea serviciilor și materialelor medicale, precum și plata medicamentelor compensate și gratuite.\n\n• **Concedii și indemnizații:** Fondurile ar urma să fie folosite și pentru plata concediilor medicale și a indemnizațiilor de asigurări sociale de sănătate.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": "Alexandru Nazare"
+    },
+    "importance_score": 33.0,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6580,7 +6482,7 @@
       "wiki_en": "Jumbo S.A."
     },
     "importance_score": 33.0,
-    "top_rank": 100,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6632,7 +6534,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 101,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6684,7 +6586,7 @@
       "wiki_en": "Dmitry Peskov"
     },
     "importance_score": 33.0,
-    "top_rank": 102,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6744,7 +6646,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 33.0,
-    "top_rank": 103,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6796,7 +6698,7 @@
       "wiki_en": "Otopeni"
     },
     "importance_score": 33.0,
-    "top_rank": 104,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6848,7 +6750,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 105,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6886,7 +6788,7 @@
     "lead_ro": "Un nou accident rutier în județul Szatmárnémeti, în care a fost implicat un pieton. O tânără în vârstă de 20 de ani a fost lovită de un autoturism, marți dimineață, în timp ce traversa strada pe trece…",
     "content_ro": "Un nou accident rutier în județul Szatmárnémeti, în care a fost implicat un pieton. O tânără în vârstă de 20 de ani a fost lovită de un autoturism, marți dimineață, în timp ce traversa strada pe trecerea pentru pietoni, în localitatea Ambud. Victima a ajuns la spi…",
     "importance_score": 33.0,
-    "top_rank": 106,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6921,7 +6823,7 @@
     "lead_hu": "Ioana și Ilie Năstase au ajuns din nou în fața judecătorului. Oficial, povestea lor de dragoste, presărată cu urcușuri și coborâșuri, a ajuns la final! Cei doi au mers la Judecătoria Constanța, acolo ...",
     "content_hu": "Ioana și Ilie Năstase au ajuns din nou în fața judecătorului. Oficial, povestea lor de dragoste, presărată cu urcușuri și coborâșuri, a ajuns la final! Cei doi au mers la Judecătoria Constanța, acolo unde s-a decis desfacerea căsătoriei. Planurile fostului mare tenismen au fost date peste cap. După ce au fost în scandal, în urmă […]",
     "importance_score": 30.0,
-    "top_rank": 107,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6973,6 +6875,99 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
+    "top_rank": 106,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_d340a784a7",
+    "tags": [
+      "ukrajna",
+      "orosz-hadsereg",
+      "drontamadas",
+      "dmitrij-mihajlov"
+    ],
+    "fingerprint": "64632d95ecf7a2d02996a34d3b1f17af",
+    "synth_links": [
+      "https://adevarul.ro/stiri-externe/rusia/dezinformat-de-propriii-subordonati-un-general-2581461.html",
+      "https://www.digi24.ro/stiri/externe/rusia/un-general-rus-grav-ranit-dupa-ce-a-confundat-linia-frontului-cu-spatele-propriilor-trupe-subordonatii-sai-l-ar-fi-mintit-sistematic-4092891"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIzJTJGMzE0MjA0Nl8zMTQy/MDQ2X2dlbi5qcGcmaGFzaD02MWFlOWFk/OGE1N2EwZjU0MTAxZmUzZjI4ZDU0MTVmYw==.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Dezinformat de propriii subordonați, un general rus a ajuns din greșeală pe linia frontului și a fost lovit de dronele ucrainene",
+        "link": "https://adevarul.ro/stiri-externe/rusia/dezinformat-de-propriii-subordonati-un-general-2581461.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Un general rus, grav rănit după ce a confundat linia frontului cu spatele propriilor trupe. Subordonații săi l-ar fi mințit sistematic",
+        "link": "https://www.digi24.ro/stiri/externe/rusia/un-general-rus-grav-ranit-dupa-ce-a-confundat-linia-frontului-cu-spatele-propriilor-trupe-subordonatii-sai-l-ar-fi-mintit-sistematic-4092891"
+      }
+    ],
+    "published_at": 1798049902,
+    "title_hu": "Súlyosan megsebesült egy orosz tábornok, miután a frontvonalra jutott",
+    "lead_hu": "Dmitrij Mihajlov orosz vezérőrnagy egy ukrán támadásban súlyosan megsebesült, miután a saját csapatai mögötti területnek hitte a front közelében fekvő helyszínt. Az ukrán katonai vezetés szerint beosztottjai téves jelentései vezették félre.",
+    "content_hu": "• **Súlyos sérülés:** Dmitrij Mihajlov, a 144. gépesített lövészhadosztály parancsnoka júliusban sebesült meg egy ukrán dróntámadásban.\n\n• **Téves helyzetértékelés:** Az ukrán katonai vezetés közlése szerint Mihajlov azt hitte, hogy saját csapatai mögött tartózkodik, holott a frontvonal már elérte a helyszínt.\n\n• **Hamis jelentések:** Az ukrán beszámoló szerint a tábornok beosztottjai rendszeresen valótlanságokat jelentettek a harctéri előrehaladásról.\n\n• **Moszkvába szállítás:** Mihajlovot a sérülése után evakuálták Moszkvába.",
+    "title_ro": "Un general rus a fost grav rănit după ce a ajuns pe linia frontului",
+    "lead_ro": "Generalul-maior rus Dmitri Mihailov a fost grav rănit într-un atac ucrainean, după ce a crezut că se află în spatele propriilor trupe, deși ajunsese aproape de linia frontului. Potrivit comandamentului ucrainean, rapoartele false ale subordonaților săi l-au indus în eroare.",
+    "content_ro": "• **Rănire gravă:** Dmitri Mihailov, comandantul Diviziei 144 de infanterie motorizată, a fost rănit în luna iulie într-un atac ucrainean cu drone.\n\n• **Evaluare greșită a situației:** Potrivit comandamentului militar ucrainean, Mihailov credea că se află în spatele propriilor trupe, deși linia frontului ajunsese deja în zonă.\n\n• **Rapoarte false:** Conform relatării ucrainene, subordonații generalului au transmis în mod repetat informații neadevărate despre evoluția de pe câmpul de luptă.\n\n• **Evacuare la Moscova:** După ce a fost rănit, Mihailov a fost evacuat la Moscova.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 28.0,
+    "top_rank": 107,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_5e208006bb",
+    "tags": [
+      "kod",
+      "kozlekedesbiztonsag",
+      "romania",
+      "latasi-viszonyok"
+    ],
+    "fingerprint": "1b1489773462f76849e7e0fb43623208",
+    "synth_links": [
+      "https://www.mediafax.ro/stirile-zilei/ceata-reduce-vizibilitatea-sub-50-de-metri-in-aproape-toata-tara-avertisment-pentru-soferi-23865041",
+      "https://www.news.ro/eveniment/ceata-densa-pe-arterele-rutiere-din-majoritatea-judetelor-tarii-recomandarile-politistilor-1922400823002026122023083266",
+      "https://www.news.ro/eveniment/ceata-densa-pe-arterele-rutiere-din-majoritatea-judetelor-tarii-recomandarile-politistilor-1922400823032026122023083266"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2025/10/7550430-mediafax_group-emanuel_titus_iliesi-1-1024x683.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Ceața reduce vizibilitatea sub 50 de metri în aproape toata țară. Avertisment pentru șoferi",
+        "link": "https://www.mediafax.ro/stirile-zilei/ceata-reduce-vizibilitatea-sub-50-de-metri-in-aproape-toata-tara-avertisment-pentru-soferi-23865041"
+      },
+      {
+        "source": "News.ro",
+        "title": "Ceaţă densă pe arterele rutiere din majoritatea judeţelor ţării / Recomandările poliţiştilor",
+        "link": "https://www.news.ro/eveniment/ceata-densa-pe-arterele-rutiere-din-majoritatea-judetelor-tarii-recomandarile-politistilor-1922400823032026122023083266"
+      }
+    ],
+    "published_at": 1798049709,
+    "title_hu": "Sűrű köd nehezíti a közlekedést Románia nagy részén",
+    "lead_hu": "Szerda este 20 órakor Románia legtöbb megyéjének közútjain 200 méter alá csökkent a látótávolság, egyes helyeken pedig 50 méternél is kevesebb volt. A rendőrség fokozott óvatosságra intette az autósokat és a gyalogosokat.",
+    "content_hu": "• **Látási viszonyok:** Szerda este 20 órakor a köd az ország legtöbb megyéjének útjain 200 méter alá rontotta a látótávolságot; helyenként 50 méternél is kevesebbet lehetett látni.\n\n• **Tanácsok az autósoknak:** A rendőrség ködlámpák és megfelelő világítás használatát, a sebesség csökkentését, a követési távolság növelését, valamint a páramentesítő bekapcsolását javasolta. A veszélyes manőverek kerülésére és fokozott figyelemre is felhívta a figyelmet.\n\n• **Gyalogosok és riasztások:** A gyalogosokat arra kérték, hogy kijelölt átkelőhelyen menjenek át, és ne közlekedjenek az úttesten. Az ANM több sárga ködriasztást adott ki, amelyek szerda 23 óráig voltak érvényben.",
+    "title_ro": "Ceața densă îngreunează circulația în majoritatea județelor din România",
+    "lead_ro": "Miercuri, la ora 20:00, ceața a redus vizibilitatea sub 200 de metri pe drumurile din majoritatea județelor, iar în unele locuri aceasta a coborât sub 50 de metri. Poliția le-a recomandat șoferilor și pietonilor să circule cu prudență sporită.",
+    "content_ro": "• **Vizibilitate redusă:** Miercuri, la ora 20:00, ceața a coborât vizibilitatea sub 200 de metri pe arterele rutiere din majoritatea județelor țării; local, aceasta a fost mai mică de 50 de metri.\n\n• **Recomandări pentru șoferi:** Poliția a indicat folosirea luminilor de ceață și a sistemelor de dezaburire, reducerea vitezei și păstrarea unei distanțe mai mari între vehicule. Șoferii au fost îndemnați să evite manevrele riscante și să fie atenți pe tot parcursul deplasării.\n\n• **Pietoni și avertizări:** Pietonii au fost sfătuiți să traverseze numai prin locuri marcate și să nu circule pe carosabil. ANM a emis mai multe avertizări cod galben de ceață, valabile până miercuri la ora 23:00.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 28.0,
     "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
@@ -7459,52 +7454,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_2a128877a1",
-    "tags": [
-      "tzanca-uraganu",
-      "anaf",
-      "adoellenorzes",
-      "manele"
-    ],
-    "fingerprint": "131811419200c03723f5544446e2b76a",
-    "synth_links": [
-      "https://www.digi24.ro/stiri/actualitate/evenimente/tzanca-uraganu-chemat-la-anaf-mai-luam-si-noi-bacsis-cateodata-sa-vedem-cum-se-impoziteaza-4092801",
-      "https://www.g4media.ro/tzanca-uraganu-si-adi-de-la-valcea-chemati-sa-dea-declaratii-la-fisc-la-anaf-fost-convocat-si-fiul-lui-nutu-camataru-toti-trebuie-sa-dea-explicatii-despre-averile-lor.html"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2022/05/FB1A9407.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Tzancă Uraganu, chemat la ANAF: „Mai luăm și noi bacșiș câteodată. Să vedem cum se impozitează”",
-        "link": "https://www.digi24.ro/stiri/actualitate/evenimente/tzanca-uraganu-chemat-la-anaf-mai-luam-si-noi-bacsis-cateodata-sa-vedem-cum-se-impoziteaza-4092801"
-      },
-      {
-        "source": "G4Media",
-        "title": "Tzancă Uraganu și Adi de la Vâlcea, chemați să dea declarații la Fisc / La ANAF fost convocat și fiul lui Nuțu Cămătaru / Toți trebuie să dea explicații despre averile lor",
-        "link": "https://www.g4media.ro/tzanca-uraganu-si-adi-de-la-valcea-chemati-sa-dea-declaratii-la-fisc-la-anaf-fost-convocat-si-fiul-lui-nutu-camataru-toti-trebuie-sa-dea-explicatii-despre-averile-lor.html"
-      }
-    ],
-    "published_at": 1798039285,
-    "title_hu": "Tzancă Uraganut is behívták a román adóhatósághoz",
-    "lead_hu": "A román adóhatóság, az ANAF a szórakoztatóipari bevételek vizsgálata során Tzancă Uraganut is meghallgatásra idézte. Az ellenőrök egy 25 előadót érintő első körben lehetséges eltéréseket találtak a bevallott és a tényleges jövedelmek között.",
-    "content_hu": "• **ANAF-vizsgálat:** A román adóhatóság országos ellenőrzést indított a szórakoztatóiparban szerzett jövedelmek ügyében; az első szakaszban 25 zenei előadót azonosítottak, akiknél felmerült a bevallott és a tényleges bevételek közötti eltérés lehetősége.\n\n• **Behívott előadók:** Tzancă Uraganut és Adi de la Vâlceát is az ANAF antifraud-részlegéhez idézték. A hivatal bukaresti irodájában megjelent Nuțu Cămătaru fia is.\n\n• **Tzancă nyilatkozata:** Az énekes azt mondta, hogy cégen keresztül dolgozik, és az alkalmi borravalók adózásáról szeretne tájékozódni. Hozzátette, hogy ha fizetési kötelezettsége van, eleget tesz annak.",
-    "title_ro": "Tzancă Uraganu, convocat la ANAF",
-    "lead_ro": "ANAF l-a convocat pe Tzancă Uraganu în cadrul verificărilor privind veniturile din industria divertismentului. În prima etapă, inspectorii au identificat 25 de interpreți în cazul cărora ar putea exista diferențe între veniturile realizate și cele declarate.",
-    "content_ro": "• **Verificările ANAF:** Agenția fiscală din România a început o operațiune națională privind veniturile din industria divertismentului. În prima etapă, au fost identificate 25 de persoane care interpretează muzică și pentru care sunt posibile discrepanțe între veniturile obținute și cele declarate.\n\n• **Persoane convocate:** Tzancă Uraganu și Adi de la Vâlcea au fost chemați la structura Antifraudă a ANAF. La sediul din București s-a prezentat și fiul lui Nuțu Cămătaru.\n\n• **Declarația lui Tzancă Uraganu:** Cântărețul a afirmat că lucrează prin intermediul unei firme și că vrea să afle cum se impozitează bacșișurile ocazionale. El a adăugat că va achita sumele datorate, dacă se constată că are obligații de plată.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 28.0,
-    "top_rank": 120,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_6a765cef1e",
     "tags": [
       "lpf",
@@ -7546,7 +7495,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 121,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7592,7 +7541,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 122,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7638,7 +7587,7 @@
       "wiki_en": "Sorin Grindeanu"
     },
     "importance_score": 28.0,
-    "top_rank": 123,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7684,7 +7633,7 @@
       "wiki_en": "Las Vegas"
     },
     "importance_score": 28.0,
-    "top_rank": 124,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7730,7 +7679,7 @@
       "wiki_en": "Spain"
     },
     "importance_score": 28.0,
-    "top_rank": 125,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7776,7 +7725,7 @@
       "wiki_en": "Kyiv"
     },
     "importance_score": 28.0,
-    "top_rank": 126,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7822,7 +7771,7 @@
       "wiki_en": "Luca Niculescu"
     },
     "importance_score": 28.0,
-    "top_rank": 127,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7864,7 +7813,7 @@
     "lead_ro": "Consiliul Local din Odorheiu Secuiesc a decis, în ultima ședință ordinară a anului, taxele pentru anul următor și mai multe investiții municipale. În sezonul de încălzire, prețul energiei termice va scădea cu 5,7%, iar studenții vor beneficia de abonamente de autobuz cu reducere.",
     "content_ro": "• **Majoritatea taxelor locale vor rămâne neschimbate:** În 2027, taxele nu vor fi majorate, iar indexarea prevăzută de lege se aplică doar unor categorii de vehicule, taxe și amenzi.\n\n• **Energia termică va fi mai ieftină în sezonul de încălzire:** Prețul va scădea cu 5,7% și va fi de 741,73 lei pe megawatt-oră, fără TVA, până la 31 martie.\n\n• **Studenții vor primi o reducere:** Abonamentele locale de autobuz vor avea o reducere de 10%, pentru care s-au alocat 21.500 de lei.\n\n• **Vor fi modernizate rețelele electrice și iluminatul public:** Municipalitatea intenționează să investească aproximativ cinci milioane de lei în zona Széldomb și pe strada Lejtő, cu finanțare prin proiect.\n\n• **Au primit finanțare noi proiecte de reabilitare termică:** Pentru blocurile 1, 3 și 5 de pe strada December 1 și blocul 1A de pe strada Forrás sunt prevăzute investiții de peste 10,8 milioane de lei.\n\n• **Municipalitatea va apela la servicii juridice:** Avocați din exterior vor analiza responsabilitățile pentru neregulile constatate la proiectele PNRR și vor ajuta la soluționarea disputelor contractuale legate de două reabilitări energetice.",
     "importance_score": 28.0,
-    "top_rank": 128,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7910,7 +7859,7 @@
       "wiki_en": "Luca Niculescu"
     },
     "importance_score": 28.0,
-    "top_rank": 129,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7956,7 +7905,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 130,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8002,7 +7951,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 28.0,
-    "top_rank": 131,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8048,7 +7997,7 @@
       "wiki_en": "50 Cent"
     },
     "importance_score": 28.0,
-    "top_rank": 132,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8094,7 +8043,7 @@
       "wiki_en": "Poland"
     },
     "importance_score": 28.0,
-    "top_rank": 133,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8142,7 +8091,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 134,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8184,7 +8133,7 @@
     "lead_ro": "Guvernul australian a aprobat în principiu introducerea rapidă a unor măsuri de protecție pentru parlamentari, după atacul asupra lui Helen Haines. Planul prevede alarme personale, îmbunătățirea securității locuințelor și protejarea sporită a birourilor electorale.",
     "content_ro": "• **Noi măsuri de protecție** Ministrul de stat Don Farrell a anunțat miercuri că guvernul susține, în principiu, aplicarea rapidă a unor măsuri de securitate suplimentare.\n\n• **Alarme și protecția locuințelor** Parlamentarii urmează să primească alarme personale pentru situații de urgență și un nivel de bază de protecție pentru locuințe. Securitatea birourilor electorale va fi, de asemenea, îmbunătățită.\n\n• **Protecție pentru familii și personal** Planul include introducerea sau consolidarea măsurilor de siguranță pentru familiile parlamentarilor și angajații birourilor electorale. În aceeași perioadă, politicienii au semnalat o creștere a amenințărilor cu moartea, a intimidărilor și a abuzurilor.\n\n• **Atacul asupra lui Helen Haines** Deputata independentă a fost lovită de un vehicul în octombrie, în fața biroului său electoral, în apropiere de Melbourne. I-au fost amputate ambele picioare, iar poliția consideră că atacul a fost deliberat.\n\n• **Procedura judiciară** Șoferul, în vârstă de 43 de ani, este acuzat, între altele, de provocarea intenționată de vătămări corporale grave și de agresarea unui oficial public. El se află în arest, iar următoarea înfățișare în instanță este programată pentru februarie.",
     "importance_score": 28.0,
-    "top_rank": 135,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8230,7 +8179,7 @@
       "wiki_en": "Thailand"
     },
     "importance_score": 25.0,
-    "top_rank": 136,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8276,7 +8225,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 25.0,
-    "top_rank": 137,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8323,7 +8272,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 138,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8369,7 +8318,7 @@
       "wiki_en": "Christian Horner"
     },
     "importance_score": 25.0,
-    "top_rank": 139,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8402,7 +8351,7 @@
     "lead_ro": "A marosvásárhelyi önkormányzati képviselő-testület jóváhagyta a 2027-re érvényes helyi adókat és illetékeket. A polgármesteri hivatal eredeti javaslata az inflációs rátával, vagyis 7,3 százalékkal növ…",
     "content_ro": "A marosvásárhelyi önkormányzati képviselő-testület jóváhagyta a 2027-re érvényes helyi adókat és illetékeket. A polgármesteri hivatal eredeti javaslata az inflációs rátával, vagyis 7,3 százalékkal növelte volna …",
     "importance_score": 25.0,
-    "top_rank": 140,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8448,7 +8397,7 @@
       "wiki_en": "Pakistan"
     },
     "importance_score": 25.0,
-    "top_rank": 141,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8494,6 +8443,52 @@
       "wiki_en": "Tokyo"
     },
     "importance_score": 25.0,
+    "top_rank": 141,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_2a128877a1",
+    "tags": [
+      "tzanca-uraganu",
+      "anaf",
+      "adoellenorzes",
+      "manele"
+    ],
+    "fingerprint": "131811419200c03723f5544446e2b76a",
+    "synth_links": [
+      "https://www.digi24.ro/stiri/actualitate/evenimente/tzanca-uraganu-chemat-la-anaf-mai-luam-si-noi-bacsis-cateodata-sa-vedem-cum-se-impoziteaza-4092801",
+      "https://www.g4media.ro/tzanca-uraganu-si-adi-de-la-valcea-chemati-sa-dea-declaratii-la-fisc-la-anaf-fost-convocat-si-fiul-lui-nutu-camataru-toti-trebuie-sa-dea-explicatii-despre-averile-lor.html"
+    ],
+    "category": "Általános",
+    "image": "https://www.g4media.ro/wp-content/uploads/2022/05/FB1A9407.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Tzancă Uraganu, chemat la ANAF: „Mai luăm și noi bacșiș câteodată. Să vedem cum se impozitează”",
+        "link": "https://www.digi24.ro/stiri/actualitate/evenimente/tzanca-uraganu-chemat-la-anaf-mai-luam-si-noi-bacsis-cateodata-sa-vedem-cum-se-impoziteaza-4092801"
+      },
+      {
+        "source": "G4Media",
+        "title": "Tzancă Uraganu și Adi de la Vâlcea, chemați să dea declarații la Fisc / La ANAF fost convocat și fiul lui Nuțu Cămătaru / Toți trebuie să dea explicații despre averile lor",
+        "link": "https://www.g4media.ro/tzanca-uraganu-si-adi-de-la-valcea-chemati-sa-dea-declaratii-la-fisc-la-anaf-fost-convocat-si-fiul-lui-nutu-camataru-toti-trebuie-sa-dea-explicatii-despre-averile-lor.html"
+      }
+    ],
+    "published_at": 1798039285,
+    "title_hu": "Tzancă Uraganut is behívták a román adóhatósághoz",
+    "lead_hu": "A román adóhatóság, az ANAF a szórakoztatóipari bevételek vizsgálata során Tzancă Uraganut is meghallgatásra idézte. Az ellenőrök egy 25 előadót érintő első körben lehetséges eltéréseket találtak a bevallott és a tényleges jövedelmek között.",
+    "content_hu": "• **ANAF-vizsgálat:** A román adóhatóság országos ellenőrzést indított a szórakoztatóiparban szerzett jövedelmek ügyében; az első szakaszban 25 zenei előadót azonosítottak, akiknél felmerült a bevallott és a tényleges bevételek közötti eltérés lehetősége.\n\n• **Behívott előadók:** Tzancă Uraganut és Adi de la Vâlceát is az ANAF antifraud-részlegéhez idézték. A hivatal bukaresti irodájában megjelent Nuțu Cămătaru fia is.\n\n• **Tzancă nyilatkozata:** Az énekes azt mondta, hogy cégen keresztül dolgozik, és az alkalmi borravalók adózásáról szeretne tájékozódni. Hozzátette, hogy ha fizetési kötelezettsége van, eleget tesz annak.",
+    "title_ro": "Tzancă Uraganu, convocat la ANAF",
+    "lead_ro": "ANAF l-a convocat pe Tzancă Uraganu în cadrul verificărilor privind veniturile din industria divertismentului. În prima etapă, inspectorii au identificat 25 de interpreți în cazul cărora ar putea exista diferențe între veniturile realizate și cele declarate.",
+    "content_ro": "• **Verificările ANAF:** Agenția fiscală din România a început o operațiune națională privind veniturile din industria divertismentului. În prima etapă, au fost identificate 25 de persoane care interpretează muzică și pentru care sunt posibile discrepanțe între veniturile obținute și cele declarate.\n\n• **Persoane convocate:** Tzancă Uraganu și Adi de la Vâlcea au fost chemați la structura Antifraudă a ANAF. La sediul din București s-a prezentat și fiul lui Nuțu Cămătaru.\n\n• **Declarația lui Tzancă Uraganu:** Cântărețul a afirmat că lucrează prin intermediul unei firme și că vrea să afle cum se impozitează bacșișurile ocazionale. El a adăugat că va achita sumele datorate, dacă se constată că are obligații de plată.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 23.0,
     "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
@@ -10670,7 +10665,7 @@
       "wiki": "Bázel",
       "wiki_en": "Basel"
     },
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 191,
     "is_top_hero": false,
     "is_top_list": true
@@ -10717,7 +10712,7 @@
       "wiki": "Kijev",
       "wiki_en": "Kyiv"
     },
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 192,
     "is_top_hero": false,
     "is_top_list": true
@@ -11946,6 +11941,56 @@
     "top_rank": 221,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_647aa48609",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33605/23083809/1/335724746-600756148586638-6819892441776629956-n.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Nicuşor Dan, întrebat pentru ce ar protesta în faţa Palatului Cotroceni dacă ar fi un ONG-ist: Soţia îmi spune că, dacă nu ar avea informaţiile pe care i le dau eu, pe anumite chestiuni ar fi tentată să protesteze şi ea",
+        "link": "https://www.news.ro/politic-intern/nicusor-dan-intrebat-ar-protesta-fata-palatului-cotroceni-ar-ong-ist-sotia-imi-spune-ar-avea-informatiile-i-le-dau-anumite-chestiuni-ar-tentata-protesteze-1922401623002026122323083809"
+      }
+    ],
+    "published_at": 1798060560,
+    "title_hu": "Nicuşor Dan, întrebat pentru ce ar protesta în faţa Palatului Cotroceni dacă ar fi un ONG-ist: Soţia îmi spune că, dacă nu ar avea informaţiile pe care i le dau eu, pe anumite chestiuni ar fi tentată să protesteze şi ea",
+    "lead_hu": "Preşedintele Nicuşor Dan a afirmat că partenera sa ar fi tentată să protesteze dacă nu ar avea informaţiile pe care el i le dă pe anumite chestiuni. Nicuşor Dan a precizat că asta înseamnă că are prob...",
+    "content_hu": "Preşedintele Nicuşor Dan a afirmat că partenera sa ar fi tentată să protesteze dacă nu ar avea informaţiile pe care el i le dă pe anumite chestiuni. Nicuşor Dan a precizat că asta înseamnă că are probleme de comunicare.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_3f66f8d568",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/Avocata-Lorette-Luca-despre-Nutu-Camataru-1200x675.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Cancan.ro",
+        "title": "Nuțu Cămătaru i-a ținut morală două ore lui Florin Salam! Avocata Lorette Luca: „Era vorba despre derapajul pe care îl avea consumând…”",
+        "link": "https://www.cancan.ro/nutu-camataru-i-a-tinut-morala-doua-ore-lui-florin-salam-avocata-lorette-luca-era-vorba-despre-derapajul-pe-care-il-avea-consumand-21570534"
+      }
+    ],
+    "published_at": 1798060424,
+    "title_hu": "Nuțu Cămătaru i-a ținut morală două ore lui Florin Salam! Avocata Lorette Luca: „Era vorba despre derapajul pe care îl avea consumând…”",
+    "lead_hu": "Avocata Lorette Luca a făcut declarații surprinzătoare despre relația lui Nuțu Cămătaru cu artiștii din lumea manelelor. În ediția specială „Procesul Cămătarilor”, aceasta a respins acuzațiile privind...",
+    "content_hu": "Avocata Lorette Luca a făcut declarații surprinzătoare despre relația lui Nuțu Cămătaru cu artiștii din lumea manelelor. În ediția specială „Procesul Cămătarilor”, aceasta a respins acuzațiile privind comportamentul violent al interlopului față de cântăreți, de care a fost acuzat în dosarul care l-a dus în spatele gratiilor pentru câteva zile. Lorette Luca a declarat că […]",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_46199d114d",
@@ -30058,34 +30103,6 @@
     "title_ro": "Continuă „telenovela” finalei mici de la Campionatul European de handbal: „Am informat înainte Federația din Ungaria. Altceva voiam!”",
     "lead_ro": "Ole Gustav Gjekstad, selecționerul Norvegiei, a explicat că nu a încercat în nicio clipă să obțină medaliile de bronz de la Campionatul European la „masa verde”. Echipa lui a fost învinsă de Ungaria, …",
     "content_ro": "Ole Gustav Gjekstad, selecționerul Norvegiei, a explicat că nu a încercat în nicio clipă să obțină medaliile de bronz de la Campionatul European la „masa verde”. Echipa lui a fost învinsă de Ungaria, scor 38-41, după prelungiri. Norvegia a depus o contestație după terminarea finalei mici de la Campionatul European. Plângerea a avut la bază o fază controversată petrecută în ultimele secunde ale timpului regulamentar, la scorul de 32-32. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_1ad70ad31a",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://s.rfi.fr/media/display/c09965e4-fc7f-11f1-a7ee-dda51d11c6f2/w:1024/p:16x9/Andy-Burnham-Keir-Starmer.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "RFI România",
-        "title": "Anul 2026 în UK: Căderea premierului Keir Starmer, ascensiunea lui Andy Burnham",
-        "link": "https://www.rfi.fr/ro/europa/20261222-anul-2026-%C3%AEn-uk-c%C4%83derea-premierului-keir-starmer-ascensiunea-lui-andy-burnham"
-      }
-    ],
-    "published_at": 1797974231,
-    "title_hu": "Anul 2026 în UK: Căderea premierului Keir Starmer, ascensiunea lui Andy Burnham",
-    "lead_hu": "În Marea Britanie, anul 2026 a fost marcat de demisia după doar doi ani de mandat a prim ministrului și liderului Partidului Laburist, Keir Starmer. El a fost înlocuit de fostul primar al zonei metrop…",
-    "content_hu": "În Marea Britanie, anul 2026 a fost marcat de demisia după doar doi ani de mandat a prim ministrului și liderului Partidului Laburist, Keir Starmer. El a fost înlocuit de fostul primar al zonei metropolitane Manchester, Andy Burnham, care a cunoscut o ascensiune meteorică, dar s-a izbit rapid de contactul cu realitatea politică și pierderea rapidă de popularitate.",
-    "title_ro": "Anul 2026 în UK: Căderea premierului Keir Starmer, ascensiunea lui Andy Burnham",
-    "lead_ro": "În Marea Britanie, anul 2026 a fost marcat de demisia după doar doi ani de mandat a prim ministrului și liderului Partidului Laburist, Keir Starmer. El a fost înlocuit de fostul primar al zonei metrop…",
-    "content_ro": "În Marea Britanie, anul 2026 a fost marcat de demisia după doar doi ani de mandat a prim ministrului și liderului Partidului Laburist, Keir Starmer. El a fost înlocuit de fostul primar al zonei metropolitane Manchester, Andy Burnham, care a cunoscut o ascensiune meteorică, dar s-a izbit rapid de contactul cu realitatea politică și pierderea rapidă de popularitate.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
