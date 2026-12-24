@@ -853,7 +853,7 @@
     "title_ro": "Cel puțin 14 morți în atacurile rusești înaintea armistițiului de Crăciun",
     "lead_ro": "La Kiev au fost raportate șase decese și cel puțin 30 de persoane rănite după atacurile rusești, un bilanț mai ridicat decât cel anunțat anterior. Sediul Comitetului Internațional al Crucii Roșii din capitală a fost cuprins de flăcări cu câteva ore înainte de începerea armistițiului de Crăciun.",
     "content_ro": "• **Cel puțin 14 persoane au murit:** Cele mai recente informații din Kiev indică șase decese și cel puțin 30 de răniți, printre care doi copii. În Zaporijjia au murit șapte persoane, inclusiv un copil, iar în regiunea Dnipropetrovsk a decedat o femeie de 58 de ani. Datele anterioare despre Kiev menționau două decese și 18 răniți.\n\n• **Incendiu la sediul Crucii Roșii din Kiev:** Resturi de dronă căzute au declanșat focul într-o clădire administrativă cu două etaje, aflată în centrul capitalei. Imobilul, cu o suprafață de aproximativ 800 de metri pătrați, a suferit avarii grave, iar elementele din lemn au favorizat extinderea rapidă a incendiului. Mașinile parcate în apropiere au îngreunat accesul pompierilor, astfel că trecătorii le-au mutat. Comitetul Internațional al Crucii Roșii a anunțat că o persoană a fost rănită ușor; angajații organizației s-au adăpostit și nu au fost răniți.\n\n• **Pagube raportate și în Zaporijjia și Kiev:** În Zaporijjia, atacurile desfășurate timp de aproape trei ore au avariat două clădiri rezidențiale, un magazin, cinci vehicule și un sediu al Crucii Roșii. Cel puțin cinci persoane au fost rănite, inclusiv o fată de 13 ani. La Kiev au fost afectate locuințe și alte obiective de infrastructură. Peste 330.000 de gospodării au rămas fără electricitate, alimentarea cu energie, căldură și apă a fost perturbată în zonele de pe malul stâng, iar troleibuzele au fost oprite.\n\n• **Condamnări după lovirea sediului umanitar:** Ministrul ucrainean de externe, Andrii Sîbiha, a declarat că imobilul organizației din Kiev a fost grav avariat. Președinta Comitetului Internațional al Crucii Roșii a subliniat obligația de a proteja civilii și infrastructura civilă. Președintele francez Emmanuel Macron a criticat, de asemenea, atacul, care s-a produs cu doar câteva ore înainte de armistițiul de Crăciun.\n\n• **Atacurile au precedat încetarea focului:** Armistițiul de Crăciun, cu o durată de 48 de ore, urma să înceapă miercuri la ora 21:01 GMT. Volodimir Zelenski descrisese anterior atacurile drept acte de cruzime îndreptate împotriva vieților omenești. Ministerul rus al Apărării a susținut că în cursul nopții a doborât 852 de drone ucrainene, dintre care aproximativ 50 în zona Moscovei.",
-    "importance_score": 123.0,
+    "importance_score": 120.0,
     "top_rank": 5,
     "is_top_hero": false,
     "is_top_list": true
@@ -1979,6 +1979,59 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_0c193dfafd",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "https://www.presasm.ro/uploads/2023/12/meteo-craciun-satu-mare.jpg",
+    "is_synthesized": false,
+    "sources_count": 6,
+    "sources": [
+      {
+        "source": "PresaSM (Szatmár)",
+        "title": "Vreme schimbătoare de Crăciun la Satu Mare. Ce temperaturi anunță meteorologii pentru următoarele zile",
+        "link": "https://www.presasm.ro/vreme-schimbatoare-de-craciun-la-satu-mare-ce-temperaturi-anunta-meteorologii-pentru-urmatoarele/54969"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Vreme ploioasă de Crăciun în sudul și estul țării. Meteorologii anunță ninsori la munte",
+        "link": "https://www.mediafax.ro/social/vreme-ploioasa-de-craciun-in-sudul-si-estul-tarii-meteorologii-anunta-ninsori-la-munte-23865209"
+      },
+      {
+        "source": "Digi24",
+        "title": "Meteorologii au emis o informare de ploi, viscol și ninsori. Unde se va depune strat nou de zăpadă",
+        "link": "https://www.digi24.ro/meteo/meteorologii-au-emis-o-informare-de-ploi-viscol-si-ninsori-unde-se-va-depune-strat-nou-de-zapada-4093377"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "ANM anunță ploi, ninsori și viscol de Crăciun în aproape toată țara. Ce zone vor fi afectate de vremea rea până sâmbătă",
+        "link": "https://stirileprotv.ro/stiri/vremea/anm-anunta-ploi-ninsori-si-viscol-de-craciun-in-aproape-toata-tara-ce-zone-vor-fi-afectate-de-vremea-rea-pana-sambata.html"
+      },
+      {
+        "source": "Maszol",
+        "title": "Eső, havas eső, hófúvás – erre lehet számítani szombat estig",
+        "link": "https://maszol.ro/belfold/Eso-havas-eso-hofuvas-erre-lehet-szamitnai-szombat-estig"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "ANM anunță ploi, lapoviță și ninsori până pe 26 decembrie; la munte, vântul poate ajunge la 70 km/h",
+        "link": "https://www.sfin.ro/ploi-ninsori-craciun-anm/"
+      }
+    ],
+    "published_at": 1798093560,
+    "title_hu": "Vreme schimbătoare de Crăciun la Szatmárnémeti. Ce temperaturi anunță meteorologii pentru următoarele zile",
+    "lead_hu": "Sătmărenii vor avea parte de un Crăciun cu temperaturi mai degrabă specifice unei toamne târzii decât mijlocului iernii. Potrivit prognozei, astăzi sunt așteptate înnorări și posibile averse, iar în z…",
+    "content_hu": "Sătmărenii vor avea parte de un Crăciun cu temperaturi mai degrabă specifice unei toamne târzii decât mijlocului iernii. Potrivit prognozei, astăzi sunt așteptate înnorări și posibile averse, iar în zilele următoare vremea va deveni ceva mai plăcută, cu perioa…",
+    "title_ro": "Vreme schimbătoare de Crăciun la Satu Mare. Ce temperaturi anunță meteorologii pentru următoarele zile",
+    "lead_ro": "Sătmărenii vor avea parte de un Crăciun cu temperaturi mai degrabă specifice unei toamne târzii decât mijlocului iernii. Potrivit prognozei, astăzi sunt așteptate înnorări și posibile averse, iar în z…",
+    "content_ro": "Sătmărenii vor avea parte de un Crăciun cu temperaturi mai degrabă specifice unei toamne târzii decât mijlocului iernii. Potrivit prognozei, astăzi sunt așteptate înnorări și posibile averse, iar în zilele următoare vremea va deveni ceva mai plăcută, cu perioa…",
+    "importance_score": 75.0,
+    "top_rank": 20,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_69f4253eab",
     "tags": [
       "nicusor-dan",
@@ -2050,7 +2103,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 70.0,
-    "top_rank": 20,
+    "top_rank": 21,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2128,7 +2181,7 @@
       "wiki_en": ""
     },
     "importance_score": 70.0,
-    "top_rank": 21,
+    "top_rank": 22,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2204,7 +2257,7 @@
       "wiki_en": ""
     },
     "importance_score": 70.0,
-    "top_rank": 22,
+    "top_rank": 23,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2274,7 +2327,7 @@
       "wiki_en": "Nicolae Ceaușescu"
     },
     "importance_score": 68.0,
-    "top_rank": 23,
+    "top_rank": 24,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2337,54 +2390,6 @@
       "wiki": "Cristiano Ronaldo",
       "wiki_en": "Cristiano Ronaldo"
     },
-    "importance_score": 65.0,
-    "top_rank": 24,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_0c193dfafd",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "https://www.presasm.ro/uploads/2023/12/meteo-craciun-satu-mare.jpg",
-    "is_synthesized": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "PresaSM (Szatmár)",
-        "title": "Vreme schimbătoare de Crăciun la Satu Mare. Ce temperaturi anunță meteorologii pentru următoarele zile",
-        "link": "https://www.presasm.ro/vreme-schimbatoare-de-craciun-la-satu-mare-ce-temperaturi-anunta-meteorologii-pentru-urmatoarele/54969"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Vreme ploioasă de Crăciun în sudul și estul țării. Meteorologii anunță ninsori la munte",
-        "link": "https://www.mediafax.ro/social/vreme-ploioasa-de-craciun-in-sudul-si-estul-tarii-meteorologii-anunta-ninsori-la-munte-23865209"
-      },
-      {
-        "source": "Digi24",
-        "title": "Meteorologii au emis o informare de ploi, viscol și ninsori. Unde se va depune strat nou de zăpadă",
-        "link": "https://www.digi24.ro/meteo/meteorologii-au-emis-o-informare-de-ploi-viscol-si-ninsori-unde-se-va-depune-strat-nou-de-zapada-4093377"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "ANM anunță ploi, ninsori și viscol de Crăciun în aproape toată țara. Ce zone vor fi afectate de vremea rea până sâmbătă",
-        "link": "https://stirileprotv.ro/stiri/vremea/anm-anunta-ploi-ninsori-si-viscol-de-craciun-in-aproape-toata-tara-ce-zone-vor-fi-afectate-de-vremea-rea-pana-sambata.html"
-      },
-      {
-        "source": "Maszol",
-        "title": "Eső, havas eső, hófúvás – erre lehet számítani szombat estig",
-        "link": "https://maszol.ro/belfold/Eso-havas-eso-hofuvas-erre-lehet-szamitnai-szombat-estig"
-      }
-    ],
-    "published_at": 1798093560,
-    "title_hu": "Vreme schimbătoare de Crăciun la Szatmárnémeti. Ce temperaturi anunță meteorologii pentru următoarele zile",
-    "lead_hu": "Sătmărenii vor avea parte de un Crăciun cu temperaturi mai degrabă specifice unei toamne târzii decât mijlocului iernii. Potrivit prognozei, astăzi sunt așteptate înnorări și posibile averse, iar în z…",
-    "content_hu": "Sătmărenii vor avea parte de un Crăciun cu temperaturi mai degrabă specifice unei toamne târzii decât mijlocului iernii. Potrivit prognozei, astăzi sunt așteptate înnorări și posibile averse, iar în zilele următoare vremea va deveni ceva mai plăcută, cu perioa…",
-    "title_ro": "Vreme schimbătoare de Crăciun la Satu Mare. Ce temperaturi anunță meteorologii pentru următoarele zile",
-    "lead_ro": "Sătmărenii vor avea parte de un Crăciun cu temperaturi mai degrabă specifice unei toamne târzii decât mijlocului iernii. Potrivit prognozei, astăzi sunt așteptate înnorări și posibile averse, iar în z…",
-    "content_ro": "Sătmărenii vor avea parte de un Crăciun cu temperaturi mai degrabă specifice unei toamne târzii decât mijlocului iernii. Potrivit prognozei, astăzi sunt așteptate înnorări și posibile averse, iar în zilele următoare vremea va deveni ceva mai plăcută, cu perioa…",
     "importance_score": 65.0,
     "top_rank": 25,
     "is_top_hero": false,
@@ -3900,38 +3905,35 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_2372c4c89a",
+    "group_id": "group_551e1721d8",
     "tags": [
-      "politika"
+      "altalanos"
     ],
-    "category": "Politika",
-    "image": "http://i0.1616.ro/media/2/2701/40846/23084734/1/bani-lei.jpg?width=800",
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33613/23084865/1/screenshot-2026-09-02-130600.png?width=800",
     "is_synthesized": false,
     "sources_count": 3,
     "sources": [
       {
         "source": "News.ro",
-        "title": "ANOSR cere preşedintelui Nicuşor Dan să trimită legea bugetului pentru reexaminare în Parlament: Finanţarea educaţiei şi cercetării, ignorată din nou.",
-        "link": "https://www.news.ro/edu-news/anosr-cere-presedintelui-nicusor-dan-sa-trimita-legea-bugetului-pentru-reexaminare-in-parlament-finantarea-educatiei-si-cercetarii-ignorata-din-nou-1922404424392026120923084734"
+        "title": "Ministrul Proiectelor Europene, Mihai Alexandru Ghigiu: Investiţia de 50 de milioane de euro din fonduri europene în campusul dedicat tinerilor de la Pantelimon va fi inaugurată, în 2028",
+        "link": "https://www.news.ro/economic/ministrul-proiectelor-europene-mihai-alexandru-ghigiu-investitia-de-50-de-milioane-de-euro-din-fonduri-europene-in-campusul-dedicat-tinerilor-de-la-pantelimon-va-fi-inaugurata-in-2028-1922411824122026121023084865"
       },
       {
-        "source": "ProTV Stiri",
-        "title": "ANOSR îi cere lui Nicușor Dan să retrimită bugetul în Parlament: Finanțarea educației și cercetării, ignorată din nou",
-        "link": "https://stirileprotv.ro/educatie/anosr-ii-cere-lui-nicusor-dan-sa-retrimita-bugetul-in-parlament-finantarea-educatiei-si-cercetarii-ignorata-din-nou.html"
+        "source": "News.ro",
+        "title": "Ministrul Proiectelor Europene, Mihai Alexandru Ghigiu: Investiţia de 50 de milioane de euro din fonduri europene în campusul dedicat tinerilor de la Pantelimon va fi inaugurată, în 2028",
+        "link": "https://www.news.ro/economic/ministrul-proiectelor-europene-mihai-alexandru-ghigiu-investitia-de-50-de-milioane-de-euro-din-fonduri-europene-in-campusul-dedicat-tinerilor-de-la-pantelimon-va-fi-inaugurata-in-2028-1922401824002026121023084865"
       },
       {
         "source": "Săptămâna Financiară",
-        "title": "ANOSR critică bugetul pentru 2027: bursele studenților scad cu 11,55%, iar finanțarea educației și cercetării se reduce",
-        "link": "https://www.sfin.ro/buget-educatie-2027-anosr/"
+        "title": "Campusul pentru tineri din Pantelimon, investiție europeană de 50 de milioane de euro, va fi inaugurat în 2028",
+        "link": "https://www.sfin.ro/campus-pentru-tineri-pantelimon/"
       }
     ],
-    "published_at": 1798098279,
-    "title_hu": "ANOSR cere preşedintelui Nicuşor Dan să trimită legea bugetului pentru reexaminare în Parlament: Finanţarea educaţiei şi cercetării, ignorată din nou.",
-    "lead_hu": "Alianţa Naţională a Organizaţiilor Studenţeşti din România (ANOSR) cere preşedintelui Nicuşor Dan să retrimită în Parlament pentru reexaminare legea bugetului, apreciind că sumele alocate educaţiei şi…",
-    "content_hu": "Alianţa Naţională a Organizaţiilor Studenţeşti din România (ANOSR) cere preşedintelui Nicuşor Dan să retrimită în Parlament pentru reexaminare legea bugetului, apreciind că sumele alocate educaţiei şi cercetării sunt insufiente.",
-    "title_ro": "ANOSR cere preşedintelui Nicuşor Dan să trimită legea bugetului pentru reexaminare în Parlament: Finanţarea educaţiei şi cercetării, ignorată din nou.",
-    "lead_ro": "Alianţa Naţională a Organizaţiilor Studenţeşti din România (ANOSR) cere preşedintelui Nicuşor Dan să retrimită în Parlament pentru reexaminare legea bugetului, apreciind că sumele alocate educaţiei şi…",
-    "content_ro": "Alianţa Naţională a Organizaţiilor Studenţeşti din România (ANOSR) cere preşedintelui Nicuşor Dan să retrimită în Parlament pentru reexaminare legea bugetului, apreciind că sumele alocate educaţiei şi cercetării sunt insufiente.",
+    "published_at": 1798100292,
+    "title_hu": "Ministrul Proiectelor Europene, Mihai Alexandru Ghigiu: Investiţia de 50 de milioane de euro din fonduri europene în campusul dedicat tinerilor de la Pantelimon va fi inaugurată, în 2028",
+    "lead_hu": "Ministrul Proiectelor Europene, Mihai Alexandru Ghigiu, anunţă că investiţia de 50 de milioane de euro din fonduri europene în campusul dedicat tinerilor, în special cei din comunităţile mai puţin fav...",
+    "content_hu": "Ministrul Proiectelor Europene, Mihai Alexandru Ghigiu, anunţă că investiţia de 50 de milioane de euro din fonduri europene în campusul dedicat tinerilor, în special cei din comunităţile mai puţin favorizate, aflată în curs de construcţie în oraşul Pantelimon din judeţul Ilfov, urmează să fie finalizată în 2028. Campusul se întinde pe 10 hectare, iar centrul de actiivtăţi - unde tinerii vor avea acces la noi oportunităţi de învăţare şi de dezvoltare civică - va avea o suprafaţă de 100 000 metri pătraţi. De asemenea, în campus tinerii vor mai avea la dispoziţie un teren de sport, precum o pistă de alergare omologată pentru competiţii internaţionale. În acelaşi timp, aici va exista şi un parc fotovoltaic care va asigura sustenabilitatea proiectului.",
     "importance_score": 45.0,
     "top_rank": 50,
     "is_top_hero": false,
@@ -5244,36 +5246,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_551e1721d8",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33613/23084865/1/screenshot-2026-09-02-130600.png?width=800",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Ministrul Proiectelor Europene, Mihai Alexandru Ghigiu: Investiţia de 50 de milioane de euro din fonduri europene în campusul dedicat tinerilor de la Pantelimon va fi inaugurată, în 2028",
-        "link": "https://www.news.ro/economic/ministrul-proiectelor-europene-mihai-alexandru-ghigiu-investitia-de-50-de-milioane-de-euro-din-fonduri-europene-in-campusul-dedicat-tinerilor-de-la-pantelimon-va-fi-inaugurata-in-2028-1922411824122026121023084865"
-      },
-      {
-        "source": "News.ro",
-        "title": "Ministrul Proiectelor Europene, Mihai Alexandru Ghigiu: Investiţia de 50 de milioane de euro din fonduri europene în campusul dedicat tinerilor de la Pantelimon va fi inaugurată, în 2028",
-        "link": "https://www.news.ro/economic/ministrul-proiectelor-europene-mihai-alexandru-ghigiu-investitia-de-50-de-milioane-de-euro-din-fonduri-europene-in-campusul-dedicat-tinerilor-de-la-pantelimon-va-fi-inaugurata-in-2028-1922401824002026121023084865"
-      }
-    ],
-    "published_at": 1798100292,
-    "title_hu": "Ministrul Proiectelor Europene, Mihai Alexandru Ghigiu: Investiţia de 50 de milioane de euro din fonduri europene în campusul dedicat tinerilor de la Pantelimon va fi inaugurată, în 2028",
-    "lead_hu": "Ministrul Proiectelor Europene, Mihai Alexandru Ghigiu, anunţă că investiţia de 50 de milioane de euro din fonduri europene în campusul dedicat tinerilor, în special cei din comunităţile mai puţin fav...",
-    "content_hu": "Ministrul Proiectelor Europene, Mihai Alexandru Ghigiu, anunţă că investiţia de 50 de milioane de euro din fonduri europene în campusul dedicat tinerilor, în special cei din comunităţile mai puţin favorizate, aflată în curs de construcţie în oraşul Pantelimon din judeţul Ilfov, urmează să fie finalizată în 2028. Campusul se întinde pe 10 hectare, iar centrul de actiivtăţi - unde tinerii vor avea acces la noi oportunităţi de învăţare şi de dezvoltare civică - va avea o suprafaţă de 100 000 metri pătraţi. De asemenea, în campus tinerii vor mai avea la dispoziţie un teren de sport, precum o pistă de alergare omologată pentru competiţii internaţionale. În acelaşi timp, aici va exista şi un parc fotovoltaic care va asigura sustenabilitatea proiectului.",
-    "importance_score": 35.0,
-    "top_rank": 75,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_797219e4cd",
     "tags": [
       "romania",
@@ -5311,7 +5283,7 @@
     "lead_ro": "Un indice internațional care compară 162 de state în funcție de pregătirea pentru o criză ipotetică generată de inteligența artificială plasează România pe poziția 129. Scorul total al țării este de 63,3 din 100.",
     "content_ro": "• **Poziția României** Țara se află pe locul 129, după Mongolia, clasată pe 128, și înaintea Japoniei, de pe poziția 130.\n\n• **Scorurile pe componente** România a acumulat 63,3 puncte în total: 58,1 pentru etapa de atac, 48,7 pentru apărare și 77,7 pentru supraviețuire.\n\n• **Metodologia clasamentului** Agenția ABCD din Berlin a evaluat 162 de state folosind 15 indicatori, organizați în trei domenii: atac, apărare și supraviețuire.\n\n• **Comparația internațională** Ungaria ocupă locul 17, Republica Moldova se află pe 26, Bulgaria pe 48, iar Grecia pe 53. Primele cinci poziții revin Insulelor Solomon, Papua Noua Guinee, Cehiei, Islandei și Noii Zeelande; China se află pe ultima poziție.\n\n• **Limitele evaluării** Rezultatul descrie poziția inițială a statelor într-un scenariu ipotetic. Analiza este o simulare și nu estimează nici probabilitatea unei asemenea crize, nici șansele reale de supraviețuire ale populației.",
     "importance_score": 35.0,
-    "top_rank": 76,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5357,7 +5329,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 77,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5404,7 +5376,7 @@
       "wiki_en": "Cristian Mungiu"
     },
     "importance_score": 35.0,
-    "top_rank": 78,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5450,7 +5422,7 @@
       "wiki_en": "Eugenia of Rome"
     },
     "importance_score": 35.0,
-    "top_rank": 79,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5496,7 +5468,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 80,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5542,7 +5514,7 @@
       "wiki_en": "Târgu Mureș"
     },
     "importance_score": 35.0,
-    "top_rank": 81,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5588,7 +5560,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 82,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5634,7 +5606,7 @@
       "wiki_en": "Santa Claus"
     },
     "importance_score": 35.0,
-    "top_rank": 83,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5680,7 +5652,7 @@
       "wiki_en": "CSM București"
     },
     "importance_score": 35.0,
-    "top_rank": 84,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5726,7 +5698,7 @@
       "wiki_en": "LeBron James"
     },
     "importance_score": 35.0,
-    "top_rank": 85,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5772,7 +5744,7 @@
       "wiki_en": "Cluj-Napoca"
     },
     "importance_score": 35.0,
-    "top_rank": 86,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5805,7 +5777,7 @@
     "lead_ro": "Post-ul Primăria Ceuașu de Câmpie: „Crăciun Fericit și un An Nou cu bucurii!” apare prima dată în Zi de Zi.",
     "content_ro": "Post-ul Primăria Ceuașu de Câmpie: „Crăciun Fericit și un An Nou cu bucurii!” apare prima dată în Zi de Zi.",
     "importance_score": 35.0,
-    "top_rank": 87,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5848,7 +5820,7 @@
     "lead_ro": "Nouă spitale pentru adulți și copii din București vor asigura asistența medicală de urgență între 25 și 27 decembrie. Serviciul de ambulanță va funcționa după programul obișnuit, iar pentru urgențe poate fi apelat numărul 112.",
     "content_ro": "• **Asistență de urgență** Între 25 și 27 decembrie, nouă spitale din București vor primi pacienți în regim de urgență: Floreasca, Spitalul Universitar, Sfântul Pantelimon, Sfântul Ioan, Bagdasar-Arseni, Spitalul de Chirurgie Plastică, Reparatorie și Arsuri, Spitalul Clinic de Urgențe Oftalmologice, precum și spitalele de copii Grigore Alexandrescu și M.S. Curie.\n\n• **Serviciul de ambulanță** Serviciul de Ambulanță București-Ilfov va funcționa după programul normal; pentru urgențe poate fi apelat numărul 112.\n\n• **Serviciu de gardă** Direcția de Sănătate Publică București va asigura permanență telefonică la numerele 0747 165 471 și 0722 659 492.",
     "importance_score": 35.0,
-    "top_rank": 88,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5894,7 +5866,7 @@
       "wiki_en": "Sibiu"
     },
     "importance_score": 35.0,
-    "top_rank": 89,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5926,6 +5898,39 @@
     "title_ro": "100 Cele mai valoroase companii din România 2026: 11 - Unicredit Bank",
     "lead_ro": "Evaluarea UniCredit Bank SA a urcat cu 8% în lei (şi 2,3% în euro) într-un an, de la 16,7 mld. lei la circa 18 mld. lei (3,359 mil. euro). Banca face parte din grupul italian UniCredit, care şi-a exti…",
     "content_ro": "Evaluarea UniCredit Bank SA a urcat cu 8% în lei (şi 2,3% în euro) într-un an, de la 16,7 mld. lei la circa 18 mld. lei (3,359 mil. euro). Banca face parte din grupul italian UniCredit, care şi-a extins semnificativ prezenţa pe piaţa locală prin preluarea Alpha Bank România.",
+    "importance_score": 35.0,
+    "top_rank": 89,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_09869b5910",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "https://www.presasm.ro/uploads/2026/12/Mesaj-Cr--ciun-deputat-Mircea-Govor.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "PresaSM (Szatmár)",
+        "title": "Deputatul Mircea Govor, mesaj de Crăciun pentru sătmăreni: „Sănătate, bucurie și prosperitate”",
+        "link": "https://www.presasm.ro/deputatul-mircea-govor-mesaj-de-craciun-pentru-satmareni-sanatate-bucurie-si-prosperitate/54970"
+      },
+      {
+        "source": "PresaSM (Szatmár)",
+        "title": "Mesaj de Crăciun din partea consilierului județean Neculai Avorniciți: Sărbători cu pace, sănătate și bucurie!",
+        "link": "https://www.presasm.ro/mesaj-de-craciun-din-partea-consilierului-judetean-neculai-avorniciti-sarbatori-cu-pace-sanatate-si/54977"
+      }
+    ],
+    "published_at": 1798095240,
+    "title_hu": "Deputatul Mircea Govor, mesaj de Crăciun pentru sătmăreni: „Sănătate, bucurie și prosperitate”",
+    "lead_hu": "Deputatul PSD de Szatmárnémeti, Mircea Govor, a transmis un mesaj cu ocazia sărbătorilor de iarnă, adresându-le sătmărenilor urări de sănătate, bucurie și prosperitate. Parlamentarul le-a dorit tuturo…",
+    "content_hu": "Deputatul PSD de Szatmárnémeti, Mircea Govor, a transmis un mesaj cu ocazia sărbătorilor de iarnă, adresându-le sătmărenilor urări de sănătate, bucurie și prosperitate. Parlamentarul le-a dorit tuturor un Crăciun fericit și un An Nou cu împliniri. „În spiritul săr…",
+    "title_ro": "Deputatul Mircea Govor, mesaj de Crăciun pentru sătmăreni: „Sănătate, bucurie și prosperitate”",
+    "lead_ro": "Deputatul PSD de Szatmárnémeti, Mircea Govor, a transmis un mesaj cu ocazia sărbătorilor de iarnă, adresându-le sătmărenilor urări de sănătate, bucurie și prosperitate. Parlamentarul le-a dorit tuturo…",
+    "content_ro": "Deputatul PSD de Szatmárnémeti, Mircea Govor, a transmis un mesaj cu ocazia sărbătorilor de iarnă, adresându-le sătmărenilor urări de sănătate, bucurie și prosperitate. Parlamentarul le-a dorit tuturor un Crăciun fericit și un An Nou cu împliniri. „În spiritul săr…",
     "importance_score": 35.0,
     "top_rank": 90,
     "is_top_hero": false,
@@ -9818,6 +9823,72 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_8d4a347a8e",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/22467/23315570/1/dn-agrar-ferma.jpg?width=700",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "DN Agrar şi-a redus cu 21% estimarea de profit net pentru 2026, la 30 mil. lei, pe fondul presiunii asupra preţului laptelui şi al creşterii costurilor operaţionale",
+        "link": "https://www.zf.ro/burse-fonduri-mutuale/dn-agrar-si-a-redus-cu-21-estimarea-de-profit-net-pentru-2026-la-30-mil-lei-pe-fondul-presiunii-asupra-pretului-laptelui-si-al-cresterii-costurilor-operationale-23315570"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "DN Agrar își revizuiește în jos estimările pentru 2026: afaceri -5%, profit net -21%; redresare a laptelui în 2027",
+        "link": "https://www.sfin.ro/estimari-dn-agrar-2026/"
+      }
+    ],
+    "published_at": 1798045231,
+    "title_hu": "DN Agrar şi-a redus cu 21% estimarea de profit net pentru 2026, la 30 mil. lei, pe fondul presiunii asupra preţului laptelui şi al creşterii costurilor operaţionale",
+    "lead_hu": "",
+    "content_hu": "",
+    "title_ro": "DN Agrar şi-a redus cu 21% estimarea de profit net pentru 2026, la 30 mil. lei, pe fondul presiunii asupra preţului laptelui şi al creşterii costurilor operaţionale",
+    "lead_ro": "",
+    "content_ro": "",
+    "importance_score": 20.0,
+    "top_rank": 177,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_2b6cf800ab",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/Autostrada-A8-Tronson-2-Targu-Frumos-Letcani-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "A8 Moțca–Iași–Ungheni primește 2,56 miliarde de euro prin SAFE, dar trei loturi sunt blocate în instanță",
+        "link": "https://www.sfin.ro/finantare-safe-a8/"
+      },
+      {
+        "source": "News.ro",
+        "title": "CNIR: Autostrada A8 Târgu Neamţ–Iaşi–Ungheni primeşte 2,56 miliarde euro din programul SAFE/ Alocarea se completează cu maximum 30% din bugetul de stat",
+        "link": "https://www.news.ro/economic/cnir-autostrada-a8-targu-neamt-iasi-ungheni-primeste-2-56-miliarde-euro-din-programul-safe-alocarea-se-completeaza-cu-maximum-30-din-bugetul-de-stat-1922405624442026121023084928"
+      }
+    ],
+    "published_at": 1798041450,
+    "title_hu": "A8 Moțca–Iași–Ungheni primește 2,56 miliarde de euro prin SAFE, dar trei loturi sunt blocate în instanță",
+    "lead_hu": "Autostrada A8 are finanțare SAFE de 2,56 miliarde de euro, însă trei dintre cele patru loturi sunt afectate de contestații și procese.",
+    "content_hu": "Autostrada A8 are finanțare SAFE de 2,56 miliarde de euro, însă trei dintre cele patru loturi sunt afectate de contestații și procese.",
+    "title_ro": "A8 Moțca–Iași–Ungheni primește 2,56 miliarde de euro prin SAFE, dar trei loturi sunt blocate în instanță",
+    "lead_ro": "Autostrada A8 are finanțare SAFE de 2,56 miliarde de euro, însă trei dintre cele patru loturi sunt afectate de contestații și procese.",
+    "content_ro": "Autostrada A8 are finanțare SAFE de 2,56 miliarde de euro, însă trei dintre cele patru loturi sunt afectate de contestații și procese.",
+    "importance_score": 20.0,
+    "top_rank": 178,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_e63390ab3d",
     "tags": [
       "altalanos"
@@ -9846,7 +9917,7 @@
     "lead_ro": "Povara ajustărilor bugetare este transferată din nou asupra angajaților, prin salarii înghețate, drepturi restrânse și servicii publice subfinanțate, avertizează reprezentanții CNSLR-Frăția.",
     "content_ro": "Povara ajustărilor bugetare este transferată din nou asupra angajaților, prin salarii înghețate, drepturi restrânse și servicii publice subfinanțate, avertizează reprezentanții CNSLR-Frăția.",
     "importance_score": 20.0,
-    "top_rank": 177,
+    "top_rank": 179,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9892,7 +9963,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 178,
+    "top_rank": 180,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9939,7 +10010,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 179,
+    "top_rank": 181,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9986,7 +10057,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 180,
+    "top_rank": 182,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10032,7 +10103,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 181,
+    "top_rank": 183,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10078,7 +10149,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 182,
+    "top_rank": 184,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10124,7 +10195,7 @@
       "wiki_en": "Belgium"
     },
     "importance_score": 20.0,
-    "top_rank": 183,
+    "top_rank": 185,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10170,7 +10241,7 @@
       "wiki_en": "North Korea"
     },
     "importance_score": 20.0,
-    "top_rank": 184,
+    "top_rank": 186,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10216,7 +10287,7 @@
       "wiki_en": "Munich Airport"
     },
     "importance_score": 20.0,
-    "top_rank": 185,
+    "top_rank": 187,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10249,7 +10320,7 @@
     "lead_ro": "Două persoane au murit într-un incendiu într-o cameră de serviciu, la ultimul etaj al unui imobil situat în arondismentul al XVI-lea, la Paris, în noaptea de luni spre marţi, anunţă miercuri o sursă d…",
     "content_ro": "Două persoane au murit într-un incendiu într-o cameră de serviciu, la ultimul etaj al unui imobil situat în arondismentul al XVI-lea, la Paris, în noaptea de luni spre marţi, anunţă miercuri o sursă din cadrul poliţiei şi pompierii, care confirmă informaţii publicate de Le Parisien, relatează AFP.",
     "importance_score": 20.0,
-    "top_rank": 186,
+    "top_rank": 188,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10295,7 +10366,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 187,
+    "top_rank": 189,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10341,7 +10412,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 188,
+    "top_rank": 190,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10391,7 +10462,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 189,
+    "top_rank": 191,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10445,7 +10516,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 190,
+    "top_rank": 192,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10491,7 +10562,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 191,
+    "top_rank": 193,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10537,7 +10608,7 @@
       "wiki_en": "Ploiești"
     },
     "importance_score": 20.0,
-    "top_rank": 192,
+    "top_rank": 194,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10583,7 +10654,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 193,
+    "top_rank": 195,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10629,7 +10700,7 @@
       "wiki_en": "Quincy Promes"
     },
     "importance_score": 20.0,
-    "top_rank": 194,
+    "top_rank": 196,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10675,7 +10746,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 195,
+    "top_rank": 197,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10705,7 +10776,7 @@
     "lead_hu": "",
     "content_hu": "",
     "importance_score": 20.0,
-    "top_rank": 196,
+    "top_rank": 198,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10752,7 +10823,7 @@
       "wiki_en": "Variety (magazine)"
     },
     "importance_score": 20.0,
-    "top_rank": 197,
+    "top_rank": 199,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10799,7 +10870,7 @@
       "wiki_en": "Romgaz"
     },
     "importance_score": 20.0,
-    "top_rank": 198,
+    "top_rank": 200,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10845,7 +10916,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 199,
+    "top_rank": 201,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10891,7 +10962,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 200,
+    "top_rank": 202,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10937,7 +11008,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 201,
+    "top_rank": 203,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10983,7 +11054,7 @@
       "wiki_en": "Tudor Chirilă"
     },
     "importance_score": 20.0,
-    "top_rank": 202,
+    "top_rank": 204,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11029,7 +11100,7 @@
       "wiki_en": "Raphinha"
     },
     "importance_score": 20.0,
-    "top_rank": 203,
+    "top_rank": 205,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11062,7 +11133,7 @@
     "lead_ro": "Secretarul general al NATO, Mark Rutte, a îndemnat țările occidentale să-și intensifice sprijinul acordat Ucrainei ca răspuns la actele de sabotaj, incendiile provocate și tentativele de asasinat comi…",
     "content_ro": "Secretarul general al NATO, Mark Rutte, a îndemnat țările occidentale să-și intensifice sprijinul acordat Ucrainei ca răspuns la actele de sabotaj, incendiile provocate și tentativele de asasinat comise de Rusia pe teritoriul statelor aliate, avertizând că nu trebuie să cadă în „capcana” președintelui rus Vladimir Putin, relatează Kyiv Post.",
     "importance_score": 20.0,
-    "top_rank": 204,
+    "top_rank": 206,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11108,7 +11179,7 @@
       "wiki_en": "Brazil"
     },
     "importance_score": 20.0,
-    "top_rank": 205,
+    "top_rank": 207,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11154,7 +11225,7 @@
       "wiki_en": "Târgu Mureș"
     },
     "importance_score": 20.0,
-    "top_rank": 206,
+    "top_rank": 208,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11201,7 +11272,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 207,
+    "top_rank": 209,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11247,7 +11318,7 @@
       "wiki_en": "Kaufland"
     },
     "importance_score": 20.0,
-    "top_rank": 208,
+    "top_rank": 210,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11280,7 +11351,7 @@
     "lead_ro": "Trei persoane din județul Szatmárnémeti, doi bărbați și o femeie, au fost depistate de polițiști cu peste 20 de kilograme de articole pirotehnice deținute fără drept. Întreaga cantitate a fost ridicat…",
     "content_ro": "Trei persoane din județul Szatmárnémeti, doi bărbați și o femeie, au fost depistate de polițiști cu peste 20 de kilograme de articole pirotehnice deținute fără drept. Întreaga cantitate a fost ridicată de oamenii legii, iar cercetările continuă în acest caz. Acțiu…",
     "importance_score": 20.0,
-    "top_rank": 209,
+    "top_rank": 211,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11326,7 +11397,7 @@
       "wiki_en": "Kenya"
     },
     "importance_score": 20.0,
-    "top_rank": 210,
+    "top_rank": 212,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11372,7 +11443,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 20.0,
-    "top_rank": 211,
+    "top_rank": 213,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11418,7 +11489,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 212,
+    "top_rank": 214,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11464,7 +11535,7 @@
       "wiki_en": "Romanian Football Federation"
     },
     "importance_score": 20.0,
-    "top_rank": 213,
+    "top_rank": 215,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11510,7 +11581,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 214,
+    "top_rank": 216,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11540,7 +11611,7 @@
     "lead_hu": "A karácsonyi díszítésű autóbusz továbbra is járja a várost....",
     "content_hu": "A karácsonyi díszítésű autóbusz továbbra is járja a várost.",
     "importance_score": 20.0,
-    "top_rank": 215,
+    "top_rank": 217,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11587,7 +11658,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 216,
+    "top_rank": 218,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11633,7 +11704,7 @@
       "wiki_en": "Arad"
     },
     "importance_score": 20.0,
-    "top_rank": 217,
+    "top_rank": 219,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11680,7 +11751,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 20.0,
-    "top_rank": 218,
+    "top_rank": 220,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11726,7 +11797,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 219,
+    "top_rank": 221,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11759,7 +11830,7 @@
     "lead_ro": "Raiffeisen Bank reduce limita zilnică de retragere de numerar de la bancomate de la 15.000 la 10.000 de lei, sau echivalentul în valută, scrie site-ul Economica. Potrivit unei informări transmise de b…",
     "content_ro": "Raiffeisen Bank reduce limita zilnică de retragere de numerar de la bancomate de la 15.000 la 10.000 de lei, sau echivalentul în valută, scrie site-ul Economica. Potrivit unei informări transmise de bancă clienților, măsura va intra în vigoare începând cu 28 decembrie 2026. Măsura se aplică pe perioadă nedeterminată și vizează cardurile de debit Visa …",
     "importance_score": 20.0,
-    "top_rank": 220,
+    "top_rank": 222,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11792,7 +11863,7 @@
     "lead_ro": "Programul „Cornul și laptele” a ajuns într-un punct mort la nivelul județului Szatmárnémeti. Contractele de furnizare a produselor destinate elevilor au fost sistate, atât din cauza nemulțumirilor fur…",
     "content_ro": "Programul „Cornul și laptele” a ajuns într-un punct mort la nivelul județului Szatmárnémeti. Contractele de furnizare a produselor destinate elevilor au fost sistate, atât din cauza nemulțumirilor furnizorilor legate de prețurile stabilite de Guvern, cât și pe fon…",
     "importance_score": 20.0,
-    "top_rank": 221,
+    "top_rank": 223,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11825,7 +11896,7 @@
     "lead_ro": "",
     "content_ro": "",
     "importance_score": 20.0,
-    "top_rank": 222,
+    "top_rank": 224,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11858,7 +11929,7 @@
     "lead_ro": "Peste 70 de persoane au fost plasate în carantină, în apropiere de Basel, în Elveţia, în urma unui contact cu bolnavi de rujeolă, au anunţat autorităţile locale, care au anunţat de asemenea cazuri de …",
     "content_ro": "Peste 70 de persoane au fost plasate în carantină, în apropiere de Basel, în Elveţia, în urma unui contact cu bolnavi de rujeolă, au anunţat autorităţile locale, care au anunţat de asemenea cazuri de contact în Franţa şi în Germania, relatează AFP.",
     "importance_score": 20.0,
-    "top_rank": 223,
+    "top_rank": 225,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11888,39 +11959,84 @@
     "lead_hu": "Formațiunea condusă de George Simion rămâne prima în opțiunile de vot ale alegătorilor, arată datele unui sondaj realizat de institutul Avangarde. AUR nu dă semne de creștere însă față de acum două lu...",
     "content_hu": "Formațiunea condusă de George Simion rămâne prima în opțiunile de vot ale alegătorilor, arată datele unui sondaj realizat de institutul Avangarde. AUR nu dă semne de creștere însă față de acum două luni și aceeași problemă o au și restul partidelor care ar intra în Parlament. Potrivit sondajului, AUR ar lua 35% din voturi, urmat …",
     "importance_score": 20.0,
-    "top_rank": 224,
+    "top_rank": 226,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_bf63a147b5",
+    "group_id": "group_7ee29ec0f2",
     "tags": [
-      "gazdasag"
+      "altalanos"
     ],
-    "category": "Gazdaság",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/41446/23315094/2/poza-cadouri-craciun-jpg.jpg?width=700",
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/im-50413827-150x150.jpg",
     "is_synthesized": false,
-    "sources_count": 2,
+    "sources_count": 1,
     "sources": [
       {
-        "source": "Ziarul Financiar",
-        "title": "Cadouri de Crăciun cu eticheta „made in Romania”. Cinci idei de cadouri de la branduri româneşti, care vin la pachet cu o poveste de antreprenoriat",
-        "link": "https://www.zf.ro/zf-gen-z/cadouri-de-craciun-cu-eticheta-made-in-romania-cinci-idei-de-cadouri-de-la-branduri-romanesti-care-vin-la-pachet-cu-o-poveste-de-antreprenoriat-23315094"
-      },
-      {
-        "source": "News.ro",
-        "title": "PSD Iaşi reacţionează după ce şeful CJ Iaşi a criticat Guvernul că nu alocă bani pentru centura de la Podu Iloaiei: Costel Alexe a prins glas. De ce a insistat să ia centura de la Ministerul Transporturilor?",
-        "link": "https://www.news.ro/politic-intern/psd-iasi-reactioneaza-dupa-seful-cj-iasi-criticat-guvernul-aloca-bani-centura-podu-iloaiei-costel-alexe-prins-glas-insistat-ia-centura-ministerul-transporturilor-1922405823572026121323081806"
+        "source": "Săptămâna Financiară",
+        "title": "Anglo American prelungește cu 15 zile oprirea unei mine de cupru din Chile pentru lucrări la deversări",
+        "link": "https://www.sfin.ro/oprirea-minei-de-cupru/"
       }
     ],
-    "published_at": 1798016635,
-    "title_hu": "Cadouri de Crăciun cu eticheta „made in Romania”. Cinci idei de cadouri de la branduri româneşti, care vin la pachet cu o poveste de antreprenoriat",
-    "lead_hu": "",
-    "content_hu": "",
-    "importance_score": 20.0,
-    "top_rank": 225,
+    "published_at": 1798103123,
+    "title_hu": "Anglo American prelungește cu 15 zile oprirea unei mine de cupru din Chile pentru lucrări la deversări",
+    "lead_hu": "Anglo American prelungește cu 15 zile suspendarea unei mine de cupru din Chile, în timp ce continuă lucrările legate de deversări....",
+    "content_hu": "Anglo American prelungește cu 15 zile suspendarea unei mine de cupru din Chile, în timp ce continuă lucrările legate de deversări.",
+    "importance_score": 0.0,
+    "top_rank": null,
     "is_top_hero": false,
-    "is_top_list": true
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_2de3ff3455",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/iepuresti-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Nofar Energy a pus în exploatare comercială două parcuri fotovoltaice din Giurgiu, cu peste 315 MWp",
+        "link": "https://www.sfin.ro/parcuri-fotovoltaice-nofar/"
+      }
+    ],
+    "published_at": 1798103084,
+    "title_hu": "Nofar Energy a pus în exploatare comercială două parcuri fotovoltaice din Giurgiu, cu peste 315 MWp",
+    "lead_hu": "Nofar a pus în exploatare două parcuri fotovoltaice din Giurgiu, cu peste 315 MWp și o producție anuală estimată la 430 GWh....",
+    "content_hu": "Nofar a pus în exploatare două parcuri fotovoltaice din Giurgiu, cu peste 315 MWp și o producție anuală estimată la 430 GWh.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_4fc5ce4639",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/04122026/bd46691c-a3ab-4fa4-a36f-f265ae313942.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Carolina Pungă este „Promisiunea anului” GSP » „E o presiune uriașă! N-aș putea să fac sport fără mama mea”",
+        "link": "https://www.gsp.ro/gsp-special/ideile-gazetei/carolina-punga-promisiunea-anului-gsp-atletism-1005963.html"
+      }
+    ],
+    "published_at": 1798102931,
+    "title_hu": "Carolina Pungă este „Promisiunea anului” GSP » „E o presiune uriașă! N-aș putea să fac sport fără mama mea”",
+    "lead_hu": "La doar 15 ani, Carolina a reușit să atragă atenția atletismului european și să readucă în prim-plan speranțele României. Vicecampioană europeană U18 la 200 de metri, sportiva reprezintă una dintre ce...",
+    "content_hu": "La doar 15 ani, Carolina a reușit să atragă atenția atletismului european și să readucă în prim-plan speranțele României. Vicecampioană europeană U18 la 200 de metri, sportiva reprezintă una dintre cele mai promițătoare apariții ale atletismului românesc. Momentul de referință al anului a venit la Campionatele Europene U18 de la Rieti, în Italia. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_cd09875f6d",
@@ -12117,6 +12233,31 @@
     "title_hu": "100 Cele mai valoroase companii din România 2026: 12 - Kaufland România SCS",
     "lead_hu": "Kaufland, al doilea cel mai mare jucător din comerţul alimentar local, a încheiat anul 2025 cu afaceri de aproape 21 mld. lei (4,2 mld. euro), în creştere cu 7% faţă de anul anterior....",
     "content_hu": "Kaufland, al doilea cel mai mare jucător din comerţul alimentar local, a încheiat anul 2025 cu afaceri de aproape 21 mld. lei (4,2 mld. euro), în creştere cu 7% faţă de anul anterior.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_bcc04a75cf",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/24122026/ae60148e-70bf-43b2-a8dc-9533b4842393.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "„Am suferit leziuni ireversibile la nivelul creierului” » Dezvăluire cutremurătoare a unui fost luptător celebru",
+        "link": "https://www.gsp.ro/sporturi/altele/dustin-poirier-ufc-leziuni-cerebrale-1012189.html"
+      }
+    ],
+    "published_at": 1798102789,
+    "title_hu": "„Am suferit leziuni ireversibile la nivelul creierului” » Dezvăluire cutremurătoare a unui fost luptător celebru",
+    "lead_hu": "Dustin Poirier (37 de ani), fostul luptător celebru de arte marțiale mixte, a dezvăluit într-un podcast că creierul i-a fost afectat din cauza luptelor și a explicat modul în care această problemă s-a...",
+    "content_hu": "Dustin Poirier (37 de ani), fostul luptător celebru de arte marțiale mixte, a dezvăluit într-un podcast că creierul i-a fost afectat din cauza luptelor și a explicat modul în care această problemă s-a manifestat în viața lui. Dustin Poirier a fost supus unui control efectuat de un neurolog asociat cu New Orleans Saints, echipă din NFL, și a descoperit că, în urma celor 16 ani de carieră în UFC, creierul i-a fost afectat. ...",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -14380,34 +14521,6 @@
     "title_ro": "Cât de sănătoase sunt sarmalele de Crăciun, care este porția corectă și cum le preparăm ca să fie delicioase",
     "lead_ro": "Vorbim imediat despre sarmale, un fel echilibrat de mâncare. Porția corectă este de trei-patru bucăți.",
     "content_ro": "Vorbim imediat despre sarmale, un fel echilibrat de mâncare. Porția corectă este de trei-patru bucăți.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_09869b5910",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "https://www.presasm.ro/uploads/2026/12/Mesaj-Cr--ciun-deputat-Mircea-Govor.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "PresaSM (Szatmár)",
-        "title": "Deputatul Mircea Govor, mesaj de Crăciun pentru sătmăreni: „Sănătate, bucurie și prosperitate”",
-        "link": "https://www.presasm.ro/deputatul-mircea-govor-mesaj-de-craciun-pentru-satmareni-sanatate-bucurie-si-prosperitate/54970"
-      }
-    ],
-    "published_at": 1798095240,
-    "title_hu": "Deputatul Mircea Govor, mesaj de Crăciun pentru sătmăreni: „Sănătate, bucurie și prosperitate”",
-    "lead_hu": "Deputatul PSD de Szatmárnémeti, Mircea Govor, a transmis un mesaj cu ocazia sărbătorilor de iarnă, adresându-le sătmărenilor urări de sănătate, bucurie și prosperitate. Parlamentarul le-a dorit tuturo…",
-    "content_hu": "Deputatul PSD de Szatmárnémeti, Mircea Govor, a transmis un mesaj cu ocazia sărbătorilor de iarnă, adresându-le sătmărenilor urări de sănătate, bucurie și prosperitate. Parlamentarul le-a dorit tuturor un Crăciun fericit și un An Nou cu împliniri. „În spiritul săr…",
-    "title_ro": "Deputatul Mircea Govor, mesaj de Crăciun pentru sătmăreni: „Sănătate, bucurie și prosperitate”",
-    "lead_ro": "Deputatul PSD de Szatmárnémeti, Mircea Govor, a transmis un mesaj cu ocazia sărbătorilor de iarnă, adresându-le sătmărenilor urări de sănătate, bucurie și prosperitate. Parlamentarul le-a dorit tuturo…",
-    "content_ro": "Deputatul PSD de Szatmárnémeti, Mircea Govor, a transmis un mesaj cu ocazia sărbătorilor de iarnă, adresându-le sătmărenilor urări de sănătate, bucurie și prosperitate. Parlamentarul le-a dorit tuturor un Crăciun fericit și un An Nou cu împliniri. „În spiritul săr…",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -20761,34 +20874,6 @@
     "title_ro": "Adventi találkozások – Amikor a fiatal szívek örömet visznek az idősek otthonába",
     "lead_ro": "Az adventi időszak különleges pillanatokat hozott a székelyudvarhelyi Jó Pásztor – Pastor Bonus Papi Otthon életébe. A karácsonyra való csendes készülődés, a várakozás és az ünnep meghitt hangulata… T…",
     "content_ro": "Az adventi időszak különleges pillanatokat hozott a székelyudvarhelyi Jó Pásztor – Pastor Bonus Papi Otthon életébe. A karácsonyra való csendes készülődés, a várakozás és az ünnep meghitt hangulata… The post Adventi találkozások – Amikor a fiatal szívek örömet visznek az idősek otthonába appeared first on RomKat.ro.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_8d4a347a8e",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/22467/23315570/1/dn-agrar-ferma.jpg?width=700",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "DN Agrar şi-a redus cu 21% estimarea de profit net pentru 2026, la 30 mil. lei, pe fondul presiunii asupra preţului laptelui şi al creşterii costurilor operaţionale",
-        "link": "https://www.zf.ro/burse-fonduri-mutuale/dn-agrar-si-a-redus-cu-21-estimarea-de-profit-net-pentru-2026-la-30-mil-lei-pe-fondul-presiunii-asupra-pretului-laptelui-si-al-cresterii-costurilor-operationale-23315570"
-      }
-    ],
-    "published_at": 1798045231,
-    "title_hu": "DN Agrar şi-a redus cu 21% estimarea de profit net pentru 2026, la 30 mil. lei, pe fondul presiunii asupra preţului laptelui şi al creşterii costurilor operaţionale",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "DN Agrar şi-a redus cu 21% estimarea de profit net pentru 2026, la 30 mil. lei, pe fondul presiunii asupra preţului laptelui şi al creşterii costurilor operaţionale",
-    "lead_ro": "",
-    "content_ro": "",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -30863,230 +30948,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_556234fb4e",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/41808/23315096/1/poza-principala-articol-cafea-jpg.jpg?width=700",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Generaţia care nu mai bea cafea doar ca să se trezească. Ce cafea consumă tinerii şi cum contribuie ei la schimbările din această industrie? „Acelaşi tânăr poate bea o cafea clasică duminica, la părinţi, şi un espresso tonic vinerea seara, cu prietenii“",
-        "link": "https://www.zf.ro/zf-gen-z/trends/generatia-bea-cafea-trezeasca-cafea-consuma-tinerii-contribuie-schimbarile-aceasta-industrie-acelasi-tanar-bea-cafea-clasica-duminica-parinti-espresso-tonic-vinerea-seara-prietenii-23315096"
-      }
-    ],
-    "published_at": 1798016781,
-    "title_hu": "Generaţia care nu mai bea cafea doar ca să se trezească. Ce cafea consumă tinerii şi cum contribuie ei la schimbările din această industrie? „Acelaşi tânăr poate bea o cafea clasică duminica, la părinţi, şi un espresso tonic vinerea seara, cu prietenii“",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Generaţia care nu mai bea cafea doar ca să se trezească. Ce cafea consumă tinerii şi cum contribuie ei la schimbările din această industrie? „Acelaşi tânăr poate bea o cafea clasică duminica, la părinţi, şi un espresso tonic vinerea seara, cu prietenii“",
-    "lead_ro": "",
-    "content_ro": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_8f082e5dc7",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33605/23081124/1/original-whatsapp-image-2026-11-05-at-12-39-02-1.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Luca Niculescu: Nu este un buget care răspunde tuturor aşteptărilor / Dincolo de diferenţele politice dintre noi, cred că ne dorim toţi acelaşi lucru: să lăsăm România, la sfârşitul fiecărui an, într-o situaţie mai bună decât cea în care am găsit-o",
-        "link": "https://www.news.ro/politic-intern/luca-niculescu-buget-raspunde-tuturor-asteptarilor-dincolo-diferentele-politice-dintre-cred-ne-dorim-toti-acelasi-lucru-lasam-romania-sfarsitul-fiecarui-an-intr-situatie-buna-cea-gasit-1922400623062026121123081124"
-      }
-    ],
-    "published_at": 1798016766,
-    "title_hu": "Luca Niculescu: Nu este un buget care răspunde tuturor aşteptărilor / Dincolo de diferenţele politice dintre noi, cred că ne dorim toţi acelaşi lucru: să lăsăm România, la sfârşitul fiecărui an, într-o situaţie mai bună decât cea în care am găsit-o",
-    "lead_hu": "Premierul Luca Niculescu le-a transmis, miercuri, parlamentarilor, la finalul angajării răspunderii Guvernului pe legile bugetului de stat pe 2027, că nu este un buget care răspunde tuturor aşteptăril…",
-    "content_hu": "Premierul Luca Niculescu le-a transmis, miercuri, parlamentarilor, la finalul angajării răspunderii Guvernului pe legile bugetului de stat pe 2027, că nu este un buget care răspunde tuturor aşteptărilor dar resursele de care dispunem sunt limitate, iar nevoile României sunt mari. ”Este însă un buget construit cu responsabilitate, care protejează investiţiile, respectă angajamentele sociale şi continuă reducerea deficitului”, promite şeful Executivului. Dincolo de diferenţele politice dintre noi, cred că ne dorim toţi acelaşi lucru: să lăsăm România, la sfârşitul fiecărui an, într-o situaţie mai bună decât cea în care am găsit-o, le-a mai spus el aleşilor.",
-    "title_ro": "Luca Niculescu: Nu este un buget care răspunde tuturor aşteptărilor / Dincolo de diferenţele politice dintre noi, cred că ne dorim toţi acelaşi lucru: să lăsăm România, la sfârşitul fiecărui an, într-o situaţie mai bună decât cea în care am găsit-o",
-    "lead_ro": "Premierul Luca Niculescu le-a transmis, miercuri, parlamentarilor, la finalul angajării răspunderii Guvernului pe legile bugetului de stat pe 2027, că nu este un buget care răspunde tuturor aşteptăril…",
-    "content_ro": "Premierul Luca Niculescu le-a transmis, miercuri, parlamentarilor, la finalul angajării răspunderii Guvernului pe legile bugetului de stat pe 2027, că nu este un buget care răspunde tuturor aşteptărilor dar resursele de care dispunem sunt limitate, iar nevoile României sunt mari. ”Este însă un buget construit cu responsabilitate, care protejează investiţiile, respectă angajamentele sociale şi continuă reducerea deficitului”, promite şeful Executivului. Dincolo de diferenţele politice dintre noi, cred că ne dorim toţi acelaşi lucru: să lăsăm România, la sfârşitul fiecărui an, într-o situaţie mai bună decât cea în care am găsit-o, le-a mai spus el aleşilor.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e8c10de9ed",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/13122026/1f00bf90-6050-468d-8eaa-f124ecd90b24.jpg?width=290&height=208",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Vinicius descrie în patru cuvinte calvarul pe care-l trăiește la Real",
-        "link": "https://www.gsp.ro/international/campionate/vinicius-real-madrid-rezerva-rasism-1011910.html"
-      }
-    ],
-    "published_at": 1798016764,
-    "title_hu": "Vinicius descrie în patru cuvinte calvarul pe care-l trăiește la Real",
-    "lead_hu": "Ajuns acasă, în Brazilia, Vinicius (26 de ani) a oferit un amplu interviu în care susține că statutul actual de rezervă nu este cel mai urât lucru care i s-a întâmplat de când joacă la Real Madrid. Va…",
-    "content_hu": "Ajuns acasă, în Brazilia, Vinicius (26 de ani) a oferit un amplu interviu în care susține că statutul actual de rezervă nu este cel mai urât lucru care i s-a întâmplat de când joacă la Real Madrid. Vacanței de Crăciun, atacantul lui Real Madrid i-a pus o etichetă sugestivă pe rețelele de socializare: „O săptămână de liniște”. ...",
-    "title_ro": "Vinicius descrie în patru cuvinte calvarul pe care-l trăiește la Real",
-    "lead_ro": "Ajuns acasă, în Brazilia, Vinicius (26 de ani) a oferit un amplu interviu în care susține că statutul actual de rezervă nu este cel mai urât lucru care i s-a întâmplat de când joacă la Real Madrid. Va…",
-    "content_ro": "Ajuns acasă, în Brazilia, Vinicius (26 de ani) a oferit un amplu interviu în care susține că statutul actual de rezervă nu este cel mai urât lucru care i s-a întâmplat de când joacă la Real Madrid. Vacanței de Crăciun, atacantul lui Real Madrid i-a pus o etichetă sugestivă pe rețelele de socializare: „O săptămână de liniște”. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_5b8c83004d",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/GettyImages-2297228123-e1797972302613-150x150.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "MacKenzie Scott a donat peste 26 de miliarde de dolari după divorțul care i-a adus o participație Amazon de 38,3 miliarde",
-        "link": "https://www.sfin.ro/donatiile-mackenzie-scott/"
-      }
-    ],
-    "published_at": 1798016763,
-    "title_hu": "MacKenzie Scott a donat peste 26 de miliarde de dolari după divorțul care i-a adus o participație Amazon de 38,3 miliarde",
-    "lead_hu": "Donațiile MacKenzie Scott au depășit 26 de miliarde de dolari, după ce a primit o participație Amazon evaluată la 38,3 miliarde.",
-    "content_hu": "Donațiile MacKenzie Scott au depășit 26 de miliarde de dolari, după ce a primit o participație Amazon evaluată la 38,3 miliarde.",
-    "title_ro": "MacKenzie Scott a donat peste 26 de miliarde de dolari după divorțul care i-a adus o participație Amazon de 38,3 miliarde",
-    "lead_ro": "Donațiile MacKenzie Scott au depășit 26 de miliarde de dolari, după ce a primit o participație Amazon evaluată la 38,3 miliarde.",
-    "content_ro": "Donațiile MacKenzie Scott au depășit 26 de miliarde de dolari, după ce a primit o participație Amazon evaluată la 38,3 miliarde.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_17ef84f726",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.rfi.fr/media/display/91b0bcb4-feaf-11f1-94af-c96e65c7c051/w:1024/p:16x9/cr%C4%83ciun.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "RFI România",
-        "title": "Când cele mai mari dorințe încap într-un creion și un pix: lecția de Crăciun de la Voinești",
-        "link": "https://www.rfi.fr/ro/rom%C3%A2nia/20261223-c%C3%A2nd-cele-mai-mari-dorin%C8%9Be-%C3%AEncap-%C3%AEntr-un-creion-%C8%99i-un-pix-lec%C8%9Bia-de-cr%C4%83ciun-de-la-voine%C8%99ti"
-      }
-    ],
-    "published_at": 1798016762,
-    "title_hu": "Când cele mai mari dorințe încap într-un creion și un pix: lecția de Crăciun de la Voinești",
-    "lead_hu": "În comuna Voinești, județul Iași, dincolo de șoseaua principală, acolo unde încep noroaiele drumurilor de țară, funcționează Centrul de zi, ascuns undeva în spatele stadionului. Aici, 33 de copii cu v…",
-    "content_hu": "În comuna Voinești, județul Iași, dincolo de șoseaua principală, acolo unde încep noroaiele drumurilor de țară, funcționează Centrul de zi, ascuns undeva în spatele stadionului. Aici, 33 de copii cu vârste cuprinse între 6 și 14 ani-provenind din familii vulnerabile, cu părinți plecați la muncă în străinătate, în situații de violență domestică- și-au așteptat cu emoție darurile de Crăciun.",
-    "title_ro": "Când cele mai mari dorințe încap într-un creion și un pix: lecția de Crăciun de la Voinești",
-    "lead_ro": "În comuna Voinești, județul Iași, dincolo de șoseaua principală, acolo unde încep noroaiele drumurilor de țară, funcționează Centrul de zi, ascuns undeva în spatele stadionului. Aici, 33 de copii cu v…",
-    "content_ro": "În comuna Voinești, județul Iași, dincolo de șoseaua principală, acolo unde încep noroaiele drumurilor de țară, funcționează Centrul de zi, ascuns undeva în spatele stadionului. Aici, 33 de copii cu vârste cuprinse între 6 și 14 ani-provenind din familii vulnerabile, cu părinți plecați la muncă în străinătate, în situații de violență domestică- și-au așteptat cu emoție darurile de Crăciun.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_10d00fd9a9",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/23/cikk_baleset-feher-isu.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Kiderült, melyik napszakban történik a legtöbb súlyos közúti baleset Romániában",
-        "link": "https://maszol.ro/belfold/Kiderult-melyik-napszakban-tortenik-a-legtobb-sulyos-kozuti-baleset-Romaniaban"
-      }
-    ],
-    "published_at": 1798016760,
-    "title_hu": "Kiderült, melyik napszakban történik a legtöbb súlyos közúti baleset Romániában",
-    "lead_hu": "Különösen aggasztó, hogy bár Romániában zéró tolerancia van érvényben az ittas vezetéssel szemben, egy friss felmérés szerint a gépjárművezetők közel negyede még mindig úgy véli, hogy egy sör elfogyas…",
-    "content_hu": "Különösen aggasztó, hogy bár Romániában zéró tolerancia van érvényben az ittas vezetéssel szemben, egy friss felmérés szerint a gépjárművezetők közel negyede még mindig úgy véli, hogy egy sör elfogyasztása nem jelent veszélyt a volán mögött.",
-    "title_ro": "Kiderült, melyik napszakban történik a legtöbb súlyos közúti baleset Romániában",
-    "lead_ro": "Különösen aggasztó, hogy bár Romániában zéró tolerancia van érvényben az ittas vezetéssel szemben, egy friss felmérés szerint a gépjárművezetők közel negyede még mindig úgy véli, hogy egy sör elfogyas…",
-    "content_ro": "Különösen aggasztó, hogy bár Romániában zéró tolerancia van érvényben az ittas vezetéssel szemben, egy friss felmérés szerint a gépjárművezetők közel negyede még mindig úgy véli, hogy egy sör elfogyasztása nem jelent veszélyt a volán mögött.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_21aa24c33f",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/survey-how-romanians-preparing-christmas-2026-gift-budgets-1798013886376-150x150.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Sondaj: 55% dintre români își reduc bugetul de Crăciun; AI este folosit pentru cadouri și planificarea sărbătorilor",
-        "link": "https://www.sfin.ro/bugetele-craciun-2026/"
-      }
-    ],
-    "published_at": 1798016664,
-    "title_hu": "Sondaj: 55% dintre români își reduc bugetul de Crăciun; AI este folosit pentru cadouri și planificarea sărbătorilor",
-    "lead_hu": "Sondajul arată cum își împart românii bugetele de Crăciun 2026 și cum folosesc AI pentru cadouri, rețete și planificarea sărbătorilor.",
-    "content_hu": "Sondajul arată cum își împart românii bugetele de Crăciun 2026 și cum folosesc AI pentru cadouri, rețete și planificarea sărbătorilor.",
-    "title_ro": "Sondaj: 55% dintre români își reduc bugetul de Crăciun; AI este folosit pentru cadouri și planificarea sărbătorilor",
-    "lead_ro": "Sondajul arată cum își împart românii bugetele de Crăciun 2026 și cum folosesc AI pentru cadouri, rețete și planificarea sărbătorilor.",
-    "content_ro": "Sondajul arată cum își împart românii bugetele de Crăciun 2026 și cum folosesc AI pentru cadouri, rețete și planificarea sărbătorilor.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_ada3fd4a9f",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "Am testat 11 cozonaci din supermarket ca să știi ce să cumperi. Acesta e cel mai bun.",
-        "link": "https://hotnews.ro/am-testat-11-cozonaci-din-supermarket-ca-sa-stii-ce-sa-cumperi-acesta-e-cel-mai-bun-2440531"
-      }
-    ],
-    "published_at": 1798016535,
-    "title_hu": "Am testat 11 cozonaci din supermarket ca să știi ce să cumperi. Acesta e cel mai bun.",
-    "lead_hu": "Am cumpărat cozonaci din supermarket și i-am evaluat după un set de criterii standardizate. Așa că putem să-ți spunem fără emoție care sunt cei mai buni. Cum am evaluat: am tăiat o felie de la mijloc …",
-    "content_hu": "Am cumpărat cozonaci din supermarket și i-am evaluat după un set de criterii standardizate. Așa că putem să-ți spunem fără emoție care sunt cei mai buni. Cum am evaluat: am tăiat o felie de la mijloc și am gustat din ea. Ne-am uitat la aspectul general al crustei, al miezului și al umpluturii. Am comparat …",
-    "title_ro": "Am testat 11 cozonaci din supermarket ca să știi ce să cumperi. Acesta e cel mai bun.",
-    "lead_ro": "Am cumpărat cozonaci din supermarket și i-am evaluat după un set de criterii standardizate. Așa că putem să-ți spunem fără emoție care sunt cei mai buni. Cum am evaluat: am tăiat o felie de la mijloc …",
-    "content_ro": "Am cumpărat cozonaci din supermarket și i-am evaluat după un set de criterii standardizate. Așa că putem să-ți spunem fără emoție care sunt cei mai buni. Cum am evaluat: am tăiat o felie de la mijloc și am gustat din ea. Ne-am uitat la aspectul general al crustei, al miezului și al umpluturii. Am comparat …",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_687846ce8e",
     "tags": [
       "braila",
@@ -31172,7 +31033,7 @@
       "wiki_en": ""
     },
     "importance_score": 95.0,
-    "top_rank": 226,
+    "top_rank": 227,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -31255,7 +31116,7 @@
       "wiki_en": ""
     },
     "importance_score": 85.0,
-    "top_rank": 227,
+    "top_rank": 228,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -31319,7 +31180,7 @@
       "wiki_en": "Dmitry Peskov"
     },
     "importance_score": 58.0,
-    "top_rank": 228,
+    "top_rank": 229,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -31377,7 +31238,45 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 55.0,
-    "top_rank": 229,
+    "top_rank": 230,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_2372c4c89a",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "http://i0.1616.ro/media/2/2701/40846/23084734/1/bani-lei.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "ANOSR cere preşedintelui Nicuşor Dan să trimită legea bugetului pentru reexaminare în Parlament: Finanţarea educaţiei şi cercetării, ignorată din nou.",
+        "link": "https://www.news.ro/edu-news/anosr-cere-presedintelui-nicusor-dan-sa-trimita-legea-bugetului-pentru-reexaminare-in-parlament-finantarea-educatiei-si-cercetarii-ignorata-din-nou-1922404424392026120923084734"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "ANOSR îi cere lui Nicușor Dan să retrimită bugetul în Parlament: Finanțarea educației și cercetării, ignorată din nou",
+        "link": "https://stirileprotv.ro/educatie/anosr-ii-cere-lui-nicusor-dan-sa-retrimita-bugetul-in-parlament-finantarea-educatiei-si-cercetarii-ignorata-din-nou.html"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "ANOSR critică bugetul pentru 2027: bursele studenților scad cu 11,55%, iar finanțarea educației și cercetării se reduce",
+        "link": "https://www.sfin.ro/buget-educatie-2027-anosr/"
+      }
+    ],
+    "published_at": 1798098279,
+    "title_hu": "ANOSR cere preşedintelui Nicuşor Dan să trimită legea bugetului pentru reexaminare în Parlament: Finanţarea educaţiei şi cercetării, ignorată din nou.",
+    "lead_hu": "Alianţa Naţională a Organizaţiilor Studenţeşti din România (ANOSR) cere preşedintelui Nicuşor Dan să retrimită în Parlament pentru reexaminare legea bugetului, apreciind că sumele alocate educaţiei şi…",
+    "content_hu": "Alianţa Naţională a Organizaţiilor Studenţeşti din România (ANOSR) cere preşedintelui Nicuşor Dan să retrimită în Parlament pentru reexaminare legea bugetului, apreciind că sumele alocate educaţiei şi cercetării sunt insufiente.",
+    "title_ro": "ANOSR cere preşedintelui Nicuşor Dan să trimită legea bugetului pentru reexaminare în Parlament: Finanţarea educaţiei şi cercetării, ignorată din nou.",
+    "lead_ro": "Alianţa Naţională a Organizaţiilor Studenţeşti din România (ANOSR) cere preşedintelui Nicuşor Dan să retrimită în Parlament pentru reexaminare legea bugetului, apreciind că sumele alocate educaţiei şi…",
+    "content_ro": "Alianţa Naţională a Organizaţiilor Studenţeşti din România (ANOSR) cere preşedintelui Nicuşor Dan să retrimită în Parlament pentru reexaminare legea bugetului, apreciind că sumele alocate educaţiei şi cercetării sunt insufiente.",
+    "importance_score": 45.0,
+    "top_rank": 231,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -31430,7 +31329,7 @@
       "wiki_en": "Autonomous Region of Bougainville"
     },
     "importance_score": 30.0,
-    "top_rank": 230,
+    "top_rank": 232,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -31482,7 +31381,7 @@
       "wiki_en": "Craiova"
     },
     "importance_score": 30.0,
-    "top_rank": 231,
+    "top_rank": 233,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -31534,7 +31433,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 232,
+    "top_rank": 234,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -31580,7 +31479,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 233,
+    "top_rank": 235,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -31626,7 +31525,7 @@
       "wiki_en": "Clint Eastwood"
     },
     "importance_score": 28.0,
-    "top_rank": 234,
+    "top_rank": 236,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -31672,7 +31571,7 @@
       "wiki_en": "Prahova Valley"
     },
     "importance_score": 28.0,
-    "top_rank": 235,
+    "top_rank": 237,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -31718,42 +31617,84 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 236,
+    "top_rank": 238,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_2b6cf800ab",
+    "group_id": "group_abf1390a3b",
     "tags": [
       "altalanos"
     ],
     "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/Autostrada-A8-Tronson-2-Targu-Frumos-Letcani-150x150.jpg",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/bogdan-dumitru-150x150.jpg",
     "is_synthesized": false,
-    "sources_count": 2,
+    "sources_count": 1,
     "sources": [
       {
         "source": "Săptămâna Financiară",
-        "title": "A8 Moțca–Iași–Ungheni primește 2,56 miliarde de euro prin SAFE, dar trei loturi sunt blocate în instanță",
-        "link": "https://www.sfin.ro/finantare-safe-a8/"
-      },
-      {
-        "source": "News.ro",
-        "title": "CNIR: Autostrada A8 Târgu Neamţ–Iaşi–Ungheni primeşte 2,56 miliarde euro din programul SAFE/ Alocarea se completează cu maximum 30% din bugetul de stat",
-        "link": "https://www.news.ro/economic/cnir-autostrada-a8-targu-neamt-iasi-ungheni-primeste-2-56-miliarde-euro-din-programul-safe-alocarea-se-completeaza-cu-maximum-30-din-bugetul-de-stat-1922405624442026121023084928"
+        "title": "Ministrul Digitalizării avertizează: AI este dezvoltat mai repede decât poate fi testat, iar omul păstrează decizia finală",
+        "link": "https://www.sfin.ro/ai-in-administratie-2/"
       }
     ],
-    "published_at": 1798041450,
-    "title_hu": "A8 Moțca–Iași–Ungheni primește 2,56 miliarde de euro prin SAFE, dar trei loturi sunt blocate în instanță",
-    "lead_hu": "Autostrada A8 are finanțare SAFE de 2,56 miliarde de euro, însă trei dintre cele patru loturi sunt afectate de contestații și procese.",
-    "content_hu": "Autostrada A8 are finanțare SAFE de 2,56 miliarde de euro, însă trei dintre cele patru loturi sunt afectate de contestații și procese.",
-    "title_ro": "A8 Moțca–Iași–Ungheni primește 2,56 miliarde de euro prin SAFE, dar trei loturi sunt blocate în instanță",
-    "lead_ro": "Autostrada A8 are finanțare SAFE de 2,56 miliarde de euro, însă trei dintre cele patru loturi sunt afectate de contestații și procese.",
-    "content_ro": "Autostrada A8 are finanțare SAFE de 2,56 miliarde de euro, însă trei dintre cele patru loturi sunt afectate de contestații și procese.",
-    "importance_score": 20.0,
-    "top_rank": 237,
+    "published_at": 1798103063,
+    "title_hu": "Ministrul Digitalizării avertizează: AI este dezvoltat mai repede decât poate fi testat, iar omul păstrează decizia finală",
+    "lead_hu": "Ministrul Digitalizării avertizează asupra limitelor testării AI și cere reguli clare pentru folosirea tehnologiei în administrație....",
+    "content_hu": "Ministrul Digitalizării avertizează asupra limitelor testării AI și cere reguli clare pentru folosirea tehnologiei în administrație.",
+    "importance_score": 0.0,
+    "top_rank": null,
     "is_top_hero": false,
-    "is_top_list": true
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f113e5a6d0",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/glw13n2ax22NgQgkvbf2CHORahNuJJEdr0XqSuFm-150x150.webp",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Elveția ia în calcul reducerea limitei pe autostrăzi la 80 km/h dacă apare o penurie de carburanți",
+        "link": "https://www.sfin.ro/limita-viteza-elvetia/"
+      }
+    ],
+    "published_at": 1798102956,
+    "title_hu": "Elveția ia în calcul reducerea limitei pe autostrăzi la 80 km/h dacă apare o penurie de carburanți",
+    "lead_hu": "Autoritățile elvețiene analizează reducerea limitei la 80 km/h pe autostrăzi în cazul unei penurii de benzină și motorină....",
+    "content_hu": "Autoritățile elvețiene analizează reducerea limitei la 80 km/h pe autostrăzi în cazul unei penurii de benzină și motorină.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_a3b240762a",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/07122026/2b26be8d-874b-47df-9574-49d60baf8620.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Bernadette Szocs, cea mai bună sportivă a anului la Federația Română de Tenis de Masă",
+        "link": "https://www.gsp.ro/sporturi/altele/bernadette-szocs-cea-mai-buna-sportiva-a-anului-la-federatia-romana-de-tenis-de-masa-1012187.html"
+      }
+    ],
+    "published_at": 1798102447,
+    "title_hu": "Bernadette Szocs, cea mai bună sportivă a anului la Federația Română de Tenis de Masă",
+    "lead_hu": "Bernadette Szocs (31 de ani) a fost desemnată cea mai bună sportivă a anului 2026 la Federația Română de Tenis de Masă (FRTM). Finalul de an aduce și multe bilanțuri, iar Federația Română de Tenis de ...",
+    "content_hu": "Bernadette Szocs (31 de ani) a fost desemnată cea mai bună sportivă a anului 2026 la Federația Română de Tenis de Masă (FRTM). Finalul de an aduce și multe bilanțuri, iar Federația Română de Tenis de Masă l-a publicat joi pe al său, Bernadette Szocs fiind desemnată cea mai bună sportivă din 2026. „Sunt foarte mulțumită de acest an, dar mereu este loc de și mai bine. mi doresc în continuare să demonstrez la masa de joc că sunt Berni pe care o știți. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_88ef10292c",
