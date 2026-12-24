@@ -304,7 +304,7 @@
       "wiki": "Ökumenikus Segélyszervezet",
       "wiki_en": "Hungarian Interchurch Aid"
     },
-    "importance_score": 123.0,
+    "importance_score": 120.0,
     "top_rank": 2,
     "is_top_hero": false,
     "is_top_list": true
@@ -2801,45 +2801,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_f5fb5ab138",
-    "tags": [
-      "oroszorszag",
-      "ukrajna",
-      "karacsonyi-tuzszunet",
-      "dmitrij-peszkov"
-    ],
-    "fingerprint": "58bbd3cea761b863ded31be24b7291af",
-    "synth_links": [
-      "https://index.hu/kulfold/2026/12/23/kreml-oroszorszag-ukrajna-tuzszunet-valaszlepes/",
-      "https://www.vadhajtasok.hu/2026/12/23/eletbe-lepett-az-orosz-ukran-karacsonyi-tuzszunet"
-    ],
-    "category": "Politika",
-    "image": "https://kep.index.hu/1/0/7308/73086/730867/73086775_5383233_3e95e8bfb83b27db288d3ec60da8bdcf_wm.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Vadhajtások",
-        "title": "Életbe lépett az orosz–ukrán karácsonyi tűzszünet",
-        "link": "https://www.vadhajtasok.hu/2026/12/23/eletbe-lepett-az-orosz-ukran-karacsonyi-tuzszunet"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Azonnali és erőteljes válaszlépéseket helyezett kilátásba a Kreml a karácsonyi tűzszünet megsértésére",
-        "link": "https://index.hu/kulfold/2026/12/23/kreml-oroszorszag-ukrajna-tuzszunet-valaszlepes/"
-      }
-    ],
-    "published_at": 1798063031,
-    "title_hu": "Három ünnepi tűzszünetet hirdettek az orosz–ukrán háborúban",
-    "lead_hu": "A karácsonyi fegyvernyugvás december 24-én, moszkvai idő szerint 0:01-kor kezdődött, és 48 órán át tart. Oroszország az ukrán fél együttműködésétől teszi függővé a tűzszünet betartását, és annak megsértése esetére gyors, jelentős erejű válaszlépést helyezett kilátásba.",
-    "content_hu": "• **A karácsonyi szünet** Az első, 48 órás tűzszünet december 24-én, moszkvai idő szerint 0:01-kor lépett életbe, és december 26-án 0:01-kor ér véget.\n\n• **További időszakok** Az újévi fegyvernyugvást december 31. és január 2. közé, az ortodox karácsonyhoz kapcsolódó szünetet pedig január 6. és 8. közé tervezték.\n\n• **Orosz figyelmeztetés** Dmitrij Peszkov, a Kreml szóvivője közölte, hogy az orosz fél a tűzszünet megsértésére haladéktalanul és nagy erővel reagálna. Azt is hangsúlyozta, hogy a fegyvernyugvás fenntartásához Ukrajna együttműködése szükséges.\n\n• **A javaslatok háttere** A három ünnepi tűzszünetről Vlagyimir Putyin orosz elnök és Donald Trump amerikai elnök egyeztetett; Volodimir Zelenszkij ukrán elnök mindegyik javaslatot támogatta.",
-    "importance_score": 40.0,
-    "top_rank": 39,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_7553fd3edc",
     "tags": [
       "nvidia",
@@ -2890,7 +2851,7 @@
       "wiki_en": "Nvidia"
     },
     "importance_score": 40.0,
-    "top_rank": 40,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2945,7 +2906,7 @@
       "wiki_en": "United Airlines"
     },
     "importance_score": 40.0,
-    "top_rank": 41,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3000,7 +2961,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 42,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3055,7 +3016,7 @@
       "wiki_en": "SpaceX"
     },
     "importance_score": 40.0,
-    "top_rank": 43,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3107,6 +3068,45 @@
       "wiki_en": "Ákos Hadházy"
     },
     "importance_score": 38.0,
+    "top_rank": 43,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_f5fb5ab138",
+    "tags": [
+      "oroszorszag",
+      "ukrajna",
+      "karacsonyi-tuzszunet",
+      "dmitrij-peszkov"
+    ],
+    "fingerprint": "58bbd3cea761b863ded31be24b7291af",
+    "synth_links": [
+      "https://index.hu/kulfold/2026/12/23/kreml-oroszorszag-ukrajna-tuzszunet-valaszlepes/",
+      "https://www.vadhajtasok.hu/2026/12/23/eletbe-lepett-az-orosz-ukran-karacsonyi-tuzszunet"
+    ],
+    "category": "Politika",
+    "image": "https://kep.index.hu/1/0/7308/73086/730867/73086775_5383233_3e95e8bfb83b27db288d3ec60da8bdcf_wm.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Vadhajtások",
+        "title": "Életbe lépett az orosz–ukrán karácsonyi tűzszünet",
+        "link": "https://www.vadhajtasok.hu/2026/12/23/eletbe-lepett-az-orosz-ukran-karacsonyi-tuzszunet"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Azonnali és erőteljes válaszlépéseket helyezett kilátásba a Kreml a karácsonyi tűzszünet megsértésére",
+        "link": "https://index.hu/kulfold/2026/12/23/kreml-oroszorszag-ukrajna-tuzszunet-valaszlepes/"
+      }
+    ],
+    "published_at": 1798063031,
+    "title_hu": "Három ünnepi tűzszünetet hirdettek az orosz–ukrán háborúban",
+    "lead_hu": "A karácsonyi fegyvernyugvás december 24-én, moszkvai idő szerint 0:01-kor kezdődött, és 48 órán át tart. Oroszország az ukrán fél együttműködésétől teszi függővé a tűzszünet betartását, és annak megsértése esetére gyors, jelentős erejű válaszlépést helyezett kilátásba.",
+    "content_hu": "• **A karácsonyi szünet** Az első, 48 órás tűzszünet december 24-én, moszkvai idő szerint 0:01-kor lépett életbe, és december 26-án 0:01-kor ér véget.\n\n• **További időszakok** Az újévi fegyvernyugvást december 31. és január 2. közé, az ortodox karácsonyhoz kapcsolódó szünetet pedig január 6. és 8. közé tervezték.\n\n• **Orosz figyelmeztetés** Dmitrij Peszkov, a Kreml szóvivője közölte, hogy az orosz fél a tűzszünet megsértésére haladéktalanul és nagy erővel reagálna. Azt is hangsúlyozta, hogy a fegyvernyugvás fenntartásához Ukrajna együttműködése szükséges.\n\n• **A javaslatok háttere** A három ünnepi tűzszünetről Vlagyimir Putyin orosz elnök és Donald Trump amerikai elnök egyeztetett; Volodimir Zelenszkij ukrán elnök mindegyik javaslatot támogatta.",
+    "importance_score": 33.0,
     "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
@@ -3242,52 +3242,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_5f2bf45960",
-    "tags": [
-      "magyar-peter",
-      "kormany",
-      "miniszterek",
-      "kontroll-interju"
-    ],
-    "fingerprint": "8d065e779d369fafcd5effa99e8862bc",
-    "synth_links": [
-      "https://24.hu/belfold/2026/12/23/magyar-peter-kormany-szamvetes/",
-      "https://telex.hu/belfold/2026/12/23/magyar-peter-keri-laszlo-interju-hetkoznapi-elet-kontroll",
-      "https://www.kisalfold.hu/helyi-kozelet/2026/12/pinter-bence-feher-miklos-emlektorna-gyor?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.szon.hu/helyi-kozelet/2026/12/miniszter-gajdos-nyiregyhazi-szakember-nemzeti-vizmuvek?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.teol.hu/helyi-kozelet/2026/12/sipos-marton-sportuszoda-arak-2027-helyi-kedvezmeny?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.kisalfold.hu/2026/12/NZSrAJKLwb85QpOMsNcPKLtMv9n7bJiNTRUCPifgjZk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMjMvYTA5NmU0Y2RkNTEzMDlhZDU5Yjc2MjkwMWE3ZTUyYWJiZmYyMmVhZjY3NGNhMjM1NzgyOGE5ZTliMGE5NjNiOQ.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Magyar Péter: Lehet, hogy én is vágyom titkon a normális, hétköznapi életre",
-        "link": "https://telex.hu/belfold/2026/12/23/magyar-peter-keri-laszlo-interju-hetkoznapi-elet-kontroll"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Magyar Péter: Egy év után kell számvetést tartani a kormány munkájáról",
-        "link": "https://24.hu/belfold/2026/12/23/magyar-peter-kormany-szamvetes/"
-      }
-    ],
-    "published_at": 1798052032,
-    "title_hu": "Magyar Péter szerint egy év után érdemes értékelni a kormány munkáját",
-    "lead_hu": "Magyar Péter a Kontrollnak adott interjújában arról beszélt, hogy egy év elteltével célszerű áttekinteni a kormány teljesítményét. A miniszterekkel és államtitkárokkal folytatott egyeztetések során a kormányfő szerint a vezetők és ő maga is levonhatják a tapasztalatokat.",
-    "content_hu": "• **Egy év után jöhet a számvetés:** Magyar Péter úgy látja, ennyi idő elteltével érdemes értékelni a kormány munkáját, és megbeszélni a tanulságokat a miniszterekkel, valamint az államtitkárokkal.\n\n• **A tisztségvállalás terhei is szóba kerülhetnek:** A kormányfő szerint előfordulhat, hogy valaki szakmailag felkészült, de a politikai szereppel járó kötöttségeket nem szeretné vállalni. Hozzátette, hogy jelenleg nincs szó ilyen távozásról.\n\n• **A kormányfő is kap visszajelzéseket:** Magyar Péter elmondta, hogy a kormánytól, a parlamenti frakciótól és a társadalomtól érkező kritikát akkor is fontosnak tartja, ha az kellemetlenül érinti.\n\n• **A kormányzás nehézségeiről is beszélt:** A miniszterelnök az állami működést a vártnál lassabbnak, a költségvetés helyzetét pedig előzetes várakozásaiknál rosszabbnak nevezte.",
-    "kep_kereses": {
-      "wiki": "Magyar Péter (politikus)",
-      "wiki_en": "Péter Magyar"
-    },
-    "importance_score": 33.0,
-    "top_rank": 48,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_0c4400355a",
     "tags": [
       "meosz",
@@ -3333,7 +3287,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 49,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3382,7 +3336,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 50,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3432,7 +3386,7 @@
       "wiki_en": "Gergely Karácsony"
     },
     "importance_score": 33.0,
-    "top_rank": 51,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3481,7 +3435,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 52,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3530,7 +3484,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 53,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3579,7 +3533,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 54,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3630,7 +3584,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 30.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3673,7 +3627,7 @@
       "wiki_en": "Élysée Palace"
     },
     "importance_score": 28.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3717,7 +3671,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 57,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3761,7 +3715,7 @@
       "wiki_en": "Gergely Gulyás"
     },
     "importance_score": 28.0,
-    "top_rank": 58,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3804,7 +3758,7 @@
       "wiki_en": "Cristiano Ronaldo"
     },
     "importance_score": 28.0,
-    "top_rank": 59,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3845,6 +3799,52 @@
     "kep_kereses": {
       "wiki": "Hankó Balázs",
       "wiki_en": ""
+    },
+    "importance_score": 28.0,
+    "top_rank": 59,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_5f2bf45960",
+    "tags": [
+      "magyar-peter",
+      "kormany",
+      "miniszterek",
+      "kontroll-interju"
+    ],
+    "fingerprint": "8d065e779d369fafcd5effa99e8862bc",
+    "synth_links": [
+      "https://24.hu/belfold/2026/12/23/magyar-peter-kormany-szamvetes/",
+      "https://telex.hu/belfold/2026/12/23/magyar-peter-keri-laszlo-interju-hetkoznapi-elet-kontroll",
+      "https://www.kisalfold.hu/helyi-kozelet/2026/12/pinter-bence-feher-miklos-emlektorna-gyor?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.szon.hu/helyi-kozelet/2026/12/miniszter-gajdos-nyiregyhazi-szakember-nemzeti-vizmuvek?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.teol.hu/helyi-kozelet/2026/12/sipos-marton-sportuszoda-arak-2027-helyi-kedvezmeny?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Politika",
+    "image": "https://cdn.kisalfold.hu/2026/12/NZSrAJKLwb85QpOMsNcPKLtMv9n7bJiNTRUCPifgjZk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMjMvYTA5NmU0Y2RkNTEzMDlhZDU5Yjc2MjkwMWE3ZTUyYWJiZmYyMmVhZjY3NGNhMjM1NzgyOGE5ZTliMGE5NjNiOQ.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Magyar Péter: Lehet, hogy én is vágyom titkon a normális, hétköznapi életre",
+        "link": "https://telex.hu/belfold/2026/12/23/magyar-peter-keri-laszlo-interju-hetkoznapi-elet-kontroll"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Magyar Péter: Egy év után kell számvetést tartani a kormány munkájáról",
+        "link": "https://24.hu/belfold/2026/12/23/magyar-peter-kormany-szamvetes/"
+      }
+    ],
+    "published_at": 1798052032,
+    "title_hu": "Magyar Péter szerint egy év után érdemes értékelni a kormány munkáját",
+    "lead_hu": "Magyar Péter a Kontrollnak adott interjújában arról beszélt, hogy egy év elteltével célszerű áttekinteni a kormány teljesítményét. A miniszterekkel és államtitkárokkal folytatott egyeztetések során a kormányfő szerint a vezetők és ő maga is levonhatják a tapasztalatokat.",
+    "content_hu": "• **Egy év után jöhet a számvetés:** Magyar Péter úgy látja, ennyi idő elteltével érdemes értékelni a kormány munkáját, és megbeszélni a tanulságokat a miniszterekkel, valamint az államtitkárokkal.\n\n• **A tisztségvállalás terhei is szóba kerülhetnek:** A kormányfő szerint előfordulhat, hogy valaki szakmailag felkészült, de a politikai szereppel járó kötöttségeket nem szeretné vállalni. Hozzátette, hogy jelenleg nincs szó ilyen távozásról.\n\n• **A kormányfő is kap visszajelzéseket:** Magyar Péter elmondta, hogy a kormánytól, a parlamenti frakciótól és a társadalomtól érkező kritikát akkor is fontosnak tartja, ha az kellemetlenül érinti.\n\n• **A kormányzás nehézségeiről is beszélt:** A miniszterelnök az állami működést a vártnál lassabbnak, a költségvetés helyzetét pedig előzetes várakozásaiknál rosszabbnak nevezte.",
+    "kep_kereses": {
+      "wiki": "Magyar Péter (politikus)",
+      "wiki_en": "Péter Magyar"
     },
     "importance_score": 28.0,
     "top_rank": 60,
