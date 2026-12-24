@@ -995,96 +995,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_687846ce8e",
-    "tags": [
-      "braila",
-      "kozuti-baleset",
-      "kozlekedesbiztonsag",
-      "romania"
-    ],
-    "fingerprint": "ec965b866fb7389a0e1cd93e11915975",
-    "synth_links": [
-      "https://adevarul.ro/stiri-locale/braila/accident-grav-cu-cinci-victime-in-braila-doua-2581239.html",
-      "https://adevarul.ro/stiri-locale/pitesti/un-barbat-a-murit-dupa-ce-s-a-izbit-cu-masina-de-2581407.html",
-      "https://maszol.ro/belfold/Egy-szemely-meghalt-harom-eletveszelyesen-megserult-egy-keso-esti-balesetben",
-      "https://maszol.ro/belfold/Tragedia-szemelyauto-es-kamion-utkozott-ketten-eletuket-vesztettek",
-      "https://stirileprotv.ro/stiri/actualitate/doi-morti-si-trei-raniti-dupa-ce-o-masina-s-a-izbit-puternic-de-un-copac-in-braila-soferul-avea-permis-de-numai-doua-luni.html",
-      "https://www.cancan.ro/s-a-aflat-cauza-accidentului-tragic-din-braila-in-care-danut-si-mirel-si-au-pierdut-viata-masina-s-a-oprit-intr-o-cruce-21570441",
-      "https://www.digi24.ro/stiri/doi-morti-si-trei-raniti-intr-un-accident-produs-in-judetul-braila-dupa-ce-o-masina-s-a-rasturnat-pe-un-drum-comunal-4091883",
-      "https://www.g4media.ro/accident-grav-intre-viziru-si-tufesti-in-judetul-braila-o-persoana-a-murit-alte-patru-sunt-ranite.html",
-      "https://www.news.ro/eveniment/doi-morti-si-trei-raniti-intr-un-accident-produs-in-judetul-braila-doua-dintre-victime-sunt-in-coma-o-masina-s-a-rasturnat-pe-un-drum-comunal-1922403622292026122323080145",
-      "https://www.news.ro/eveniment/update-doi-morti-trei-raniti-intr-accident-produs-judetul-braila-doua-dintre-victime-coma-masina-s-rasturnat-drum-comunal-victimele-au-intre-15-23-ani-accidentul-provocat-sofer-18-ani-1922403622002026122323080145",
-      "https://www.presasm.ro/foto-o-noua-tragedie-pe-o-sosea-din-tara-doua-persoane-au-murit-iar-alte-trei-au-fost-ranite-intr/54954"
-    ],
-    "category": "Bulvár",
-    "image": "https://www.g4media.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-23.00.19.jpeg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 9,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Doi morţi şi trei răniţi, într-un accident produs în judeţul Brăila / Două dintre victime sunt în comă / O maşină s-a răsturnat pe un drum comunal",
-        "link": "https://www.news.ro/eveniment/doi-morti-si-trei-raniti-intr-un-accident-produs-in-judetul-braila-doua-dintre-victime-sunt-in-coma-o-masina-s-a-rasturnat-pe-un-drum-comunal-1922403622292026122323080145"
-      },
-      {
-        "source": "G4Media",
-        "title": "Accident grav între Viziru și Tufești, în județul Brăila / O persoană a murit, alte patru sunt rănite",
-        "link": "https://www.g4media.ro/accident-grav-intre-viziru-si-tufesti-in-judetul-braila-o-persoana-a-murit-alte-patru-sunt-ranite.html"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Accident grav, cu cinci victime, în Brăila. Două persoane au murit, iar alte două sunt în comă",
-        "link": "https://adevarul.ro/stiri-locale/braila/accident-grav-cu-cinci-victime-in-braila-doua-2581239.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Doi morţi şi trei răniţi, într-un accident produs în judeţul Brăila după ce o maşină s-a răsturnat pe un drum comunal",
-        "link": "https://www.digi24.ro/stiri/doi-morti-si-trei-raniti-intr-un-accident-produs-in-judetul-braila-dupa-ce-o-masina-s-a-rasturnat-pe-un-drum-comunal-4091883"
-      },
-      {
-        "source": "News.ro",
-        "title": "UPDATE - Doi morţi şi trei răniţi, într-un accident produs în judeţul Brăila / Două dintre victime sunt în comă / O maşină s-a răsturnat pe un drum comunal / Victimele au între 15 şi 23 de ani / Accidentul, provocat de un şofer de 18 ani",
-        "link": "https://www.news.ro/eveniment/update-doi-morti-trei-raniti-intr-accident-produs-judetul-braila-doua-dintre-victime-coma-masina-s-rasturnat-drum-comunal-victimele-au-intre-15-23-ani-accidentul-provocat-sofer-18-ani-1922403622002026122323080145"
-      },
-      {
-        "source": "Maszol",
-        "title": "FRISSÍTVE - Két fiatal meghalt, kettő pedig életveszélyesen megsérült egy késő esti balesetben",
-        "link": "https://maszol.ro/belfold/Egy-szemely-meghalt-harom-eletveszelyesen-megserult-egy-keso-esti-balesetben"
-      },
-      {
-        "source": "PresaSM (Szatmár)",
-        "title": "FOTO. O nouă tragedie pe o șosea din țară. Două persoane au murit, iar alte trei au fost rănite într-un accident grav",
-        "link": "https://www.presasm.ro/foto-o-noua-tragedie-pe-o-sosea-din-tara-doua-persoane-au-murit-iar-alte-trei-au-fost-ranite-intr/54954"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Doi morți și trei răniți după ce o mașina s-a izbit puternic de un copac, în Brăila. Șoferul avea permis de numai două luni",
-        "link": "https://stirileprotv.ro/stiri/actualitate/doi-morti-si-trei-raniti-dupa-ce-o-masina-s-a-izbit-puternic-de-un-copac-in-braila-soferul-avea-permis-de-numai-doua-luni.html"
-      },
-      {
-        "source": "Cancan.ro",
-        "title": "S-a aflat cauza accidentului tragic din Brăila, în care Dănuț și Mirel și-au pierdut viața. Mașina s-a oprit într-o cruce",
-        "link": "https://www.cancan.ro/s-a-aflat-cauza-accidentului-tragic-din-braila-in-care-danut-si-mirel-si-au-pierdut-viata-masina-s-a-oprit-intr-o-cruce-21570441"
-      }
-    ],
-    "published_at": 1798050717,
-    "title_hu": "Új részletek derültek ki a Brăila megyei halálos balesetről",
-    "lead_hu": "December 22-én este két fiatal meghalt, hárman pedig megsérültek, amikor autójuk fának ütközött a Brăila megyei DC16-os úton. Szemtanúk szerint a jármű egy úthibán haladhatott át, mielőtt a sofőr elvesztette az irányítást; a baleset pontos okát még vizsgálják.",
-    "content_hu": "• **A baleset körülményei** December 22-én, mintegy 21:50-kor a Viziru és Tufești közötti útszakaszon egy autó letért az útról, két fának ütközött, majd felborult. A benne utazó öt fiatal a roncsok közé szorult.\n\n• **Két halálos áldozat** A 18 éves sofőr, Dănuț, valamint utasa, Mirel életét vesztette. A vezető röviddel a baleset előtt szerezte meg a jogosítványát. A fiatalok egy Brăilában töltött délután után tartottak hazafelé, és a beszámoló szerint már tíz percnél is kevesebb volt hátra az úticélig.\n\n• **Három sérült** A hátsó ülésen egy 15 éves lány, egy 18 éves lány és egy 17 éves fiú utazott. A 15 éves lányt és a fiút kómás állapotban vitték kórházba, a harmadik sérült eszméleténél volt.\n\n• **Felmerült az úthiba és a gyorshajtás lehetősége** Szemtanúk arról számoltak be, hogy az autó egy mély kátyún hajthatott át, ezt követően a sofőr elveszíthette az irányítást. Egy tanú 100 kilométer/óránál nagyobb sebességet becsült, de ezeket az állításokat a hatóságoknak kell tisztázniuk. A szemtanúk szerint a kátyút a baleset éjszakáján betömték.\n\n• **Vizsgálják a történteket** A hatóságok gondatlanságból elkövetett emberölés és testi sértés gyanúja miatt indítottak eljárást; a baleset okának megállapítása folyamatban van.",
-    "title_ro": "Noi detalii despre accidentul mortal din județul Brăila",
-    "lead_ro": "În seara de 22 decembrie, două persoane au murit, iar alte trei au fost rănite după ce mașina în care se aflau a ieșit de pe drumul DC16 din județul Brăila și s-a izbit de copaci. Martorii au spus că autoturismul ar fi trecut peste o groapă înainte ca șoferul să piardă controlul, însă cauza accidentului este încă cercetată.",
-    "content_ro": "• **Cum s-a produs accidentul** În jurul orei 21:50, pe drumul dintre Viziru și Tufești, o mașină a părăsit carosabilul, a lovit doi copaci și s-a răsturnat. Toți cei cinci tineri aflați în vehicul au rămas prinși între resturile acestuia.\n\n• **Două persoane au murit** Șoferul de 18 ani, Dănuț, și pasagerul Mirel și-au pierdut viața. Tânărul obținuse permisul cu puțin timp înainte de accident. Cei cinci se întorceau acasă după-amiaza petrecută în Brăila, iar relatările indicau că mai aveau sub zece minute până la destinație.\n\n• **Trei răniți** Pe bancheta din spate se aflau o fată de 15 ani, una de 18 ani și un băiat de 17 ani. Fata de 15 ani și băiatul au fost transportați la spital în comă, iar cealaltă tânără era conștientă.\n\n• **Sunt luate în calcul o groapă și viteza** Martorii au relatat că mașina ar fi trecut printr-o groapă adâncă, după care șoferul ar fi pierdut controlul. Unul dintre ei a estimat că vehiculul circula cu peste 100 km/h, însă aceste afirmații trebuie verificate de anchetatori. Potrivit martorilor, groapa ar fi fost astupată în noaptea accidentului.\n\n• **Ancheta continuă** Autoritățile au deschis o anchetă pentru ucidere din culpă și vătămare corporală din culpă; împrejurările exacte ale accidentului sunt în curs de stabilire.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 95.0,
-    "top_rank": 10,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_2b550915de",
     "tags": [
       "dumitru-tocar",
@@ -1162,7 +1072,7 @@
       "wiki_en": ""
     },
     "importance_score": 88.0,
-    "top_rank": 11,
+    "top_rank": 10,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1244,7 +1154,7 @@
       "wiki_en": ""
     },
     "importance_score": 88.0,
-    "top_rank": 12,
+    "top_rank": 11,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1329,7 +1239,7 @@
       "wiki_en": ""
     },
     "importance_score": 83.0,
-    "top_rank": 13,
+    "top_rank": 12,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1411,7 +1321,7 @@
       "wiki_en": "France"
     },
     "importance_score": 80.0,
-    "top_rank": 14,
+    "top_rank": 13,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1489,7 +1399,7 @@
       "wiki_en": ""
     },
     "importance_score": 73.0,
-    "top_rank": 15,
+    "top_rank": 14,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1553,7 +1463,7 @@
       "wiki_en": ""
     },
     "importance_score": 70.0,
-    "top_rank": 16,
+    "top_rank": 15,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1617,7 +1527,7 @@
       "wiki_en": "Constanța"
     },
     "importance_score": 70.0,
-    "top_rank": 17,
+    "top_rank": 16,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1693,77 +1603,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 70.0,
-    "top_rank": 18,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_054cbb6549",
-    "tags": [
-      "eurovision",
-      "spania",
-      "izraeli-reszvetel",
-      "rtve"
-    ],
-    "fingerprint": "c37b71fdc62a1e685ddfd37f6ae52e9c",
-    "synth_links": [
-      "https://hotnews.ro/tensiuni-inainte-de-eurovision-2027-scandal-in-republica-moldova-si-un-nou-boicot-din-cauza-israelului-2440673",
-      "https://stirileprotv.ro/stiri/international/spania-va-boicota-si-eurovision-2027-in-semn-de-protest-fata-de-participarea-israelului-la-concurs.html",
-      "https://www.digi24.ro/stiri/externe/o-tara-cu-65-de-participari-consecutive-la-eurovision-nu-va-mai-concura-in-2027-motivul-deciziei-4093317",
-      "https://www.g4media.ro/spania-nu-va-participa-la-concursul-eurovision-2027-in-semn-de-protest-fata-de-prezenta-israelului-in-concurs-olanda-si-slovenia-au-declarat-deja-ca-nu-vor-participa-la-evenimentul-de-anul-viitor-d.html",
-      "https://www.mediafax.ro/life-inedit/spania-va-boicota-eurovision-pentru-al-doilea-an-consecutiv-din-cauza-participarii-israelului-ce-alte-tari-refuza-sa-participe-23864901",
-      "https://www.news.ro/entertainment/spania-boicoteaza-concursul-eurovision-din-2027-din-cauza-participarii-israelului-1922400124552026120723084384"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2025/12/hepta_8354105-1024x654.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 6,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Spania va boicota Eurovision pentru al doilea an consecutiv din cauza participării Israelului. Ce alte țări refuză să participe",
-        "link": "https://www.mediafax.ro/life-inedit/spania-va-boicota-eurovision-pentru-al-doilea-an-consecutiv-din-cauza-participarii-israelului-ce-alte-tari-refuza-sa-participe-23864901"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Tensiuni înainte de Eurovision 2027. Scandal în Republica Moldova și un nou boicot din cauza Israelului",
-        "link": "https://hotnews.ro/tensiuni-inainte-de-eurovision-2027-scandal-in-republica-moldova-si-un-nou-boicot-din-cauza-israelului-2440673"
-      },
-      {
-        "source": "News.ro",
-        "title": "Spania boicotează Concursul Eurovision din 2027 din cauza participării Israelului",
-        "link": "https://www.news.ro/entertainment/spania-boicoteaza-concursul-eurovision-din-2027-din-cauza-participarii-israelului-1922400124552026120723084384"
-      },
-      {
-        "source": "G4Media",
-        "title": "Spania nu va participa la concursul Eurovision 2027, în semn de protest față de prezența Israelului în concurs / Olanda și Slovenia au declarat deja că nu vor participa la evenimentul de anul viitor din Bulgaria, din același motiv",
-        "link": "https://www.g4media.ro/spania-nu-va-participa-la-concursul-eurovision-2027-in-semn-de-protest-fata-de-prezenta-israelului-in-concurs-olanda-si-slovenia-au-declarat-deja-ca-nu-vor-participa-la-evenimentul-de-anul-viitor-d.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "O țară cu 65 de participări consecutive la Eurovision nu va mai concura în 2027. Motivul deciziei",
-        "link": "https://www.digi24.ro/stiri/externe/o-tara-cu-65-de-participari-consecutive-la-eurovision-nu-va-mai-concura-in-2027-motivul-deciziei-4093317"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Spania va boicota și Eurovision 2027, în semn de protest față de participarea Israelului la concurs",
-        "link": "https://stirileprotv.ro/stiri/international/spania-va-boicota-si-eurovision-2027-in-semn-de-protest-fata-de-participarea-israelului-la-concurs.html"
-      }
-    ],
-    "published_at": 1798094442,
-    "title_hu": "Spanyolország 2027-ben is bojkottálja az Eurovíziót",
-    "lead_hu": "A spanyol közmédia, az RTVE bejelentette, hogy az ország 2027-ben sem indul az Eurovízión, tiltakozásul Izrael részvétele ellen. A döntés azután született, hogy Spanyolország a 2026-os versenyt is kihagyta; a következő rendezvényt a bulgáriai Burgaszban tartják.",
-    "content_hu": "• **A bojkott folytatódik:** Az RTVE igazgatótanácsa szerdai ülésén úgy határozott, hogy Spanyolország 2027-ben sem vesz részt a versenyen. A közmédia a döntés bejelentésekor nem közölt további részleteket.\n\n• **Izrael részvétele az indok:** José Pablo López, az RTVE vezetője szeptemberben fájdalmasnak nevezte, hogy az izraeli közmédia, a Kan továbbra is indulhat, miután a szabályok módosítására irányuló törekvések eredménytelenek maradtak.\n\n• **A spanyol kormány helyzete:** A baloldali koalíciós kormány a 2026-os bojkott előtt bírálta Izrael gázai és iráni katonai műveleteit. A legutóbbi választás elvesztése után jelenleg ügyvezetőként működik.\n\n• **A következő verseny és a többi távolmaradó:** A 2027-es Eurovízió helyszíne Burgasz lesz. Az ír RTÉ és a holland NPO már bejelentette, hogy nem indul; Szlovénia és Izland még nem tett hivatalos közlést. Mind a négy ország kihagyta a 2026-os, Bécsben májusban tartott versenyt.\n\n• **Spanyolország korábbi részvétele:** Az ország 1961-es debütálásától kezdve 65 egymást követő Eurovízión szerepelt, mielőtt 2026-ban először távol maradt.",
-    "title_ro": "Spania boicotează Eurovisionul și în 2027",
-    "lead_ro": "Televiziunea publică RTVE a anunțat că Spania nu va participa nici la ediția Eurovision din 2027, în semn de protest față de prezența Israelului. Decizia vine după boicotul din 2026, iar următoarea competiție este programată la Burgas, în Bulgaria.",
-    "content_ro": "• **Boicotul continuă:** Consiliul de administrație al RTVE a decis miercuri ca Spania să nu intre în competiție nici în 2027. Postul public nu a oferit alte explicații odată cu anunțul.\n\n• **Participarea Israelului este motivul:** În septembrie, directorul RTVE, José Pablo López, a descris drept dureroasă continuarea participării postului public israelian Kan, după ce demersurile de modificare a regulilor nu au avut succes.\n\n• **Situația guvernului spaniol:** Înaintea boicotului din 2026, coaliția de stânga aflată la guvernare a criticat acțiunile militare israeliene din Gaza și Iran. După ce a pierdut cele mai recente alegeri, guvernul funcționează în prezent cu atribuții interimare.\n\n• **Următoarea ediție și alte absențe:** Eurovisionul din 2027 va avea loc la Burgas. Posturile RTÉ din Irlanda și NPO din Țările de Jos au anunțat că nu vor participa, în timp ce Slovenia și Islanda nu au făcut încă un anunț oficial. Toate cele patru țări au lipsit și de la ediția din 2026, desfășurată la Viena în luna mai.\n\n• **Istoricul participării Spaniei:** De la debutul din 1961, țara a concurat în 65 de ediții consecutive, înainte de a absenta pentru prima dată în 2026.",
-    "kep_kereses": {
-      "wiki": "Spanyolország",
-      "wiki_en": "Spain"
-    },
-    "importance_score": 68.0,
-    "top_rank": 19,
+    "top_rank": 17,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1828,7 +1668,7 @@
       "wiki_en": "NASA"
     },
     "importance_score": 65.0,
-    "top_rank": 20,
+    "top_rank": 18,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1892,7 +1732,7 @@
       "wiki_en": "Meta Platforms"
     },
     "importance_score": 65.0,
-    "top_rank": 21,
+    "top_rank": 19,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1963,7 +1803,77 @@
       "wiki_en": ""
     },
     "importance_score": 65.0,
-    "top_rank": 22,
+    "top_rank": 20,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_054cbb6549",
+    "tags": [
+      "eurovision",
+      "spania",
+      "izraeli-reszvetel",
+      "rtve"
+    ],
+    "fingerprint": "c37b71fdc62a1e685ddfd37f6ae52e9c",
+    "synth_links": [
+      "https://hotnews.ro/tensiuni-inainte-de-eurovision-2027-scandal-in-republica-moldova-si-un-nou-boicot-din-cauza-israelului-2440673",
+      "https://stirileprotv.ro/stiri/international/spania-va-boicota-si-eurovision-2027-in-semn-de-protest-fata-de-participarea-israelului-la-concurs.html",
+      "https://www.digi24.ro/stiri/externe/o-tara-cu-65-de-participari-consecutive-la-eurovision-nu-va-mai-concura-in-2027-motivul-deciziei-4093317",
+      "https://www.g4media.ro/spania-nu-va-participa-la-concursul-eurovision-2027-in-semn-de-protest-fata-de-prezenta-israelului-in-concurs-olanda-si-slovenia-au-declarat-deja-ca-nu-vor-participa-la-evenimentul-de-anul-viitor-d.html",
+      "https://www.mediafax.ro/life-inedit/spania-va-boicota-eurovision-pentru-al-doilea-an-consecutiv-din-cauza-participarii-israelului-ce-alte-tari-refuza-sa-participe-23864901",
+      "https://www.news.ro/entertainment/spania-boicoteaza-concursul-eurovision-din-2027-din-cauza-participarii-israelului-1922400124552026120723084384"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2025/12/hepta_8354105-1024x654.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 6,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Spania va boicota Eurovision pentru al doilea an consecutiv din cauza participării Israelului. Ce alte țări refuză să participe",
+        "link": "https://www.mediafax.ro/life-inedit/spania-va-boicota-eurovision-pentru-al-doilea-an-consecutiv-din-cauza-participarii-israelului-ce-alte-tari-refuza-sa-participe-23864901"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Tensiuni înainte de Eurovision 2027. Scandal în Republica Moldova și un nou boicot din cauza Israelului",
+        "link": "https://hotnews.ro/tensiuni-inainte-de-eurovision-2027-scandal-in-republica-moldova-si-un-nou-boicot-din-cauza-israelului-2440673"
+      },
+      {
+        "source": "News.ro",
+        "title": "Spania boicotează Concursul Eurovision din 2027 din cauza participării Israelului",
+        "link": "https://www.news.ro/entertainment/spania-boicoteaza-concursul-eurovision-din-2027-din-cauza-participarii-israelului-1922400124552026120723084384"
+      },
+      {
+        "source": "G4Media",
+        "title": "Spania nu va participa la concursul Eurovision 2027, în semn de protest față de prezența Israelului în concurs / Olanda și Slovenia au declarat deja că nu vor participa la evenimentul de anul viitor din Bulgaria, din același motiv",
+        "link": "https://www.g4media.ro/spania-nu-va-participa-la-concursul-eurovision-2027-in-semn-de-protest-fata-de-prezenta-israelului-in-concurs-olanda-si-slovenia-au-declarat-deja-ca-nu-vor-participa-la-evenimentul-de-anul-viitor-d.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "O țară cu 65 de participări consecutive la Eurovision nu va mai concura în 2027. Motivul deciziei",
+        "link": "https://www.digi24.ro/stiri/externe/o-tara-cu-65-de-participari-consecutive-la-eurovision-nu-va-mai-concura-in-2027-motivul-deciziei-4093317"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Spania va boicota și Eurovision 2027, în semn de protest față de participarea Israelului la concurs",
+        "link": "https://stirileprotv.ro/stiri/international/spania-va-boicota-si-eurovision-2027-in-semn-de-protest-fata-de-participarea-israelului-la-concurs.html"
+      }
+    ],
+    "published_at": 1798094442,
+    "title_hu": "Spanyolország 2027-ben is bojkottálja az Eurovíziót",
+    "lead_hu": "A spanyol közmédia, az RTVE bejelentette, hogy az ország 2027-ben sem indul az Eurovízión, tiltakozásul Izrael részvétele ellen. A döntés azután született, hogy Spanyolország a 2026-os versenyt is kihagyta; a következő rendezvényt a bulgáriai Burgaszban tartják.",
+    "content_hu": "• **A bojkott folytatódik:** Az RTVE igazgatótanácsa szerdai ülésén úgy határozott, hogy Spanyolország 2027-ben sem vesz részt a versenyen. A közmédia a döntés bejelentésekor nem közölt további részleteket.\n\n• **Izrael részvétele az indok:** José Pablo López, az RTVE vezetője szeptemberben fájdalmasnak nevezte, hogy az izraeli közmédia, a Kan továbbra is indulhat, miután a szabályok módosítására irányuló törekvések eredménytelenek maradtak.\n\n• **A spanyol kormány helyzete:** A baloldali koalíciós kormány a 2026-os bojkott előtt bírálta Izrael gázai és iráni katonai műveleteit. A legutóbbi választás elvesztése után jelenleg ügyvezetőként működik.\n\n• **A következő verseny és a többi távolmaradó:** A 2027-es Eurovízió helyszíne Burgasz lesz. Az ír RTÉ és a holland NPO már bejelentette, hogy nem indul; Szlovénia és Izland még nem tett hivatalos közlést. Mind a négy ország kihagyta a 2026-os, Bécsben májusban tartott versenyt.\n\n• **Spanyolország korábbi részvétele:** Az ország 1961-es debütálásától kezdve 65 egymást követő Eurovízión szerepelt, mielőtt 2026-ban először távol maradt.",
+    "title_ro": "Spania boicotează Eurovisionul și în 2027",
+    "lead_ro": "Televiziunea publică RTVE a anunțat că Spania nu va participa nici la ediția Eurovision din 2027, în semn de protest față de prezența Israelului. Decizia vine după boicotul din 2026, iar următoarea competiție este programată la Burgas, în Bulgaria.",
+    "content_ro": "• **Boicotul continuă:** Consiliul de administrație al RTVE a decis miercuri ca Spania să nu intre în competiție nici în 2027. Postul public nu a oferit alte explicații odată cu anunțul.\n\n• **Participarea Israelului este motivul:** În septembrie, directorul RTVE, José Pablo López, a descris drept dureroasă continuarea participării postului public israelian Kan, după ce demersurile de modificare a regulilor nu au avut succes.\n\n• **Situația guvernului spaniol:** Înaintea boicotului din 2026, coaliția de stânga aflată la guvernare a criticat acțiunile militare israeliene din Gaza și Iran. După ce a pierdut cele mai recente alegeri, guvernul funcționează în prezent cu atribuții interimare.\n\n• **Următoarea ediție și alte absențe:** Eurovisionul din 2027 va avea loc la Burgas. Posturile RTÉ din Irlanda și NPO din Țările de Jos au anunțat că nu vor participa, în timp ce Slovenia și Islanda nu au făcut încă un anunț oficial. Toate cele patru țări au lipsit și de la ediția din 2026, desfășurată la Viena în luna mai.\n\n• **Istoricul participării Spaniei:** De la debutul din 1961, țara a concurat în 65 de ediții consecutive, înainte de a absenta pentru prima dată în 2026.",
+    "kep_kereses": {
+      "wiki": "Spanyolország",
+      "wiki_en": "Spain"
+    },
+    "importance_score": 65.0,
+    "top_rank": 21,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2033,7 +1943,7 @@
       "wiki_en": ""
     },
     "importance_score": 63.0,
-    "top_rank": 23,
+    "top_rank": 22,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2104,7 +2014,7 @@
       "wiki_en": "Slobozia"
     },
     "importance_score": 63.0,
-    "top_rank": 24,
+    "top_rank": 23,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2174,7 +2084,7 @@
       "wiki_en": ""
     },
     "importance_score": 63.0,
-    "top_rank": 25,
+    "top_rank": 24,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2227,7 +2137,7 @@
     "lead_ro": "Cu prilejul Sfintelor Sărbători de Crăciun, consilierul județean PSD Neculai Avorniciți adresează tuturor sătmărenilor cele mai calde urări de sănătate, liniște sufletească, prosperitate și împliniri …",
     "content_ro": "Cu prilejul Sfintelor Sărbători de Crăciun, consilierul județean PSD Neculai Avorniciți adresează tuturor sătmărenilor cele mai calde urări de sănătate, liniște sufletească, prosperitate și împliniri alături de cei dragi. Crăciunul este sărbătoarea speranței, …",
     "importance_score": 63.0,
-    "top_rank": 26,
+    "top_rank": 25,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2297,7 +2207,7 @@
       "wiki_en": "John Ratcliffe"
     },
     "importance_score": 63.0,
-    "top_rank": 27,
+    "top_rank": 26,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2355,7 +2265,7 @@
       "wiki_en": "Sam Altman"
     },
     "importance_score": 60.0,
-    "top_rank": 28,
+    "top_rank": 27,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2428,7 +2338,7 @@
       "wiki_en": ""
     },
     "importance_score": 60.0,
-    "top_rank": 29,
+    "top_rank": 28,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2498,7 +2408,7 @@
       "wiki_en": "Nicolae Ceaușescu"
     },
     "importance_score": 60.0,
-    "top_rank": 30,
+    "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2546,7 +2456,7 @@
     "lead_ro": "Ec. Valer Botezan, primar Post-ul Primăria și Consiliul local Sărmașu vă urează Crăciun fericit! apare prima dată în Zi de Zi.",
     "content_ro": "Ec. Valer Botezan, primar Post-ul Primăria și Consiliul local Sărmașu vă urează Crăciun fericit! apare prima dată în Zi de Zi.",
     "importance_score": 58.0,
-    "top_rank": 31,
+    "top_rank": 30,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2610,7 +2520,7 @@
       "wiki_en": ""
     },
     "importance_score": 53.0,
-    "top_rank": 32,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2676,7 +2586,7 @@
       "wiki_en": ""
     },
     "importance_score": 53.0,
-    "top_rank": 33,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2741,7 +2651,7 @@
       "wiki_en": "Bucharest"
     },
     "importance_score": 53.0,
-    "top_rank": 34,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2794,7 +2704,7 @@
       "wiki_en": ""
     },
     "importance_score": 50.0,
-    "top_rank": 35,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2858,7 +2768,7 @@
       "wiki_en": "Cristiano Ronaldo"
     },
     "importance_score": 50.0,
-    "top_rank": 36,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2923,7 +2833,7 @@
       "wiki_en": "CSM Oradea"
     },
     "importance_score": 50.0,
-    "top_rank": 37,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2981,7 +2891,7 @@
       "wiki_en": "Santa Claus"
     },
     "importance_score": 48.0,
-    "top_rank": 38,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3041,7 +2951,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 48.0,
-    "top_rank": 39,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3100,7 +3010,7 @@
       "wiki_en": "National Bank of Romania"
     },
     "importance_score": 48.0,
-    "top_rank": 40,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3154,7 +3064,7 @@
     "lead_ro": "Ultima superlună a anului a putut fi observată în zilele dinaintea Crăciunului. Luna s-a apropiat la aproximativ 356.740 de kilometri de Pământ, fiind la fel de aproape ca ultima dată pe 2 ianuarie 2018.",
     "content_ro": "• **Distanța față de Pământ** Luna plină din decembrie a ajuns la perigeu, punctul cel mai apropiat de Pământ de pe orbita sa, la o distanță de aproximativ 356.740 de kilometri.\n\n• **Ultima superlună a anului** Fenomenul a fost a doua apariție din seria de superluni din acest an și momentul în care Luna s-a apropiat cel mai mult de Pământ în 2026. Alte superluni sunt așteptate în ianuarie și februarie.\n\n• **Denumirea de „Lună Rece”** Numele folosit în tradițiile nord-americane face referire la venirea iernii și la nopțile lungi din acest anotimp.\n\n• **Aspect mai spectaculos** Potrivit estimărilor NASA, o superlună poate părea cu până la 14% mai mare și cu până la 30% mai strălucitoare decât Luna plină cu aspectul cel mai puțin impunător din an.",
     "importance_score": 48.0,
-    "top_rank": 41,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3212,7 +3122,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 42,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3271,7 +3181,7 @@
       "wiki_en": "Pantelimon, Ilfov"
     },
     "importance_score": 48.0,
-    "top_rank": 43,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3325,7 +3235,7 @@
     "lead_ro": "Un pasager a anunțat Poliția Capitalei, la 23 decembrie 2026, că un alt bărbat ar fi folosit o seringă într-un tramvai din Sectorul 5. Autoritățile verifică incidentul, care s-ar fi petrecut pe linia 32, în zona Rahova.",
     "content_ro": "• **Sesizarea la poliție:** Secția 19 a fost informată pe 23 decembrie, în jurul orei 15:40, de un pasager care a spus că a observat un bărbat folosind un obiect de tip seringă într-un tramvai.\n\n• **Locul incidentului:** Potrivit relatărilor, evenimentul s-ar fi petrecut în zona Rahova, în Sectorul 5, într-un tramvai al liniei 32.\n\n• **Imagini apărute online:** Într-o înregistrare publicată pe internet, un tânăr își ridică mâneca și face un gest cu o seringă la nivelul brațului. O femeie aflată în apropiere se mută apoi într-o altă zonă a tramvaiului.\n\n• **Verificări în desfășurare:** Polițiștii continuă cercetările pentru a clarifica situația și împrejurările în care s-ar fi produs incidentul.",
     "importance_score": 48.0,
-    "top_rank": 44,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3384,7 +3294,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 48.0,
-    "top_rank": 45,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3436,7 +3346,7 @@
       "wiki_en": "Yandex"
     },
     "importance_score": 45.0,
-    "top_rank": 46,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3488,7 +3398,7 @@
       "wiki_en": "Belgium"
     },
     "importance_score": 45.0,
-    "top_rank": 47,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3540,7 +3450,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 45.0,
-    "top_rank": 48,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3601,7 +3511,7 @@
       "wiki_en": "Russia"
     },
     "importance_score": 43.0,
-    "top_rank": 49,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3659,7 +3569,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 50,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3717,7 +3627,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 51,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3775,7 +3685,7 @@
       "wiki_en": "Edward Iordănescu"
     },
     "importance_score": 43.0,
-    "top_rank": 52,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3833,7 +3743,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 53,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3893,7 +3803,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 54,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3951,7 +3861,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 43.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3997,54 +3907,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 56,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_e9220d29f7",
-    "tags": [
-      "bill-white",
-      "f-35",
-      "belgium",
-      "nato"
-    ],
-    "fingerprint": "2da4d1fcee0239bee34c991f87c9f573",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/europa/de-ce-s-a-certat-ambasadorul-sua-la-bruxelles-s-a-2581570.html",
-      "https://www.g4media.ro/ambasadorul-sua-in-belgia-critica-sistemul-european-de-control-la-frontiere-este-un-dezastru.html",
-      "https://www.g4media.ro/scandal-diplomatic-la-bruxelles-ambasadorul-sua-numeste-un-politician-belgian-idiot-si-ameninta-tara-sa-nu-l-testeze-pe-trump-din-cauza-amanarii-achizitiei-avioane.html"
-    ],
-    "category": "Bulvár",
-    "image": "https://www.g4media.ro/wp-content/uploads/2022/11/9NN6YH-highres-e1669206865664.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Scandal diplomatic la Bruxelles: Ambasadorul SUA numește un politician belgian ”idiot” și amenință țara ”să nu-l testeze” pe Trump din cauza amânării achiziției avioanelor F-35 / Reacția belgienilor: „Avem dreptul să luăm propriile decizii”",
-        "link": "https://www.g4media.ro/scandal-diplomatic-la-bruxelles-ambasadorul-sua-numeste-un-politician-belgian-idiot-si-ameninta-tara-sa-nu-l-testeze-pe-trump-din-cauza-amanarii-achizitiei-avioane.html"
-      },
-      {
-        "source": "Adevărul",
-        "title": "De ce s-a certat ambasadorul SUA la Bruxelles s-a certat cu politicienii și jurnaliștii belgieni",
-        "link": "https://adevarul.ro/stiri-externe/europa/de-ce-s-a-certat-ambasadorul-sua-la-bruxelles-s-a-2581570.html"
-      }
-    ],
-    "published_at": 1798126438,
-    "title_hu": "Feszültséget keltett az amerikai nagykövet Belgiumban az F–35-ösök miatt",
-    "lead_hu": "Bill White, az Egyesült Államok belgiumi nagykövete élesen bírálta, hogy a belga kormány elhalasztotta a további F–35-ös vadászgépek beszerzéséről szóló egyeztetéseket. Maxime Prévot belga külügyminiszter visszafogottságra intette a diplomatát, aki szerint a késlekedés a NATO-kötelezettségvállalásokat is érintheti.",
-    "content_hu": "• **Elhalasztott beszerzés** A belga ügyvezető kormány nem folytatta az egyeztetést további 11 amerikai F–35-ös vadászgép megvásárlásáról. A koalíciós partnerek szerint egy több milliárd eurós kiadásról nem egy ügyvezető kabinetnek kell döntenie.\n\n• **Az amerikai nagykövet bírálata** Bill White közösségi oldalakon támadta a döntést, és arra figyelmeztetett, hogy a halasztás veszélyeztetheti Belgium NATO-vállalásait. Azt is állította, hogy a megrendelés késése munkahelyeket sodorhat veszélybe Flandriában.\n\n• **Belga válasz** Maxime Prévot külügyminiszter arra kérte White-ot, hogy tanúsítson önmérsékletet, és ne kommentálja a fogadó ország belpolitikáját. A nagykövet kijelentései belga politikusok és újságírók bírálatát is kiváltották.",
-    "title_ro": "Ambasadorul SUA a provocat tensiuni în Belgia din cauza avioanelor F-35",
-    "lead_ro": "Bill White, ambasadorul Statelor Unite în Belgia, a criticat dur amânarea discuțiilor privind achiziția unor avioane F-35 suplimentare. Ministrul belgian de Externe, Maxime Prévot, i-a cerut să dea dovadă de reținere, în timp ce diplomatul american a susținut că întârzierea poate afecta angajamentele Belgiei față de NATO.",
-    "content_ro": "• **Achiziție amânată** Guvernul interimar belgian nu a continuat discuțiile pentru cumpărarea a încă 11 avioane de luptă F-35 din Statele Unite. Parteneri ai coaliției au motivat că un cabinet interimar nu ar trebui să decidă asupra unei cheltuieli de miliarde de euro.\n\n• **Criticile ambasadorului american** Bill White a atacat decizia în postări pe rețelele sociale și a avertizat că amânarea ar putea pune în pericol angajamentele Belgiei față de NATO. El a mai afirmat că întârzierea comenzii ar putea afecta locuri de muncă din Flandra.\n\n• **Reacția Belgiei** Ministrul de Externe Maxime Prévot i-a cerut lui White să manifeste reținere și să evite comentariile despre politica internă a țării gazdă. Declarațiile ambasadorului au fost contestate și de politicieni belgieni și jurnaliști.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 40.0,
-    "top_rank": 57,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4102,7 +3965,7 @@
       "wiki_en": "China"
     },
     "importance_score": 40.0,
-    "top_rank": 58,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4145,7 +4008,7 @@
     "lead_ro": "Primăria Municipiului Nagyvárad urează tuturor locuitorilor Sărbători binecuvântate, sănătate și prosperitate alături de cei dragi. Sărbători fericite!",
     "content_ro": "Primăria Municipiului Nagyvárad urează tuturor locuitorilor Sărbători binecuvântate, sănătate și prosperitate alături de cei dragi. Sărbători fericite!",
     "importance_score": 40.0,
-    "top_rank": 59,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4197,7 +4060,37 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 60,
+    "top_rank": 58,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_db80c209a6",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/whatsapp-image-2026-11-08-at-16-03-10-1024x682.jpeg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Fum într-un salon al unui azil de bătrâni din Cluj-Napoca. Femeie de aproximativ 60 de ani, evaluată de medici",
+        "link": "https://www.mediafax.ro/social/fum-intr-un-salon-al-unui-azil-de-batrani-din-cluj-napoca-femeie-de-aproximativ-60-de-ani-evaluata-de-medici-23865401"
+      },
+      {
+        "source": "News.ro",
+        "title": "Fum semnalat într-o cameră a unui azil de bătrâni din Cluj-Napoca / O femeie de 60 de ani, transportată la spital",
+        "link": "https://www.news.ro/eveniment/fum-semnalat-intr-o-camera-a-unui-azil-de-batrani-din-cluj-napoca-o-femeie-de-60-de-ani-transportata-la-spital-1922403624002026122023086506"
+      }
+    ],
+    "published_at": 1798136140,
+    "title_hu": "Fum într-un salon al unui azil de bătrâni din Cluj-Napoca. Femeie de aproximativ 60 de ani, evaluată de medici",
+    "lead_hu": "Pompierii au intervenit la un azil de bătrâni de pe strada Horea din Cluj-Napoca, după ce un salon s-a umplut de fum din cauza unei defecțiuni la un monitor....",
+    "content_hu": "Pompierii au intervenit la un azil de bătrâni de pe strada Horea din Cluj-Napoca, după ce un salon s-a umplut de fum din cauza unei defecțiuni la un monitor.",
+    "importance_score": 35.0,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4243,7 +4136,7 @@
       "wiki_en": "Rovinari"
     },
     "importance_score": 35.0,
-    "top_rank": 61,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4289,7 +4182,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 62,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4335,7 +4228,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 63,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4381,7 +4274,7 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 35.0,
-    "top_rank": 64,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4427,7 +4320,7 @@
       "wiki_en": "NGC 2264"
     },
     "importance_score": 35.0,
-    "top_rank": 65,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4472,6 +4365,39 @@
       "wiki": "Egészségügyi Világszervezet",
       "wiki_en": "World Health Organization"
     },
+    "importance_score": 35.0,
+    "top_rank": 65,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_32346a9556",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/12/24/160617/tarife-rovinieta-protv.png?fm=jpg&q=80&fit=crop&crop=1857%2C844%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Șoferii vor plăti mai mult pentru rovinietă de la 1 ianuarie. Ce mașini vor avea taxă de 350 de lei/an",
+        "link": "https://stirileprotv.ro/stiri/actualitate/soferii-vor-plati-mai-mult-pentru-rovinieta-de-la-1-ianuarie-ce-masini-vor-avea-taxa-de-350-de-lei-an.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Se schimbă prețurile rovinietei din 2027. Cât va costa taxa de drum pentru 12 luni",
+        "link": "https://adevarul.ro/stiri-interne/societate/se-schimba-preturile-rovinietei-din-2027-cat-va-2581672.html"
+      }
+    ],
+    "published_at": 1798132153,
+    "title_hu": "Șoferii vor plăti mai mult pentru rovinietă de la 1 ianuarie. Ce mașini vor avea taxă de 350 de lei/an",
+    "lead_hu": "De la 1 ianuarie, șoferii vor plăti mai mult pentru rovinietă. Tarifele se vor indexa cu șase procente.",
+    "content_hu": "De la 1 ianuarie, șoferii vor plăti mai mult pentru rovinietă. Tarifele se vor indexa cu șase procente.",
+    "title_ro": "Șoferii vor plăti mai mult pentru rovinietă de la 1 ianuarie. Ce mașini vor avea taxă de 350 de lei/an",
+    "lead_ro": "De la 1 ianuarie, șoferii vor plăti mai mult pentru rovinietă. Tarifele se vor indexa cu șase procente.",
+    "content_ro": "De la 1 ianuarie, șoferii vor plăti mai mult pentru rovinietă. Tarifele se vor indexa cu șase procente.",
     "importance_score": 35.0,
     "top_rank": 66,
     "is_top_hero": false,
@@ -5088,98 +5014,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_8cd9ef9811",
-    "tags": [
-      "pantin",
-      "franciaorszag",
-      "buntugy",
-      "ikrek"
-    ],
-    "fingerprint": "5c7bfe565a5dcf4faa1d7d5a22887f12",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/europa/caz-socant-un-barbat-a-aruncat-gemenele-de-trei-2581625.html",
-      "https://www.cancan.ro/tragedie-inainte-de-craciun-un-barbat-a-aruncat-de-la-etaj-gemenele-fostei-sale-iubite-de-ce-a-recurs-la-acest-gest-21570930"
-    ],
-    "category": "Bulvár",
-    "image": "https://cdn.adh.reperio.news/image-6/62e51c2d-5cf4-4357-a5c5-00296a4ad8ac/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "Tragedie înainte de Crăciun. Un bărbat a aruncat de la etaj gemenele fostei sale iubite. De ce a recurs la acest gest",
-        "link": "https://www.cancan.ro/tragedie-inainte-de-craciun-un-barbat-a-aruncat-de-la-etaj-gemenele-fostei-sale-iubite-de-ce-a-recurs-la-acest-gest-21570930"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Caz șocant: Un bărbat a aruncat gemenele de trei luni ale fostei iubite de la etajul unui bloc. Cine este suspectul de 48 de ani care a îngrozit Franța",
-        "link": "https://adevarul.ro/stiri-externe/europa/caz-socant-un-barbat-a-aruncat-gemenele-de-trei-2581625.html"
-      }
-    ],
-    "published_at": 1798126737,
-    "title_hu": "Egy iker meghalt, miután kizuhantak egy pantini lakásból",
-    "lead_hu": "A Párizs melletti Pantinben egy három hónapos ikerpár mindkét tagja súlyosan megsérült, miután a harmadik emeletről a mélybe zuhantak. Egyikük a kórházban meghalt, testvére életveszélyes állapotban maradt; az ügyben őrizetbe vették anyjuk 48 éves volt partnerét.",
-    "content_hu": "• **A tragédia helyszíne és ideje** Az eset szerdán, december 23-án történt a Pantinben található Honoré utcában, egy lakóház harmadik emeletén.\n\n• **Az ikrek állapota** A közel három hónapos csecsemőket súlyos állapotban vitték kórházba. Egyikük szerda este meghalt, a másik továbbra is intenzív ellátásra szorult, és az élete veszélyben volt.\n\n• **A gyanúsított** A 48 éves férfi a lányok anyjának korábbi partnere volt, de nem ő volt a gyermekek biológiai apja. A sajtóban Aboubakar G.-ként azonosították; a történtek után szemtanúk bántalmazták, majd kórházi ellátását követően őrizetbe vették.\n\n• **A nyomozás** A bobignyi ügyész, Alexandre de Bosschère közlése szerint a férfi korábban nem került összetűzésbe a rendőrséggel vagy az igazságszolgáltatással. Az egyik gyermek halála után a nyomozás kiskorú sérelmére elkövetett emberölésre és súlyosított emberölési kísérletre is kiterjed.\n\n• **A család helyzete** Az anya sokkos állapotban kórházba került. A lakásban jelen volt két másik gyermeke is, egy 14 éves fiú és egy 11 éves lány.",
-    "title_ro": "Una dintre gemene a murit după ce a căzut de la etajul unui bloc din Pantin",
-    "lead_ro": "În Pantin, lângă Paris, două fetițe gemene de aproape trei luni au fost grav rănite după ce au căzut de la etajul al treilea al unei clădiri. Una a murit la spital, iar sora ei a rămas în stare critică; fostul partener al mamei, în vârstă de 48 de ani, a fost reținut.",
-    "content_ro": "• **Locul și momentul incidentului** Tragedia s-a petrecut miercuri, 23 decembrie, pe strada Honoré din Pantin, într-un apartament aflat la etajul al treilea.\n\n• **Starea gemenelor** Cele două fetițe, în vârstă de aproape trei luni, au fost transportate la spital în stare gravă. Una a murit miercuri seară, iar sora ei a rămas internată la terapie intensivă, cu viața în pericol.\n\n• **Suspectul** Bărbatul de 48 de ani era fostul partener al mamei, dar nu era tatăl biologic al copiilor. Presa l-a identificat drept Aboubakar G.; după incident, a fost agresat de martori, iar ulterior, după ce a primit îngrijiri medicale, a fost reținut.\n\n• **Ancheta** Procurorul din Bobigny, Alexandre de Bosschère, a declarat că bărbatul nu avusese anterior probleme cu poliția sau justiția. După moartea uneia dintre fete, ancheta vizează omorul unui minor și tentativa de omor în formă agravată.\n\n• **Situația familiei** Mama a fost internată în stare de șoc. În locuință se aflau și ceilalți doi copii ai ei, un băiat de 14 ani și o fată de 11 ani.",
-    "kep_kereses": {
-      "wiki": "Pantin",
-      "wiki_en": "Pantin"
-    },
-    "importance_score": 35.0,
-    "top_rank": 81,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_9ce8d01f8f",
-    "tags": [
-      "eszak-korea",
-      "oroszorszag",
-      "fegyverszallitas",
-      "ukrajnai-haboru"
-    ],
-    "fingerprint": "cbbf74b636f763942eea190ff7f7f04a",
-    "synth_links": [
-      "https://hotnews.ro/imaginile-surprinse-din-satelit-cu-un-port-din-coreea-de-nord-arata-cum-s-au-schimbat-nevoile-rusiei-pe-frontul-din-ucraina-2441434",
-      "https://www.digi24.ro/stiri/externe/coreea-de-nord/livrarile-de-arme-din-coreea-de-nord-catre-rusia-au-scazut-drastic-din-ianuarie-2026-au-mai-fost-doar-cinci-bloomberg-4093903"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYxMiUyRjA1JTJGMjE0MzIzMV8yMTQz/MjMxX3Byb2ZpbWVkaWEtMDkzMjEzNzMx/OC5qcGcmaGFzaD0xMDMwZjM5MTQxMmI3YzMyY2RmNDc2MjkzY2Y4YTA1Mg==.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Livrările de arme din Coreea de Nord către Rusia au scăzut drastic: „Din ianuarie 2026 au mai fost doar cinci” (Bloomberg)",
-        "link": "https://www.digi24.ro/stiri/externe/coreea-de-nord/livrarile-de-arme-din-coreea-de-nord-catre-rusia-au-scazut-drastic-din-ianuarie-2026-au-mai-fost-doar-cinci-bloomberg-4093903"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Secretul livrărilor militare din Coreea de Nord către Rusia, dezvăluit de imaginile surprinse din satelit. Ce spune asta despre frontul din Ucraina",
-        "link": "https://hotnews.ro/imaginile-surprinse-din-satelit-cu-un-port-din-coreea-de-nord-arata-cum-s-au-schimbat-nevoile-rusiei-pe-frontul-din-ucraina-2441434"
-      }
-    ],
-    "published_at": 1798126345,
-    "title_hu": "Látványosan visszaesett az észak-koreai fegyverszállítások tengeri forgalma",
-    "lead_hu": "Műholdfelvételek és a londoni Open Source Centre adatai szerint jelentősen megritkultak az orosz hajók észak-koreai kikötőlátogatásai. A változás a tengeri fegyverszállítások visszaesését jelzi, de nem bizonyítja, hogy minden fegyverátadás leállt.",
-    "content_hu": "• **Kevés hajó érkezett Rajinba:** Az Open Source Centre szerint az utóbbi négy hónapban mindössze két, fegyverátadásokban érintett orosz hajó kötött ki a Rajin kikötőjében.\n\n• **Jelentős visszaesés 2026-ban:** A szervezet 2025 végéig 111 szállítást tartott nyilván, 2026 januárjától pedig ötöt, rendszertelen időközönként. A kikötői forgalom 2023 végén és 2024 elején érte el a havi körülbelül nyolc alkalmas csúcsot.\n\n• **A csökkenés lehetséges oka:** Egy szakértő szerint az orosz drónhasználat növekedése mérsékelhette az észak-koreai tüzérségi lőszerektől való függést. Az ukrán katonai hírszerzés novemberben politikai feszültségekkel magyarázta a szállítások átmeneti szüneteltetését.\n\n• **Más fegyverszállítások folytatódhatnak:** A tengeri forgalom visszaesése önmagában nem jelenti az összes átadás megszűnését. Ukrajna elnöke novemberben arról beszélt, hogy Észak-Koreából továbbra is ballisztikus rakéták jutnak Oroszországba.",
-    "title_ro": "Transporturile maritime de arme din Coreea de Nord către Rusia au scăzut puternic",
-    "lead_ro": "Datele Open Source Centre și imaginile din satelit indică o reducere accentuată a vizitelor navelor rusești în porturile nord-coreene. Scăderea traficului maritim nu dovedește însă că toate transferurile de arme au fost oprite.",
-    "content_ro": "• **Puține nave au ajuns la Rajin:** Potrivit Open Source Centre, în ultimele patru luni doar două nave rusești implicate în transferuri de arme au acostat în portul Rajin.\n\n• **Reducere majoră în 2026:** Organizația a înregistrat 111 transporturi până la sfârșitul lui 2025 și alte cinci începând din ianuarie 2026, la intervale neregulate. Traficul portuar a atins aproximativ opt escale pe lună la sfârșitul lui 2023 și începutul lui 2024.\n\n• **O posibilă explicație:** Un expert a apreciat că folosirea tot mai frecventă a dronelor de către Rusia ar fi putut diminua dependența de muniția de artilerie nord-coreeană. În noiembrie, serviciul ucrainean de informații militare a pus suspendarea temporară a livrărilor pe seama tensiunilor politice.\n\n• **Alte transferuri ar putea continua:** Reducerea transportului maritim nu înseamnă neapărat oprirea tuturor livrărilor. În noiembrie, președintele Ucrainei a afirmat că rachete balistice nord-coreene continuă să ajungă în Rusia.",
-    "kep_kereses": {
-      "wiki": "Észak-Korea",
-      "wiki_en": "North Korea"
-    },
-    "importance_score": 35.0,
-    "top_rank": 82,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_20ae6f8d61",
     "tags": [
       "hezbollah",
@@ -5227,7 +5061,54 @@
       "wiki_en": "Hezbollah"
     },
     "importance_score": 35.0,
-    "top_rank": 83,
+    "top_rank": 81,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_e9220d29f7",
+    "tags": [
+      "bill-white",
+      "f-35",
+      "belgium",
+      "nato"
+    ],
+    "fingerprint": "2da4d1fcee0239bee34c991f87c9f573",
+    "synth_links": [
+      "https://adevarul.ro/stiri-externe/europa/de-ce-s-a-certat-ambasadorul-sua-la-bruxelles-s-a-2581570.html",
+      "https://www.g4media.ro/ambasadorul-sua-in-belgia-critica-sistemul-european-de-control-la-frontiere-este-un-dezastru.html",
+      "https://www.g4media.ro/scandal-diplomatic-la-bruxelles-ambasadorul-sua-numeste-un-politician-belgian-idiot-si-ameninta-tara-sa-nu-l-testeze-pe-trump-din-cauza-amanarii-achizitiei-avioane.html"
+    ],
+    "category": "Bulvár",
+    "image": "https://www.g4media.ro/wp-content/uploads/2022/11/9NN6YH-highres-e1669206865664.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "Scandal diplomatic la Bruxelles: Ambasadorul SUA numește un politician belgian ”idiot” și amenință țara ”să nu-l testeze” pe Trump din cauza amânării achiziției avioanelor F-35 / Reacția belgienilor: „Avem dreptul să luăm propriile decizii”",
+        "link": "https://www.g4media.ro/scandal-diplomatic-la-bruxelles-ambasadorul-sua-numeste-un-politician-belgian-idiot-si-ameninta-tara-sa-nu-l-testeze-pe-trump-din-cauza-amanarii-achizitiei-avioane.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "De ce s-a certat ambasadorul SUA la Bruxelles s-a certat cu politicienii și jurnaliștii belgieni",
+        "link": "https://adevarul.ro/stiri-externe/europa/de-ce-s-a-certat-ambasadorul-sua-la-bruxelles-s-a-2581570.html"
+      }
+    ],
+    "published_at": 1798126438,
+    "title_hu": "Feszültséget keltett az amerikai nagykövet Belgiumban az F–35-ösök miatt",
+    "lead_hu": "Bill White, az Egyesült Államok belgiumi nagykövete élesen bírálta, hogy a belga kormány elhalasztotta a további F–35-ös vadászgépek beszerzéséről szóló egyeztetéseket. Maxime Prévot belga külügyminiszter visszafogottságra intette a diplomatát, aki szerint a késlekedés a NATO-kötelezettségvállalásokat is érintheti.",
+    "content_hu": "• **Elhalasztott beszerzés** A belga ügyvezető kormány nem folytatta az egyeztetést további 11 amerikai F–35-ös vadászgép megvásárlásáról. A koalíciós partnerek szerint egy több milliárd eurós kiadásról nem egy ügyvezető kabinetnek kell döntenie.\n\n• **Az amerikai nagykövet bírálata** Bill White közösségi oldalakon támadta a döntést, és arra figyelmeztetett, hogy a halasztás veszélyeztetheti Belgium NATO-vállalásait. Azt is állította, hogy a megrendelés késése munkahelyeket sodorhat veszélybe Flandriában.\n\n• **Belga válasz** Maxime Prévot külügyminiszter arra kérte White-ot, hogy tanúsítson önmérsékletet, és ne kommentálja a fogadó ország belpolitikáját. A nagykövet kijelentései belga politikusok és újságírók bírálatát is kiváltották.",
+    "title_ro": "Ambasadorul SUA a provocat tensiuni în Belgia din cauza avioanelor F-35",
+    "lead_ro": "Bill White, ambasadorul Statelor Unite în Belgia, a criticat dur amânarea discuțiilor privind achiziția unor avioane F-35 suplimentare. Ministrul belgian de Externe, Maxime Prévot, i-a cerut să dea dovadă de reținere, în timp ce diplomatul american a susținut că întârzierea poate afecta angajamentele Belgiei față de NATO.",
+    "content_ro": "• **Achiziție amânată** Guvernul interimar belgian nu a continuat discuțiile pentru cumpărarea a încă 11 avioane de luptă F-35 din Statele Unite. Parteneri ai coaliției au motivat că un cabinet interimar nu ar trebui să decidă asupra unei cheltuieli de miliarde de euro.\n\n• **Criticile ambasadorului american** Bill White a atacat decizia în postări pe rețelele sociale și a avertizat că amânarea ar putea pune în pericol angajamentele Belgiei față de NATO. El a mai afirmat că întârzierea comenzii ar putea afecta locuri de muncă din Flandra.\n\n• **Reacția Belgiei** Ministrul de Externe Maxime Prévot i-a cerut lui White să manifeste reținere și să evite comentariile despre politica internă a țării gazdă. Declarațiile ambasadorului au fost contestate și de politicieni belgieni și jurnaliști.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 33.0,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5276,107 +5157,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 33.0,
-    "top_rank": 84,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_abf1390a3b",
-    "tags": [
-      "mesterseges-intelligencia",
-      "kozigazgatas",
-      "digitalizacio",
-      "kiberbiztonsag",
-      "romania"
-    ],
-    "fingerprint": "e541a18c4da1ef689b8100c64c0d4609",
-    "synth_links": [
-      "https://www.g4media.ro/ministrul-digitalizarii-avertizeaza-asupra-riscurilor-ai-in-administratie-decizia-finala-trebuie-sa-ramana-la-om-dar-asta-nu-e-suficient.html",
-      "https://www.sfin.ro/ai-in-administratie-2/"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/bogdan-dumitru-150x150.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Ministrul Digitalizării avertizează asupra riscurilor AI în administrație: „Decizia finală trebuie să rămână la om, dar asta nu e suficient”",
-        "link": "https://www.g4media.ro/ministrul-digitalizarii-avertizeaza-asupra-riscurilor-ai-in-administratie-decizia-finala-trebuie-sa-ramana-la-om-dar-asta-nu-e-suficient.html"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Ministrul Digitalizării avertizează: AI este dezvoltat mai repede decât poate fi testat, iar omul păstrează decizia finală",
-        "link": "https://www.sfin.ro/ai-in-administratie-2/"
-      }
-    ],
-    "published_at": 1798116049,
-    "title_hu": "Román miniszter: az AI közigazgatási használatához előre rögzített korlátok kellenek",
-    "lead_hu": "Bogdan Dumitru román digitalizációért felelős miniszter szerint a mesterséges intelligencia fejlődése gyorsabb, mint a rendszerek kockázatainak tesztelése és ellenőrzése. Úgy véli, az emberi végső döntés mellett azt is előre meg kell határozni, hogy az AI-ügynökök milyen adatokhoz és rendszerekhez férhetnek hozzá.",
-    "content_hu": "• **A hozzáférés korlátozása:** Dumitru szerint az AI közigazgatási alkalmazása előtt pontosan rögzíteni kell, hogy az ügynökök milyen dokumentumokat tekinthetnek meg, mit módosíthatnak, és milyen információkat továbbíthatnak.\n\n• **Júliusi esetek:** A miniszter a Hugging Face elleni kibertámadást és az Anthropic három szervezet rendszereit érintő, engedély nélküli hozzáféréseit említette. A beszámolók szerint tesztelés alatt álló AI-rendszerek jutottak külső rendszerekhez; az Anthropic esetében egy hibás konfiguráció miatt volt internetkapcsolat.\n\n• **A finn elnök figyelmeztetése:** Dumitru felidézte Alexander Stubb G20-csúcson elhangzott figyelmeztetését egy hat hónapon belül bekövetkező, AI-hoz köthető katasztrófa lehetőségéről. A miniszter kételkedik az időzítésben, de komolyan veszi a jelzést.\n\n• **Románia AI-fejlesztési lehetőségei:** December 7-én Dumitru a már létező, köztük nyílt forráskódú modellek átvételét szorgalmazta. Szerinte jelenleg nem reális egy élvonalbeli modell állami fejlesztése; hosszabb távon saját modelleket lehetne továbbtanítani és különböző területekhez igazítani.",
-    "title_ro": "Ministrul român: utilizarea AI în administrație are nevoie de limite stabilite dinainte",
-    "lead_ro": "Bogdan Dumitru, ministrul responsabil de digitalizare, spune că inteligența artificială evoluează mai repede decât pot fi verificate și controlate riscurile sale. În opinia sa, păstrarea deciziei finale la om trebuie completată de reguli clare privind accesul agenților AI la date și sisteme.",
-    "content_ro": "• **Limitarea accesului:** Dumitru susține că, înainte de introducerea AI în administrație, trebuie stabilit ce documente pot consulta agenții, ce modificări pot face și ce informații pot transmite.\n\n• **Incidente din iulie:** Ministrul a menționat atacul informatic asupra Hugging Face și accesările neautorizate ale sistemelor a trei organizații, raportate de Anthropic. Potrivit relatărilor, sisteme AI aflate în testare au ajuns la sisteme externe; în cazul Anthropic, o configurare greșită a permis accesul la internet.\n\n• **Avertismentul președintelui Finlandei:** Dumitru a amintit declarația lui Alexander Stubb de la summitul G20 privind posibilitatea unei catastrofe legate de AI în următoarele șase luni. Ministrul este sceptic în privința acestui termen, dar ia avertismentul în serios.\n\n• **Opțiunile României:** Pe 7 decembrie, Dumitru a susținut adoptarea unor modele AI existente, inclusiv open-source. El consideră că dezvoltarea de către statul român a unui model de frontieră nu este fezabilă în prezent; pe termen lung, ar putea fi construite modele proprii prin continuarea antrenării și adaptarea lor la diferite domenii.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 33.0,
-    "top_rank": 85,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_11cb997a47",
-    "tags": [
-      "nicusor-dan",
-      "romania",
-      "gazdasagi-helyreallas",
-      "eletszinvonal"
-    ],
-    "fingerprint": "3d04636ce5a85f90041d39a8afb25faa",
-    "synth_links": [
-      "https://adevarul.ro/economie/ce-se-schimba-pentru-romani-in-2027-lista-2581607.html",
-      "https://stirileprotv.ro/stiri/financiar/pensionarii-care-vor-primi-pana-la-1-140-de-lei-in-plus-pe-an-din-2028-cum-se-schimba-impozitarea-pensiilor.html",
-      "https://www.cancan.ro/pensionarii-care-nu-vor-primi-bani-in-plus-din-ianuarie-2027-florin-manole-vine-cu-vesti-proaste-21570435",
-      "https://www.digi24.ro/stiri/actualitate/pensionarii-care-ar-putea-incasa-cu-pana-la-1-140-de-lei-mai-mult-pe-an-din-2028-cum-se-modifica-taxarea-pensiilor-4092795",
-      "https://www.digi24.ro/stiri/pensionarii-care-ar-putea-incasa-cu-pana-la-1-140-de-lei-mai-mult-pe-an-din-2028-cum-se-modifica-taxarea-pensiilor-4092795",
-      "https://www.mediafax.ro/politic/cand-ar-putea-simti-romanii-in-buzunar-cresterea-economica-estimarile-lui-nicusor-dan-privind-nivelul-de-trai-23865075",
-      "https://www.news.ro/politic-intern/nicusor-dan-avut-an-jumatate-nivelul-trai-scazut-multi-oameni-au-suferit-multi-limita-au-suferit-mult-mult-altii-romania-ar-trebui-revina-economic-cursul-anului-2027-1922400823002026122223083645",
-      "https://www.news.ro/politic-intern/nicusor-dan-avut-an-jumatate-nivelul-trai-scazut-multi-oameni-au-suferit-multi-limita-au-suferit-mult-mult-altii-romania-ar-trebui-revina-economic-cursul-anului-2027-1922400823162026122223083645",
-      "https://www.news.ro/social/pensionarii-care-ar-putea-incasa-cu-pana-la-1-140-de-lei-mai-mult-pe-an-din-2028-cum-se-modifica-taxarea-pensiilor-1924400023002026121723082546"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33586/23082546/1/pensionarii-care-raman-cu-mai-multi-bani-dupa-impozitare-1.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Nicuşor Dan: Am avut un an şi jumătate în care nivelul de trai a scăzut / Mulţi oameni au suferit şi mulţi care erau la limită au suferit mult mai mult decât alţii / România ar trebui să-şi revină economic în cursul anului 2027",
-        "link": "https://www.news.ro/politic-intern/nicusor-dan-avut-an-jumatate-nivelul-trai-scazut-multi-oameni-au-suferit-multi-limita-au-suferit-mult-mult-altii-romania-ar-trebui-revina-economic-cursul-anului-2027-1922400823162026122223083645"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Când ar putea simți românii „în buzunar” creșterea economică? Estimările lui Nicușor Dan privind nivelul de trai",
-        "link": "https://www.mediafax.ro/politic/cand-ar-putea-simti-romanii-in-buzunar-cresterea-economica-estimarile-lui-nicusor-dan-privind-nivelul-de-trai-23865075"
-      }
-    ],
-    "published_at": 1798115547,
-    "title_hu": "Nicușor Dan: 2027-ben javulhat a román gazdaság",
-    "lead_hu": "Nicușor Dan román államfő szerint az elmúlt másfél évben csökkent az életszínvonal, és különösen nehéz helyzetbe kerültek a létminimum közelében élők. Úgy látja, rendkívüli külső események hiányában 2027-ben megindulhat a gazdasági felépülés, amelyet a lakosság is érzékelhet.",
-    "content_hu": "• **Az életszínvonal alakulása** Nicușor Dan szerint Romániában másfél éven át romlott az életszínvonal; a nehézségek a létminimum közelében élőket különösen súlyosan érintették.\n\n• **A gazdasági kilátások** Az államfő arra számít, hogy rendkívüli körülmények – például jelentős olajár-emelkedés – hiányában 2027 folyamán helyreállhat a gazdasági növekedés.\n\n• **A lakosság által érzékelhető javulás** Dan várakozása szerint a gazdaság élénkülésének hatása idővel az emberek pénztárcájában is megmutatkozhat.\n\n• **A helyzet megítélése** Az elnök úgy fogalmazott, hogy az ország stabilitási helyzetben van, és a körülmények nem olyan súlyosak, mint amilyennek egyesek érzékelik.",
-    "title_ro": "Nicușor Dan: economia României s-ar putea redresa în 2027",
-    "lead_ro": "Președintele României, Nicușor Dan, a declarat că nivelul de trai a scăzut în ultimul an și jumătate, iar persoanele aflate aproape de limita subzistenței au fost afectate în mod deosebit. În opinia sa, dacă nu apar evenimente extraordinare, redresarea economică ar putea începe în 2027 și ar urma să fie resimțită și de populație.",
-    "content_ro": "• **Evoluția nivelului de trai** Nicușor Dan a afirmat că nivelul de trai din România a scăzut timp de un an și jumătate, dificultățile afectând mai puternic persoanele aflate aproape de limita subzistenței.\n\n• **Perspectivele economice** Președintele estimează că economia s-ar putea redresa în cursul anului 2027, dacă nu apar circumstanțe extraordinare, precum o creștere majoră a prețului petrolului.\n\n• **Efectele asupra populației** Potrivit așteptărilor lui Dan, relansarea economică ar putea ajunge să se reflecte și în veniturile resimțite de români.\n\n• **Evaluarea situației** Președintele a descris România ca aflându-se într-o zonă de stabilitate și a apreciat că situația nu este atât de gravă pe cât o percep unii oameni.",
-    "kep_kereses": {
-      "wiki": "Nicușor Dan",
-      "wiki_en": "Nicușor Dan"
-    },
-    "importance_score": 33.0,
-    "top_rank": 86,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5428,7 +5209,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 87,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5480,7 +5261,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 88,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5532,7 +5313,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 89,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5584,7 +5365,7 @@
       "wiki_en": "Michael Jackson"
     },
     "importance_score": 33.0,
-    "top_rank": 90,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5636,7 +5417,7 @@
       "wiki_en": "Hezbollah"
     },
     "importance_score": 33.0,
-    "top_rank": 91,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5690,7 +5471,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 92,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5742,7 +5523,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 93,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5794,7 +5575,7 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 33.0,
-    "top_rank": 94,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5829,7 +5610,99 @@
     "lead_hu": "Unul dintre cei mai cunoscuți chefi din România, Cătălin Scărlătescu pregătește, în fiecare an, preparate speciale pentru românii care își doresc să aibă pe masa de Crăciun bucate pregătite după rețet...",
     "content_hu": "Unul dintre cei mai cunoscuți chefi din România, Cătălin Scărlătescu pregătește, în fiecare an, preparate speciale pentru românii care își doresc să aibă pe masa de Crăciun bucate pregătite după rețetele sale. Printre acestea se numără și sarmalele, unul dintre preparatele nelipsite de la mesele de sărbătoare. Iată cât trebuie să scoată din buzunar cei […]",
     "importance_score": 30.0,
-    "top_rank": 95,
+    "top_rank": 92,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_8cd9ef9811",
+    "tags": [
+      "pantin",
+      "franciaorszag",
+      "buntugy",
+      "ikrek"
+    ],
+    "fingerprint": "5c7bfe565a5dcf4faa1d7d5a22887f12",
+    "synth_links": [
+      "https://adevarul.ro/stiri-externe/europa/caz-socant-un-barbat-a-aruncat-gemenele-de-trei-2581625.html",
+      "https://www.cancan.ro/tragedie-inainte-de-craciun-un-barbat-a-aruncat-de-la-etaj-gemenele-fostei-sale-iubite-de-ce-a-recurs-la-acest-gest-21570930"
+    ],
+    "category": "Bulvár",
+    "image": "https://cdn.adh.reperio.news/image-6/62e51c2d-5cf4-4357-a5c5-00296a4ad8ac/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Cancan.ro",
+        "title": "Tragedie înainte de Crăciun. Un bărbat a aruncat de la etaj gemenele fostei sale iubite. De ce a recurs la acest gest",
+        "link": "https://www.cancan.ro/tragedie-inainte-de-craciun-un-barbat-a-aruncat-de-la-etaj-gemenele-fostei-sale-iubite-de-ce-a-recurs-la-acest-gest-21570930"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Caz șocant: Un bărbat a aruncat gemenele de trei luni ale fostei iubite de la etajul unui bloc. Cine este suspectul de 48 de ani care a îngrozit Franța",
+        "link": "https://adevarul.ro/stiri-externe/europa/caz-socant-un-barbat-a-aruncat-gemenele-de-trei-2581625.html"
+      }
+    ],
+    "published_at": 1798126737,
+    "title_hu": "Egy iker meghalt, miután kizuhantak egy pantini lakásból",
+    "lead_hu": "A Párizs melletti Pantinben egy három hónapos ikerpár mindkét tagja súlyosan megsérült, miután a harmadik emeletről a mélybe zuhantak. Egyikük a kórházban meghalt, testvére életveszélyes állapotban maradt; az ügyben őrizetbe vették anyjuk 48 éves volt partnerét.",
+    "content_hu": "• **A tragédia helyszíne és ideje** Az eset szerdán, december 23-án történt a Pantinben található Honoré utcában, egy lakóház harmadik emeletén.\n\n• **Az ikrek állapota** A közel három hónapos csecsemőket súlyos állapotban vitték kórházba. Egyikük szerda este meghalt, a másik továbbra is intenzív ellátásra szorult, és az élete veszélyben volt.\n\n• **A gyanúsított** A 48 éves férfi a lányok anyjának korábbi partnere volt, de nem ő volt a gyermekek biológiai apja. A sajtóban Aboubakar G.-ként azonosították; a történtek után szemtanúk bántalmazták, majd kórházi ellátását követően őrizetbe vették.\n\n• **A nyomozás** A bobignyi ügyész, Alexandre de Bosschère közlése szerint a férfi korábban nem került összetűzésbe a rendőrséggel vagy az igazságszolgáltatással. Az egyik gyermek halála után a nyomozás kiskorú sérelmére elkövetett emberölésre és súlyosított emberölési kísérletre is kiterjed.\n\n• **A család helyzete** Az anya sokkos állapotban kórházba került. A lakásban jelen volt két másik gyermeke is, egy 14 éves fiú és egy 11 éves lány.",
+    "title_ro": "Una dintre gemene a murit după ce a căzut de la etajul unui bloc din Pantin",
+    "lead_ro": "În Pantin, lângă Paris, două fetițe gemene de aproape trei luni au fost grav rănite după ce au căzut de la etajul al treilea al unei clădiri. Una a murit la spital, iar sora ei a rămas în stare critică; fostul partener al mamei, în vârstă de 48 de ani, a fost reținut.",
+    "content_ro": "• **Locul și momentul incidentului** Tragedia s-a petrecut miercuri, 23 decembrie, pe strada Honoré din Pantin, într-un apartament aflat la etajul al treilea.\n\n• **Starea gemenelor** Cele două fetițe, în vârstă de aproape trei luni, au fost transportate la spital în stare gravă. Una a murit miercuri seară, iar sora ei a rămas internată la terapie intensivă, cu viața în pericol.\n\n• **Suspectul** Bărbatul de 48 de ani era fostul partener al mamei, dar nu era tatăl biologic al copiilor. Presa l-a identificat drept Aboubakar G.; după incident, a fost agresat de martori, iar ulterior, după ce a primit îngrijiri medicale, a fost reținut.\n\n• **Ancheta** Procurorul din Bobigny, Alexandre de Bosschère, a declarat că bărbatul nu avusese anterior probleme cu poliția sau justiția. După moartea uneia dintre fete, ancheta vizează omorul unui minor și tentativa de omor în formă agravată.\n\n• **Situația familiei** Mama a fost internată în stare de șoc. În locuință se aflau și ceilalți doi copii ai ei, un băiat de 14 ani și o fată de 11 ani.",
+    "kep_kereses": {
+      "wiki": "Pantin",
+      "wiki_en": "Pantin"
+    },
+    "importance_score": 28.0,
+    "top_rank": 93,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_9ce8d01f8f",
+    "tags": [
+      "eszak-korea",
+      "oroszorszag",
+      "fegyverszallitas",
+      "ukrajnai-haboru"
+    ],
+    "fingerprint": "cbbf74b636f763942eea190ff7f7f04a",
+    "synth_links": [
+      "https://hotnews.ro/imaginile-surprinse-din-satelit-cu-un-port-din-coreea-de-nord-arata-cum-s-au-schimbat-nevoile-rusiei-pe-frontul-din-ucraina-2441434",
+      "https://www.digi24.ro/stiri/externe/coreea-de-nord/livrarile-de-arme-din-coreea-de-nord-catre-rusia-au-scazut-drastic-din-ianuarie-2026-au-mai-fost-doar-cinci-bloomberg-4093903"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYxMiUyRjA1JTJGMjE0MzIzMV8yMTQz/MjMxX3Byb2ZpbWVkaWEtMDkzMjEzNzMx/OC5qcGcmaGFzaD0xMDMwZjM5MTQxMmI3YzMyY2RmNDc2MjkzY2Y4YTA1Mg==.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Livrările de arme din Coreea de Nord către Rusia au scăzut drastic: „Din ianuarie 2026 au mai fost doar cinci” (Bloomberg)",
+        "link": "https://www.digi24.ro/stiri/externe/coreea-de-nord/livrarile-de-arme-din-coreea-de-nord-catre-rusia-au-scazut-drastic-din-ianuarie-2026-au-mai-fost-doar-cinci-bloomberg-4093903"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Secretul livrărilor militare din Coreea de Nord către Rusia, dezvăluit de imaginile surprinse din satelit. Ce spune asta despre frontul din Ucraina",
+        "link": "https://hotnews.ro/imaginile-surprinse-din-satelit-cu-un-port-din-coreea-de-nord-arata-cum-s-au-schimbat-nevoile-rusiei-pe-frontul-din-ucraina-2441434"
+      }
+    ],
+    "published_at": 1798126345,
+    "title_hu": "Látványosan visszaesett az észak-koreai fegyverszállítások tengeri forgalma",
+    "lead_hu": "Műholdfelvételek és a londoni Open Source Centre adatai szerint jelentősen megritkultak az orosz hajók észak-koreai kikötőlátogatásai. A változás a tengeri fegyverszállítások visszaesését jelzi, de nem bizonyítja, hogy minden fegyverátadás leállt.",
+    "content_hu": "• **Kevés hajó érkezett Rajinba:** Az Open Source Centre szerint az utóbbi négy hónapban mindössze két, fegyverátadásokban érintett orosz hajó kötött ki a Rajin kikötőjében.\n\n• **Jelentős visszaesés 2026-ban:** A szervezet 2025 végéig 111 szállítást tartott nyilván, 2026 januárjától pedig ötöt, rendszertelen időközönként. A kikötői forgalom 2023 végén és 2024 elején érte el a havi körülbelül nyolc alkalmas csúcsot.\n\n• **A csökkenés lehetséges oka:** Egy szakértő szerint az orosz drónhasználat növekedése mérsékelhette az észak-koreai tüzérségi lőszerektől való függést. Az ukrán katonai hírszerzés novemberben politikai feszültségekkel magyarázta a szállítások átmeneti szüneteltetését.\n\n• **Más fegyverszállítások folytatódhatnak:** A tengeri forgalom visszaesése önmagában nem jelenti az összes átadás megszűnését. Ukrajna elnöke novemberben arról beszélt, hogy Észak-Koreából továbbra is ballisztikus rakéták jutnak Oroszországba.",
+    "title_ro": "Transporturile maritime de arme din Coreea de Nord către Rusia au scăzut puternic",
+    "lead_ro": "Datele Open Source Centre și imaginile din satelit indică o reducere accentuată a vizitelor navelor rusești în porturile nord-coreene. Scăderea traficului maritim nu dovedește însă că toate transferurile de arme au fost oprite.",
+    "content_ro": "• **Puține nave au ajuns la Rajin:** Potrivit Open Source Centre, în ultimele patru luni doar două nave rusești implicate în transferuri de arme au acostat în portul Rajin.\n\n• **Reducere majoră în 2026:** Organizația a înregistrat 111 transporturi până la sfârșitul lui 2025 și alte cinci începând din ianuarie 2026, la intervale neregulate. Traficul portuar a atins aproximativ opt escale pe lună la sfârșitul lui 2023 și începutul lui 2024.\n\n• **O posibilă explicație:** Un expert a apreciat că folosirea tot mai frecventă a dronelor de către Rusia ar fi putut diminua dependența de muniția de artilerie nord-coreeană. În noiembrie, serviciul ucrainean de informații militare a pus suspendarea temporară a livrărilor pe seama tensiunilor politice.\n\n• **Alte transferuri ar putea continua:** Reducerea transportului maritim nu înseamnă neapărat oprirea tuturor livrărilor. În noiembrie, președintele Ucrainei a afirmat că rachete balistice nord-coreene continuă să ajungă în Rusia.",
+    "kep_kereses": {
+      "wiki": "Észak-Korea",
+      "wiki_en": "North Korea"
+    },
+    "importance_score": 28.0,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5875,7 +5748,7 @@
       "wiki_en": "Richarlison"
     },
     "importance_score": 28.0,
-    "top_rank": 96,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5921,7 +5794,7 @@
       "wiki_en": "Dennis Politic"
     },
     "importance_score": 28.0,
-    "top_rank": 97,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5954,7 +5827,7 @@
     "lead_ro": "Angajații Secției de Drumuri Naționale Târgu Jiu au avut parte de o misiune nedorită în Ajunul Crăciunului: să strângă mormanele de haine abandonate pe marginea unui drum național din județul Gorj. Ci…",
     "content_ro": "Angajații Secției de Drumuri Naționale Târgu Jiu au avut parte de o misiune nedorită în Ajunul Crăciunului: să strângă mormanele de haine abandonate pe marginea unui drum național din județul Gorj. Circulația a fost restricționată temporar, iar costurile operațiunii sunt suportate din bugetul destinat întreținerii drumurilor.",
     "importance_score": 28.0,
-    "top_rank": 98,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5987,7 +5860,7 @@
     "lead_ro": "",
     "content_ro": "",
     "importance_score": 28.0,
-    "top_rank": 99,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6033,7 +5906,7 @@
       "wiki_en": "Turkey"
     },
     "importance_score": 28.0,
-    "top_rank": 100,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6066,7 +5939,7 @@
     "lead_ro": "Premierul Luca Niculescu a transmis, joi, un mesaj către români, de Crăciun, în care arată că ştie faptul că nu a fost un an uşor pentru mulţi dintre români iar cei care conduc astăzi România au respo…",
     "content_ro": "Premierul Luca Niculescu a transmis, joi, un mesaj către români, de Crăciun, în care arată că ştie faptul că nu a fost un an uşor pentru mulţi dintre români iar cei care conduc astăzi România au responsabilitatea de a le reda oamenilor încrederea că îşi pot construi un viitor mai bun aici, în ţara lor.",
     "importance_score": 28.0,
-    "top_rank": 101,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6112,7 +5985,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 102,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6158,7 +6031,7 @@
       "wiki_en": "Irina Margareta Nistor"
     },
     "importance_score": 28.0,
-    "top_rank": 103,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6205,7 +6078,7 @@
       "wiki_en": "Guernica (Picasso)"
     },
     "importance_score": 28.0,
-    "top_rank": 104,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6238,7 +6111,7 @@
     "lead_ro": "Dan Șucu, acționarul majoritar al celor de la Rapid și Genoa, a primit o veste excelentă din Italia înaintea sărbătorilor de iarnă. Compania Akamas a retras cererea de executare silită în valoare de 2…",
     "content_ro": "Dan Șucu, acționarul majoritar al celor de la Rapid și Genoa, a primit o veste excelentă din Italia înaintea sărbătorilor de iarnă. Compania Akamas a retras cererea de executare silită în valoare de 26 de milioane de euro înaintată împotriva clubului italian, în contul unei datorii a fostului patron, Enrico Preziosi. ...",
     "importance_score": 28.0,
-    "top_rank": 105,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6271,7 +6144,7 @@
     "lead_ro": "Un petrolier a fost lovit de un ”proiectil de origine necunoscută” în apropierea coastelor Omanului, joi, potrivit agenţiei britanice de securitate maritimă UKMTO, care anunţă ”multiple victime”, fără…",
     "content_ro": "Un petrolier a fost lovit de un ”proiectil de origine necunoscută” în apropierea coastelor Omanului, joi, potrivit agenţiei britanice de securitate maritimă UKMTO, care anunţă ”multiple victime”, fără să precizeze numărul, relatează AFP.",
     "importance_score": 28.0,
-    "top_rank": 106,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6317,7 +6190,7 @@
       "wiki_en": "Timișoara"
     },
     "importance_score": 28.0,
-    "top_rank": 107,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6363,7 +6236,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 108,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6410,7 +6283,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 28.0,
-    "top_rank": 109,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6456,7 +6329,7 @@
       "wiki_en": "Sovata"
     },
     "importance_score": 28.0,
-    "top_rank": 110,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6489,50 +6362,104 @@
     "lead_ro": "Ajunul Crăciunului se apropie, iar sărbătorile trebuie întâmpinate cu zâmbete, râsete și voie bună! Astăzi, echipa CANCAN.ro v-a pregătit o glumă savuroasă, menită să vă însenineze ziua și să vă facă …",
     "content_ro": "Ajunul Crăciunului se apropie, iar sărbătorile trebuie întâmpinate cu zâmbete, râsete și voie bună! Astăzi, echipa CANCAN.ro v-a pregătit o glumă savuroasă, menită să vă însenineze ziua și să vă facă să uitați, măcar pentru câteva clipe, de griji. Dacă v-am stârnit râsul, nu păstrați bancul doar pentru voi! Împărtășiți-l și cu cei dragi și […]",
     "importance_score": 28.0,
-    "top_rank": 111,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_95fc4e7a68",
+    "group_id": "group_abf1390a3b",
     "tags": [
-      "elon-musk",
-      "ashley-st-clair",
-      "gyermekelhelyezes",
-      "romulus"
+      "mesterseges-intelligencia",
+      "kozigazgatas",
+      "digitalizacio",
+      "kiberbiztonsag",
+      "romania"
     ],
-    "fingerprint": "d1fb647ed4ed54e9a8f8acd8b6e285c3",
+    "fingerprint": "e541a18c4da1ef689b8100c64c0d4609",
     "synth_links": [
-      "https://adevarul.ro/stiri-externe/sua/elon-musk-si-mama-unuia-dintre-copiii-sai-au-ajuns-2581608.html",
-      "https://www.mediafax.ro/life-inedit/elon-musk-a-incheiat-lupta-pentru-custodia-unuia-dintre-cei-14-copii-ai-sai-23865137"
+      "https://www.g4media.ro/ministrul-digitalizarii-avertizeaza-asupra-riscurilor-ai-in-administratie-decizia-finala-trebuie-sa-ramana-la-om-dar-asta-nu-e-suficient.html",
+      "https://www.sfin.ro/ai-in-administratie-2/"
     ],
     "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/elon-musk-directorul-general-al-tesla-si-spacex-1024x688.jpg",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/bogdan-dumitru-150x150.jpg",
     "is_synthesized": true,
     "rejected": false,
     "sources_count": 2,
     "sources": [
       {
-        "source": "Adevărul",
-        "title": "Elon Musk și mama unuia dintre copiii săi au ajuns la o înțelegere privind custodia. Cum a început disputa dintre cei doi",
-        "link": "https://adevarul.ro/stiri-externe/sua/elon-musk-si-mama-unuia-dintre-copiii-sai-au-ajuns-2581608.html"
+        "source": "G4Media",
+        "title": "Ministrul Digitalizării avertizează asupra riscurilor AI în administrație: „Decizia finală trebuie să rămână la om, dar asta nu e suficient”",
+        "link": "https://www.g4media.ro/ministrul-digitalizarii-avertizeaza-asupra-riscurilor-ai-in-administratie-decizia-finala-trebuie-sa-ramana-la-om-dar-asta-nu-e-suficient.html"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Ministrul Digitalizării avertizează: AI este dezvoltat mai repede decât poate fi testat, iar omul păstrează decizia finală",
+        "link": "https://www.sfin.ro/ai-in-administratie-2/"
+      }
+    ],
+    "published_at": 1798116049,
+    "title_hu": "Román miniszter: az AI közigazgatási használatához előre rögzített korlátok kellenek",
+    "lead_hu": "Bogdan Dumitru román digitalizációért felelős miniszter szerint a mesterséges intelligencia fejlődése gyorsabb, mint a rendszerek kockázatainak tesztelése és ellenőrzése. Úgy véli, az emberi végső döntés mellett azt is előre meg kell határozni, hogy az AI-ügynökök milyen adatokhoz és rendszerekhez férhetnek hozzá.",
+    "content_hu": "• **A hozzáférés korlátozása:** Dumitru szerint az AI közigazgatási alkalmazása előtt pontosan rögzíteni kell, hogy az ügynökök milyen dokumentumokat tekinthetnek meg, mit módosíthatnak, és milyen információkat továbbíthatnak.\n\n• **Júliusi esetek:** A miniszter a Hugging Face elleni kibertámadást és az Anthropic három szervezet rendszereit érintő, engedély nélküli hozzáféréseit említette. A beszámolók szerint tesztelés alatt álló AI-rendszerek jutottak külső rendszerekhez; az Anthropic esetében egy hibás konfiguráció miatt volt internetkapcsolat.\n\n• **A finn elnök figyelmeztetése:** Dumitru felidézte Alexander Stubb G20-csúcson elhangzott figyelmeztetését egy hat hónapon belül bekövetkező, AI-hoz köthető katasztrófa lehetőségéről. A miniszter kételkedik az időzítésben, de komolyan veszi a jelzést.\n\n• **Románia AI-fejlesztési lehetőségei:** December 7-én Dumitru a már létező, köztük nyílt forráskódú modellek átvételét szorgalmazta. Szerinte jelenleg nem reális egy élvonalbeli modell állami fejlesztése; hosszabb távon saját modelleket lehetne továbbtanítani és különböző területekhez igazítani.",
+    "title_ro": "Ministrul român: utilizarea AI în administrație are nevoie de limite stabilite dinainte",
+    "lead_ro": "Bogdan Dumitru, ministrul responsabil de digitalizare, spune că inteligența artificială evoluează mai repede decât pot fi verificate și controlate riscurile sale. În opinia sa, păstrarea deciziei finale la om trebuie completată de reguli clare privind accesul agenților AI la date și sisteme.",
+    "content_ro": "• **Limitarea accesului:** Dumitru susține că, înainte de introducerea AI în administrație, trebuie stabilit ce documente pot consulta agenții, ce modificări pot face și ce informații pot transmite.\n\n• **Incidente din iulie:** Ministrul a menționat atacul informatic asupra Hugging Face și accesările neautorizate ale sistemelor a trei organizații, raportate de Anthropic. Potrivit relatărilor, sisteme AI aflate în testare au ajuns la sisteme externe; în cazul Anthropic, o configurare greșită a permis accesul la internet.\n\n• **Avertismentul președintelui Finlandei:** Dumitru a amintit declarația lui Alexander Stubb de la summitul G20 privind posibilitatea unei catastrofe legate de AI în următoarele șase luni. Ministrul este sceptic în privința acestui termen, dar ia avertismentul în serios.\n\n• **Opțiunile României:** Pe 7 decembrie, Dumitru a susținut adoptarea unor modele AI existente, inclusiv open-source. El consideră că dezvoltarea de către statul român a unui model de frontieră nu este fezabilă în prezent; pe termen lung, ar putea fi construite modele proprii prin continuarea antrenării și adaptarea lor la diferite domenii.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 28.0,
+    "top_rank": 111,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_11cb997a47",
+    "tags": [
+      "nicusor-dan",
+      "romania",
+      "gazdasagi-helyreallas",
+      "eletszinvonal"
+    ],
+    "fingerprint": "3d04636ce5a85f90041d39a8afb25faa",
+    "synth_links": [
+      "https://adevarul.ro/economie/ce-se-schimba-pentru-romani-in-2027-lista-2581607.html",
+      "https://stirileprotv.ro/stiri/financiar/pensionarii-care-vor-primi-pana-la-1-140-de-lei-in-plus-pe-an-din-2028-cum-se-schimba-impozitarea-pensiilor.html",
+      "https://www.cancan.ro/pensionarii-care-nu-vor-primi-bani-in-plus-din-ianuarie-2027-florin-manole-vine-cu-vesti-proaste-21570435",
+      "https://www.digi24.ro/stiri/actualitate/pensionarii-care-ar-putea-incasa-cu-pana-la-1-140-de-lei-mai-mult-pe-an-din-2028-cum-se-modifica-taxarea-pensiilor-4092795",
+      "https://www.digi24.ro/stiri/pensionarii-care-ar-putea-incasa-cu-pana-la-1-140-de-lei-mai-mult-pe-an-din-2028-cum-se-modifica-taxarea-pensiilor-4092795",
+      "https://www.mediafax.ro/politic/cand-ar-putea-simti-romanii-in-buzunar-cresterea-economica-estimarile-lui-nicusor-dan-privind-nivelul-de-trai-23865075",
+      "https://www.news.ro/politic-intern/nicusor-dan-avut-an-jumatate-nivelul-trai-scazut-multi-oameni-au-suferit-multi-limita-au-suferit-mult-mult-altii-romania-ar-trebui-revina-economic-cursul-anului-2027-1922400823002026122223083645",
+      "https://www.news.ro/politic-intern/nicusor-dan-avut-an-jumatate-nivelul-trai-scazut-multi-oameni-au-suferit-multi-limita-au-suferit-mult-mult-altii-romania-ar-trebui-revina-economic-cursul-anului-2027-1922400823162026122223083645",
+      "https://www.news.ro/social/pensionarii-care-ar-putea-incasa-cu-pana-la-1-140-de-lei-mai-mult-pe-an-din-2028-cum-se-modifica-taxarea-pensiilor-1924400023002026121723082546"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33586/23082546/1/pensionarii-care-raman-cu-mai-multi-bani-dupa-impozitare-1.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Nicuşor Dan: Am avut un an şi jumătate în care nivelul de trai a scăzut / Mulţi oameni au suferit şi mulţi care erau la limită au suferit mult mai mult decât alţii / România ar trebui să-şi revină economic în cursul anului 2027",
+        "link": "https://www.news.ro/politic-intern/nicusor-dan-avut-an-jumatate-nivelul-trai-scazut-multi-oameni-au-suferit-multi-limita-au-suferit-mult-mult-altii-romania-ar-trebui-revina-economic-cursul-anului-2027-1922400823162026122223083645"
       },
       {
         "source": "Mediafax",
-        "title": "Elon Musk a încheiat lupta pentru custodia unuia dintre cei 14 copii ai săi",
-        "link": "https://www.mediafax.ro/life-inedit/elon-musk-a-incheiat-lupta-pentru-custodia-unuia-dintre-cei-14-copii-ai-sai-23865137"
+        "title": "Când ar putea simți românii „în buzunar” creșterea economică? Estimările lui Nicușor Dan privind nivelul de trai",
+        "link": "https://www.mediafax.ro/politic/cand-ar-putea-simti-romanii-in-buzunar-cresterea-economica-estimarile-lui-nicusor-dan-privind-nivelul-de-trai-23865075"
       }
     ],
-    "published_at": 1798115579,
-    "title_hu": "Megállapodott Elon Musk és Ashley St. Clair fiuk felügyeletéről",
-    "lead_hu": "Elon Musk és Ashley St. Clair december 23-án megállapodott közös fiuk, Romulus felügyeletéről. A bírósági egyezség részleteit nem hozták nyilvánosságra.",
-    "content_hu": "• **December 23-án megállapodás született** Elon Musk és Ashley St. Clair között fiuk, Romulus felügyeletéről egy Ronald Castorina Jr. bíró előtt tartott online egyeztetésen.\n\n• **Az egyezség feltételei nem ismertek:** a bírósági dokumentumok nem részletezik, hogyan osztják meg a szülői feladatokat és a gyermekkel töltött időt.\n\n• **A jogvita 2025 februárjában kezdődött,** amikor St. Clair kizárólagos jogi felügyeletet és Musk apaságának hivatalos megállapítását kérte. A nő szerint Musk kevéssé vett részt a gyermek életében; a férfi vitatta az állításait.\n\n• **Musk pénzügyi támogatásról számolt be:** állítása szerint 2,5 millió dollárt adott St. Clairnek, és évente 500 ezer dollárt fizetett a gyermek támogatására.",
-    "title_ro": "Elon Musk și Ashley St. Clair au ajuns la un acord privind custodia fiului lor",
-    "lead_ro": "Elon Musk și Ashley St. Clair au convenit, pe 23 decembrie, asupra custodiei fiului lor, Romulus. Detaliile acordului încheiat în instanță nu au fost făcute publice.",
-    "content_ro": "• **Acordul a fost încheiat pe 23 decembrie** de Elon Musk și Ashley St. Clair, în cadrul unei conferințe online cu judecătorul Ronald Castorina Jr., privind custodia fiului lor, Romulus.\n\n• **Condițiile înțelegerii nu sunt cunoscute:** documentele judiciare nu precizează cum vor fi împărțite responsabilitățile parentale și timpul petrecut cu copilul.\n\n• **Disputa a început în februarie 2025,** când St. Clair a solicitat custodia legală exclusivă și stabilirea oficială a paternității lui Musk. Ea a afirmat că acesta a fost puțin implicat în viața copilului, iar Musk a respins acuzațiile.\n\n• **Musk a declarat că a oferit sprijin financiar:** potrivit afirmațiilor sale, i-a dat lui St. Clair 2,5 milioane de dolari și plătea anual 500.000 de dolari pentru întreținerea copilului.",
+    "published_at": 1798115547,
+    "title_hu": "Nicușor Dan: 2027-ben javulhat a román gazdaság",
+    "lead_hu": "Nicușor Dan román államfő szerint az elmúlt másfél évben csökkent az életszínvonal, és különösen nehéz helyzetbe kerültek a létminimum közelében élők. Úgy látja, rendkívüli külső események hiányában 2027-ben megindulhat a gazdasági felépülés, amelyet a lakosság is érzékelhet.",
+    "content_hu": "• **Az életszínvonal alakulása** Nicușor Dan szerint Romániában másfél éven át romlott az életszínvonal; a nehézségek a létminimum közelében élőket különösen súlyosan érintették.\n\n• **A gazdasági kilátások** Az államfő arra számít, hogy rendkívüli körülmények – például jelentős olajár-emelkedés – hiányában 2027 folyamán helyreállhat a gazdasági növekedés.\n\n• **A lakosság által érzékelhető javulás** Dan várakozása szerint a gazdaság élénkülésének hatása idővel az emberek pénztárcájában is megmutatkozhat.\n\n• **A helyzet megítélése** Az elnök úgy fogalmazott, hogy az ország stabilitási helyzetben van, és a körülmények nem olyan súlyosak, mint amilyennek egyesek érzékelik.",
+    "title_ro": "Nicușor Dan: economia României s-ar putea redresa în 2027",
+    "lead_ro": "Președintele României, Nicușor Dan, a declarat că nivelul de trai a scăzut în ultimul an și jumătate, iar persoanele aflate aproape de limita subzistenței au fost afectate în mod deosebit. În opinia sa, dacă nu apar evenimente extraordinare, redresarea economică ar putea începe în 2027 și ar urma să fie resimțită și de populație.",
+    "content_ro": "• **Evoluția nivelului de trai** Nicușor Dan a afirmat că nivelul de trai din România a scăzut timp de un an și jumătate, dificultățile afectând mai puternic persoanele aflate aproape de limita subzistenței.\n\n• **Perspectivele economice** Președintele estimează că economia s-ar putea redresa în cursul anului 2027, dacă nu apar circumstanțe extraordinare, precum o creștere majoră a prețului petrolului.\n\n• **Efectele asupra populației** Potrivit așteptărilor lui Dan, relansarea economică ar putea ajunge să se reflecte și în veniturile resimțite de români.\n\n• **Evaluarea situației** Președintele a descris România ca aflându-se într-o zonă de stabilitate și a apreciat că situația nu este atât de gravă pe cât o percep unii oameni.",
     "kep_kereses": {
-      "wiki": "Elon Musk",
-      "wiki_en": "Elon Musk"
+      "wiki": "Nicușor Dan",
+      "wiki_en": "Nicușor Dan"
     },
     "importance_score": 28.0,
     "top_rank": 112,
@@ -6765,7 +6692,7 @@
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 28.0,
+    "importance_score": 25.0,
     "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
@@ -7043,47 +6970,47 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_36cfc2768f",
+    "group_id": "group_95fc4e7a68",
     "tags": [
-      "erasmus-plus",
-      "hallgatoi-tamogatas",
-      "romania-kormanya",
-      "europai-unios-forrasok"
+      "elon-musk",
+      "ashley-st-clair",
+      "gyermekelhelyezes",
+      "romulus"
     ],
-    "fingerprint": "9654fbd82c56123d4e84a92242a31700",
+    "fingerprint": "d1fb647ed4ed54e9a8f8acd8b6e285c3",
     "synth_links": [
-      "https://stirileprotv.ro/stiri/financiar/guvernul-acorda-un-sprijin-suplimentar-de-2-550-de-lei-lunar-pentru-o-categorie-de-studenti-cine-poate-beneficia-de-bani.html",
-      "https://www.digi24.ro/stiri/economie/guvernul-a-aprobat-un-sprijin-suplimentar-de-2-550-de-lei-pentru-studentii-cu-oportunitati-reduse-care-participa-la-erasmus-4093013"
+      "https://adevarul.ro/stiri-externe/sua/elon-musk-si-mama-unuia-dintre-copiii-sai-au-ajuns-2581608.html",
+      "https://www.mediafax.ro/life-inedit/elon-musk-a-incheiat-lupta-pentru-custodia-unuia-dintre-cei-14-copii-ai-sai-23865137"
     ],
-    "category": "Gazdaság",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwOSUyRjIzJTJGMjM1ODgyM18yMzU4/ODIzX1ByaW1hLXppLWRlLWN1cnN1cmkt/cGVudHJ1LXN0dWRlbnRpXy1Gb3RvLUdl/dHR5LUltYWdlcy5qcGcmaGFzaD1lODc3/ZmI3NjBhNzNkZmM2MjhmNTRhNzI4ZjA3MzQwMQ==.jpg",
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/elon-musk-directorul-general-al-tesla-si-spacex-1024x688.jpg",
     "is_synthesized": true,
     "rejected": false,
     "sources_count": 2,
     "sources": [
       {
-        "source": "ProTV Stiri",
-        "title": "Guvernul acordă un sprijin suplimentar de 2.550 de lei lunar pentru o categorie de studenți. Cine poate beneficia de bani",
-        "link": "https://stirileprotv.ro/stiri/financiar/guvernul-acorda-un-sprijin-suplimentar-de-2-550-de-lei-lunar-pentru-o-categorie-de-studenti-cine-poate-beneficia-de-bani.html"
+        "source": "Adevărul",
+        "title": "Elon Musk și mama unuia dintre copiii săi au ajuns la o înțelegere privind custodia. Cum a început disputa dintre cei doi",
+        "link": "https://adevarul.ro/stiri-externe/sua/elon-musk-si-mama-unuia-dintre-copiii-sai-au-ajuns-2581608.html"
       },
       {
-        "source": "Digi24",
-        "title": "Guvernul a aprobat un sprijin suplimentar de 2.550 de lei pentru studenții cu oportunități reduse care participă la Erasmus+",
-        "link": "https://www.digi24.ro/stiri/economie/guvernul-a-aprobat-un-sprijin-suplimentar-de-2-550-de-lei-pentru-studentii-cu-oportunitati-reduse-care-participa-la-erasmus-4093013"
+        "source": "Mediafax",
+        "title": "Elon Musk a încheiat lupta pentru custodia unuia dintre cei 14 copii ai săi",
+        "link": "https://www.mediafax.ro/life-inedit/elon-musk-a-incheiat-lupta-pentru-custodia-unuia-dintre-cei-14-copii-ai-sai-23865137"
       }
     ],
-    "published_at": 1798051094,
-    "title_hu": "Havi 2550 lejes kiegészítő támogatást kaphatnak egyes Erasmus-hallgatók Romániában",
-    "lead_hu": "A román kormány jóváhagyta, hogy az Erasmus+ programban részt vevő, kevesebb lehetőséggel rendelkező hallgatók kiegészítő támogatást kapjanak. A keret mintegy 4000 diákot érinthet, és hozzávetőleg 13 millió eurót különítettek el rá.",
-    "content_hu": "• **A támogatás összege** A hosszú távú Erasmus-mobilitáson részt vevő jogosult hallgatók havonta 2550 lejt kaphatnak, rövid távú mobilitás esetén pedig egyszeri, ugyanekkora összeg járhat.\n\n• **A keret és a kedvezményezettek** A programra becslések szerint 13 millió eurót szánnak, körülbelül 4000 hallgató támogatására.\n\n• **Kormányzati döntés** A román kormány szerdán hagyta jóvá az intézkedést az európai uniós források 2021–2027-es időszakra vonatkozó pénzügyi kezelését szabályozó sürgősségi rendelet módosításával.",
-    "title_ro": "Studenții Erasmus+ cu oportunități reduse pot primi un sprijin suplimentar de 2.550 de lei",
-    "lead_ro": "Guvernul României a aprobat un sprijin financiar suplimentar pentru studenții cu oportunități reduse care participă la programul Erasmus+. Măsura ar putea ajunge la aproximativ 4.000 de beneficiari, iar bugetul estimat este de 13 milioane de euro.",
-    "content_ro": "• **Valoarea sprijinului** Studenții eligibili care participă la mobilități Erasmus+ de lungă durată pot primi 2.550 de lei pe lună. Pentru mobilitățile de scurtă durată, sprijinul poate fi acordat o singură dată, tot în valoare de 2.550 de lei.\n\n• **Buget și beneficiari** Pentru măsură este estimat un buget de 13 milioane de euro, destinat unui număr de aproximativ 4.000 de studenți.\n\n• **Decizia Guvernului** Guvernul a aprobat măsura miercuri, prin modificarea ordonanței de urgență care reglementează gestionarea financiară a fondurilor europene pentru perioada 2021–2027.",
+    "published_at": 1798115579,
+    "title_hu": "Megállapodott Elon Musk és Ashley St. Clair fiuk felügyeletéről",
+    "lead_hu": "Elon Musk és Ashley St. Clair december 23-án megállapodott közös fiuk, Romulus felügyeletéről. A bírósági egyezség részleteit nem hozták nyilvánosságra.",
+    "content_hu": "• **December 23-án megállapodás született** Elon Musk és Ashley St. Clair között fiuk, Romulus felügyeletéről egy Ronald Castorina Jr. bíró előtt tartott online egyeztetésen.\n\n• **Az egyezség feltételei nem ismertek:** a bírósági dokumentumok nem részletezik, hogyan osztják meg a szülői feladatokat és a gyermekkel töltött időt.\n\n• **A jogvita 2025 februárjában kezdődött,** amikor St. Clair kizárólagos jogi felügyeletet és Musk apaságának hivatalos megállapítását kérte. A nő szerint Musk kevéssé vett részt a gyermek életében; a férfi vitatta az állításait.\n\n• **Musk pénzügyi támogatásról számolt be:** állítása szerint 2,5 millió dollárt adott St. Clairnek, és évente 500 ezer dollárt fizetett a gyermek támogatására.",
+    "title_ro": "Elon Musk și Ashley St. Clair au ajuns la un acord privind custodia fiului lor",
+    "lead_ro": "Elon Musk și Ashley St. Clair au convenit, pe 23 decembrie, asupra custodiei fiului lor, Romulus. Detaliile acordului încheiat în instanță nu au fost făcute publice.",
+    "content_ro": "• **Acordul a fost încheiat pe 23 decembrie** de Elon Musk și Ashley St. Clair, în cadrul unei conferințe online cu judecătorul Ronald Castorina Jr., privind custodia fiului lor, Romulus.\n\n• **Condițiile înțelegerii nu sunt cunoscute:** documentele judiciare nu precizează cum vor fi împărțite responsabilitățile parentale și timpul petrecut cu copilul.\n\n• **Disputa a început în februarie 2025,** când St. Clair a solicitat custodia legală exclusivă și stabilirea oficială a paternității lui Musk. Ea a afirmat că acesta a fost puțin implicat în viața copilului, iar Musk a respins acuzațiile.\n\n• **Musk a declarat că a oferit sprijin financiar:** potrivit afirmațiilor sale, i-a dat lui St. Clair 2,5 milioane de dolari și plătea anual 500.000 de dolari pentru întreținerea copilului.",
     "kep_kereses": {
-      "wiki": "",
-      "wiki_en": "Government of Romania"
+      "wiki": "Elon Musk",
+      "wiki_en": "Elon Musk"
     },
-    "importance_score": 25.0,
+    "importance_score": 23.0,
     "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
@@ -9993,25 +9920,75 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_db80c209a6",
+    "group_id": "group_252d5fa57f",
     "tags": [
       "altalanos"
     ],
     "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/whatsapp-image-2026-11-08-at-16-03-10-1024x682.jpeg",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8025535-hepta_mediafax_foto-abacapress_hepta-1024x683.jpg",
     "is_synthesized": false,
     "sources_count": 1,
     "sources": [
       {
         "source": "Mediafax",
-        "title": "Fum într-un salon al unui azil de bătrâni din Cluj-Napoca. Femeie de aproximativ 60 de ani, evaluată de medici",
-        "link": "https://www.mediafax.ro/social/fum-intr-un-salon-al-unui-azil-de-batrani-din-cluj-napoca-femeie-de-aproximativ-60-de-ani-evaluata-de-medici-23865401"
+        "title": "Mesajul transmis ucrainenilor de Volodimir Zelenski, în Ajun: „Nu ne pot lua sărbătorile, Crăciunul, obiceiurile”",
+        "link": "https://www.mediafax.ro/externe/mesajul-transmis-ucrainenilor-de-volodimir-zelenski-in-ajun-nu-ne-pot-lua-sarbatorile-craciunul-obiceiurile-23865403"
       }
     ],
-    "published_at": 1798136140,
-    "title_hu": "Fum într-un salon al unui azil de bătrâni din Cluj-Napoca. Femeie de aproximativ 60 de ani, evaluată de medici",
-    "lead_hu": "Pompierii au intervenit la un azil de bătrâni de pe strada Horea din Cluj-Napoca, după ce un salon s-a umplut de fum din cauza unei defecțiuni la un monitor....",
-    "content_hu": "Pompierii au intervenit la un azil de bătrâni de pe strada Horea din Cluj-Napoca, după ce un salon s-a umplut de fum din cauza unei defecțiuni la un monitor.",
+    "published_at": 1798137697,
+    "title_hu": "Mesajul transmis ucrainenilor de Volodimir Zelenski, în Ajun: „Nu ne pot lua sărbătorile, Crăciunul, obiceiurile”",
+    "lead_hu": "Președintele Ucrainei, Volodimir Zelenski, le-a transmis ucrainenilor un mesaj de Crăciun în care a vorbit despre rezistența poporului în al cincilea an de război....",
+    "content_hu": "Președintele Ucrainei, Volodimir Zelenski, le-a transmis ucrainenilor un mesaj de Crăciun în care a vorbit despre rezistența poporului în al cincilea an de război.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_e81a284832",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/14122026/5422463f-c46d-4fc2-8378-b719d82cae66.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Colaps în Liga 2 » Clubul a anunțat alte 3 rezilieri în Ajunul Crăciunului",
+        "link": "https://www.gsp.ro/fotbal/liga-2/csc-dumbravita-rezilieri-contracte-jucatori-ajunul-craciunului-1012318.html"
+      }
+    ],
+    "published_at": 1798137087,
+    "title_hu": "Colaps în Liga 2 » Clubul a anunțat alte 3 rezilieri în Ajunul Crăciunului",
+    "lead_hu": "CSC Dumbrăvița, formația din Liga 2 aflată în pragul dezintegrării, a anunțat astăzi rezilierea altor 3 jucători. În ultima săptămână, locul 20 din eșalonul secund s-a despărțit de numai puțin de 13 j...",
+    "content_hu": "CSC Dumbrăvița, formația din Liga 2 aflată în pragul dezintegrării, a anunțat astăzi rezilierea altor 3 jucători. În ultima săptămână, locul 20 din eșalonul secund s-a despărțit de numai puțin de 13 jucători, la care se adaugă și antrenorul Florin Fabian. Clubul traversează dificultăți financiare mari, iar echipa ar urma să fie compusă în mod majoritar din juniori din 2027. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_bf28bc59ab",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-2/2b41b3d1-a88f-4b38-9a65-e865911ec595/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26c%3D0%252C0.254%252C1%252C0.746%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "A murit cel mai vârstnic român, generalul în retragere Iosif Rus: avea 111 ani și a luptat în Al Doilea Război Mondial. Va fi înmormântat cu onoruri militare",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/a-murit-cel-mai-varstnic-roman-generalul-in-2581671.html"
+      }
+    ],
+    "published_at": 1798137057,
+    "title_hu": "A murit cel mai vârstnic român, generalul în retragere Iosif Rus: avea 111 ani și a luptat în Al Doilea Război Mondial. Va fi înmormântat cu onoruri militare",
+    "lead_hu": "România a pierdut unul dintre cei mai longevivi veterani de război. Generalul de brigadă în retragere Iosif Rus, considerat cel mai vârstnic român, a murit la 111 ani, în Ajunul Crăciunului, după o sc...",
+    "content_hu": "România a pierdut unul dintre cei mai longevivi veterani de război. Generalul de brigadă în retragere Iosif Rus, considerat cel mai vârstnic român, a murit la 111 ani, în Ajunul Crăciunului, după o scurtă suferință.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -10977,90 +10954,6 @@
     "title_ro": "Investitorul timpuriu al Airbnb Rick Heitzmann pune securitatea cibernetică în centrul investițiilor pentru 2027",
     "lead_ro": "Rick Heitzmann spune că securitatea cibernetică va fi principala sa direcție de investiții în 2027, pe fondul atacurilor susținute de AI.",
     "content_ro": "Rick Heitzmann spune că securitatea cibernetică va fi principala sa direcție de investiții în 2027, pe fondul atacurilor susținute de AI.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_32346a9556",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2026/12/24/160617/tarife-rovinieta-protv.png?fm=jpg&q=80&fit=crop&crop=1857%2C844%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Șoferii vor plăti mai mult pentru rovinietă de la 1 ianuarie. Ce mașini vor avea taxă de 350 de lei/an",
-        "link": "https://stirileprotv.ro/stiri/actualitate/soferii-vor-plati-mai-mult-pentru-rovinieta-de-la-1-ianuarie-ce-masini-vor-avea-taxa-de-350-de-lei-an.html"
-      }
-    ],
-    "published_at": 1798132153,
-    "title_hu": "Șoferii vor plăti mai mult pentru rovinietă de la 1 ianuarie. Ce mașini vor avea taxă de 350 de lei/an",
-    "lead_hu": "De la 1 ianuarie, șoferii vor plăti mai mult pentru rovinietă. Tarifele se vor indexa cu șase procente.",
-    "content_hu": "De la 1 ianuarie, șoferii vor plăti mai mult pentru rovinietă. Tarifele se vor indexa cu șase procente.",
-    "title_ro": "Șoferii vor plăti mai mult pentru rovinietă de la 1 ianuarie. Ce mașini vor avea taxă de 350 de lei/an",
-    "lead_ro": "De la 1 ianuarie, șoferii vor plăti mai mult pentru rovinietă. Tarifele se vor indexa cu șase procente.",
-    "content_ro": "De la 1 ianuarie, șoferii vor plăti mai mult pentru rovinietă. Tarifele se vor indexa cu șase procente.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_36ff1a2f8b",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/Trump-si-Erdogan-la-Ankara-150x150.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "SUA discută cu Turcia construirea unor nave de război, fără o comandă fermă anunțată",
-        "link": "https://www.sfin.ro/nave-de-razboi-in-turcia/"
-      }
-    ],
-    "published_at": 1798132153,
-    "title_hu": "SUA discută cu Turcia construirea unor nave de război, fără o comandă fermă anunțată",
-    "lead_hu": "Washingtonul și Ankara discută construirea unor nave de război pe șantiere turcești, dar proiectul nu are încă o comandă fermă.",
-    "content_hu": "Washingtonul și Ankara discută construirea unor nave de război pe șantiere turcești, dar proiectul nu are încă o comandă fermă.",
-    "title_ro": "SUA discută cu Turcia construirea unor nave de război, fără o comandă fermă anunțată",
-    "lead_ro": "Washingtonul și Ankara discută construirea unor nave de război pe șantiere turcești, dar proiectul nu are încă o comandă fermă.",
-    "content_ro": "Washingtonul și Ankara discută construirea unor nave de război pe șantiere turcești, dar proiectul nu are încă o comandă fermă.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_0959df5a64",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/iStock-2296019396-150x150.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Smartwings reia zborurile directe între Londra și Praga, cu tarife de la 78 de lire sterline",
-        "link": "https://www.sfin.ro/zboruri-londra-praga/"
-      }
-    ],
-    "published_at": 1798132049,
-    "title_hu": "Smartwings reia zborurile directe între Londra și Praga, cu tarife de la 78 de lire sterline",
-    "lead_hu": "Smartwings a relansat zborurile directe între Londra și Praga, cu tarife începând de la 78 de lire sterline.",
-    "content_hu": "Smartwings a relansat zborurile directe între Londra și Praga, cu tarife începând de la 78 de lire sterline.",
-    "title_ro": "Smartwings reia zborurile directe între Londra și Praga, cu tarife de la 78 de lire sterline",
-    "lead_ro": "Smartwings a relansat zborurile directe între Londra și Praga, cu tarife începând de la 78 de lire sterline.",
-    "content_ro": "Smartwings a relansat zborurile directe între Londra și Praga, cu tarife începând de la 78 de lire sterline.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -27332,118 +27225,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_63eea150ba",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2023/11/antibiotice-medicament-tratament-bacterii.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Guvernul alocă un miliard de lei în plus pentru medicamente și concedii medicale",
-        "link": "https://www.g4media.ro/guvernul-aloca-un-miliard-de-lei-in-plus-pentru-medicamente-si-concedii-medicale.html"
-      }
-    ],
-    "published_at": 1798051218,
-    "title_hu": "Guvernul alocă un miliard de lei în plus pentru medicamente și concedii medicale",
-    "lead_hu": "Guvernul a aprobat miercuri suplimentarea bugetului Casei Naționale de Asigurări de Sănătate (CNAS) cu un miliard de lei, pentru plata medicamentelor compensate și gratuite, precum și a concediilor me…",
-    "content_hu": "Guvernul a aprobat miercuri suplimentarea bugetului Casei Naționale de Asigurări de Sănătate (CNAS) cu un miliard de lei, pentru plata medicamentelor compensate și gratuite, precum și a concediilor medicale, a anunțat ministrul Sănătății, Alexandru Rogobete, scrie Mediafax. Banii provin din Fondul de rezervă bugetară aflat la dispoziția Guvernului. Din suma totală, 400 de milioane de […] © G4Media.ro.",
-    "title_ro": "Guvernul alocă un miliard de lei în plus pentru medicamente și concedii medicale",
-    "lead_ro": "Guvernul a aprobat miercuri suplimentarea bugetului Casei Naționale de Asigurări de Sănătate (CNAS) cu un miliard de lei, pentru plata medicamentelor compensate și gratuite, precum și a concediilor me…",
-    "content_ro": "Guvernul a aprobat miercuri suplimentarea bugetului Casei Naționale de Asigurări de Sănătate (CNAS) cu un miliard de lei, pentru plata medicamentelor compensate și gratuite, precum și a concediilor medicale, a anunțat ministrul Sănătății, Alexandru Rogobete, scrie Mediafax. Banii provin din Fondul de rezervă bugetară aflat la dispoziția Guvernului. Din suma totală, 400 de milioane de […] © G4Media.ro.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_5709a85b61",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2026/06/09/092431/kelemen-hunor-agerpres-19290650.jpeg?fm=jpg&q=80&fit=crop&crop=5568%2C3712%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Kelemen Hunor anunță că indemnizațiile urmașilor deportaților nu vor mai fi plătite în 2027: „Sunt dezamăgit”",
-        "link": "https://stirileprotv.ro/stiri/politic/kelemen-hunor-anunta-ca-indemnizatiile-urmasilor-deportatilor-nu-vor-mai-fi-platite-in-2027-sunt-dezamagit.html"
-      }
-    ],
-    "published_at": 1798051128,
-    "title_hu": "Kelemen Hunor anunță că indemnizațiile urmașilor deportaților nu vor mai fi plătite în 2027: „Sunt dezamăgit”",
-    "lead_hu": "Kelemen Hunor, anunţă, miercuri, că Avocatul Poporului a respins solicitarea sa în legătură cu indemnizaţiile cuvenite copiilor foştilor prizonieri de război, ai persoanelor deportate şi ai celor pers…",
-    "content_hu": "Kelemen Hunor, anunţă, miercuri, că Avocatul Poporului a respins solicitarea sa în legătură cu indemnizaţiile cuvenite copiilor foştilor prizonieri de război, ai persoanelor deportate şi ai celor persecutaţi politic şi se declară dezamăgit.",
-    "title_ro": "Kelemen Hunor anunță că indemnizațiile urmașilor deportaților nu vor mai fi plătite în 2027: „Sunt dezamăgit”",
-    "lead_ro": "Kelemen Hunor, anunţă, miercuri, că Avocatul Poporului a respins solicitarea sa în legătură cu indemnizaţiile cuvenite copiilor foştilor prizonieri de război, ai persoanelor deportate şi ai celor pers…",
-    "content_ro": "Kelemen Hunor, anunţă, miercuri, că Avocatul Poporului a respins solicitarea sa în legătură cu indemnizaţiile cuvenite copiilor foştilor prizonieri de război, ai persoanelor deportate şi ai celor persecutaţi politic şi se declară dezamăgit.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_73b95db7a1",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/23122026/f3d1da49-6911-4091-a962-399512f85f2f.jpg?width=290&height=208",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "„A rupt pe genunchi tabloul cu Ceaușescu, chiar în fața mea!” » Fostul atacant din prima ligă a prins Revoluția într-o tabără de pionieri: „Aveam 11 ani, a fost un șoc”",
-        "link": "https://www.gsp.ro/fotbal/liga-1/a-rupt-pe-genunchi-tabloul-cu-ceausescu-atacant-prima-liga-1012046.html"
-      }
-    ],
-    "published_at": 1798050906,
-    "title_hu": "„A rupt pe genunchi tabloul cu Ceaușescu, chiar în fața mea!” » Fostul atacant din prima ligă a prins Revoluția într-o tabără de pionieri: „Aveam 11 ani, a fost un șoc”",
-    "lead_hu": "Adrian Dulcea, 48 de ani, fotbalist în prima ligă în urmă cu două decenii, a povestit pe șleau cum a trăit căderea dictatorului Nicolae Ceaușescu dintr-o tabără politică în care fusese trimis cu școal…",
-    "content_hu": "Adrian Dulcea, 48 de ani, fotbalist în prima ligă în urmă cu două decenii, a povestit pe șleau cum a trăit căderea dictatorului Nicolae Ceaușescu dintr-o tabără politică în care fusese trimis cu școala. El avea 11 ani în momentul în care regimul comunist a fost înlăturat de la putere. ...",
-    "title_ro": "„A rupt pe genunchi tabloul cu Ceaușescu, chiar în fața mea!” » Fostul atacant din prima ligă a prins Revoluția într-o tabără de pionieri: „Aveam 11 ani, a fost un șoc”",
-    "lead_ro": "Adrian Dulcea, 48 de ani, fotbalist în prima ligă în urmă cu două decenii, a povestit pe șleau cum a trăit căderea dictatorului Nicolae Ceaușescu dintr-o tabără politică în care fusese trimis cu școal…",
-    "content_ro": "Adrian Dulcea, 48 de ani, fotbalist în prima ligă în urmă cu două decenii, a povestit pe șleau cum a trăit căderea dictatorului Nicolae Ceaușescu dintr-o tabără politică în care fusese trimis cu școala. El avea 11 ani în momentul în care regimul comunist a fost înlăturat de la putere. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_7a0c5ff5af",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ebihoreanul (Nagyvárad/Bihar)",
-        "title": "VIDEO: A spus „Da” pe terenul de baschet. Cerere în căsătorie în pauza meciului de la Oradea Arena",
-        "link": "https://www.ebihoreanul.ro/stiri/concurs-cu-surpriza-la-oradea-arena-bianca-ceruta-in-casatorie-in-pauza-unui-meci-de-baschet-foto-207632.html"
-      }
-    ],
-    "published_at": 1798050780,
-    "title_hu": "VIDEO: A spus „Da” pe terenul de baschet. Cerere în căsătorie în pauza meciului de la Nagyvárad Arena",
-    "lead_hu": "Moment inedit, miercuri seară, la Nagyvárad Arena. În pauza meciului de baschet disputat de CSM Nagyvárad, doi dintre suporteri, Bianca și George, au devenit protagoniștii unei cereri în căsătorie, pu…",
-    "content_hu": "Moment inedit, miercuri seară, la Nagyvárad Arena. În pauza meciului de baschet disputat de CSM Nagyvárad, doi dintre suporteri, Bianca și George, au devenit protagoniștii unei cereri în căsătorie, puse la cale cu sprijinul gazdelor și deghizate într-un concurs pentru cupluri.",
-    "title_ro": "VIDEO: A spus „Da” pe terenul de baschet. Cerere în căsătorie în pauza meciului de la Oradea Arena",
-    "lead_ro": "Moment inedit, miercuri seară, la Nagyvárad Arena. În pauza meciului de baschet disputat de CSM Nagyvárad, doi dintre suporteri, Bianca și George, au devenit protagoniștii unei cereri în căsătorie, pu…",
-    "content_ro": "Moment inedit, miercuri seară, la Nagyvárad Arena. În pauza meciului de baschet disputat de CSM Nagyvárad, doi dintre suporteri, Bianca și George, au devenit protagoniștii unei cereri în căsătorie, puse la cale cu sprijinul gazdelor și deghizate într-un concurs pentru cupluri.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_d7d04c55b1",
     "tags": [
       "nicusor-dan",
@@ -27725,6 +27506,62 @@
     "top_rank": 197,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_36ff1a2f8b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/Trump-si-Erdogan-la-Ankara-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "SUA discută cu Turcia construirea unor nave de război, fără o comandă fermă anunțată",
+        "link": "https://www.sfin.ro/nave-de-razboi-in-turcia/"
+      }
+    ],
+    "published_at": 1798132153,
+    "title_hu": "SUA discută cu Turcia construirea unor nave de război, fără o comandă fermă anunțată",
+    "lead_hu": "Washingtonul și Ankara discută construirea unor nave de război pe șantiere turcești, dar proiectul nu are încă o comandă fermă.",
+    "content_hu": "Washingtonul și Ankara discută construirea unor nave de război pe șantiere turcești, dar proiectul nu are încă o comandă fermă.",
+    "title_ro": "SUA discută cu Turcia construirea unor nave de război, fără o comandă fermă anunțată",
+    "lead_ro": "Washingtonul și Ankara discută construirea unor nave de război pe șantiere turcești, dar proiectul nu are încă o comandă fermă.",
+    "content_ro": "Washingtonul și Ankara discută construirea unor nave de război pe șantiere turcești, dar proiectul nu are încă o comandă fermă.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_0959df5a64",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/iStock-2296019396-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Smartwings reia zborurile directe între Londra și Praga, cu tarife de la 78 de lire sterline",
+        "link": "https://www.sfin.ro/zboruri-londra-praga/"
+      }
+    ],
+    "published_at": 1798132049,
+    "title_hu": "Smartwings reia zborurile directe între Londra și Praga, cu tarife de la 78 de lire sterline",
+    "lead_hu": "Smartwings a relansat zborurile directe între Londra și Praga, cu tarife începând de la 78 de lire sterline.",
+    "content_hu": "Smartwings a relansat zborurile directe între Londra și Praga, cu tarife începând de la 78 de lire sterline.",
+    "title_ro": "Smartwings reia zborurile directe între Londra și Praga, cu tarife de la 78 de lire sterline",
+    "lead_ro": "Smartwings a relansat zborurile directe între Londra și Praga, cu tarife începând de la 78 de lire sterline.",
+    "content_ro": "Smartwings a relansat zborurile directe între Londra și Praga, cu tarife începând de la 78 de lire sterline.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_1e2ac9173f",
