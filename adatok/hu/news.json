@@ -3367,6 +3367,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_d4cfb5c346",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.zaol.hu/2026/12/D8wChcPoArWTCVZJ0Mp0wyhW50CeDZo-GMXU-X6hRpo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC16YW9sL2ltYWdlcy8yMDI2LzEyLzI0L2ZjNzc1MDA0YmRmZGE1OTBiMmFhYjU0ZGU1MjY4NGQ5ZDUzM2U1YTA4ZThjZGQ4NjQxNzNhYmU3NDUwMmJjMDA.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "ZAOL (Zala)",
+        "title": "Árokba hajtott egy autó Keszthelynél",
+        "link": "https://www.zaol.hu/helyi-kek-hirek/2026/12/arokba-hajtott-egy-auto-keszthelynel-2?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "HAON (Hajdú-Bihar)",
+        "title": "Árokba csapódott egy autó Hajdú-Biharban! A mentőket is riasztották",
+        "link": "https://www.haon.hu/helyi-kek-hirek/2026/12/baleset-mento-tuzolto-arokba-hajtott-nadudvar?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798118071,
+    "title_hu": "Árokba hajtott egy autó Keszthelynél",
+    "lead_hu": "A tűzoltók áramtalanították a járművet.",
+    "content_hu": "A tűzoltók áramtalanították a járművet.",
+    "importance_score": 28.0,
+    "top_rank": 53,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_e676a13b90",
     "tags": [
       "penzugyi-vagyon",
@@ -3403,49 +3433,6 @@
     "kep_kereses": {
       "wiki": "Szlovákia",
       "wiki_en": "Slovakia"
-    },
-    "importance_score": 28.0,
-    "top_rank": 53,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_f96130f110",
-    "tags": [
-      "baka-andras",
-      "karacsony",
-      "koztarsasagi-elnok",
-      "unnepi-uzenet"
-    ],
-    "fingerprint": "f6a21753c07e796cb21b009fb3159b87",
-    "synth_links": [
-      "https://24.hu/belfold/2026/12/24/baka-andras-karacsonyi-uzenete/",
-      "https://hang.hu/belfold/baka-andras-koztarsasagi-elnok-es-katalin-asszony-aldott-unnepeket-kivant-194913"
-    ],
-    "category": "Politika",
-    "image": "https://s.24.hu/app/uploads/2026/12/central-1093088720-e1798109574678-1024x577.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Magyar Hang",
-        "title": "Baka András köztársasági elnök és Katalin asszony áldott ünnepeket kívánt",
-        "link": "https://hang.hu/belfold/baka-andras-koztarsasagi-elnok-es-katalin-asszony-aldott-unnepeket-kivant-194913"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "„A legnehezebb időkben is van miért bíznunk egymásban” – Baka András köztársasági elnök karácsonyi üzenete",
-        "link": "https://24.hu/belfold/2026/12/24/baka-andras-karacsonyi-uzenete/"
-      }
-    ],
-    "published_at": 1798116540,
-    "title_hu": "Karácsonyi üzenetet tett közzé Baka András",
-    "lead_hu": "Baka András köztársasági elnök és felesége békés karácsonyt kívánt a magyaroknak. Az államfő üzenetében a hit, a remény, a szeretet és az egymásba vetett bizalom jelentőségét emelte ki.",
-    "content_hu": "• **Karácsonyi jókívánság** Baka András és felesége a Sándor-palota Facebook-oldalán kívánt áldott, békés ünnepeket a magyar nemzetnek.\n\n• **Az üzenet fő gondolatai** Az államfő a hit, a remény és a szeretet szerepét hangsúlyozta, továbbá az egymásba vetett bizalom és a közösség összetartó erejéről írt.\n\n• **Az új esztendő** Baka azt kívánta, hogy a karácsony békéje a mindennapokat is kísérje, és erőt adjon az előttünk álló évhez.",
-    "kep_kereses": {
-      "wiki": "Baka András",
-      "wiki_en": ""
     },
     "importance_score": 28.0,
     "top_rank": 54,
@@ -3930,6 +3917,49 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_f96130f110",
+    "tags": [
+      "baka-andras",
+      "karacsony",
+      "koztarsasagi-elnok",
+      "unnepi-uzenet"
+    ],
+    "fingerprint": "f6a21753c07e796cb21b009fb3159b87",
+    "synth_links": [
+      "https://24.hu/belfold/2026/12/24/baka-andras-karacsonyi-uzenete/",
+      "https://hang.hu/belfold/baka-andras-koztarsasagi-elnok-es-katalin-asszony-aldott-unnepeket-kivant-194913"
+    ],
+    "category": "Politika",
+    "image": "https://s.24.hu/app/uploads/2026/12/central-1093088720-e1798109574678-1024x577.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Magyar Hang",
+        "title": "Baka András köztársasági elnök és Katalin asszony áldott ünnepeket kívánt",
+        "link": "https://hang.hu/belfold/baka-andras-koztarsasagi-elnok-es-katalin-asszony-aldott-unnepeket-kivant-194913"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "„A legnehezebb időkben is van miért bíznunk egymásban” – Baka András köztársasági elnök karácsonyi üzenete",
+        "link": "https://24.hu/belfold/2026/12/24/baka-andras-karacsonyi-uzenete/"
+      }
+    ],
+    "published_at": 1798116540,
+    "title_hu": "Karácsonyi üzenetet tett közzé Baka András",
+    "lead_hu": "Baka András köztársasági elnök és felesége békés karácsonyt kívánt a magyaroknak. Az államfő üzenetében a hit, a remény, a szeretet és az egymásba vetett bizalom jelentőségét emelte ki.",
+    "content_hu": "• **Karácsonyi jókívánság** Baka András és felesége a Sándor-palota Facebook-oldalán kívánt áldott, békés ünnepeket a magyar nemzetnek.\n\n• **Az üzenet fő gondolatai** Az államfő a hit, a remény és a szeretet szerepét hangsúlyozta, továbbá az egymásba vetett bizalom és a közösség összetartó erejéről írt.\n\n• **Az új esztendő** Baka azt kívánta, hogy a karácsony békéje a mindennapokat is kísérje, és erőt adjon az előttünk álló évhez.",
+    "kep_kereses": {
+      "wiki": "Baka András",
+      "wiki_en": ""
+    },
+    "importance_score": 23.0,
+    "top_rank": 66,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_bffa5cb316",
     "tags": [
       "altalanos"
@@ -3955,7 +3985,7 @@
     "lead_hu": "A történész arra kérte követőit, hogy az ünnepek alatt mellőzzék a politikai vitákat a családi asztalnál.",
     "content_hu": "A történész arra kérte követőit, hogy az ünnepek alatt mellőzzék a politikai vitákat a családi asztalnál.",
     "importance_score": 23.0,
-    "top_rank": 66,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3999,7 +4029,7 @@
       "wiki_en": "Mátra"
     },
     "importance_score": 23.0,
-    "top_rank": 67,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4043,7 +4073,7 @@
       "wiki_en": "Volodymyr Zelenskyy"
     },
     "importance_score": 23.0,
-    "top_rank": 68,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4073,7 +4103,7 @@
     "lead_hu": "Ünnepi műsorral és köszöntővel készültek karácsonyra a barcsi idősek otthonában.",
     "content_hu": "Ünnepi műsorral és köszöntővel készültek karácsonyra a barcsi idősek otthonában.",
     "importance_score": 23.0,
-    "top_rank": 69,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4116,7 +4146,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 70,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4159,7 +4189,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 71,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4189,7 +4219,7 @@
     "lead_hu": "Fenyő, citrusok, fűszerek: az ünnepi hangulathoz az illatok legalább annyit hozzátesznek, mint a fények vagy a dekorációk. Mutatunk öt egyszerű ötletet, amelyekkel a karácsonillat természetes módon me…",
     "content_hu": "Fenyő, citrusok, fűszerek: az ünnepi hangulathoz az illatok legalább annyit hozzátesznek, mint a fények vagy a dekorációk. Mutatunk öt egyszerű ötletet, amelyekkel a karácsonillat természetes módon megteremthető. The post Nem kell hozzá illatgyertya: 5 trükk, amitől karácsonyillat lengi be a lakást first appeared on nlc.",
     "importance_score": 23.0,
-    "top_rank": 72,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4230,7 +4260,7 @@
     "lead_hu": "A bevásárlás, a takarítás, a főzés és a rokonlátogatás sokak számára fárasztóvá teszi az ünnepi időszakot. A szakértők szerint a túlzott elvárások és a feladatok egyedüli vállalása tovább növelheti a feszültséget.",
     "content_hu": "• **Sokféle teendő terheli az ünnepi készülődést**: a bevásárlás, a takarítás, a főzés és a családlátogatás miatt egyesek már szenteste előtt kimerülhetnek.\n\n• **A segítség visszautasítása fokozhatja a terheket**: előfordul, hogy valaki az ünnep tökéletességére törekedve nem engedi bevonni a családtagokat, majd úgy érzi, egyedül maradt a feladatokkal.\n\n• **A háttérben több pszichológiai minta is állhat**: Mészáros Veronika tanácsadó szakpszichológus az önfeláldozás és a túlzott mércék szerepét is említette. A karácsonyi mártírszerep nem hivatalos diagnózis.\n\n• **Tudatos változtatásokkal mérsékelhető a kimerülés**: az ATV beszámolója szerint a szakértők úgy vélik, néhány átgondolt változtatás segíthet az ünnepi kiégés megelőzésében.",
     "importance_score": 23.0,
-    "top_rank": 73,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4260,7 +4290,7 @@
     "lead_hu": "Egyre többen döntenek úgy, hogy a főzés helyett inkább hotelben töltik az ünnepeket.",
     "content_hu": "Egyre többen döntenek úgy, hogy a főzés helyett inkább hotelben töltik az ünnepeket.",
     "importance_score": 23.0,
-    "top_rank": 74,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4303,7 +4333,7 @@
       "wiki_en": "Dominik Szoboszlai"
     },
     "importance_score": 23.0,
-    "top_rank": 75,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4346,7 +4376,7 @@
       "wiki_en": "Barnabás Varga"
     },
     "importance_score": 23.0,
-    "top_rank": 76,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4389,7 +4419,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 77,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4432,7 +4462,7 @@
       "wiki_en": "Islamic State"
     },
     "importance_score": 23.0,
-    "top_rank": 78,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4476,7 +4506,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 79,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4519,7 +4549,7 @@
       "wiki_en": "Péter Erdő"
     },
     "importance_score": 23.0,
-    "top_rank": 80,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4562,7 +4592,37 @@
       "wiki_en": "North Korea"
     },
     "importance_score": 23.0,
-    "top_rank": 81,
+    "top_rank": 82,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_f042b38cb3",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.beol.hu/2026/12/wKt34CgaIqvnuDRtzRA26QRY__uwtNxlGzuSiQcBGb0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzIzLzg2MzIyNWZiODg4YTIzNzU5MTUyNGQ4NGI2YmRhZjRkOWZjMWYwNjFlMTNiODc4Nzc4NmJmYWQ5NzY4ODg3NWM.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "BEOL (Békés)",
+        "title": "Kövesd élőben a Mikulás útját!",
+        "link": "https://www.beol.hu/helyi-kozelet/2026/12/mikulas-flightradar-jarat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "ATV",
+        "title": "Felbukkant a Mikulás a FlightRadaron: itt követheti, mikor ér Magyarország felé",
+        "link": "https://www.atv.hu/belfold/20261224/mikulas-radar-magyarorszag/"
+      }
+    ],
+    "published_at": 1798099200,
+    "title_hu": "Kövesd élőben a Mikulás útját!",
+    "lead_hu": "A Flightradar24 idén is elérhetővé tette a Mikulás szánjának élő követését.",
+    "content_hu": "A Flightradar24 idén is elérhetővé tette a Mikulás szánjának élő követését.",
+    "importance_score": 23.0,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4592,7 +4652,7 @@
     "lead_hu": "Elon Musk korábban az amerikai hadseregre hivatkozott a lassítás miatt.",
     "content_hu": "Elon Musk korábban az amerikai hadseregre hivatkozott a lassítás miatt.",
     "importance_score": 23.0,
-    "top_rank": 82,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4622,7 +4682,7 @@
     "lead_hu": "Az iregszemcsei összefogás karácsony előtt néhány nappal bebizonyította, hogy a világ talán mégsem olyan rossz, mint amilyennek időnként látjuk.",
     "content_hu": "Az iregszemcsei összefogás karácsony előtt néhány nappal bebizonyította, hogy a világ talán mégsem olyan rossz, mint amilyennek időnként látjuk.",
     "importance_score": 23.0,
-    "top_rank": 83,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4652,7 +4712,7 @@
     "lead_hu": "Karácsonykor is bajba kerülhet kedvencünk. Összegyűjtöttük, hol lesz állatorvosi ügyelet az ünnepek alatt....",
     "content_hu": "Karácsonykor is bajba kerülhet kedvencünk. Összegyűjtöttük, hol lesz állatorvosi ügyelet az ünnepek alatt.",
     "importance_score": 20.0,
-    "top_rank": 84,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4695,7 +4755,7 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 20.0,
-    "top_rank": 85,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4725,7 +4785,7 @@
     "lead_hu": "Leginkább azt kívánom, hogy 2027-ben a külügyet végre ne az intrikus gondolkodás, a rosszindulat és a belső hatalmi játszmák határozzák meg....",
     "content_hu": "Leginkább azt kívánom, hogy 2027-ben a külügyet végre ne az intrikus gondolkodás, a rosszindulat és a belső hatalmi játszmák határozzák meg.",
     "importance_score": 20.0,
-    "top_rank": 86,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4768,7 +4828,7 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 20.0,
-    "top_rank": 87,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4798,7 +4858,7 @@
     "lead_hu": "Szeretettel világít a szelíd láng, de egyszer – tudjuk – ellobban, ám addig is örülhetek a sok évtized karácsonyairól előbukkanó ködös-könnyes emlékképeknek.",
     "content_hu": "Szeretettel világít a szelíd láng, de egyszer – tudjuk – ellobban, ám addig is örülhetek a sok évtized karácsonyairól előbukkanó ködös-könnyes emlékképeknek.",
     "importance_score": 20.0,
-    "top_rank": 88,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4828,7 +4888,7 @@
     "lead_hu": "Orgonaszó és kórusművek segítettek kilépni a karácsony előtti rohanásból.",
     "content_hu": "Orgonaszó és kórusművek segítettek kilépni a karácsony előtti rohanásból.",
     "importance_score": 20.0,
-    "top_rank": 89,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4871,7 +4931,7 @@
       "wiki_en": "Élysée Palace"
     },
     "importance_score": 20.0,
-    "top_rank": 90,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4901,7 +4961,7 @@
     "lead_hu": "Az érintett állami szereplők nem segítenek.",
     "content_hu": "Az érintett állami szereplők nem segítenek.",
     "importance_score": 20.0,
-    "top_rank": 91,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4944,7 +5004,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 92,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4988,7 +5048,7 @@
       "wiki_en": "Gergely Gulyás"
     },
     "importance_score": 20.0,
-    "top_rank": 93,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5031,7 +5091,7 @@
       "wiki_en": "Cristiano Ronaldo"
     },
     "importance_score": 20.0,
-    "top_rank": 94,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5061,9 +5121,34 @@
     "lead_hu": "Nem ajándékot osztogatott, hanem pénzt szedett a turistáktól az a Mikulásnak öltözött férfi, akire Prága történelmi belvárosában figyeltek fel a rendészek. A közös fényképekért készpénzt kért, de még …",
     "content_hu": "Nem ajándékot osztogatott, hanem pénzt szedett a turistáktól az a Mikulásnak öltözött férfi, akire Prága történelmi belvárosában figyeltek fel a rendészek. A közös fényképekért készpénzt kért, de még bankkártyás fizetésre is felkészült. Amikor azonban számon kérték, egészen más történettel állt elő. The post Még bankkártyát is elfogadott a csaló Mikulás: turistákat húzott le Prága főterén first appeared on nlc.",
     "importance_score": 20.0,
-    "top_rank": 95,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_0dc917d35c",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://femina.hu/neon/media/renditions/438/438581/9a64ba1d2269afe9.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Femina",
+        "title": "Kilenc éven át várta haza elhunyt gazdáját – Hacsikó történetén ma is könnyekig hatódik a világ",
+        "link": "https://femina.hu/karacsony/hacsiko-tortenete-a-leghusegesebb-kutya/"
+      }
+    ],
+    "published_at": 1798137900,
+    "title_hu": "Kilenc éven át várta haza elhunyt gazdáját – Hacsikó történetén ma is könnyekig hatódik a világ",
+    "lead_hu": "Egy kutya, aki kilenc éven át minden nap visszatért ugyanarra az állomásra. Hacsikó története ma is könnyeket csal az emberek szemébe....",
+    "content_hu": "Egy kutya, aki kilenc éven át minden nap visszatért ugyanarra az állomásra. Hacsikó története ma is könnyeket csal az emberek szemébe.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_1f6a9c08c8",
@@ -5141,6 +5226,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_11f928d824",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.boon.hu/2026/12/5zLCCtD55KdU475h2yFskho2LTo0pkMT7xEESGK_uMk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib29uL2ltYWdlcy8yMDI2LzEyLzIzL2EwMWMyZWY1NzQ2NmQzZjM0NDZmNjI2MTc5NzQ2MThhYmNkODNkMDIxZmIxNjM0ZDE4MDA3YTZjMzU3MGExMzY.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BOON (Borsod)",
+        "title": "Karácsonykor is készenlétben – a tűzoltó százados elárulta, hogyan telik az ünnep a laktanyán",
+        "link": "https://www.boon.hu/helyi-kek-hirek/2026/12/tuzolto-veszelyforras-laktanya-karacsony?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798137004,
+    "title_hu": "Karácsonykor is készenlétben – a tűzoltó százados elárulta, hogyan telik az ünnep a laktanyán",
+    "lead_hu": "A tűzoltók számára december 24-e, 25-e és 26-a sem jelent pihenőnapot....",
+    "content_hu": "A tűzoltók számára december 24-e, 25-e és 26-a sem jelent pihenőnapot.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_048540c9e3",
     "tags": [
       "bulvar"
@@ -5160,6 +5270,31 @@
     "title_hu": "A Reszkessetek, betörők! gyönyörű anyukája volt: alig tudta kimondani ezt a mondatot a filmben Catherine O’Hara",
     "lead_hu": "Catherine O’Hara ezt a mondatot borzalmasnak érezte, alig tudta kimondani a filmben Macaulay Culkin-nek....",
     "content_hu": "Catherine O’Hara ezt a mondatot borzalmasnak érezte, alig tudta kimondani a filmben Macaulay Culkin-nek.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_0488298fef",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/foci-1024x576.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Újabb sorozatot terveznek? Reagált az UEFA",
+        "link": "https://24.hu/sport/foci/2026/12/24/efa-uj-sorozat-foot-mercato-cafolat/"
+      }
+    ],
+    "published_at": 1798135785,
+    "title_hu": "Újabb sorozatot terveznek? Reagált az UEFA",
+    "lead_hu": "Kiszivárgott három tervezet, de az európai szövetség tagad. The post Újabb sorozatot terveznek? Reagált az UEFA first appeared on 24.hu....",
+    "content_hu": "Kiszivárgott három tervezet, de az európai szövetség tagad. The post Újabb sorozatot terveznek? Reagált az UEFA first appeared on 24.hu.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8335,31 +8470,6 @@
     "title_hu": "Egy bögre forró boldogság... – avagy így lesz egy téli sétából hajnalig tartó beszélgetés",
     "lead_hu": "Ebből elég egy bögre ital, és megjön a jókedv. Garantáltan.",
     "content_hu": "Ebből elég egy bögre ital, és megjön a jókedv. Garantáltan.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d4cfb5c346",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.zaol.hu/2026/12/D8wChcPoArWTCVZJ0Mp0wyhW50CeDZo-GMXU-X6hRpo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC16YW9sL2ltYWdlcy8yMDI2LzEyLzI0L2ZjNzc1MDA0YmRmZGE1OTBiMmFhYjU0ZGU1MjY4NGQ5ZDUzM2U1YTA4ZThjZGQ4NjQxNzNhYmU3NDUwMmJjMDA.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ZAOL (Zala)",
-        "title": "Árokba hajtott egy autó Keszthelynél",
-        "link": "https://www.zaol.hu/helyi-kek-hirek/2026/12/arokba-hajtott-egy-auto-keszthelynel-2?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798118071,
-    "title_hu": "Árokba hajtott egy autó Keszthelynél",
-    "lead_hu": "A tűzoltók áramtalanították a járművet.",
-    "content_hu": "A tűzoltók áramtalanították a járművet.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -13841,31 +13951,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_f042b38cb3",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.beol.hu/2026/12/wKt34CgaIqvnuDRtzRA26QRY__uwtNxlGzuSiQcBGb0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzIzLzg2MzIyNWZiODg4YTIzNzU5MTUyNGQ4NGI2YmRhZjRkOWZjMWYwNjFlMTNiODc4Nzc4NmJmYWQ5NzY4ODg3NWM.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "BEOL (Békés)",
-        "title": "Kövesd élőben a Mikulás útját!",
-        "link": "https://www.beol.hu/helyi-kozelet/2026/12/mikulas-flightradar-jarat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798099200,
-    "title_hu": "Kövesd élőben a Mikulás útját!",
-    "lead_hu": "A Flightradar24 idén is elérhetővé tette a Mikulás szánjának élő követését.",
-    "content_hu": "A Flightradar24 idén is elérhetővé tette a Mikulás szánjának élő követését.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_3ec991d543",
     "tags": [
       "altalanos"
@@ -15410,6 +15495,31 @@
     "title_hu": "Karácsonykor letették a fegyvert, és az ellenséggel ünnepeltek – Döbbenetes történet 1914-ből",
     "lead_hu": "1914 karácsonyán a lövészárkokban váratlan csoda történt: az egymásra támadó katonák letették a fegyvert, és együtt ünnepeltek.",
     "content_hu": "1914 karácsonyán a lövészárkokban váratlan csoda történt: az egymásra támadó katonák letették a fegyvert, és együtt ünnepeltek.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_94afb2556b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7308/73088/730887/73088745_5383371_67a1a23d361f849e81a3b0b928b3ea5c_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Meghalt Dr. Szilágyi György",
+        "link": "https://index.hu/sport/futball/2026/12/24/meghalt-szilagyi-csorgy-csapatorvos-budafok-valogatott/"
+      }
+    ],
+    "published_at": 1798094040,
+    "title_hu": "Meghalt Dr. Szilágyi György",
+    "lead_hu": "A magyar labdarúgó-válogatott legendás csapatorvosa volt, legutóbb a BMTE-t szolgálta....",
+    "content_hu": "A magyar labdarúgó-válogatott legendás csapatorvosa volt, legutóbb a BMTE-t szolgálta.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -18116,6 +18226,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_83f277ed16",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261223/1798053430-temp-615ihmc9gr411opaipd_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Nyolc év börtönre ítélték a volt holland válogatott focistát kokaincsempészet és késelés miatt",
+        "link": "https://telex.hu/kulfold/2026/12/23/nyolc-ev-borton-holland-valogatott-focista-kokaincsempeszet-keseles"
+      }
+    ],
+    "published_at": 1798054297,
+    "title_hu": "Nyolc év börtönre ítélték a volt holland válogatott focistát kokaincsempészet és késelés miatt",
+    "lead_hu": "Quincy Promes több mint 1,3 tonna kokain csempészetében működött közre, egy családi vita során pedig megkéselte az unokatestvérét....",
+    "content_hu": "Quincy Promes több mint 1,3 tonna kokain csempészetében működött közre, egy családi vita során pedig megkéselte az unokatestvérét.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_e66d6a2250",
     "tags": [
       "gazdasag"
@@ -18860,256 +18995,6 @@
     "title_hu": "Kanye West és Bianca Censori megtartották esküvőjüket, itt vannak az első fotók",
     "lead_hu": "",
     "content_hu": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e52f3f3bb7",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/a9bafcf3-051e-4476-8c5d-ea5298016259.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HVG - Itthon",
-        "title": "Szexháború, vámonkérés, lakásmaffia: mit rejt a HVG archívuma?",
-        "link": "https://hvg.hu/itthon/20261223_hvg-archivum-karacsony-lapszam-hetilap"
-      }
-    ],
-    "published_at": 1798051800,
-    "title_hu": "Szexháború, vámonkérés, lakásmaffia: mit rejt a HVG archívuma?",
-    "lead_hu": "Közel 50 évvel ezelőtt, 1979-ben jelent meg az első HVG hetilap, amit azóta több mint 2400 új lapszám követett. Megbecsülni is nehéz, hogy a majdnem fél évszázad során hány hírt dolgoztak fel az újság…",
-    "content_hu": "Közel 50 évvel ezelőtt, 1979-ben jelent meg az első HVG hetilap, amit azóta több mint 2400 új lapszám követett. Megbecsülni is nehéz, hogy a majdnem fél évszázad során hány hírt dolgoztak fel az újságírók, hány riport, interjú, tudosítás készült. Van azonban egy hely, ahol a lap történelme megelevenedik, ez a HVG archívuma. Videónkban ellátogatunk az archívumba, ahol régi híreket elevenítünk fel, és beszélgetünk Puszta Dórával, aki az egykor 16 főt számláló dokumentációs csapat utolsó tagja lapunknál.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_25ba63ea91",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.youtube.com/embed/bnAJliQLQ4E",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ATV",
-        "title": "„Időnként agyvérzést kapok” – Havas Henrik kemény tanácsot adott Magyar Péternek",
-        "link": "https://www.atv.hu/belfold/20261223/havas-henrik-rogan-magyar-peter/"
-      }
-    ],
-    "published_at": 1798051740,
-    "title_hu": "„Időnként agyvérzést kapok” – Havas Henrik kemény tanácsot adott Magyar Péternek",
-    "lead_hu": "Havas Henrik szerint a parlamenti bizottság tagjai nem voltak eléggé felkészültek ahhoz, hogy valóban megszorongassák Rogán Antalt a meghallgatásán. Az újságíró egy friss műsorban politikai tapasztala…",
-    "content_hu": "Havas Henrik szerint a parlamenti bizottság tagjai nem voltak eléggé felkészültek ahhoz, hogy valóban megszorongassák Rogán Antalt a meghallgatásán. Az újságíró egy friss műsorban politikai tapasztalatairól, Magyar Péter kommunikációjáról és korábbi kormányzati szerepvállalásáról is beszélt.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_031cc02a32",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.nool.hu/2026/12/AbO0W6XrAxgx2HoQd-5ASAmyYhWZLWXQJd1olcOmvrM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ub29sL2ltYWdlcy8yMDI2LzEyLzIzLzM1YmVlZjgwODllN2I2NTE5NmJjMDA3MmY1ZjFlZDgzYTQ0MGZhYzMwNzUwMjkzYmRiODE3ZjIyOTFhYTE5YjU.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "NOOL (Nógrád)",
-        "title": "Először vadászott a nógrádi erdőben a csinos vadásznő – hihetetlen, mit ejtett el!",
-        "link": "https://www.nool.hu/helyi-kozelet/2026/12/kirandulohely-megszepetis-vadon-jani-nograd-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798051725,
-    "title_hu": "Először vadászott a nógrádi erdőben a csinos vadásznő – hihetetlen, mit ejtett el!",
-    "lead_hu": "Megszépült a Nógrád megyei kirándulóhely környezete. A munkálatokhoz Vadon Jani is csatlakozott.",
-    "content_hu": "Megszépült a Nógrád megyei kirándulóhely környezete. A munkálatokhoz Vadon Jani is csatlakozott.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_0c4400355a",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7276/72768/727681/72768113_5360747_15c437d27641a5b6fadab415322800c4_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Élesen bírálja Kátai-Németh Vilmost a mozgáskorlátozottak érdekvédelmi szövetsége",
-        "link": "https://index.hu/belfold/2026/12/23/meosz-mozgaskorlatozottak-katai-nemeth-vilmos/"
-      }
-    ],
-    "published_at": 1798051620,
-    "title_hu": "Élesen bírálja Kátai-Németh Vilmost a mozgáskorlátozottak érdekvédelmi szövetsége",
-    "lead_hu": "Szerintük a miniszter csak a nyilvánosság felé imitálja a velük való egyeztetést.",
-    "content_hu": "Szerintük a miniszter csak a nyilvánosság felé imitálja a velük való egyeztetést.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_7e442723db",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.heol.hu/2026/12/mOV_y9DIGd0sPjA2HN92M_0cjR8Dm4LaKQxnrBAG77E/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzIxLzcxOTk3ODcxZGJjOGY5MjJhZTVjMTRiOWUwNDc4NmNiZGNiMTJmZDg2NWEyYTI4NjBiZjQ1OThkZDYxMmYzYmQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HEOL (Heves)",
-        "title": "Súlyos a helyzet Heves megyében: több mint 50 településen fenyegeti az otthonokat a veszélyes jelenség",
-        "link": "https://www.heol.hu/helyi-kozelet/2026/12/haz-repedes-heves-megye-lakosz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798051597,
-    "title_hu": "Súlyos a helyzet Heves megyében: több mint 50 településen fenyegeti az otthonokat a veszélyes jelenség",
-    "lead_hu": "A ház repedés Észak-Magyarországon az egyik leggyakoribb a bejelentések száma alapján.",
-    "content_hu": "A ház repedés Észak-Magyarországon az egyik leggyakoribb a bejelentések száma alapján.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_584465fc01",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "444.hu",
-        "title": "19-en haltak meg orosz támadásokban Ukrajnában egy nappal a karácsonyi tűzszünet előtt",
-        "link": "https://444.hu/2026/12/23/19-en-haltak-meg-orosz-tamadasokban-ukrajnaban-egy-nappal-a-karacsonyi-tuzszunet-elott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      }
-    ],
-    "published_at": 1798051561,
-    "title_hu": "19-en haltak meg orosz támadásokban Ukrajnában egy nappal a karácsonyi tűzszünet előtt",
-    "lead_hu": "A Nemzetközi Vöröskereszt kijevi központját is eltalálták.",
-    "content_hu": "A Nemzetközi Vöröskereszt kijevi központját is eltalálták.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_4f716bcf6a",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.magyarnemzet.hu/2026/12/VWMQyCh64XQlVdKH1UwXYT3SfGm9mu5oY7OpavzBLRg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDcvODU4NGNkNTZlYjU4NzA5MWExYTE1MGRkZWY5M2NjZDRjZmZkMTc5YTlmMDA1ZThiMTY5YTcwYWFlYjdmYTk4Zg.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Magyar Nemzet",
-        "title": "Lebukás: hazudott Magyar Péter a gyárbezárásokról?",
-        "link": "https://magyarnemzet.hu/belfold/2026/12/magyar-peter-miniszterelnok-gyarbezaras?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798051547,
-    "title_hu": "Lebukás: hazudott Magyar Péter a gyárbezárásokról?",
-    "lead_hu": "A miniszterelnök állításával ellentétben nem az előző, hanem a mostani kormány miatt zár be Gyál legnagyobb üzeme.",
-    "content_hu": "A miniszterelnök állításával ellentétben nem az előző, hanem a mostani kormány miatt zár be Gyál legnagyobb üzeme.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_61416d1de1",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.vg.hu/2026/12/FmYXv9RssuroWJi80gxHs90Y8DAcp1VYwivdWQMKNAg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzExLzBjMDM0OWY5MDI5ZDhiZmQ2NDlmMTA0NWI1MzAxMjdlNzhiMzMzMGIyNGU3YzAxMmI1M2NkMDA2NjRiYzgwOTc.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Világgazdaság",
-        "title": "Hivatalos: elakadt Magyarország egyik legnagyobb gyárépítése, megszólalt a gödi Samsung a Világgazdaságnak – \"Tudomásul vettük\"",
-        "link": "https://www.vg.hu/cegvilag/2026/12/samsung-god-akkumulatorgyar-gyarbovites-engedelyezes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798051509,
-    "title_hu": "Hivatalos: elakadt Magyarország egyik legnagyobb gyárépítése, megszólalt a gödi Samsung a Világgazdaságnak – \"Tudomásul vettük\"",
-    "lead_hu": "A gödi gyár fejlesztésének következő lépései egyelőre bizonytalanok, miután a kormányhivatal felfüggesztette két épület használatbavételi engedélyezési eljárását.",
-    "content_hu": "A gödi gyár fejlesztésének következő lépései egyelőre bizonytalanok, miután a kormányhivatal felfüggesztette két épület használatbavételi engedélyezési eljárását.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_1a0349e641",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://femina.hu/neon/media/renditions/440/440227/c8a0eb7ee0be2c12.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Femina",
-        "title": "A boldog emberek 4 legfontosabb szokása: ezt érdemes ellesni tőlük az örömtelibb életért",
-        "link": "https://femina.hu/karacsony/ez-a-4-dolog-teszi-boldogga-az-embert/"
-      }
-    ],
-    "published_at": 1798051500,
-    "title_hu": "A boldog emberek 4 legfontosabb szokása: ezt érdemes ellesni tőlük az örömtelibb életért",
-    "lead_hu": "Minden ember boldogságra vágyik, azonban nem mindenkinek adatik meg ez. Vajon mitől lesz az egyik ember boldogabb mint a másik?",
-    "content_hu": "Minden ember boldogságra vágyik, azonban nem mindenkinek adatik meg ez. Vajon mitől lesz az egyik ember boldogabb mint a másik?",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_8829097d6c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/23/cikk_penztelen_Pixabay.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Szakszervezeti szövetség: nincs fejlődés az oktatás alulfinanszírozása és az életszínvonal csökkenése mellett",
-        "link": "https://maszol.ro/belfold/Szakszervezeti-szovetseg-nincs-fejlodes-az-oktatas-alulfinanszirozasa-es-az-eletszinvonal-csokkenese-mellett"
-      }
-    ],
-    "published_at": 1798051380,
-    "title_hu": "Szakszervezeti szövetség: nincs fejlődés az oktatás alulfinanszírozása és az életszínvonal csökkenése mellett",
-    "lead_hu": "A közszolgáltatások alulfinanszírozásával, a jövedelmek befagyasztásával és a munkavállalóknak járó juttatások korlátozásával a kormány ismét az alkalmazottakra hárítja a költségvetés korrekciójának t…",
-    "content_hu": "A közszolgáltatások alulfinanszírozásával, a jövedelmek befagyasztásával és a munkavállalóknak járó juttatások korlátozásával a kormány ismét az alkalmazottakra hárítja a költségvetés korrekciójának terheit.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
