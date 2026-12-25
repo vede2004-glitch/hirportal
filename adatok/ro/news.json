@@ -700,95 +700,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_0c193dfafd",
-    "tags": [
-      "idojaras",
-      "meteorologiai-elorejelzes",
-      "romania",
-      "erdely"
-    ],
-    "fingerprint": "81082d1601ef8bed2ac338ba80f37033",
-    "synth_links": [
-      "https://adevarul.ro/stiri-interne/meteo/cum-va-fi-vremea-de-craciun-meteorologii-anunta-2581561.html",
-      "https://hotnews.ro/vremea-de-craciun-meteorologii-au-emis-o-avertizare-meteo-valabila-pana-pe-26-decembrie-unde-va-ninge-2441570",
-      "https://maszol.ro/belfold/Eso-havas-eso-hofuvas-erre-lehet-szamitnai-szombat-estig",
-      "https://stirileprotv.ro/stiri/vremea/anm-anunta-ploi-ninsori-si-viscol-de-craciun-in-aproape-toata-tara-ce-zone-vor-fi-afectate-de-vremea-rea-pana-sambata.html",
-      "https://transtelex.ro/eletmod/2026/12/24/erdely-karacsony-idojaras",
-      "https://www.digi24.ro/meteo/meteorologii-au-emis-o-informare-de-ploi-viscol-si-ninsori-unde-se-va-depune-strat-nou-de-zapada-4093377",
-      "https://www.g4media.ro/vreme-ploioasa-de-craciun-in-bucuresti-si-in-sud-estul-tarii-la-munte-sunt-asteptate-ninsori-si-viscol.html",
-      "https://www.mediafax.ro/social/vreme-ploioasa-de-craciun-in-sudul-si-estul-tarii-meteorologii-anunta-ninsori-la-munte-23865209",
-      "https://www.presasm.ro/vreme-schimbatoare-de-craciun-la-satu-mare-ce-temperaturi-anunta-meteorologii-pentru-urmatoarele/54969",
-      "https://www.sfin.ro/ploi-ninsori-craciun-anm/"
-    ],
-    "category": "Általános",
-    "image": "https://www.presasm.ro/uploads/2023/12/meteo-craciun-satu-mare.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 9,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "ANM anunță ploi, lapoviță și ninsori până pe 26 decembrie; la munte, vântul poate ajunge la 70 km/h",
-        "link": "https://www.sfin.ro/ploi-ninsori-craciun-anm/"
-      },
-      {
-        "source": "Maszol",
-        "title": "Eső, havas eső, hófúvás – erre lehet számítani szombat estig",
-        "link": "https://maszol.ro/belfold/Eso-havas-eso-hofuvas-erre-lehet-szamitnai-szombat-estig"
-      },
-      {
-        "source": "Digi24",
-        "title": "Meteorologii au emis o informare de ploi, viscol și ninsori. Unde se va depune strat nou de zăpadă",
-        "link": "https://www.digi24.ro/meteo/meteorologii-au-emis-o-informare-de-ploi-viscol-si-ninsori-unde-se-va-depune-strat-nou-de-zapada-4093377"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "ANM anunță ploi, ninsori și viscol de Crăciun în aproape toată țara. Ce zone vor fi afectate de vremea rea până sâmbătă",
-        "link": "https://stirileprotv.ro/stiri/vremea/anm-anunta-ploi-ninsori-si-viscol-de-craciun-in-aproape-toata-tara-ce-zone-vor-fi-afectate-de-vremea-rea-pana-sambata.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Vreme ploioasă de Crăciun în sudul și estul țării. Meteorologii anunță ninsori la munte",
-        "link": "https://www.mediafax.ro/social/vreme-ploioasa-de-craciun-in-sudul-si-estul-tarii-meteorologii-anunta-ninsori-la-munte-23865209"
-      },
-      {
-        "source": "G4Media",
-        "title": "Vreme ploioasă de Crăciun în București și în sud-estul țării / La munte sunt așteptate ninsori și viscol",
-        "link": "https://www.g4media.ro/vreme-ploioasa-de-craciun-in-bucuresti-si-in-sud-estul-tarii-la-munte-sunt-asteptate-ninsori-si-viscol.html"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Cum va fi vremea de Crăciun. Meteorologii anunță ploi, lapoviță și condiții de polei",
-        "link": "https://adevarul.ro/stiri-interne/meteo/cum-va-fi-vremea-de-craciun-meteorologii-anunta-2581561.html"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Vremea de Crăciun: meteorologii au emis o avertizare meteo valabilă până pe 26 decembrie. Unde va ninge",
-        "link": "https://hotnews.ro/vremea-de-craciun-meteorologii-au-emis-o-avertizare-meteo-valabila-pana-pe-26-decembrie-unde-va-ninge-2441570"
-      },
-      {
-        "source": "Transtelex",
-        "title": "Erdély nagy részén elmaradhat a fehér karácsony, a hegyekben viszont húsz centi hó is hullhat",
-        "link": "https://transtelex.ro/eletmod/2026/12/24/erdely-karacsony-idojaras"
-      }
-    ],
-    "published_at": 1798122305,
-    "title_hu": "Eső és enyhe idő várható karácsonykor, havazás főként a hegyekben lehet",
-    "lead_hu": "Az ANM december 24-én 10 órától december 26-án 20 óráig szóló időjárási tájékoztatást adott ki. Az ország sok térségében eső várható, míg a magashegyekben 10–20 centiméter hó hullhat; Erdélyben tájanként eltérő csapadékra és hőmérsékletre kell számítani.",
-    "content_hu": "• **A figyelmeztetés időtartama** Az ANM előrejelzése december 24-én délelőtt 10 órától december 26-án este 8 óráig érvényes.\n\n• **Eső és várható csapadék** Munténiában, Dobrudzsában és Moldva déli részén összesen 15–35 liter csapadék hullhat négyzetméterenként. December 24-én Munténia nagy részén, Dobrudzsában, Máramarosban, a Körösvidéken, a Bánságban, Olténia délkeleti térségében, Moldva déli részén és Erdély északnyugati vidékén is esőre számítanak. A mennyiség többnyire 2–12, a Bărăganban 13–20 liter lehet négyzetméterenként.\n\n• **Hőmérséklet december 24-én** A nappali maximumok 1–12, az éjszakai minimumok mínusz 4 és 7 fok között alakulhatnak. Kelet-Erdélyben és Moldva északi részén lehet a leghidegebb, Nyugat-Olténiában a legenyhébb; az ország nagy részén az évszakos átlagnál magasabb értékek várhatók.\n\n• **Havazás és jegesedés** A Kárpát-kanyarban és a Déli-Kárpátok keleti részén, 1500 méter felett 10–20 centiméter friss hó képződhet. Moldva északi részén, valamint Erdély keleti és délkeleti térségeiben gyenge eső, havas eső vagy havazás fordulhat elő, helyenként ónos csapadékkal és jegesedéssel.\n\n• **Szél a keleti országrészekben és a hegyekben** December 25-én estétől Moldva, Dobrudzsa és Munténia keleti részének egyes pontjain 40–50 km/órás széllökések lehetnek. A Kárpát-kanyarban és a Déli-Kárpátok keleti részén, különösen magasabban, 60–70 km/órás lökésekre és időszakos hófúvásra számítanak.\n\n• **Erdély városainak előrejelzése** Szenteste Kolozsváron és Marosvásárhelyen borult, helyenként ködös idő várható, 4–6 fokos nappali csúcsokkal. Csíkszeredában, Sepsiszentgyörgyön és Brassóban ónos eső is előfordulhat, a maximumok 4–5 fok körül alakulhatnak. December 25-én Sepsiszentgyörgyön 2, Brassóban 3, Csíkszeredában, Marosvásárhelyen és Kolozsváron mintegy 4 fok lehet; Székelyföldön eső válthat át havas esőbe vagy átmeneti havazásba. Marosvásárhelyen hajnalban mínusz 2 fokig süllyedhet a hőmérséklet.\n\n• **Enyhülés Erdély nyugati felén** December 26-án Kolozsváron 5, Nagyváradon 7, Szatmárnémetiben akár 8 fokot is mérhetnek. A Partiumban az eső után helyenként kisüthet a nap, míg Brassó és Sepsiszentgyörgy térségében a hőmérséklet alig kerülhet fagypont fölé.\n\n• **Bukarest karácsonyi időjárása** A fővárosban december 24. és 26. között borult, esős idő várható. December 24-én 6–7 fokos maximumra, 3–5 fokos minimumra és 10–15 liter/négyzetméter csapadékra számítanak; a szél többnyire gyenge lehet. December 25-én 5–6 fokos csúcsérték és 2–4 fokos minimum várható, hozzávetőleg 10 liter csapadékkal négyzetméterenként. December 26-án este 8 óráig szintén borult, esős időt jeleznek.",
-    "title_ro": "Ploi de Crăciun în multe regiuni, cu ninsoare mai ales la munte",
-    "lead_ro": "ANM a emis o informare meteo valabilă între 24 decembrie, ora 10:00, și 26 decembrie, ora 20:00. În numeroase zone sunt prognozate ploi, iar la altitudini mari se pot depune 10–20 de centimetri de zăpadă; în Transilvania, vremea va varia de la o regiune la alta.",
-    "content_ro": "• **Perioada informării** Prognoza ANM este valabilă din 24 decembrie, ora 10:00, până în 26 decembrie, ora 20:00.\n\n• **Ploi și cantități de apă** În Muntenia, Dobrogea și sudul Moldovei se pot acumula 15–35 de litri de precipitații pe metru pătrat. Pe 24 decembrie sunt așteptate ploi și în cea mai mare parte a Munteniei, în Dobrogea, Maramureș, Crișana, Banat, sud-estul Olteniei, sudul Moldovei și nord-vestul Transilvaniei. Cantitățile vor fi, în general, de 2–12 litri pe metru pătrat, iar în Bărăgan pot ajunge la 13–20.\n\n• **Temperaturile din 24 decembrie** Maximele zilei se vor situa între 1 și 12 grade, iar minimele nocturne între -4 și 7 grade. Cele mai scăzute valori sunt posibile în estul Transilvaniei și nordul Moldovei, iar cele mai ridicate în vestul Olteniei; în cea mai mare parte a țării, temperaturile pot depăși mediile perioadei.\n\n• **Ninsoare și polei** În Carpații de Curbură și în estul Carpaților Meridionali, la peste 1.500 de metri, se poate forma un strat nou de zăpadă de 10–20 de centimetri. În nordul Moldovei și în estul și sud-estul Transilvaniei sunt posibile precipitații slabe, inclusiv lapoviță sau ninsoare, precum și polei pe alocuri.\n\n• **Vânt în estul țării și la munte** Din seara zilei de 25 decembrie, în unele zone din Moldova, Dobrogea și estul Munteniei, rafalele pot atinge 40–50 km/h. În Carpații de Curbură și în estul Carpaților Meridionali, mai ales la altitudini mari, vântul poate ajunge la 60–70 km/h și poate viscoli temporar ninsoarea.\n\n• **Prognoza pentru orașele din Transilvania** În Ajun, la Cluj-Napoca și Târgu Mureș sunt așteptate cer acoperit și ceață locală, cu maxime de 4–6 grade. La Miercurea Ciuc, Sfântu Gheorghe și Brașov se poate semnala polei, iar maximele vor fi în jur de 4–5 grade. Pe 25 decembrie, sunt prognozate aproximativ 2 grade la Sfântu Gheorghe, 3 la Brașov și 4 la Miercurea Ciuc, Târgu Mureș și Cluj-Napoca. În Ținutul Secuiesc, ploaia poate deveni lapoviță sau ninsoare temporară; la Târgu Mureș, minima ar putea coborî la -2 grade.\n\n• **Vreme mai blândă în vestul Transilvaniei** Pe 26 decembrie, maximele pot ajunge la 5 grade la Cluj-Napoca, 7 la Oradea și 8 la Satu Mare. În Crișana, după ploi, soarele ar putea apărea pe alocuri, în timp ce în zona Brașovului și la Sfântu Gheorghe temperaturile ar putea rămâne doar puțin peste zero.\n\n• **Vremea din București** În Capitală, între 24 și 26 decembrie, cerul va fi acoperit și va ploua. Pe 24 decembrie sunt estimate maxime de 6–7 grade, minime de 3–5 grade și 10–15 litri de precipitații pe metru pătrat; vântul va fi în general slab. Pentru 25 decembrie sunt prognozate 5–6 grade ziua, 2–4 grade noaptea și aproximativ 10 litri de precipitații pe metru pătrat. Până în seara zilei de 26 decembrie, vremea va rămâne închisă și ploioasă.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 90.0,
-    "top_rank": 7,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_2617a97148",
     "tags": [
       "vrancea",
@@ -860,7 +771,7 @@
       "wiki_en": ""
     },
     "importance_score": 85.0,
-    "top_rank": 8,
+    "top_rank": 7,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -931,7 +842,7 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 80.0,
-    "top_rank": 9,
+    "top_rank": 8,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1014,7 +925,7 @@
       "wiki_en": "China–United States relations"
     },
     "importance_score": 80.0,
-    "top_rank": 10,
+    "top_rank": 9,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1096,7 +1007,7 @@
       "wiki_en": ""
     },
     "importance_score": 80.0,
-    "top_rank": 11,
+    "top_rank": 10,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1178,89 +1089,7 @@
       "wiki_en": ""
     },
     "importance_score": 80.0,
-    "top_rank": 12,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_3fb3cc7db0",
-    "tags": [
-      "nyugdij",
-      "romania",
-      "florin-manole",
-      "nyugdijemeles"
-    ],
-    "fingerprint": "5586296a7bfee9d49a9cf1f5c73eb46e",
-    "synth_links": [
-      "https://adevarul.ro/stiri-interne/societate/peste-300000-de-pensionari-nu-vor-primi-bani-in-2581633.html",
-      "https://adevarul.ro/stiri-interne/societate/taloanele-cu-pensiile-majorate-tiparite-in-doua-2581546.html",
-      "https://stirileprotv.ro/stiri/financiar/noile-taloane-de-pensii-cu-majorarile-de-la-1-ianuarie-2027-au-intrat-la-tipar-anuntul-ministrului-muncii.html",
-      "https://www.digi24.ro/stiri/actualitate/social/noile-taloane-cu-pensiile-majorate-de-la-1-ianuarie-2027-se-tiparesc-si-vor-ajunge-la-fiecare-dintre-pensionari-promite-florin-manole-4093373",
-      "https://www.mediafax.ro/stirile-zilei/se-tiparesc-noile-taloane-de-pensii-florin-manole-da-asigurari-ca-nu-vor-fi-intarzieri-23865215",
-      "https://www.news.ro/social/florin-manole-noile-taloane-cu-pensiile-contributive-crescute-cu-7-3-de-la-1-ianuarie-2027-se-tiparesc-si-vor-ajunge-la-fiecare-dintre-pensionari-video-1922400124092026121023084804",
-      "https://www.news.ro/social/florin-manole-peste-300-000-de-pensionari-nu-vor-beneficia-de-majorarea-de-7-3-de-la-1-ianuarie-deoarece-au-pensiile-mai-mari-decat-au-contribuit-si-vor-ramane-cu-pensia-in-plata-1922401824362026121623085824",
-      "https://www.sfin.ro/taloane-pensii-2027/"
-    ],
-    "category": "Gazdaság",
-    "image": "http://i0.1616.ro/media/2/2701/33586/23084804/1/florin-manole-17-iun.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 8,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Noile taloane de pensii pentru 2027 au intrat la tipar. Florin Manole promite că nu vor exista întârzieri",
-        "link": "https://www.sfin.ro/taloane-pensii-2027/"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Taloanele cu pensiile majorate, tipărite în două schimburi. Ministrul Muncii promite că nu vor exista întârzieri",
-        "link": "https://adevarul.ro/stiri-interne/societate/taloanele-cu-pensiile-majorate-tiparite-in-doua-2581546.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Noile taloane de pensii, cu majorările de la 1 ianuarie 2027, au intrat la tipar. Anunțul ministrului Muncii",
-        "link": "https://stirileprotv.ro/stiri/financiar/noile-taloane-de-pensii-cu-majorarile-de-la-1-ianuarie-2027-au-intrat-la-tipar-anuntul-ministrului-muncii.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Noile taloane cu pensiile majorate de la 1 ianuarie 2027 se tipăresc şi vor ajunge la fiecare dintre pensionari, promite Florin Manole",
-        "link": "https://www.digi24.ro/stiri/actualitate/social/noile-taloane-cu-pensiile-majorate-de-la-1-ianuarie-2027-se-tiparesc-si-vor-ajunge-la-fiecare-dintre-pensionari-promite-florin-manole-4093373"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Se tiparesc noile taloane de pensii. Florin Manole dă asigurări că nu vor fi întârzieri",
-        "link": "https://www.mediafax.ro/stirile-zilei/se-tiparesc-noile-taloane-de-pensii-florin-manole-da-asigurari-ca-nu-vor-fi-intarzieri-23865215"
-      },
-      {
-        "source": "News.ro",
-        "title": "Florin Manole: Noile taloane cu pensiile contributive crescute cu 7,3% de la 1 ianuarie 2027 se tipăresc şi vor ajunge la fiecare dintre pensionari - VIDEO",
-        "link": "https://www.news.ro/social/florin-manole-noile-taloane-cu-pensiile-contributive-crescute-cu-7-3-de-la-1-ianuarie-2027-se-tiparesc-si-vor-ajunge-la-fiecare-dintre-pensionari-video-1922400124092026121023084804"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Peste 300.000 de pensionari nu vor primi bani în plus în 2027. Explicația ministrului Muncii: „Nu este o nedreptate care li se face acum”",
-        "link": "https://adevarul.ro/stiri-interne/societate/peste-300000-de-pensionari-nu-vor-primi-bani-in-2581633.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Florin Manole: Peste 300.000 de pensionari nu vor beneficia de majorarea de 7,3% de la 1 ianuarie deoarece au pensiile mai mari decât au contribuit şi vor rămâne cu pensia în plată",
-        "link": "https://www.news.ro/social/florin-manole-peste-300-000-de-pensionari-nu-vor-beneficia-de-majorarea-de-7-3-de-la-1-ianuarie-deoarece-au-pensiile-mai-mari-decat-au-contribuit-si-vor-ramane-cu-pensia-in-plata-1922401824362026121623085824"
-      }
-    ],
-    "published_at": 1798122609,
-    "title_hu": "Több mint 300 ezer romániai nyugdíjas nem kap tényleges emelést 2027-ben",
-    "lead_hu": "Florin Manole munkaügyi miniszter szerint 2027. január 1-jétől 7,3 százalékkal emelkednek a nyugdíjak, de több mint 300 ezer ember havi ellátása ténylegesen nem nő. A nyugdíjértesítők nyomtatása már elkezdődött, a kifizetéseknél nem számítanak késésre.",
-    "content_hu": "• **Több mint 300 ezer érintett:** Azok a nyugdíjasok nem részesülnek tényleges emelésben, akiknek a jelenlegi ellátása meghaladja a befizetéseik alapján számított összeget; továbbra is a most folyósított nyugdíjat kapják.\n\n• **Januártól 7,3 százalék:** Az indexálás a járulékalapú és a minimális nyugdíjakra, valamint a katonai nyugdíjrendszer ellátásaira is vonatkozik. A minimális nyugdíj 1281 lejről hozzávetőleg 1375 lejre nőhet, az átlagnyugdíj pedig körülbelül 2900 lej lehet.\n\n• **Folyik az értesítők nyomtatása:** A munkát két műszakban végzik, óránként több tízezer dokumentum készül. Manole szerint a nyomtatás és a nyugdíjkifizetés ütemezésében nem várható fennakadás.\n\n• **Január 4-én indulhat a postai kézbesítés:** A Román Postán keresztül érkező, már megemelt összegeket az első januári munkanaptól, vagyis január 4-től kezdhetik kézbesíteni.",
-    "title_ro": "Peste 300.000 de pensionari din România nu vor primi efectiv majorarea în 2027",
-    "lead_ro": "Ministrul Muncii, Florin Manole, a anunțat că pensiile vor fi indexate cu 7,3% de la 1 ianuarie 2027, însă veniturile lunare a peste 300.000 de pensionari nu vor crește în fapt. Tipărirea taloanelor a început, iar autoritățile nu anticipează întârzieri la plăți.",
-    "content_ro": "• **Peste 300.000 de persoane vizate:** Pensionarii ale căror pensii actuale depășesc cuantumul calculat în funcție de contribuțiile lor nu vor primi o creștere efectivă și vor rămâne cu suma aflată acum în plată.\n\n• **Indexare de 7,3% din ianuarie:** Majorarea se aplică pensiilor contributive, pensiei minime și celor din sistemul militar. Pensia minimă ar urma să urce de la 1.281 la aproximativ 1.375 de lei, iar pensia medie ar putea ajunge la circa 2.900 de lei.\n\n• **Taloanele sunt deja tipărite:** Activitatea se desfășoară în două schimburi, cu zeci de mii de documente imprimate pe oră. Florin Manole a declarat că nu sunt anticipate probleme la pregătirea documentelor sau la plata pensiilor.\n\n• **Plățile prin poștă pot începe la 4 ianuarie:** Pensionarii care primesc banii prin Poșta Română ar putea încasa sumele majorate în prima zi lucrătoare a lunii ianuarie, respectiv pe 4 ianuarie.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 80.0,
-    "top_rank": 13,
+    "top_rank": 11,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1331,7 +1160,7 @@
       "wiki_en": "Camilla, Queen of the United Kingdom"
     },
     "importance_score": 75.0,
-    "top_rank": 14,
+    "top_rank": 12,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1397,7 +1226,7 @@
     "lead_ro": "Emma Heming Willis a oferit noi informații despre starea soțului său, Bruce Willis: demența frontotemporală îi afectează și vorbirea. Ea a cerut Congresului SUA să creeze un registru național al diagnosticelor de demență și a indicat inițiativele din New York și California drept exemple.",
     "content_ro": "• **Boala îi afectează vorbirea** Într-un articol publicat de USA Today, Emma Heming Willis a explicat că Bruce Willis are demență frontotemporală asociată cu afazie primară progresivă. Afecțiunea îi îngreunează găsirea și formarea cuvintelor, iar actorul nu mai poate spune replica sa cunoscută din seria „Die Hard”.\n\n• **Solicită o evidență națională** Heming Willis a cerut Congresului american să sprijine crearea, cu participarea Centrelor pentru Controlul și Prevenirea Bolilor, a unui registru al diagnosticelor de demență, inclusiv al celor de demență frontotemporală. În opinia sa, datele ar putea susține înțelegerea bolii, cercetarea și dezvoltarea tratamentelor.\n\n• **New York și California, date ca exemple** Potrivit lui Heming Willis, cele două state au făcut deja demersuri pentru urmărirea cazurilor de demență frontotemporală, iar acțiunile lor ar putea fi preluate și în alte părți ale țării.\n\n• **Willis s-a retras din actorie în 2022** Actorul și-a încheiat activitatea după ce a fost diagnosticat cu afazie; familia sa a anunțat în 2023 diagnosticul de demență frontotemporală. Filmul „Die Hard” a apărut în 1988. Demența frontotemporală poate influența comportamentul, personalitatea și comunicarea.",
     "importance_score": 75.0,
-    "top_rank": 15,
+    "top_rank": 13,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1468,8 +1297,8 @@
     "title_ro": "O conexiune blocată a îngreunat repararea pompei de răcire de pe ISS",
     "lead_ro": "Anil Menon și Joshua Kutryk au petrecut aproximativ șase ore și 20 de minute în spațiu, pe 24 decembrie, intervenind la pompa defectă a sistemului de răcire al ISS. NASA a anunțat continuarea lucrărilor pentru 27 decembrie, iar finalizarea reparației ar putea necesita și o a treia ieșire în spațiu.",
     "content_ro": "• **Ieșirea în spațiu din 24 decembrie a durat șase ore și 20 de minute** Americanul Anil Menon și canadianul Joshua Kutryk au lucrat în exteriorul ISS după defectarea unui circuit extern de răcire. Intervenția a fost a 287-a ieșire în spațiu efectuată pe stație.\n\n• **Astronauții au deconectat două dintre cele patru conducte de fluid** Celelalte două nu au putut fi desprinse din cauza unei cleme blocate, deși demontarea lor este necesară pentru scoaterea pompei. Din cele cinci conexiuni electrice, au fost deconectate trei, iar șuruburile de fixare ale unității defecte și ale celei de schimb au fost slăbite.\n\n• **O nouă intervenție este prevăzută pentru 27 decembrie** Potrivit NASA, aceeași echipă va continua demontarea și depozitarea temporară a modulului de pompare defect. O a treia ieșire ar putea fi programată pentru instalarea unității de rezervă și depozitarea definitivă a celei defecte.\n\n• **Unul dintre circuitele externe de răcire s-a oprit pe 21 decembrie** Celălalt circuit funcționează în continuare, stația este stabilă, iar cei șapte membri ai echipajului sunt în siguranță. Sistemul împiedică supraîncălzirea echipamentelor electronice; defectarea celui de-al doilea circuit ar putea restrânge considerabil activitatea în segmentul american.\n\n• **Reparația pompei necesită cel puțin două ieșiri în spațiu** Intervenții comparabile au presupus trei ieșiri în 2010 și două în 2013.",
-    "importance_score": 73.0,
-    "top_rank": 16,
+    "importance_score": 70.0,
+    "top_rank": 14,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1545,7 +1374,7 @@
       "wiki_en": "Belgium"
     },
     "importance_score": 70.0,
-    "top_rank": 17,
+    "top_rank": 15,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1609,7 +1438,7 @@
       "wiki_en": "Mohammad Bagher Ghalibaf"
     },
     "importance_score": 65.0,
-    "top_rank": 18,
+    "top_rank": 16,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1674,7 +1503,7 @@
       "wiki_en": ""
     },
     "importance_score": 65.0,
-    "top_rank": 19,
+    "top_rank": 17,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1728,7 +1557,7 @@
     "lead_ro": "Un bărbat de 22 de ani din București a fost implicat într-o coliziune cu alte două vehicule pe autostrada A1, la volanul unei mașini luate dintr-o benzinărie. Fără permis, acesta a plecat de la locul accidentului, dar a fost găsit de polițiști; etilotestul a indicat cel puțin 0,40 mg/l alcool pur în aerul expirat.",
     "content_ro": "• **Furtul și accidentul** Bărbatul a luat autoturismul dintr-o benzinărie de pe tronsonul Pitești–București al autostrăzii A1, apoi a fost implicat într-o coliziune cu alte două mașini la kilometrul 102, pe sensul spre București. În eveniment au fost implicate trei autovehicule, iar nicio persoană nu a fost rănită.\n\n• **Fuga și depistarea** Înainte de sosirea polițiștilor, șoferul a părăsit locul accidentului și s-a îndreptat spre o parcare de pe sensul opus al autostrăzii. Polițiștii i-au urmărit traseul cu ajutorul participanților la trafic și al unor cetățeni, găsindu-l pe marginea unui drum spre comuna Oarja.\n\n• **Cercetările** Bărbatul de 22 de ani, din București, nu deținea permis de conducere. Etilotestul a indicat cel puțin 0,40 mg/l alcool pur în aerul expirat, iar probe biologice au fost recoltate pentru stabilirea alcoolemiei exacte. Poliția investighează conducerea fără permis, conducerea sub influența alcoolului și furtul unui vehicul în scop de folosință.",
     "importance_score": 60.0,
-    "top_rank": 20,
+    "top_rank": 18,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1786,7 +1615,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 60.0,
-    "top_rank": 21,
+    "top_rank": 19,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1858,7 +1687,7 @@
       "wiki_en": ""
     },
     "importance_score": 60.0,
-    "top_rank": 22,
+    "top_rank": 20,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1922,7 +1751,7 @@
       "wiki_en": ""
     },
     "importance_score": 58.0,
-    "top_rank": 23,
+    "top_rank": 21,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1977,7 +1806,7 @@
     "lead_ro": "În timpul armistițiului de 48 de ore anunțat de Crăciun, Rusia și Ucraina s-au acuzat reciproc de încălcări. Autoritățile ucrainene au raportat atacuri rusești soldate cu morți în regiunea Donețk, iar Moscova a susținut că Ucraina a încălcat înțelegerea de mii de ori.",
     "content_ro": "• **Durata armistițiului** Prima pauză de 48 de ore planificată pentru sărbători a intrat în vigoare miercuri seara și urma să se încheie vineri seara. Planul prevedea încă două intervale similare în perioada sărbătorilor.\n\n• **Victime în Donețk** Potrivit conducerii regionale ucrainene, forțele ruse au atacat localități din regiune de 13 ori într-o zi. Două persoane au murit, iar mai multe au fost rănite; relatările au prezentat cifre diferite privind răniții.\n\n• **Afirmația Moscovei** Ministerul rus al Apărării a declarat că Ucraina a încălcat armistițiul de 3.556 de ori. Informația a fost prezentată ca o afirmație a părții ruse.\n\n• **Raportarea ucraineană a luptelor** Într-un bilanț publicat la 25 decembrie, Statul Major ucrainean a menționat, pentru ultimele 24 de ore, 4.033 de atacuri rusești cu drone, 665 de bombardamente și 101 confruntări. Acestea sunt date comunicate de Ucraina, care nu au putut fi verificate independent.\n\n• **Prelungirea încetării focului** Volodimir Zelenski a propus menținerea pauzei cel puțin până la 7 ianuarie. Moscova a respins apelurile pentru prelungirea armistițiului.",
     "importance_score": 55.0,
-    "top_rank": 24,
+    "top_rank": 22,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2036,7 +1865,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 25,
+    "top_rank": 23,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2094,7 +1923,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 55.0,
-    "top_rank": 26,
+    "top_rank": 24,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2158,7 +1987,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 27,
+    "top_rank": 25,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2216,7 +2045,7 @@
       "wiki_en": "Trinidad and Tobago"
     },
     "importance_score": 53.0,
-    "top_rank": 28,
+    "top_rank": 26,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2282,7 +2111,7 @@
       "wiki_en": "Christmas"
     },
     "importance_score": 53.0,
-    "top_rank": 29,
+    "top_rank": 27,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2346,7 +2175,7 @@
       "wiki_en": "Meta Platforms"
     },
     "importance_score": 50.0,
-    "top_rank": 30,
+    "top_rank": 28,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2418,7 +2247,7 @@
       "wiki_en": ""
     },
     "importance_score": 50.0,
-    "top_rank": 31,
+    "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2476,7 +2305,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 32,
+    "top_rank": 30,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2529,7 +2358,7 @@
       "wiki_en": "Sinaia"
     },
     "importance_score": 45.0,
-    "top_rank": 33,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2581,7 +2410,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 34,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2639,7 +2468,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 35,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2698,7 +2527,7 @@
       "wiki_en": "Cuba"
     },
     "importance_score": 45.0,
-    "top_rank": 36,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2756,7 +2585,7 @@
       "wiki_en": "Sam Altman"
     },
     "importance_score": 45.0,
-    "top_rank": 37,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2814,7 +2643,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 38,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2872,7 +2701,7 @@
       "wiki_en": "World Health Organization"
     },
     "importance_score": 43.0,
-    "top_rank": 39,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2930,7 +2759,7 @@
       "wiki_en": "NGC 2264"
     },
     "importance_score": 40.0,
-    "top_rank": 40,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2986,7 +2815,7 @@
     "lead_ro": "Emmanuel Macron a discutat telefonic cu președintele iranian Massoud Pezeshkian și i-a cerut oprirea acțiunilor ostile îndreptate împotriva Franței. Teheranul a negat implicarea în atacul informatic asupra sistemelor frigorifice ale supermarketurilor franceze. Macron a susținut continuarea negocierilor pentru o soluție durabilă la criza din Orientul Mijlociu.",
     "content_ro": "• **Solicitarea lui Macron:** După convorbirea cu Pezeshkian, președintele francez a anunțat că a condamnat acțiunile ostile ale Iranului împotriva Franței și a cerut încetarea acestora.\n\n• **Negarea Teheranului:** Pezeshkian a declarat că Iranul nu a desfășurat asemenea operațiuni și nu intenționează să o facă în viitor.\n\n• **Detaliile atacului:** Franța a atribuit atacul unei unități cibernetice asociate Gardienilor Revoluției. Incidentul, petrecut în noaptea de 11 spre 12 octombrie, a afectat sistemele de control ale instalațiilor frigorifice din aproximativ 700 de magazine franceze. Creșterea temperaturii a dus la pagube importante la mărfuri și la circa 15 incendii.\n\n• **Incidente în Europa:** La începutul lunii noiembrie au fost raportate cazuri similare în cel puțin alte 11 țări europene. Belgia a menționat, de asemenea, posibilitatea unei implicări iraniene.\n\n• **Negocieri și propuneri de soluționare:** Macron a sprijinit continuarea discuțiilor pentru găsirea unei soluții durabile la criza din Orientul Mijlociu. Propunerile prezentate anterior includ menținerea liberei navigații prin Strâmtoarea Ormuz, reluarea inspecțiilor Agenției Internaționale pentru Energie Atomică și crearea unui sistem regional de securitate.\n\n• **Poziții diferite:** Pezeshkian a criticat declarațiile recente ale ministrului francez de externe, Jean-Noël Barrot, considerând că acestea îngreunează dialogul. La Ierusalim, Barrot a legat ridicarea sancțiunilor de renunțarea Iranului la ambițiile nucleare și la alte activități considerate destabilizatoare și a susținut noi măsuri europene.",
     "importance_score": 40.0,
-    "top_rank": 41,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3044,7 +2873,7 @@
       "wiki_en": "Santa Claus"
     },
     "importance_score": 40.0,
-    "top_rank": 42,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3104,7 +2933,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 40.0,
-    "top_rank": 43,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3156,7 +2985,7 @@
       "wiki_en": "Korea Customs Service"
     },
     "importance_score": 38.0,
-    "top_rank": 44,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3204,7 +3033,7 @@
     "lead_ro": "Un incendiu a izbucnit în noaptea de Crăciun la mai multe anexe și spații de depozitare dintr-un cartier al municipiului Lupeni, județul Hunedoara. Pompierii au intervenit cu șase autospeciale și au protejat trei case din apropiere; o femeie care a suferit un atac de panică a fost dusă la spital.",
     "content_ro": "• **Incendiul a izbucnit în noaptea de Crăciun** la anexe și spații de depozitare dintr-un cartier al municipiului Lupeni.\n\n• **Flăcările au afectat aproximativ 100–150 de metri pătrați.** Lemnul și cauciucul folosite la construcții au contribuit la intensitatea focului.\n\n• **Pompierii au intervenit cu șase autospeciale** și au salvat trei case aflate în apropierea focarului. Locuitorii din zonă s-au evacuat.\n\n• **O femeie care a suferit un atac de panică a fost transportată la spital.** Primele informații indică un scurtcircuit electric drept posibilă cauză a incendiului.",
     "importance_score": 38.0,
-    "top_rank": 45,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3256,7 +3085,7 @@
       "wiki_en": "Crimean Bridge"
     },
     "importance_score": 38.0,
-    "top_rank": 46,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3308,7 +3137,7 @@
       "wiki_en": "Jake Paul"
     },
     "importance_score": 38.0,
-    "top_rank": 47,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3362,7 +3191,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 48,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3414,7 +3243,37 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 38.0,
-    "top_rank": 49,
+    "top_rank": 47,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_96df366e89",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33639/23088063/1/meloni-craciun-bosnia-eur.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Pacea cere sacrificii şi resurse şi se ”apără şi prin forţă”, spune de Crăciun Meloni",
+        "link": "https://www.news.ro/externe/pacea-cere-sacrificii-si-resurse-si-se-apara-si-prin-forta-spune-de-craciun-meloni-1922401525302026121623088063"
+      },
+      {
+        "source": "News.ro",
+        "title": "Pacea cere sacrificii şi resurse şi se ”apără şi prin forţă”, spune de Crăciun Meloni",
+        "link": "https://www.news.ro/externe/pacea-cere-sacrificii-si-resurse-si-se-apara-si-prin-forta-spune-de-craciun-meloni-1922401525002026121623088063"
+      }
+    ],
+    "published_at": 1798208130,
+    "title_hu": "Pacea cere sacrificii şi resurse şi se ”apără şi prin forţă”, spune de Crăciun Meloni",
+    "lead_hu": "Premierul italian Giorgia Meloni spune, de Crăciun, că pacea cere sacrificii şi resurse şi se ”apără şi prin forţă”, relatează Euronews....",
+    "content_hu": "Premierul italian Giorgia Meloni spune, de Crăciun, că pacea cere sacrificii şi resurse şi se ”apără şi prin forţă”, relatează Euronews.",
+    "importance_score": 35.0,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3460,7 +3319,7 @@
       "wiki_en": "Iga Świątek"
     },
     "importance_score": 35.0,
-    "top_rank": 50,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3506,7 +3365,7 @@
       "wiki_en": "Monaco"
     },
     "importance_score": 35.0,
-    "top_rank": 51,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3552,7 +3411,7 @@
       "wiki_en": "Maldives"
     },
     "importance_score": 35.0,
-    "top_rank": 52,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3598,7 +3457,7 @@
       "wiki_en": "Dion Dawkins"
     },
     "importance_score": 35.0,
-    "top_rank": 53,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3643,7 +3502,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 54,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3689,7 +3548,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3735,7 +3594,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3781,7 +3640,7 @@
       "wiki_en": "Ousmane Dembélé"
     },
     "importance_score": 35.0,
-    "top_rank": 57,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3827,7 +3686,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 58,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3874,99 +3733,7 @@
       "wiki_en": "Alexander Suvorov"
     },
     "importance_score": 35.0,
-    "top_rank": 59,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_86ec0e8550",
-    "tags": [
-      "szupermarket",
-      "parkolas",
-      "ejszakai-parkolas",
-      "torvenyjavaslat"
-    ],
-    "fingerprint": "fb3823338d22cb73d629d7934acd39ff",
-    "synth_links": [
-      "https://adevarul.ro/stiri-interne/societate/supermarketurile-ar-putea-fi-obligate-sa-si-2581749.html",
-      "https://hotnews.ro/ultima-ora-supermarketurile-obligate-sa-permita-noaptea-accesul-la-locurile-proprii-de-parcare-proiect-deja-unele-se-conformeaza-voluntar-2441763"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-7/71c94184-f5de-49a3-a5f6-81696ef31726/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Supermarketurile ar putea fi obligate să-și deschidă parcările pentru șoferi pe timpul nopții. Ce interval orar este vizat",
-        "link": "https://adevarul.ro/stiri-interne/societate/supermarketurile-ar-putea-fi-obligate-sa-si-2581749.html"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "ULTIMA ORĂ Supermarketurile, obligate să permită noaptea accesul la locurile proprii de parcare – proiect. Deja unele se conformează voluntar",
-        "link": "https://hotnews.ro/ultima-ora-supermarketurile-obligate-sa-permita-noaptea-accesul-la-locurile-proprii-de-parcare-proiect-deja-unele-se-conformeaza-voluntar-2441763"
-      }
-    ],
-    "published_at": 1798197981,
-    "title_hu": "Éjszaka megnyithatják parkolóikat a nagyobb áruházak",
-    "lead_hu": "Egy törvényjavaslat szerint a 150 négyzetméternél nagyobb alapterületű üzleteknek éjjel ingyenes hozzáférést kellene biztosítaniuk a saját vagy használt parkolóikhoz. A szabályozás a 22 és 9 óra közötti időszakra vonatkozna, az éjjel is nyitva tartó üzleteknél pedig a férőhelyek felére.",
-    "content_hu": "• **A javaslat hatálya** A tervezet azokra az állandó üzlethelyiséggel működő áruházakra vonatkozna, amelyek alapterülete meghaladja a 150 négyzetmétert, és ügyfélparkolóval rendelkeznek.\n\n• **Ingyenes éjszakai parkolás** A vásárlói parkolóknak 22:00 és 09:00 között a közönség számára díjmentesen hozzáférhetőnek kellene lenniük, akkor is, ha az üzlet zárva tart.\n\n• **Kivétel az éjjel nyitva tartóknak** Ha egy áruház nyitvatartása a teljes éjszakai idősávot lefedi, a parkolóhelyek legalább felét kellene ingyenesen hozzáférhetővé tenni.\n\n• **Meglévő parkolók** A tervezet csak az üzletek tulajdonában vagy használatában lévő parkolókat érintené; új parkoló építését nem írná elő.",
-    "title_ro": "Marile magazine ar putea deschide publicului parcările pe timpul nopții",
-    "lead_ro": "Un proiect legislativ ar obliga magazinele cu o suprafață construită de peste 150 de metri pătrați să permită accesul gratuit la parcările proprii sau folosite de acestea. Măsura s-ar aplica între orele 22:00 și 09:00, iar magazinele deschise pe tot parcursul nopții ar pune la dispoziție jumătate dintre locurile de parcare.",
-    "content_ro": "• **Magazinele vizate** Proiectul s-ar aplica structurilor comerciale cu sediu fix, cu o suprafață construită de peste 150 de metri pătrați și cu parcări destinate clienților.\n\n• **Acces gratuit noaptea** Parcările ar trebui să fie disponibile gratuit publicului între orele 22:00 și 09:00, inclusiv atunci când magazinul este închis.\n\n• **Regulă pentru magazinele deschise noaptea** Dacă programul unui magazin acoperă întregul interval nocturn, cel puțin jumătate dintre locurile de parcare destinate clienților ar urma să fie accesibile gratuit.\n\n• **Nu sunt cerute parcări noi** Propunerea vizează doar parcările existente, aflate în proprietatea sau în folosința magazinelor, fără să impună construirea unora noi.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 35.0,
-    "top_rank": 60,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_e418351209",
-    "tags": [
-      "vlagyimir-putyin",
-      "oroszorszag",
-      "digitalis-szuverenitas",
-      "internet"
-    ],
-    "fingerprint": "20b3fe13ab864c2d6c6c5f1a5a051156",
-    "synth_links": [
-      "https://stirileprotv.ro/stiri/international/putin-primeste-noi-puteri-in-domeniul-digital-liderul-de-la-kremlin-ar-putea-restrictiona-accesul-la-internet-printr-o-semna.html",
-      "https://www.news.ro/externe/putin-primeste-noi-puteri-in-domeniul-numeric-1922401825072026121323087692"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33639/23087692/1/vladimir-putin-cnn.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Putin primește noi puteri în domeniul digital. Liderul de la Kremlin ar putea restricționa accesul la internet printr-o semnă",
-        "link": "https://stirileprotv.ro/stiri/international/putin-primeste-noi-puteri-in-domeniul-digital-liderul-de-la-kremlin-ar-putea-restrictiona-accesul-la-internet-printr-o-semna.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Putin primeşte noi puteri în domeniul numeric",
-        "link": "https://www.news.ro/externe/putin-primeste-noi-puteri-in-domeniul-numeric-1922401825072026121323087692"
-      }
-    ],
-    "published_at": 1798197950,
-    "title_hu": "Putyin új jogosítványokat kapott az orosz digitális szektorban",
-    "lead_hu": "Vlagyimir Putyin orosz elnök új hatásköröket kapott a digitális szektorban, többek között a szoftverek, a digitális platformok és a külföldi hírszolgáltatások területén. A módosítások az orosz adatok külföldi tárolására vonatkozó kivételek engedélyezését is lehetővé teszik számára.",
-    "content_hu": "• **Új elnöki hatáskörök** A módosítások Putyinnak a stratégiai digitális szektorban adnak új jogosítványokat, amelyek szoftverekre, digitális platformokra és külföldi hírszolgáltatásokra is kiterjednek.\n\n• **Adattárolási kivételek** Az elnök engedélyezheti, hogy az orosz adatok tárolására vonatkozó szabályok alól kivételek legyenek.\n\n• **Az internet korlátozásának lehetősége** Szergej Szajganov digitális ügyekkel foglalkozó ügyvéd szerint elméletben az elnök az internetforgalom korlátozását is előírhatja. Ugyanakkor nem tartja valószínűnek az internet nagy léptékű lekapcsolását.\n\n• **A digitális tér védelme** Alekszandr Tabakov tanácsadó szerint a változtatások célja az orosz digitális tér védelmének egyszerűsítése; ellenséges fellépés esetén az érintett vállalatokat gyorsabban blokkolhatják.",
-    "title_ro": "Putin a primit noi atribuții în sectorul digital din Rusia",
-    "lead_ro": "Președintele rus Vladimir Putin a primit noi atribuții în sectorul digital, inclusiv în domeniile software-ului, platformelor digitale și serviciilor de știri străine. Modificările îi permit, de asemenea, să aprobe excepții de la regulile privind stocarea datelor rusești în străinătate.",
-    "content_ro": "• **Noi atribuții prezidențiale** Modificările îi acordă lui Putin competențe suplimentare în sectorul digital strategic, inclusiv în privința software-ului, platformelor digitale și serviciilor de știri străine.\n\n• **Excepții privind stocarea datelor** Președintele poate aproba derogări de la regulile care vizează păstrarea datelor rusești în afara țării.\n\n• **Posibilitatea limitării internetului** Avocatul specializat în domeniul digital Serghei Saiganov spune că, teoretic, președintele ar putea impune restricții asupra traficului de internet. El nu consideră însă probabilă o întrerupere a internetului la scară largă.\n\n• **Protejarea spațiului digital** Consultantul Aleksandr Tabakov afirmă că modificările simplifică apărarea spațiului digital rus; în cazul unei acțiuni ostile, companiile vizate ar putea fi blocate mai rapid.",
-    "kep_kereses": {
-      "wiki": "Vlagyimir Putyin",
-      "wiki_en": "Vladimir Putin"
-    },
-    "importance_score": 35.0,
-    "top_rank": 61,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4018,7 +3785,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 62,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4071,53 +3838,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 63,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_18da279e20",
-    "tags": [
-      "meta",
-      "hollandia",
-      "okosszemuveg",
-      "adatvedelem"
-    ],
-    "fingerprint": "3a673d2bac985e2f4ae0e977641a8e71",
-    "synth_links": [
-      "https://transtelex.ro/techtud/2026/12/24/hollandiaban-betiltjak-a-meta-kameras-okosszemuvegeinek-ertekesiteset-adatvedelmi-aggalyok-titokban-keszult-felvetelek",
-      "https://www.digi24.ro/stiri/sci-tech/gadget/ochelarii-inteligenti-ai-meta-interzisi-la-vanzare-intr-o-tara-europeana-care-e-problema-cu-gadgetul-promovat-de-mark-zuckerberg-4094243"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261224/1798140247-temp-niidoqtd9jdo0bndbkd_cimlap-normal.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Ochelarii inteligenți ai Meta, interziși la vânzare într-o țară europeană: care e problema cu gadgetul promovat de Mark Zuckerberg",
-        "link": "https://www.digi24.ro/stiri/sci-tech/gadget/ochelarii-inteligenti-ai-meta-interzisi-la-vanzare-intr-o-tara-europeana-care-e-problema-cu-gadgetul-promovat-de-mark-zuckerberg-4094243"
-      },
-      {
-        "source": "Transtelex",
-        "title": "A rejtett kamerák miatt Hollandiában betiltják a Meta okosszemüvegeinek eladását",
-        "link": "https://transtelex.ro/techtud/2026/12/24/hollandiaban-betiltjak-a-meta-kameras-okosszemuvegeinek-ertekesiteset-adatvedelmi-aggalyok-titokban-keszult-felvetelek"
-      }
-    ],
-    "published_at": 1798187469,
-    "title_hu": "Hollandiában leállították a Meta kamerás szemüvegeinek értékesítését",
-    "lead_hu": "Az amszterdami kerületi bíróság megtiltotta a Meta kamerával felszerelt okosszemüvegeinek hollandiai árusítását. A döntés a hollandiai lakosokról készült felvételek mesterségesintelligencia-modellek tanítására való felhasználását is korlátozza; a vállalat fellebbez.",
-    "content_hu": "• **Az értékesítés tilalma** Az amszterdami bíróság azonnali hatállyal megtiltotta a Meta kamerás okosszemüvegeinek hollandiai forgalmazását. Az intézkedés más értékesítőkre is vonatkozik.\n\n• **Adatvédelmi aggályok** A bíróság szerint az eszközökkel másokról azok tudta nélkül is készülhetnek fényképek vagy videók. A pert fogyasztóvédelmi és jogvédő szervezetek kezdeményezték; kifogásolták, hogy a felvételt jelző fény nem mindig észlelhető egyértelműen.\n\n• **Korlátozás a felvételek felhasználására** A Meta nem használhatja a Hollandiában élő emberekről készült felvételeket mesterségesintelligencia-rendszereinek betanítására. A korábban megvásárolt szemüvegek használata a beszámoló szerint nem vált illegálissá.\n\n• **Bírság és fellebbezés** A szabályok megszegése esetén január 18-tól napi 100 ezer euró, legfeljebb összesen 10 millió euró bírság szabható ki. A Meta vitatja a döntést, és fellebbezni kíván.",
-    "title_ro": "Olanda a interzis vânzarea ochelarilor cu cameră ai Meta",
-    "lead_ro": "Tribunalul districtual din Amsterdam a interzis comercializarea în Olanda a ochelarilor inteligenți Meta echipați cu cameră. Decizia limitează și folosirea înregistrărilor persoanelor care locuiesc în țară pentru antrenarea modelelor de inteligență artificială, iar compania va face apel.",
-    "content_ro": "• **Interdicția de vânzare** Tribunalul din Amsterdam a oprit cu efect imediat comercializarea în Olanda a ochelarilor cu cameră ai Meta. Măsura se aplică și altor comercianți.\n\n• **Îngrijorări privind viața privată** Potrivit instanței, dispozitivele pot fi folosite pentru a fotografia sau filma persoane fără ca acestea să știe. Acțiunea a fost inițiată de organizații pentru protecția consumatorilor și a drepturilor, care au susținut că indicatorul luminos al înregistrării nu este întotdeauna ușor de observat.\n\n• **Restricții privind utilizarea înregistrărilor** Meta nu poate folosi pentru antrenarea sistemelor sale de inteligență artificială înregistrări cu persoane care locuiesc în Olanda. Potrivit relatărilor, folosirea ochelarilor cumpărați anterior nu a devenit ilegală.\n\n• **Amendă și apel** Pentru nerespectarea deciziei, începând cu 18 ianuarie se pot aplica amenzi de 100.000 de euro pe zi, până la un plafon total de 10 milioane de euro. Meta contestă hotărârea și intenționează să facă apel.",
-    "kep_kereses": {
-      "wiki": "Meta Platforms",
-      "wiki_en": "Meta Platforms"
-    },
-    "importance_score": 33.0,
-    "top_rank": 64,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4169,7 +3890,60 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 33.0,
-    "top_rank": 65,
+    "top_rank": 61,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_22e32d93e3",
+    "tags": [
+      "oroszorszag",
+      "energia",
+      "olajgaz",
+      "koltsegvetes"
+    ],
+    "fingerprint": "3a06c6afbd1db4b8b2c7df47e0ab58b1",
+    "synth_links": [
+      "https://www.digi24.ro/stiri/externe/rusia/de-ce-nu-profita-rusia-de-preturile-record-la-petrol-din-2026-subventiile-si-atacurile-asupra-rafinariilor-ii-golesc-bugetul-4094155",
+      "https://www.news.ro/economic/veniturile-rusiei-din-petrol-si-gaze-vor-atinge-minimul-ultimilor-sase-ani-in-2026-in-pofida-cresterii-preturilor-petrolului-1922405425002026120623086445",
+      "https://www.sfin.ro/veniturile-rusiei-petrol-2026/",
+      "https://www.zf.ro/business-international/cine-ar-fi-crezut-cum-cinci-ani-preturile-gazelor-naturale-la-moscova-s-au-dublat-iar-acesta-este-doar-inceputul-era-gazelor-ieftine-a-apus-in-rusia-23316501"
+    ],
+    "category": "Általános",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/10368/23316501/1/aragaz-publimedia-shutterstock.jpg?width=700",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "De ce nu profită Rusia de prețurile record la petrol din 2026: Subvențiile și atacurile asupra rafinăriilor îi golesc bugetul",
+        "link": "https://www.digi24.ro/stiri/externe/rusia/de-ce-nu-profita-rusia-de-preturile-record-la-petrol-din-2026-subventiile-si-atacurile-asupra-rafinariilor-ii-golesc-bugetul-4094155"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Veniturile Rusiei din petrol și gaze ar putea coborî la minimul ultimilor șase ani în 2026",
+        "link": "https://www.sfin.ro/veniturile-rusiei-petrol-2026/"
+      },
+      {
+        "source": "News.ro",
+        "title": "Veniturile Rusiei din petrol şi gaze vor atinge minimul ultimilor şase ani în 2026, în pofida creşterii preţurilor petrolului",
+        "link": "https://www.news.ro/economic/veniturile-rusiei-din-petrol-si-gaze-vor-atinge-minimul-ultimilor-sase-ani-in-2026-in-pofida-cresterii-preturilor-petrolului-1922405425002026120623086445"
+      }
+    ],
+    "published_at": 1798178930,
+    "title_hu": "Csökkenhet Oroszország olaj- és gázbevétele 2026-ban",
+    "lead_hu": "Oroszország olaj- és gázbevételei 2026-ban várhatóan 6 százalékkal esnek vissza, és 2020 óta a legalacsonyabb szintre kerülnek. A bevételcsökkenés annak ellenére várható, hogy a nemzetközi olajárak emelkedtek.",
+    "content_hu": "• **Visszaeső bevételek:** A Reuters számításai szerint az orosz költségvetés olaj- és gázbevétele 2026-ban 7940 milliárd rubel, mintegy 96 milliárd dollár lehet. Ez 6 százalékkal kevesebb az előző évinél, és 11 százalékkal marad el az eredeti költségvetési előirányzattól.\n\n• **Az árnövekedés nem ellensúlyozza a kiesést:** A Brent ára 50 százalékkal, az adózáshoz figyelembe vett orosz olaj ára pedig körülbelül 29 százalékkal emelkedett az év során; utóbbi hordónként 71,94 dollárra nőtt.\n\n• **Támogatások és termelési gondok:** Az üzemanyaggyártóknak nyújtott állami kompenzációk összege 2026-ban várhatóan rekordot jelentő 2240 milliárd rubelre emelkedik a 2025-ös 882 milliárdról. A finomítókat ért támadások miatt az olajtermelés is csökkent.",
+    "title_ro": "Veniturile Rusiei din petrol și gaze ar putea scădea în 2026",
+    "lead_ro": "Veniturile Rusiei din petrol și gaze sunt estimate să se reducă cu 6% în 2026, atingând cel mai scăzut nivel din 2020. Scăderea este anticipată chiar dacă prețurile internaționale ale petrolului au crescut.",
+    "content_ro": "• **Venituri în declin:** Potrivit calculelor Reuters, încasările bugetare ale Rusiei din petrol și gaze ar putea ajunge în 2026 la 7.940 de miliarde de ruble, echivalentul a aproximativ 96 de miliarde de dolari. Suma ar fi cu 6% mai mică decât în anul precedent și cu 11% sub estimarea bugetară inițială.\n\n• **Scumpirea petrolului nu compensează pierderile:** Prețul Brent a crescut cu 50% în cursul anului, iar cel al petrolului rusesc folosit la calcularea taxelor a urcat cu aproximativ 29%, până la 71,94 dolari pe baril.\n\n• **Subvenții și probleme de producție:** Compensațiile acordate de stat producătorilor de carburanți ar urma să atingă un nivel record de 2.240 de miliarde de ruble în 2026, față de 882 de miliarde în 2025. Producția de petrol a fost, de asemenea, afectată de atacurile asupra rafinăriilor.",
+    "kep_kereses": {
+      "wiki": "Oroszország",
+      "wiki_en": "Russia"
+    },
+    "importance_score": 33.0,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4221,7 +3995,7 @@
       "wiki_en": "Japan"
     },
     "importance_score": 33.0,
-    "top_rank": 66,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4256,7 +4030,7 @@
     "lead_hu": "Ajunul Crăciunului este una dintre cele mai așteptate seri din an, un moment în care întreaga familie se adună pentru a sărbători și a păstra vii tradițiile. Bucătăria românească este la fel de divers...",
     "content_hu": "Ajunul Crăciunului este una dintre cele mai așteptate seri din an, un moment în care întreaga familie se adună pentru a sărbători și a păstra vii tradițiile. Bucătăria românească este la fel de diversă ca tradițiile, iar românii pun pe masă diferite preparate în funcție de regiune.",
     "importance_score": 30.0,
-    "top_rank": 67,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4308,7 +4082,7 @@
       "wiki_en": "Yandex"
     },
     "importance_score": 30.0,
-    "top_rank": 68,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4360,7 +4134,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 30.0,
-    "top_rank": 69,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4398,7 +4172,99 @@
     "lead_ro": "Ec. Valer Botezan, primar Post-ul Primăria și Consiliul local Sărmașu vă urează Crăciun fericit! apare prima dată în Zi de Zi.",
     "content_ro": "Ec. Valer Botezan, primar Post-ul Primăria și Consiliul local Sărmașu vă urează Crăciun fericit! apare prima dată în Zi de Zi.",
     "importance_score": 30.0,
-    "top_rank": 70,
+    "top_rank": 67,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_86ec0e8550",
+    "tags": [
+      "szupermarket",
+      "parkolas",
+      "ejszakai-parkolas",
+      "torvenyjavaslat"
+    ],
+    "fingerprint": "fb3823338d22cb73d629d7934acd39ff",
+    "synth_links": [
+      "https://adevarul.ro/stiri-interne/societate/supermarketurile-ar-putea-fi-obligate-sa-si-2581749.html",
+      "https://hotnews.ro/ultima-ora-supermarketurile-obligate-sa-permita-noaptea-accesul-la-locurile-proprii-de-parcare-proiect-deja-unele-se-conformeaza-voluntar-2441763"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-7/71c94184-f5de-49a3-a5f6-81696ef31726/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Supermarketurile ar putea fi obligate să-și deschidă parcările pentru șoferi pe timpul nopții. Ce interval orar este vizat",
+        "link": "https://adevarul.ro/stiri-interne/societate/supermarketurile-ar-putea-fi-obligate-sa-si-2581749.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "ULTIMA ORĂ Supermarketurile, obligate să permită noaptea accesul la locurile proprii de parcare – proiect. Deja unele se conformează voluntar",
+        "link": "https://hotnews.ro/ultima-ora-supermarketurile-obligate-sa-permita-noaptea-accesul-la-locurile-proprii-de-parcare-proiect-deja-unele-se-conformeaza-voluntar-2441763"
+      }
+    ],
+    "published_at": 1798197981,
+    "title_hu": "Éjszaka megnyithatják parkolóikat a nagyobb áruházak",
+    "lead_hu": "Egy törvényjavaslat szerint a 150 négyzetméternél nagyobb alapterületű üzleteknek éjjel ingyenes hozzáférést kellene biztosítaniuk a saját vagy használt parkolóikhoz. A szabályozás a 22 és 9 óra közötti időszakra vonatkozna, az éjjel is nyitva tartó üzleteknél pedig a férőhelyek felére.",
+    "content_hu": "• **A javaslat hatálya** A tervezet azokra az állandó üzlethelyiséggel működő áruházakra vonatkozna, amelyek alapterülete meghaladja a 150 négyzetmétert, és ügyfélparkolóval rendelkeznek.\n\n• **Ingyenes éjszakai parkolás** A vásárlói parkolóknak 22:00 és 09:00 között a közönség számára díjmentesen hozzáférhetőnek kellene lenniük, akkor is, ha az üzlet zárva tart.\n\n• **Kivétel az éjjel nyitva tartóknak** Ha egy áruház nyitvatartása a teljes éjszakai idősávot lefedi, a parkolóhelyek legalább felét kellene ingyenesen hozzáférhetővé tenni.\n\n• **Meglévő parkolók** A tervezet csak az üzletek tulajdonában vagy használatában lévő parkolókat érintené; új parkoló építését nem írná elő.",
+    "title_ro": "Marile magazine ar putea deschide publicului parcările pe timpul nopții",
+    "lead_ro": "Un proiect legislativ ar obliga magazinele cu o suprafață construită de peste 150 de metri pătrați să permită accesul gratuit la parcările proprii sau folosite de acestea. Măsura s-ar aplica între orele 22:00 și 09:00, iar magazinele deschise pe tot parcursul nopții ar pune la dispoziție jumătate dintre locurile de parcare.",
+    "content_ro": "• **Magazinele vizate** Proiectul s-ar aplica structurilor comerciale cu sediu fix, cu o suprafață construită de peste 150 de metri pătrați și cu parcări destinate clienților.\n\n• **Acces gratuit noaptea** Parcările ar trebui să fie disponibile gratuit publicului între orele 22:00 și 09:00, inclusiv atunci când magazinul este închis.\n\n• **Regulă pentru magazinele deschise noaptea** Dacă programul unui magazin acoperă întregul interval nocturn, cel puțin jumătate dintre locurile de parcare destinate clienților ar urma să fie accesibile gratuit.\n\n• **Nu sunt cerute parcări noi** Propunerea vizează doar parcările existente, aflate în proprietatea sau în folosința magazinelor, fără să impună construirea unora noi.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 28.0,
+    "top_rank": 68,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_e418351209",
+    "tags": [
+      "vlagyimir-putyin",
+      "oroszorszag",
+      "digitalis-szuverenitas",
+      "internet"
+    ],
+    "fingerprint": "20b3fe13ab864c2d6c6c5f1a5a051156",
+    "synth_links": [
+      "https://stirileprotv.ro/stiri/international/putin-primeste-noi-puteri-in-domeniul-digital-liderul-de-la-kremlin-ar-putea-restrictiona-accesul-la-internet-printr-o-semna.html",
+      "https://www.news.ro/externe/putin-primeste-noi-puteri-in-domeniul-numeric-1922401825072026121323087692"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33639/23087692/1/vladimir-putin-cnn.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Putin primește noi puteri în domeniul digital. Liderul de la Kremlin ar putea restricționa accesul la internet printr-o semnă",
+        "link": "https://stirileprotv.ro/stiri/international/putin-primeste-noi-puteri-in-domeniul-digital-liderul-de-la-kremlin-ar-putea-restrictiona-accesul-la-internet-printr-o-semna.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Putin primeşte noi puteri în domeniul numeric",
+        "link": "https://www.news.ro/externe/putin-primeste-noi-puteri-in-domeniul-numeric-1922401825072026121323087692"
+      }
+    ],
+    "published_at": 1798197950,
+    "title_hu": "Putyin új jogosítványokat kapott az orosz digitális szektorban",
+    "lead_hu": "Vlagyimir Putyin orosz elnök új hatásköröket kapott a digitális szektorban, többek között a szoftverek, a digitális platformok és a külföldi hírszolgáltatások területén. A módosítások az orosz adatok külföldi tárolására vonatkozó kivételek engedélyezését is lehetővé teszik számára.",
+    "content_hu": "• **Új elnöki hatáskörök** A módosítások Putyinnak a stratégiai digitális szektorban adnak új jogosítványokat, amelyek szoftverekre, digitális platformokra és külföldi hírszolgáltatásokra is kiterjednek.\n\n• **Adattárolási kivételek** Az elnök engedélyezheti, hogy az orosz adatok tárolására vonatkozó szabályok alól kivételek legyenek.\n\n• **Az internet korlátozásának lehetősége** Szergej Szajganov digitális ügyekkel foglalkozó ügyvéd szerint elméletben az elnök az internetforgalom korlátozását is előírhatja. Ugyanakkor nem tartja valószínűnek az internet nagy léptékű lekapcsolását.\n\n• **A digitális tér védelme** Alekszandr Tabakov tanácsadó szerint a változtatások célja az orosz digitális tér védelmének egyszerűsítése; ellenséges fellépés esetén az érintett vállalatokat gyorsabban blokkolhatják.",
+    "title_ro": "Putin a primit noi atribuții în sectorul digital din Rusia",
+    "lead_ro": "Președintele rus Vladimir Putin a primit noi atribuții în sectorul digital, inclusiv în domeniile software-ului, platformelor digitale și serviciilor de știri străine. Modificările îi permit, de asemenea, să aprobe excepții de la regulile privind stocarea datelor rusești în străinătate.",
+    "content_ro": "• **Noi atribuții prezidențiale** Modificările îi acordă lui Putin competențe suplimentare în sectorul digital strategic, inclusiv în privința software-ului, platformelor digitale și serviciilor de știri străine.\n\n• **Excepții privind stocarea datelor** Președintele poate aproba derogări de la regulile care vizează păstrarea datelor rusești în afara țării.\n\n• **Posibilitatea limitării internetului** Avocatul specializat în domeniul digital Serghei Saiganov spune că, teoretic, președintele ar putea impune restricții asupra traficului de internet. El nu consideră însă probabilă o întrerupere a internetului la scară largă.\n\n• **Protejarea spațiului digital** Consultantul Aleksandr Tabakov afirmă că modificările simplifică apărarea spațiului digital rus; în cazul unei acțiuni ostile, companiile vizate ar putea fi blocate mai rapid.",
+    "kep_kereses": {
+      "wiki": "Vlagyimir Putyin",
+      "wiki_en": "Vladimir Putin"
+    },
+    "importance_score": 28.0,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4445,7 +4311,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 71,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4491,7 +4357,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 72,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4536,6 +4402,39 @@
       "wiki": "",
       "wiki_en": ""
     },
+    "importance_score": 28.0,
+    "top_rank": 72,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_2cb3913bba",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Armata Sudanului afirmă că a respins un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia",
+        "link": "https://www.sfin.ro/atac-transfrontalier-in-sudan/"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Escaladare în războiul civil din Sudan, cu implicarea unei țări vecine",
+        "link": "https://hotnews.ro/escaladare-in-razboiul-civil-din-sudan-cu-implicarea-unei-tari-vecine-2442034"
+      }
+    ],
+    "published_at": 1798194802,
+    "title_hu": "Armata Sudanului afirmă că a respins un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia",
+    "lead_hu": "Armata Sudanului afirmă că a respins un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia.",
+    "content_hu": "Armata Sudanului afirmă că a respins un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia.",
+    "title_ro": "Armata Sudanului afirmă că a respins un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia",
+    "lead_ro": "Armata Sudanului afirmă că a respins un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia.",
+    "content_ro": "Armata Sudanului afirmă că a respins un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia.",
     "importance_score": 28.0,
     "top_rank": 73,
     "is_top_hero": false,
@@ -4589,52 +4488,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_1520d20249",
-    "tags": [
-      "eu",
-      "fuszerimport",
-      "kinai-import",
-      "mezogazdasag"
-    ],
-    "fingerprint": "c2e1a41aedc95f0ffb92c9ff1e5ffe4a",
-    "synth_links": [
-      "https://www.g4media.ro/ghimbirul-si-boiaua-cele-mai-importate-condimente-in-ue-scortisoara-abia-pe-locul-5.html",
-      "https://www.sfin.ro/importurile-ue-de-condimente/"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2020/11/market-3466906_1280.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Importurile UE de condimente au crescut cu 51% în ultimul deceniu. China domină furnizorii",
-        "link": "https://www.sfin.ro/importurile-ue-de-condimente/"
-      },
-      {
-        "source": "G4Media",
-        "title": "Ghimbirul și boiaua, cele mai importate condimente în UE. Scorțișoara, abia pe locul 5",
-        "link": "https://www.g4media.ro/ghimbirul-si-boiaua-cele-mai-importate-condimente-in-ue-scortisoara-abia-pe-locul-5.html"
-      }
-    ],
-    "published_at": 1798194445,
-    "title_hu": "Tíz év alatt 51 százalékkal nőtt az EU fűszerimportja",
-    "lead_hu": "Az Európai Unió 2025-ben 407 400 tonna fűszert szerzett be a közösségen kívüli országokból. A behozatal 2,9 százalékkal haladta meg az előző évit, 2015-höz képest pedig 51,1 százalékos volt a növekedés.",
-    "content_hu": "• **A behozatal bővülése:** Az EU 2025-ben 407 400 tonna fűszert importált az unión kívülről. Ez 2,9 százalékos emelkedés 2024-hez, és 51,1 százalékos növekedés 2015-höz viszonyítva.\n\n• **A legnagyobb beszállítók:** Kína adta az import 43 százalékát, Vietnam 13 százalékot, Brazília pedig 10 százalékot képviselt.\n\n• **A legkeresettebb fűszerek:** A behozatal élén a gyömbér állt 139 ezer tonnával, ezt követte a 125 900 tonna paprika és a 64 300 tonna bors.\n\n• **A fő származási országok:** A gyömbér 58, a paprika 73 százaléka Kínából érkezett; a bors legnagyobb beszállítója Vietnam volt, 64 százalékos részesedéssel.\n\n• **A további termékek és változások:** A kurkuma 20 800 tonnával a negyedik, a fahéj 17 900 tonnával az ötödik helyen végzett. A kurkuma behozatala 133, a gyömbéré 87, a paprikáé 57, a fahéjé 28, a borsé pedig 7 százalékkal nőtt 2015 óta.",
-    "title_ro": "Importurile de condimente ale UE au crescut cu 51% în zece ani",
-    "lead_ro": "În 2025, Uniunea Europeană a importat 407.400 de tone de condimente din afara blocului comunitar. Cantitatea a fost cu 2,9% mai mare decât în anul precedent și cu 51,1% peste nivelul din 2015.",
-    "content_ro": "• **Evoluția importurilor:** În 2025, UE a adus din țări din afara blocului 407.400 de tone de condimente. Volumul a crescut cu 2,9% față de 2024 și cu 51,1% comparativ cu 2015.\n\n• **Principalii furnizori:** China a reprezentat 43% din importuri, Vietnamul 13%, iar Brazilia 10%.\n\n• **Condimentele cel mai des importate:** Ghimbirul a ocupat primul loc, cu 139.000 de tone, urmat de boia, cu 125.900 de tone, și piper, cu 64.300 de tone.\n\n• **Țările de origine dominante:** China a furnizat 58% din ghimbir și 73% din boia, în timp ce Vietnamul a fost principala sursă de piper, cu o cotă de 64%.\n\n• **Alte produse și variații:** Curcuma s-a clasat pe locul al patrulea, cu 20.800 de tone, iar scorțișoara pe al cincilea, cu 17.900 de tone. Din 2015, importurile de curcuma au crescut cu 133%, cele de ghimbir cu 87%, de boia cu 57%, de scorțișoară cu 28% și de piper cu 7%.",
-    "kep_kereses": {
-      "wiki": "Európai Unió",
-      "wiki_en": "European Union"
-    },
-    "importance_score": 28.0,
-    "top_rank": 75,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_dc1975c111",
     "tags": [
       "karacsony",
@@ -4677,7 +4530,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 76,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4723,7 +4576,7 @@
       "wiki_en": "Ionuț Radu"
     },
     "importance_score": 28.0,
-    "top_rank": 77,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4756,7 +4609,7 @@
     "lead_ro": "În perioada 25 decembrie 2026 – 13 ianuarie 2027, Mercur tranzitează semnul Capricornului, favorizând gândirea analitică, obiectivitatea și capacitatea de concentrare. Într-un semn guvernat de Saturn,…",
     "content_ro": "În perioada 25 decembrie 2026 – 13 ianuarie 2027, Mercur tranzitează semnul Capricornului, favorizând gândirea analitică, obiectivitatea și capacitatea de concentrare. Într-un semn guvernat de Saturn, se acordă mai multă atenție urmărilor fiecărei alegeri",
     "importance_score": 28.0,
-    "top_rank": 78,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4802,7 +4655,7 @@
       "wiki_en": "Zaporizhzhia Oblast"
     },
     "importance_score": 28.0,
-    "top_rank": 79,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4848,7 +4701,7 @@
       "wiki_en": "Harry Potter"
     },
     "importance_score": 28.0,
-    "top_rank": 80,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4894,7 +4747,7 @@
       "wiki_en": "Aryna Sabalenka"
     },
     "importance_score": 28.0,
-    "top_rank": 81,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4940,7 +4793,7 @@
       "wiki_en": "Rafael Leão"
     },
     "importance_score": 28.0,
-    "top_rank": 82,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4984,6 +4837,52 @@
     "kep_kereses": {
       "wiki": "",
       "wiki_en": ""
+    },
+    "importance_score": 28.0,
+    "top_rank": 82,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_18da279e20",
+    "tags": [
+      "meta",
+      "hollandia",
+      "okosszemuveg",
+      "adatvedelem"
+    ],
+    "fingerprint": "3a673d2bac985e2f4ae0e977641a8e71",
+    "synth_links": [
+      "https://transtelex.ro/techtud/2026/12/24/hollandiaban-betiltjak-a-meta-kameras-okosszemuvegeinek-ertekesiteset-adatvedelmi-aggalyok-titokban-keszult-felvetelek",
+      "https://www.digi24.ro/stiri/sci-tech/gadget/ochelarii-inteligenti-ai-meta-interzisi-la-vanzare-intr-o-tara-europeana-care-e-problema-cu-gadgetul-promovat-de-mark-zuckerberg-4094243"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261224/1798140247-temp-niidoqtd9jdo0bndbkd_cimlap-normal.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Ochelarii inteligenți ai Meta, interziși la vânzare într-o țară europeană: care e problema cu gadgetul promovat de Mark Zuckerberg",
+        "link": "https://www.digi24.ro/stiri/sci-tech/gadget/ochelarii-inteligenti-ai-meta-interzisi-la-vanzare-intr-o-tara-europeana-care-e-problema-cu-gadgetul-promovat-de-mark-zuckerberg-4094243"
+      },
+      {
+        "source": "Transtelex",
+        "title": "A rejtett kamerák miatt Hollandiában betiltják a Meta okosszemüvegeinek eladását",
+        "link": "https://transtelex.ro/techtud/2026/12/24/hollandiaban-betiltjak-a-meta-kameras-okosszemuvegeinek-ertekesiteset-adatvedelmi-aggalyok-titokban-keszult-felvetelek"
+      }
+    ],
+    "published_at": 1798187469,
+    "title_hu": "Hollandiában leállították a Meta kamerás szemüvegeinek értékesítését",
+    "lead_hu": "Az amszterdami kerületi bíróság megtiltotta a Meta kamerával felszerelt okosszemüvegeinek hollandiai árusítását. A döntés a hollandiai lakosokról készült felvételek mesterségesintelligencia-modellek tanítására való felhasználását is korlátozza; a vállalat fellebbez.",
+    "content_hu": "• **Az értékesítés tilalma** Az amszterdami bíróság azonnali hatállyal megtiltotta a Meta kamerás okosszemüvegeinek hollandiai forgalmazását. Az intézkedés más értékesítőkre is vonatkozik.\n\n• **Adatvédelmi aggályok** A bíróság szerint az eszközökkel másokról azok tudta nélkül is készülhetnek fényképek vagy videók. A pert fogyasztóvédelmi és jogvédő szervezetek kezdeményezték; kifogásolták, hogy a felvételt jelző fény nem mindig észlelhető egyértelműen.\n\n• **Korlátozás a felvételek felhasználására** A Meta nem használhatja a Hollandiában élő emberekről készült felvételeket mesterségesintelligencia-rendszereinek betanítására. A korábban megvásárolt szemüvegek használata a beszámoló szerint nem vált illegálissá.\n\n• **Bírság és fellebbezés** A szabályok megszegése esetén január 18-tól napi 100 ezer euró, legfeljebb összesen 10 millió euró bírság szabható ki. A Meta vitatja a döntést, és fellebbezni kíván.",
+    "title_ro": "Olanda a interzis vânzarea ochelarilor cu cameră ai Meta",
+    "lead_ro": "Tribunalul districtual din Amsterdam a interzis comercializarea în Olanda a ochelarilor inteligenți Meta echipați cu cameră. Decizia limitează și folosirea înregistrărilor persoanelor care locuiesc în țară pentru antrenarea modelelor de inteligență artificială, iar compania va face apel.",
+    "content_ro": "• **Interdicția de vânzare** Tribunalul din Amsterdam a oprit cu efect imediat comercializarea în Olanda a ochelarilor cu cameră ai Meta. Măsura se aplică și altor comercianți.\n\n• **Îngrijorări privind viața privată** Potrivit instanței, dispozitivele pot fi folosite pentru a fotografia sau filma persoane fără ca acestea să știe. Acțiunea a fost inițiată de organizații pentru protecția consumatorilor și a drepturilor, care au susținut că indicatorul luminos al înregistrării nu este întotdeauna ușor de observat.\n\n• **Restricții privind utilizarea înregistrărilor** Meta nu poate folosi pentru antrenarea sistemelor sale de inteligență artificială înregistrări cu persoane care locuiesc în Olanda. Potrivit relatărilor, folosirea ochelarilor cumpărați anterior nu a devenit ilegală.\n\n• **Amendă și apel** Pentru nerespectarea deciziei, începând cu 18 ianuarie se pot aplica amenzi de 100.000 de euro pe zi, până la un plafon total de 10 milioane de euro. Meta contestă hotărârea și intenționează să facă apel.",
+    "kep_kereses": {
+      "wiki": "Meta Platforms",
+      "wiki_en": "Meta Platforms"
     },
     "importance_score": 28.0,
     "top_rank": 83,
@@ -7006,6 +6905,156 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_da5b65435e",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Paula Seling, voluntar de ziua ei, la Oradea. Artista le-a servit masa de Crăciun nevoiașilor, alături de episcopul Virgil Bercea",
+        "link": "https://www.ebihoreanul.ro/stiri/paula-seling-voluntar-de-ziua-ei-la-oradea-artista-le-a-servit-masa-de-craciun-nevoiasilor-alaturi-de-episcopul-virgil-bercea-207653.html"
+      }
+    ],
+    "published_at": 1798209060,
+    "title_hu": "Paula Seling, voluntar de ziua ei, la Oradea. Artista le-a servit masa de Crăciun nevoiașilor, alături de episcopul Virgil Bercea",
+    "lead_hu": "Născută chiar în ziua de Crăciun, Paula Seling a ales să sărbătorească împlinirea a 48 de ani într-un mod aparte, la Oradea. Îndrăgita cântăreață s-a alăturat vineri, 25 decembrie, episcopului greco-c...",
+    "content_hu": "Născută chiar în ziua de Crăciun, Paula Seling a ales să sărbătorească împlinirea a 48 de ani într-un mod aparte, la Oradea. Îndrăgita cântăreață s-a alăturat vineri, 25 decembrie, episcopului greco-catolic Virgil Bercea și voluntarilor Asociației Caritas Eparhial Oradea, servindu-le masa de sărbătoare oamenilor nevoiași, la cantina socială „Maria Rossa”.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_cbbe807799",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://cdn.adh.reperio.news/image-7/728af6bd-0d5c-4ad4-ba49-b27f2374b701/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Concertele care au „zguduit” Arena Națională. Ce au descoperit seismografele INFP despre meciurile de fotbal și spectacolele muzicale",
+        "link": "https://adevarul.ro/stil-de-viata/tehnologie/concertele-care-au-zguduit-arena-nationala-ce-2581777.html"
+      }
+    ],
+    "published_at": 1798208989,
+    "title_hu": "Concertele care au „zguduit” Arena Națională. Ce au descoperit seismografele INFP despre meciurile de fotbal și spectacolele muzicale",
+    "lead_hu": "Un studiu inedit, realizat cu ajutorul unui seismograf instalat la 800 de metri de Arena Națională, arată că unele concerte organizate pe stadion au produs vibrații mult mai clare decât meciurile de f...",
+    "content_hu": "Un studiu inedit, realizat cu ajutorul unui seismograf instalat la 800 de metri de Arena Națională, arată că unele concerte organizate pe stadion au produs vibrații mult mai clare decât meciurile de fotbal.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_d82397d100",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/23112026/b3d7327e-752f-459f-ba46-d17a4aa930a4.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Florin Răducioiu a schimbat discursul în doar 3 săptămâni: „Dinamo se poate gândi să câștige titlul!”",
+        "link": "https://www.gsp.ro/fotbal/liga-1/florin-raducioiu-dinamo-titlu-optimism-1012436.html"
+      }
+    ],
+    "published_at": 1798208871,
+    "title_hu": "Florin Răducioiu a schimbat discursul în doar 3 săptămâni: „Dinamo se poate gândi să câștige titlul!”",
+    "lead_hu": "Florin Răducioiu (56 de ani), coordonator al Academiei și al parteneriatelor internaționale la Dinamo, este tot mai încrezător în șansele „câinilor” de a cuceri titlul în actualul sezon din Superliga....",
+    "content_hu": "Florin Răducioiu (56 de ani), coordonator al Academiei și al parteneriatelor internaționale la Dinamo, este tot mai încrezător în șansele „câinilor” de a cuceri titlul în actualul sezon din Superliga. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_a1be2e93f7",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/25122026/00fb0dfc-5100-4b94-84e6-b44f58b2858e.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Simona Țăranu, despre fotbalistul care a uimit-o: „Imens! Nu puteam să îmi iau ochii”",
+        "link": "https://www.gsp.ro/fotbal/liga-1/simona-taranu-vinicius-real-madrid-la-liga-1012434.html"
+      }
+    ],
+    "published_at": 1798208573,
+    "title_hu": "Simona Țăranu, despre fotbalistul care a uimit-o: „Imens! Nu puteam să îmi iau ochii”",
+    "lead_hu": "Simona Țăranu, jurnalist Digi Sport, a fost invitata emisiunii „La feminin” și a vorbit despre momentul în care a ajuns la un meci al celor de la Real Madrid și a fost surprinsă de Vinicius, aripa stâ...",
+    "content_hu": "Simona Țăranu, jurnalist Digi Sport, a fost invitata emisiunii „La feminin” și a vorbit despre momentul în care a ajuns la un meci al celor de la Real Madrid și a fost surprinsă de Vinicius, aripa stângă a „galacticilor”. Cu fiecare ocazie, Simona Țăranu merge pe cele mai importante stadioane ale Europei pentru a urmări pe viu starurile fotbalului. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_56689189fa",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/10/8053045-mediafax_foto-alexandru_dobre-1024x683.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Cum vrea ministrul Muncii să convingă cu noua Lege a Salarizării. Măsuri pentru bugetari",
+        "link": "https://www.mediafax.ro/politic/cum-vrea-ministrul-muncii-sa-convinga-cu-noua-lege-a-salarizarii-masuri-pentru-bugetari-23865623"
+      }
+    ],
+    "published_at": 1798208573,
+    "title_hu": "Cum vrea ministrul Muncii să convingă cu noua Lege a Salarizării. Măsuri pentru bugetari",
+    "lead_hu": "Florin Manole, ministrul Muncii, a transmis că unul dintre obiectivele sale pentru anul 2027 va fi să-și convingă colegii să susțină următoarea variantă a Legii Salarizării, după ce prima versiune la ...",
+    "content_hu": "Florin Manole, ministrul Muncii, a transmis că unul dintre obiectivele sale pentru anul 2027 va fi să-și convingă colegii să susțină următoarea variantă a Legii Salarizării, după ce prima versiune la care a lucrat, în Guvernul Bolojan, nu a avut parte de susținerea politică necesară pentru a fi adoptată.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f6cd744bc2",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/12/25/141827/loterie-2.jpg?fm=jpg&q=80&fit=crop&crop=7000%2C4667%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Peste 1.000 de angajați au câștigat 580 de milioane de euro la Loteria de Crăciun cu bilete de 20 de euro. Numărul norocos",
+        "link": "https://stirileprotv.ro/stiri/international/peste-1-000-de-angajati-au-castigat-580-de-milioane-de-euro-la-loteria-de-craciun-cu-bilete-de-20-de-euro-numarul-norocos.html"
+      }
+    ],
+    "published_at": 1798208338,
+    "title_hu": "Peste 1.000 de angajați au câștigat 580 de milioane de euro la Loteria de Crăciun cu bilete de 20 de euro. Numărul norocos",
+    "lead_hu": "Va fi un al treisprezecelea salariu de neuitat pentru angajații fabricii Michelin din Aranda de Duero, un oraș cu aproximativ 34.000 de locuitori din provincia spaniolă Burgos....",
+    "content_hu": "Va fi un al treisprezecelea salariu de neuitat pentru angajații fabricii Michelin din Aranda de Duero, un oraș cu aproximativ 34.000 de locuitori din provincia spaniolă Burgos.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_41f8a4b2e9",
     "tags": [
       "altalanos"
@@ -7106,31 +7155,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_96df366e89",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33639/23088063/1/meloni-craciun-bosnia-eur.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Pacea cere sacrificii şi resurse şi se ”apără şi prin forţă”, spune de Crăciun Meloni",
-        "link": "https://www.news.ro/externe/pacea-cere-sacrificii-si-resurse-si-se-apara-si-prin-forta-spune-de-craciun-meloni-1922401525302026121623088063"
-      }
-    ],
-    "published_at": 1798208130,
-    "title_hu": "Pacea cere sacrificii şi resurse şi se ”apără şi prin forţă”, spune de Crăciun Meloni",
-    "lead_hu": "Premierul italian Giorgia Meloni spune, de Crăciun, că pacea cere sacrificii şi resurse şi se ”apără şi prin forţă”, relatează Euronews....",
-    "content_hu": "Premierul italian Giorgia Meloni spune, de Crăciun, că pacea cere sacrificii şi resurse şi se ”apără şi prin forţă”, relatează Euronews.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_79dedc4d80",
     "tags": [
       "altalanos"
@@ -7200,6 +7224,31 @@
     "title_hu": "Atletism: Clarence Munyai, campion sud-african la 200 m, a murit la 28 de ani",
     "lead_hu": "Atletul sud-african Clarence Munyai a decedat vineri, la vârsta de 28 de ani, a anunţat familia sportivului, într-un comunicat....",
     "content_hu": "Atletul sud-african Clarence Munyai a decedat vineri, la vârsta de 28 de ani, a anunţat familia sportivului, într-un comunicat.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_cdf941f335",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://maszol.ro/resized/2026_December/25/cikk_papa_Facebook_Vatican_News.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "XIV. Leó: minden baj oka az, hogy nem ismerjük fel embertársainkban az embert",
+        "link": "https://maszol.ro/kulfold/XIV-Leo-minden-baj-oka-az-hogy-nem-ismerjuk-fel-embertarsainkban-az-embert"
+      }
+    ],
+    "published_at": 1798207800,
+    "title_hu": "XIV. Leó: minden baj oka az, hogy nem ismerjük fel embertársainkban az embert",
+    "lead_hu": "A világunkban dúló háborúk, a szegényeket továbbra is sújtó igazságtalanságok és a legkiszolgáltatottabbakkal szembeni erőszak mind abban gyökereznek, hogy nem ismerjük fel embertársainkban az embert,...",
+    "content_hu": "A világunkban dúló háborúk, a szegényeket továbbra is sújtó igazságtalanságok és a legkiszolgáltatottabbakkal szembeni erőszak mind abban gyökereznek, hogy nem ismerjük fel embertársainkban az embert, megvetjük a másikat és semmibe vesszük méltóságát - jelentette ki XIV. Leó pápa abban a homíliájában, amelyet karácsony napján a Szent Péter-bazilikában bemutatott ünnepi misén mondott el péntek délelőtt.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -9972,34 +10021,6 @@
     "title_ro": "Direcția Vamală Brașov angajează inspectori pentru echipele canine de la aeroporturile din Brașov și Târgu Mureș",
     "lead_ro": "Direcția Regională Vamală Brassó organizează concurs pentru două joburi la aeroport, în echipele canine din Brassó și Marosvásárhely.",
     "content_ro": "Direcția Regională Vamală Brassó organizează concurs pentru două joburi la aeroport, în echipele canine din Brassó și Marosvásárhely.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_2cb3913bba",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194-150x150.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Armata Sudanului afirmă că a respins un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia",
-        "link": "https://www.sfin.ro/atac-transfrontalier-in-sudan/"
-      }
-    ],
-    "published_at": 1798194802,
-    "title_hu": "Armata Sudanului afirmă că a respins un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia",
-    "lead_hu": "Armata Sudanului afirmă că a respins un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia.",
-    "content_hu": "Armata Sudanului afirmă că a respins un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia.",
-    "title_ro": "Armata Sudanului afirmă că a respins un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia",
-    "lead_ro": "Armata Sudanului afirmă că a respins un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia.",
-    "content_ro": "Armata Sudanului afirmă că a respins un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -18854,90 +18875,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_1fee4284aa",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-1/17a2d36e-8788-4718-8ae0-dc072f7839fd/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Zelenski suspectează că inițiativa Witkoff-Kushner privind securitatea Europei ar fi a Rusiei",
-        "link": "https://adevarul.ro/stiri-externe/europa/zelenski-suspecteaza-ca-initiativa-witkoff-kushner-2581638.html"
-      }
-    ],
-    "published_at": 1798122560,
-    "title_hu": "Zelenski suspectează că inițiativa Witkoff-Kushner privind securitatea Europei ar fi a Rusiei",
-    "lead_hu": "Președintele ucrainean Volodimir Zelenski a pus sub semnul întrebării originea unei inițiative promovate de emisarii americani Steve Witkoff și Jared Kushner, care vizează negocierea unei noi arhitect…",
-    "content_hu": "Președintele ucrainean Volodimir Zelenski a pus sub semnul întrebării originea unei inițiative promovate de emisarii americani Steve Witkoff și Jared Kushner, care vizează negocierea unei noi arhitecturi de securitate europene, cu participarea Rusiei.",
-    "title_ro": "Zelenski suspectează că inițiativa Witkoff-Kushner privind securitatea Europei ar fi a Rusiei",
-    "lead_ro": "Președintele ucrainean Volodimir Zelenski a pus sub semnul întrebării originea unei inițiative promovate de emisarii americani Steve Witkoff și Jared Kushner, care vizează negocierea unei noi arhitect…",
-    "content_ro": "Președintele ucrainean Volodimir Zelenski a pus sub semnul întrebării originea unei inițiative promovate de emisarii americani Steve Witkoff și Jared Kushner, care vizează negocierea unei noi arhitecturi de securitate europene, cu participarea Rusiei.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_c837ca9679",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261224/1798113084-temp-ipjc6olb0tm35fjppom_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Transtelex",
-        "title": "Három hónap után leállították az oldalt, ahol bárki megnézhette, mennyit keresnek az állami cégek vezetői",
-        "link": "https://transtelex.ro/kozelet/2026/12/24/harom-honap-utan-leallitottak-az-oldalt-ahol-barki-megnezhette-mennyit-keresnek-az-allami-cegek-vezetoi"
-      }
-    ],
-    "published_at": 1798122481,
-    "title_hu": "Három hónap után leállították az oldalt, ahol bárki megnézhette, mennyit keresnek az állami cégek vezetői",
-    "lead_hu": "A kormány adatvédelmi panaszokra hivatkozik, a Cotidianul viszont még időben lementette az adatokat, így továbbra is megnézhető, kinek jött össze három állami cégtől havi bruttó 134 ezer lej.",
-    "content_hu": "A kormány adatvédelmi panaszokra hivatkozik, a Cotidianul viszont még időben lementette az adatokat, így továbbra is megnézhető, kinek jött össze három állami cégtől havi bruttó 134 ezer lej.",
-    "title_ro": "Három hónap után leállították az oldalt, ahol bárki megnézhette, mennyit keresnek az állami cégek vezetői",
-    "lead_ro": "A kormány adatvédelmi panaszokra hivatkozik, a Cotidianul viszont még időben lementette az adatokat, így továbbra is megnézhető, kinek jött össze három állami cégtől havi bruttó 134 ezer lej.",
-    "content_ro": "A kormány adatvédelmi panaszokra hivatkozik, a Cotidianul viszont még időben lementette az adatokat, így továbbra is megnézhető, kinek jött össze három állami cégtől havi bruttó 134 ezer lej.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d54a25ab18",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2022/12/FB1A2556-1.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Războiul cărnii de porc dintre ministrul Barbu și comercianți continuă: Marile magazine critică a doua tentativă a Ministerului Agriculturii de supra-reglementare și susțin că va produce sincope în aprovizionare",
-        "link": "https://www.g4media.ro/razboiul-carnii-de-porc-dintre-ministrul-barbu-si-comercianti-continua-marile-magazine-critica-a-doua-tentativa-a-ministerului-agriculturii-de-supra-reglementare-si-sustin-ca-va-produce-sincope-in-ap.html"
-      }
-    ],
-    "published_at": 1798122199,
-    "title_hu": "Războiul cărnii de porc dintre ministrul Barbu și comercianți continuă: Marile magazine critică a doua tentativă a Ministerului Agriculturii de supra-reglementare și susțin că va produce sincope în aprovizionare",
-    "lead_hu": "Asociația marilor magazine a criticat joi noua propunere a Ministerului Agriculturii cu reguli pentru comercializarea cărnii de porc. Asociația Marilor Rețele Comerciale din România (AMRCR) susține că…",
-    "content_hu": "Asociația marilor magazine a criticat joi noua propunere a Ministerului Agriculturii cu reguli pentru comercializarea cărnii de porc. Asociația Marilor Rețele Comerciale din România (AMRCR) susține că noul ordin, dacă va fi aprobat, va produce sincope în aprovizionarea cu carne de porc, mai ales în perioada foarte aglomerată a sărbătorilor de iarnă. Ministerul Agriculturii și […] © G4Media.ro.",
-    "title_ro": "Războiul cărnii de porc dintre ministrul Barbu și comercianți continuă: Marile magazine critică a doua tentativă a Ministerului Agriculturii de supra-reglementare și susțin că va produce sincope în aprovizionare",
-    "lead_ro": "Asociația marilor magazine a criticat joi noua propunere a Ministerului Agriculturii cu reguli pentru comercializarea cărnii de porc. Asociația Marilor Rețele Comerciale din România (AMRCR) susține că…",
-    "content_ro": "Asociația marilor magazine a criticat joi noua propunere a Ministerului Agriculturii cu reguli pentru comercializarea cărnii de porc. Asociația Marilor Rețele Comerciale din România (AMRCR) susține că noul ordin, dacă va fi aprobat, va produce sincope în aprovizionarea cu carne de porc, mai ales în perioada foarte aglomerată a sărbătorilor de iarnă. Ministerul Agriculturii și […] © G4Media.ro.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_fb6124b9c5",
     "tags": [
       "donald-trump",
@@ -18985,54 +18922,47 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_22e32d93e3",
+    "group_id": "group_1520d20249",
     "tags": [
-      "oroszorszag",
-      "energia",
-      "olajgaz",
-      "koltsegvetes"
+      "eu",
+      "fuszerimport",
+      "kinai-import",
+      "mezogazdasag"
     ],
-    "fingerprint": "3a06c6afbd1db4b8b2c7df47e0ab58b1",
+    "fingerprint": "c2e1a41aedc95f0ffb92c9ff1e5ffe4a",
     "synth_links": [
-      "https://www.digi24.ro/stiri/externe/rusia/de-ce-nu-profita-rusia-de-preturile-record-la-petrol-din-2026-subventiile-si-atacurile-asupra-rafinariilor-ii-golesc-bugetul-4094155",
-      "https://www.news.ro/economic/veniturile-rusiei-din-petrol-si-gaze-vor-atinge-minimul-ultimilor-sase-ani-in-2026-in-pofida-cresterii-preturilor-petrolului-1922405425002026120623086445",
-      "https://www.sfin.ro/veniturile-rusiei-petrol-2026/",
-      "https://www.zf.ro/business-international/cine-ar-fi-crezut-cum-cinci-ani-preturile-gazelor-naturale-la-moscova-s-au-dublat-iar-acesta-este-doar-inceputul-era-gazelor-ieftine-a-apus-in-rusia-23316501"
+      "https://www.g4media.ro/ghimbirul-si-boiaua-cele-mai-importate-condimente-in-ue-scortisoara-abia-pe-locul-5.html",
+      "https://www.sfin.ro/importurile-ue-de-condimente/"
     ],
     "category": "Általános",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/10368/23316501/1/aragaz-publimedia-shutterstock.jpg?width=700",
+    "image": "https://www.g4media.ro/wp-content/uploads/2020/11/market-3466906_1280.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 3,
+    "sources_count": 2,
     "sources": [
       {
-        "source": "Digi24",
-        "title": "De ce nu profită Rusia de prețurile record la petrol din 2026: Subvențiile și atacurile asupra rafinăriilor îi golesc bugetul",
-        "link": "https://www.digi24.ro/stiri/externe/rusia/de-ce-nu-profita-rusia-de-preturile-record-la-petrol-din-2026-subventiile-si-atacurile-asupra-rafinariilor-ii-golesc-bugetul-4094155"
-      },
-      {
         "source": "Săptămâna Financiară",
-        "title": "Veniturile Rusiei din petrol și gaze ar putea coborî la minimul ultimilor șase ani în 2026",
-        "link": "https://www.sfin.ro/veniturile-rusiei-petrol-2026/"
+        "title": "Importurile UE de condimente au crescut cu 51% în ultimul deceniu. China domină furnizorii",
+        "link": "https://www.sfin.ro/importurile-ue-de-condimente/"
       },
       {
-        "source": "News.ro",
-        "title": "Veniturile Rusiei din petrol şi gaze vor atinge minimul ultimilor şase ani în 2026, în pofida creşterii preţurilor petrolului",
-        "link": "https://www.news.ro/economic/veniturile-rusiei-din-petrol-si-gaze-vor-atinge-minimul-ultimilor-sase-ani-in-2026-in-pofida-cresterii-preturilor-petrolului-1922405425002026120623086445"
+        "source": "G4Media",
+        "title": "Ghimbirul și boiaua, cele mai importate condimente în UE. Scorțișoara, abia pe locul 5",
+        "link": "https://www.g4media.ro/ghimbirul-si-boiaua-cele-mai-importate-condimente-in-ue-scortisoara-abia-pe-locul-5.html"
       }
     ],
-    "published_at": 1798178930,
-    "title_hu": "Csökkenhet Oroszország olaj- és gázbevétele 2026-ban",
-    "lead_hu": "Oroszország olaj- és gázbevételei 2026-ban várhatóan 6 százalékkal esnek vissza, és 2020 óta a legalacsonyabb szintre kerülnek. A bevételcsökkenés annak ellenére várható, hogy a nemzetközi olajárak emelkedtek.",
-    "content_hu": "• **Visszaeső bevételek:** A Reuters számításai szerint az orosz költségvetés olaj- és gázbevétele 2026-ban 7940 milliárd rubel, mintegy 96 milliárd dollár lehet. Ez 6 százalékkal kevesebb az előző évinél, és 11 százalékkal marad el az eredeti költségvetési előirányzattól.\n\n• **Az árnövekedés nem ellensúlyozza a kiesést:** A Brent ára 50 százalékkal, az adózáshoz figyelembe vett orosz olaj ára pedig körülbelül 29 százalékkal emelkedett az év során; utóbbi hordónként 71,94 dollárra nőtt.\n\n• **Támogatások és termelési gondok:** Az üzemanyaggyártóknak nyújtott állami kompenzációk összege 2026-ban várhatóan rekordot jelentő 2240 milliárd rubelre emelkedik a 2025-ös 882 milliárdról. A finomítókat ért támadások miatt az olajtermelés is csökkent.",
-    "title_ro": "Veniturile Rusiei din petrol și gaze ar putea scădea în 2026",
-    "lead_ro": "Veniturile Rusiei din petrol și gaze sunt estimate să se reducă cu 6% în 2026, atingând cel mai scăzut nivel din 2020. Scăderea este anticipată chiar dacă prețurile internaționale ale petrolului au crescut.",
-    "content_ro": "• **Venituri în declin:** Potrivit calculelor Reuters, încasările bugetare ale Rusiei din petrol și gaze ar putea ajunge în 2026 la 7.940 de miliarde de ruble, echivalentul a aproximativ 96 de miliarde de dolari. Suma ar fi cu 6% mai mică decât în anul precedent și cu 11% sub estimarea bugetară inițială.\n\n• **Scumpirea petrolului nu compensează pierderile:** Prețul Brent a crescut cu 50% în cursul anului, iar cel al petrolului rusesc folosit la calcularea taxelor a urcat cu aproximativ 29%, până la 71,94 dolari pe baril.\n\n• **Subvenții și probleme de producție:** Compensațiile acordate de stat producătorilor de carburanți ar urma să atingă un nivel record de 2.240 de miliarde de ruble în 2026, față de 882 de miliarde în 2025. Producția de petrol a fost, de asemenea, afectată de atacurile asupra rafinăriilor.",
+    "published_at": 1798194445,
+    "title_hu": "Tíz év alatt 51 százalékkal nőtt az EU fűszerimportja",
+    "lead_hu": "Az Európai Unió 2025-ben 407 400 tonna fűszert szerzett be a közösségen kívüli országokból. A behozatal 2,9 százalékkal haladta meg az előző évit, 2015-höz képest pedig 51,1 százalékos volt a növekedés.",
+    "content_hu": "• **A behozatal bővülése:** Az EU 2025-ben 407 400 tonna fűszert importált az unión kívülről. Ez 2,9 százalékos emelkedés 2024-hez, és 51,1 százalékos növekedés 2015-höz viszonyítva.\n\n• **A legnagyobb beszállítók:** Kína adta az import 43 százalékát, Vietnam 13 százalékot, Brazília pedig 10 százalékot képviselt.\n\n• **A legkeresettebb fűszerek:** A behozatal élén a gyömbér állt 139 ezer tonnával, ezt követte a 125 900 tonna paprika és a 64 300 tonna bors.\n\n• **A fő származási országok:** A gyömbér 58, a paprika 73 százaléka Kínából érkezett; a bors legnagyobb beszállítója Vietnam volt, 64 százalékos részesedéssel.\n\n• **A további termékek és változások:** A kurkuma 20 800 tonnával a negyedik, a fahéj 17 900 tonnával az ötödik helyen végzett. A kurkuma behozatala 133, a gyömbéré 87, a paprikáé 57, a fahéjé 28, a borsé pedig 7 százalékkal nőtt 2015 óta.",
+    "title_ro": "Importurile de condimente ale UE au crescut cu 51% în zece ani",
+    "lead_ro": "În 2025, Uniunea Europeană a importat 407.400 de tone de condimente din afara blocului comunitar. Cantitatea a fost cu 2,9% mai mare decât în anul precedent și cu 51,1% peste nivelul din 2015.",
+    "content_ro": "• **Evoluția importurilor:** În 2025, UE a adus din țări din afara blocului 407.400 de tone de condimente. Volumul a crescut cu 2,9% față de 2024 și cu 51,1% comparativ cu 2015.\n\n• **Principalii furnizori:** China a reprezentat 43% din importuri, Vietnamul 13%, iar Brazilia 10%.\n\n• **Condimentele cel mai des importate:** Ghimbirul a ocupat primul loc, cu 139.000 de tone, urmat de boia, cu 125.900 de tone, și piper, cu 64.300 de tone.\n\n• **Țările de origine dominante:** China a furnizat 58% din ghimbir și 73% din boia, în timp ce Vietnamul a fost principala sursă de piper, cu o cotă de 64%.\n\n• **Alte produse și variații:** Curcuma s-a clasat pe locul al patrulea, cu 20.800 de tone, iar scorțișoara pe al cincilea, cu 17.900 de tone. Din 2015, importurile de curcuma au crescut cu 133%, cele de ghimbir cu 87%, de boia cu 57%, de scorțișoară cu 28% și de piper cu 7%.",
     "kep_kereses": {
-      "wiki": "Oroszország",
-      "wiki_en": "Russia"
+      "wiki": "Európai Unió",
+      "wiki_en": "European Union"
     },
-    "importance_score": 33.0,
+    "importance_score": 28.0,
     "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
