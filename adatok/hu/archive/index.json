@@ -31588,17 +31588,17 @@
   },
   "group_06fbe8968d": {
    "d": "2026-12-24",
-   "s": "enyhe-szeles-karacsonyra-keszulhetunk-havazas-nem-varhato-2026-12-25-07-20-42",
-   "t": 1798183242,
-   "h": "Enyhe, szeles karácsonyra készülhetünk, havazás nem várható",
+   "s": "napsuteses-reggel-utan-zaporok-johetnek-karacsony-elso-napjan-2026-12-25-09-00-40",
+   "t": 1798189240,
+   "h": "Napsütéses reggel után záporok jöhetnek karácsony első napján",
    "c": "Általános",
    "g": [
-    "idojaras",
     "karacsony",
-    "ho",
+    "idojaras",
+    "csapadek",
     "szel"
    ],
-   "n": 5
+   "n": 7
   },
   "group_e9448c31cd": {
    "d": "2026-12-24",
@@ -31630,17 +31630,18 @@
   },
   "group_b13f451e3b": {
    "d": "2026-12-24",
-   "s": "unnepi-nyitvatartas-ugyeletek-es-kozlekedes-ezekre-kell-keszulni-karacsonykor-2026-12-24-14-57-33",
-   "t": 1798124253,
-   "h": "Ünnepi nyitvatartás, ügyeletek és közlekedés: ezekre kell készülni karácsonykor",
+   "s": "karacsonyi-kozlekedes-es-ugyelet-hevesben-is-valtozik-a-megszokott-rend-2026-12-25-08-10-37",
+   "t": 1798186237,
+   "h": "Karácsonyi közlekedés és ügyelet: Hevesben is változik a megszokott rend",
    "c": "Általános",
    "g": [
     "karacsony",
-    "unnepi-nyitvatartas",
+    "unnepi-menetrend",
     "ugyelet",
-    "kozlekedes"
+    "vasuti-kozlekedes",
+    "heves-varmegye"
    ],
-   "n": 2
+   "n": 3
   },
   "group_f023a209a2": {
    "d": "2026-12-24",
@@ -32004,6 +32005,119 @@
     "cedric-doumbe",
     "boksz",
     "kiutes"
+   ],
+   "n": 2
+  },
+  "group_eca0f31a01": {
+   "d": "2026-12-25",
+   "s": "vizsgaljak-a-budapesti-korhazban-elhunyt-edesanya-ellatasat-2026-12-25-08-30-49",
+   "t": 1798187449,
+   "h": "Vizsgálják a budapesti kórházban elhunyt édesanya ellátását",
+   "c": "Általános",
+   "g": [
+    "egeszsegugy",
+    "betegellatas",
+    "bajcsy-zsilinszky-korhaz",
+    "vizsgalat"
+   ],
+   "n": 6
+  },
+  "group_d689ada0de": {
+   "d": "2026-12-25",
+   "s": "ritka-szuperhold-ragyogott-szenteste-2026-12-25-08-11-54",
+   "t": 1798186314,
+   "h": "Ritka szuperhold ragyogott szenteste",
+   "c": "Általános",
+   "g": [
+    "szuperhold",
+    "hold",
+    "csillagaszat",
+    "karacsony"
+   ],
+   "n": 3
+  },
+  "group_4932d984e3": {
+   "d": "2026-12-25",
+   "s": "halalos-tuz-es-baleset-is-tortent-december-24-en-2026-12-25-08-58-07",
+   "t": 1798189087,
+   "h": "Halálos tűz és baleset is történt december 24-én",
+   "c": "Általános",
+   "g": [
+    "katasztrofavedelem",
+    "tuzoltas",
+    "lakastuz",
+    "kozlekedesi-baleset"
+   ],
+   "n": 2
+  },
+  "group_359a8990e2": {
+   "d": "2026-12-25",
+   "s": "europai-vezetok-es-a-nato-is-udvozoltek-az-unnepi-tuzszunetet-2026-12-25-08-40-00",
+   "t": 1798188000,
+   "h": "Európai vezetők és a NATO is üdvözölték az ünnepi tűzszünetet",
+   "c": "Politika",
+   "g": [
+    "orosz-ukran-haboru",
+    "tuzszunet",
+    "nato",
+    "ukrajna"
+   ],
+   "n": 2
+  },
+  "group_91a4337de3": {
+   "d": "2026-12-25",
+   "s": "negy-egitest-rajzol-latvanyos-vonalat-az-egre-2026-12-25-09-03-00",
+   "t": 1798189380,
+   "h": "Négy égitest rajzol látványos vonalat az égre",
+   "c": "Általános",
+   "g": [
+    "mars",
+    "jupiter",
+    "regulus",
+    "hold",
+    "egyuttallas"
+   ],
+   "n": 2
+  },
+  "group_1e2819196e": {
+   "d": "2026-12-25",
+   "s": "karacsonykor-kozvetitette-eloben-otthoni-olvasasat-magyar-peter-2026-12-25-08-59-33",
+   "t": 1798189173,
+   "h": "Karácsonykor közvetítette élőben otthoni olvasását Magyar Péter",
+   "c": "Politika",
+   "g": [
+    "magyar-peter",
+    "karacsony",
+    "elo-kozvetites",
+    "kormanyzati-kommunikacio"
+   ],
+   "n": 2
+  },
+  "group_fadd362bac": {
+   "d": "2026-12-25",
+   "s": "karacsonyi-kandallozasrol-tett-kozze-videot-magyar-peter-2026-12-25-08-36-38",
+   "t": 1798187798,
+   "h": "Karácsonyi kandallózásról tett közzé videót Magyar Péter",
+   "c": "Politika",
+   "g": [
+    "magyar-peter",
+    "facebook",
+    "karacsony",
+    "kozossegi-media"
+   ],
+   "n": 2
+  },
+  "group_ccaa79b370": {
+   "d": "2026-12-25",
+   "s": "idos-no-halt-meg-egy-balatonfuzfoi-lakastuzben-2026-12-25-08-16-45",
+   "t": 1798186605,
+   "h": "Idős nő halt meg egy balatonfűzfői lakástűzben",
+   "c": "Általános",
+   "g": [
+    "balatonfuzfo",
+    "lakastuz",
+    "tuzoltok",
+    "karacsony"
    ],
    "n": 2
   }
@@ -35682,6 +35796,16 @@
   "valtozekony-ido-varhato-a-karacsonyi-hetvegen-2026-12-25-07-31-00": "group_f81c954b01",
   "karacsonyfakrol-var-fotokat-ket-megyei-hirportal-2026-12-25-07-25-35": "group_70f8ef3005",
   "karacsonykor-is-mersekelheto-a-kornyezeti-terheles-2026-12-25-07-10-00": "group_55af29f1c4",
-  "jake-pault-kiutotte-cedric-doumbe-2026-12-25-07-08-59": "group_b4a07797a2"
+  "jake-pault-kiutotte-cedric-doumbe-2026-12-25-07-08-59": "group_b4a07797a2",
+  "napsuteses-reggel-utan-zaporok-johetnek-karacsony-elso-napjan-2026-12-25-09-00-40": "group_06fbe8968d",
+  "vizsgaljak-a-budapesti-korhazban-elhunyt-edesanya-ellatasat-2026-12-25-08-30-49": "group_eca0f31a01",
+  "ritka-szuperhold-ragyogott-szenteste-2026-12-25-08-11-54": "group_d689ada0de",
+  "karacsonyi-kozlekedes-es-ugyelet-hevesben-is-valtozik-a-megszokott-rend-2026-12-25-08-10-37": "group_b13f451e3b",
+  "halalos-tuz-es-baleset-is-tortent-december-24-en-2026-12-25-08-58-07": "group_4932d984e3",
+  "europai-vezetok-es-a-nato-is-udvozoltek-az-unnepi-tuzszunetet-2026-12-25-08-40-00": "group_359a8990e2",
+  "negy-egitest-rajzol-latvanyos-vonalat-az-egre-2026-12-25-09-03-00": "group_91a4337de3",
+  "karacsonykor-kozvetitette-eloben-otthoni-olvasasat-magyar-peter-2026-12-25-08-59-33": "group_1e2819196e",
+  "karacsonyi-kandallozasrol-tett-kozze-videot-magyar-peter-2026-12-25-08-36-38": "group_fadd362bac",
+  "idos-no-halt-meg-egy-balatonfuzfoi-lakastuzben-2026-12-25-08-16-45": "group_ccaa79b370"
  }
 }
