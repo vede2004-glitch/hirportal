@@ -1814,49 +1814,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_4ef27405ba",
-    "tags": [
-      "magyar-peter",
-      "tenyi-istvan",
-      "karacsonyi-kozvetites",
-      "kozadatigenyles"
-    ],
-    "fingerprint": "2672e18eb8af24a34f53c207b36c5b89",
-    "synth_links": [
-      "https://index.hu/belfold/2026/12/25/magyar-peter-tenyi-istvan-kerdesek-beadvany-elozes/",
-      "https://www.vadhajtasok.hu/2026/12/25/allampolgari-bejelentes-erkezett-a-kormanyhoz-magyar-peter-karacsonyi-videoja-miatt"
-    ],
-    "category": "Politika",
-    "image": "https://kep.index.hu/1/0/7311/73113/731130/73113043_5385225_c56f02b467e7d7628c4dc8b45e2ebf38_wm.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Vadhajtások",
-        "title": "Állampolgári bejelentés érkezett a kormányhoz Magyar Péter karácsonyi videója miatt",
-        "link": "https://www.vadhajtasok.hu/2026/12/25/allampolgari-bejelentes-erkezett-a-kormanyhoz-magyar-peter-karacsonyi-videoja-miatt"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Állampolgári bejelentés érkezett a kormányhoz Magyar Péter karácsonyi videója miatt",
-        "link": "https://index.hu/belfold/2026/12/25/magyar-peter-tenyi-istvan-kerdesek-beadvany-elozes/"
-      }
-    ],
-    "published_at": 1798213593,
-    "title_hu": "Tényi István tizenegy kérdést intézett a kormányhoz Magyar Péter karácsonyi közvetítéséről",
-    "lead_hu": "Tényi István beadványban fordult a kormányhoz Magyar Péter december 25-i élő közvetítése kapcsán. A jogász tizenegy kérdést tett fel a műsor tartalmáról, technikai részleteiről és a háttérben látható tárgyakról.",
-    "content_hu": "• **Tizenegy kérdés** Tényi István az Alaptörvényben rögzített petíciós jogra, a közérdekű adatok megismerésének jogára és a közérdekű bejelentések szabályaira hivatkozva kérdezte a kormányt a december 25-i közvetítésről.\n\n• **A közvetítés jellege** A beadvány a hosszabb ünnepi bejelentkezés indokairól, valamint a kormányzati, pártpolitikai és személyes tartalmak elhatárolásáról is érdeklődik.\n\n• **Kellékek és technikai részletek** Tényi a közvetítésben látható vastag könyvről, a képkiesésekről és az ismétlődő mozgású karácsonyi díszről kért tájékoztatást.\n\n• **További felvetések** A kérdések között szerepel egy esetleges interaktív folytatás és táncprodukció, továbbá a kandallóban elégetett fa eredete, nedvességtartalma és az ezekkel kapcsolatos vizsgálatok ügye is.",
-    "kep_kereses": {
-      "wiki": "Magyar Péter (politikus)",
-      "wiki_en": "Péter Magyar"
-    },
-    "importance_score": 40.0,
-    "top_rank": 29,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_9fd075f7a9",
     "tags": [
       "zelenszkij",
@@ -1909,7 +1866,7 @@
       "wiki_en": "Volodymyr Zelenskyy"
     },
     "importance_score": 40.0,
-    "top_rank": 30,
+    "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1944,7 +1901,284 @@
     "lead_hu": "Retró karácsony: konzum szaloncukor, habkarika és a gyermekkor felejthetetlen illatai.",
     "content_hu": "Retró karácsony: konzum szaloncukor, habkarika és a gyermekkor felejthetetlen illatai.",
     "importance_score": 38.0,
+    "top_rank": 30,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_7fcbaeb063",
+    "tags": [
+      "ryanair",
+      "legikozlekedes",
+      "karacsony",
+      "jaratok"
+    ],
+    "fingerprint": "7b81d034a9a4e78c64ac0c214c9a858a",
+    "synth_links": [
+      "https://index.hu/kulfold/2026/12/25/ryanair-karacsony-szunet/",
+      "https://telex.hu/gazdasag/2026/12/25/ryanair-karacsony-december-25-szunet-jarat-nem-indul"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7035/70351/703513/70351343_5190209_24b85830d037e26594147d70b058cf99_wm.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "December 25-én egyetlen Ryanair-gép sem száll fel a világon",
+        "link": "https://telex.hu/gazdasag/2026/12/25/ryanair-karacsony-december-25-szunet-jarat-nem-indul"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Teljesen leáll a Ryanair, egyetlen repülőgépe sem száll fel december 25-én",
+        "link": "https://index.hu/kulfold/2026/12/25/ryanair-karacsony-szunet/"
+      }
+    ],
+    "published_at": 1798219591,
+    "title_hu": "Karácsony napján nem indít járatokat a Ryanair",
+    "lead_hu": "December 25-én a Ryanair egyetlen menetrend szerinti járatot sem közlekedtet, a forgalom december 26-án indul újra. A 2018 óta tartó gyakorlat a légitársaság valamennyi bázisára kiterjed.",
+    "content_hu": "• **December 25-i leállás** A Ryanair karácsony első napján nem indít menetrend szerinti járatokat; ez az év egyetlen ilyen napja a társaságnál.\n\n• **Visszatérés december 26-án** December 24-én még több ezer járat közlekedik, a forgalom pedig egy nap szünet után, 26-án folytatódik.\n\n• **A munkatársak ünnepe** A szünet lehetővé teszi, hogy a pilóták, a légiutas-kísérők és a földi kiszolgálás dolgozói családjukkal töltsék a karácsonyt. A december 25-i alacsonyabb utazási kereslet szintén szerepet játszhat a döntésben.\n\n• **Több bázist érint** A leállás a Ryanair ír, lengyel és máltai légitársaságaira, valamint azok bázisaira is vonatkozik, köztük a budapesti repülőtérre.",
+    "kep_kereses": {
+      "wiki": "Ryanair",
+      "wiki_en": "Ryanair"
+    },
+    "importance_score": 35.0,
     "top_rank": 31,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_79d9ac192a",
+    "tags": [
+      "havazas",
+      "feher-karacsony",
+      "kekesteto",
+      "matra",
+      "borzsony"
+    ],
+    "fingerprint": "0566d1d14e6408b79611b277312485ed",
+    "synth_links": [
+      "https://24.hu/belfold/2026/12/25/havazas-karacsony-hegy-kekesteto/",
+      "https://hvg.hu/itthon/20261225_idojaras-elorejelzes-havazas"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/kekes-e1798212598561-1024x576.png",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "HVG - Itthon",
+        "title": "Van, ahol mégis fehér a karácsony, hazánk legmagasabb pontjaira megérkezett a hó",
+        "link": "https://hvg.hu/itthon/20261225_idojaras-elorejelzes-havazas"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Van, ahol fehér a karácsony – havazott az ország legmagasabb pontjain",
+        "link": "https://24.hu/belfold/2026/12/25/havazas-karacsony-hegy-kekesteto/"
+      }
+    ],
+    "published_at": 1798217565,
+    "title_hu": "Hó borította be karácsonykor az ország legmagasabb hegycsúcsait",
+    "lead_hu": "December 24-én a magasabb hegyvidéki pontokon az esőt havas eső, illetve havazás váltotta fel. Bánkúton, Kékestetőn és a Nagy-Hideg-hegyen is hullott hó.",
+    "content_hu": "• **Havazás a hegycsúcsokon** December 24-én az országot elérő csapadék a magasabban fekvő területeken hó, illetve havas eső formájában hullott.\n\n• **Érintett helyszínek** Bánkúton, Kékestetőn és a Nagy-Hideg-hegyen is megjelent a hó.\n\n• **A magaslatokon kívül enyhébb volt az idő** A csapadékos időjárás ellenére az ország nagy részén eső esett, a hegycsúcsokon viszont fagypont körüli hőmérséklet tette lehetővé a havazást.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 35.0,
+    "top_rank": 32,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_6094337d81",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/afp__20261223__e3c343u__v1__highres__britainroyalschristmasking-e1798215808819-1024x576.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Károly király karácsonyi üzenete szerint meg kell őrizni az ember elsőbbségét a technológiával szemben",
+        "link": "https://24.hu/kulfold/2026/12/25/karoly-kiraly-karacsonyi-uzenet-technologia/"
+      },
+      {
+        "source": "Magyar Nemzet",
+        "title": "III. Károly király karácsonyi üzenetében az otthon személyes környezetének fontosságát hangsúlyozta a technológia térhódításával szemben",
+        "link": "https://magyarnemzet.hu/kulfold/2026/12/iii-karoly-kiraly-karacsonyi-uzeneteben-az-otthon-szemelyes-kornyezetenek-fontossagat-hangsulyozta-a-technologia-terhoditasaval-szemben?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798216392,
+    "title_hu": "Károly király karácsonyi üzenete szerint meg kell őrizni az ember elsőbbségét a technológiával szemben",
+    "lead_hu": "Először történt meg, hogy a karácsonyi beszédét a gloucestershire-i magánrezidenciáján, a Highgrove House-ban vették fel. The post Károly király karácsonyi üzenete szerint meg kell őrizni az ember els…",
+    "content_hu": "Először történt meg, hogy a karácsonyi beszédét a gloucestershire-i magánrezidenciáján, a Highgrove House-ban vették fel. The post Károly király karácsonyi üzenete szerint meg kell őrizni az ember elsőbbségét a technológiával szemben first appeared on 24.hu.",
+    "importance_score": 35.0,
+    "top_rank": 33,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_b811f135dd",
+    "tags": [
+      "karacsonyi-filmek",
+      "filmkviz",
+      "karacsony"
+    ],
+    "fingerprint": "5653efa943643e40b5d84036b9ced36c",
+    "synth_links": [
+      "https://femina.hu/vilagsztar/karacsonyi-filmek-kviz-jelenetkep-felismerese-teszt/",
+      "https://www.baon.hu/helyi-kozelet/2026/12/karacsonyi-film-kviz-bacs-kiskun?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.delmagyar.hu/helyi-kozelet/2026/12/karacsony-film-klasszikus-kviz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Kultúra",
+    "image": "https://femina.hu/neon/media/renditions/438/438172/74c34bff78fa5702.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Délmagyar (Csongrád)",
+        "title": "Igazi karácsonyifilm-rajongó vagy? Most kiderül, mennyire ismered a klasszikusokat!",
+        "link": "https://www.delmagyar.hu/helyi-kozelet/2026/12/karacsony-film-klasszikus-kviz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "BAON (Bács-Kiskun)",
+        "title": "Karácsonyi-film rajongó vagy? Teszteld magad kvízünkkel",
+        "link": "https://www.baon.hu/helyi-kozelet/2026/12/karacsonyi-film-kviz-bacs-kiskun?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798215300,
+    "title_hu": "Karácsonyi filmekről szóló kvízzel teheted próbára a tudásodat",
+    "lead_hu": "A karácsonyi filmek kedvelői egy kvízben tesztelhetik, mennyire ismerik az ünnep népszerű alkotásait. A feladvány könnyebb és nagyobb filmes jártasságot igénylő kérdéseket is tartalmaz.",
+    "content_hu": "• **Ünnepi filmek a középpontban** A kvíz a legismertebb karácsonyi filmekhez kapcsolódó kérdésekkel várja a kitöltőket.\n\n• **Különböző nehézségű kérdések** A feladatok között egyszerűbbek és a filmrajongóknak is kihívást jelentők egyaránt szerepelnek.\n\n• **Tudáspróba az olvasóknak** A résztvevők a feladványok megválaszolásával mérhetik fel, mennyire emlékeznek az ünnepi filmklasszikusokra.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 35.0,
+    "top_rank": 34,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_4ef27405ba",
+    "tags": [
+      "magyar-peter",
+      "tenyi-istvan",
+      "karacsonyi-kozvetites",
+      "kozadatigenyles"
+    ],
+    "fingerprint": "2672e18eb8af24a34f53c207b36c5b89",
+    "synth_links": [
+      "https://index.hu/belfold/2026/12/25/magyar-peter-tenyi-istvan-kerdesek-beadvany-elozes/",
+      "https://www.vadhajtasok.hu/2026/12/25/allampolgari-bejelentes-erkezett-a-kormanyhoz-magyar-peter-karacsonyi-videoja-miatt"
+    ],
+    "category": "Politika",
+    "image": "https://kep.index.hu/1/0/7311/73113/731130/73113043_5385225_c56f02b467e7d7628c4dc8b45e2ebf38_wm.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Vadhajtások",
+        "title": "Állampolgári bejelentés érkezett a kormányhoz Magyar Péter karácsonyi videója miatt",
+        "link": "https://www.vadhajtasok.hu/2026/12/25/allampolgari-bejelentes-erkezett-a-kormanyhoz-magyar-peter-karacsonyi-videoja-miatt"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Állampolgári bejelentés érkezett a kormányhoz Magyar Péter karácsonyi videója miatt",
+        "link": "https://index.hu/belfold/2026/12/25/magyar-peter-tenyi-istvan-kerdesek-beadvany-elozes/"
+      }
+    ],
+    "published_at": 1798213593,
+    "title_hu": "Tényi István tizenegy kérdést intézett a kormányhoz Magyar Péter karácsonyi közvetítéséről",
+    "lead_hu": "Tényi István beadványban fordult a kormányhoz Magyar Péter december 25-i élő közvetítése kapcsán. A jogász tizenegy kérdést tett fel a műsor tartalmáról, technikai részleteiről és a háttérben látható tárgyakról.",
+    "content_hu": "• **Tizenegy kérdés** Tényi István az Alaptörvényben rögzített petíciós jogra, a közérdekű adatok megismerésének jogára és a közérdekű bejelentések szabályaira hivatkozva kérdezte a kormányt a december 25-i közvetítésről.\n\n• **A közvetítés jellege** A beadvány a hosszabb ünnepi bejelentkezés indokairól, valamint a kormányzati, pártpolitikai és személyes tartalmak elhatárolásáról is érdeklődik.\n\n• **Kellékek és technikai részletek** Tényi a közvetítésben látható vastag könyvről, a képkiesésekről és az ismétlődő mozgású karácsonyi díszről kért tájékoztatást.\n\n• **További felvetések** A kérdések között szerepel egy esetleges interaktív folytatás és táncprodukció, továbbá a kandallóban elégetett fa eredete, nedvességtartalma és az ezekkel kapcsolatos vizsgálatok ügye is.",
+    "kep_kereses": {
+      "wiki": "Magyar Péter (politikus)",
+      "wiki_en": "Péter Magyar"
+    },
+    "importance_score": 33.0,
+    "top_rank": 35,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_c5eb803157",
+    "tags": [
+      "xiv-leo-papa",
+      "karacsony",
+      "vatikan",
+      "emberi-meltosag",
+      "mesterseges-intelligencia"
+    ],
+    "fingerprint": "4c541437f9f09111b5c025789ad05c82",
+    "synth_links": [
+      "https://hang.hu/kulfold/xiv-leo-papa-semmibe-vesszuk-a-masik-meltosagat-194918",
+      "https://hirtv.origo.hu/hirtvkulfold/2026/12/xiv-leo-papa-karacsony-bazilika"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.hirtv.hu/2026/12/-H5yBIFLEaNu-LUiHZDbng_ZQGwQFSPdjad0alglKF8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8yNS84MGU5ZmUxMjg5MDk3NWY4ZWYyNWQyMmQ3ODRmMTUzMTUxMGEyMmM4MDdlZTRhNTIzMjQzZWE1ZmZhZGEyYjVk.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Hír TV",
+        "title": "XIV. Leó pápa: Az élet útja a szeretetben, alázatban és adományban rejlik",
+        "link": "https://hirtv.origo.hu/hirtvkulfold/2026/12/xiv-leo-papa-karacsony-bazilika"
+      },
+      {
+        "source": "Magyar Hang",
+        "title": "XIV. Leó pápa: Semmibe vesszük a másik méltóságát",
+        "link": "https://hang.hu/kulfold/xiv-leo-papa-semmibe-vesszuk-a-masik-meltosagat-194918"
+      }
+    ],
+    "published_at": 1798204332,
+    "title_hu": "XIV. Leó pápa karácsonyi miséjén az emberi méltóság és a béke fontosságáról beszélt",
+    "lead_hu": "XIV. Leó pápa a Szent Péter-bazilikában tartott karácsonyi miséjén a szeretet, az alázat és az emberi méltóság jelentőségét hangsúlyozta. Beszélt a háborúk, az igazságtalanságok és a mesterséges intelligencia jelentette kihívásokról is, majd a karácsonyi béke megerősödéséért imádkozott.",
+    "content_hu": "• **Az emberi méltóság tisztelete** XIV. Leó szerint a háborúk, a szegényeket sújtó igazságtalanságok és a kiszolgáltatottakkal szembeni erőszak összefügg azzal, hogy az emberek nem ismerik fel egymásban az embert.\n\n• **A technológia és a hatalom kockázatai** A pápa figyelmeztetett a mesterséges intelligencia veszélyeire, és bírálta az emberek ellenőrzésére irányuló gazdasági törekvéseket.\n\n• **Szeretet és alázat** A Szent Péter-bazilikában bemutatott misén a pápa a betlehemi pásztorok példáját idézte, és az emberi élet törékenységére hívta fel a figyelmet.\n\n• **Karácsonyi béke** Beszéde végén XIV. Leó azt kívánta, hogy erősödjön meg a béke a világban.",
+    "kep_kereses": {
+      "wiki": "XIV. Leó pápa",
+      "wiki_en": "Pope Leo XIV"
+    },
+    "importance_score": 33.0,
+    "top_rank": 36,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_f37cf2bd48",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://cdn.hirtv.hu/2026/12/cr-uQGzCgh42gbxsjMY6t_3KYZh9i-iaDrCW9aB_lfg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8yNS80NGNmZjMxY2E4MmM1Y2RmMGFjZmRiZDdlNDEyMzQ4ODFlYzFkY2ExZDVhZjVkMDIzNjY2MmFkNDY1NTI2MDBh.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Hír TV",
+        "title": "Pálfalvi Milán: Hazugsággal nyert választást Magyar Péter",
+        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/valasztas-magyar-peter-palfalvi-milan"
+      },
+      {
+        "source": "ZAOL (Zala)",
+        "title": "Cuki jövevény Zalaegerszegen: egyelőre őt óvják, de hamarosan ő vigyáz majd mindenki másra (+ videó)",
+        "link": "https://www.zaol.hu/helyi-kozelet/2026/12/szurikata-uj-lako-csacsi-hegyi-allatsimogato?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798203500,
+    "title_hu": "Pálfalvi Milán: Hazugsággal nyert választást Magyar Péter",
+    "lead_hu": "A politológus szerint a Zsolti bácsi-ügy hozzájárult ahhoz, hogy a nemzeti kormányt leváltsák....",
+    "content_hu": "A politológus szerint a Zsolti bácsi-ügy hozzájárult ahhoz, hogy a nemzeti kormányt leváltsák.",
+    "importance_score": 33.0,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1993,315 +2227,8 @@
       "wiki": "NASA",
       "wiki_en": "NASA"
     },
-    "importance_score": 38.0,
-    "top_rank": 32,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_7fcbaeb063",
-    "tags": [
-      "ryanair",
-      "legikozlekedes",
-      "karacsony",
-      "jaratok"
-    ],
-    "fingerprint": "7b81d034a9a4e78c64ac0c214c9a858a",
-    "synth_links": [
-      "https://index.hu/kulfold/2026/12/25/ryanair-karacsony-szunet/",
-      "https://telex.hu/gazdasag/2026/12/25/ryanair-karacsony-december-25-szunet-jarat-nem-indul"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7035/70351/703513/70351343_5190209_24b85830d037e26594147d70b058cf99_wm.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "December 25-én egyetlen Ryanair-gép sem száll fel a világon",
-        "link": "https://telex.hu/gazdasag/2026/12/25/ryanair-karacsony-december-25-szunet-jarat-nem-indul"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Teljesen leáll a Ryanair, egyetlen repülőgépe sem száll fel december 25-én",
-        "link": "https://index.hu/kulfold/2026/12/25/ryanair-karacsony-szunet/"
-      }
-    ],
-    "published_at": 1798219591,
-    "title_hu": "Karácsony napján nem indít járatokat a Ryanair",
-    "lead_hu": "December 25-én a Ryanair egyetlen menetrend szerinti járatot sem közlekedtet, a forgalom december 26-án indul újra. A 2018 óta tartó gyakorlat a légitársaság valamennyi bázisára kiterjed.",
-    "content_hu": "• **December 25-i leállás** A Ryanair karácsony első napján nem indít menetrend szerinti járatokat; ez az év egyetlen ilyen napja a társaságnál.\n\n• **Visszatérés december 26-án** December 24-én még több ezer járat közlekedik, a forgalom pedig egy nap szünet után, 26-án folytatódik.\n\n• **A munkatársak ünnepe** A szünet lehetővé teszi, hogy a pilóták, a légiutas-kísérők és a földi kiszolgálás dolgozói családjukkal töltsék a karácsonyt. A december 25-i alacsonyabb utazási kereslet szintén szerepet játszhat a döntésben.\n\n• **Több bázist érint** A leállás a Ryanair ír, lengyel és máltai légitársaságaira, valamint azok bázisaira is vonatkozik, köztük a budapesti repülőtérre.",
-    "kep_kereses": {
-      "wiki": "Ryanair",
-      "wiki_en": "Ryanair"
-    },
-    "importance_score": 35.0,
-    "top_rank": 33,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_79d9ac192a",
-    "tags": [
-      "havazas",
-      "feher-karacsony",
-      "kekesteto",
-      "matra",
-      "borzsony"
-    ],
-    "fingerprint": "0566d1d14e6408b79611b277312485ed",
-    "synth_links": [
-      "https://24.hu/belfold/2026/12/25/havazas-karacsony-hegy-kekesteto/",
-      "https://hvg.hu/itthon/20261225_idojaras-elorejelzes-havazas"
-    ],
-    "category": "Általános",
-    "image": "https://s.24.hu/app/uploads/2026/12/kekes-e1798212598561-1024x576.png",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "HVG - Itthon",
-        "title": "Van, ahol mégis fehér a karácsony, hazánk legmagasabb pontjaira megérkezett a hó",
-        "link": "https://hvg.hu/itthon/20261225_idojaras-elorejelzes-havazas"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Van, ahol fehér a karácsony – havazott az ország legmagasabb pontjain",
-        "link": "https://24.hu/belfold/2026/12/25/havazas-karacsony-hegy-kekesteto/"
-      }
-    ],
-    "published_at": 1798217565,
-    "title_hu": "Hó borította be karácsonykor az ország legmagasabb hegycsúcsait",
-    "lead_hu": "December 24-én a magasabb hegyvidéki pontokon az esőt havas eső, illetve havazás váltotta fel. Bánkúton, Kékestetőn és a Nagy-Hideg-hegyen is hullott hó.",
-    "content_hu": "• **Havazás a hegycsúcsokon** December 24-én az országot elérő csapadék a magasabban fekvő területeken hó, illetve havas eső formájában hullott.\n\n• **Érintett helyszínek** Bánkúton, Kékestetőn és a Nagy-Hideg-hegyen is megjelent a hó.\n\n• **A magaslatokon kívül enyhébb volt az idő** A csapadékos időjárás ellenére az ország nagy részén eső esett, a hegycsúcsokon viszont fagypont körüli hőmérséklet tette lehetővé a havazást.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 35.0,
-    "top_rank": 34,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_6094337d81",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.24.hu/app/uploads/2026/12/afp__20261223__e3c343u__v1__highres__britainroyalschristmasking-e1798215808819-1024x576.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Károly király karácsonyi üzenete szerint meg kell őrizni az ember elsőbbségét a technológiával szemben",
-        "link": "https://24.hu/kulfold/2026/12/25/karoly-kiraly-karacsonyi-uzenet-technologia/"
-      },
-      {
-        "source": "Magyar Nemzet",
-        "title": "III. Károly király karácsonyi üzenetében az otthon személyes környezetének fontosságát hangsúlyozta a technológia térhódításával szemben",
-        "link": "https://magyarnemzet.hu/kulfold/2026/12/iii-karoly-kiraly-karacsonyi-uzeneteben-az-otthon-szemelyes-kornyezetenek-fontossagat-hangsulyozta-a-technologia-terhoditasaval-szemben?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798216392,
-    "title_hu": "Károly király karácsonyi üzenete szerint meg kell őrizni az ember elsőbbségét a technológiával szemben",
-    "lead_hu": "Először történt meg, hogy a karácsonyi beszédét a gloucestershire-i magánrezidenciáján, a Highgrove House-ban vették fel. The post Károly király karácsonyi üzenete szerint meg kell őrizni az ember els…",
-    "content_hu": "Először történt meg, hogy a karácsonyi beszédét a gloucestershire-i magánrezidenciáján, a Highgrove House-ban vették fel. The post Károly király karácsonyi üzenete szerint meg kell őrizni az ember elsőbbségét a technológiával szemben first appeared on 24.hu.",
-    "importance_score": 35.0,
-    "top_rank": 35,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_b811f135dd",
-    "tags": [
-      "karacsonyi-filmek",
-      "filmkviz",
-      "karacsony"
-    ],
-    "fingerprint": "5653efa943643e40b5d84036b9ced36c",
-    "synth_links": [
-      "https://femina.hu/vilagsztar/karacsonyi-filmek-kviz-jelenetkep-felismerese-teszt/",
-      "https://www.baon.hu/helyi-kozelet/2026/12/karacsonyi-film-kviz-bacs-kiskun?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.delmagyar.hu/helyi-kozelet/2026/12/karacsony-film-klasszikus-kviz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Kultúra",
-    "image": "https://femina.hu/neon/media/renditions/438/438172/74c34bff78fa5702.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Délmagyar (Csongrád)",
-        "title": "Igazi karácsonyifilm-rajongó vagy? Most kiderül, mennyire ismered a klasszikusokat!",
-        "link": "https://www.delmagyar.hu/helyi-kozelet/2026/12/karacsony-film-klasszikus-kviz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "BAON (Bács-Kiskun)",
-        "title": "Karácsonyi-film rajongó vagy? Teszteld magad kvízünkkel",
-        "link": "https://www.baon.hu/helyi-kozelet/2026/12/karacsonyi-film-kviz-bacs-kiskun?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798215300,
-    "title_hu": "Karácsonyi filmekről szóló kvízzel teheted próbára a tudásodat",
-    "lead_hu": "A karácsonyi filmek kedvelői egy kvízben tesztelhetik, mennyire ismerik az ünnep népszerű alkotásait. A feladvány könnyebb és nagyobb filmes jártasságot igénylő kérdéseket is tartalmaz.",
-    "content_hu": "• **Ünnepi filmek a középpontban** A kvíz a legismertebb karácsonyi filmekhez kapcsolódó kérdésekkel várja a kitöltőket.\n\n• **Különböző nehézségű kérdések** A feladatok között egyszerűbbek és a filmrajongóknak is kihívást jelentők egyaránt szerepelnek.\n\n• **Tudáspróba az olvasóknak** A résztvevők a feladványok megválaszolásával mérhetik fel, mennyire emlékeznek az ünnepi filmklasszikusokra.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 35.0,
-    "top_rank": 36,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_0c965f5bc0",
-    "tags": [
-      "szoboszlai-dominik",
-      "liverpool",
-      "tottenham",
-      "premier-league"
-    ],
-    "fingerprint": "68ead60bb3a288db81590f8beb2475d3",
-    "synth_links": [
-      "https://24.hu/sport/foci/2026/12/25/andoni-iraola-szoboszlai-dominik-sokoldalusag/",
-      "https://telex.hu/sport/2026/12/25/iraola-szoboszlai-jobbhatved-szerepe-sokoldalu-jatekos"
-    ],
-    "category": "Sport",
-    "image": "https://assets.telex.hu/images/20261225/1798212888-temp-tocga36e8b8sefhpkbn_cimlap-normal.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Iraola imádja az olyan sokoldalú futballistákat, mint Szoboszlai",
-        "link": "https://24.hu/sport/foci/2026/12/25/andoni-iraola-szoboszlai-dominik-sokoldalusag/"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "A Liverpool edzője szerint Szoboszlai értékét igazolta az, hogy legutóbb jobbhátvédként játszatta",
-        "link": "https://telex.hu/sport/2026/12/25/iraola-szoboszlai-jobbhatved-szerepe-sokoldalu-jatekos"
-      }
-    ],
-    "published_at": 1798213514,
-    "title_hu": "Iraola szerint Szoboszlai sokoldalúsága növeli a csapat értékét",
-    "lead_hu": "A Liverpool Tottenham elleni, 2–1-es győzelmén Szoboszlai Dominik jobbhátvédként és csapatkapitányként szerepelt. Andoni Iraola szerint a posztváltás nem a magyar középpályás teljesítményével kapcsolatos elégedetlenségből fakadt.",
-    "content_hu": "• **Jobbhátvédként játszott** Szoboszlai a Premier League 16. fordulójában rendezett Tottenham elleni találkozón, miután Virgil van Dijk sérülés miatt hiányzott; a Liverpool 2–1-re nyert.\n\n• **Iraola nagyra értékeli a sokoldalúságát**: elmondása szerint Szoboszlai középpályásként is képes megfelelni az elvárásoknak, és több poszton bevethető játékosként még hasznosabb a csapat számára.\n\n• **Több szerepkörben is pályára lépett**: játszott már a széleken, nyolcas és tízes pozícióban, valamint jobbhátvédként is. Iraola szerint az ilyen játékosok sérülések, betegségek vagy eltiltások idején különösen sokat segítenek a keret összeállításában.\n\n• **A kezdőcsapatról a mérkőzés napján értesülnek a játékosok** – közölte Iraola, hozzátéve, hogy Szoboszlai nem kap különleges bánásmódot.",
-    "kep_kereses": {
-      "wiki": "Szoboszlai Dominik",
-      "wiki_en": "Dominik Szoboszlai"
-    },
-    "importance_score": 35.0,
-    "top_rank": 37,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_06eefece11",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7310/73108/731087/73108707_fe30ff82467a8aa67c96ea46d3c8ecc0_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "„Én kinek örüljek?” – Fodor Zsóka elárulta, miért utálja a karácsonyt",
-        "link": "https://index.hu/mindekozben/poszt/2026/12/25/fodor-zsoka-karacsony-nem-szereti/"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "„Én kinek örüljek?” – Fodor Zsóka elárulta, miért nem szereti a karácsonyt",
-        "link": "https://index.hu/fomo/2026/12/25/fodor-zsoka-karacsony-szilveszter-unnepek-baratok-kozt-rtl/"
-      }
-    ],
-    "published_at": 1798213443,
-    "title_hu": "„Én kinek örüljek?” – Fodor Zsóka elárulta, miért utálja a karácsonyt",
-    "lead_hu": "",
-    "content_hu": "",
-    "importance_score": 35.0,
+    "importance_score": 33.0,
     "top_rank": 38,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_c5eb803157",
-    "tags": [
-      "xiv-leo-papa",
-      "karacsony",
-      "vatikan",
-      "emberi-meltosag",
-      "mesterseges-intelligencia"
-    ],
-    "fingerprint": "4c541437f9f09111b5c025789ad05c82",
-    "synth_links": [
-      "https://hang.hu/kulfold/xiv-leo-papa-semmibe-vesszuk-a-masik-meltosagat-194918",
-      "https://hirtv.origo.hu/hirtvkulfold/2026/12/xiv-leo-papa-karacsony-bazilika"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.hirtv.hu/2026/12/-H5yBIFLEaNu-LUiHZDbng_ZQGwQFSPdjad0alglKF8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8yNS84MGU5ZmUxMjg5MDk3NWY4ZWYyNWQyMmQ3ODRmMTUzMTUxMGEyMmM4MDdlZTRhNTIzMjQzZWE1ZmZhZGEyYjVk.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Hír TV",
-        "title": "XIV. Leó pápa: Az élet útja a szeretetben, alázatban és adományban rejlik",
-        "link": "https://hirtv.origo.hu/hirtvkulfold/2026/12/xiv-leo-papa-karacsony-bazilika"
-      },
-      {
-        "source": "Magyar Hang",
-        "title": "XIV. Leó pápa: Semmibe vesszük a másik méltóságát",
-        "link": "https://hang.hu/kulfold/xiv-leo-papa-semmibe-vesszuk-a-masik-meltosagat-194918"
-      }
-    ],
-    "published_at": 1798204332,
-    "title_hu": "XIV. Leó pápa karácsonyi miséjén az emberi méltóság és a béke fontosságáról beszélt",
-    "lead_hu": "XIV. Leó pápa a Szent Péter-bazilikában tartott karácsonyi miséjén a szeretet, az alázat és az emberi méltóság jelentőségét hangsúlyozta. Beszélt a háborúk, az igazságtalanságok és a mesterséges intelligencia jelentette kihívásokról is, majd a karácsonyi béke megerősödéséért imádkozott.",
-    "content_hu": "• **Az emberi méltóság tisztelete** XIV. Leó szerint a háborúk, a szegényeket sújtó igazságtalanságok és a kiszolgáltatottakkal szembeni erőszak összefügg azzal, hogy az emberek nem ismerik fel egymásban az embert.\n\n• **A technológia és a hatalom kockázatai** A pápa figyelmeztetett a mesterséges intelligencia veszélyeire, és bírálta az emberek ellenőrzésére irányuló gazdasági törekvéseket.\n\n• **Szeretet és alázat** A Szent Péter-bazilikában bemutatott misén a pápa a betlehemi pásztorok példáját idézte, és az emberi élet törékenységére hívta fel a figyelmet.\n\n• **Karácsonyi béke** Beszéde végén XIV. Leó azt kívánta, hogy erősödjön meg a béke a világban.",
-    "kep_kereses": {
-      "wiki": "XIV. Leó pápa",
-      "wiki_en": "Pope Leo XIV"
-    },
-    "importance_score": 33.0,
-    "top_rank": 39,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_f37cf2bd48",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.hirtv.hu/2026/12/cr-uQGzCgh42gbxsjMY6t_3KYZh9i-iaDrCW9aB_lfg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8yNS80NGNmZjMxY2E4MmM1Y2RmMGFjZmRiZDdlNDEyMzQ4ODFlYzFkY2ExZDVhZjVkMDIzNjY2MmFkNDY1NTI2MDBh.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Hír TV",
-        "title": "Pálfalvi Milán: Hazugsággal nyert választást Magyar Péter",
-        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/valasztas-magyar-peter-palfalvi-milan"
-      },
-      {
-        "source": "ZAOL (Zala)",
-        "title": "Cuki jövevény Zalaegerszegen: egyelőre őt óvják, de hamarosan ő vigyáz majd mindenki másra (+ videó)",
-        "link": "https://www.zaol.hu/helyi-kozelet/2026/12/szurikata-uj-lako-csacsi-hegyi-allatsimogato?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798203500,
-    "title_hu": "Pálfalvi Milán: Hazugsággal nyert választást Magyar Péter",
-    "lead_hu": "A politológus szerint a Zsolti bácsi-ügy hozzájárult ahhoz, hogy a nemzeti kormányt leváltsák....",
-    "content_hu": "A politológus szerint a Zsolti bácsi-ügy hozzájárult ahhoz, hogy a nemzeti kormányt leváltsák.",
-    "importance_score": 33.0,
-    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2350,7 +2277,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 41,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2399,7 +2326,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 42,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2450,7 +2377,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 43,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2500,7 +2427,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 44,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2535,7 +2462,7 @@
     "lead_hu": "Egykor szigorú tilalmak és különös hiedelmek övezték december 25-ét.",
     "content_hu": "Egykor szigorú tilalmak és különös hiedelmek övezték december 25-ét.",
     "importance_score": 33.0,
-    "top_rank": 45,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2570,7 +2497,7 @@
     "lead_hu": "A betlehemi történet szereplőinek példáján keresztül beszél a hitről, a szeretetről és az ember személyes küldetéséről....",
     "content_hu": "A betlehemi történet szereplőinek példáján keresztül beszél a hitről, a szeretetről és az ember személyes küldetéséről.",
     "importance_score": 33.0,
-    "top_rank": 46,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2619,7 +2546,7 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 33.0,
-    "top_rank": 47,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2668,7 +2595,7 @@
       "wiki_en": "Csengele"
     },
     "importance_score": 33.0,
-    "top_rank": 48,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2703,7 +2630,7 @@
     "lead_hu": "Sébe és Körmendre is ellátogatnak...",
     "content_hu": "Sébe és Körmendre is ellátogatnak",
     "importance_score": 30.0,
-    "top_rank": 49,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2738,7 +2665,7 @@
     "lead_hu": "Tűzifa is égett.",
     "content_hu": "Tűzifa is égett.",
     "importance_score": 30.0,
-    "top_rank": 50,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2783,7 +2710,7 @@
     "lead_hu": "Pénteken Zala, Fejér és Veszprém térségében is többnyire felhős idő várható, esőre nem kell számítani. Az északnyugati, északi szél napközben többfelé megélénkülhet, helyenként erős széllökésekkel.",
     "content_hu": "• **Felhős, száraz idő várható** pénteken mindhárom vármegyében a Köpönyeg előrejelzése szerint.\n\n• **A reggeli hőmérséklet térségenként eltér**: Zalában 2–4, Veszprémben 4–5, Fejérben körülbelül 5 fok lehet. Délután Zalában 6–9, Veszprémben 6–8, Fejérben pedig 8 fokig emelkedhet a hőmérséklet.\n\n• **Élénkülő északnyugati, északi szélre kell készülni** délelőttől délutánig; egyes helyeken erős széllökések is előfordulhatnak.",
     "importance_score": 30.0,
-    "top_rank": 51,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2818,6 +2745,79 @@
     "lead_hu": "Az érintett útszakaszon irányítás mellett halad a forgalom.",
     "content_hu": "Az érintett útszakaszon irányítás mellett halad a forgalom.",
     "importance_score": 30.0,
+    "top_rank": 50,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_0c965f5bc0",
+    "tags": [
+      "szoboszlai-dominik",
+      "liverpool",
+      "tottenham",
+      "premier-league"
+    ],
+    "fingerprint": "68ead60bb3a288db81590f8beb2475d3",
+    "synth_links": [
+      "https://24.hu/sport/foci/2026/12/25/andoni-iraola-szoboszlai-dominik-sokoldalusag/",
+      "https://telex.hu/sport/2026/12/25/iraola-szoboszlai-jobbhatved-szerepe-sokoldalu-jatekos"
+    ],
+    "category": "Sport",
+    "image": "https://assets.telex.hu/images/20261225/1798212888-temp-tocga36e8b8sefhpkbn_cimlap-normal.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Iraola imádja az olyan sokoldalú futballistákat, mint Szoboszlai",
+        "link": "https://24.hu/sport/foci/2026/12/25/andoni-iraola-szoboszlai-dominik-sokoldalusag/"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "A Liverpool edzője szerint Szoboszlai értékét igazolta az, hogy legutóbb jobbhátvédként játszatta",
+        "link": "https://telex.hu/sport/2026/12/25/iraola-szoboszlai-jobbhatved-szerepe-sokoldalu-jatekos"
+      }
+    ],
+    "published_at": 1798213514,
+    "title_hu": "Iraola szerint Szoboszlai sokoldalúsága növeli a csapat értékét",
+    "lead_hu": "A Liverpool Tottenham elleni, 2–1-es győzelmén Szoboszlai Dominik jobbhátvédként és csapatkapitányként szerepelt. Andoni Iraola szerint a posztváltás nem a magyar középpályás teljesítményével kapcsolatos elégedetlenségből fakadt.",
+    "content_hu": "• **Jobbhátvédként játszott** Szoboszlai a Premier League 16. fordulójában rendezett Tottenham elleni találkozón, miután Virgil van Dijk sérülés miatt hiányzott; a Liverpool 2–1-re nyert.\n\n• **Iraola nagyra értékeli a sokoldalúságát**: elmondása szerint Szoboszlai középpályásként is képes megfelelni az elvárásoknak, és több poszton bevethető játékosként még hasznosabb a csapat számára.\n\n• **Több szerepkörben is pályára lépett**: játszott már a széleken, nyolcas és tízes pozícióban, valamint jobbhátvédként is. Iraola szerint az ilyen játékosok sérülések, betegségek vagy eltiltások idején különösen sokat segítenek a keret összeállításában.\n\n• **A kezdőcsapatról a mérkőzés napján értesülnek a játékosok** – közölte Iraola, hozzátéve, hogy Szoboszlai nem kap különleges bánásmódot.",
+    "kep_kereses": {
+      "wiki": "Szoboszlai Dominik",
+      "wiki_en": "Dominik Szoboszlai"
+    },
+    "importance_score": 28.0,
+    "top_rank": 51,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_06eefece11",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7310/73108/731087/73108707_fe30ff82467a8aa67c96ea46d3c8ecc0_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "„Én kinek örüljek?” – Fodor Zsóka elárulta, miért utálja a karácsonyt",
+        "link": "https://index.hu/mindekozben/poszt/2026/12/25/fodor-zsoka-karacsony-nem-szereti/"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "„Én kinek örüljek?” – Fodor Zsóka elárulta, miért nem szereti a karácsonyt",
+        "link": "https://index.hu/fomo/2026/12/25/fodor-zsoka-karacsony-szilveszter-unnepek-baratok-kozt-rtl/"
+      }
+    ],
+    "published_at": 1798213443,
+    "title_hu": "„Én kinek örüljek?” – Fodor Zsóka elárulta, miért utálja a karácsonyt",
+    "lead_hu": "",
+    "content_hu": "",
+    "importance_score": 28.0,
     "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
@@ -3378,49 +3378,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_f620fb50dd",
-    "tags": [
-      "toth-gabi",
-      "papp-mate-bence",
-      "karacsony",
-      "celeb"
-    ],
-    "fingerprint": "82e7eb1fd676f9e73ce4b92e2b215a06",
-    "synth_links": [
-      "https://femina.hu/hazai_sztar/karacsonyi-foto-enekesno-parja/",
-      "https://index.hu/mindekozben/poszt/2026/12/25/toth-gabi-papp-mate-bence-karacsony-kozos-foto/"
-    ],
-    "category": "Bulvár",
-    "image": "https://femina.hu/neon/media/renditions/442/442245/3498c5a3ee0470d1.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Tóth Gabi ünnepi fotója nagy meglepetést okozott, velük karácsonyozik az énekesnő",
-        "link": "https://index.hu/mindekozben/poszt/2026/12/25/toth-gabi-papp-mate-bence-karacsony-kozos-foto/"
-      },
-      {
-        "source": "Femina",
-        "title": "Minden híresztelés ellenére együtt ünnepeltek: karácsonyi fotót posztolt róla az énekesnő",
-        "link": "https://femina.hu/hazai_sztar/karacsonyi-foto-enekesno-parja/"
-      }
-    ],
-    "published_at": 1798202948,
-    "title_hu": "Közös karácsonyi fotót osztott meg Tóth Gabi",
-    "lead_hu": "Tóth Gabi karácsonyi fényképet tett közzé, amelyen párjával, Papp Máté Bencével és lányával, Hannarózával látható. A közös kép a kapcsolatukról szóló találgatások után jelent meg.",
-    "content_hu": "• **A közös ünneplés** Tóth Gabi egy feldíszített karácsonyfa előtt készült fotót osztott meg, amelyen Papp Máté Bence és Hannaróza is szerepel.\n\n• **A bejegyzés helye** Az énekesnő az Instagram-oldalán publikálta a képet, és karácsonyi jókívánságot fűzött hozzá.\n\n• **A korábbi híresztelések** A posztot megelőzően olyan találgatások jelentek meg, amelyek szerint a pár kapcsolata megromolhatott.",
-    "kep_kereses": {
-      "wiki": "Tóth Gabi",
-      "wiki_en": ""
-    },
-    "importance_score": 28.0,
-    "top_rank": 67,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_78d52a04d5",
     "tags": [
       "xiv-leo-papa",
@@ -3463,7 +3420,7 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 28.0,
-    "top_rank": 68,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3493,7 +3450,7 @@
     "lead_hu": "A Republikon intézet vezetője szerint hiányzik a bizalom és a stratégia.",
     "content_hu": "A Republikon intézet vezetője szerint hiányzik a bizalom és a stratégia.",
     "importance_score": 28.0,
-    "top_rank": 69,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3532,7 +3489,7 @@
     "lead_hu": "Ruff Bálint a december 23-án megjelent évzáró interjújában a települési önkormányzati rendszer átalakításáról beszélt. Felvetette a polgármesterek és a polgármesteri hivatalok számának felülvizsgálatát, de konkrét változtatási tervet nem ismertetett.",
     "content_hu": "• **A rendszer felülvizsgálata** Ruff Bálint a jelenlegi önkormányzati berendezkedés létjogosultságának és korszerűsítésének megvizsgálását javasolta.\n\n• **Polgármesterek és hivatalok** A miniszter felvetette, hogy érdemes áttekinteni, szükség van-e a jelenlegi számukra és struktúrájukra.\n\n• **Nincsenek részletek** Ruff nem közölt konkrét létszámcsökkentési elképzeléseket vagy részletes átalakítási tervet.",
     "importance_score": 28.0,
-    "top_rank": 70,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3575,7 +3532,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 71,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3618,7 +3575,7 @@
       "wiki_en": "M3 motorway (Hungary)"
     },
     "importance_score": 28.0,
-    "top_rank": 72,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3648,7 +3605,7 @@
     "lead_hu": "Gondatlan veszélyeztetés gyanújával nyomoz a rendőrség a Bajcsy-Zsilinszky Kórházban a héten történt tragédia ügyében. Hegedűs Zsolt egészségügyi miniszter szerint egyéni szakmai hibák és mulasztások …",
     "content_hu": "Gondatlan veszélyeztetés gyanújával nyomoz a rendőrség a Bajcsy-Zsilinszky Kórházban a héten történt tragédia ügyében. Hegedűs Zsolt egészségügyi miniszter szerint egyéni szakmai hibák és mulasztások is történtek. Közben kiderültek a vendégmunkásokra vonatkozó szigorítás részletei, és megjelent a januári nyugdíjemelésről szóló kormányrendelet. Folyamatosan frissülő cikkünkben a pénteki belpolitikai fejleményekről számolunk be. Cikkünk folyamatosan frissül a kormányzati hírekkel karácsony napján is.",
     "importance_score": 28.0,
-    "top_rank": 73,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3678,7 +3635,7 @@
     "lead_hu": "Az M1-es autópályán, Győrújbarát térségében két kisbusz karambolozott.",
     "content_hu": "Az M1-es autópályán, Győrújbarát térségében két kisbusz karambolozott.",
     "importance_score": 28.0,
-    "top_rank": 74,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3739,7 +3696,7 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 28.0,
-    "top_rank": 75,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3782,7 +3739,7 @@
       "wiki_en": "European Council"
     },
     "importance_score": 28.0,
-    "top_rank": 76,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3826,6 +3783,49 @@
       "wiki_en": "Government of Hungary"
     },
     "importance_score": 25.0,
+    "top_rank": 76,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_f620fb50dd",
+    "tags": [
+      "toth-gabi",
+      "papp-mate-bence",
+      "karacsony",
+      "celeb"
+    ],
+    "fingerprint": "82e7eb1fd676f9e73ce4b92e2b215a06",
+    "synth_links": [
+      "https://femina.hu/hazai_sztar/karacsonyi-foto-enekesno-parja/",
+      "https://index.hu/mindekozben/poszt/2026/12/25/toth-gabi-papp-mate-bence-karacsony-kozos-foto/"
+    ],
+    "category": "Bulvár",
+    "image": "https://femina.hu/neon/media/renditions/442/442245/3498c5a3ee0470d1.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Tóth Gabi ünnepi fotója nagy meglepetést okozott, velük karácsonyozik az énekesnő",
+        "link": "https://index.hu/mindekozben/poszt/2026/12/25/toth-gabi-papp-mate-bence-karacsony-kozos-foto/"
+      },
+      {
+        "source": "Femina",
+        "title": "Minden híresztelés ellenére együtt ünnepeltek: karácsonyi fotót posztolt róla az énekesnő",
+        "link": "https://femina.hu/hazai_sztar/karacsonyi-foto-enekesno-parja/"
+      }
+    ],
+    "published_at": 1798202948,
+    "title_hu": "Közös karácsonyi fotót osztott meg Tóth Gabi",
+    "lead_hu": "Tóth Gabi karácsonyi fényképet tett közzé, amelyen párjával, Papp Máté Bencével és lányával, Hannarózával látható. A közös kép a kapcsolatukról szóló találgatások után jelent meg.",
+    "content_hu": "• **A közös ünneplés** Tóth Gabi egy feldíszített karácsonyfa előtt készült fotót osztott meg, amelyen Papp Máté Bence és Hannaróza is szerepel.\n\n• **A bejegyzés helye** Az énekesnő az Instagram-oldalán publikálta a képet, és karácsonyi jókívánságot fűzött hozzá.\n\n• **A korábbi híresztelések** A posztot megelőzően olyan találgatások jelentek meg, amelyek szerint a pár kapcsolata megromolhatott.",
+    "kep_kereses": {
+      "wiki": "Tóth Gabi",
+      "wiki_en": ""
+    },
+    "importance_score": 23.0,
     "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
@@ -4533,6 +4533,106 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_1a505973d8",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.hirtv.hu/2026/12/eu6zFv4koPDtw9VjwIZZT2GK4WLWSRlJQXX_zcRuzng/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8yNS83NjUwY2Y4NDg4YTBjODNiOTI1YWM2NDhmNGY0MWI4NmFkN2QzZGNkZmJkOWMzYzg5NmU3MGE0N2FkYTk5ZGM4.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Hír TV",
+        "title": "Karácsonyi ízek újragondolva",
+        "link": "https://hirtv.origo.hu/hirtvszines/2026/12/karacsony-fozes-vacsora"
+      }
+    ],
+    "published_at": 1798224607,
+    "title_hu": "Karácsonyi ízek újragondolva",
+    "lead_hu": "Különleges ünnepi menü készült Hegykőn....",
+    "content_hu": "Különleges ünnepi menü készült Hegykőn.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_6dce99a5d0",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://kep.index.hu/1/0/7311/73114/731143/73114319_5385323_59be1522693f20259de3f48b87403ba3_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Schiffer évértékelője: Magyarországon a politika helyét átvette egy valóságshow",
+        "link": "https://index.hu/belfold/2026/12/25/schiffer-andras-evertekelo-kozelkep/"
+      }
+    ],
+    "published_at": 1798224360,
+    "title_hu": "Schiffer évértékelője: Magyarországon a politika helyét átvette egy valóságshow",
+    "lead_hu": "A parlamentből TikTok stúdió lett, a politikusokból influenszerek....",
+    "content_hu": "A parlamentből TikTok stúdió lett, a politikusokból influenszerek.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_75604e58c5",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.vg.hu/2026/12/YsucLHEA_TV4ihyxU1ZI1MRWogndGZZGPLuc-8tj4IY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzI1LzBkODk4NGY3YmEzOTNlYWM1NmI0ODYzNTFiMjBlMTk2NTg0OTBlNWY1ZDAxYTc0YTM2YzVkNzc1ZGIzMmQ5NzU.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Világgazdaság",
+        "title": "Most még mélyrepülésben a réz, de hamarosan aranyat érhet",
+        "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/rez-nyersanyagpiac-banya-adatkozpontok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798224337,
+    "title_hu": "Most még mélyrepülésben a réz, de hamarosan aranyat érhet",
+    "lead_hu": "A szakértők már súlyos kínálati hiányra figyelmeztetnek....",
+    "content_hu": "A szakértők már súlyos kínálati hiányra figyelmeztetnek.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_a0d4f3a092",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://femina.hu/neon/media/renditions/438/438236/02cd962d746ff7bf.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Femina",
+        "title": "Egy haldokló ember történetét hallgatta minden tini a 2000-es években: az emo több volt egy zenei stílusnál",
+        "link": "https://femina.hu/terasz/emo-korszak-2000-es-evek-my-chemical-romance/"
+      }
+    ],
+    "published_at": 1798224300,
+    "title_hu": "Egy haldokló ember történetét hallgatta minden tini a 2000-es években: az emo több volt egy zenei stílusnál",
+    "lead_hu": "A kétezres évek közepén egy egész generáció üvöltötte ugyanazokat a refréneket, de a dalok mögött sokkal mélyebb üzenet rejlett....",
+    "content_hu": "A kétezres évek közepén egy egész generáció üvöltötte ugyanazokat a refréneket, de a dalok mögött sokkal mélyebb üzenet rejlett.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_b01b0592d7",
     "tags": [
       "altalanos"
@@ -4577,6 +4677,56 @@
     "title_hu": "Meghalt Szilárd Tibor, a Magyar Televízió egykori megbízott elnöke",
     "lead_hu": "A közgazdász december 24-én reggel, 86 éves korában hunyt el....",
     "content_hu": "A közgazdász december 24-én reggel, 86 éves korában hunyt el.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_8c62065b06",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.kisalfold.hu/2026/12/3ljVxl2SItrQh3pr0P-I6oG-cG2sivTikCM0KfKud9I/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMjUvODQyZjhjY2QyNTQ3ZGZjOGZlNTQ5NDg3MzE4OTRkYjk5ZTUwZGViNWU4OGJkMWExYzI3NzIxNzg4ZDE1MThiOQ.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Kisalföld (Győr)",
+        "title": "Rendőri akció szenteste előtt Győr belvárosában - Egy fiatal jogsi nélkül okozott balesetet",
+        "link": "https://www.kisalfold.hu/helyi-kek-hirek/2026/12/rendori-akcio-jogsi-nelkul-okozott-balesetet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798223471,
+    "title_hu": "Rendőri akció szenteste előtt Győr belvárosában - Egy fiatal jogsi nélkül okozott balesetet",
+    "lead_hu": "A rendőrök most elmondták, mi volt az egyenruhás intézkedés oka szerdán Győr központjában....",
+    "content_hu": "A rendőrök most elmondták, mi volt az egyenruhás intézkedés oka szerdán Győr központjában.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_52569008ac",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.zaol.hu/2026/12/JHFIqeQSUCpelY58Z9taDgjX8O6WFTzaKLKVMzHCvPc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC16YW9sL2ltYWdlcy8yMDI2LzEyLzI1LzBhYThhOWYzMGMxZmYzNWJkYmU3ZTcyN2QzNmVhOTY2NDM0YzYyMjZlMTNhY2U0ODM1MzFkNjE3YjdmNDFiZmI.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ZAOL (Zala)",
+        "title": "Meleg étel és szeretet – így teszik szebbé a karácsonyt a kanizsai rászorulóknak",
+        "link": "https://www.zaol.hu/helyi-kozelet/2026/12/karacsonyi-etelosztas-roma-onkormanyzat-kanizsa?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798223404,
+    "title_hu": "Meleg étel és szeretet – így teszik szebbé a karácsonyt a kanizsai rászorulóknak",
+    "lead_hu": "Több mint harminc éve szerveznek karácsony környékén ételosztást a rászorulóknak Nagykanizsán....",
+    "content_hu": "Több mint harminc éve szerveznek karácsony környékén ételosztást a rászorulóknak Nagykanizsán.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -16527,56 +16677,6 @@
     "title_hu": "Ingatlant vásárolt a volt miniszterelnök Nógrádban! – itt képzeli el a jövőjét",
     "lead_hu": "Hazánk korábbi miniszterelnöke úgy döntött, a távolabbi jövőben Nógrád megyében tervez élni.",
     "content_hu": "Hazánk korábbi miniszterelnöke úgy döntött, a távolabbi jövőben Nógrád megyében tervez élni.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_f042b38cb3",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ATV",
-        "title": "Felbukkant a Mikulás a FlightRadaron: itt követheti, mikor ér Magyarország felé",
-        "link": "https://www.atv.hu/belfold/20261224/mikulas-radar-magyarorszag/"
-      }
-    ],
-    "published_at": 1798138148,
-    "title_hu": "Felbukkant a Mikulás a FlightRadaron: itt követheti, mikor ér Magyarország felé",
-    "lead_hu": "Élőben követhető a Mikulás szánjának útja a Flightradar24-en: a \"SANTA1\" járat már több mint 30 ezer nézőt vonzott, este pedig Európa fölé ér.",
-    "content_hu": "Élőben követhető a Mikulás szánjának útja a Flightradar24-en: a \"SANTA1\" járat már több mint 30 ezer nézőt vonzott, este pedig Európa fölé ér.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_0dc917d35c",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://femina.hu/neon/media/renditions/438/438581/9a64ba1d2269afe9.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Femina",
-        "title": "Kilenc éven át várta haza elhunyt gazdáját – Hacsikó történetén ma is könnyekig hatódik a világ",
-        "link": "https://femina.hu/karacsony/hacsiko-tortenete-a-leghusegesebb-kutya/"
-      }
-    ],
-    "published_at": 1798137900,
-    "title_hu": "Kilenc éven át várta haza elhunyt gazdáját – Hacsikó történetén ma is könnyekig hatódik a világ",
-    "lead_hu": "Egy kutya, aki kilenc éven át minden nap visszatért ugyanarra az állomásra. Hacsikó története ma is könnyeket csal az emberek szemébe.",
-    "content_hu": "Egy kutya, aki kilenc éven át minden nap visszatért ugyanarra az állomásra. Hacsikó története ma is könnyeket csal az emberek szemébe.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
