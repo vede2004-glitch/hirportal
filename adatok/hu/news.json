@@ -789,7 +789,7 @@
     "kep_kereses": {
       "wiki": "Amerikai Egyesült Államok",
       "wiki_en": "United States",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 65.0,
     "top_rank": 11,
@@ -1546,56 +1546,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_4932d984e3",
-    "tags": [
-      "katasztrofavedelem",
-      "tuzeset",
-      "kozlekedesi-baleset",
-      "balatonfuzfo"
-    ],
-    "fingerprint": "27d9b024e9d8088ccf745e7e4ed65188",
-    "synth_links": [
-      "https://hang.hu/belfold/lakastuzben-halt-meg-egy-no-december-24-en-194916",
-      "https://telex.hu/belfold/2026/12/25/halalos-aldozata-is-volt-a-lakastuzeknek-szenteste",
-      "https://www.atv.hu/belfold/20261225/lakastuz-halalos-karambol-tuzolto/",
-      "https://www.vadhajtasok.hu/2026/12/25/katasztrofavedelem-186-tuzoltoi-beavatkozasra-volt-szukseg-csutortokon"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261225/1798187973-temp-avoibeq0tnlleaojabl_cimlap-normal.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Vadhajtások",
-        "title": "Katasztrófavédelem: 186 tűzoltói beavatkozásra volt szükség csütörtökön",
-        "link": "https://www.vadhajtasok.hu/2026/12/25/katasztrofavedelem-186-tuzoltoi-beavatkozasra-volt-szukseg-csutortokon"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Halálos áldozata is volt a lakástüzeknek szenteste",
-        "link": "https://telex.hu/belfold/2026/12/25/halalos-aldozata-is-volt-a-lakastuzeknek-szenteste"
-      },
-      {
-        "source": "Magyar Hang",
-        "title": "Lakástűzben halt meg egy nő december 24-én",
-        "link": "https://hang.hu/belfold/lakastuzben-halt-meg-egy-no-december-24-en-194916"
-      }
-    ],
-    "published_at": 1798204200,
-    "title_hu": "Újabb részletek a szentestén történt tüzekről és balesetekről",
-    "lead_hu": "December 24-én 186 tűzoltói beavatkozásra volt szükség országszerte, köztük 31 tűzesetnél és 97 műszaki mentésnél. A halálos esetek mellett több lakástűz és közlekedési baleset is történt.",
-    "content_hu": "• **186 beavatkozás** December 24-én 31 tűzesethez és 97 műszaki mentéshez riasztották a tűzoltókat.\n\n• **Halálos lakástűz Balatonfűzfőn** Egy háromszintes társasház földszinti, 60 négyzetméteres lakásában csaptak fel a lángok; egy idős nő meghalt. A 26 lakó az oltás idejére elhagyta az épületet, majd később visszatérhetett.\n\n• **Sérülés Dorog és Kesztölc között** Egy 30 négyzetméteres épület teljes terjedelmében égett. Lakója másodfokú égési sérüléseket szenvedett, mentőhelikopterrel vitték kórházba.\n\n• **Konyhai tűz a XVIII. kerületben** Egy tűzhely alatti bútor gyulladt meg; a lakók még a tűzoltók kiérkezése előtt eloltották a tüzet.\n\n• **Két további kisebb tűz** Budapest IX. kerületében egy társasház pincéjében közel 50 négyzetméteren égett a szemét, és megsérült az épület gázhálózata. A szolgáltatást leállították, a 35 lakó rokonokhoz vagy ismerősökhöz ment. Szendrőládon egy családi ház pincéjében keletkezett kisebb tűz, amelyet a lakók a tűzoltók megérkezése előtt eloltottak.\n\n• **Halálos karambol Tiszafürednél** A 33-as főúton két autó ütközött össze; egy ember meghalt, ketten súlyosan, ketten könnyebben sérültek meg. Az M1-es autópályán, Győrújbarátnál két kisbusz karambolozott, a 71-es főúton, Keszthelynél pedig egy autó az árokba hajtott; ezekben a balesetekben senki sem sérült meg.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 50.0,
-    "top_rank": 23,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_7fbc2c40f3",
     "tags": [
       "belgium",
@@ -1640,6 +1590,56 @@
       "wiki_en": "Belgium"
     },
     "importance_score": 45.0,
+    "top_rank": 23,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_4932d984e3",
+    "tags": [
+      "katasztrofavedelem",
+      "tuzeset",
+      "kozlekedesi-baleset",
+      "balatonfuzfo"
+    ],
+    "fingerprint": "27d9b024e9d8088ccf745e7e4ed65188",
+    "synth_links": [
+      "https://hang.hu/belfold/lakastuzben-halt-meg-egy-no-december-24-en-194916",
+      "https://telex.hu/belfold/2026/12/25/halalos-aldozata-is-volt-a-lakastuzeknek-szenteste",
+      "https://www.atv.hu/belfold/20261225/lakastuz-halalos-karambol-tuzolto/",
+      "https://www.vadhajtasok.hu/2026/12/25/katasztrofavedelem-186-tuzoltoi-beavatkozasra-volt-szukseg-csutortokon"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261225/1798187973-temp-avoibeq0tnlleaojabl_cimlap-normal.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Vadhajtások",
+        "title": "Katasztrófavédelem: 186 tűzoltói beavatkozásra volt szükség csütörtökön",
+        "link": "https://www.vadhajtasok.hu/2026/12/25/katasztrofavedelem-186-tuzoltoi-beavatkozasra-volt-szukseg-csutortokon"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Halálos áldozata is volt a lakástüzeknek szenteste",
+        "link": "https://telex.hu/belfold/2026/12/25/halalos-aldozata-is-volt-a-lakastuzeknek-szenteste"
+      },
+      {
+        "source": "Magyar Hang",
+        "title": "Lakástűzben halt meg egy nő december 24-én",
+        "link": "https://hang.hu/belfold/lakastuzben-halt-meg-egy-no-december-24-en-194916"
+      }
+    ],
+    "published_at": 1798204200,
+    "title_hu": "Újabb részletek a szentestén történt tüzekről és balesetekről",
+    "lead_hu": "December 24-én 186 tűzoltói beavatkozásra volt szükség országszerte, köztük 31 tűzesetnél és 97 műszaki mentésnél. A halálos esetek mellett több lakástűz és közlekedési baleset is történt.",
+    "content_hu": "• **186 beavatkozás** December 24-én 31 tűzesethez és 97 műszaki mentéshez riasztották a tűzoltókat.\n\n• **Halálos lakástűz Balatonfűzfőn** Egy háromszintes társasház földszinti, 60 négyzetméteres lakásában csaptak fel a lángok; egy idős nő meghalt. A 26 lakó az oltás idejére elhagyta az épületet, majd később visszatérhetett.\n\n• **Sérülés Dorog és Kesztölc között** Egy 30 négyzetméteres épület teljes terjedelmében égett. Lakója másodfokú égési sérüléseket szenvedett, mentőhelikopterrel vitték kórházba.\n\n• **Konyhai tűz a XVIII. kerületben** Egy tűzhely alatti bútor gyulladt meg; a lakók még a tűzoltók kiérkezése előtt eloltották a tüzet.\n\n• **Két további kisebb tűz** Budapest IX. kerületében egy társasház pincéjében közel 50 négyzetméteren égett a szemét, és megsérült az épület gázhálózata. A szolgáltatást leállították, a 35 lakó rokonokhoz vagy ismerősökhöz ment. Szendrőládon egy családi ház pincéjében keletkezett kisebb tűz, amelyet a lakók a tűzoltók megérkezése előtt eloltottak.\n\n• **Halálos karambol Tiszafürednél** A 33-as főúton két autó ütközött össze; egy ember meghalt, ketten súlyosan, ketten könnyebben sérültek meg. Az M1-es autópályán, Győrújbarátnál két kisbusz karambolozott, a 71-es főúton, Keszthelynél pedig egy autó az árokba hajtott; ezekben a balesetekben senki sem sérült meg.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 43.0,
     "top_rank": 24,
     "is_top_hero": false,
     "is_top_list": true
@@ -1939,6 +1939,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_06eefece11",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7310/73108/731087/73108707_fe30ff82467a8aa67c96ea46d3c8ecc0_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "„Én kinek örüljek?” – Fodor Zsóka elárulta, miért utálja a karácsonyt",
+        "link": "https://index.hu/mindekozben/poszt/2026/12/25/fodor-zsoka-karacsony-nem-szereti/"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "„Én kinek örüljek?” – Fodor Zsóka elárulta, miért nem szereti a karácsonyt",
+        "link": "https://index.hu/fomo/2026/12/25/fodor-zsoka-karacsony-szilveszter-unnepek-baratok-kozt-rtl/"
+      }
+    ],
+    "published_at": 1798213443,
+    "title_hu": "„Én kinek örüljek?” – Fodor Zsóka elárulta, miért utálja a karácsonyt",
+    "lead_hu": "",
+    "content_hu": "",
+    "importance_score": 35.0,
+    "top_rank": 31,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_ed37cf5d86",
     "tags": [
       "idojaras",
@@ -1977,7 +2007,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 31,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2020,7 +2050,7 @@
       "wiki_en": "Clarence Munyai"
     },
     "importance_score": 35.0,
-    "top_rank": 32,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2064,7 +2094,7 @@
       "wiki_en": "Federal Office for Migration and Refugees"
     },
     "importance_score": 35.0,
-    "top_rank": 33,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2103,7 +2133,7 @@
     "lead_hu": "Karácsony első napján ismét megnyitották a cigándi tározó zsilipeit, hogy a Tisza vízállását kihasználva vizet juttassanak a tájba. A zsilipek várhatóan december 30-áig maradnak nyitva, és ez idő alatt mintegy 1,5 millió köbméter vizet vezethetnek vissza.",
     "content_hu": "• **A zsilipek megnyitása:** A Tisza vízállásához igazodva karácsony első napján újra megnyitották a Cigánd–Tiszakarádi tározó zsilipeit.\n\n• **Vízvisszatartás:** A művelettel hozzávetőleg 1,5 millió köbméter vizet juttathatnak vissza a tájba.\n\n• **Várható időtartam:** A zsilipek előreláthatóan december 30-áig maradnak nyitva.",
     "importance_score": 35.0,
-    "top_rank": 34,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2146,7 +2176,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 35,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2176,7 +2206,7 @@
     "lead_hu": "A család legfiatalabb és legidősebb tagja között csaknem 95 év a korkülönbség.",
     "content_hu": "A család legfiatalabb és legidősebb tagja között csaknem 95 év a korkülönbség.",
     "importance_score": 35.0,
-    "top_rank": 36,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2219,7 +2249,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 37,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2249,7 +2279,7 @@
     "lead_hu": "Retró karácsony: konzum szaloncukor, habkarika és a gyermekkor felejthetetlen illatai.",
     "content_hu": "Retró karácsony: konzum szaloncukor, habkarika és a gyermekkor felejthetetlen illatai.",
     "importance_score": 35.0,
-    "top_rank": 38,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2292,7 +2322,7 @@
       "wiki_en": "Péter Magyar (politician)"
     },
     "importance_score": 35.0,
-    "top_rank": 39,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2331,7 +2361,7 @@
     "lead_hu": "67 éves korában meghalt Demeter György énekes és dalszerző. Többek között az XL Sisters és a Bulldózer frontembereként, valamint Demjén Ferenc vokalistájaként vált ismertté.",
     "content_hu": "• **Pályafutása** Demeter György 1959. július 7-én született Budapesten; hatévesen kezdett zongorázni, később trombitálni is tanult.\n\n• **Zenekarai** Alapítóként többek között a Rózsaszín Bombázók, az XL Sisters, a Bulldózer és a Not for Sale formációkhoz kötődött.\n\n• **Közreműködései** Vokalistaként mintegy 80 album elkészítésében vett részt. Demjén Ferenc mellett többek között Cserháti Zsuzsával, Somló Tamással és az LGT-vel is dolgozott.\n\n• **Omega-koncertek** Vokalistaként fellépett a zenekar 1999-es Népstadion-koncertjén és a 2001-es Szuperkoncerten is.",
     "importance_score": 35.0,
-    "top_rank": 40,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2361,7 +2391,7 @@
     "lead_hu": "A Nemzet Színésze a Napindítóban.",
     "content_hu": "A Nemzet Színésze a Napindítóban.",
     "importance_score": 35.0,
-    "top_rank": 41,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2404,7 +2434,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 42,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2447,7 +2477,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 43,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2490,7 +2520,7 @@
       "wiki_en": "British royal family"
     },
     "importance_score": 35.0,
-    "top_rank": 44,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2532,7 +2562,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 35.0,
-    "top_rank": 45,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2562,7 +2592,7 @@
     "lead_hu": "A politológus szerint a Zsolti bácsi-ügy hozzájárult ahhoz, hogy a nemzeti kormányt leváltsák....",
     "content_hu": "A politológus szerint a Zsolti bácsi-ügy hozzájárult ahhoz, hogy a nemzeti kormányt leváltsák.",
     "importance_score": 33.0,
-    "top_rank": 46,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2609,7 +2639,7 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 33.0,
-    "top_rank": 47,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2648,7 +2678,7 @@
     "lead_hu": "Ruff Bálint a december 23-án megjelent évzáró interjújában a települési önkormányzati rendszer átalakításáról beszélt. Felvetette a polgármesterek és a polgármesteri hivatalok számának felülvizsgálatát, de konkrét változtatási tervet nem ismertetett.",
     "content_hu": "• **A rendszer felülvizsgálata** Ruff Bálint a jelenlegi önkormányzati berendezkedés létjogosultságának és korszerűsítésének megvizsgálását javasolta.\n\n• **Polgármesterek és hivatalok** A miniszter felvetette, hogy érdemes áttekinteni, szükség van-e a jelenlegi számukra és struktúrájukra.\n\n• **Nincsenek részletek** Ruff nem közölt konkrét létszámcsökkentési elképzeléseket vagy részletes átalakítási tervet.",
     "importance_score": 33.0,
-    "top_rank": 48,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2691,7 +2721,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 49,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2734,7 +2764,7 @@
       "wiki_en": "M3 motorway (Hungary)"
     },
     "importance_score": 33.0,
-    "top_rank": 50,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2783,7 +2813,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 51,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2832,7 +2862,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 52,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2883,7 +2913,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 53,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2933,7 +2963,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 54,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2968,7 +2998,7 @@
     "lead_hu": "Egykor szigorú tilalmak és különös hiedelmek övezték december 25-ét.",
     "content_hu": "Egykor szigorú tilalmak és különös hiedelmek övezték december 25-ét.",
     "importance_score": 33.0,
-    "top_rank": 55,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3003,7 +3033,7 @@
     "lead_hu": "A betlehemi történet szereplőinek példáján keresztül beszél a hitről, a szeretetről és az ember személyes küldetéséről....",
     "content_hu": "A betlehemi történet szereplőinek példáján keresztül beszél a hitről, a szeretetről és az ember személyes küldetéséről.",
     "importance_score": 33.0,
-    "top_rank": 56,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3052,7 +3082,7 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 33.0,
-    "top_rank": 57,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3101,7 +3131,7 @@
       "wiki_en": "Csengele"
     },
     "importance_score": 33.0,
-    "top_rank": 58,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3136,7 +3166,7 @@
     "lead_hu": "Tűzifa is égett.",
     "content_hu": "Tűzifa is égett.",
     "importance_score": 33.0,
-    "top_rank": 59,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3181,7 +3211,7 @@
     "lead_hu": "Pénteken Zala, Fejér és Veszprém térségében is többnyire felhős idő várható, esőre nem kell számítani. Az északnyugati, északi szél napközben többfelé megélénkülhet, helyenként erős széllökésekkel.",
     "content_hu": "• **Felhős, száraz idő várható** pénteken mindhárom vármegyében a Köpönyeg előrejelzése szerint.\n\n• **A reggeli hőmérséklet térségenként eltér**: Zalában 2–4, Veszprémben 4–5, Fejérben körülbelül 5 fok lehet. Délután Zalában 6–9, Veszprémben 6–8, Fejérben pedig 8 fokig emelkedhet a hőmérséklet.\n\n• **Élénkülő északnyugati, északi szélre kell készülni** délelőttől délutánig; egyes helyeken erős széllökések is előfordulhatnak.",
     "importance_score": 33.0,
-    "top_rank": 60,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3227,7 +3257,7 @@
     "lead_hu": "A forradalom leverése után Budapest sérült épületekkel, fűtetlen lakásokkal és hiányos közlekedéssel készült az ünnepre. Szenteste egy éjszakára megszűnt a kijárási tilalom, miközben az ablaküveg- és élelmiszerhiány is nehezítette a mindennapokat.",
     "content_hu": "• **A harcok nyomai** December végén a fővárosban még láthatók voltak a harcok okozta károk; a hó helyenként romokat és ideiglenes sírhantokat takart be.\n\n• **Ablaküveg-hiány** Az utcai harcok és a tüzérségi támadások több tízezer lakás, üzlet és közintézmény ablakát törték be. A hazai üveggyártást a szénhiány visszavetette, ezért decemberben csehszlovák, lengyel és keletnémet szállítmányok is érkeztek vasúton; sok épület ablaknyílását ideiglenesen papírral vagy deszkával fedték le.\n\n• **Akadozó közlekedés** A buszjáratok száma a forradalom előtti 68-ról 34-re esett vissza. A korabeli karácsonyi híradások 109 üzemképtelen villamoskocsiról szóltak, amelyek közül addig 31-et sikerült megjavítani.\n\n• **Enyhített korlátozások** December 22-én bejelentették az alkoholtilalom részleges feloldását, szentestére pedig felfüggesztették a kijárási tilalmat. A hatóságok elegendő ünnepi élelmiszert ígértek; az Index beszámolója szerint több család Vöröskereszt-csomagokból készített vacsorát.\n\n• **Későbbre várt áruszállítmányok** A Népakarat karácsonyi száma kakaóbab, kávé, citrom és narancs érkezését jelezte, de ezeket a termékeket a következő év első felére várták.",
     "importance_score": 30.0,
-    "top_rank": 61,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3270,7 +3300,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 62,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3313,7 +3343,7 @@
       "wiki_en": "Adrián Ben"
     },
     "importance_score": 28.0,
-    "top_rank": 63,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3356,7 +3386,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 64,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3399,7 +3429,7 @@
       "wiki_en": "Riccardo Pizzuti"
     },
     "importance_score": 28.0,
-    "top_rank": 65,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3442,7 +3472,7 @@
       "wiki_en": "Tiszafüred"
     },
     "importance_score": 28.0,
-    "top_rank": 66,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3472,7 +3502,37 @@
     "lead_hu": "Régi receptek és különleges hiedelmek elevenednek meg az ünnepi asztalon....",
     "content_hu": "Régi receptek és különleges hiedelmek elevenednek meg az ünnepi asztalon.",
     "importance_score": 28.0,
-    "top_rank": 67,
+    "top_rank": 68,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_9b4d3f3633",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-xl/d/b/z/dbzol20261129106-879845.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Tisza-kormány: nyomozás indult a kórházi tragédia ügyében, szigorodnak a vendégmunkás-szabályokat a kormány",
+        "link": "https://www.portfolio.hu/gazdasag/20261225/tisza-kormany-nyomozas-indult-a-korhazi-tragedia-ugyeben-szigorodnak-a-vendegmunkas-szabalyokat-a-kormany-885601"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Tisza-kormány: nyomozás indult a kórházi tragédia ügyében, ma áll bíróság elé Stofa György Moszkvában",
+        "link": "https://www.portfolio.hu/gazdasag/20261225/tisza-kormany-nyomozas-indult-a-korhazi-tragedia-ugyeben-ma-all-birosag-ele-stofa-gyorgy-moszkvaban-885601"
+      }
+    ],
+    "published_at": 1798192080,
+    "title_hu": "Tisza-kormány: nyomozás indult a kórházi tragédia ügyében, szigorodnak a vendégmunkás-szabályokat a kormány",
+    "lead_hu": "Gondatlan veszélyeztetés gyanújával nyomoz a rendőrség a Bajcsy-Zsilinszky Kórházban a héten történt tragédia ügyében. Hegedűs Zsolt egészségügyi miniszter szerint egyéni szakmai hibák és mulasztások …",
+    "content_hu": "Gondatlan veszélyeztetés gyanújával nyomoz a rendőrség a Bajcsy-Zsilinszky Kórházban a héten történt tragédia ügyében. Hegedűs Zsolt egészségügyi miniszter szerint egyéni szakmai hibák és mulasztások is történtek. Közben kiderültek a vendégmunkásokra vonatkozó szigorítás részletei, és megjelent a januári nyugdíjemelésről szóló kormányrendelet. Folyamatosan frissülő cikkünkben a pénteki belpolitikai fejleményekről számolunk be. Cikkünk folyamatosan frissül a kormányzati hírekkel karácsony napján is.",
+    "importance_score": 28.0,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3533,7 +3593,7 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 28.0,
-    "top_rank": 68,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3576,7 +3636,7 @@
       "wiki_en": "European Council"
     },
     "importance_score": 28.0,
-    "top_rank": 69,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3620,7 +3680,7 @@
       "wiki_en": "Government of Hungary"
     },
     "importance_score": 28.0,
-    "top_rank": 70,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3663,7 +3723,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 71,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3706,7 +3766,7 @@
       "wiki_en": "Alexandra Szentkirályi"
     },
     "importance_score": 23.0,
-    "top_rank": 72,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3749,7 +3809,7 @@
       "wiki_en": "Miami Heat"
     },
     "importance_score": 23.0,
-    "top_rank": 73,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3789,7 +3849,7 @@
     "lead_hu": "December 26-án este a Mars, a Regulus, a Jupiter és a Hold hosszú, enyhén ívelt alakzatba rendeződik a keleti égbolton. A jelenség szabad szemmel is megfigyelhető lesz, az alakzat közelében pedig a Praesepe nyílthalmaz is feltűnik.",
     "content_hu": "• **December 26-án este** a négy égitest Mars–Regulus–Jupiter–Hold sorrendben látszik majd a keleti égbolton, a jelenség 23 órakor ígérkezik látványosnak.\n\n• **A Hold és a bolygók** közül a 88 százalékos fázisú Hold a sor felső részén, a fényes Jupiter középtájon, a vöröses Mars pedig lejjebb jelenik meg. A Regulus a Jupiter közelében, kissé az alakzat fő vonalán kívül látható.\n\n• **A Praesepe nyílthalmaz** szintén a formáció közelében lesz, de a holdfény miatt megfigyeléséhez binokulár szükséges.\n\n• **Kedvezőtlen időjárás esetén** december 27-én este is érdemes az eget figyelni: a Hold ekkor a Mars és a Jupiter közé kerül, és a Regulusszal is együtt áll.",
     "importance_score": 23.0,
-    "top_rank": 74,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3832,7 +3892,7 @@
       "wiki_en": "Romanian Communist Party"
     },
     "importance_score": 23.0,
-    "top_rank": 75,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3875,7 +3935,7 @@
       "wiki_en": "Péter Magyar (politician)"
     },
     "importance_score": 23.0,
-    "top_rank": 76,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3918,7 +3978,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 23.0,
-    "top_rank": 77,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3961,7 +4021,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 78,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3991,7 +4051,7 @@
     "lead_hu": "Karácsonyi filmek nélkül az ünnepi időszak nem is lenne az igazi, íme egy jó kis kvíz belőlük!",
     "content_hu": "Karácsonyi filmek nélkül az ünnepi időszak nem is lenne az igazi, íme egy jó kis kvíz belőlük!",
     "importance_score": 23.0,
-    "top_rank": 79,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4034,7 +4094,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 80,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4077,7 +4137,7 @@
       "wiki_en": "Jake Paul"
     },
     "importance_score": 23.0,
-    "top_rank": 81,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4120,7 +4180,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 23.0,
-    "top_rank": 82,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4150,7 +4210,7 @@
     "lead_hu": "Sébe és Körmendre is ellátogatnak...",
     "content_hu": "Sébe és Körmendre is ellátogatnak",
     "importance_score": 23.0,
-    "top_rank": 83,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4180,7 +4240,7 @@
     "lead_hu": "Mórocz Tamás plébános ünnepi gondolatai a szeretetről, az ajándékozásról és az odafigyelésről.",
     "content_hu": "Mórocz Tamás plébános ünnepi gondolatai a szeretetről, az ajándékozásról és az odafigyelésről.",
     "importance_score": 23.0,
-    "top_rank": 84,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4219,7 +4279,7 @@
     "lead_hu": "Alekszej Lihacsov, a Roszatom vezérigazgatója szerint határidő előtt végeztek az idei évre tervezett Paks II.-munkákkal. A magyar megrendelő átvette és kifizette az első blokk reaktorszigetének alapozásához kapcsolódó betonozást.",
     "content_hu": "• **Az első blokk munkálatai elkészültek:** A Roszatom beszámolója szerint a VVER-1200-as reaktorral tervezett blokk reaktorszigete alapjának betonozását a magyar fél teljes egészében átvette, és a munka ellenértékét is kifizette.\n\n• **A 2026-ra ütemezett feladatokat előrehozták:** Alekszej Lihacsov közlése alapján az idei évre tervezett munkákkal a határidő előtt végeztek.\n\n• **A második blokk előkészítése is engedélyt kapott:** A magyar felügyeleti hatóság jóváhagyta a nukleáris sziget betonozását megelőző munkák megkezdését; ezekre 2027 második felében kerülhet sor.\n\n• **A Roszatom gazdasági hatásokat is említett:** Lihacsov szerint a beruházás élénkíti a térség kereskedelmét, megrendeléseket és munkahelyeket teremt, a későbbiekben pedig hozzájárulhat Magyarország energiaellátásának biztosításához.",
     "importance_score": 20.0,
-    "top_rank": 85,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4249,7 +4309,7 @@
     "lead_hu": "Az érintett útszakaszon irányítás mellett halad a forgalom.",
     "content_hu": "Az érintett útszakaszon irányítás mellett halad a forgalom.",
     "importance_score": 20.0,
-    "top_rank": 86,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4292,7 +4352,7 @@
       "wiki_en": "Meta Platforms"
     },
     "importance_score": 20.0,
-    "top_rank": 87,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4322,9 +4382,59 @@
     "lead_hu": "A társhatóságok is a helyszínre érkeztek....",
     "content_hu": "A társhatóságok is a helyszínre érkeztek.",
     "importance_score": 20.0,
-    "top_rank": 88,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_1eb5fdec5b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7310/73108/731082/73108217_5384847_043db7d9b8bebb2cc527a62cafeb48c2_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Húsz éve nem volt példa hasonlóra, hó borította be az ausztrál hegyeket karácsony előtt",
+        "link": "https://index.hu/kulfold/2026/12/25/ausztralia-havazas-karacsony-hideg/"
+      }
+    ],
+    "published_at": 1798214940,
+    "title_hu": "Húsz éve nem volt példa hasonlóra, hó borította be az ausztrál hegyeket karácsony előtt",
+    "lead_hu": "Általában gyakoriak ilyenkor a 30 Celsius-fok feletti hőmérsékletek az országban....",
+    "content_hu": "Általában gyakoriak ilyenkor a 30 Celsius-fok feletti hőmérsékletek az országban.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_da5781e13f",
+    "tags": [
+      "kultura"
+    ],
+    "category": "Kultúra",
+    "image": "https://s.24.hu/app/uploads/2026/11/central-1151558312-masolat-1024x576.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Egymillió lepke közt dolgozik Tóth Balázs, aki egy Krasznahorkai-könyv főhősét ihlette",
+        "link": "https://24.hu/tudomany/2026/12/25/toth-balazs-lepkekutato-interju-24extra/"
+      }
+    ],
+    "published_at": 1798214837,
+    "title_hu": "Egymillió lepke közt dolgozik Tóth Balázs, aki egy Krasznahorkai-könyv főhősét ihlette",
+    "lead_hu": "Tóth Balázs nap mint nap több mint egymillió lepke közé megy be dolgozni, és azt is elmodhatja magáról, hogy ő a főhőse a Nobel-díjas Krasznahorkai László új regényének. The post Egymillió lepke közt ...",
+    "content_hu": "Tóth Balázs nap mint nap több mint egymillió lepke közé megy be dolgozni, és azt is elmodhatja magáról, hogy ő a főhőse a Nobel-díjas Krasznahorkai László új regényének. The post Egymillió lepke közt dolgozik Tóth Balázs, aki egy Krasznahorkai-könyv főhősét ihlette first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_7403ead86c",
@@ -4577,6 +4687,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_0ac6c03199",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.nool.hu/2026/12/72jEfjY1CP1cbpi8Atqe99iXd6-RacVGToETitSb0_I/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ub29sL2ltYWdlcy8yMDI2LzEyLzI1LzRmZjJlMDdlMDczNWJiN2YzOGI4ZTM2MmU5ODBjNTVhZTRhMzdkMWVlZmRmNjRjZGEzMDJkZmJkYjkzZTJiZTE.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "NOOL (Nógrád)",
+        "title": "Válaszoltak a mentők: kiderült, kiket vittek kórházba a nógrádi házban, fényfüzérek miatt keletkezett tűz miatt",
+        "link": "https://www.nool.hu/helyi-kek-hirek/2026/12/tuz-csaladi-haz-fenyfuzer-mento-korhaz-nagybarkany?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798213839,
+    "title_hu": "Válaszoltak a mentők: kiderült, kiket vittek kórházba a nógrádi házban, fényfüzérek miatt keletkezett tűz miatt",
+    "lead_hu": "Tűz keletkezett egy nagybárkányi családi házban....",
+    "content_hu": "Tűz keletkezett egy nagybárkányi családi házban.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_79d9ac192a",
     "tags": [
       "altalanos"
@@ -4652,25 +4787,25 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_06eefece11",
+    "group_id": "group_5e83daf74f",
     "tags": [
       "altalanos"
     ],
     "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7310/73108/731087/73108707_fe30ff82467a8aa67c96ea46d3c8ecc0_wm.jpg",
+    "image": "https://cdn.nool.hu/2026/12/v8YBg7OUARnPIr2DvUQsTGYZ2dntVtOIwbyvRXhYtcQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ub29sL2ltYWdlcy8yMDI2LzEyLzI1L2ExMzdlNzY0OGM4ZDMzODI5OTVmNGFhOTQyYTU1Mjk2MzllZjFkNjFhZTBhYzBmOTgyNTBkYjQ0NjE2YTdiZDM.jpg",
     "is_synthesized": false,
     "sources_count": 1,
     "sources": [
       {
-        "source": "Index - Címlap",
-        "title": "„Én kinek örüljek?” – Fodor Zsóka elárulta, miért utálja a karácsonyt",
-        "link": "https://index.hu/mindekozben/poszt/2026/12/25/fodor-zsoka-karacsony-nem-szereti/"
+        "source": "NOOL (Nógrád)",
+        "title": "Egészen más volt a karácsony régen: szokások, amiket ma már alig ismerünk",
+        "link": "https://www.nool.hu/helyi-kozelet/2026/12/karacsony-hagyomanyok-bocsi-eva-nograd-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
       }
     ],
-    "published_at": 1798213443,
-    "title_hu": "„Én kinek örüljek?” – Fodor Zsóka elárulta, miért utálja a karácsonyt",
-    "lead_hu": "",
-    "content_hu": "",
+    "published_at": 1798213482,
+    "title_hu": "Egészen más volt a karácsony régen: szokások, amiket ma már alig ismerünk",
+    "lead_hu": "Így teltek a nagyszüleink és dédszüleink idejében a karácsonyok Nógrád megyében....",
+    "content_hu": "Így teltek a nagyszüleink és dédszüleink idejében a karácsonyok Nógrád megyében.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -4696,6 +4831,31 @@
     "title_hu": "„Csengőszóval megyünk végig az osztályokon” – több száz gyerek tölti a karácsonyt kórházban",
     "lead_hu": "A dolgozók személyre szóló ajándékokkal és ünnepi programokkal készülnek a bent fekvőknek.",
     "content_hu": "A dolgozók személyre szóló ajándékokkal és ünnepi programokkal készülnek a bent fekvőknek.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_561674043c",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7298/72986/729863/72986347_5376023_9f56708877f02611481955d158f595e0_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Minden titokra fény derült a Zeneakadémiával kapcsolatban",
+        "link": "https://index.hu/kultur/2026/12/25/zeneakademia-epiteszet-liszt-ferenc-bartok-bela-laszlo-ferenc/"
+      }
+    ],
+    "published_at": 1798213020,
+    "title_hu": "Minden titokra fény derült a Zeneakadémiával kapcsolatban",
+    "lead_hu": "Tudja mikor volt otthon Liszt, kivel játszott Bartók vagy miért szakította meg koncertjét Kocsis Zoltán?",
+    "content_hu": "Tudja mikor volt otthon Liszt, kivel játszott Bartók vagy miért szakította meg koncertjét Kocsis Zoltán?",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -9821,31 +9981,6 @@
     "title_hu": "Szenteste meghalt a darts legendás alakja, Felix McBrearty",
     "lead_hu": "Különleges világcsúcs fűződik a nevéhez.",
     "content_hu": "Különleges világcsúcs fűződik a nevéhez.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9b4d3f3633",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/d/b/z/dbzol20261129106-879845.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Tisza-kormány: nyomozás indult a kórházi tragédia ügyében, szigorodnak a vendégmunkás-szabályokat a kormány",
-        "link": "https://www.portfolio.hu/gazdasag/20261225/tisza-kormany-nyomozas-indult-a-korhazi-tragedia-ugyeben-szigorodnak-a-vendegmunkas-szabalyokat-a-kormany-885601"
-      }
-    ],
-    "published_at": 1798192080,
-    "title_hu": "Tisza-kormány: nyomozás indult a kórházi tragédia ügyében, szigorodnak a vendégmunkás-szabályokat a kormány",
-    "lead_hu": "Gondatlan veszélyeztetés gyanújával nyomoz a rendőrség a Bajcsy-Zsilinszky Kórházban a héten történt tragédia ügyében. Hegedűs Zsolt egészségügyi miniszter szerint egyéni szakmai hibák és mulasztások …",
-    "content_hu": "Gondatlan veszélyeztetés gyanújával nyomoz a rendőrség a Bajcsy-Zsilinszky Kórházban a héten történt tragédia ügyében. Hegedűs Zsolt egészségügyi miniszter szerint egyéni szakmai hibák és mulasztások is történtek. Közben kiderültek a vendégmunkásokra vonatkozó szigorítás részletei, és megjelent a januári nyugdíjemelésről szóló kormányrendelet. Folyamatosan frissülő cikkünkben a pénteki belpolitikai fejleményekről számolunk be. Cikkünk folyamatosan frissül a kormányzati hírekkel karácsony napján is.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -15196,81 +15331,6 @@
     "title_hu": "A Roszatom szerint határidő előtt teljesítették a 2026-ra tervezett paksi munkálatokat",
     "lead_hu": "Jövőre kezdődhetnek a betonozási munkálatok az új atomerőmű második blokkjánál.",
     "content_hu": "Jövőre kezdődhetnek a betonozási munkálatok az új atomerőmű második blokkjánál.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_fb82dbdfa0",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://www.youtube.com/embed/KTzbmSz9-9A",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ATV",
-        "title": "Szigorítja a kormány a vendégmunkások foglalkoztatását, 25 ezerrel kevesebb engedélyt adhatnak ki",
-        "link": "https://www.atv.hu/belfold/20261224/kormany-vendegmunka-keves-engedely/"
-      }
-    ],
-    "published_at": 1798128600,
-    "title_hu": "Szigorítja a kormány a vendégmunkások foglalkoztatását, 25 ezerrel kevesebb engedélyt adhatnak ki",
-    "lead_hu": "A Szociális és Családügyi Minisztérium csütörtöki közleménye szerint a kormány szigorítja a harmadik országbeli állampolgárok foglalkoztatásának feltételeit.",
-    "content_hu": "A Szociális és Családügyi Minisztérium csütörtöki közleménye szerint a kormány szigorítja a harmadik országbeli állampolgárok foglalkoztatásának feltételeit.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_5120399267",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://vadhajtasok.b-cdn.net/photos/shares/hegedus-1795070686.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Vadhajtások",
-        "title": "Hegedűs Zsolt a Bajcsy-Zsilinszky Kórházban történt halálesetről: \"Egyértelműen voltak egyéni szakmai hibák és mulasztások\"",
-        "link": "https://www.vadhajtasok.hu/2026/12/24/hegedus-zsolt-a-bajcsy-zsilinszky-korhazban-tortent-halalesetrol-egyertelmuen-voltak-egyeni-szakmai-hibak-es-mulasztasok"
-      }
-    ],
-    "published_at": 1798128450,
-    "title_hu": "Hegedűs Zsolt a Bajcsy-Zsilinszky Kórházban történt halálesetről: \"Egyértelműen voltak egyéni szakmai hibák és mulasztások\"",
-    "lead_hu": "Hegedűs Zsolt egészségügyi miniszter szerint egyértelmű, hogy “történtek szakmai hibák és mulasztások” a budapesti Bajcsy-Zsilinszky Kórházban kedden, amikor a sürgősségi osztályon meghalt egy 47 éves…",
-    "content_hu": "Hegedűs Zsolt egészségügyi miniszter szerint egyértelmű, hogy “történtek szakmai hibák és mulasztások” a budapesti Bajcsy-Zsilinszky Kórházban kedden, amikor a sürgősségi osztályon meghalt egy 47 éves nő. A táncos miniszter a Facebook-oldalán számolt be arról, hogy csütörtökön megkapta az Országos…",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_561674043c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7298/72986/729863/72986347_5376023_9f56708877f02611481955d158f595e0_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Minden titokra fény derült a Zeneakadémiával kapcsolatban",
-        "link": "https://index.hu/kultur/2026/12/25/zeneakademia-epiteszet-liszt-ferenc-bartok-bela-laszlo-ferenc/"
-      }
-    ],
-    "published_at": 1798213020,
-    "title_hu": "Minden titokra fény derült a Zeneakadémiával kapcsolatban",
-    "lead_hu": "Tudja mikor volt otthon Liszt, kivel játszott Bartók vagy miért szakította meg koncertjét Kocsis Zoltán?",
-    "content_hu": "Tudja mikor volt otthon Liszt, kivel játszott Bartók vagy miért szakította meg koncertjét Kocsis Zoltán?",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
