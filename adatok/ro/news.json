@@ -780,7 +780,7 @@
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 95.0,
+    "importance_score": 88.0,
     "top_rank": 6,
     "is_top_hero": false,
     "is_top_list": true
@@ -1367,71 +1367,46 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_d5b52c7010",
+    "group_id": "group_b510e273b7",
     "tags": [
-      "putyin",
-      "oroszorszag",
-      "sorkatonasag",
-      "behivas"
-    ],
-    "fingerprint": "e5e367038f4409b9f53283554f2d49b5",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/rusia/putin-anunta-recrutarea-a-286000-de-militari-in-2581783.html",
-      "https://stirileprotv.ro/stiri/international/putin-dispune-inrolarea-a-286-000-de-cetateni-rusi-in-armata-in-2027-decretul-semnat-de-liderul-de-la-kremlin.html",
-      "https://www.g4media.ro/putin-a-semnat-decretul-pentru-incorporarea-a-286-000-de-recruti-in-armata-rusa-in-2027.html",
-      "https://www.mediafax.ro/externe/putin-ordona-incorporarea-a-286-000-de-rusi-in-2027-al-doilea-cel-mai-mare-contingent-din-ultimii-zece-ani-23865801",
-      "https://www.news.ro/externe/vladimir-putin-a-ordonat-inrolarea-a-286-000-de-rusi-pentru-serviciul-militar-obligatoriu-in-2027-1922400826002026120623089403",
-      "https://www.sfin.ro/recrutarea-militarilor-rusia/"
+      "altalanos"
     ],
     "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-8/8d388fa4-471d-4ac0-b6f6-6f7b0afdea6e/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 6,
+    "image": "https://cdn.adh.reperio.news/image-d/d6ae1401-0c35-4459-a221-761b2b2bdffb/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 5,
     "sources": [
       {
-        "source": "Săptămâna Financiară",
-        "title": "Putin a decretat recrutarea a 286.000 de militari în Rusia pentru 2027, printre cele mai mari contingente din ultimul deceniu",
-        "link": "https://www.sfin.ro/recrutarea-militarilor-rusia/"
-      },
-      {
         "source": "Adevărul",
-        "title": "Putin anunță recrutarea a 286.000 de militari în 2027. Rusia pregătește unul dintre cele mai ample contingente din ultimul deceniu",
-        "link": "https://adevarul.ro/stiri-externe/rusia/putin-anunta-recrutarea-a-286000-de-militari-in-2581783.html"
+        "title": "Alertă aeriană în România: locuitorii din județul Tulcea, avertizați prin RO-Alert după semnalarea unei posibile incursiuni de drone",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/alerta-aeriana-in-romania-locuitorii-din-judetul-2581939.html"
       },
       {
-        "source": "ProTV Stiri",
-        "title": "Putin dispune înrolarea a 286.000 de cetățeni ruși în armată în 2027. Decretul semnat de liderul de la Kremlin",
-        "link": "https://stirileprotv.ro/stiri/international/putin-dispune-inrolarea-a-286-000-de-cetateni-rusi-in-armata-in-2027-decretul-semnat-de-liderul-de-la-kremlin.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Vladimir Putin a ordonat înrolarea a 286.000 de ruşi pentru serviciul militar obligatoriu în 2027",
-        "link": "https://www.news.ro/externe/vladimir-putin-a-ordonat-inrolarea-a-286-000-de-rusi-pentru-serviciul-militar-obligatoriu-in-2027-1922400826002026120623089403"
+        "source": "Digi24",
+        "title": "Mesaj RO-Alert emis în nordul județului Tulcea, în a doua zi de Crăciun. Există riscul căderii unor drone",
+        "link": "https://www.digi24.ro/stiri/actualitate/mesaj-ro-alert-emis-in-nordul-judetului-tulcea-in-a-doua-zi-de-craciun-exista-riscul-caderii-unor-drone-4095659"
       },
       {
         "source": "G4Media",
-        "title": "Putin a semnat decretul pentru încorporarea a 286.000 de recruți în armata rusă în 2027",
-        "link": "https://www.g4media.ro/putin-a-semnat-decretul-pentru-incorporarea-a-286-000-de-recruti-in-armata-rusa-in-2027.html"
+        "title": "Mesaj RO-Alert privind posibila cădere a unor drone în nordul și estul județului Tulcea / Recomandări pentru cetățeni",
+        "link": "https://www.g4media.ro/mesaj-ro-alert-privind-posibila-cadere-a-unor-drone-in-nordul-si-estul-judetului-tulcea-recomandari-pentru-cetateni.html"
       },
       {
         "source": "Mediafax",
-        "title": "Putin ordonă încorporarea a 286.000 de ruși în 2027, al doilea cel mai mare contingent din ultimii zece ani",
-        "link": "https://www.mediafax.ro/externe/putin-ordona-incorporarea-a-286-000-de-rusi-in-2027-al-doilea-cel-mai-mare-contingent-din-ultimii-zece-ani-23865801"
+        "title": "RO-Alert: Populația din Tulcea, avertizată să nu se apropie de obiectele căzute din spațiul aerian",
+        "link": "https://www.mediafax.ro/social/ro-alert-populatia-din-tulcea-avertizata-sa-nu-se-apropie-de-obiectele-cazute-din-spatiul-aerian-23865916"
+      },
+      {
+        "source": "News.ro",
+        "title": "Mesaj RO-Alert privind posibila incursiune a unor drone, pentru nordul şi estul judeţului Tulcea",
+        "link": "https://www.news.ro/social/mesaj-ro-alert-privind-posibila-incursiune-a-unor-drone-pentru-nordul-si-estul-judetului-tulcea-1922401626182026121923091126"
       }
     ],
-    "published_at": 1798284032,
-    "title_hu": "286 ezer orosz állampolgárt hívnak be sorkatonai szolgálatra 2027-ben",
-    "lead_hu": "Vlagyimir Putyin december 25-én írta alá a 2027-re szóló behívási rendeletet, amely 286 ezer, 18 és 30 év közötti orosz állampolgárt érint. A létszám 25 ezerrel haladja meg a 2026-os keretet; az elmúlt évtizedben csak a 2025-ös kontingens volt nagyobb.",
-    "content_hu": "• **286 ezer behívott** A rendelet a tartalékos állományba nem tartozó, sorkatonai szolgálatra alkalmas, 18–30 éves állampolgárok behívását írja elő 2027-ben.\n\n• **25 ezer fős emelkedés** A 2027-es keret a 2026-ra meghatározott 261 ezernél nagyobb. A 2026-os kampány tavaszi szakaszában 141 ezren, ősszel pedig mintegy 120 ezren vonultak be.\n\n• **A második legnagyobb kontingens az évtizedben** 2025-ben 295 ezer, 2024-ben 283 ezer, 2023-ban pedig 277 ezer embert soroztak be. A 2027-es szám ezek közül csak a 2025-ös adatot nem éri el.\n\n• **Egész éves adminisztráció, két bevonulási időszak** Oroszország 2026-ban vezette be az egész évben zajló sorozási eljárásokat, és 2027-ben második alkalommal alkalmazza a rendszert. Az orvosi és pszichológiai vizsgálatok, valamint az adminisztratív ügyintézés egész évben történhet, a tényleges bevonulás viszont általában két időszakban zajlik. A felső korhatárt 2023-ban emelték 27-ről 30 évre.\n\n• **A szolgálatukat letöltők leszerelése** A rendelet a kötelező szolgálati idejüket befejező katonák, matrózok, őrmesterek és altisztek elbocsátásáról is rendelkezik.\n\n• **Eltérő állítások a frontszolgálatról** Az orosz hatóságok szerint a sorozási rendszer változtatásai nem kapcsolódnak az ukrajnai háborúhoz, és a sorkatonák harci bevetését is tagadják. A BBC és a Mediazona független nyilvántartása legalább 350, 2022 októbere óta harcokban meghalt sorkatonát tart számon.",
-    "title_ro": "Rusia va încorpora 286.000 de cetățeni în serviciul militar obligatoriu în 2027",
-    "lead_ro": "Vladimir Putin a semnat pe 25 decembrie decretul privind încorporarea a 286.000 de cetățeni ruși cu vârste între 18 și 30 de ani în 2027. Contingentul depășește cu 25.000 cifra stabilită pentru 2026 și este al doilea ca mărime din ultimul deceniu.",
-    "content_ro": "• **286.000 de persoane vizate** Decretul prevede încorporarea în 2027 a cetățenilor apți pentru serviciul militar obligatoriu, cu vârste între 18 și 30 de ani, care nu fac parte din rezervă.\n\n• **Creștere cu 25.000** Numărul este mai mare decât contingentul de 261.000 stabilit pentru 2026. În campania din 2026, 141.000 de bărbați au fost încorporați primăvara, iar aproximativ 120.000 toamna.\n\n• **Al doilea contingent ca mărime din ultimul deceniu** Rusia a încorporat 295.000 de persoane în 2025, 283.000 în 2024 și 277.000 în 2023. Dintre aceste cifre, doar cea din 2025 o depășește pe cea planificată pentru 2027.\n\n• **Proceduri pe tot parcursul anului, încorporări în două perioade** Sistemul cu proceduri de recrutare desfășurate pe tot parcursul anului a fost introdus în 2026, iar în 2027 va fi folosit pentru al doilea an consecutiv. Evaluările medicale și psihologice, precum și formalitățile administrative, pot avea loc oricând în cursul anului, însă încorporarea efectivă se desfășoară, de regulă, în două perioade. Limita superioară de vârstă a fost ridicată de la 27 la 30 de ani în 2023.\n\n• **Trecerea în rezervă a celor care și-au încheiat serviciul** Decretul prevede și eliberarea din serviciu a militarilor, marinarilor, sergenților și subofițerilor care au terminat perioada obligatorie.\n\n• **Poziții diferite privind participarea la lupte** Autoritățile ruse afirmă că schimbările sistemului de recrutare nu au legătură cu războiul din Ucraina și neagă trimiterea recruților în lupte. Evidența independentă realizată de BBC și Mediazona consemnează cel puțin 350 de recruți morți în confruntări începând din octombrie 2022.",
-    "kep_kereses": {
-      "wiki": "Vlagyimir Putyin",
-      "wiki_en": "Vladimir Putin"
-    },
-    "importance_score": 68.0,
+    "published_at": 1798304812,
+    "title_hu": "Alertă aeriană în România: locuitorii din județul Tulcea, avertizați prin RO-Alert după semnalarea unei posibile incursiuni de drone",
+    "lead_hu": "O alertă aeriană a fost transmisă sâmbătă seara, 26 decembrie, pentru locuitorii din nordul și estul județului Tulcea, după ce autoritățile au semnalat o posibilă incursiune de drone în apropierea spa...",
+    "content_hu": "O alertă aeriană a fost transmisă sâmbătă seara, 26 decembrie, pentru locuitorii din nordul și estul județului Tulcea, după ce autoritățile au semnalat o posibilă incursiune de drone în apropierea spațiului aerian al României.",
+    "importance_score": 65.0,
     "top_rank": 15,
     "is_top_hero": false,
     "is_top_list": true
@@ -1757,6 +1732,76 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_d5b52c7010",
+    "tags": [
+      "putyin",
+      "oroszorszag",
+      "sorkatonasag",
+      "behivas"
+    ],
+    "fingerprint": "e5e367038f4409b9f53283554f2d49b5",
+    "synth_links": [
+      "https://adevarul.ro/stiri-externe/rusia/putin-anunta-recrutarea-a-286000-de-militari-in-2581783.html",
+      "https://stirileprotv.ro/stiri/international/putin-dispune-inrolarea-a-286-000-de-cetateni-rusi-in-armata-in-2027-decretul-semnat-de-liderul-de-la-kremlin.html",
+      "https://www.g4media.ro/putin-a-semnat-decretul-pentru-incorporarea-a-286-000-de-recruti-in-armata-rusa-in-2027.html",
+      "https://www.mediafax.ro/externe/putin-ordona-incorporarea-a-286-000-de-rusi-in-2027-al-doilea-cel-mai-mare-contingent-din-ultimii-zece-ani-23865801",
+      "https://www.news.ro/externe/vladimir-putin-a-ordonat-inrolarea-a-286-000-de-rusi-pentru-serviciul-militar-obligatoriu-in-2027-1922400826002026120623089403",
+      "https://www.sfin.ro/recrutarea-militarilor-rusia/"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-8/8d388fa4-471d-4ac0-b6f6-6f7b0afdea6e/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 6,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Putin a decretat recrutarea a 286.000 de militari în Rusia pentru 2027, printre cele mai mari contingente din ultimul deceniu",
+        "link": "https://www.sfin.ro/recrutarea-militarilor-rusia/"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Putin anunță recrutarea a 286.000 de militari în 2027. Rusia pregătește unul dintre cele mai ample contingente din ultimul deceniu",
+        "link": "https://adevarul.ro/stiri-externe/rusia/putin-anunta-recrutarea-a-286000-de-militari-in-2581783.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Putin dispune înrolarea a 286.000 de cetățeni ruși în armată în 2027. Decretul semnat de liderul de la Kremlin",
+        "link": "https://stirileprotv.ro/stiri/international/putin-dispune-inrolarea-a-286-000-de-cetateni-rusi-in-armata-in-2027-decretul-semnat-de-liderul-de-la-kremlin.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Vladimir Putin a ordonat înrolarea a 286.000 de ruşi pentru serviciul militar obligatoriu în 2027",
+        "link": "https://www.news.ro/externe/vladimir-putin-a-ordonat-inrolarea-a-286-000-de-rusi-pentru-serviciul-militar-obligatoriu-in-2027-1922400826002026120623089403"
+      },
+      {
+        "source": "G4Media",
+        "title": "Putin a semnat decretul pentru încorporarea a 286.000 de recruți în armata rusă în 2027",
+        "link": "https://www.g4media.ro/putin-a-semnat-decretul-pentru-incorporarea-a-286-000-de-recruti-in-armata-rusa-in-2027.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Putin ordonă încorporarea a 286.000 de ruși în 2027, al doilea cel mai mare contingent din ultimii zece ani",
+        "link": "https://www.mediafax.ro/externe/putin-ordona-incorporarea-a-286-000-de-rusi-in-2027-al-doilea-cel-mai-mare-contingent-din-ultimii-zece-ani-23865801"
+      }
+    ],
+    "published_at": 1798284032,
+    "title_hu": "286 ezer orosz állampolgárt hívnak be sorkatonai szolgálatra 2027-ben",
+    "lead_hu": "Vlagyimir Putyin december 25-én írta alá a 2027-re szóló behívási rendeletet, amely 286 ezer, 18 és 30 év közötti orosz állampolgárt érint. A létszám 25 ezerrel haladja meg a 2026-os keretet; az elmúlt évtizedben csak a 2025-ös kontingens volt nagyobb.",
+    "content_hu": "• **286 ezer behívott** A rendelet a tartalékos állományba nem tartozó, sorkatonai szolgálatra alkalmas, 18–30 éves állampolgárok behívását írja elő 2027-ben.\n\n• **25 ezer fős emelkedés** A 2027-es keret a 2026-ra meghatározott 261 ezernél nagyobb. A 2026-os kampány tavaszi szakaszában 141 ezren, ősszel pedig mintegy 120 ezren vonultak be.\n\n• **A második legnagyobb kontingens az évtizedben** 2025-ben 295 ezer, 2024-ben 283 ezer, 2023-ban pedig 277 ezer embert soroztak be. A 2027-es szám ezek közül csak a 2025-ös adatot nem éri el.\n\n• **Egész éves adminisztráció, két bevonulási időszak** Oroszország 2026-ban vezette be az egész évben zajló sorozási eljárásokat, és 2027-ben második alkalommal alkalmazza a rendszert. Az orvosi és pszichológiai vizsgálatok, valamint az adminisztratív ügyintézés egész évben történhet, a tényleges bevonulás viszont általában két időszakban zajlik. A felső korhatárt 2023-ban emelték 27-ről 30 évre.\n\n• **A szolgálatukat letöltők leszerelése** A rendelet a kötelező szolgálati idejüket befejező katonák, matrózok, őrmesterek és altisztek elbocsátásáról is rendelkezik.\n\n• **Eltérő állítások a frontszolgálatról** Az orosz hatóságok szerint a sorozási rendszer változtatásai nem kapcsolódnak az ukrajnai háborúhoz, és a sorkatonák harci bevetését is tagadják. A BBC és a Mediazona független nyilvántartása legalább 350, 2022 októbere óta harcokban meghalt sorkatonát tart számon.",
+    "title_ro": "Rusia va încorpora 286.000 de cetățeni în serviciul militar obligatoriu în 2027",
+    "lead_ro": "Vladimir Putin a semnat pe 25 decembrie decretul privind încorporarea a 286.000 de cetățeni ruși cu vârste între 18 și 30 de ani în 2027. Contingentul depășește cu 25.000 cifra stabilită pentru 2026 și este al doilea ca mărime din ultimul deceniu.",
+    "content_ro": "• **286.000 de persoane vizate** Decretul prevede încorporarea în 2027 a cetățenilor apți pentru serviciul militar obligatoriu, cu vârste între 18 și 30 de ani, care nu fac parte din rezervă.\n\n• **Creștere cu 25.000** Numărul este mai mare decât contingentul de 261.000 stabilit pentru 2026. În campania din 2026, 141.000 de bărbați au fost încorporați primăvara, iar aproximativ 120.000 toamna.\n\n• **Al doilea contingent ca mărime din ultimul deceniu** Rusia a încorporat 295.000 de persoane în 2025, 283.000 în 2024 și 277.000 în 2023. Dintre aceste cifre, doar cea din 2025 o depășește pe cea planificată pentru 2027.\n\n• **Proceduri pe tot parcursul anului, încorporări în două perioade** Sistemul cu proceduri de recrutare desfășurate pe tot parcursul anului a fost introdus în 2026, iar în 2027 va fi folosit pentru al doilea an consecutiv. Evaluările medicale și psihologice, precum și formalitățile administrative, pot avea loc oricând în cursul anului, însă încorporarea efectivă se desfășoară, de regulă, în două perioade. Limita superioară de vârstă a fost ridicată de la 27 la 30 de ani în 2023.\n\n• **Trecerea în rezervă a celor care și-au încheiat serviciul** Decretul prevede și eliberarea din serviciu a militarilor, marinarilor, sergenților și subofițerilor care au terminat perioada obligatorie.\n\n• **Poziții diferite privind participarea la lupte** Autoritățile ruse afirmă că schimbările sistemului de recrutare nu au legătură cu războiul din Ucraina și neagă trimiterea recruților în lupte. Evidența independentă realizată de BBC și Mediazona consemnează cel puțin 350 de recruți morți în confruntări începând din octombrie 2022.",
+    "kep_kereses": {
+      "wiki": "Vlagyimir Putyin",
+      "wiki_en": "Vladimir Putin"
+    },
+    "importance_score": 63.0,
+    "top_rank": 21,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_229c1880db",
     "tags": [
       "vrancea",
@@ -1823,7 +1868,7 @@
       "wiki_en": "Vrancea County"
     },
     "importance_score": 63.0,
-    "top_rank": 21,
+    "top_rank": 22,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1893,7 +1938,7 @@
       "wiki_en": "Charles III"
     },
     "importance_score": 60.0,
-    "top_rank": 22,
+    "top_rank": 23,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1958,7 +2003,7 @@
       "wiki_en": "Brezoi"
     },
     "importance_score": 58.0,
-    "top_rank": 23,
+    "top_rank": 24,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2011,13 +2056,8 @@
     "title_ro": "Cadourile în bani între rude nu se impozitează, dar proveniența poate fi verificată",
     "lead_ro": "În România, sumele primite de la rude ca dar, donație sau împrumut real nu trebuie, de regulă, declarate și nu sunt supuse impozitului pe venit. Pentru transferurile mari, ANAF poate cere lămuriri privind proveniența banilor, iar veniturile cu sursă neidentificată pot fi impozitate, în anumite situații, cu 70%.",
     "content_ro": "• **Un cadou real din partea familiei nu este impozabil:** Potrivit informării ANAF din 12 martie 2025, beneficiarul nu trebuie să declare și nici să plătească impozit pe venit pentru banii primiți de la rude ca dar sau împrumut.\n\n• **Și ajutoarele financiare mai mari pot fi neimpozabile:** Banii oferiți de Crăciun, pentru cheltuieli gospodărești ori pentru cumpărarea unei mașini sau a unei locuințe pot fi scutiți de impozit dacă reprezintă într-adevăr un cadou, o donație sau un împrumut, iar sursa lor poate fi justificată.\n\n• **Un transfer bancar nu declanșează automat un control:** ANAF poate solicita informații bancare atunci când proveniența unei tranzacții importante nu este clară. Verificări pot apărea și dacă există o diferență semnificativă între venitul declarat și situația financiară efectivă; informarea anterioară indica o diferență de peste 10% din venitul declarat, dar de cel puțin 50.000 de lei.\n\n• **Veniturile cu sursă neidentificată pot fi taxate cu 70%:** Această cotă se poate aplica în anumite condiții dacă proveniența banilor nu poate fi stabilită. De asemenea, sumele prezentate ca ajutor familial, dar provenite în realitate din activități economice impozabile, pot atrage obligații fiscale.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": "",
-      "probak": 2
-    },
     "importance_score": 55.0,
-    "top_rank": 24,
+    "top_rank": 25,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2075,7 +2115,7 @@
       "wiki_en": "U-BT Cluj-Napoca"
     },
     "importance_score": 55.0,
-    "top_rank": 25,
+    "top_rank": 26,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2132,7 +2172,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 26,
+    "top_rank": 27,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2191,7 +2231,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 27,
+    "top_rank": 28,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2249,7 +2289,7 @@
       "wiki_en": "Australia"
     },
     "importance_score": 55.0,
-    "top_rank": 28,
+    "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2307,7 +2347,7 @@
       "wiki_en": ""
     },
     "importance_score": 53.0,
-    "top_rank": 29,
+    "top_rank": 30,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2372,7 +2412,7 @@
       "wiki_en": "Kyiv"
     },
     "importance_score": 53.0,
-    "top_rank": 30,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2436,7 +2476,7 @@
       "wiki_en": "Bocșa"
     },
     "importance_score": 50.0,
-    "top_rank": 31,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2494,7 +2534,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 32,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2552,7 +2592,7 @@
       "wiki_en": "Esmeraldas Province"
     },
     "importance_score": 48.0,
-    "top_rank": 33,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2611,7 +2651,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 34,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2669,7 +2709,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 35,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2727,7 +2767,7 @@
       "wiki_en": "Indonesia"
     },
     "importance_score": 48.0,
-    "top_rank": 36,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2779,7 +2819,7 @@
       "wiki_en": "Volodymyr Zelenskyy"
     },
     "importance_score": 45.0,
-    "top_rank": 37,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2817,7 +2857,7 @@
     "lead_ro": "Două femei au fost ucise, iar alte 24 de persoane au fost rănite, sâmbătă, la Riad, în urma ”căderi unor fragmente”, după interceptarea unei rachete trase de către rebelii huthi din Yemen, anunţă Apăr…",
     "content_ro": "Două femei au fost ucise, iar alte 24 de persoane au fost rănite, sâmbătă, la Riad, în urma ”căderi unor fragmente”, după interceptarea unei rachete trase de către rebelii huthi din Yemen, anunţă Apărarea Civilă saudită, relatează AFP.",
     "importance_score": 45.0,
-    "top_rank": 38,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2869,7 +2909,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 39,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2921,7 +2961,7 @@
       "wiki_en": "Sanae Takaichi"
     },
     "importance_score": 43.0,
-    "top_rank": 40,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2979,7 +3019,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 41,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3037,7 +3077,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 42,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3095,7 +3135,7 @@
       "wiki_en": "Porto Belo"
     },
     "importance_score": 43.0,
-    "top_rank": 43,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3153,7 +3193,7 @@
       "wiki_en": "Mary, mother of Jesus"
     },
     "importance_score": 43.0,
-    "top_rank": 44,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3212,7 +3252,7 @@
       "wiki_en": "United States"
     },
     "importance_score": 43.0,
-    "top_rank": 45,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3269,7 +3309,7 @@
       "wiki_en": "Romanian Revolution"
     },
     "importance_score": 43.0,
-    "top_rank": 46,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3315,7 +3355,7 @@
       "wiki_en": "Ford Motor Company"
     },
     "importance_score": 40.0,
-    "top_rank": 47,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3361,7 +3401,7 @@
       "wiki_en": "RT (TV network)"
     },
     "importance_score": 40.0,
-    "top_rank": 48,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3402,52 +3442,6 @@
     "title_ro": "Benjamin Netanyahu și-a chemat din nou susținătorii la protest la Tel Aviv",
     "lead_ro": "Fostul premier israelian Benjamin Netanyahu a convocat pentru sâmbătă seara o nouă manifestație la Tel Aviv, împotriva guvernului condus de Gadi Eisenkot. La protestul din săptămâna precedentă, 43 de membri ai forțelor de ordine au fost răniți, iar 43 de persoane au fost arestate.",
     "content_ro": "• **A fost anunțat un nou protest:** Netanyahu le-a cerut susținătorilor să se adune sâmbătă seara la intersecția străzilor Begin și Kaplan din Tel Aviv. Manifestația era programată să înceapă la ora locală 20:30.\n\n• **Protestul vizează guvernul:** Participanții sunt chemați să conteste cabinetul lui Gadi Eisenkot, învestit la 10 decembrie. Guvernul a primit votul de încredere al Parlamentului, inclusiv cu sprijinul unor deputați arabi israelieni.\n\n• **Protestul precedent a fost marcat de violențe:** Potrivit poliției, mii de persoane au participat la manifestația de săptămâna trecută, care s-a transformat într-o revoltă. Patruzeci și trei de membri ai forțelor de ordine au fost răniți și tot 43 de persoane au fost arestate.\n\n• **Au fost raportate atacuri și scandări rasiste:** Relatările menționează acte violente împotriva unor israelieni arabi, șoferi, trecători și jurnaliști, precum și scandări antiarabe la manifestațiile anterioare.",
-    "importance_score": 40.0,
-    "top_rank": 49,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_778621fa2d",
-    "tags": [
-      "sieles",
-      "hegyimentes",
-      "elsosegely",
-      "balesetmegelozes"
-    ],
-    "fingerprint": "9c1d9678495e86c77f6c6e95ad2e759e",
-    "synth_links": [
-      "https://stirileprotv.ro/stiri/social/cum-trebuie-sa-actionam-in-cazul-unui-accident-pe-partia-de-schi-primele-minute-pot-face-diferen-a.html",
-      "https://www.news.ro/social/recomandari-ale-salvamont-maramures-in-cazul-unui-accident-pe-partia-de-schi-primele-minute-pot-face-diferenta-1922405826302026121523090643"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33586/23090643/1/partie-2.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Cum trebuie să acționăm în cazul unui accident pe pârtia de schi: „Primele minute pot face diferenţa!”",
-        "link": "https://stirileprotv.ro/stiri/social/cum-trebuie-sa-actionam-in-cazul-unui-accident-pe-partia-de-schi-primele-minute-pot-face-diferen-a.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Recomandări ale Salvamont Maramureş în cazul unui accident pe pârtia de schi: Primele minute pot face diferenţa!",
-        "link": "https://www.news.ro/social/recomandari-ale-salvamont-maramures-in-cazul-unui-accident-pe-partia-de-schi-primele-minute-pot-face-diferenta-1922405826302026121523090643"
-      }
-    ],
-    "published_at": 1798294816,
-    "title_hu": "Ezeket tanácsolja a Salvamont sípályán történt baleset esetére",
-    "lead_hu": "A Salvamont Maramureș a 2026–2027-es síszezonra tekintettel összefoglalta, mit tehetnek a közelben lévők, amíg megérkeznek a hegyimentők. A legfontosabb a helyszín biztonságossá tétele, a segítség hívása és a sérült fölösleges mozgatásának elkerülése.",
-    "content_hu": "• **Őrizzék meg a nyugalmukat:** a közelben lévők mérjék fel a helyzetet, és csak akkor avatkozzanak közbe, ha ezzel nem veszélyeztetik magukat.\n\n• **Jelöljék meg a baleset helyszínét:** ha biztonságosan megtehető, két sílécet X alakban, a sérült fölött helyezzenek el úgy, hogy a többi síelő időben észrevegye és kikerülje a területet.\n\n• **Kérjenek segítséget:** értesítsék a pályán tartózkodó Salvamont-csapatot, vagy hívják a 112-es segélyhívót, illetve a 0SALVAMONT számot a 0725 826 668-as telefonszámon. Mondják el a baleset pontos helyét, a sérültek számát és állapotát, valamint az esetleges veszélyeket.\n\n• **Ne mozgassák fölöslegesen a sérültet:** gerincsérülés is fennállhat, ezért csak közvetlen veszély vagy életmentő beavatkozás indokolhatja a mozgatást. Rögtönzött módon ne próbálják elszállítani.\n\n• **Ellenőrizzék a sérült állapotát:** nézzék meg, reagál-e és lélegzik-e. Ha nem válaszol, azonnal hívják a 112-t, kapcsolják be a kihangosítót, és legfeljebb tíz másodpercig ellenőrizzék a légzését.",
-    "title_ro": "Recomandările Salvamont pentru accidentele produse pe pârtia de schi",
-    "lead_ro": "Salvamont Maramureș a prezentat măsuri pe care le pot lua persoanele aflate în apropiere până la sosirea salvatorilor, în sezonul de schi 2026–2027. Recomandările vizează protejarea locului accidentului, solicitarea ajutorului și evitarea deplasării inutile a victimei.",
-    "content_ro": "• **Păstrarea calmului:** martorii sunt îndemnați să evalueze situația și să intervină doar dacă nu se expun unui pericol.\n\n• **Semnalizarea locului accidentului:** dacă este sigur, două schiuri pot fi așezate în formă de X în amonte de victimă, astfel încât ceilalți schiori să observe zona și să o evite.\n\n• **Solicitarea ajutorului:** martorii pot alerta echipa Salvamont de pe domeniul schiabil sau pot apela 112 ori numărul 0SALVAMONT, 0725 826 668. Este important să comunice locul exact, numărul victimelor, starea acestora și eventualele pericole.\n\n• **Evitarea mișcării inutile a victimei:** poate exista o leziune a coloanei vertebrale, așa că deplasarea este justificată doar în caz de pericol imediat sau pentru manevre de salvare a vieții. Transportarea prin mijloace improvizate nu este recomandată.\n\n• **Verificarea stării victimei:** martorii trebuie să observe dacă aceasta răspunde și respiră. Dacă nu răspunde, trebuie să sune imediat la 112, să activeze difuzorul telefonului și să verifice respirația timp de cel mult zece secunde.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
     "importance_score": 40.0,
     "top_rank": 50,
     "is_top_hero": false,
@@ -3628,64 +3622,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_f94bedf885",
-    "tags": [
-      "calabar",
-      "nigeria",
-      "tomegpanik",
-      "karacsony"
-    ],
-    "fingerprint": "d1da680b063ef1845b0ad6e0ca8e7735",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/in-lume/au-crezut-ca-vor-primi-mancare-gratuita-de-craciun-2581788.html",
-      "https://hotnews.ro/busculada-in-nigeria-soldata-cu-19-victime-dupa-un-anunt-fals-privind-distribuirea-de-alimente-2442058",
-      "https://stirileprotv.ro/stiri/international/tragedie-in-nigeria-de-craciun-19-oameni-au-murit-intr-o-busculada-dupa-ce-au-aflat-ca-urmau-sa-fie-impartite-alimente.html",
-      "https://www.mediafax.ro/externe/un-zvon-privind-distribuirea-de-alimente-de-craciun-a-provocat-o-tragedie-in-nigeria-cel-putin-19-morti-23865658"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-a/aaaf0ea8-25a0-4866-979b-6e0bc3e2bcc0/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Au crezut că vor primi mâncare gratuită de Crăciun și au murit în îmbulzeala creată: 19 oameni, inclusiv copii, au sfârșit striviți în Nigeria, după un anunț fals",
-        "link": "https://adevarul.ro/stiri-externe/in-lume/au-crezut-ca-vor-primi-mancare-gratuita-de-craciun-2581788.html"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Busculadă în Nigeria soldată cu 19 victime, după un anunț fals privind distribuirea de alimente",
-        "link": "https://hotnews.ro/busculada-in-nigeria-soldata-cu-19-victime-dupa-un-anunt-fals-privind-distribuirea-de-alimente-2442058"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Tragedie în Nigeria, de Crăciun. 19 oameni au murit într-o busculadă, după ce au aflat că urmau să fie împărțite alimente",
-        "link": "https://stirileprotv.ro/stiri/international/tragedie-in-nigeria-de-craciun-19-oameni-au-murit-intr-o-busculada-dupa-ce-au-aflat-ca-urmau-sa-fie-impartite-alimente.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Un zvon privind distribuirea de alimente de Crăciun a provocat o tragedie în Nigeria. Cel puțin 19 morți",
-        "link": "https://www.mediafax.ro/externe/un-zvon-privind-distribuirea-de-alimente-de-craciun-a-provocat-o-tragedie-in-nigeria-cel-putin-19-morti-23865658"
-      }
-    ],
-    "published_at": 1798219071,
-    "title_hu": "Tizenkilenc áldozatot követelt a karácsonyi tömegpánik Calabarban",
-    "lead_hu": "Legalább 19 ember meghalt, 12 pedig megsérült december 25-én a dél-nigériai Calabarban, miután tömeg gyűlt össze egy karácsonyi élelmiszerosztás hírére. A rendőrség szerint a helyszínen nem osztottak rizst; a hatóságok az eset körülményeit vizsgálják.",
-    "content_hu": "• **Tizenkilenc halálos áldozat** A Calabarban történt tömegpánikban 15 nő és négy férfi vesztette életét, az áldozatok egyike kiskorú volt. További 12 embert sérülésekkel kórházba szállítottak.\n\n• **Egy rendezvény helyszínén gyűlt össze a tömeg** Több százan érkeztek a Boys Town Movement calabari helyszínére, mert olyan hír terjedt el, hogy karácsonyra rizst és más élelmiszert osztanak. A rendőrség közlése szerint a tolongás idején nem zajlott ételosztás.\n\n• **Asuquo Ekpenyong szenátort is meghallgatják** A politikus korábban szervezett karácsonyi élelmiszersegélyezést. A nyomozók azt próbálják tisztázni, hogy idén is tervezett-e ilyen akciót, vagy a helyiek következtettek erre a korábbi eseményekből.\n\n• **A rendőrség előzetes bejelentést kért az osztásokat szervezőktől** A nigériai rendőrség december 15-én arra figyelmeztetett, hogy az ünnepi élelmiszer- vagy pénzosztásokat szervezők előre jelezzék az eseményt, és kérjenek segítséget a tömeg irányításához. A calabari tömeget végül rendőri intézkedéssel oszlatták fel.\n\n• **Korábbi karácsonyi osztásoknál is történt hasonló tragédia** A források szerint 2024 decemberében és 2025-ben is halálos áldozatokkal, illetve sérülésekkel jártak karácsonyi ajándékosztások során kialakult tömegpánikok Nigériában.",
-    "title_ro": "Busculadă de Crăciun în Calabar: 19 persoane au murit",
-    "lead_ro": "Cel puțin 19 persoane au murit, iar alte 12 au fost rănite pe 25 decembrie, în orașul Calabar din sudul Nigeriei, după ce oamenii s-au adunat în urma unui zvon despre distribuirea de alimente. Poliția a precizat că în acel moment nu se împărțea orez și investighează circumstanțele tragediei.",
-    "content_ro": "• **19 persoane au murit** în busculada produsă la Calabar: 15 femei și patru bărbați, dintre care una dintre victime era minoră. Alte 12 persoane au fost transportate la spital cu răni.\n\n• **Mulțimea s-a strâns la sediul local al Boys Town Movement** Sute de oameni au venit după ce s-a răspândit informația că urma să se distribuie orez și alte alimente de Crăciun. Poliția a declarat că în momentul busculadei nu avea loc nicio distribuire.\n\n• **Senatoarea Asuquo Ekpenyong este audiată** În anii precedenți, aceasta organizase acțiuni de ajutorare cu alimente de Crăciun. Anchetatorii încearcă să afle dacă senatoarea plănuise o acțiune și în acest an sau dacă localnicii au presupus că aceasta va avea loc pe baza evenimentelor anterioare.\n\n• **Poliția le-a cerut organizatorilor să anunțe din timp distribuirea ajutoarelor** Pe 15 decembrie, autoritățile nigeriene au recomandat celor care pregătesc acțiuni de sărbători cu alimente sau bani să informeze poliția și să solicite sprijin pentru gestionarea mulțimilor. Oamenii adunați la Calabar au fost în cele din urmă dispersați de polițiști.\n\n• **În Nigeria au mai avut loc tragedii asemănătoare de Crăciun** Potrivit surselor, busculade produse în timpul unor distribuiri de cadouri în decembrie 2024 și în 2025 s-au soldat, de asemenea, cu morți și răniți.",
-    "kep_kereses": {
-      "wiki": "Calabar",
-      "wiki_en": "Calabar"
-    },
-    "importance_score": 40.0,
-    "top_rank": 54,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_af1a3f39ef",
     "tags": [
       "francia-sajtok",
@@ -3729,7 +3665,7 @@
     "lead_ro": "Yohann Barbe, vicepreședintele federației franceze a producătorilor de lapte, afirmă că noua lege agricolă americană pune în pericol denumirile alimentare protejate în Europa. El solicită Comisiei Europene să impună taxe suplimentare produselor provenite din Statele Unite.",
     "content_ro": "• **Noua lege americană** A fost promulgată de Donald Trump și urmărește să protejeze folosirea în SUA a cel puțin 53 de denumiri alimentare, între care camembert, brie, parmezan și feta.\n\n• **Protecția europeană** Unele dintre aceste denumiri beneficiază în Uniunea Europeană de protecție legată de originea geografică. În consecință, brânza Brie din Meaux ar putea fi comercializată alături de o variantă produsă în Statele Unite.\n\n• **Poziția lui Yohann Barbe** Vicepreședintele federației producătorilor de lapte a avertizat asupra riscului unei concurențe neloiale și a cerut Comisiei Europene să răspundă prin taxe suplimentare.\n\n• **Analiza autorităților franceze** Ministerul Agriculturii a anunțat că examinează efectele legii americane, în special ale secțiunii 3202, care vizează folosirea denumirilor produselor americane pe piețele de export.",
     "importance_score": 38.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3781,7 +3717,7 @@
       "wiki_en": "Romanian Police"
     },
     "importance_score": 38.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3829,7 +3765,7 @@
     "lead_ro": "O investigație Reuters bazată pe date din 19 țări europene estimează că, din 2005, peste 270.000 de persoane au murit direct sau indirect din cauza căldurii extreme. Pentru valurile de căldură din vara acestui an, bilanțul estimat este de 43.600 de decese.",
     "content_ro": "• **Peste 270.000 de decese din 2005** – Analiza Reuters a urmărit efectele căldurii asupra sănătății folosind date despre temperaturi și statistici privind mortalitatea din 19 țări.\n\n• **Estimare de 43.600 de decese în această vară** – Potrivit Reuters, atât de multe decese au fost asociate valurilor de căldură din Europa în acest an.\n\n• **Rata mortalității este în creștere** – Datele analizate indică o medie anuală de 2,6 decese asociate căldurii la 100.000 de locuitori în perioada 2005–2014 și de 5,1 în intervalul 2014–2026. Cele 19 țări incluse în investigație reprezintă aproximativ 70% din populația Europei.",
     "importance_score": 38.0,
-    "top_rank": 57,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3876,7 +3812,7 @@
       "wiki_en": "Aleksandr Dugin"
     },
     "importance_score": 35.0,
-    "top_rank": 58,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3922,7 +3858,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 59,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3968,7 +3904,7 @@
       "wiki_en": "Robert Garcia (California politician)"
     },
     "importance_score": 35.0,
-    "top_rank": 60,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4001,7 +3937,7 @@
     "lead_ro": "Susţinători ai mişcării islamiste libaneze Hezbollah au blocat sâmbătă axe rutiere către aeroportul de la Beirut, reluând astfel o mobilizare împotriva Guvernului, în urma unei scurte suspendări de Cr…",
     "content_ro": "Susţinători ai mişcării islamiste libaneze Hezbollah au blocat sâmbătă axe rutiere către aeroportul de la Beirut, reluând astfel o mobilizare împotriva Guvernului, în urma unei scurte suspendări de Crăciun, relatează AFP.",
     "importance_score": 35.0,
-    "top_rank": 61,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4043,7 +3979,7 @@
     "lead_ro": "În Franța, un bărbat de 48 de ani este cercetat pentru omor și tentativă de omor, fiind suspectat că a aruncat doi bebeluși pe fereastra unui apartament din Pantin. Unul dintre copii a murit, iar celălalt se află în stare critică.",
     "content_ro": "• **Inculpare în Franța** Un bărbat în vârstă de 48 de ani este suspectat de omor și tentativă de omor după ce, potrivit anchetatorilor, a aruncat doi bebeluși pe fereastra unei locuințe din Pantin, lângă Paris. Acesta riscă închisoarea pe viață.\n\n• **Un copil a murit** Unul dintre gemeni a decedat miercuri seară, iar celălalt se află în stare critică și primește îngrijiri la terapie intensivă.\n\n• **Împrejurările incidentului** Bărbatul, originar din Burkina Faso și stabilit în Italia, a venit miercuri dimineață la fosta parteneră. El ar fi încercat să o arunce pe femeie pe fereastră, i-ar fi agresat pe bebeluși și l-ar fi lovit și pe fiul acesteia, în vârstă de 14 ani.\n\n• **Reacția comunității** Aproximativ o sută de persoane s-au adunat în fața clădirii după incident.",
     "importance_score": 35.0,
-    "top_rank": 62,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4089,7 +4025,7 @@
       "wiki_en": "Bauchi State"
     },
     "importance_score": 35.0,
-    "top_rank": 63,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4135,7 +4071,7 @@
       "wiki_en": "Amazon Leo"
     },
     "importance_score": 35.0,
-    "top_rank": 64,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4181,7 +4117,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 65,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4227,7 +4163,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 66,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4274,7 +4210,7 @@
       "wiki_en": "Myawaddy"
     },
     "importance_score": 35.0,
-    "top_rank": 67,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4320,7 +4256,7 @@
       "wiki_en": "Aston Villa F.C."
     },
     "importance_score": 35.0,
-    "top_rank": 68,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4366,53 +4302,53 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 69,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_966632f08a",
+    "group_id": "group_778621fa2d",
     "tags": [
-      "therme-bucuresti",
-      "romania-turizmus",
-      "bukarest",
-      "vizipark"
+      "sieles",
+      "hegyimentes",
+      "elsosegely",
+      "balesetmegelozes"
     ],
-    "fingerprint": "6a8d21642fef8a5d671e63601707825f",
+    "fingerprint": "9c1d9678495e86c77f6c6e95ad2e759e",
     "synth_links": [
-      "https://adevarul.ro/economie/locul-de-la-marginea-bucurestiului-care-atrage-mai-2581909.html",
-      "https://www.zf.ro/companii/therme-bate-branul-principalul-vanzator-romaniei-simona-constantinescu-presedinta-federatiei-industriei-hoteliere-romania-lumea-vine-city-break-romania-therme-peste-1-5-milioane-vizitatori-anual-23318123"
+      "https://stirileprotv.ro/stiri/social/cum-trebuie-sa-actionam-in-cazul-unui-accident-pe-partia-de-schi-primele-minute-pot-face-diferen-a.html",
+      "https://www.news.ro/social/recomandari-ale-salvamont-maramures-in-cazul-unui-accident-pe-partia-de-schi-primele-minute-pot-face-diferenta-1922405826302026121523090643"
     ],
     "category": "Általános",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/25588/23318123/1/whatsapp-image-2026-04-28-at-11-02-12-1.jpg?width=700",
+    "image": "http://i0.1616.ro/media/2/2701/33586/23090643/1/partie-2.jpg?width=800",
     "is_synthesized": true,
     "rejected": false,
     "sources_count": 2,
     "sources": [
       {
-        "source": "Adevărul",
-        "title": "Locul de la marginea Bucureștiului care atrage mai mulți vizitatori decât Branul. Afacerea unui sibian a ajuns pe locul 7 în lume în topul parcurilor acvatice",
-        "link": "https://adevarul.ro/economie/locul-de-la-marginea-bucurestiului-care-atrage-mai-2581909.html"
+        "source": "ProTV Stiri",
+        "title": "Cum trebuie să acționăm în cazul unui accident pe pârtia de schi: „Primele minute pot face diferenţa!”",
+        "link": "https://stirileprotv.ro/stiri/social/cum-trebuie-sa-actionam-in-cazul-unui-accident-pe-partia-de-schi-primele-minute-pot-face-diferen-a.html"
       },
       {
-        "source": "Ziarul Financiar",
-        "title": "Therme bate Branul: „Este principalul vânzător al României”. Simona Constantinescu, preşedinta Federaţiei Industriei Hoteliere din România: Lumea vine în city break în România pentru Therme. Are peste 1,5 milioane de vizitatori anual",
-        "link": "https://www.zf.ro/companii/therme-bate-branul-principalul-vanzator-romaniei-simona-constantinescu-presedinta-federatiei-industriei-hoteliere-romania-lumea-vine-city-break-romania-therme-peste-1-5-milioane-vizitatori-anual-23318123"
+        "source": "News.ro",
+        "title": "Recomandări ale Salvamont Maramureş în cazul unui accident pe pârtia de schi: Primele minute pot face diferenţa!",
+        "link": "https://www.news.ro/social/recomandari-ale-salvamont-maramures-in-cazul-unui-accident-pe-partia-de-schi-primele-minute-pot-face-diferenta-1922405826302026121523090643"
       }
     ],
-    "published_at": 1798294708,
-    "title_hu": "A Therme București a Bran-kastélynál is több látogatót vonz",
-    "lead_hu": "A Bukarest közelében működő Therme București 2025-ben 1,7 millió látogatót fogadott, és ezzel megelőzte a Bran-kastélyt. A létesítmény a világ hetedik leglátogatottabb víziparkja lett.",
-    "content_hu": "• **1,7 millió látogató 2025-ben** A balotești-i komplexum látogatószáma 5,6 százalékkal nőtt az előző évi 1,61 millióhoz képest.\n\n• **A Bran-kastély elé került** Simona Constantinescu, a Román Szállodaipari Szövetség elnöke szerint a Therme évente több mint 1,5 millió vendéget vonz, és a Bran-kastélyt megelőzve fontos romániai city break célponttá vált.\n\n• **Hetedik a víziparkok világranglistáján** A Global Experience Index 2025 adatai alapján a bukaresti létesítmény a világ leglátogatottabb víziparkjai között a hetedik helyet szerezte meg.\n\n• **Külföldi vendégeket is vonz** Constantinescu az Egyesült Királyságot és Izraelt emelte ki a látogatók származási országai közül; szerinte a szolgáltatások ár-érték aránya is szerepet játszik a népszerűségben.",
-    "title_ro": "Therme București atrage mai mulți vizitatori decât Castelul Bran",
-    "lead_ro": "Complexul Therme București a primit 1,7 milioane de vizitatori în 2025, depășind Castelul Bran. Potrivit Global Experience Index 2025, parcul acvatic s-a clasat pe locul al șaptelea la nivel mondial după numărul de vizitatori.",
-    "content_ro": "• **1,7 milioane de vizitatori în 2025** Complexul din Balotești a înregistrat o creștere de 5,6% față de anul anterior, când numărul vizitatorilor a fost de 1,61 milioane.\n\n• **A depășit Castelul Bran** Simona Constantinescu, președinta Federației Industriei Hoteliere din România, a afirmat că Therme primește anual peste 1,5 milioane de vizitatori și a devenit o atracție importantă pentru city breakuri în România.\n\n• **Locul al șaptelea în clasamentul mondial** Datele Global Experience Index 2025 plasează complexul bucureștean pe poziția a șaptea între cele mai vizitate parcuri acvatice din lume.\n\n• **Vizitatori din străinătate** Constantinescu a menționat că printre piețele importante se numără Regatul Unit și Israelul, iar raportul dintre calitatea serviciilor și preț contribuie la atractivitatea complexului.",
+    "published_at": 1798294816,
+    "title_hu": "Ezeket tanácsolja a Salvamont sípályán történt baleset esetére",
+    "lead_hu": "A Salvamont Maramureș a 2026–2027-es síszezonra tekintettel összefoglalta, mit tehetnek a közelben lévők, amíg megérkeznek a hegyimentők. A legfontosabb a helyszín biztonságossá tétele, a segítség hívása és a sérült fölösleges mozgatásának elkerülése.",
+    "content_hu": "• **Őrizzék meg a nyugalmukat:** a közelben lévők mérjék fel a helyzetet, és csak akkor avatkozzanak közbe, ha ezzel nem veszélyeztetik magukat.\n\n• **Jelöljék meg a baleset helyszínét:** ha biztonságosan megtehető, két sílécet X alakban, a sérült fölött helyezzenek el úgy, hogy a többi síelő időben észrevegye és kikerülje a területet.\n\n• **Kérjenek segítséget:** értesítsék a pályán tartózkodó Salvamont-csapatot, vagy hívják a 112-es segélyhívót, illetve a 0SALVAMONT számot a 0725 826 668-as telefonszámon. Mondják el a baleset pontos helyét, a sérültek számát és állapotát, valamint az esetleges veszélyeket.\n\n• **Ne mozgassák fölöslegesen a sérültet:** gerincsérülés is fennállhat, ezért csak közvetlen veszély vagy életmentő beavatkozás indokolhatja a mozgatást. Rögtönzött módon ne próbálják elszállítani.\n\n• **Ellenőrizzék a sérült állapotát:** nézzék meg, reagál-e és lélegzik-e. Ha nem válaszol, azonnal hívják a 112-t, kapcsolják be a kihangosítót, és legfeljebb tíz másodpercig ellenőrizzék a légzését.",
+    "title_ro": "Recomandările Salvamont pentru accidentele produse pe pârtia de schi",
+    "lead_ro": "Salvamont Maramureș a prezentat măsuri pe care le pot lua persoanele aflate în apropiere până la sosirea salvatorilor, în sezonul de schi 2026–2027. Recomandările vizează protejarea locului accidentului, solicitarea ajutorului și evitarea deplasării inutile a victimei.",
+    "content_ro": "• **Păstrarea calmului:** martorii sunt îndemnați să evalueze situația și să intervină doar dacă nu se expun unui pericol.\n\n• **Semnalizarea locului accidentului:** dacă este sigur, două schiuri pot fi așezate în formă de X în amonte de victimă, astfel încât ceilalți schiori să observe zona și să o evite.\n\n• **Solicitarea ajutorului:** martorii pot alerta echipa Salvamont de pe domeniul schiabil sau pot apela 112 ori numărul 0SALVAMONT, 0725 826 668. Este important să comunice locul exact, numărul victimelor, starea acestora și eventualele pericole.\n\n• **Evitarea mișcării inutile a victimei:** poate exista o leziune a coloanei vertebrale, așa că deplasarea este justificată doar în caz de pericol imediat sau pentru manevre de salvare a vieții. Transportarea prin mijloace improvizate nu este recomandată.\n\n• **Verificarea stării victimei:** martorii trebuie să observe dacă aceasta răspunde și respiră. Dacă nu răspunde, trebuie să sune imediat la 112, să activeze difuzorul telefonului și să verifice respirația timp de cel mult zece secunde.",
     "kep_kereses": {
       "wiki": "",
-      "wiki_en": "Therme Bucharest"
+      "wiki_en": ""
     },
-    "importance_score": 35.0,
-    "top_rank": 70,
+    "importance_score": 33.0,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4458,7 +4394,7 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 33.0,
-    "top_rank": 71,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4505,53 +4441,7 @@
       "wiki_en": "Meta Platforms"
     },
     "importance_score": 33.0,
-    "top_rank": 72,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_f9329a9995",
-    "tags": [
-      "sudarsan-pattnaik",
-      "homokszobraszat",
-      "india",
-      "vilagrekord"
-    ],
-    "fingerprint": "d740e72ab24f8a6e3c66c5f4bf28f1aa",
-    "synth_links": [
-      "https://www.g4media.ro/video-un-mos-craciun-din-nisip-si-13-000-de-flori-au-stabilit-un-record-mondial-in-india.html",
-      "https://www.mediafax.ro/life-inedit/un-mos-craciun-urias-realizat-din-nisip-si-13-000-de-flori-a-stabilit-un-record-mondial-in-india-23865715"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/mos-craciun-900x1200.jpeg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "VIDEO | Un Moș Crăciun din nisip și 13.000 de flori au stabilit un record mondial în India",
-        "link": "https://www.g4media.ro/video-un-mos-craciun-din-nisip-si-13-000-de-flori-au-stabilit-un-record-mondial-in-india.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Un Moș Crăciun uriaș, realizat din nisip și 13.000 de flori, a stabilit un record mondial în India",
-        "link": "https://www.mediafax.ro/life-inedit/un-mos-craciun-urias-realizat-din-nisip-si-13-000-de-flori-a-stabilit-un-record-mondial-in-india-23865715"
-      }
-    ],
-    "published_at": 1798284004,
-    "title_hu": "Virágokkal díszített, csaknem 40 méteres Mikulás-szobor állított rekordot Indiában",
-    "lead_hu": "Sudarsan Pattnaik indiai homokművész 39,6 méter hosszú Mikulás-szobrot készített Puri városának Niladri strandján. A 13 ezer friss virággal díszített alkotást a World Records Book of India hitelesítette, ez Pattnaik 25. világrekordja.",
-    "content_hu": "• **A rekordalkotás** Pattnaik a szobrot karácsony előestéjén mutatta be az indiai Puri város Niladri strandján.\n\n• **A méret és a díszítés** A homokból készült Mikulás 39,6 méter hosszú, és 13 ezer friss virággal dekorálták.\n\n• **A közreműködők** A művész homokművészeti intézetének 25 hallgatója vett részt az alkotás elkészítésében, amely mintegy 12 órát vett igénybe.\n\n• **A hitelesítés** A World Records Book of India hivatalosan is elismerte az alkotást; ez Pattnaik 25. világrekordja.\n\n• **Az üzenet** Pattnaik a közösségi oldalán a világ békéjét hangsúlyozta, és megköszönte a hallgatók segítségét.",
-    "title_ro": "Un Moș Crăciun de aproape 40 de metri, decorat cu flori, a stabilit un record în India",
-    "lead_ro": "Artistul indian Sudarsan Pattnaik a realizat o sculptură de nisip în formă de Moș Crăciun, lungă de 39,6 metri, pe plaja Niladri din orașul Puri. Decorată cu 13.000 de flori proaspete, lucrarea a fost omologată de World Records Book of India și reprezintă al 25-lea record mondial al artistului.",
-    "content_ro": "• **Lucrarea-record** Pattnaik a prezentat sculptura în Ajunul Crăciunului, pe plaja Niladri din orașul indian Puri.\n\n• **Dimensiunea și decorul** Moș Crăciunul realizat din nisip măsoară 39,6 metri în lungime și a fost împodobit cu 13.000 de flori proaspete.\n\n• **Participanții** La realizarea sculpturii au contribuit 25 de studenți ai institutului de artă în nisip al artistului, iar proiectul a durat aproximativ 12 ore.\n\n• **Omologarea** World Records Book of India a recunoscut oficial creația, care este al 25-lea record mondial al lui Pattnaik.\n\n• **Mesajul artistului** Pattnaik a transmis pe platforma X un mesaj pentru pacea mondială și le-a mulțumit studenților pentru ajutor.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": "Sudarsan Pattnaik"
-    },
-    "importance_score": 33.0,
-    "top_rank": 73,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4603,7 +4493,7 @@
       "wiki_en": "Mary, mother of Jesus"
     },
     "importance_score": 33.0,
-    "top_rank": 74,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4651,7 +4541,7 @@
     "lead_ro": "În prima zi de Crăciun, Péter Magyar a publicat pe Facebook un videoclip prezentat ca o transmisiune din locuința sa. Deși durata afișată era de 6 ore și 19 minute, înregistrarea de aproximativ 20 de minute se repeta.",
     "content_ro": "• **În prima zi de Crăciun** Péter Magyar a pornit, la ora 10, videoclipul de pe Facebook care părea o transmisiune din locuința sa.\n\n• **Înregistrare repetată** Materialul, afișat ca având peste șase ore, era de fapt o filmare de aproximativ 20 de minute redată în buclă; durata indicată era de 6 ore și 19 minute.\n\n• **Scene liniștite de acasă** În înregistrare, Magyar a pus lemne pe foc, a citit, și-a turnat o băutură și a aranjat ceva în brad. Nu a vorbit, iar pe fundal se auzea muzică ambientală.\n\n• **Mesaj pentru urmăritori** După videoclip, Magyar le-a mulțumit celor care s-au relaxat alături de el, a spus că s-a revigorat și și-a cerut scuze propagandiștilor și trollilor pentru munca suplimentară de Crăciun.",
     "importance_score": 33.0,
-    "top_rank": 75,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4703,7 +4593,7 @@
       "wiki_en": "Russo-Ukrainian War"
     },
     "importance_score": 30.0,
-    "top_rank": 76,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4755,7 +4645,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 77,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4807,7 +4697,53 @@
       "wiki_en": "United Airlines"
     },
     "importance_score": 30.0,
-    "top_rank": 78,
+    "top_rank": 76,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_966632f08a",
+    "tags": [
+      "therme-bucuresti",
+      "romania-turizmus",
+      "bukarest",
+      "vizipark"
+    ],
+    "fingerprint": "6a8d21642fef8a5d671e63601707825f",
+    "synth_links": [
+      "https://adevarul.ro/economie/locul-de-la-marginea-bucurestiului-care-atrage-mai-2581909.html",
+      "https://www.zf.ro/companii/therme-bate-branul-principalul-vanzator-romaniei-simona-constantinescu-presedinta-federatiei-industriei-hoteliere-romania-lumea-vine-city-break-romania-therme-peste-1-5-milioane-vizitatori-anual-23318123"
+    ],
+    "category": "Általános",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/25588/23318123/1/whatsapp-image-2026-04-28-at-11-02-12-1.jpg?width=700",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Locul de la marginea Bucureștiului care atrage mai mulți vizitatori decât Branul. Afacerea unui sibian a ajuns pe locul 7 în lume în topul parcurilor acvatice",
+        "link": "https://adevarul.ro/economie/locul-de-la-marginea-bucurestiului-care-atrage-mai-2581909.html"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Therme bate Branul: „Este principalul vânzător al României”. Simona Constantinescu, preşedinta Federaţiei Industriei Hoteliere din România: Lumea vine în city break în România pentru Therme. Are peste 1,5 milioane de vizitatori anual",
+        "link": "https://www.zf.ro/companii/therme-bate-branul-principalul-vanzator-romaniei-simona-constantinescu-presedinta-federatiei-industriei-hoteliere-romania-lumea-vine-city-break-romania-therme-peste-1-5-milioane-vizitatori-anual-23318123"
+      }
+    ],
+    "published_at": 1798294708,
+    "title_hu": "A Therme București a Bran-kastélynál is több látogatót vonz",
+    "lead_hu": "A Bukarest közelében működő Therme București 2025-ben 1,7 millió látogatót fogadott, és ezzel megelőzte a Bran-kastélyt. A létesítmény a világ hetedik leglátogatottabb víziparkja lett.",
+    "content_hu": "• **1,7 millió látogató 2025-ben** A balotești-i komplexum látogatószáma 5,6 százalékkal nőtt az előző évi 1,61 millióhoz képest.\n\n• **A Bran-kastély elé került** Simona Constantinescu, a Román Szállodaipari Szövetség elnöke szerint a Therme évente több mint 1,5 millió vendéget vonz, és a Bran-kastélyt megelőzve fontos romániai city break célponttá vált.\n\n• **Hetedik a víziparkok világranglistáján** A Global Experience Index 2025 adatai alapján a bukaresti létesítmény a világ leglátogatottabb víziparkjai között a hetedik helyet szerezte meg.\n\n• **Külföldi vendégeket is vonz** Constantinescu az Egyesült Királyságot és Izraelt emelte ki a látogatók származási országai közül; szerinte a szolgáltatások ár-érték aránya is szerepet játszik a népszerűségben.",
+    "title_ro": "Therme București atrage mai mulți vizitatori decât Castelul Bran",
+    "lead_ro": "Complexul Therme București a primit 1,7 milioane de vizitatori în 2025, depășind Castelul Bran. Potrivit Global Experience Index 2025, parcul acvatic s-a clasat pe locul al șaptelea la nivel mondial după numărul de vizitatori.",
+    "content_ro": "• **1,7 milioane de vizitatori în 2025** Complexul din Balotești a înregistrat o creștere de 5,6% față de anul anterior, când numărul vizitatorilor a fost de 1,61 milioane.\n\n• **A depășit Castelul Bran** Simona Constantinescu, președinta Federației Industriei Hoteliere din România, a afirmat că Therme primește anual peste 1,5 milioane de vizitatori și a devenit o atracție importantă pentru city breakuri în România.\n\n• **Locul al șaptelea în clasamentul mondial** Datele Global Experience Index 2025 plasează complexul bucureștean pe poziția a șaptea între cele mai vizitate parcuri acvatice din lume.\n\n• **Vizitatori din străinătate** Constantinescu a menționat că printre piețele importante se numără Regatul Unit și Israelul, iar raportul dintre calitatea serviciilor și preț contribuie la atractivitatea complexului.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": "Therme Bucharest"
+    },
+    "importance_score": 28.0,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4853,7 +4789,7 @@
       "wiki_en": "Kyiv"
     },
     "importance_score": 28.0,
-    "top_rank": 79,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4899,7 +4835,7 @@
       "wiki_en": "Danube"
     },
     "importance_score": 28.0,
-    "top_rank": 80,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4945,7 +4881,7 @@
       "wiki_en": "Olimpiu Moruțan"
     },
     "importance_score": 28.0,
-    "top_rank": 81,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4991,7 +4927,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 82,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5033,7 +4969,7 @@
     "lead_ro": "Anna Medvedeva, o femeie de 34 de ani din regiunea rusă Riazan, a fost condamnată la opt ani de detenție pentru finanțarea terorismului. Cazul a vizat o contribuție de 173 de ruble trimisă prin Telegram unor canale asociate Corpului Voluntarilor Ruși.",
     "content_ro": "• **Condamnare la opt ani** O instanță militară rusă a decis ca Anna Medvedeva să execute pedeapsa într-o colonie penitenciară cu regim general, după ce a găsit-o vinovată de finanțarea terorismului.\n\n• **Contribuții prin Telegram** Potrivit acuzației, femeia în vârstă de 34 de ani, din regiunea Riazan, a trimis „stele” în valoare totală de 173 de ruble unor canale Telegram asociate Corpului Voluntarilor Ruși (RDK).\n\n• **Bani și telefon confiscate** Instanța a dispus confiscarea telefonului Medvedevei și a sumei de 173 de ruble.",
     "importance_score": 28.0,
-    "top_rank": 83,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5079,7 +5015,7 @@
       "wiki_en": "Albanian Riviera"
     },
     "importance_score": 28.0,
-    "top_rank": 84,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5126,7 +5062,7 @@
       "wiki_en": "Andrii Melnyk"
     },
     "importance_score": 28.0,
-    "top_rank": 85,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5172,7 +5108,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 86,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5218,7 +5154,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 87,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5264,7 +5200,7 @@
       "wiki_en": "Marius Șumudică"
     },
     "importance_score": 28.0,
-    "top_rank": 88,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5310,7 +5246,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 89,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5356,7 +5292,7 @@
       "wiki_en": "Pascal Jansen"
     },
     "importance_score": 28.0,
-    "top_rank": 90,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5402,7 +5338,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 91,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5448,7 +5384,7 @@
       "wiki_en": "Ion Țiriac"
     },
     "importance_score": 28.0,
-    "top_rank": 92,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5495,99 +5431,53 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 93,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_678e2ff318",
+    "group_id": "group_f9329a9995",
     "tags": [
-      "ukrajna",
-      "robotika",
-      "civil-evakualas",
-      "orosz-ukran-haboru"
+      "sudarsan-pattnaik",
+      "homokszobraszat",
+      "india",
+      "vilagrekord"
     ],
-    "fingerprint": "68b4e6a12deff006865b82fab463366c",
+    "fingerprint": "d740e72ab24f8a6e3c66c5f4bf28f1aa",
     "synth_links": [
-      "https://www.mediafax.ro/stirile-zilei/cum-au-coordonat-soldatii-ucraineni-salvarea-a-patru-civili-fara-a-intra-intr-un-sat-aflat-in-apropierea-frontului-23865862",
-      "https://www.sfin.ro/robot-terestru-pentru-evacuare-ucraina/"
+      "https://www.g4media.ro/video-un-mos-craciun-din-nisip-si-13-000-de-flori-au-stabilit-un-record-mondial-in-india.html",
+      "https://www.mediafax.ro/life-inedit/un-mos-craciun-urias-realizat-din-nisip-si-13-000-de-flori-a-stabilit-un-record-mondial-in-india-23865715"
     ],
     "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/Russia_Ukraine_War_Robots_Evacuation_39763-150x150.jpg",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/mos-craciun-900x1200.jpeg",
     "is_synthesized": true,
     "rejected": false,
     "sources_count": 2,
     "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Cum au coordonat soldații ucraineni salvarea a patru civili fără a intra într-un sat aflat în apropierea frontului",
-        "link": "https://www.mediafax.ro/stirile-zilei/cum-au-coordonat-soldatii-ucraineni-salvarea-a-patru-civili-fara-a-intra-intr-un-sat-aflat-in-apropierea-frontului-23865862"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Militarii ucraineni au evacuat patru civili dintr-un sat de lângă front cu ajutorul unui robot terestru",
-        "link": "https://www.sfin.ro/robot-terestru-pentru-evacuare-ucraina/"
-      }
-    ],
-    "published_at": 1798283735,
-    "title_hu": "Földi robotokkal mentettek ki négy civilt egy ukrajnai frontközeli faluból",
-    "lead_hu": "Ukrán katonák két távirányítású földi robot segítségével juttattak biztonságba négy civilt egy front közelében fekvő településről. Az evakuálás során a katonáknak nem kellett közvetlenül belépniük a veszélyes területre.",
-    "content_hu": "• **Négy civilt evakuáltak** az ukrán katonák földi robotokkal egy frontközeli faluból; az embereket a harkivi régióban önkéntesek vették át.\n\n• **Két robot vett részt a műveletben.** A járművek körülbelül tíz kilométerre haladtak egymástól: az egyik az embereket, a másik a csomagjaikat szállította.\n\n• **Az út mintegy húsz kilométeres volt, és több mint két órán át tartott.** A háromnapos előkészítés után végrehajtott akciót a harcok ünnepi tűzszünet idején tapasztalt enyhülése tette lehetővé.\n\n• **A 88 éves Nina Posunko is a kimenekítettek között volt.** A nő azután döntött az indulás mellett, hogy december 6-án egy orosz támadás lerombolta az otthonát.",
-    "title_ro": "Patru civili au fost evacuați dintr-un sat ucrainean de lângă front cu ajutorul unor roboți tereștri",
-    "lead_ro": "Militari ucraineni au folosit doi roboți tereștri pentru a scoate în siguranță patru civili dintr-o localitate aflată în apropierea frontului. Operațiunea a redus riscul ca soldații să intre direct în zona periculoasă.",
-    "content_ro": "• **Patru civili au fost evacuați** dintr-un sat din apropierea frontului, iar voluntarii i-au preluat în siguranță în regiunea Harkov.\n\n• **La operațiune au participat doi roboți.** Aceștia au înaintat la aproximativ zece kilometri unul de celălalt; unul a transportat oamenii, iar celălalt bagajele lor.\n\n• **Traseul a avut circa 20 de kilometri și a durat peste două ore.** Misiunea, pregătită timp de trei zile, a fost pusă în aplicare în perioada unei armistițiu de sărbători, când luptele s-au temperat.\n\n• **Printre persoanele evacuate s-a aflat Nina Posunko, în vârstă de 88 de ani.** Femeia a hotărât să plece după ce un atac rusesc i-a distrus locuința pe 6 decembrie.",
-    "kep_kereses": {
-      "wiki": "Ukrán Fegyveres Erők",
-      "wiki_en": "Armed Forces of Ukraine"
-    },
-    "importance_score": 28.0,
-    "top_rank": 94,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_35e36e8565",
-    "tags": [
-      "mesterseges-intelligencia",
-      "yougov",
-      "technologia",
-      "szabalyozas"
-    ],
-    "fingerprint": "f3bc93709e8e9c8957f0c35a8c874b63",
-    "synth_links": [
-      "https://transtelex.ro/techtud/2026/12/26/mesterseges-intelligencia-europa-amerikai-pesszimizmus-bizalmatlansag",
-      "https://www.g4media.ro/opinia-publica-occidentala-fata-de-inteligenta-artificiala-marcata-de-pesimism-si-ingrijorare.html"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2026/09/profimedia-1130639657-scaled.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Transtelex",
-        "title": "Nyugaton az emberek egyre pesszimistábbak a mesterséges intelligenciával kapcsolatban",
-        "link": "https://transtelex.ro/techtud/2026/12/26/mesterseges-intelligencia-europa-amerikai-pesszimizmus-bizalmatlansag"
-      },
       {
         "source": "G4Media",
-        "title": "Opinia publică occidentală față de inteligență artificială, marcată de pesimism și îngrijorare",
-        "link": "https://www.g4media.ro/opinia-publica-occidentala-fata-de-inteligenta-artificiala-marcata-de-pesimism-si-ingrijorare.html"
+        "title": "VIDEO | Un Moș Crăciun din nisip și 13.000 de flori au stabilit un record mondial în India",
+        "link": "https://www.g4media.ro/video-un-mos-craciun-din-nisip-si-13-000-de-flori-au-stabilit-un-record-mondial-in-india.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Un Moș Crăciun uriaș, realizat din nisip și 13.000 de flori, a stabilit un record mondial în India",
+        "link": "https://www.mediafax.ro/life-inedit/un-mos-craciun-urias-realizat-din-nisip-si-13-000-de-flori-a-stabilit-un-record-mondial-in-india-23865715"
       }
     ],
-    "published_at": 1798283554,
-    "title_hu": "A nyugati közvélemény óvatos az MI fejlődésével kapcsolatban",
-    "lead_hu": "Egy hat országban végzett YouGov-felmérés szerint a válaszadók körében gyakoribb az aggodalom, mint a mesterséges intelligenciával kapcsolatos derűlátás. Sokan szigorúbb korlátozásokat és lassabb fejlesztési ütemet szeretnének.",
-    "content_hu": "• **Hat ország közvéleményét vizsgálták:** A YouGov decemberi kutatása Dániában, Franciaországban, Németországban, Olaszországban, az Egyesült Királyságban és az Egyesült Államokban mérte fel az MI megítélését.\n\n• **Többen pesszimisták, mint optimisták:** Országonként a válaszadók 39–53 százaléka aggódóan tekintett a technológiára, míg 17–24 százalékuk volt derűlátó.\n\n• **Alacsony a fejlesztő cégek iránti bizalom:** A megkérdezettek 62–80 százaléka kevéssé vagy egyáltalán nem bízik abban, hogy az MI-vállalatok felelősen fejlesztik a technológiát. Sok válaszadó a kormányok ellenőrzési képességét is kétségesnek tartja.\n\n• **Sokan elégtelennek tartják a szabályozást:** Franciaországban 49, az Egyesült Királyságban 71 százalék vélte úgy, hogy az MI-cégekre túl kevés előírás vonatkozik; a szabályokat túlzónak tartók aránya 3–11 százalék között alakult.\n\n• **A többség lassítaná a fejlesztést:** Mind a hat országban a válaszadók 54–61 százaléka a mesterséges intelligencia fejlődési ütemének mérséklését választotta a felmérésben szereplő lehetőségek közül.",
-    "title_ro": "Publicul occidental privește cu prudență dezvoltarea inteligenței artificiale",
-    "lead_ro": "Un sondaj YouGov realizat în șase țări arată că îngrijorarea față de inteligența artificială este mai răspândită decât optimismul. Mulți respondenți cer reguli mai stricte și o dezvoltare mai lentă a tehnologiei.",
-    "content_ro": "• **Sondajul a cuprins șase țări:** Cercetarea YouGov din decembrie a analizat opiniile despre inteligența artificială în Danemarca, Franța, Germania, Italia, Regatul Unit și Statele Unite.\n\n• **Pesimismul este mai răspândit decât optimismul:** În funcție de țară, 39–53% dintre respondenți s-au declarat pesimiști în privința tehnologiei, iar 17–24% au avut o atitudine optimistă.\n\n• **Încrederea în companiile din domeniu este redusă:** Între 62% și 80% dintre participanți au spus că au puțină încredere sau deloc în dezvoltarea responsabilă a inteligenței artificiale de către companii. Mulți se îndoiesc și de capacitatea guvernelor de a supraveghea sectorul.\n\n• **Mulți consideră insuficiente regulile existente:** Această opinie a fost exprimată de 49% dintre respondenții din Franța și de 71% dintre cei din Regatul Unit. Proporția celor care cred că reglementările sunt excesive s-a situat între 3% și 11%.\n\n• **Majoritatea ar încetini dezvoltarea:** În fiecare dintre cele șase țări, varianta reducerii ritmului de dezvoltare a inteligenței artificiale a fost preferată de 54–61% dintre respondenți.",
+    "published_at": 1798284004,
+    "title_hu": "Virágokkal díszített, csaknem 40 méteres Mikulás-szobor állított rekordot Indiában",
+    "lead_hu": "Sudarsan Pattnaik indiai homokművész 39,6 méter hosszú Mikulás-szobrot készített Puri városának Niladri strandján. A 13 ezer friss virággal díszített alkotást a World Records Book of India hitelesítette, ez Pattnaik 25. világrekordja.",
+    "content_hu": "• **A rekordalkotás** Pattnaik a szobrot karácsony előestéjén mutatta be az indiai Puri város Niladri strandján.\n\n• **A méret és a díszítés** A homokból készült Mikulás 39,6 méter hosszú, és 13 ezer friss virággal dekorálták.\n\n• **A közreműködők** A művész homokművészeti intézetének 25 hallgatója vett részt az alkotás elkészítésében, amely mintegy 12 órát vett igénybe.\n\n• **A hitelesítés** A World Records Book of India hivatalosan is elismerte az alkotást; ez Pattnaik 25. világrekordja.\n\n• **Az üzenet** Pattnaik a közösségi oldalán a világ békéjét hangsúlyozta, és megköszönte a hallgatók segítségét.",
+    "title_ro": "Un Moș Crăciun de aproape 40 de metri, decorat cu flori, a stabilit un record în India",
+    "lead_ro": "Artistul indian Sudarsan Pattnaik a realizat o sculptură de nisip în formă de Moș Crăciun, lungă de 39,6 metri, pe plaja Niladri din orașul Puri. Decorată cu 13.000 de flori proaspete, lucrarea a fost omologată de World Records Book of India și reprezintă al 25-lea record mondial al artistului.",
+    "content_ro": "• **Lucrarea-record** Pattnaik a prezentat sculptura în Ajunul Crăciunului, pe plaja Niladri din orașul indian Puri.\n\n• **Dimensiunea și decorul** Moș Crăciunul realizat din nisip măsoară 39,6 metri în lungime și a fost împodobit cu 13.000 de flori proaspete.\n\n• **Participanții** La realizarea sculpturii au contribuit 25 de studenți ai institutului de artă în nisip al artistului, iar proiectul a durat aproximativ 12 ore.\n\n• **Omologarea** World Records Book of India a recunoscut oficial creația, care este al 25-lea record mondial al lui Pattnaik.\n\n• **Mesajul artistului** Pattnaik a transmis pe platforma X un mesaj pentru pacea mondială și le-a mulțumit studenților pentru ajutor.",
     "kep_kereses": {
       "wiki": "",
-      "wiki_en": ""
+      "wiki_en": "Sudarsan Pattnaik"
     },
     "importance_score": 28.0,
-    "top_rank": 95,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5633,7 +5523,7 @@
       "wiki_en": "Canada"
     },
     "importance_score": 28.0,
-    "top_rank": 96,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5675,7 +5565,7 @@
     "lead_ro": "Guvernul rus a anunțat punerea în funcțiune a unor noi unități în mai multe rafinării, cu scopul de a îmbunătăți aprovizionarea internă cu carburanți. Măsura vine pe fondul dificultăților de pe piață provocate de atacurile ucrainene cu drone asupra infrastructurii petroliere.",
     "content_ro": "• **Noi unități de producție:** Guvernul rus a anunțat vineri că mai multe rafinării au început să opereze instalații noi. Acestea ar urma să mărească volumul de țiței procesat și cantitatea de produse petroliere livrată pe piața internă.\n\n• **Situația aprovizionării:** Măsura a fost luată în contextul dificultăților de aprovizionare asociate atacurilor ucrainene cu drone asupra infrastructurii petroliere. Anunțul nu a precizat numărul rafinăriilor vizate și nici capacitatea suplimentară.\n\n• **Importuri și producție:** Potrivit unor surse din industrie și datelor LSEG, importurile maritime de carburanți ale Rusiei ar putea crește în decembrie cu 13% față de luna precedentă, până la aproximativ 440.000 de tone. Autoritățile estimează că producția de petrol din 2026 ar putea ajunge la cel mai scăzut nivel din ultimii 17 ani.\n\n• **Restricții:** Mai multe regiuni ruse au limitat vânzarea cu amănuntul a benzinei și motorinei. Penuria este mai puțin severă decât în timpul verii, când traficul rutier intens și lucrările agricole au dus la cozi la benzinării și la restricționarea vânzărilor.",
     "importance_score": 28.0,
-    "top_rank": 97,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5721,7 +5611,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 98,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5767,7 +5657,7 @@
       "wiki_en": "Shinjiro Koizumi"
     },
     "importance_score": 28.0,
-    "top_rank": 99,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5813,7 +5703,7 @@
       "wiki_en": "Lockheed Martin"
     },
     "importance_score": 28.0,
-    "top_rank": 100,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5859,7 +5749,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 28.0,
-    "top_rank": 101,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5905,7 +5795,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 102,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5951,7 +5841,7 @@
       "wiki_en": "Gadi Eisenkot"
     },
     "importance_score": 28.0,
-    "top_rank": 103,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5997,7 +5887,7 @@
       "wiki_en": "Turkish Republic of Northern Cyprus"
     },
     "importance_score": 25.0,
-    "top_rank": 104,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6043,6 +5933,98 @@
       "wiki_en": "Abaza, Russia"
     },
     "importance_score": 25.0,
+    "top_rank": 103,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_678e2ff318",
+    "tags": [
+      "ukrajna",
+      "robotika",
+      "civil-evakualas",
+      "orosz-ukran-haboru"
+    ],
+    "fingerprint": "68b4e6a12deff006865b82fab463366c",
+    "synth_links": [
+      "https://www.mediafax.ro/stirile-zilei/cum-au-coordonat-soldatii-ucraineni-salvarea-a-patru-civili-fara-a-intra-intr-un-sat-aflat-in-apropierea-frontului-23865862",
+      "https://www.sfin.ro/robot-terestru-pentru-evacuare-ucraina/"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/Russia_Ukraine_War_Robots_Evacuation_39763-150x150.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Cum au coordonat soldații ucraineni salvarea a patru civili fără a intra într-un sat aflat în apropierea frontului",
+        "link": "https://www.mediafax.ro/stirile-zilei/cum-au-coordonat-soldatii-ucraineni-salvarea-a-patru-civili-fara-a-intra-intr-un-sat-aflat-in-apropierea-frontului-23865862"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Militarii ucraineni au evacuat patru civili dintr-un sat de lângă front cu ajutorul unui robot terestru",
+        "link": "https://www.sfin.ro/robot-terestru-pentru-evacuare-ucraina/"
+      }
+    ],
+    "published_at": 1798283735,
+    "title_hu": "Földi robotokkal mentettek ki négy civilt egy ukrajnai frontközeli faluból",
+    "lead_hu": "Ukrán katonák két távirányítású földi robot segítségével juttattak biztonságba négy civilt egy front közelében fekvő településről. Az evakuálás során a katonáknak nem kellett közvetlenül belépniük a veszélyes területre.",
+    "content_hu": "• **Négy civilt evakuáltak** az ukrán katonák földi robotokkal egy frontközeli faluból; az embereket a harkivi régióban önkéntesek vették át.\n\n• **Két robot vett részt a műveletben.** A járművek körülbelül tíz kilométerre haladtak egymástól: az egyik az embereket, a másik a csomagjaikat szállította.\n\n• **Az út mintegy húsz kilométeres volt, és több mint két órán át tartott.** A háromnapos előkészítés után végrehajtott akciót a harcok ünnepi tűzszünet idején tapasztalt enyhülése tette lehetővé.\n\n• **A 88 éves Nina Posunko is a kimenekítettek között volt.** A nő azután döntött az indulás mellett, hogy december 6-án egy orosz támadás lerombolta az otthonát.",
+    "title_ro": "Patru civili au fost evacuați dintr-un sat ucrainean de lângă front cu ajutorul unor roboți tereștri",
+    "lead_ro": "Militari ucraineni au folosit doi roboți tereștri pentru a scoate în siguranță patru civili dintr-o localitate aflată în apropierea frontului. Operațiunea a redus riscul ca soldații să intre direct în zona periculoasă.",
+    "content_ro": "• **Patru civili au fost evacuați** dintr-un sat din apropierea frontului, iar voluntarii i-au preluat în siguranță în regiunea Harkov.\n\n• **La operațiune au participat doi roboți.** Aceștia au înaintat la aproximativ zece kilometri unul de celălalt; unul a transportat oamenii, iar celălalt bagajele lor.\n\n• **Traseul a avut circa 20 de kilometri și a durat peste două ore.** Misiunea, pregătită timp de trei zile, a fost pusă în aplicare în perioada unei armistițiu de sărbători, când luptele s-au temperat.\n\n• **Printre persoanele evacuate s-a aflat Nina Posunko, în vârstă de 88 de ani.** Femeia a hotărât să plece după ce un atac rusesc i-a distrus locuința pe 6 decembrie.",
+    "kep_kereses": {
+      "wiki": "Ukrán Fegyveres Erők",
+      "wiki_en": "Armed Forces of Ukraine"
+    },
+    "importance_score": 23.0,
+    "top_rank": 104,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_35e36e8565",
+    "tags": [
+      "mesterseges-intelligencia",
+      "yougov",
+      "technologia",
+      "szabalyozas"
+    ],
+    "fingerprint": "f3bc93709e8e9c8957f0c35a8c874b63",
+    "synth_links": [
+      "https://transtelex.ro/techtud/2026/12/26/mesterseges-intelligencia-europa-amerikai-pesszimizmus-bizalmatlansag",
+      "https://www.g4media.ro/opinia-publica-occidentala-fata-de-inteligenta-artificiala-marcata-de-pesimism-si-ingrijorare.html"
+    ],
+    "category": "Általános",
+    "image": "https://www.g4media.ro/wp-content/uploads/2026/09/profimedia-1130639657-scaled.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Transtelex",
+        "title": "Nyugaton az emberek egyre pesszimistábbak a mesterséges intelligenciával kapcsolatban",
+        "link": "https://transtelex.ro/techtud/2026/12/26/mesterseges-intelligencia-europa-amerikai-pesszimizmus-bizalmatlansag"
+      },
+      {
+        "source": "G4Media",
+        "title": "Opinia publică occidentală față de inteligență artificială, marcată de pesimism și îngrijorare",
+        "link": "https://www.g4media.ro/opinia-publica-occidentala-fata-de-inteligenta-artificiala-marcata-de-pesimism-si-ingrijorare.html"
+      }
+    ],
+    "published_at": 1798283554,
+    "title_hu": "A nyugati közvélemény óvatos az MI fejlődésével kapcsolatban",
+    "lead_hu": "Egy hat országban végzett YouGov-felmérés szerint a válaszadók körében gyakoribb az aggodalom, mint a mesterséges intelligenciával kapcsolatos derűlátás. Sokan szigorúbb korlátozásokat és lassabb fejlesztési ütemet szeretnének.",
+    "content_hu": "• **Hat ország közvéleményét vizsgálták:** A YouGov decemberi kutatása Dániában, Franciaországban, Németországban, Olaszországban, az Egyesült Királyságban és az Egyesült Államokban mérte fel az MI megítélését.\n\n• **Többen pesszimisták, mint optimisták:** Országonként a válaszadók 39–53 százaléka aggódóan tekintett a technológiára, míg 17–24 százalékuk volt derűlátó.\n\n• **Alacsony a fejlesztő cégek iránti bizalom:** A megkérdezettek 62–80 százaléka kevéssé vagy egyáltalán nem bízik abban, hogy az MI-vállalatok felelősen fejlesztik a technológiát. Sok válaszadó a kormányok ellenőrzési képességét is kétségesnek tartja.\n\n• **Sokan elégtelennek tartják a szabályozást:** Franciaországban 49, az Egyesült Királyságban 71 százalék vélte úgy, hogy az MI-cégekre túl kevés előírás vonatkozik; a szabályokat túlzónak tartók aránya 3–11 százalék között alakult.\n\n• **A többség lassítaná a fejlesztést:** Mind a hat országban a válaszadók 54–61 százaléka a mesterséges intelligencia fejlődési ütemének mérséklését választotta a felmérésben szereplő lehetőségek közül.",
+    "title_ro": "Publicul occidental privește cu prudență dezvoltarea inteligenței artificiale",
+    "lead_ro": "Un sondaj YouGov realizat în șase țări arată că îngrijorarea față de inteligența artificială este mai răspândită decât optimismul. Mulți respondenți cer reguli mai stricte și o dezvoltare mai lentă a tehnologiei.",
+    "content_ro": "• **Sondajul a cuprins șase țări:** Cercetarea YouGov din decembrie a analizat opiniile despre inteligența artificială în Danemarca, Franța, Germania, Italia, Regatul Unit și Statele Unite.\n\n• **Pesimismul este mai răspândit decât optimismul:** În funcție de țară, 39–53% dintre respondenți s-au declarat pesimiști în privința tehnologiei, iar 17–24% au avut o atitudine optimistă.\n\n• **Încrederea în companiile din domeniu este redusă:** Între 62% și 80% dintre participanți au spus că au puțină încredere sau deloc în dezvoltarea responsabilă a inteligenței artificiale de către companii. Mulți se îndoiesc și de capacitatea guvernelor de a supraveghea sectorul.\n\n• **Mulți consideră insuficiente regulile existente:** Această opinie a fost exprimată de 49% dintre respondenții din Franța și de 71% dintre cei din Regatul Unit. Proporția celor care cred că reglementările sunt excesive s-a situat între 3% și 11%.\n\n• **Majoritatea ar încetini dezvoltarea:** În fiecare dintre cele șase țări, varianta reducerii ritmului de dezvoltare a inteligenței artificiale a fost preferată de 54–61% dintre respondenți.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 23.0,
     "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
@@ -6141,6 +6123,39 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_34b7ecadf1",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "https://www.presasm.ro/uploads/2026/09/1789983754_335e11cac5e3ca7d9d43045bd73ab798.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "PresaSM (Szatmár)",
+        "title": "Crăciun aglomerat la Urgențe, în Satu Mare. Sute de sătmăreni au avut nevoie de medici în ultimele două zile",
+        "link": "https://www.presasm.ro/craciun-aglomerat-la-urgente-in-satu-mare-sute-de-satmareni-au-avut-nevoie-de-medici-in-ultimele/54995"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Crăciun cu mii de apeluri la 112. Excesele alimentare, consumul de alcool și accidentele au ținut medicii în alertă",
+        "link": "https://stirileprotv.ro/stiri/actualitate/craciun-cu-mii-de-apeluri-la-112-excesele-alimentare-consumul-de-alcool-si-accidentele-au-tinut-medicii-in-alerta.html"
+      }
+    ],
+    "published_at": 1798283160,
+    "title_hu": "Crăciun aglomerat la Urgențe, în Szatmárnémeti. Sute de sătmăreni au avut nevoie de medici în ultimele două zile",
+    "lead_hu": "Activitate intensă la Unitatea de Primire Urgențe a Spitalului Județean Szatmárnémeti în primele două zile de Crăciun. În intervalul 24–26 decembrie, medicii au acordat asistență medicală pentru 329 d…",
+    "content_hu": "Activitate intensă la Unitatea de Primire Urgențe a Spitalului Județean Szatmárnémeti în primele două zile de Crăciun. În intervalul 24–26 decembrie, medicii au acordat asistență medicală pentru 329 de persoane, dintre care 64 au necesitat internare pentru investi…",
+    "title_ro": "Crăciun aglomerat la Urgențe, în Satu Mare. Sute de sătmăreni au avut nevoie de medici în ultimele două zile",
+    "lead_ro": "Activitate intensă la Unitatea de Primire Urgențe a Spitalului Județean Szatmárnémeti în primele două zile de Crăciun. În intervalul 24–26 decembrie, medicii au acordat asistență medicală pentru 329 d…",
+    "content_ro": "Activitate intensă la Unitatea de Primire Urgențe a Spitalului Județean Szatmárnémeti în primele două zile de Crăciun. În intervalul 24–26 decembrie, medicii au acordat asistență medicală pentru 329 de persoane, dintre care 64 au necesitat internare pentru investi…",
+    "importance_score": 23.0,
+    "top_rank": 108,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_7b982e72a3",
     "tags": [
       "sport"
@@ -6169,7 +6184,7 @@
     "lead_ro": "La aproape trei ani de la anunțul demolării restaurantului „Doi Cocoși”, unul dintre locurile emblematice ale fotbalului românesc de după Revoluție, Gazeta Sporturilor a vizitat șantierul de pe Șoseau…",
     "content_ro": "La aproape trei ani de la anunțul demolării restaurantului „Doi Cocoși”, unul dintre locurile emblematice ale fotbalului românesc de după Revoluție, Gazeta Sporturilor a vizitat șantierul de pe Șoseaua București - Târgoviște. Pe locul fostului restaurant, la mesele căruia s-au negociat zeci de transferuri, se înalță astăzi un ansamblu rezidențial cu 156 de apartamente. ...",
     "importance_score": 23.0,
-    "top_rank": 108,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6215,7 +6230,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 109,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6261,7 +6276,7 @@
       "wiki_en": "University of Edinburgh"
     },
     "importance_score": 23.0,
-    "top_rank": 110,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6308,7 +6323,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 111,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6341,7 +6356,7 @@
     "lead_ro": "După ce a câștigat Asia Express, alături de Alin Alexuc, Gabi Torje se pregătește pentru o nouă provocare televizată. Fostul fotbalist va participa la Survivor România 2027, însă nu s-a aflat printre …",
     "content_ro": "După ce a câștigat Asia Express, alături de Alin Alexuc, Gabi Torje se pregătește pentru o nouă provocare televizată. Fostul fotbalist va participa la Survivor România 2027, însă nu s-a aflat printre concurenții care au ajuns în Republica Dominicană de la începutul competiției. Acesta urmează să intre în concurs pe parcursul sezonului, într-un moment stabilit […]",
     "importance_score": 23.0,
-    "top_rank": 112,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6387,7 +6402,7 @@
       "wiki_en": "Democratic Republic of the Congo"
     },
     "importance_score": 23.0,
-    "top_rank": 113,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6434,7 +6449,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 114,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6480,7 +6495,7 @@
       "wiki_en": "Boko Haram"
     },
     "importance_score": 23.0,
-    "top_rank": 115,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6526,7 +6541,7 @@
       "wiki_en": "LeBron James"
     },
     "importance_score": 23.0,
-    "top_rank": 116,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6572,7 +6587,7 @@
       "wiki_en": "Aryna Sabalenka"
     },
     "importance_score": 23.0,
-    "top_rank": 117,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6618,7 +6633,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 118,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6664,7 +6679,7 @@
       "wiki_en": "National Agency for Fiscal Administration"
     },
     "importance_score": 23.0,
-    "top_rank": 119,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6710,7 +6725,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 120,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6756,7 +6771,7 @@
       "wiki_en": "China"
     },
     "importance_score": 23.0,
-    "top_rank": 121,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6802,7 +6817,7 @@
       "wiki_en": "Agigea"
     },
     "importance_score": 23.0,
-    "top_rank": 122,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6848,7 +6863,7 @@
       "wiki_en": "Kyiv"
     },
     "importance_score": 23.0,
-    "top_rank": 123,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6894,7 +6909,7 @@
       "wiki_en": "Premier League"
     },
     "importance_score": 23.0,
-    "top_rank": 124,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6940,7 +6955,7 @@
       "wiki_en": "Jürgen Klopp"
     },
     "importance_score": 23.0,
-    "top_rank": 125,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6986,7 +7001,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 126,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7032,7 +7047,7 @@
       "wiki_en": "Black Sea"
     },
     "importance_score": 23.0,
-    "top_rank": 127,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7079,7 +7094,40 @@
       "wiki_en": "Israel"
     },
     "importance_score": 23.0,
-    "top_rank": 128,
+    "top_rank": 129,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_dbda3c793b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://maszol.ro/uploads/2026_December/22/29.png",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Pálinka a hideg ellen, jó társaság a munka mellé – Székelyföldi disznóvágáson jártunk",
+        "link": "https://maszol.ro/videok/Palinka-a-hideg-ellen-jo-tarsasag-a-munka-melle-Szekelyfoldi-disznovagason-jartunk"
+      },
+      {
+        "source": "Maszol",
+        "title": "Pálinka a hideg ellen, jó társaság a munka mellé – Székelyföldi disznóvágáson jártunk (FOTÓRIPORT)",
+        "link": "https://maszol.ro/fotoriport/Palinka-a-hideg-ellen-jo-tarsasag-a-munka-melle-Szekelyfoldi-disznovagason-jartunk-FOTORIPORT"
+      }
+    ],
+    "published_at": 1798268400,
+    "title_hu": "Pálinka a hideg ellen, jó társaság a munka mellé – Székelyföldi disznóvágáson jártunk",
+    "lead_hu": "",
+    "content_hu": "",
+    "title_ro": "Pálinka a hideg ellen, jó társaság a munka mellé – Székelyföldi disznóvágáson jártunk",
+    "lead_ro": "",
+    "content_ro": "",
+    "importance_score": 23.0,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7125,7 +7173,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 129,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7171,7 +7219,7 @@
       "wiki_en": "Nexi"
     },
     "importance_score": 23.0,
-    "top_rank": 130,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7218,7 +7266,7 @@
       "wiki_en": "Cristian Chivu"
     },
     "importance_score": 23.0,
-    "top_rank": 131,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7264,7 +7312,7 @@
       "wiki_en": "Hilary Swank"
     },
     "importance_score": 23.0,
-    "top_rank": 132,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7310,7 +7358,7 @@
       "wiki_en": "Sorana Cîrstea"
     },
     "importance_score": 23.0,
-    "top_rank": 133,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7356,7 +7404,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 134,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7403,7 +7451,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 135,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7436,7 +7484,7 @@
     "lead_ro": "O femeie a avut parte de un cadou special de Crăciun. Ea a cumpărat un loz răzuibil de 20 de euro și a câștigat 5 milioane de euro. Inițial nu a știut că a luat marele premiu care se acordă o dată la …",
     "content_ro": "O femeie a avut parte de un cadou special de Crăciun. Ea a cumpărat un loz răzuibil de 20 de euro și a câștigat 5 milioane de euro. Inițial nu a știut că a luat marele premiu care se acordă o dată la 12 milioane de bilete.",
     "importance_score": 23.0,
-    "top_rank": 136,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7469,7 +7517,7 @@
     "lead_ro": "Pete Hegseth, secretarul apărării, l-a numit pe Ryan Higgins, un activist creştin evanghelic, despre care se spune că ar avea un istoric de declaraţii homofobe şi rasiste, în fruntea biroului nou-înfi…",
     "content_ro": "Pete Hegseth, secretarul apărării, l-a numit pe Ryan Higgins, un activist creştin evanghelic, despre care se spune că ar avea un istoric de declaraţii homofobe şi rasiste, în fruntea biroului nou-înfiinţat al Pentagonului, care supraveghează politica religioasă şi „pregătirea spirituală” a membrilor forţelor armate americane.",
     "importance_score": 23.0,
-    "top_rank": 137,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7512,7 +7560,7 @@
     "lead_ro": "Ceața a redus vizibilitatea în mai multe județe din România, unde au fost emise avertizări de cod galben. Cele mai multe au fost valabile până la ora 9:00, iar în unele zone din Maramureș și Satu Mare, până la ora 8:00.",
     "content_ro": "• **Ceața a afectat mai multe județe** – Avertizările au vizat, printre altele, județele Alba, Mureș, Caraș-Severin, Arad, Timiș, Buzău, Bihor și Hunedoara.\n\n• **Avertizările au avut ore diferite de expirare** – În cele mai multe zone, codul galben a fost valabil până la ora 9:00; în unele regiuni din Maramureș și Satu Mare, până la ora 8:00.\n\n• **Vizibilitatea a putut scădea considerabil** – Aceasta putea coborî sub 200 de metri și, izolat, sub 50 de metri.",
     "importance_score": 20.0,
-    "top_rank": 138,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7558,7 +7606,7 @@
       "wiki_en": "Hilary Swank"
     },
     "importance_score": 20.0,
-    "top_rank": 139,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7591,7 +7639,7 @@
     "lead_ro": "Boomul mondial al fuziunilor şi achiziţiilor (M&A) ar urma să continue în 2027, susţinut de soliditatea financiară a companiilor, tranzacţiile de mare amploare şi necesitatea adaptării la transformări…",
     "content_ro": "Boomul mondial al fuziunilor şi achiziţiilor (M&A) ar urma să continue în 2027, susţinut de soliditatea financiară a companiilor, tranzacţiile de mare amploare şi necesitatea adaptării la transformările generate de inteligenţa artificială, estimează bancherii de investiţii intervievaţi de Reuters.",
     "importance_score": 20.0,
-    "top_rank": 140,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7633,7 +7681,7 @@
     "lead_ro": "Un mascul de hipopotam pitic s-a născut pe 21 decembrie la Grădina Zoologică Metro Richmond din Virginia. Numărul adulților din această specie pe cale de dispariție care trăiesc în sălbăticie este estimat la mai puțin de 2.500.",
     "content_ro": "• **Naștere pe 21 decembrie** Puiul este urmașul lui Iris și Corwin, al patrulea al cuplului și primul mascul. La naștere cântărea aproximativ 5,9 kilograme.\n\n• **Puiul nu are încă un nume** Grădina zoologică va anunța ulterior când vizitatorii îl vor putea vedea alături de mama sa.\n\n• **Sora lui trăiește independent** Poppy a împlinit doi ani la începutul lunii decembrie și locuiește separat. Hipopotamii pitici sunt în general solitari, iar independența față de mamă face parte din dezvoltarea lor firească.",
     "importance_score": 20.0,
-    "top_rank": 141,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7681,7 +7729,7 @@
       "wiki_en": "Kata'ib Hezbollah"
     },
     "importance_score": 20.0,
-    "top_rank": 142,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7723,7 +7771,7 @@
     "lead_ro": "Jovo Lukić ar putea pleca de la U Cluj în perioada de transferuri din această iarnă, însă clubul nu a primit până acum o ofertă care să atingă suma solicitată. Printre echipele interesate de atacantul bosniac se află și formația chineză Shandong Taishan.",
     "content_ro": "• **Prețul cerut de club** U Cluj solicită trei milioane de euro pentru Jovo Lukić, în vârstă de 28 de ani, iar ofertele de până acum nu au ajuns la acest nivel.\n\n• **Interes din străinătate** Shandong Taishan, din China, se numără printre posibilii cumpărători; o mutare ar putea deveni de actualitate după redeschiderea perioadei de transferuri, pe 12 ianuarie.\n\n• **Bilanțul golurilor** Lukić a încheiat sezonul trecut pe primul loc în clasamentul marcatorilor din Superligă, cu 18 goluri. În actuala ediție a înscris de 11 ori și împarte prima poziție cu Simon Elisor.\n\n• **Poziția agentului** Vojislav Vranjković consideră că trebuie luate în calcul atât cerințele financiare ale clubului, cât și interesele jucătorului, având în vedere că perioada de vârf a carierei unui fotbalist este limitată.",
     "importance_score": 20.0,
-    "top_rank": 143,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7769,7 +7817,7 @@
       "wiki_en": "Teddy Riner"
     },
     "importance_score": 20.0,
-    "top_rank": 144,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7802,7 +7850,7 @@
     "lead_ro": "Eduard Bondoc, psiholog clinician şi psihoterapeut la Clinica de Psihiatrie 1 din Craiova, avertizează că, în perioada sărbătorilor, consumul de droguri şi alte substance creşte, pentru că tinerii fac…",
     "content_ro": "Eduard Bondoc, psiholog clinician şi psihoterapeut la Clinica de Psihiatrie 1 din Craiova, avertizează că, în perioada sărbătorilor, consumul de droguri şi alte substance creşte, pentru că tinerii fac petreceri numeroase şi sunt mai puţin supravegheaţi.",
     "importance_score": 20.0,
-    "top_rank": 145,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7848,7 +7896,7 @@
       "wiki_en": "Bistrița"
     },
     "importance_score": 20.0,
-    "top_rank": 146,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7890,7 +7938,7 @@
     "lead_ro": "Davyd Kasianok, în vârstă de șase ani, a admirat pentru prima dată bradul împodobit cu lumini din Zaporojie, în timpul armistițiului de Crăciun. Băiatul era bebeluș când Rusia a lansat invazia pe scară largă a Ucrainei.",
     "content_ro": "• **A văzut bradul iluminat pentru prima dată** Davyd Kasianok a mers în piața centrală împreună cu mama sa, Eleonora, și a privit bradul împodobit de sărbători. De la începutul războiului, nu mai avusese ocazia să vadă pomul orașului luminat.\n\n• **Armistițiul a adus un scurt răgaz** Apropierea frontului face ca activități obișnuite, precum o plimbare, să fie rare în Zaporojie. Mama băiatului a spus că încetarea temporară a focului le-a oferit locuitorilor ocazia de a se simți mai în siguranță.",
     "importance_score": 20.0,
-    "top_rank": 147,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7936,7 +7984,7 @@
       "wiki_en": "Zhang Zhizhen"
     },
     "importance_score": 20.0,
-    "top_rank": 148,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7982,7 +8030,7 @@
       "wiki_en": "Druzhkivka"
     },
     "importance_score": 20.0,
-    "top_rank": 149,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8015,7 +8063,7 @@
     "lead_ro": "Post-ul Primăria Fântânele vă urează Sărbători binecuvântate și La mulți ani! apare prima dată în Zi de Zi.",
     "content_ro": "Post-ul Primăria Fântânele vă urează Sărbători binecuvântate și La mulți ani! apare prima dată în Zi de Zi.",
     "importance_score": 20.0,
-    "top_rank": 150,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8061,55 +8109,109 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 151,
+    "top_rank": 153,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_5f394b90ea",
+    "group_id": "group_28d7e2a551",
     "tags": [
-      "arany",
-      "aranypiac",
-      "befektetes",
-      "wall-street"
+      "gazdasag"
     ],
-    "fingerprint": "a10ba444875fd59d8fb615af01056ae7",
-    "synth_links": [
-      "https://adevarul.ro/economie/ce-se-va-intampla-cu-pretul-aurului-in-2027-dupa-2581794.html",
-      "https://www.zf.ro/burse-fonduri-mutuale/aurul-ar-putea-reveni-crestere-2027-dupa-cea-puternica-prabusire-anuala-ultimii-13-ani-marile-banci-wall-street-estimeaza-pretul-mediu-metalului-pretios-ar-putea-ajunge-4-500-dolari-uncie-23317519"
-    ],
-    "category": "Általános",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/22467/23317519/1/01020.jpg?width=700",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/10369/23318333/1/whatsapp-image-2026-12-26-at-18-30-17.jpg?width=700",
+    "is_synthesized": false,
+    "sources_count": 1,
     "sources": [
       {
-        "source": "Adevărul",
-        "title": "Ce se va întâmpla cu prețul aurului în 2027, după cea mai mare scădere anuală din ultimii 13 ani. Previziunile marilor bănci americane",
-        "link": "https://adevarul.ro/economie/ce-se-va-intampla-cu-pretul-aurului-in-2027-dupa-2581794.html"
-      },
-      {
         "source": "Ziarul Financiar",
-        "title": "Aurul ar putea reveni pe creştere în 2027, după cea mai puternică prăbuşire anuală din ultimii 13 ani. Marile bănci de pe Wall Street estimează că preţul mediu al metalului preţios ar putea ajunge la 4.500 de dolari pe uncie",
-        "link": "https://www.zf.ro/burse-fonduri-mutuale/aurul-ar-putea-reveni-crestere-2027-dupa-cea-puternica-prabusire-anuala-ultimii-13-ani-marile-banci-wall-street-estimeaza-pretul-mediu-metalului-pretios-ar-putea-ajunge-4-500-dolari-uncie-23317519"
+        "title": "Dacă doriţi să (re)citiţi editoriale din ZF de acum 26 de ani. Ce scria Sorin Pâslaru despre firmele de cablu şi de telefonie mobilă, în dezvoltare explozivă in acei ani",
+        "link": "https://www.zf.ro/opinii/daca-doriti-sa-re-cititi-editoriale-din-zf-de-acum-26-de-ani-ce-scria-sorin-paslaru-despre-firmele-de-cablu-si-de-telefonie-mobila-in-dezvoltare-exploziva-in-acei-ani-23318333"
       }
     ],
-    "published_at": 1798218985,
-    "title_hu": "Újra emelkedhet az arany ára 2027-ben",
-    "lead_hu": "A Wall Street elemzői szerint 2027 végére 4500 dollár körüli szintre kapaszkodhat vissza az arany unciánkénti ára. A várakozás a nemesfém 2013 óta legnagyobb éves visszaesését követi.",
-    "content_hu": "• **A 2027-es előrejelzés** A Financial Times által ismertetett elemzői várakozások szerint az arany unciánkénti ára 2027 végére elérheti a 4500 dollárt.\n\n• **Az idei ármozgás** Az arany ára az év során mintegy 15 százalékkal, 3630 dollárra csökkent, miután januárban 5500 dollár fölötti rekordot ért el. A visszaesést az amerikai kamatok emelkedése is nyomás alá helyezte.\n\n• **Eltérő banki becslések** A Standard Chartered 5100 dolláros, a Peel Hunt 4000 dolláros év végi árfolyamot vár; a Natixis, a Macquarie és az MKS Pamp előrejelzése nagyjából 4100 dollár.\n\n• **A kilátásokat alakító tényezők** Az elemzők az év első felében még nyomásra számítanak, később viszont a monetáris politika kedvezőbbé válhat. A kamatszint és a kötvényhozamok mellett a jegybankok aranyvásárlásai is befolyásolhatják az árfolyamot.",
-    "title_ro": "Prețul aurului ar putea crește din nou în 2027",
-    "lead_ro": "Analiștii de pe Wall Street estimează că aurul ar putea ajunge la aproximativ 4.500 de dolari pe uncie până la sfârșitul lui 2027. Prognoza vine după cea mai accentuată scădere anuală a metalului prețios din 2013 încoace.",
-    "content_ro": "• **Prognoza pentru 2027** Estimările analiștilor prezentate de Financial Times indică un preț de aproximativ 4.500 de dolari pe uncie la sfârșitul anului 2027.\n\n• **Evoluția din acest an** Aurul s-a ieftinit cu circa 15%, până la 3.630 de dolari pe uncie, după ce în ianuarie depășise recordul de 5.500 de dolari. Creșterea dobânzilor din Statele Unite a contribuit la presiunea asupra cotației.\n\n• **Estimări diferite ale instituțiilor financiare** Standard Chartered prognozează 5.100 de dolari pe uncie, iar Peel Hunt, 4.000 de dolari. Natixis, Macquarie și MKS Pamp estimează un preț de aproximativ 4.100 de dolari.\n\n• **Factorii care pot influența cotația** Analiștii anticipează presiuni asupra aurului în prima jumătate a anului, urmate de condiții monetare potențial mai favorabile. Dobânzile, randamentele obligațiunilor și achizițiile de aur ale băncilor centrale pot influența evoluția prețului.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 20.0,
-    "top_rank": 152,
+    "published_at": 1798305436,
+    "title_hu": "Dacă doriţi să (re)citiţi editoriale din ZF de acum 26 de ani. Ce scria Sorin Pâslaru despre firmele de cablu şi de telefonie mobilă, în dezvoltare explozivă in acei ani",
+    "lead_hu": "",
+    "content_hu": "",
+    "importance_score": 0.0,
+    "top_rank": null,
     "is_top_hero": false,
-    "is_top_list": true
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_5d703995eb",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/12/26/171503/tampa-mures.jpg?fm=jpg&q=80&fit=crop&crop=899%2C460%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Panică într-o biserică din Mureș. Mai mulți credincioși, duși la spital după ce li s-a făcut rău în timpul slujbei de Crăciun",
+        "link": "https://stirileprotv.ro/stiri/actualitate/panica-intr-o-biserica-din-mures-mai-multi-credinciosi-dusi-la-spital-dupa-ce-li-s-a-facut-rau-in-timpul-slujbei-de-craciun.html"
+      }
+    ],
+    "published_at": 1798305343,
+    "title_hu": "Panică într-o biserică din Mureș. Mai mulți credincioși, duși la spital după ce li s-a făcut rău în timpul slujbei de Crăciun",
+    "lead_hu": "Momente de panică în ziua de Crăciun, într-o biserică din localitatea Tâmpa, județul Mureș....",
+    "content_hu": "Momente de panică în ziua de Crăciun, într-o biserică din localitatea Tâmpa, județul Mureș.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_598c2c097e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExNzkyMV8zMTE3/OTIxX3Byb2ZpbWVkaWEtMTE1NzY4MDM5/My5qcGcmaGFzaD04NDdkYjYyYzNhMzIzZmQ2OWNlY2Y0MjFkOWI2NDRhNg==.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Ambasadorul SUA la Națiunile Unite, despre Cuba: „Regimul își pierde echilibrul. Se află în cea mai mare izolare diplomatică”",
+        "link": "https://www.digi24.ro/stiri/externe/sua/ambasadorul-sua-la-natiunile-unite-despre-cuba-regimul-isi-pierde-echilibrul-se-afla-in-cea-mai-mare-izolare-diplomatica-4095651"
+      }
+    ],
+    "published_at": 1798305125,
+    "title_hu": "Ambasadorul SUA la Națiunile Unite, despre Cuba: „Regimul își pierde echilibrul. Se află în cea mai mare izolare diplomatică”",
+    "lead_hu": "Ambasadorul SUA la Națiunile Unite, Mike Waltz, a criticat sâmbătă Cuba, pe fondul amenințărilor tot mai intense din partea administrației Trump cu privire la lansarea unei intervenții militare în ace...",
+    "content_hu": "Ambasadorul SUA la Națiunile Unite, Mike Waltz, a criticat sâmbătă Cuba, pe fondul amenințărilor tot mai intense din partea administrației Trump cu privire la lansarea unei intervenții militare în această țară, relatează The Hill.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_9db76692e6",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/ionut-1.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Cancan.ro",
+        "title": "Unde a petrecut Ionuț Mocăniță Crăciunul, fără Andrușca de la Survivor 2027. Se află în același oraș cu „interdicția” sa de la Insula Iubirii",
+        "link": "https://www.cancan.ro/unde-a-petrecut-ionut-mocanita-craciunul-fara-andrusca-de-la-survivor-2027-se-afla-in-acelasi-oras-cu-interdictia-sa-de-la-insula-iubirii-21571838"
+      }
+    ],
+    "published_at": 1798305076,
+    "title_hu": "Unde a petrecut Ionuț Mocăniță Crăciunul, fără Andrușca de la Survivor 2027. Se află în același oraș cu „interdicția” sa de la Insula Iubirii",
+    "lead_hu": "Ionuț Mocăniță a rămas singur acasă de Crăciun. În timp ce Andrușca se află în Republica Dominicană pentru filmările Survivor 2027, fostul concurent de la Insula Iubirii a plecat în Craiova, locul în ...",
+    "content_hu": "Ionuț Mocăniță a rămas singur acasă de Crăciun. În timp ce Andrușca se află în Republica Dominicană pentru filmările Survivor 2027, fostul concurent de la Insula Iubirii a plecat în Craiova, locul în care se află și „interdicția”. Ispita este și ea în oraș. De câteva săptămâni, Andrușca este în Republica Dominicană, acolo unde filmează […]",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_5c7687d909",
@@ -8137,25 +8239,25 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_b510e273b7",
+    "group_id": "group_0f0bb5537e",
     "tags": [
-      "altalanos"
+      "sport"
     ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-d/d6ae1401-0c35-4459-a221-761b2b2bdffb/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/10102026/f8758bb3-c49f-4b32-aacb-77c99024f81f.jpg?width=290&height=208",
     "is_synthesized": false,
     "sources_count": 1,
     "sources": [
       {
-        "source": "Adevărul",
-        "title": "Alertă aeriană în România: locuitorii din județul Tulcea, avertizați prin RO-Alert după semnalarea unei posibile incursiuni de drone",
-        "link": "https://adevarul.ro/stiri-interne/evenimente/alerta-aeriana-in-romania-locuitorii-din-judetul-2581939.html"
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Rapid s-a săturat de Gino Iorgulescu și are un favorit la președinția LPF: „Da, el e o soluție”",
+        "link": "https://www.gsp.ro/fotbal/liga-1/rapid-victor-angelescu-gino-iorgulescu-dani-coman-lpf-1012687.html"
       }
     ],
-    "published_at": 1798304812,
-    "title_hu": "Alertă aeriană în România: locuitorii din județul Tulcea, avertizați prin RO-Alert după semnalarea unei posibile incursiuni de drone",
-    "lead_hu": "O alertă aeriană a fost transmisă sâmbătă seara, 26 decembrie, pentru locuitorii din nordul și estul județului Tulcea, după ce autoritățile au semnalat o posibilă incursiune de drone în apropierea spa...",
-    "content_hu": "O alertă aeriană a fost transmisă sâmbătă seara, 26 decembrie, pentru locuitorii din nordul și estul județului Tulcea, după ce autoritățile au semnalat o posibilă incursiune de drone în apropierea spațiului aerian al României.",
+    "published_at": 1798304920,
+    "title_hu": "Rapid s-a săturat de Gino Iorgulescu și are un favorit la președinția LPF: „Da, el e o soluție”",
+    "lead_hu": "La podcastul GSP „2 la 1”, Victor Angelescu, acționar minoritar al Rapidului, președintele clubului totodată, a spus clar că alb-vișiniii nu vor mai vota cu Gino Iorgulescu la alegerile de anul viitor...",
+    "content_hu": "La podcastul GSP „2 la 1”, Victor Angelescu, acționar minoritar al Rapidului, președintele clubului totodată, a spus clar că alb-vișiniii nu vor mai vota cu Gino Iorgulescu la alegerile de anul viitor pentru președinția LPF. Și a menționat numele unui posibil candidat agreat în Giulești: „E o soluție”. În funcție din 2013, Gino Iorgulescu ar viza la anul un nou mandat, al 4-lea. Va avea competiție. ...",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -11858,34 +11960,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_34b7ecadf1",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "https://www.presasm.ro/uploads/2026/09/1789983754_335e11cac5e3ca7d9d43045bd73ab798.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "PresaSM (Szatmár)",
-        "title": "Crăciun aglomerat la Urgențe, în Satu Mare. Sute de sătmăreni au avut nevoie de medici în ultimele două zile",
-        "link": "https://www.presasm.ro/craciun-aglomerat-la-urgente-in-satu-mare-sute-de-satmareni-au-avut-nevoie-de-medici-in-ultimele/54995"
-      }
-    ],
-    "published_at": 1798283160,
-    "title_hu": "Crăciun aglomerat la Urgențe, în Szatmárnémeti. Sute de sătmăreni au avut nevoie de medici în ultimele două zile",
-    "lead_hu": "Activitate intensă la Unitatea de Primire Urgențe a Spitalului Județean Szatmárnémeti în primele două zile de Crăciun. În intervalul 24–26 decembrie, medicii au acordat asistență medicală pentru 329 d…",
-    "content_hu": "Activitate intensă la Unitatea de Primire Urgențe a Spitalului Județean Szatmárnémeti în primele două zile de Crăciun. În intervalul 24–26 decembrie, medicii au acordat asistență medicală pentru 329 de persoane, dintre care 64 au necesitat internare pentru investi…",
-    "title_ro": "Crăciun aglomerat la Urgențe, în Satu Mare. Sute de sătmăreni au avut nevoie de medici în ultimele două zile",
-    "lead_ro": "Activitate intensă la Unitatea de Primire Urgențe a Spitalului Județean Szatmárnémeti în primele două zile de Crăciun. În intervalul 24–26 decembrie, medicii au acordat asistență medicală pentru 329 d…",
-    "content_ro": "Activitate intensă la Unitatea de Primire Urgențe a Spitalului Județean Szatmárnémeti în primele două zile de Crăciun. În intervalul 24–26 decembrie, medicii au acordat asistență medicală pentru 329 de persoane, dintre care 64 au necesitat internare pentru investi…",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_3a56592484",
     "tags": [
       "sport"
@@ -14736,34 +14810,6 @@
     "title_ro": "Retrospectivă medicală 2026: descoperirile ştiinţifice şi progresele terapeutice care au marcat anul în medicină",
     "lead_ro": "Anul 2026 a adus progrese importante în medicina personalizată, tratamentul cancerului, terapiile genice şi depistarea precoce a bolilor. Inteligenţa artificială (AI) îşi consolidează rolul în cerceta…",
     "content_ro": "Anul 2026 a adus progrese importante în medicina personalizată, tratamentul cancerului, terapiile genice şi depistarea precoce a bolilor. Inteligenţa artificială (AI) îşi consolidează rolul în cercetare şi în practica medicală, în timp ce noi dovezi clinice determină reconsiderarea unor strategii terapeutice utilizate de decenii.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_dbda3c793b",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/uploads/2026_December/22/29.png",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Pálinka a hideg ellen, jó társaság a munka mellé – Székelyföldi disznóvágáson jártunk",
-        "link": "https://maszol.ro/videok/Palinka-a-hideg-ellen-jo-tarsasag-a-munka-melle-Szekelyfoldi-disznovagason-jartunk"
-      }
-    ],
-    "published_at": 1798268400,
-    "title_hu": "Pálinka a hideg ellen, jó társaság a munka mellé – Székelyföldi disznóvágáson jártunk",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Pálinka a hideg ellen, jó társaság a munka mellé – Székelyföldi disznóvágáson jártunk",
-    "lead_ro": "",
-    "content_ro": "",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -18354,202 +18400,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_dc1975c111",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/mihaela-bilic.png",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "Cum să mănânci fără să te îngrași de Crăciun, potrivit dr. nutriționist Mihaela Bilic. Ce preparate recomandă",
-        "link": "https://www.cancan.ro/cum-sa-mananci-fara-sa-te-ingrasi-de-craciun-potrivit-dr-nutritionist-mihaela-bilic-ce-preparate-recomanda-21571305"
-      }
-    ],
-    "published_at": 1798219286,
-    "title_hu": "Cum să mănânci fără să te îngrași de Crăciun, potrivit dr. nutriționist Mihaela Bilic. Ce preparate recomandă",
-    "lead_hu": "În această zi de sărbătoare, pe mesele românilor se regăsesc sarmale, friptură, tobă, răcituri și multe alte preparate. Grija multora este să guste din fiecare fel, dar fără să se îngrașe. Nutriționis…",
-    "content_hu": "În această zi de sărbătoare, pe mesele românilor se regăsesc sarmale, friptură, tobă, răcituri și multe alte preparate. Grija multora este să guste din fiecare fel, dar fără să se îngrașe. Nutriționista Mihaela Bilic vine cu sfaturi importante despre cum putem mânca liniștiți, dar și ce bucate recomandă în perioada Crăciunului. Mâncărurile tradiționale sunt nelipsite […]",
-    "title_ro": "Cum să mănânci fără să te îngrași de Crăciun, potrivit dr. nutriționist Mihaela Bilic. Ce preparate recomandă",
-    "lead_ro": "În această zi de sărbătoare, pe mesele românilor se regăsesc sarmale, friptură, tobă, răcituri și multe alte preparate. Grija multora este să guste din fiecare fel, dar fără să se îngrașe. Nutriționis…",
-    "content_ro": "În această zi de sărbătoare, pe mesele românilor se regăsesc sarmale, friptură, tobă, răcituri și multe alte preparate. Grija multora este să guste din fiecare fel, dar fără să se îngrașe. Nutriționista Mihaela Bilic vine cu sfaturi importante despre cum putem mânca liniștiți, dar și ce bucate recomandă în perioada Crăciunului. Mâncărurile tradiționale sunt nelipsite […]",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_0ecf5d0aa0",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-5/5177926b-2bf2-4f51-a18c-fd50e56ffe2d/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "„Șeicul-spion“ al Emiratelor se retrage din afacerea cripto a lui Donald Trump, înaintea anchetelor anunțate de democrați",
-        "link": "https://adevarul.ro/stiri-externe/sua/seicul-spion-al-emiratelor-se-retrage-din-2581433.html"
-      }
-    ],
-    "published_at": 1798219264,
-    "title_hu": "„Șeicul-spion“ al Emiratelor se retrage din afacerea cripto a lui Donald Trump, înaintea anchetelor anunțate de democrați",
-    "lead_hu": "Un membru influent al familiei conducătoare din Emiratele Arabe Unite a renunțat la participația de aproape 50% pe care o deținea într-o companie de criptomonede asociată președintelui american Donald…",
-    "content_hu": "Un membru influent al familiei conducătoare din Emiratele Arabe Unite a renunțat la participația de aproape 50% pe care o deținea într-o companie de criptomonede asociată președintelui american Donald Trump.",
-    "title_ro": "„Șeicul-spion“ al Emiratelor se retrage din afacerea cripto a lui Donald Trump, înaintea anchetelor anunțate de democrați",
-    "lead_ro": "Un membru influent al familiei conducătoare din Emiratele Arabe Unite a renunțat la participația de aproape 50% pe care o deținea într-o companie de criptomonede asociată președintelui american Donald…",
-    "content_ro": "Un membru influent al familiei conducătoare din Emiratele Arabe Unite a renunțat la participația de aproape 50% pe care o deținea într-o companie de criptomonede asociată președintelui american Donald Trump.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e437decc82",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "https://www.presasm.ro/uploads/2024/11/caini-vagabonzi-maidanezi-satu-mare-8.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "PresaSM (Szatmár)",
-        "title": "Primăriile câștigă lupta cu Prefectura Satu Mare în problema câinilor vagabonzi. Liber la câini pe străzi...",
-        "link": "https://www.presasm.ro/primariile-castiga-lupta-cu-prefectura-satu-mare-in-problema-cainilor-vagabonzi-liber-la-caini-pe/54909"
-      }
-    ],
-    "published_at": 1798219200,
-    "title_hu": "Primăriile câștigă lupta cu Prefectura Szatmárnémeti în problema câinilor vagabonzi. Liber la câini pe străzi...",
-    "lead_hu": "Prefectul județului Szatmárnémeti a pierdut, în primă instanță, procesul intentat autorităților locale din comuna Viile Szatmárnémeti, după ce a contestat legalitatea unei hotărâri privind capturarea …",
-    "content_hu": "Prefectul județului Szatmárnémeti a pierdut, în primă instanță, procesul intentat autorităților locale din comuna Viile Szatmárnémeti, după ce a contestat legalitatea unei hotărâri privind capturarea câinilor fără stăpân. Tribunalul Szatmárnémeti a stabilit, luni, 21 dece…",
-    "title_ro": "Primăriile câștigă lupta cu Prefectura Satu Mare în problema câinilor vagabonzi. Liber la câini pe străzi...",
-    "lead_ro": "Prefectul județului Szatmárnémeti a pierdut, în primă instanță, procesul intentat autorităților locale din comuna Viile Szatmárnémeti, după ce a contestat legalitatea unei hotărâri privind capturarea …",
-    "content_ro": "Prefectul județului Szatmárnémeti a pierdut, în primă instanță, procesul intentat autorităților locale din comuna Viile Szatmárnémeti, după ce a contestat legalitatea unei hotărâri privind capturarea câinilor fără stăpân. Tribunalul Szatmárnémeti a stabilit, luni, 21 dece…",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_7ad0e35a67",
-    "tags": [
-      "kultura"
-    ],
-    "category": "Kultúra",
-    "image": "https://stirileprotv.ro/img/2026/12/25/172228/vlcsnap-2026-12-25-19h22m14s211.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Crăciun ca odinioară în Maramureș. O turistă a venit tocmai din Japonia pentru a petrece sărbătoarea în satul Breb",
-        "link": "https://stirileprotv.ro/stiri/travel/craciun-ca-odinioara-in-maramures-o-turista-a-venit-tocmai-din-japonia-pentru-a-petrece-sarbatoarea-in-satul-breb.html"
-      }
-    ],
-    "published_at": 1798219004,
-    "title_hu": "Crăciun ca odinioară în Maramureș. O turistă a venit tocmai din Japonia pentru a petrece sărbătoarea în satul Breb",
-    "lead_hu": "În Maramureș, Crăciunul i-a găsit pe gospodari alături de oaspeții lor. Și-au început ziua la slujbă, în biserica de lemn. Apoi, toată suflarea s-a adunat în jurul meselor încărcate, cinstind sărbătoa…",
-    "content_hu": "În Maramureș, Crăciunul i-a găsit pe gospodari alături de oaspeții lor. Și-au început ziua la slujbă, în biserica de lemn. Apoi, toată suflarea s-a adunat în jurul meselor încărcate, cinstind sărbătoarea Nașterii Domnului.",
-    "title_ro": "Crăciun ca odinioară în Maramureș. O turistă a venit tocmai din Japonia pentru a petrece sărbătoarea în satul Breb",
-    "lead_ro": "În Maramureș, Crăciunul i-a găsit pe gospodari alături de oaspeții lor. Și-au început ziua la slujbă, în biserica de lemn. Apoi, toată suflarea s-a adunat în jurul meselor încărcate, cinstind sărbătoa…",
-    "content_ro": "În Maramureș, Crăciunul i-a găsit pe gospodari alături de oaspeții lor. Și-au început ziua la slujbă, în biserica de lemn. Apoi, toată suflarea s-a adunat în jurul meselor încărcate, cinstind sărbătoarea Nașterii Domnului.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_02ace2de47",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2026/12/25/165331/accident-tm.png?fm=jpg&q=80&fit=crop&crop=1915%2C901%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Momentul în care un șofer a intrat cu mașina într-un local din Timiș, apoi a fugit de la locul accidentului",
-        "link": "https://stirileprotv.ro/stiri/actualitate/momentul-in-care-un-sofer-a-intrat-cu-masina-intr-un-local-din-timis-apoi-a-fugit-de-la-locul-accidentului.html"
-      }
-    ],
-    "published_at": 1798218937,
-    "title_hu": "Momentul în care un șofer a intrat cu mașina într-un local din Timiș, apoi a fugit de la locul accidentului",
-    "lead_hu": "Accident periculos, în noaptea de Crăciun, în județul Timiș. O mașină scăpată de sub control a spulberat o bucată din terasa unui local și s-a oprit în interior.",
-    "content_hu": "Accident periculos, în noaptea de Crăciun, în județul Timiș. O mașină scăpată de sub control a spulberat o bucată din terasa unui local și s-a oprit în interior.",
-    "title_ro": "Momentul în care un șofer a intrat cu mașina într-un local din Timiș, apoi a fugit de la locul accidentului",
-    "lead_ro": "Accident periculos, în noaptea de Crăciun, în județul Timiș. O mașină scăpată de sub control a spulberat o bucată din terasa unui local și s-a oprit în interior.",
-    "content_ro": "Accident periculos, în noaptea de Crăciun, în județul Timiș. O mașină scăpată de sub control a spulberat o bucată din terasa unui local și s-a oprit în interior.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_80b3656916",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/21332/23317594/1/zach-m-7f9phbm1gfm-unsplash.jpg?width=700",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Claude ar putea avea salariu, cont bancar şi drepturi? Anthropic, gigantul AI evaluat la peste 2.000 de miliarde de dolari, încearcă să anticipeze o dilemă fără precedent",
-        "link": "https://www.zf.ro/business-hi-tech/claude-ar-putea-avea-salariu-cont-bancar-si-drepturi-anthropic-gigantul-ai-evaluat-la-peste-2-000-de-miliarde-de-dolari-incearca-sa-anticipeze-o-dilema-fara-precedent-23317594"
-      }
-    ],
-    "published_at": 1798218888,
-    "title_hu": "Claude ar putea avea salariu, cont bancar şi drepturi? Anthropic, gigantul AI evaluat la peste 2.000 de miliarde de dolari, încearcă să anticipeze o dilemă fără precedent",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Claude ar putea avea salariu, cont bancar şi drepturi? Anthropic, gigantul AI evaluat la peste 2.000 de miliarde de dolari, încearcă să anticipeze o dilemă fără precedent",
-    "lead_ro": "",
-    "content_ro": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_906d6c57bf",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2026/12/25/165212/vlcsnap-2026-12-25-18h48m37s837.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Bebeluși născuți chiar în ziua de Crăciun. Ce tradiție le aduce un motiv în plus de bucurie părinților",
-        "link": "https://stirileprotv.ro/stiri/actualitate/bebelusi-nascuti-chiar-in-ziua-de-craciun-ce-traditie-le-aduce-un-motiv-in-plus-de-bucurie-parintilor.html"
-      }
-    ],
-    "published_at": 1798218844,
-    "title_hu": "Bebeluși născuți chiar în ziua de Crăciun. Ce tradiție le aduce un motiv în plus de bucurie părinților",
-    "lead_hu": "Pentru unele familii, de Crăciun a venit cel mai așteptat dar: un copil și fericirea că au devenit părinți. Iar tradiția populară le mai aduce un motiv de bucurie: se spune că bebelușii născuți pe 25 …",
-    "content_hu": "Pentru unele familii, de Crăciun a venit cel mai așteptat dar: un copil și fericirea că au devenit părinți. Iar tradiția populară le mai aduce un motiv de bucurie: se spune că bebelușii născuți pe 25 decembrie vor avea norocul de partea lor toată viața.",
-    "title_ro": "Bebeluși născuți chiar în ziua de Crăciun. Ce tradiție le aduce un motiv în plus de bucurie părinților",
-    "lead_ro": "Pentru unele familii, de Crăciun a venit cel mai așteptat dar: un copil și fericirea că au devenit părinți. Iar tradiția populară le mai aduce un motiv de bucurie: se spune că bebelușii născuți pe 25 …",
-    "content_ro": "Pentru unele familii, de Crăciun a venit cel mai așteptat dar: un copil și fericirea că au devenit părinți. Iar tradiția populară le mai aduce un motiv de bucurie: se spune că bebelușii născuți pe 25 decembrie vor avea norocul de partea lor toată viața.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_5f0821ed28",
     "tags": [
       "marian-bala",
@@ -18591,7 +18441,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 153,
+    "top_rank": 154,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -18637,7 +18487,7 @@
       "wiki_en": "Moscow"
     },
     "importance_score": 35.0,
-    "top_rank": 154,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -18683,7 +18533,7 @@
       "wiki_en": "Lindsey Vonn"
     },
     "importance_score": 35.0,
-    "top_rank": 155,
+    "top_rank": 156,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -18729,7 +18579,7 @@
       "wiki_en": "Victor Negrescu"
     },
     "importance_score": 35.0,
-    "top_rank": 156,
+    "top_rank": 157,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -18775,7 +18625,7 @@
       "wiki_en": "International Space Station"
     },
     "importance_score": 35.0,
-    "top_rank": 157,
+    "top_rank": 158,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -18821,7 +18671,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 158,
+    "top_rank": 159,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -18867,7 +18717,7 @@
       "wiki_en": "Hansi Flick"
     },
     "importance_score": 23.0,
-    "top_rank": 159,
+    "top_rank": 160,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -18913,7 +18763,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 160,
+    "top_rank": 161,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -18960,7 +18810,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 161,
+    "top_rank": 162,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -19006,7 +18856,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 162,
+    "top_rank": 163,
     "is_top_hero": false,
     "is_top_list": true
   },
