@@ -1973,17 +1973,27 @@
   {
     "group_id": "group_f047594b53",
     "tags": [
-      "altalanos"
+      "liverpool",
+      "szoboszlai-dominik",
+      "hull-city",
+      "premier-league"
     ],
-    "category": "Általános",
+    "fingerprint": "898836c235129378039eb63fe02e87f3",
+    "synth_links": [
+      "https://24.hu/sport/foci/2026/12/26/hull-city-liverpool-szoboszlai-dominik-kerkez-milos/",
+      "https://index.hu/sport/futball/2026/12/26/hull-city-liverpool-premier-league-17-fordulo-szoboszlai-dominik-golpassz-kerkez-milos/",
+      "https://telex.hu/sport/2026/12/26/hull-city-liverpool-premier-league-szoboszlai-kerkez"
+    ],
+    "category": "Sport",
     "image": "https://kep.index.hu/1/0/7312/73122/731221/73122165_5385929_9edb6babb23630d377915adb6a2e907a_wm.jpg",
-    "is_synthesized": false,
+    "is_synthesized": true,
+    "rejected": false,
     "sources_count": 3,
     "sources": [
       {
-        "source": "Index - Címlap",
-        "title": "Szoboszlai mozdulata után olyan történt, amire már hosszú ideje vártak Liverpoolban",
-        "link": "https://index.hu/sport/futball/2026/12/26/hull-city-liverpool-premier-league-17-fordulo-szoboszlai-dominik-golpassz-kerkez-milos/"
+        "source": "Telex - Belföld",
+        "title": "Szoboszlai-gólpassz is kevés volt a Hull ellen, ikszelt a Liverpool",
+        "link": "https://telex.hu/sport/2026/12/26/hull-city-liverpool-premier-league-szoboszlai-kerkez"
       },
       {
         "source": "24.hu - Legfrissebb",
@@ -1991,15 +2001,20 @@
         "link": "https://24.hu/sport/foci/2026/12/26/hull-city-liverpool-szoboszlai-dominik-kerkez-milos/"
       },
       {
-        "source": "Telex - Belföld",
-        "title": "Szoboszlai-gólpassz is kevés volt a Hull ellen, ikszelt a Liverpool",
-        "link": "https://telex.hu/sport/2026/12/26/hull-city-liverpool-premier-league-szoboszlai-kerkez"
+        "source": "Index - Címlap",
+        "title": "Szoboszlai mozdulata után olyan történt, amire már hosszú ideje vártak Liverpoolban",
+        "link": "https://index.hu/sport/futball/2026/12/26/hull-city-liverpool-premier-league-17-fordulo-szoboszlai-dominik-golpassz-kerkez-milos/"
       }
     ],
-    "published_at": 1798310640,
-    "title_hu": "Szoboszlai mozdulata után olyan történt, amire már hosszú ideje vártak Liverpoolban",
-    "lead_hu": "Az újonc otthonában tört meg az átok.",
-    "content_hu": "Az újonc otthonában tört meg az átok.",
+    "published_at": 1798313818,
+    "title_hu": "Szoboszlai gólpassza után döntetlennel zárt a Liverpool a Hull otthonában",
+    "lead_hu": "A Liverpool 1–1-es döntetlent játszott a Hull City vendégeként a Premier League december 26-i mérkőzésén. Szoboszlai Dominik gólpasszt adott, de csapata nem tudta megtartani az előnyét.",
+    "content_hu": "• **Szoboszlai gólpassza** A magyar középpályás szögletéből Alexis Mac Allister fejelt gólt az első félidő ráadásában, ezzel a Liverpool megszerezte a vezetést.\n\n• **Hull-egyenlítés** John Egan a 60. percben talált be, így a hazaiak döntetlenre mentették a mérkőzést.\n\n• **Magyar játékosok a pályán** Szoboszlai végigjátszotta a találkozót, Kerkez Milost a hajrában lecserélték.\n\n• **Döntetlen a végeredmény** A Liverpool több helyzetet is kialakított, de újabb gólt nem szerzett, így 1–1 lett a mérkőzés vége.",
+    "kep_kereses": {
+      "wiki": "Szoboszlai Dominik",
+      "wiki_en": "Dominik Szoboszlai",
+      "probak": 1
+    },
     "importance_score": 45.0,
     "top_rank": 27,
     "is_top_hero": false,
@@ -2159,41 +2174,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_5cdf4b7afc",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2303997951-879885.jpg",
-    "is_synthesized": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Tisza-kormány: Magyar Péter népszerűtlen intézkedésekről beszélt",
-        "link": "https://www.portfolio.hu/gazdasag/20261226/tisza-kormany-magyar-peter-nepszerutlen-intezkedesekrol-beszelt-885667"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Tisza-kormány: izgalmas napunk lesz, órákon belül megszólal Magyar Péter",
-        "link": "https://www.portfolio.hu/gazdasag/20261226/tisza-kormany-izgalmas-napunk-lesz-orakon-belul-megszolal-magyar-peter-885667"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Tisza-kormány: izgalmas napunk lesz, perceken belül megszólal Magyar Péter",
-        "link": "https://www.portfolio.hu/gazdasag/20261226/tisza-kormany-izgalmas-napunk-lesz-perceken-belul-megszolal-magyar-peter-885667"
-      }
-    ],
-    "published_at": 1798277100,
-    "title_hu": "Tisza-kormány: Magyar Péter népszerűtlen intézkedésekről beszélt",
-    "lead_hu": "A Bajcsy-Zsilinszky Kórházban történt tragédia miatt gondatlan veszélyeztetés gyanújával nyomoz a rendőrség, a Magyar Orvosi Kamara a rendszerszintű hibák feltárását is sürgette. Közéleti híreink kará…",
-    "content_hu": "A Bajcsy-Zsilinszky Kórházban történt tragédia miatt gondatlan veszélyeztetés gyanújával nyomoz a rendőrség, a Magyar Orvosi Kamara a rendszerszintű hibák feltárását is sürgette. Közéleti híreink karácsony másnapján percről percre.",
-    "importance_score": 38.0,
-    "top_rank": 31,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_b28ef839b7",
     "tags": [
       "lengyel-legiero",
@@ -2228,7 +2208,7 @@
     "lead_hu": "December 26-án lengyel vadászgépek elfogtak egy orosz Il–20-as felderítő repülőgépet a Balti-tenger nemzetközi vizei felett. A gép azonosítóberendezés és előzetes repülési terv nélkül repült, de nem sértette meg Lengyelország légterét.",
     "content_hu": "• **December 26-i incidens** A lengyel légierő két, a malborki bázisról felszálló vadászgépe Łebától mintegy 140 kilométerre északra fogta el az orosz Il–20-as repülőgépet.\n\n• **Azonosító és repülési terv nélkül** Az orosz felderítőgép kikapcsolt azonosítóberendezéssel közlekedett, és nem nyújtottak be hozzá repülési tervet.\n\n• **Nem sérült a lengyel légtér** Władysław Kosiniak-Kamysz lengyel miniszterelnök-helyettes és védelmi miniszter az X-en közölte az eset részleteit; tájékoztatása szerint a repülőgép nem lépett be Lengyelország légterébe.\n\n• **Többszöri riasztás** A lengyel vadászgépeket december 23-án is riasztották egy orosz felderítőgép miatt, és a lengyel légierő az elmúlt hónapokban több hasonló esetben intézkedett.",
     "importance_score": 35.0,
-    "top_rank": 32,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2271,7 +2251,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 33,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2314,7 +2294,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 34,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2357,7 +2337,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 35,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2400,7 +2380,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 36,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2443,7 +2423,7 @@
       "wiki_en": "Manfred Weber"
     },
     "importance_score": 35.0,
-    "top_rank": 37,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2487,7 +2467,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 38,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2530,7 +2510,7 @@
       "wiki_en": "Cuba"
     },
     "importance_score": 35.0,
-    "top_rank": 39,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2573,7 +2553,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 40,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2616,7 +2596,7 @@
       "wiki_en": "Maldives"
     },
     "importance_score": 35.0,
-    "top_rank": 41,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2659,7 +2639,7 @@
       "wiki_en": "Porto Belo"
     },
     "importance_score": 35.0,
-    "top_rank": 42,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2702,7 +2682,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 43,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2751,7 +2731,7 @@
       "wiki_en": "Armed Forces of Ukraine"
     },
     "importance_score": 33.0,
-    "top_rank": 44,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2801,7 +2781,7 @@
       "wiki_en": "LeBron James"
     },
     "importance_score": 33.0,
-    "top_rank": 45,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2850,7 +2830,7 @@
       "wiki_en": "Gemenc"
     },
     "importance_score": 33.0,
-    "top_rank": 46,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2899,7 +2879,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 47,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2948,37 +2928,7 @@
       "wiki_en": "Pelita Air"
     },
     "importance_score": 33.0,
-    "top_rank": 48,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_dbda3c793b",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/uploads/2026_December/09/disznovagas-fotoriport/29.png",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Pálinka a hideg ellen, jó társaság a munka mellé – Székelyföldi disznóvágáson jártunk (FOTÓRIPORT)",
-        "link": "https://maszol.ro/fotoriport/Palinka-a-hideg-ellen-jo-tarsasag-a-munka-melle-Szekelyfoldi-disznovagason-jartunk-FOTORIPORT"
-      },
-      {
-        "source": "Maszol",
-        "title": "Pálinka a hideg ellen, jó társaság a munka mellé – Székelyföldi disznóvágáson jártunk",
-        "link": "https://maszol.ro/videok/Palinka-a-hideg-ellen-jo-tarsasag-a-munka-melle-Szekelyfoldi-disznovagason-jartunk"
-      }
-    ],
-    "published_at": 1798304400,
-    "title_hu": "Pálinka a hideg ellen, jó társaság a munka mellé – Székelyföldi disznóvágáson jártunk (FOTÓRIPORT)",
-    "lead_hu": "Még csíp a fagy, amikor megérkezünk az oltszemi Nagy családhoz disznóvágásra.",
-    "content_hu": "Még csíp a fagy, amikor megérkezünk az oltszemi Nagy családhoz disznóvágásra.",
-    "importance_score": 28.0,
-    "top_rank": 49,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3017,7 +2967,7 @@
     "lead_hu": "Az amerikai hatóságok őrizetbe vették a 75 éves William Lewist a 15 éves Marilee Burt 1970-es halálával összefüggésben. A nyomozók egy texasi laboratórium segítségével, DNS-vizsgálatok alapján jutottak el hozzá.",
     "content_hu": "• **Burt eltűnése és halála** A 15 éves Marilee Burt 1970. február 26-án indult haza egy középiskolai kosárlabda-mérkőzésről Columbine Valley-ben. Holttestét másnap találták meg; a vizsgálatok szerint megfojtották és megerőszakolták.\n\n• **Letartóztatás és vádemelés** A 75 éves William Lewist 2026-ban vették őrizetbe, és háromrendbeli emberöléssel, valamint emberrablással vádolták meg. Burt halálakor Lewis 18 éves volt.\n\n• **DNS-vizsgálat** A nyomozók egy texasi, genealógiai genetikai módszerekkel dolgozó laboratórium segítségével jutottak el Lewishoz. A Burt holttestéről származó DNS-minták és Lewis mintája között egyezést találtak.\n\n• **Óvadék és védelem** A bíró egymillió dollárban állapította meg az óvadékot, miután Lewis ügyvédje 50 ezer dolláros összeget kért. A védő szerint Lewis demenciában szenved, és nincs bűnügyi előélete.",
     "importance_score": 28.0,
-    "top_rank": 50,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3060,7 +3010,7 @@
       "wiki_en": "Boko Haram"
     },
     "importance_score": 28.0,
-    "top_rank": 51,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3103,7 +3053,7 @@
       "wiki_en": "Győri Audi ETO KC"
     },
     "importance_score": 28.0,
-    "top_rank": 52,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3146,7 +3096,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 53,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3189,7 +3139,7 @@
       "wiki_en": "Nógrád County"
     },
     "importance_score": 28.0,
-    "top_rank": 54,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3232,7 +3182,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 55,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3275,7 +3225,7 @@
       "wiki_en": "Andrii Melnyk (diplomat)"
     },
     "importance_score": 28.0,
-    "top_rank": 56,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3318,7 +3268,7 @@
       "wiki_en": "Zhang Zhizhen"
     },
     "importance_score": 28.0,
-    "top_rank": 57,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3361,7 +3311,7 @@
       "wiki_en": "Finland"
     },
     "importance_score": 28.0,
-    "top_rank": 58,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3404,7 +3354,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 59,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3448,7 +3398,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 60,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3491,7 +3441,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 61,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3530,7 +3480,7 @@
     "lead_hu": "Magyar Péter Szily Nórának adott interjújában a közösségi média szerepéről és a kormányzati kommunikációs kiadásokról is beszélt. Azt mondta, az előző kormány központi kommunikációra fordított összegeit más területekre, köztük az egészségügyre és az oktatásra csoportosítják át.",
     "content_hu": "• **Közösségi média** Magyar Péter a telefonját munkaeszköznek nevezte, és arról beszélt, hogy a kormány tagjai a közösségi felületeken, valamint a független médiában tájékoztathatják az embereket.\n\n• **Kommunikációs kiadások** A miniszterelnök szerint az előző kormány százmilliárdokat költött központi kommunikációra. Állítása szerint ezeket a kiadásokat megszüntették, a felszabaduló forrásokat pedig többek között az egészségügyre, az oktatásra, a szociális szférára és béremelésre fordítják.\n\n• **Politikai stílus** Magyar elismerte, hogy türelmesebbnek és jobb időbeosztásúnak kell lennie. A parlamenti megszólalásai kapcsán azt mondta, igyekszik kerülni a személyeskedést, de a reakciók időnként felbosszantják.\n\n• **Interjú** A témákról Szily Nóra karácsonyi beszélgetésében esett szó.",
     "importance_score": 28.0,
-    "top_rank": 62,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3573,7 +3523,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 63,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3612,7 +3562,7 @@
     "lead_hu": "Az AUR alkotmányossági kifogást emelt a 2027-es román állami költségvetés elfogadásának módja miatt. A párt szerint a kormány eljárása mellőzte a parlamenti vitát és szavazást.",
     "content_hu": "• **Alkotmányossági kifogás** Az AUR szombaton az alkotmánybírósághoz fordult a 2027-es állami költségvetés ügyében, mert a Niculescu-kormány szerdán parlamenti felelősségvállalással fogadta el a tervezetet.\n\n• **A párt érvelése** Az AUR szerint az eljárás megkerülte a parlament költségvetési vitára és szavazásra vonatkozó jogkörét, és sértheti a hatalmi ágak egyensúlyát. A párt a törvényhozási eljárás újrakezdését kérte.\n\n• **Bizalmatlansági indítvány** Az ellenzéknek három napja van arra, hogy bizalmatlansági indítványt nyújtson be a kormány ellen. Az AUR a társadalombiztosítási költségvetést nem támadta meg.",
     "importance_score": 28.0,
-    "top_rank": 64,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3642,7 +3592,7 @@
     "lead_hu": "Alig telt el egy kis idő, újabb nagy csattanás rázta meg a térséget.",
     "content_hu": "Alig telt el egy kis idő, újabb nagy csattanás rázta meg a térséget.",
     "importance_score": 28.0,
-    "top_rank": 65,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3685,7 +3635,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 66,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3728,7 +3678,7 @@
       "wiki_en": "Riccardo Pizzuti"
     },
     "importance_score": 23.0,
-    "top_rank": 67,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3771,7 +3721,7 @@
       "wiki_en": "Kim Ju-ae"
     },
     "importance_score": 23.0,
-    "top_rank": 68,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3814,7 +3764,7 @@
       "wiki_en": "Opel"
     },
     "importance_score": 23.0,
-    "top_rank": 69,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3857,7 +3807,7 @@
       "wiki_en": "Paks Nuclear Power Plant"
     },
     "importance_score": 23.0,
-    "top_rank": 70,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3887,7 +3837,7 @@
     "lead_hu": "A klub nem jelölt meg konkrét konfliktust vagy sértő kijelentést, az eset mégis komoly vitát indított a sport és a politika határairól.",
     "content_hu": "A klub nem jelölt meg konkrét konfliktust vagy sértő kijelentést, az eset mégis komoly vitát indított a sport és a politika határairól.",
     "importance_score": 23.0,
-    "top_rank": 71,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3931,7 +3881,7 @@
       "wiki_en": "Eurostat"
     },
     "importance_score": 23.0,
-    "top_rank": 72,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3974,7 +3924,7 @@
       "wiki_en": "Japan"
     },
     "importance_score": 23.0,
-    "top_rank": 73,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4017,7 +3967,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 74,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4047,7 +3997,7 @@
     "lead_hu": "Mozgalmas eddig a mai napom. A trombitás Szabó Bálint ébresztett és élőzött. Később Hankó Balázs édesapja és három fia köszönte meg kiállásomat, kiállásunkat. Őket szembesítettem azzal, hogy a Fidesz …",
     "content_hu": "Mozgalmas eddig a mai napom. A trombitás Szabó Bálint ébresztett és élőzött. Később Hankó Balázs édesapja és három fia köszönte meg kiállásomat, kiállásunkat. Őket szembesítettem azzal, hogy a Fidesz 16 éves regnálása alatt a 2006-os rendőrterror terror felelősei nem lettek felelősségre vonva…",
     "importance_score": 23.0,
-    "top_rank": 75,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4090,7 +4040,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 76,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4133,7 +4083,7 @@
       "wiki_en": "Democratic Republic of the Congo"
     },
     "importance_score": 23.0,
-    "top_rank": 77,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4193,7 +4143,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 78,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4235,7 +4185,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 79,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4296,7 +4246,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 80,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4339,7 +4289,7 @@
       "wiki_en": "University of Tokyo"
     },
     "importance_score": 23.0,
-    "top_rank": 81,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4382,7 +4332,7 @@
       "wiki_en": "Pascal Jansen"
     },
     "importance_score": 23.0,
-    "top_rank": 82,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4425,7 +4375,7 @@
       "wiki_en": "Harry Potter (TV series)"
     },
     "importance_score": 23.0,
-    "top_rank": 83,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4468,7 +4418,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 20.0,
-    "top_rank": 84,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4498,7 +4448,7 @@
     "lead_hu": "Ted Grossman olyan legendás filmekben dolgozott, mint az Indiana Jones és az elveszett frigyláda fosztogatói vagy A Keresztapa II.",
     "content_hu": "Ted Grossman olyan legendás filmekben dolgozott, mint az Indiana Jones és az elveszett frigyláda fosztogatói vagy A Keresztapa II.",
     "importance_score": 20.0,
-    "top_rank": 85,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4541,7 +4491,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 86,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4584,7 +4534,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 87,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4627,7 +4577,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 88,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4667,7 +4617,7 @@
     "lead_hu": "Legalább 19 ember meghalt, további 12 pedig megsérült a nigériai Calabarban, amikor egy karácsonyi rizsosztásra várakozó tömeg benyomult egy szenátor házához. A rendőrség vizsgálja a tragédia körülményeit.",
     "content_hu": "• **Legalább 19 halálos áldozat** A Calabarban történt tülekedésben egy kiskorú is életét vesztette, 12 sérültet pedig kórházban ápolnak.\n\n• **A tömeg rizsosztásra számított** Az emberek már hajnalban gyülekezni kezdtek a szenátor háza előtt, mert arra számítottak, hogy a politikus karácsonykor élelmiszert oszt. A tömeg benyomult az ingatlan területére; a szenátor azt mondta, senkit nem hívott meg.\n\n• **Rendőrségi vizsgálat indult** A hatóságok a tragédia körülményeit vizsgálják. Nigériában az ünnepi élelmiszerosztás bevett gyakorlat, de korábban is történt hasonló tömegszerencsétlenség.",
     "importance_score": 20.0,
-    "top_rank": 89,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4710,7 +4660,7 @@
       "wiki_en": "Russo-Ukrainian War"
     },
     "importance_score": 20.0,
-    "top_rank": 90,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4749,7 +4699,7 @@
     "lead_hu": "Radomir Saičić szerb elnökjelölt szerint még nem ismert, mi okozta a december 12-i, húsz halálos áldozatot követelő gyárrobbanást. Úgy véli, ezért elhamarkodott lenne Oroszország felelősségéről beszélni.",
     "content_hu": "• **Az ok továbbra sem ismert** Radomir Saičić pénteken a Reutersnek azt mondta, hogy a robbanóanyag-gyárban történt detonáció körülményeit még nem tisztázták.\n\n• **Saičić óvatosságra intett** A szerb elnökjelölt felelőtlennek nevezte az idő előtti találgatásokat, köztük azt is, hogy Oroszországot tegyék felelőssé.\n\n• **Felmerült a GRU érintettsége** A The New York Times amerikai hírszerzési értékelésre hivatkozó beszámolója szerint az orosz katonai hírszerzés állhatott az eset mögött. Moszkva tagadta a felelősségét.\n\n• **Húszan meghaltak a december 12-i robbanásban** A Belgrád közelében történt detonáció húsz ember életét követelte; a gyárban történt esemény okát a szerb hatóságok nem hozták nyilvánosságra.\n\n• **Saičić az elnökválasztás esélyese** A Belgrádi Egyetem kémiaprofesszora a Diáklista jelöltje, és az előrejelzések szerint megnyerheti a vasárnapi választást.",
     "importance_score": 20.0,
-    "top_rank": 91,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4771,7 +4721,7 @@
     ],
     "published_at": 1798315200,
     "title_hu": "Egy hologramot vett feleségül a férfi, most elképesztő kitüntetést kapott",
-    "lead_hu": "Immár nyolc éve él boldog \"házasságban\" Hatsune Miku hologramjával egy japán férfi. Akihiko Kondo több mint 10 millió forintnak megfelelő összeget adományozott felesége \"szülővárosának\", amiért most n...",
+    "lead_hu": "Immár nyolc éve él boldog \"házasságban\" Hatsune Miku hologramjával egy japán férfi. Akihiko Kondo több mint 10 millió forintnak megfelelő összeget adományozott felesége \"szülővárosának\", amiért most n…",
     "content_hu": "Immár nyolc éve él boldog \"házasságban\" Hatsune Miku hologramjával egy japán férfi. Akihiko Kondo több mint 10 millió forintnak megfelelő összeget adományozott felesége \"szülővárosának\", amiért most nem mástól, mint magától Naruhito császártól kapott kitüntetést.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -4796,7 +4746,7 @@
     ],
     "published_at": 1798315036,
     "title_hu": "A jingle bellsező extábornok, az influenszergeneráció és a botránycsinálást az EP-be exportáló képviselők",
-    "lead_hu": "A 2024-2029-es európai parlamenti ciklus feléhez közeledve megnéztük, hogy kik azok, akik nem csak a politikai teljesítményük miatt kaptak figyelmet az utóbbi időben Strasbourgban....",
+    "lead_hu": "A 2024-2029-es európai parlamenti ciklus feléhez közeledve megnéztük, hogy kik azok, akik nem csak a politikai teljesítményük miatt kaptak figyelmet az utóbbi időben Strasbourgban.",
     "content_hu": "A 2024-2029-es európai parlamenti ciklus feléhez közeledve megnéztük, hogy kik azok, akik nem csak a politikai teljesítményük miatt kaptak figyelmet az utóbbi időben Strasbourgban.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -4821,7 +4771,7 @@
     ],
     "published_at": 1798315035,
     "title_hu": "Tonnányi kokain sodródott az óceánon",
-    "lead_hu": "Mintegy 1,2 tonna kokainra bukkantak a mexikói hatóságok a Csendes-óceánon sodródó csomagokba rejtve. The post Tonnányi kokain sodródott az óceánon first appeared on 24.hu....",
+    "lead_hu": "Mintegy 1,2 tonna kokainra bukkantak a mexikói hatóságok a Csendes-óceánon sodródó csomagokba rejtve. The post Tonnányi kokain sodródott az óceánon first appeared on 24.hu.",
     "content_hu": "Mintegy 1,2 tonna kokainra bukkantak a mexikói hatóságok a Csendes-óceánon sodródó csomagokba rejtve. The post Tonnányi kokain sodródott az óceánon first appeared on 24.hu.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -4846,7 +4796,7 @@
     ],
     "published_at": 1798314535,
     "title_hu": "Megszűnt a rendőri jelenlét, újabb rongálások történtek Újlipótvárosban: szenteste több vendéglátóhely bejáratát is megrongálták",
-    "lead_hu": "Több üzlet bejárati ajtaját is betörték karácsony estéjén Budapest XIII. kerületében....",
+    "lead_hu": "Több üzlet bejárati ajtaját is betörték karácsony estéjén Budapest XIII. kerületében.",
     "content_hu": "Több üzlet bejárati ajtaját is betörték karácsony estéjén Budapest XIII. kerületében.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -4871,7 +4821,7 @@
     ],
     "published_at": 1798314177,
     "title_hu": "A nap legfontosabb hírei – 2026. december 26.",
-    "lead_hu": "Szily Nórának adott interjút Magyar Péter, amerikai hadihajó tűnt fel Kubánál. The post A nap legfontosabb hírei – 2026. december 26. first appeared on 24.hu....",
+    "lead_hu": "Szily Nórának adott interjút Magyar Péter, amerikai hadihajó tűnt fel Kubánál. The post A nap legfontosabb hírei – 2026. december 26. first appeared on 24.hu.",
     "content_hu": "Szily Nórának adott interjút Magyar Péter, amerikai hadihajó tűnt fel Kubánál. The post A nap legfontosabb hírei – 2026. december 26. first appeared on 24.hu.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -4896,8 +4846,33 @@
     ],
     "published_at": 1798314013,
     "title_hu": "Ryan Reynolds filmjében újabb nógrádi falu tűnt fel",
-    "lead_hu": "Ryan Reynolds filmjében újabb nógrádi települést fedeztek fel....",
+    "lead_hu": "Ryan Reynolds filmjében újabb nógrádi települést fedeztek fel.",
     "content_hu": "Ryan Reynolds filmjében újabb nógrádi települést fedeztek fel.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_6f3c7c4c2a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7312/73120/731208/73120811_cd37729ed31da1c949e7bff260fd1174_wm.png",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Az Irigy Hónaljmirigy Papp Ferije először mesélt unokájáról: „51 évesen lettem nagyszülő, de egyáltalán nem bánom”",
+        "link": "https://index.hu/mindekozben/poszt/2026/12/26/az-irigy-honaljmirigy-papp-ferije-eloszor-meselt-unokajarol-51-evesen-lettem-nagyszulo-de-egyaltalan-nem-banom-/"
+      }
+    ],
+    "published_at": 1798314012,
+    "title_hu": "Az Irigy Hónaljmirigy Papp Ferije először mesélt unokájáról: „51 évesen lettem nagyszülő, de egyáltalán nem bánom”",
+    "lead_hu": "",
+    "content_hu": "",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -4921,7 +4896,7 @@
     ],
     "published_at": 1798314000,
     "title_hu": "Sokan karácsonykor is dolgoztak Magyarországon, nem csak az ünnepekről szóltak az elmúlt napok",
-    "lead_hu": "A beosztásokat próbálták úgy alakítani, hogy karácsonykor legalább egy-egy napot a családdal lehessenek azok, akik az ünnepek alatt is dolgoznak....",
+    "lead_hu": "A beosztásokat próbálták úgy alakítani, hogy karácsonykor legalább egy-egy napot a családdal lehessenek azok, akik az ünnepek alatt is dolgoznak.",
     "content_hu": "A beosztásokat próbálták úgy alakítani, hogy karácsonykor legalább egy-egy napot a családdal lehessenek azok, akik az ünnepek alatt is dolgoznak.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -4946,7 +4921,7 @@
     ],
     "published_at": 1798313940,
     "title_hu": "Esélye sem volt a Ferencvárosnak, hatalmas vereség lett a vége",
-    "lead_hu": "Már a 39. másodpercben hátrányba kerültek....",
+    "lead_hu": "Már a 39. másodpercben hátrányba kerültek.",
     "content_hu": "Már a 39. másodpercben hátrányba kerültek.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -4971,7 +4946,7 @@
     ],
     "published_at": 1798313498,
     "title_hu": "Két góllal is vezetett, végül 28 másodperccel a vége előtt mentett pontot a Fehérvár AV19",
-    "lead_hu": "Drámai végjátékot hozott a Volán karácsonyi mérkőzése Linzben....",
+    "lead_hu": "Drámai végjátékot hozott a Volán karácsonyi mérkőzése Linzben.",
     "content_hu": "Drámai végjátékot hozott a Volán karácsonyi mérkőzése Linzben.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -4996,7 +4971,7 @@
     ],
     "published_at": 1798313336,
     "title_hu": "Szoboszlai gólpassza kevés volt, a Liverpool kiakadt, Kerkez vitatható ítélet miatt fizet meg",
-    "lead_hu": "A Hull vitatott körülmények között egyenlített a Liverpool ellen, Kerkezre pedig műesés miatt eltiltás vár....",
+    "lead_hu": "A Hull vitatott körülmények között egyenlített a Liverpool ellen, Kerkezre pedig műesés miatt eltiltás vár.",
     "content_hu": "A Hull vitatott körülmények között egyenlített a Liverpool ellen, Kerkezre pedig műesés miatt eltiltás vár.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5021,7 +4996,7 @@
     ],
     "published_at": 1798313157,
     "title_hu": "Szakadó hó lelkesítette a helyieket szenteste napján - ki nem találnád, hol történt + videó",
-    "lead_hu": "A hó láttán a helyiek izgalma nagy volt...",
+    "lead_hu": "A hó láttán a helyiek izgalma nagy volt",
     "content_hu": "A hó láttán a helyiek izgalma nagy volt",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5046,7 +5021,7 @@
     ],
     "published_at": 1798313134,
     "title_hu": "Alig látunk majd az utakon, mutatjuk, mi vár Nógrádra vasárnap",
-    "lead_hu": "Esős, borult idővel érkezik a szenteste Nógrád megyébe....",
+    "lead_hu": "Esős, borult idővel érkezik a szenteste Nógrád megyébe.",
     "content_hu": "Esős, borult idővel érkezik a szenteste Nógrád megyébe.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5071,7 +5046,7 @@
     ],
     "published_at": 1798312834,
     "title_hu": "Kövér László: Nem elszámoltatás, hanem leszámolás zajlik",
-    "lead_hu": "A jövőt illetően a politikus reményét fejezte ki, és hangsúlyozta, hogy Orbán Viktorral együtt továbbra is rendelkezésre állnak, ha szükség van rájuk....",
+    "lead_hu": "A jövőt illetően a politikus reményét fejezte ki, és hangsúlyozta, hogy Orbán Viktorral együtt továbbra is rendelkezésre állnak, ha szükség van rájuk.",
     "content_hu": "A jövőt illetően a politikus reményét fejezte ki, és hangsúlyozta, hogy Orbán Viktorral együtt továbbra is rendelkezésre állnak, ha szükség van rájuk.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5096,7 +5071,7 @@
     ],
     "published_at": 1798312826,
     "title_hu": "Elszabadult a lincselés a Bajcsy-kórházban történt tragédia után – már kivégzésre buzdítanak, közbelépett a Nemzeti Védelmi Szolgálat",
-    "lead_hu": "A verbális lincselés és uszítás megfékezése össztársadalmi érdek....",
+    "lead_hu": "A verbális lincselés és uszítás megfékezése össztársadalmi érdek.",
     "content_hu": "A verbális lincselés és uszítás megfékezése össztársadalmi érdek.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5121,7 +5096,7 @@
     ],
     "published_at": 1798312718,
     "title_hu": "Nagy Ervin újabb pénzosztást jelentett be, kiröhögték a videója alatt",
-    "lead_hu": "Most 150 milliót kapnának a vidéki mozik, az érintettek keveslik az összeget....",
+    "lead_hu": "Most 150 milliót kapnának a vidéki mozik, az érintettek keveslik az összeget.",
     "content_hu": "Most 150 milliót kapnának a vidéki mozik, az érintettek keveslik az összeget.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5146,7 +5121,7 @@
     ],
     "published_at": 1798312500,
     "title_hu": "Nyolc napig nyitva a szeretet konyhája Kecskeméten, meleg étellel várják a szegényeket + fotók",
-    "lead_hu": "Az elmúlt három napban délben már sorra érkeztek a rászorulók....",
+    "lead_hu": "Az elmúlt három napban délben már sorra érkeztek a rászorulók.",
     "content_hu": "Az elmúlt három napban délben már sorra érkeztek a rászorulók.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5171,7 +5146,7 @@
     ],
     "published_at": 1798312317,
     "title_hu": "A dunaújvárosi tűzoltók közül karácsony másnapján ők vigyáznak ránk – köszönet a hősöknek",
-    "lead_hu": "December 26-án a család helyett az A-csoport van ünnepi szolgálatban....",
+    "lead_hu": "December 26-án a család helyett az A-csoport van ünnepi szolgálatban.",
     "content_hu": "December 26-án a család helyett az A-csoport van ünnepi szolgálatban.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5196,7 +5171,7 @@
     ],
     "published_at": 1798312286,
     "title_hu": "A Nemzeti Védelmi Szolgálat is vizsgálódik a Bajcsy-ban történt tragédiával összefüggő gyűlölködő kommentek miatt",
-    "lead_hu": "Az RTL Híradó információi szerint a tragédiának már lett személyi következménye a Bajcsy-Zsilinszky Kórházban....",
+    "lead_hu": "Az RTL Híradó információi szerint a tragédiának már lett személyi következménye a Bajcsy-Zsilinszky Kórházban.",
     "content_hu": "Az RTL Híradó információi szerint a tragédiának már lett személyi következménye a Bajcsy-Zsilinszky Kórházban.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5296,7 +5271,7 @@
     ],
     "published_at": 1798311620,
     "title_hu": "Tizenhat évesen maradt gazdi nélkül Rexi – talán már soha többé nem lesz otthona",
-    "lead_hu": "A 16 éves Rexi betegen, fájdalmakkal került a Szekszárdi Kutyamenhely gondozásába...",
+    "lead_hu": "A 16 éves Rexi betegen, fájdalmakkal került a Szekszárdi Kutyamenhely gondozásába",
     "content_hu": "A 16 éves Rexi betegen, fájdalmakkal került a Szekszárdi Kutyamenhely gondozásába",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5321,7 +5296,7 @@
     ],
     "published_at": 1798311618,
     "title_hu": "Elég volt már a bejgliből? Irány a természet! – 3+1 kirándulás tipp Zalában, amiért megéri felvenni a túracipőt",
-    "lead_hu": "A karácsonyi lakoma után ezeket a zalai kirándulóhelyeket keresd fel!...",
+    "lead_hu": "A karácsonyi lakoma után ezeket a zalai kirándulóhelyeket keresd fel!",
     "content_hu": "A karácsonyi lakoma után ezeket a zalai kirándulóhelyeket keresd fel!",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5371,7 +5346,7 @@
     ],
     "published_at": 1798311613,
     "title_hu": "Mennyire hatott a forint erősödése a használtautó-piacra?",
-    "lead_hu": "Élénkült a hazai használtautó-piac....",
+    "lead_hu": "Élénkült a hazai használtautó-piac.",
     "content_hu": "Élénkült a hazai használtautó-piac.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5446,7 +5421,7 @@
     ],
     "published_at": 1798311510,
     "title_hu": "Mintha megállt volna az idő ebben a Heves megyei házban, de a Zastavát még nem ette meg az idő",
-    "lead_hu": "Zastava, Romet és retró kincsek maradtak egy hevesi házban....",
+    "lead_hu": "Zastava, Romet és retró kincsek maradtak egy hevesi házban.",
     "content_hu": "Zastava, Romet és retró kincsek maradtak egy hevesi házban.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5496,7 +5471,7 @@
     ],
     "published_at": 1798311315,
     "title_hu": "Öt nógrádi csodahely, amelyet neked is látnod kell",
-    "lead_hu": "Öt különleges kirándulóhely Nógrádban, amely télen is lenyűgöző....",
+    "lead_hu": "Öt különleges kirándulóhely Nógrádban, amely télen is lenyűgöző.",
     "content_hu": "Öt különleges kirándulóhely Nógrádban, amely télen is lenyűgöző.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5546,7 +5521,7 @@
     ],
     "published_at": 1798311000,
     "title_hu": "Húsz éve másokért dolgozik: Berzsenyi Gabriella szívügyének tekinti az ágasegyházi idősek sorsát",
-    "lead_hu": "Soha nem az elismerések éltetik, hanem az emberek iránti szeretete....",
+    "lead_hu": "Soha nem az elismerések éltetik, hanem az emberek iránti szeretete.",
     "content_hu": "Soha nem az elismerések éltetik, hanem az emberek iránti szeretete.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5571,7 +5546,7 @@
     ],
     "published_at": 1798310901,
     "title_hu": "„Nekik köszönhetem, hogy van családom” – tabukról, boldogságról, jövőről beszélt Kathy Zsolt",
-    "lead_hu": "Kathy Zsolt a tatabányai mentőállomás, az esztergomi kórház, az előadások és a család között ingázva találta meg a boldogságot....",
+    "lead_hu": "Kathy Zsolt a tatabányai mentőállomás, az esztergomi kórház, az előadások és a család között ingázva találta meg a boldogságot.",
     "content_hu": "Kathy Zsolt a tatabányai mentőállomás, az esztergomi kórház, az előadások és a család között ingázva találta meg a boldogságot.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -7129,31 +7104,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_6f3c7c4c2a",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7312/73120/731208/73120811_cd37729ed31da1c949e7bff260fd1174_wm.png",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Az Irigy Hónaljmirigy Papp Ferije először mesélt unokájáról: „51 évesen lettem nagyszülő, de egyáltalán nem bánom”",
-        "link": "https://index.hu/mindekozben/poszt/2026/12/26/az-irigy-honaljmirigy-papp-ferije-eloszor-meselt-unokajarol-51-evesen-lettem-nagyszulo-de-egyaltalan-nem-banom-/"
-      }
-    ],
-    "published_at": 1798304889,
-    "title_hu": "Az Irigy Hónaljmirigy Papp Ferije először mesélt unokájáról: „51 évesen lettem nagyszülő, de egyáltalán nem bánom”",
-    "lead_hu": "",
-    "content_hu": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_5917828c24",
     "tags": [
       "altalanos"
@@ -7248,6 +7198,31 @@
     "title_hu": "SZKKA: Esztergomba igazolt a nyáron érkezett kapus",
     "lead_hu": "Nyáron érkezett Szombathelyre a kapus",
     "content_hu": "Nyáron érkezett Szombathelyre a kapus",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_dbda3c793b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://maszol.ro/uploads/2026_December/09/disznovagas-fotoriport/29.png",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Pálinka a hideg ellen, jó társaság a munka mellé – Székelyföldi disznóvágáson jártunk (FOTÓRIPORT)",
+        "link": "https://maszol.ro/fotoriport/Palinka-a-hideg-ellen-jo-tarsasag-a-munka-melle-Szekelyfoldi-disznovagason-jartunk-FOTORIPORT"
+      }
+    ],
+    "published_at": 1798304400,
+    "title_hu": "Pálinka a hideg ellen, jó társaság a munka mellé – Székelyföldi disznóvágáson jártunk (FOTÓRIPORT)",
+    "lead_hu": "Még csíp a fagy, amikor megérkezünk az oltszemi Nagy családhoz disznóvágásra.",
+    "content_hu": "Még csíp a fagy, amikor megérkezünk az oltszemi Nagy családhoz disznóvágásra.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8171,7 +8146,7 @@
     ],
     "published_at": 1798300074,
     "title_hu": "Teljes útlezárás Hódmezővásárhelynél: árokba borult egy autó",
-    "lead_hu": "Lezárták a 4415-ös út érintett szakaszát a baleset miatt....",
+    "lead_hu": "Lezárták a 4415-ös út érintett szakaszát a baleset miatt.",
     "content_hu": "Lezárták a 4415-ös út érintett szakaszát a baleset miatt.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -14129,6 +14104,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_5cdf4b7afc",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2303997951-879885.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Tisza-kormány: Magyar Péter népszerűtlen intézkedésekről beszélt",
+        "link": "https://www.portfolio.hu/gazdasag/20261226/tisza-kormany-magyar-peter-nepszerutlen-intezkedesekrol-beszelt-885667"
+      }
+    ],
+    "published_at": 1798277100,
+    "title_hu": "Tisza-kormány: Magyar Péter népszerűtlen intézkedésekről beszélt",
+    "lead_hu": "A Bajcsy-Zsilinszky Kórházban történt tragédia miatt gondatlan veszélyeztetés gyanújával nyomoz a rendőrség, a Magyar Orvosi Kamara a rendszerszintű hibák feltárását is sürgette. Közéleti híreink kará…",
+    "content_hu": "A Bajcsy-Zsilinszky Kórházban történt tragédia miatt gondatlan veszélyeztetés gyanújával nyomoz a rendőrség, a Magyar Orvosi Kamara a rendszerszintű hibák feltárását is sürgette. Közéleti híreink karácsony másnapján percről percre.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_495631ab03",
     "tags": [
       "gazdasag"
@@ -18879,31 +18879,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_184e1ac37b",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.sonline.hu/2026/12/D2_ztkb7UiSKviEg2g3It7BLH7r2IwI3ErrhYfAPSNQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zb25saW5lL2ltYWdlcy8yMDI2LzEyLzI1LzBhNDUzOTQ1Y2I1ZWQ0MzhiMzAxZjlhYmIwYjI0YWRlMWYwNzY4YmYwMjQ0OGVlZmM3YjBmNmE3NTRlNzRlN2M.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "SONLINE (Somogy)",
-        "title": "Borzasztó karácsony este: két autó ütközött Somogyban, hat ember érintett – teljes útzár van érvényben!",
-        "link": "https://www.sonline.hu/helyi-kek-hirek/2026/12/baleset-utzar-katasztrofavedelem-somogy?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798229195,
-    "title_hu": "Borzasztó karácsony este: két autó ütközött Somogyban, hat ember érintett – teljes útzár van érvényben!",
-    "lead_hu": "A barcsi hivatásos tűzoltók áramtalanították a járműveket.",
-    "content_hu": "A barcsi hivatásos tűzoltók áramtalanították a járműveket.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_7c2db0c035",
     "tags": [
       "erdliget",
@@ -18992,7 +18967,7 @@
       "wiki_en": "Érd"
     },
     "importance_score": 88.0,
-    "top_rank": 92,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
