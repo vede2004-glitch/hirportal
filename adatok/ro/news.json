@@ -922,70 +922,53 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_0a2a3cb423",
+    "group_id": "group_71dbeee58a",
     "tags": [
-      "del-korea",
-      "lee-jae-myung",
-      "nuklearis-tengeralattjaro",
-      "eszak-korea"
+      "politika"
     ],
-    "fingerprint": "541f90b6f19ecfda2b4ded9703924b1c",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/in-lume/coreea-de-sud-va-incepe-construirea-unui-submarin-2581868.html",
-      "https://hotnews.ro/coreea-de-sud-anunta-ca-va-produce-un-submarin-nuclear-cu-propria-tehnologie-de-unde-va-aduce-uraniu-imbogatit-2442516",
-      "https://www.digi24.ro/stiri/externe/mapamond/coreea-de-sud-incepe-construirea-unui-submarin-cu-propulsie-nucleara-lee-jae-myung-ne-vom-apara-prin-propriile-forte-4095331",
-      "https://www.g4media.ro/coreea-de-sud-pregateste-constructia-unui-submarin-nuclear-si-negociaza-cu-sua-pentru-combustibil.html",
-      "https://www.mediafax.ro/externe/coreea-de-sud-va-incepe-lucrarile-la-un-submarin-cu-propulsie-nucleara-de-ce-are-nevoie-de-sua-23865733",
-      "https://www.sfin.ro/submarin-nuclear-sud-coreean/"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2025/09/hepta_8461565-1024x683.jpg",
-    "is_synthesized": true,
-    "rejected": false,
+    "category": "Politika",
+    "image": "https://www.g4media.ro/wp-content/uploads/2026/09/aur-psd-sigla-e1794302650100.jpg",
+    "is_synthesized": false,
     "sources_count": 6,
     "sources": [
       {
-        "source": "Săptămâna Financiară",
-        "title": "Coreea de Sud anunță construcția unui submarin nuclear, dar depinde de combustibilul importat din SUA",
-        "link": "https://www.sfin.ro/submarin-nuclear-sud-coreean/"
+        "source": "G4Media",
+        "title": "PSD: Condamnăm populismul iresponsabil al AUR, care atacă bugetul pentru 2027 din care se plătesc pensii și alocații mai mari",
+        "link": "https://www.g4media.ro/psd-condamnam-populismul-iresponsabil-al-aur-care-ataca-bugetul-pentru-2027-din-care-se-platesc-pensii-si-alocatii-mai-mari.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "PSD: AUR a cerut astăzi la Curtea Constituţională anularea întregului buget pe 2027/ AUR demonstrează încă o dată că nu este capabil să construiască nimic. Scandalul a fost şi rămâne specialitatea sa",
+        "link": "https://www.news.ro/politic-intern/psd-aur-a-cerut-astazi-la-curtea-constitutionala-anularea-intregului-buget-pe-2027-aur-demonstreaza-inca-o-data-ca-nu-este-capabil-sa-construiasca-nimic-scandalul-a-fost-si-ramane-specialitatea-sa-1922400626152026121723090804"
       },
       {
         "source": "Mediafax",
-        "title": "Coreea de Sud va începe lucrările la un submarin cu propulsie nucleară. De ce are nevoie de SUA",
-        "link": "https://www.mediafax.ro/externe/coreea-de-sud-va-incepe-lucrarile-la-un-submarin-cu-propulsie-nucleara-de-ce-are-nevoie-de-sua-23865733"
+        "title": "PSD critică decizia AUR de a contesta bugetul pe 2027 la Curtea Constituțională: „Scandalul a fost și rămâne specialitatea sa”",
+        "link": "https://www.mediafax.ro/politic/psd-critica-decizia-aur-de-a-contesta-bugetul-pe-2027-la-curtea-constitutionala-scandalul-a-fost-si-ramane-specialitatea-sa-23865897"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "PSD acuză AUR de „populism iresponsabil” după contestarea bugetului la CCR: „Datorează românilor un răspuns simplu”",
+        "link": "https://stirileprotv.ro/stiri/politic/psd-acuza-aur-de-populism-iresponsabil-dupa-contestarea-bugetului-la-ccr-aur-datoreaza-romanilor-un-raspuns-simplu.html"
       },
       {
         "source": "Digi24",
-        "title": "Coreea de Sud începe construirea unui submarin cu propulsie nucleară. Lee Jae Myung: „Ne vom apăra prin propriile forțe”",
-        "link": "https://www.digi24.ro/stiri/externe/mapamond/coreea-de-sud-incepe-construirea-unui-submarin-cu-propulsie-nucleara-lee-jae-myung-ne-vom-apara-prin-propriile-forte-4095331"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Coreea de Sud va începe construirea unui submarin nuclear. Seulul negociază cu SUA, pe fondul amenințărilor din Coreea de Nord",
-        "link": "https://adevarul.ro/stiri-externe/in-lume/coreea-de-sud-va-incepe-construirea-unui-submarin-2581868.html"
-      },
-      {
-        "source": "G4Media",
-        "title": "Coreea de Sud pregătește construcția unui submarin nuclear și negociază cu SUA pentru combustibil",
-        "link": "https://www.g4media.ro/coreea-de-sud-pregateste-constructia-unui-submarin-nuclear-si-negociaza-cu-sua-pentru-combustibil.html"
+        "title": "„Populismul iresponsabil”. Prima reacție a PSD, după ce AUR a transmis că atacă bugetul pentru 2027 la CCR",
+        "link": "https://www.digi24.ro/stiri/actualitate/politica/populismul-iresponsabil-prima-reactie-a-psd-dupa-ce-aur-a-transmis-ca-ataca-bugetul-pentru-2027-la-ccr-4095605"
       },
       {
         "source": "HotNews.ro",
-        "title": "Coreea de Sud anunță că va produce un submarin nuclear, cu propria tehnologie. De unde va aduce uraniu îmbogățit",
-        "link": "https://hotnews.ro/coreea-de-sud-anunta-ca-va-produce-un-submarin-nuclear-cu-propria-tehnologie-de-unde-va-aduce-uraniu-imbogatit-2442516"
+        "title": "Reacția PSD la contestarea bugetului la CCR. „Transformarea austerității lui Bolojan în blocajul lui Simion”",
+        "link": "https://hotnews.ro/reactia-psd-la-contestarea-bugetului-la-ccr-transformarea-austeritatii-lui-bolojan-in-blocajul-lui-simion-2442662"
       }
     ],
-    "published_at": 1798290012,
-    "title_hu": "Dél-Korea a nukleáris tengeralattjáró tervezését készíti elő",
-    "lead_hu": "Lee Jae Myung dél-koreai elnök szerint megkezdődött a nukleáris meghajtású tengeralattjáró programjának műszaki és pénzügyi előkészítése. Szöul amerikai uránimportról egyeztet, miközben a projektet az észak-koreai katonai fejlesztésekre adott válaszként kezeli.",
-    "content_hu": "• **Tervezési és pénzügyi előkészítés** Lee Jae Myung közlése szerint Dél-Korea saját technológiával építené meg a nukleáris meghajtású tengeralattjárót. A részletes tervezéshez szükséges költségvetés biztosítása folyamatban van; a tényleges építési munkálatok még nem kezdődtek el.\n\n• **Amerikai uránimportról tárgyalnak** A tengeralattjáró üzemanyagához szükséges dúsított uránt Dél-Koreának az Egyesült Államokból kell beszereznie, a szállítás feltételeiről jelenleg egyeztetnek. A két ország vezetőinek e havi találkozóját követően a program műszaki kérdéseiről is folytatják a megbeszéléseket.\n\n• **A 2025-ös megállapodás keretei** Lee és Donald Trump 2025 októberében, Gyeongjuban állapodott meg arról, hogy a nukleáris anyagokat dél-koreai tengeralattjáró meghajtására is felhasználhatják. A kétoldalú egyezmény érvényességét meghosszabbíthatják, de az várhatóan a tengeralattjáró vízre bocsátása előtt lejár.\n\n• **Észak-Korea katonai fejlesztései** Szöul a tengeri védelmi képességeit kívánja erősíteni Észak-Korea fenyegetéseivel szemben. Phenjan saját nukleáris meghajtású tengeralattjárón dolgozik, és tengeralattjáróról indítható ballisztikus rakétákat is fejleszt.",
-    "title_ro": "Coreea de Sud pregătește proiectarea unui submarin cu propulsie nucleară",
-    "lead_ro": "Președintele sud-coreean Lee Jae Myung a anunțat că au început pregătirile tehnice și financiare pentru programul submarinului cu propulsie nucleară. Seulul discută cu Washingtonul despre importul de uraniu îmbogățit și prezintă proiectul drept un răspuns la dezvoltările militare ale Coreei de Nord.",
-    "content_ro": "• **Pregătirea proiectării și a bugetului** Lee Jae Myung a declarat că Coreea de Sud intenționează să construiască submarinul cu tehnologie proprie. Autoritățile lucrează la asigurarea fondurilor pentru proiectarea detaliată, însă lucrările efective de construcție nu au început.\n\n• **Negocieri pentru importul de uraniu** Combustibilul necesar navei, uraniu îmbogățit, trebuie adus din Statele Unite, iar cele două părți discută în prezent condițiile aprovizionării. După întâlnirea din această lună a liderilor celor două țări, urmează să continue și consultările tehnice privind programul.\n\n• **Cadrul acordului din 2025** Lee și Donald Trump au convenit în octombrie 2025, la Gyeongju, asupra folosirii materialelor nucleare pentru propulsia submarinelor sud-coreene. Înțelegerea bilaterală ar putea fi prelungită, dar este de așteptat să expire înainte ca submarinul să fie lansat la apă.\n\n• **Dezvoltările militare nord-coreene** Seulul urmărește să-și întărească apărarea navală în fața amenințărilor reprezentate de Coreea de Nord. Phenianul dezvoltă propriul submarin cu propulsie nucleară și rachete balistice lansabile de pe submarine.",
-    "kep_kereses": {
-      "wiki": "I Dzse Mjong",
-      "wiki_en": "Lee Jae-myung"
-    },
+    "published_at": 1798297525,
+    "title_hu": "PSD: Condamnăm populismul iresponsabil al AUR, care atacă bugetul pentru 2027 din care se plătesc pensii și alocații mai mari",
+    "lead_hu": "Social-democrații au precizat sâmbătă că decizia partidului extremist AUR de a ataca bugetul de stat pe 2027 la Curtea Constituțională înseamnă austeritate și nesiguranță pentru români. „PSD condamnă …",
+    "content_hu": "Social-democrații au precizat sâmbătă că decizia partidului extremist AUR de a ataca bugetul de stat pe 2027 la Curtea Constituțională înseamnă austeritate și nesiguranță pentru români. „PSD condamnă populismul iresponsabil al AUR, care atacă bugetul pentru 2027 din care se plătesc pensii și alocații mai mari AUR a cerut astăzi la Curtea Constituțională anularea întregului […] © G4Media.ro.",
+    "title_ro": "PSD: Condamnăm populismul iresponsabil al AUR, care atacă bugetul pentru 2027 din care se plătesc pensii și alocații mai mari",
+    "lead_ro": "Social-democrații au precizat sâmbătă că decizia partidului extremist AUR de a ataca bugetul de stat pe 2027 la Curtea Constituțională înseamnă austeritate și nesiguranță pentru români. „PSD condamnă …",
+    "content_ro": "Social-democrații au precizat sâmbătă că decizia partidului extremist AUR de a ataca bugetul de stat pe 2027 la Curtea Constituțională înseamnă austeritate și nesiguranță pentru români. „PSD condamnă populismul iresponsabil al AUR, care atacă bugetul pentru 2027 din care se plătesc pensii și alocații mai mari AUR a cerut astăzi la Curtea Constituțională anularea întregului […] © G4Media.ro.",
     "importance_score": 75.0,
     "top_rank": 9,
     "is_top_hero": false,
@@ -1139,6 +1122,76 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_0a2a3cb423",
+    "tags": [
+      "del-korea",
+      "lee-jae-myung",
+      "nuklearis-tengeralattjaro",
+      "eszak-korea"
+    ],
+    "fingerprint": "541f90b6f19ecfda2b4ded9703924b1c",
+    "synth_links": [
+      "https://adevarul.ro/stiri-externe/in-lume/coreea-de-sud-va-incepe-construirea-unui-submarin-2581868.html",
+      "https://hotnews.ro/coreea-de-sud-anunta-ca-va-produce-un-submarin-nuclear-cu-propria-tehnologie-de-unde-va-aduce-uraniu-imbogatit-2442516",
+      "https://www.digi24.ro/stiri/externe/mapamond/coreea-de-sud-incepe-construirea-unui-submarin-cu-propulsie-nucleara-lee-jae-myung-ne-vom-apara-prin-propriile-forte-4095331",
+      "https://www.g4media.ro/coreea-de-sud-pregateste-constructia-unui-submarin-nuclear-si-negociaza-cu-sua-pentru-combustibil.html",
+      "https://www.mediafax.ro/externe/coreea-de-sud-va-incepe-lucrarile-la-un-submarin-cu-propulsie-nucleara-de-ce-are-nevoie-de-sua-23865733",
+      "https://www.sfin.ro/submarin-nuclear-sud-coreean/"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2025/09/hepta_8461565-1024x683.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 6,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Coreea de Sud anunță construcția unui submarin nuclear, dar depinde de combustibilul importat din SUA",
+        "link": "https://www.sfin.ro/submarin-nuclear-sud-coreean/"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Coreea de Sud va începe lucrările la un submarin cu propulsie nucleară. De ce are nevoie de SUA",
+        "link": "https://www.mediafax.ro/externe/coreea-de-sud-va-incepe-lucrarile-la-un-submarin-cu-propulsie-nucleara-de-ce-are-nevoie-de-sua-23865733"
+      },
+      {
+        "source": "Digi24",
+        "title": "Coreea de Sud începe construirea unui submarin cu propulsie nucleară. Lee Jae Myung: „Ne vom apăra prin propriile forțe”",
+        "link": "https://www.digi24.ro/stiri/externe/mapamond/coreea-de-sud-incepe-construirea-unui-submarin-cu-propulsie-nucleara-lee-jae-myung-ne-vom-apara-prin-propriile-forte-4095331"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Coreea de Sud va începe construirea unui submarin nuclear. Seulul negociază cu SUA, pe fondul amenințărilor din Coreea de Nord",
+        "link": "https://adevarul.ro/stiri-externe/in-lume/coreea-de-sud-va-incepe-construirea-unui-submarin-2581868.html"
+      },
+      {
+        "source": "G4Media",
+        "title": "Coreea de Sud pregătește construcția unui submarin nuclear și negociază cu SUA pentru combustibil",
+        "link": "https://www.g4media.ro/coreea-de-sud-pregateste-constructia-unui-submarin-nuclear-si-negociaza-cu-sua-pentru-combustibil.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Coreea de Sud anunță că va produce un submarin nuclear, cu propria tehnologie. De unde va aduce uraniu îmbogățit",
+        "link": "https://hotnews.ro/coreea-de-sud-anunta-ca-va-produce-un-submarin-nuclear-cu-propria-tehnologie-de-unde-va-aduce-uraniu-imbogatit-2442516"
+      }
+    ],
+    "published_at": 1798290012,
+    "title_hu": "Dél-Korea a nukleáris tengeralattjáró tervezését készíti elő",
+    "lead_hu": "Lee Jae Myung dél-koreai elnök szerint megkezdődött a nukleáris meghajtású tengeralattjáró programjának műszaki és pénzügyi előkészítése. Szöul amerikai uránimportról egyeztet, miközben a projektet az észak-koreai katonai fejlesztésekre adott válaszként kezeli.",
+    "content_hu": "• **Tervezési és pénzügyi előkészítés** Lee Jae Myung közlése szerint Dél-Korea saját technológiával építené meg a nukleáris meghajtású tengeralattjárót. A részletes tervezéshez szükséges költségvetés biztosítása folyamatban van; a tényleges építési munkálatok még nem kezdődtek el.\n\n• **Amerikai uránimportról tárgyalnak** A tengeralattjáró üzemanyagához szükséges dúsított uránt Dél-Koreának az Egyesült Államokból kell beszereznie, a szállítás feltételeiről jelenleg egyeztetnek. A két ország vezetőinek e havi találkozóját követően a program műszaki kérdéseiről is folytatják a megbeszéléseket.\n\n• **A 2025-ös megállapodás keretei** Lee és Donald Trump 2025 októberében, Gyeongjuban állapodott meg arról, hogy a nukleáris anyagokat dél-koreai tengeralattjáró meghajtására is felhasználhatják. A kétoldalú egyezmény érvényességét meghosszabbíthatják, de az várhatóan a tengeralattjáró vízre bocsátása előtt lejár.\n\n• **Észak-Korea katonai fejlesztései** Szöul a tengeri védelmi képességeit kívánja erősíteni Észak-Korea fenyegetéseivel szemben. Phenjan saját nukleáris meghajtású tengeralattjárón dolgozik, és tengeralattjáróról indítható ballisztikus rakétákat is fejleszt.",
+    "title_ro": "Coreea de Sud pregătește proiectarea unui submarin cu propulsie nucleară",
+    "lead_ro": "Președintele sud-coreean Lee Jae Myung a anunțat că au început pregătirile tehnice și financiare pentru programul submarinului cu propulsie nucleară. Seulul discută cu Washingtonul despre importul de uraniu îmbogățit și prezintă proiectul drept un răspuns la dezvoltările militare ale Coreei de Nord.",
+    "content_ro": "• **Pregătirea proiectării și a bugetului** Lee Jae Myung a declarat că Coreea de Sud intenționează să construiască submarinul cu tehnologie proprie. Autoritățile lucrează la asigurarea fondurilor pentru proiectarea detaliată, însă lucrările efective de construcție nu au început.\n\n• **Negocieri pentru importul de uraniu** Combustibilul necesar navei, uraniu îmbogățit, trebuie adus din Statele Unite, iar cele două părți discută în prezent condițiile aprovizionării. După întâlnirea din această lună a liderilor celor două țări, urmează să continue și consultările tehnice privind programul.\n\n• **Cadrul acordului din 2025** Lee și Donald Trump au convenit în octombrie 2025, la Gyeongju, asupra folosirii materialelor nucleare pentru propulsia submarinelor sud-coreene. Înțelegerea bilaterală ar putea fi prelungită, dar este de așteptat să expire înainte ca submarinul să fie lansat la apă.\n\n• **Dezvoltările militare nord-coreene** Seulul urmărește să-și întărească apărarea navală în fața amenințărilor reprezentate de Coreea de Nord. Phenianul dezvoltă propriul submarin cu propulsie nucleară și rachete balistice lansabile de pe submarine.",
+    "kep_kereses": {
+      "wiki": "I Dzse Mjong",
+      "wiki_en": "Lee Jae-myung"
+    },
+    "importance_score": 68.0,
+    "top_rank": 12,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_93d8507d69",
     "tags": [
       "szerbia",
@@ -1204,7 +1257,7 @@
       "wiki_en": ""
     },
     "importance_score": 68.0,
-    "top_rank": 12,
+    "top_rank": 13,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1274,54 +1327,6 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 68.0,
-    "top_rank": 13,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_71dbeee58a",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://www.g4media.ro/wp-content/uploads/2026/09/aur-psd-sigla-e1794302650100.jpg",
-    "is_synthesized": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "PSD: Condamnăm populismul iresponsabil al AUR, care atacă bugetul pentru 2027 din care se plătesc pensii și alocații mai mari",
-        "link": "https://www.g4media.ro/psd-condamnam-populismul-iresponsabil-al-aur-care-ataca-bugetul-pentru-2027-din-care-se-platesc-pensii-si-alocatii-mai-mari.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "PSD: AUR a cerut astăzi la Curtea Constituţională anularea întregului buget pe 2027/ AUR demonstrează încă o dată că nu este capabil să construiască nimic. Scandalul a fost şi rămâne specialitatea sa",
-        "link": "https://www.news.ro/politic-intern/psd-aur-a-cerut-astazi-la-curtea-constitutionala-anularea-intregului-buget-pe-2027-aur-demonstreaza-inca-o-data-ca-nu-este-capabil-sa-construiasca-nimic-scandalul-a-fost-si-ramane-specialitatea-sa-1922400626152026121723090804"
-      },
-      {
-        "source": "Mediafax",
-        "title": "PSD critică decizia AUR de a contesta bugetul pe 2027 la Curtea Constituțională: „Scandalul a fost și rămâne specialitatea sa”",
-        "link": "https://www.mediafax.ro/politic/psd-critica-decizia-aur-de-a-contesta-bugetul-pe-2027-la-curtea-constitutionala-scandalul-a-fost-si-ramane-specialitatea-sa-23865897"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "PSD acuză AUR de „populism iresponsabil” după contestarea bugetului la CCR: „Datorează românilor un răspuns simplu”",
-        "link": "https://stirileprotv.ro/stiri/politic/psd-acuza-aur-de-populism-iresponsabil-dupa-contestarea-bugetului-la-ccr-aur-datoreaza-romanilor-un-raspuns-simplu.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "„Populismul iresponsabil”. Prima reacție a PSD, după ce AUR a transmis că atacă bugetul pentru 2027 la CCR",
-        "link": "https://www.digi24.ro/stiri/actualitate/politica/populismul-iresponsabil-prima-reactie-a-psd-dupa-ce-aur-a-transmis-ca-ataca-bugetul-pentru-2027-la-ccr-4095605"
-      }
-    ],
-    "published_at": 1798297525,
-    "title_hu": "PSD: Condamnăm populismul iresponsabil al AUR, care atacă bugetul pentru 2027 din care se plătesc pensii și alocații mai mari",
-    "lead_hu": "Social-democrații au precizat sâmbătă că decizia partidului extremist AUR de a ataca bugetul de stat pe 2027 la Curtea Constituțională înseamnă austeritate și nesiguranță pentru români. „PSD condamnă …",
-    "content_hu": "Social-democrații au precizat sâmbătă că decizia partidului extremist AUR de a ataca bugetul de stat pe 2027 la Curtea Constituțională înseamnă austeritate și nesiguranță pentru români. „PSD condamnă populismul iresponsabil al AUR, care atacă bugetul pentru 2027 din care se plătesc pensii și alocații mai mari AUR a cerut astăzi la Curtea Constituțională anularea întregului […] © G4Media.ro.",
-    "title_ro": "PSD: Condamnăm populismul iresponsabil al AUR, care atacă bugetul pentru 2027 din care se plătesc pensii și alocații mai mari",
-    "lead_ro": "Social-democrații au precizat sâmbătă că decizia partidului extremist AUR de a ataca bugetul de stat pe 2027 la Curtea Constituțională înseamnă austeritate și nesiguranță pentru români. „PSD condamnă …",
-    "content_ro": "Social-democrații au precizat sâmbătă că decizia partidului extremist AUR de a ataca bugetul de stat pe 2027 la Curtea Constituțională înseamnă austeritate și nesiguranță pentru români. „PSD condamnă populismul iresponsabil al AUR, care atacă bugetul pentru 2027 din care se plătesc pensii și alocații mai mari AUR a cerut astăzi la Curtea Constituțională anularea întregului […] © G4Media.ro.",
-    "importance_score": 65.0,
     "top_rank": 14,
     "is_top_hero": false,
     "is_top_list": true
@@ -2420,6 +2425,44 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_0546cff68b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwNCUyRjE5JTJGMjI0MDc1OV8yMjQw/NzU5X2FydGlsZXJpZS1yYXpib2ktdWNy/YWluYS1zY2FsZWQtMS5qcGcmaGFzaD1m/OTZlYmNmMWFlMzlmNjg4OTg0OWZlOGFmNGU3OTJhMA==.jpg",
+    "is_synthesized": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Volodimir Zelenski avertizează că Rusia pregătește un nou atac de amploare împotriva Ucrainei: „Fac stocuri de rachete”",
+        "link": "https://www.digi24.ro/stiri/externe/ue/volodimir-zelenski-avertizeaza-ca-rusia-pregateste-un-nou-atac-de-amploare-impotriva-ucrainei-fac-stocuri-de-rachete-4095583"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Zelenski avertizează că Rusia ar putea lansa „un atac la scară largă” înainte de Anul Nou",
+        "link": "https://stirileprotv.ro/stiri/international/zelenski-avertizeaza-ca-rusia-ar-putea-lansa-un-atac-la-scara-larga-inainte-de-anul-nou.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Zelenski avertizează asupra unor posibile atacuri „masive” ale Rusiei împotriva Ucrainei înainte de Anul Nou",
+        "link": "https://www.mediafax.ro/externe/zelenski-avertizeaza-asupra-unor-posibile-atacuri-masive-ale-rusiei-impotriva-ucrainei-inainte-de-anul-nou-23865902"
+      }
+    ],
+    "published_at": 1798296889,
+    "title_hu": "Volodimir Zelenski avertizează că Rusia pregătește un nou atac de amploare împotriva Ucrainei: „Fac stocuri de rachete”",
+    "lead_hu": "Președintele Volodimir Zelenski a avertizat că Rusia pregătește un alt atac de amploare împotriva Ucrainei în ultimele zile ale anului, invocând rapoarte ale serviciilor de informații potrivit cărora …",
+    "content_hu": "Președintele Volodimir Zelenski a avertizat că Rusia pregătește un alt atac de amploare împotriva Ucrainei în ultimele zile ale anului, invocând rapoarte ale serviciilor de informații potrivit cărora Moscova acumulează rachete, relatează Kyiv Post.",
+    "title_ro": "Volodimir Zelenski avertizează că Rusia pregătește un nou atac de amploare împotriva Ucrainei: „Fac stocuri de rachete”",
+    "lead_ro": "Președintele Volodimir Zelenski a avertizat că Rusia pregătește un alt atac de amploare împotriva Ucrainei în ultimele zile ale anului, invocând rapoarte ale serviciilor de informații potrivit cărora …",
+    "content_ro": "Președintele Volodimir Zelenski a avertizat că Rusia pregătește un alt atac de amploare împotriva Ucrainei în ultimele zile ale anului, invocând rapoarte ale serviciilor de informații potrivit cărora Moscova acumulează rachete, relatează Kyiv Post.",
+    "importance_score": 45.0,
+    "top_rank": 33,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_7322846ce7",
     "tags": [
       "japan",
@@ -2467,7 +2510,7 @@
       "wiki_en": "Japan"
     },
     "importance_score": 45.0,
-    "top_rank": 33,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2519,7 +2562,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 34,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2577,7 +2620,7 @@
       "wiki_en": "Mary, mother of Jesus"
     },
     "importance_score": 43.0,
-    "top_rank": 35,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2636,7 +2679,7 @@
       "wiki_en": "United States"
     },
     "importance_score": 43.0,
-    "top_rank": 36,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2693,7 +2736,7 @@
       "wiki_en": "Romanian Revolution"
     },
     "importance_score": 43.0,
-    "top_rank": 37,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2735,7 +2778,7 @@
     "lead_ro": "Fostul premier israelian Benjamin Netanyahu a convocat pentru sâmbătă seara o nouă manifestație la Tel Aviv, împotriva guvernului condus de Gadi Eisenkot. La protestul din săptămâna precedentă, 43 de membri ai forțelor de ordine au fost răniți, iar 43 de persoane au fost arestate.",
     "content_ro": "• **A fost anunțat un nou protest:** Netanyahu le-a cerut susținătorilor să se adune sâmbătă seara la intersecția străzilor Begin și Kaplan din Tel Aviv. Manifestația era programată să înceapă la ora locală 20:30.\n\n• **Protestul vizează guvernul:** Participanții sunt chemați să conteste cabinetul lui Gadi Eisenkot, învestit la 10 decembrie. Guvernul a primit votul de încredere al Parlamentului, inclusiv cu sprijinul unor deputați arabi israelieni.\n\n• **Protestul precedent a fost marcat de violențe:** Potrivit poliției, mii de persoane au participat la manifestația de săptămâna trecută, care s-a transformat într-o revoltă. Patruzeci și trei de membri ai forțelor de ordine au fost răniți și tot 43 de persoane au fost arestate.\n\n• **Au fost raportate atacuri și scandări rasiste:** Relatările menționează acte violente împotriva unor israelieni arabi, șoferi, trecători și jurnaliști, precum și scandări antiarabe la manifestațiile anterioare.",
     "importance_score": 40.0,
-    "top_rank": 38,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2781,7 +2824,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 39,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2827,7 +2870,7 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 40.0,
-    "top_rank": 40,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2885,7 +2928,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 40.0,
-    "top_rank": 41,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2943,7 +2986,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 42,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3001,7 +3044,7 @@
       "wiki_en": "Greece"
     },
     "importance_score": 40.0,
-    "top_rank": 43,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3059,7 +3102,7 @@
       "wiki_en": "Calabar"
     },
     "importance_score": 40.0,
-    "top_rank": 44,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3118,7 +3161,7 @@
       "wiki_en": "United States"
     },
     "importance_score": 40.0,
-    "top_rank": 45,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3156,7 +3199,7 @@
     "lead_ro": "Sârbii aleg un nou președinte, duminică, în contextul unei schimbări politice majore în urma victoriei mișcării studențești în alegerile parlamentare din octombrie, care a pus capăt la 14 ani de guver…",
     "content_ro": "Sârbii aleg un nou președinte, duminică, în contextul unei schimbări politice majore în urma victoriei mișcării studențești în alegerile parlamentare din octombrie, care a pus capăt la 14 ani de guvernare a partidului condus de Aleksandar Vucici, potrivit Euronews.",
     "importance_score": 38.0,
-    "top_rank": 46,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3204,7 +3247,7 @@
     "lead_ro": "Yohann Barbe, vicepreședintele federației franceze a producătorilor de lapte, afirmă că noua lege agricolă americană pune în pericol denumirile alimentare protejate în Europa. El solicită Comisiei Europene să impună taxe suplimentare produselor provenite din Statele Unite.",
     "content_ro": "• **Noua lege americană** A fost promulgată de Donald Trump și urmărește să protejeze folosirea în SUA a cel puțin 53 de denumiri alimentare, între care camembert, brie, parmezan și feta.\n\n• **Protecția europeană** Unele dintre aceste denumiri beneficiază în Uniunea Europeană de protecție legată de originea geografică. În consecință, brânza Brie din Meaux ar putea fi comercializată alături de o variantă produsă în Statele Unite.\n\n• **Poziția lui Yohann Barbe** Vicepreședintele federației producătorilor de lapte a avertizat asupra riscului unei concurențe neloiale și a cerut Comisiei Europene să răspundă prin taxe suplimentare.\n\n• **Analiza autorităților franceze** Ministerul Agriculturii a anunțat că examinează efectele legii americane, în special ale secțiunii 3202, care vizează folosirea denumirilor produselor americane pe piețele de export.",
     "importance_score": 38.0,
-    "top_rank": 47,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3256,7 +3299,7 @@
       "wiki_en": "Romanian Police"
     },
     "importance_score": 38.0,
-    "top_rank": 48,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3304,7 +3347,127 @@
     "lead_ro": "O investigație Reuters bazată pe date din 19 țări europene estimează că, din 2005, peste 270.000 de persoane au murit direct sau indirect din cauza căldurii extreme. Pentru valurile de căldură din vara acestui an, bilanțul estimat este de 43.600 de decese.",
     "content_ro": "• **Peste 270.000 de decese din 2005** – Analiza Reuters a urmărit efectele căldurii asupra sănătății folosind date despre temperaturi și statistici privind mortalitatea din 19 țări.\n\n• **Estimare de 43.600 de decese în această vară** – Potrivit Reuters, atât de multe decese au fost asociate valurilor de căldură din Europa în acest an.\n\n• **Rata mortalității este în creștere** – Datele analizate indică o medie anuală de 2,6 decese asociate căldurii la 100.000 de locuitori în perioada 2005–2014 și de 5,1 în intervalul 2014–2026. Cele 19 țări incluse în investigație reprezintă aproximativ 70% din populația Europei.",
     "importance_score": 38.0,
-    "top_rank": 49,
+    "top_rank": 50,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_87ef36a6ed",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2025/04/closeup-shot-waving-flag-france-with-interesting-textures_181624-11057.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Franța: Un bărbat a fost pus sub acuzare după ce ar fi aruncat doi bebeluși pe fereastră",
+        "link": "https://www.mediafax.ro/stirile-zilei/franta-un-barbat-a-fost-pus-sub-acuzare-dupa-ce-ar-fi-aruncat-doi-bebelusi-pe-fereastra-23865903"
+      },
+      {
+        "source": "G4Media",
+        "title": "Bărbat pus sub acuzare în Franța după ce ar fi aruncat doi bebeluși pe fereastră / Unul a murit, celălalt este în stare gravă / Agresorul riscă închisoarea pe viață",
+        "link": "https://www.g4media.ro/barbat-pus-sub-acuzare-in-franta-dupa-ce-ar-fi-aruncat-doi-bebelusi-pe-fereastra-unul-a-murit-celalalt-este-in-stare-grava-agresorul-risca-inchisoarea-pe-viata.html"
+      }
+    ],
+    "published_at": 1798300037,
+    "title_hu": "Franța: Un bărbat a fost pus sub acuzare după ce ar fi aruncat doi bebeluși pe fereastră",
+    "lead_hu": "Un bărbat în vârstă de 48 de ani a fost pus sub acuzare pentru omor și tentativă de omor, după ce ar fi aruncat doi bebeluși pe fereastra unui apartament din Pantin, o localitate de lângă Paris. Suspe...",
+    "content_hu": "Un bărbat în vârstă de 48 de ani a fost pus sub acuzare pentru omor și tentativă de omor, după ce ar fi aruncat doi bebeluși pe fereastra unui apartament din Pantin, o localitate de lângă Paris. Suspectul riscă închisoare pe viață.",
+    "importance_score": 35.0,
+    "top_rank": 51,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_a7b161612a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Două femei, o egipteancă şi o siriancă, ucise şi 24 de răniţi, inclusiv opt sirieni, la Riad, în urma interceptării unei rachete trase de către rebelii huhi din Yemen",
+        "link": "https://www.news.ro/externe/doua-femei-o-egipteanca-si-o-sirianca-ucise-si-24-de-raniti-inclusiv-opt-sirieni-la-riad-in-urma-interceptarii-unei-rachete-trase-de-catre-rebelii-huhi-din-yemen-1922403626532026121723090904"
+      },
+      {
+        "source": "News.ro",
+        "title": "Două femei, o egipteancă şi o siriană, ucise şi 24 de răniţi, inclusiv opt sirieni, la Riad, în urma interceptării unei rachete trase de către rebelii huthi din Yemen",
+        "link": "https://www.news.ro/externe/doua-femei-o-egipteanca-si-o-siriana-ucise-si-24-de-raniti-inclusiv-opt-sirieni-la-riad-in-urma-interceptarii-unei-rachete-trase-de-catre-rebelii-huthi-din-yemen-1922403626532026121723090904"
+      }
+    ],
+    "published_at": 1798299413,
+    "title_hu": "Două femei, o egipteancă şi o siriancă, ucise şi 24 de răniţi, inclusiv opt sirieni, la Riad, în urma interceptării unei rachete trase de către rebelii huhi din Yemen",
+    "lead_hu": "Două femei au fost ucise, iar alte 24 de persoane au fost rănite, sâmbătă, la Riad, în urma ”căderi unor fragmente”, după interceptarea unei rachete trase de către rebelii huthi din Yemen, anunţă Apăr...",
+    "content_hu": "Două femei au fost ucise, iar alte 24 de persoane au fost rănite, sâmbătă, la Riad, în urma ”căderi unor fragmente”, după interceptarea unei rachete trase de către rebelii huthi din Yemen, anunţă Apărarea Civilă saudită, relatează AFP.",
+    "importance_score": 35.0,
+    "top_rank": 52,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_7c44ab224c",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/02/pexels-enginakyurt-16033965-1024x768.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Nigeria: Cel puțin 20 de morți în urma unei busculade la un eveniment de Crăciun. Al doilea incident mortal în două zile",
+        "link": "https://www.mediafax.ro/stirile-zilei/nigeria-cel-putin-20-de-morti-in-urma-unei-busculade-la-un-eveniment-de-craciun-al-doilea-incident-mortal-in-doua-zile-23865899"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Cel puțin 20 de oameni au murit într-o busculadă la un eveniment de Crăciun din Nigeria, al doilea incident în două zile",
+        "link": "https://www.sfin.ro/busculada-nigeria/"
+      }
+    ],
+    "published_at": 1798298244,
+    "title_hu": "Nigeria: Cel puțin 20 de morți în urma unei busculade la un eveniment de Crăciun. Al doilea incident mortal în două zile",
+    "lead_hu": "Cel puțin 20 de persoane au murit și mai multe au fost rănite sâmbătă, în statul Bauchi din nordul Nigeriei, după o busculadă produsă în timpul unui eveniment anual de Crăciun la care urmau să fie împ...",
+    "content_hu": "Cel puțin 20 de persoane au murit și mai multe au fost rănite sâmbătă, în statul Bauchi din nordul Nigeriei, după o busculadă produsă în timpul unui eveniment anual de Crăciun la care urmau să fie împărțite cadouri.",
+    "importance_score": 35.0,
+    "top_rank": 53,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_a0b2b7c046",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33670/23090763/1/lindsey-vonn.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Schi: După nouă operaţii şi luptându-se cu cancerul de piele, Lindsey Vonn nu exclude o revenire pe pârtii",
+        "link": "https://www.news.ro/sport/schi-dupa-noua-operatii-si-luptandu-se-cu-cancerul-de-piele-lindsey-vonn-nu-exclude-o-revenire-pe-partii-1922401326382026121723090763"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Lindsey Vonn ia în calcul revenirea pe schiuri, în timp ce se recuperează după nouă operații și luptă cu cancerul de piele",
+        "link": "https://www.sfin.ro/revenirea-lui-lindsey-vonn/"
+      }
+    ],
+    "published_at": 1798298018,
+    "title_hu": "Schi: După nouă operaţii şi luptându-se cu cancerul de piele, Lindsey Vonn nu exclude o revenire pe pârtii",
+    "lead_hu": "Într-un interviu acordat publicaţiei The Times, Lindsey Vonn nu a exclus posibilitatea unei reveniri. Aflată încă în recuperare după căderea suferită la Jocurile Olimpice Milano-Cortina din 2026, lege...",
+    "content_hu": "Într-un interviu acordat publicaţiei The Times, Lindsey Vonn nu a exclus posibilitatea unei reveniri. Aflată încă în recuperare după căderea suferită la Jocurile Olimpice Milano-Cortina din 2026, legenda americană a dezvăluit că se luptă şi cu cancerul de piele.",
+    "importance_score": 35.0,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3350,40 +3513,40 @@
       "wiki_en": "Aston Villa F.C."
     },
     "importance_score": 35.0,
-    "top_rank": 50,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_0546cff68b",
+    "group_id": "group_52a389100b",
     "tags": [
       "altalanos"
     ],
     "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwNCUyRjE5JTJGMjI0MDc1OV8yMjQw/NzU5X2FydGlsZXJpZS1yYXpib2ktdWNy/YWluYS1zY2FsZWQtMS5qcGcmaGFzaD1m/OTZlYmNmMWFlMzlmNjg4OTg0OWZlOGFmNGU3OTJhMA==.jpg",
+    "image": "",
     "is_synthesized": false,
     "sources_count": 2,
     "sources": [
       {
-        "source": "Digi24",
-        "title": "Volodimir Zelenski avertizează că Rusia pregătește un nou atac de amploare împotriva Ucrainei: „Fac stocuri de rachete”",
-        "link": "https://www.digi24.ro/stiri/externe/ue/volodimir-zelenski-avertizeaza-ca-rusia-pregateste-un-nou-atac-de-amploare-impotriva-ucrainei-fac-stocuri-de-rachete-4095583"
+        "source": "HotNews.ro",
+        "title": "Televiziunea de stat rusă publică un clip în germană în care spune că NATO pregătește copiii pentru război: „E plăcut să mori în tranșee, atât de departe de casă”",
+        "link": "https://hotnews.ro/russia-today-videoclip-de-craciun-in-care-afirma-ca-nato-pregateste-copiii-pentru-razboi-e-placut-sa-mori-in-transee-atat-de-departe-de-casa-2442623"
       },
       {
-        "source": "ProTV Stiri",
-        "title": "Zelenski avertizează că Rusia ar putea lansa „un atac la scară largă” înainte de Anul Nou",
-        "link": "https://stirileprotv.ro/stiri/international/zelenski-avertizeaza-ca-rusia-ar-putea-lansa-un-atac-la-scara-larga-inainte-de-anul-nou.html"
+        "source": "Săptămâna Financiară",
+        "title": "Russia Today publică un videoclip în germană care susține că NATO pregătește copiii europeni pentru război",
+        "link": "https://www.sfin.ro/videoclip-russia-today-nato/"
       }
     ],
-    "published_at": 1798296889,
-    "title_hu": "Volodimir Zelenski avertizează că Rusia pregătește un nou atac de amploare împotriva Ucrainei: „Fac stocuri de rachete”",
-    "lead_hu": "Președintele Volodimir Zelenski a avertizat că Rusia pregătește un alt atac de amploare împotriva Ucrainei în ultimele zile ale anului, invocând rapoarte ale serviciilor de informații potrivit cărora …",
-    "content_hu": "Președintele Volodimir Zelenski a avertizat că Rusia pregătește un alt atac de amploare împotriva Ucrainei în ultimele zile ale anului, invocând rapoarte ale serviciilor de informații potrivit cărora Moscova acumulează rachete, relatează Kyiv Post.",
-    "title_ro": "Volodimir Zelenski avertizează că Rusia pregătește un nou atac de amploare împotriva Ucrainei: „Fac stocuri de rachete”",
-    "lead_ro": "Președintele Volodimir Zelenski a avertizat că Rusia pregătește un alt atac de amploare împotriva Ucrainei în ultimele zile ale anului, invocând rapoarte ale serviciilor de informații potrivit cărora …",
-    "content_ro": "Președintele Volodimir Zelenski a avertizat că Rusia pregătește un alt atac de amploare împotriva Ucrainei în ultimele zile ale anului, invocând rapoarte ale serviciilor de informații potrivit cărora Moscova acumulează rachete, relatează Kyiv Post.",
+    "published_at": 1798297137,
+    "title_hu": "Televiziunea de stat rusă publică un clip în germană în care spune că NATO pregătește copiii pentru război: „E plăcut să mori în tranșee, atât de departe de casă”",
+    "lead_hu": "„Un cadou de Crăciun din partea NATO” este numele sub care televizinea de stat Russia Today a publicat, pe 23 decembrie, un videoclip în limba germană, cu subtitrare în limba rusă, în care susține că …",
+    "content_hu": "„Un cadou de Crăciun din partea NATO” este numele sub care televizinea de stat Russia Today a publicat, pe 23 decembrie, un videoclip în limba germană, cu subtitrare în limba rusă, în care susține că NATO pregătește copiii europeni pentru război. Video-ul a fost realizat în stilul unei reclame tradiționale de Crăciun și prezintă o …",
+    "title_ro": "Televiziunea de stat rusă publică un clip în germană în care spune că NATO pregătește copiii pentru război: „E plăcut să mori în tranșee, atât de departe de casă”",
+    "lead_ro": "„Un cadou de Crăciun din partea NATO” este numele sub care televizinea de stat Russia Today a publicat, pe 23 decembrie, un videoclip în limba germană, cu subtitrare în limba rusă, în care susține că …",
+    "content_ro": "„Un cadou de Crăciun din partea NATO” este numele sub care televizinea de stat Russia Today a publicat, pe 23 decembrie, un videoclip în limba germană, cu subtitrare în limba rusă, în care susține că NATO pregătește copiii europeni pentru război. Video-ul a fost realizat în stilul unei reclame tradiționale de Crăciun și prezintă o …",
     "importance_score": 35.0,
-    "top_rank": 51,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3416,7 +3579,7 @@
     "lead_ro": "Un nou algoritm bazat pe inteligenţa artificială (AI) permite estimarea individualizată a riscului de complicaţii după intervenţiile chirurgicale cardiace, prin integrarea informaţiilor clinice obţinu…",
     "content_ro": "Un nou algoritm bazat pe inteligenţa artificială (AI) permite estimarea individualizată a riscului de complicaţii după intervenţiile chirurgicale cardiace, prin integrarea informaţiilor clinice obţinute înaintea şi în timpul operaţiei. Instrumentul ar putea contribui la identificarea pacienţilor care necesită monitorizare intensivă şi îngrijiri postoperatorii adaptate.",
     "importance_score": 35.0,
-    "top_rank": 52,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3462,7 +3625,40 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 53,
+    "top_rank": 58,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_d6758eba82",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8039768-hepta_mediafax_foto-abacapress_hepta-1200x800.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Amazon pierde tot mai mult teren în fața Starlink în cursa pentru internetul prin satelit",
+        "link": "https://www.mediafax.ro/economic/amazon-pierde-tot-mai-mult-teren-in-fata-starlink-in-cursa-pentru-internetul-prin-satelit-23865891"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Amazon Leo are doar 431 de sateliți pe orbită și pierde teren în fața Starlink din cauza întârzierilor la lansări",
+        "link": "https://www.sfin.ro/amazon-leo-starlink/"
+      }
+    ],
+    "published_at": 1798295691,
+    "title_hu": "Amazon pierde tot mai mult teren în fața Starlink în cursa pentru internetul prin satelit",
+    "lead_hu": "Amazon pierde tot mai mult teren în fața Starlink, serviciul de internet prin satelit al companiei SpaceX, deținută de Elon Musk, din cauza dificultăților întâmpinate în lansarea sateliților pe orbită…",
+    "content_hu": "Amazon pierde tot mai mult teren în fața Starlink, serviciul de internet prin satelit al companiei SpaceX, deținută de Elon Musk, din cauza dificultăților întâmpinate în lansarea sateliților pe orbită, scrie Financial Times.",
+    "title_ro": "Amazon pierde tot mai mult teren în fața Starlink în cursa pentru internetul prin satelit",
+    "lead_ro": "Amazon pierde tot mai mult teren în fața Starlink, serviciul de internet prin satelit al companiei SpaceX, deținută de Elon Musk, din cauza dificultăților întâmpinate în lansarea sateliților pe orbită…",
+    "content_ro": "Amazon pierde tot mai mult teren în fața Starlink, serviciul de internet prin satelit al companiei SpaceX, deținută de Elon Musk, din cauza dificultăților întâmpinate în lansarea sateliților pe orbită, scrie Financial Times.",
+    "importance_score": 35.0,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3495,7 +3691,7 @@
     "lead_ro": "Doi astronauţi de pe Staţia Spaţială Internaţională (ISS) vor efectua o a doua ieşire extravehiculară duminică pentru a continua repararea unui sistem de răcire defect al laboratorului orbital, inform…",
     "content_ro": "Doi astronauţi de pe Staţia Spaţială Internaţională (ISS) vor efectua o a doua ieşire extravehiculară duminică pentru a continua repararea unui sistem de răcire defect al laboratorului orbital, informează AFP, preluată de Agerpres. Ieşirea va fi transmisă în direct pe site-ul Nasa.gov. Canadianul Joshua Kutryk şi Anil Menon, astronaut al NASA, vor începe ieşirea la …",
     "importance_score": 35.0,
-    "top_rank": 54,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3528,7 +3724,7 @@
     "lead_ro": "Europarlamentarul PSD Victor Negrescu a acordat un interviu publicației France 24 cu prilejul împlinii a 20 de ani de la aderarea României la Uniunea Europeană. Acesta a subliniat dezvoltarea României…",
     "content_ro": "Europarlamentarul PSD Victor Negrescu a acordat un interviu publicației France 24 cu prilejul împlinii a 20 de ani de la aderarea României la Uniunea Europeană. Acesta a subliniat dezvoltarea României în aceste două decenii, necesitatea fondurilor europene și presiunile impuse de amenințările hibride.",
     "importance_score": 35.0,
-    "top_rank": 55,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3574,7 +3770,7 @@
       "wiki_en": "Therme Bucharest"
     },
     "importance_score": 35.0,
-    "top_rank": 56,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3620,7 +3816,7 @@
       "wiki_en": "Kyiv"
     },
     "importance_score": 35.0,
-    "top_rank": 57,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3666,7 +3862,7 @@
       "wiki_en": "Danube"
     },
     "importance_score": 35.0,
-    "top_rank": 58,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3712,7 +3908,7 @@
       "wiki_en": "Olimpiu Moruțan"
     },
     "importance_score": 35.0,
-    "top_rank": 59,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3758,7 +3954,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 60,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3800,100 +3996,7 @@
     "lead_ro": "Anna Medvedeva, o femeie de 34 de ani din regiunea rusă Riazan, a fost condamnată la opt ani de detenție pentru finanțarea terorismului. Cazul a vizat o contribuție de 173 de ruble trimisă prin Telegram unor canale asociate Corpului Voluntarilor Ruși.",
     "content_ro": "• **Condamnare la opt ani** O instanță militară rusă a decis ca Anna Medvedeva să execute pedeapsa într-o colonie penitenciară cu regim general, după ce a găsit-o vinovată de finanțarea terorismului.\n\n• **Contribuții prin Telegram** Potrivit acuzației, femeia în vârstă de 34 de ani, din regiunea Riazan, a trimis „stele” în valoare totală de 173 de ruble unor canale Telegram asociate Corpului Voluntarilor Ruși (RDK).\n\n• **Bani și telefon confiscate** Instanța a dispus confiscarea telefonului Medvedevei și a sumei de 173 de ruble.",
     "importance_score": 35.0,
-    "top_rank": 61,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_21eaed7127",
-    "tags": [
-      "alban-riviera",
-      "turizmus",
-      "tulturizmus",
-      "fodor-lista"
-    ],
-    "fingerprint": "16041a4544a7ad67012125c0d8c4a09a",
-    "synth_links": [
-      "https://stirileprotv.ro/stiri/travel/destinatia-considerata-maldivele-europei-este-tot-mai-ravnita-turistii-care-vor-sa-o-viziteze-au-primit-insa-un-avertisment.html",
-      "https://www.mediafax.ro/turism/maldivele-europei-in-pericol-una-dintre-cele-mai-populare-zone-turistice-introdusa-pe-lista-destinatiilor-nerecomandate-23865798"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2025/04/8001830-hepta_mediafax_foto-zuma_press_hepta-1024x730.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Destinația considerată Maldivele Europei este tot mai râvnită. Turiștii care vor să o viziteze au primit însă un avertisment",
-        "link": "https://stirileprotv.ro/stiri/travel/destinatia-considerata-maldivele-europei-este-tot-mai-ravnita-turistii-care-vor-sa-o-viziteze-au-primit-insa-un-avertisment.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Maldivele Europei, în pericol. Una dintre cele mai populare zone turistice, introdusă pe lista destinațiilor nerecomandate",
-        "link": "https://www.mediafax.ro/turism/maldivele-europei-in-pericol-una-dintre-cele-mai-populare-zone-turistice-introdusa-pe-lista-destinatiilor-nerecomandate-23865798"
-      }
-    ],
-    "published_at": 1798289860,
-    "title_hu": "A túlzott turizmus miatt figyelmeztetést kapott az Albán Riviéra",
-    "lead_hu": "A Fodor’s utazási kiadvány 2027-es No Listájára került az Albán Riviéra, ahol az idegenforgalom gyors növekedése egyre nagyobb terhet ró a térségre. A lista nem a látogatás teljes mellőzésére, hanem a tudatosabb utazásra hívja fel a figyelmet.",
-    "content_hu": "• **Felkerült a 2027-es listára** Az amerikai Fodor’s az Albán Riviérát olyan úti célok közé sorolta, ahol a túlzott turizmus problémát jelent.\n\n• **Gyorsan nőtt a látogatók száma** Albániába 2025-ben 12,47 millió látogató érkezett, 2026 első nyolc hónapjában pedig 5,3 százalékkal emelkedett a turisták száma.\n\n• **Növekvő terhelés a partvidéken** Ksamilban és Dhërmiben a nyári keresletre válaszul sok szálloda épült, miközben a hulladékkezelés és a szennyvíztisztítás infrastruktúrája nem megfelelő.\n\n• **A helyieket és a látogatókat is érinti** A zsúfoltság és az árak gyors emelkedése rontja a turisták élményét, a túlzott idegenforgalom pedig a helyi lakosságra és az élővilágra is hatással van.\n\n• **A Fodor’s tudatosabb utazást javasol** A kiadvány arra ösztönzi az utazókat, hogy mérlegeljék, mikor, miért és milyen módon keresik fel a népszerű helyszíneket; nem szólít fel azok teljes elkerülésére.",
-    "title_ro": "Riviera Albaneză, avertizată din cauza turismului excesiv",
-    "lead_ro": "Publicația de călătorii Fodor’s a inclus Riviera Albaneză în lista No List pentru 2027, pe fondul creșterii rapide a turismului. Lista nu recomandă evitarea completă a zonei, ci îi îndeamnă pe turiști să călătorească mai responsabil.",
-    "content_ro": "• **Inclusă în lista pentru 2027** Fodor’s, publicație americană de turism, a trecut Riviera Albaneză pe lista destinațiilor unde turismul excesiv a devenit o problemă.\n\n• **Numărul vizitatorilor este în creștere** Albania a primit 12,47 milioane de vizitatori în 2025, iar în primele opt luni din 2026 numărul turiștilor a crescut cu 5,3%.\n\n• **Presiune tot mai mare asupra litoralului** În localități precum Ksamil și Dhërmi au fost construite numeroase hoteluri pentru a răspunde cererii din sezonul estival, însă infrastructura de gestionare a deșeurilor și de epurare a apelor uzate este insuficientă.\n\n• **Efecte asupra localnicilor și turiștilor** Aglomerarea și creșterea rapidă a prețurilor afectează experiența vizitatorilor, iar turismul excesiv are consecințe și pentru comunitățile locale și fauna sălbatică.\n\n• **Recomandarea este să se călătorească mai atent** Fodor’s îi îndeamnă pe turiști să se gândească la momentul, motivul și modul în care vizitează destinațiile populare, fără a le cere să le evite complet.",
-    "kep_kereses": {
-      "wiki": "Albán Riviéra",
-      "wiki_en": "Albanian Riviera"
-    },
-    "importance_score": 35.0,
-    "top_rank": 62,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_6daa4c1ef3",
-    "tags": [
-      "afd",
-      "andrij-melnyk",
-      "ukrajna",
-      "oroszorszag",
-      "nemetorszag"
-    ],
-    "fingerprint": "3d2e01f8f01702531ba18ee5752d7172",
-    "synth_links": [
-      "https://hotnews.ro/afd-acuzat-ca-este-coloana-a-cincea-a-lui-putin-in-germania-ambasadorul-ucrainei-la-onu-avertizeaza-europa-despre-perspectiva-care-ii-rapeste-somnul-2442533",
-      "https://www.digi24.ro/stiri/externe/ambasadorul-ucrainei-la-onu-acuza-afd-ca-reprezinta-interesele-lui-putin-in-germania-fac-jocul-rusiei-4095467"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI2JTJGMzE0MzY5NV8zMTQz/Njk1X0FtYmFzYWRvcnVsLVVjcmFpbmVp/LWxhLU9OVS1BbmRyaWktTWVsbmlrLmpw/ZyZoYXNoPWFmMDE5NGYxYjVlNjE1YTEwYmZmYzIyMGI3OTQ4Zjk5.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "AfD, acuzat că este „coloana a cincea” a lui Putin în Germania. Un ambasador avertizează Europa despre perspectiva care „îi răpește somnul”",
-        "link": "https://hotnews.ro/afd-acuzat-ca-este-coloana-a-cincea-a-lui-putin-in-germania-ambasadorul-ucrainei-la-onu-avertizeaza-europa-despre-perspectiva-care-ii-rapeste-somnul-2442533"
-      },
-      {
-        "source": "Digi24",
-        "title": "Ambasadorul Ucrainei la ONU acuză AfD că reprezintă interesele lui Putin în Germania: „Fac jocul Rusiei”",
-        "link": "https://www.digi24.ro/stiri/externe/ambasadorul-ucrainei-la-onu-acuza-afd-ca-reprezinta-interesele-lui-putin-in-germania-fac-jocul-rusiei-4095467"
-      }
-    ],
-    "published_at": 1798289802,
-    "title_hu": "Az ukrán ENSZ-nagykövet szerint az AfD Putyin érdekeit képviseli Németországban",
-    "lead_hu": "Andrij Melnyk ukrán ENSZ-nagykövet azzal vádolta az Alternatíva Németországért pártot, hogy nyíltan képviseli Vlagyimir Putyin stratégiai érdekeit. A diplomata elismerte, hogy állítását nem tudja bizonyítékokkal alátámasztani, de szerinte Oroszország meghatározó szerepet játszott az AfD megerősödésében.",
-    "content_hu": "• **Melnyk vádja** Az ukrán ENSZ-nagykövet szerint az AfD nemcsak támogatja, hanem Németországban képviseli is az orosz elnök érdekeit; a párt politikusait Putyin céljait segítő szereplőknek nevezte.\n\n• **Bizonyítékok és aggodalmak** Melnyk közölte, hogy nincs bizonyítéka az orosz szerepvállalásra, ugyanakkor meggyőződése szerint Oroszország jelentősen hozzájárult az AfD mai erejének kialakulásához. Azt is mondta, hogy Ukrajna nem fog kapitulálni, és aggasztja, milyen következménye lehet, ha Európa meginog a támogatásban.\n\n• **Az AfD álláspontja** A párt orosz gázszállításokat szorgalmaz, ellenzi Ukrajna katonai támogatását, és a Moszkvával szembeni szankciók megszüntetését, valamint tárgyalásokat sürget. Az AfD visszautasítja a szoros moszkvai kapcsolatok vádját, és az olcsó orosz energia, illetve a kommunikációs csatornák fenntartása mellett érvel.",
-    "title_ro": "Ambasadorul Ucrainei la ONU acuză AfD că reprezintă interesele lui Putin în Germania",
-    "lead_ro": "Andrii Melnik, ambasadorul Ucrainei la ONU, a afirmat că partidul Alternativa pentru Germania (AfD) susține și reprezintă interesele strategice ale președintelui rus Vladimir Putin. Diplomatul a precizat că nu are dovezi pentru implicarea Rusiei în ascensiunea formațiunii, dar este convins că Moscova a avut un rol important.",
-    "content_ro": "• **Acuzațiile lui Melnik** Ambasadorul ucrainean a spus că AfD promovează în Germania interesele lui Putin și că reprezentanții partidului contribuie la obiectivele liderului rus.\n\n• **Afirmații fără dovezi prezentate** Melnik a declarat că nu dispune de probe privind rolul Rusiei, însă consideră că Moscova a contribuit decisiv la transformarea AfD într-o forță importantă. El a mai spus că Ucraina nu va capitula și că îl îngrijorează posibilitatea ca Europa să ezite în sprijinul acordat.\n\n• **Poziția AfD față de Rusia** Formațiunea susține reluarea importurilor de gaze rusești, respinge sprijinul militar pentru Ucraina și cere încheierea sancțiunilor împotriva Rusiei, precum și negocieri cu Moscova. AfD neagă existența unor legături strânse cu Kremlinul și susține că Germania are nevoie de energie ieftină și de canale de comunicare deschise.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": "Andrii Melnyk"
-    },
-    "importance_score": 35.0,
-    "top_rank": 63,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3940,7 +4043,7 @@
       "wiki_en": "Meta Platforms"
     },
     "importance_score": 33.0,
-    "top_rank": 64,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3986,53 +4089,7 @@
       "wiki_en": "Sudarsan Pattnaik"
     },
     "importance_score": 33.0,
-    "top_rank": 65,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_2109530405",
-    "tags": [
-      "utazas",
-      "biztonsag",
-      "orszagok",
-      "turizmus"
-    ],
-    "fingerprint": "0e1d546ef5aa20c6e8a3f2faffd746c3",
-    "synth_links": [
-      "https://stirileprotv.ro/stiri/travel/top-10-cele-mai-sigure-tari-pe-care-le-poti-vizita-in-2027-mai-multe-destinatii-europene-se-afla-in-clasament.html",
-      "https://www.mediafax.ro/life-inedit/top-10-al-celor-mai-sigure-tari-pentru-calatoriile-din-2027-cele-mai-multe-sunt-din-europa-23865826"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2026/12/25/135648/canada.jpg?fm=jpg&q=80&fit=crop&crop=2121%2C1414%2C0%2C0&w=1280",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Top 10 al celor mai sigure țări pentru călătoriile din 2027. Cele mai multe sunt din Europa",
-        "link": "https://www.mediafax.ro/life-inedit/top-10-al-celor-mai-sigure-tari-pentru-calatoriile-din-2027-cele-mai-multe-sunt-din-europa-23865826"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Top 10 cele mai sigure țări pe care le poți vizita în 2027. Mai multe destinații europene se află în clasament",
-        "link": "https://stirileprotv.ro/stiri/travel/top-10-cele-mai-sigure-tari-pe-care-le-poti-vizita-in-2027-mai-multe-destinatii-europene-se-afla-in-clasament.html"
-      }
-    ],
-    "published_at": 1798278915,
-    "title_hu": "Kanada lett 2027 legbiztonságosabb úti célja egy friss rangsorban",
-    "lead_hu": "A Berkshire Hathaway Travel Protection tanulmánya szerint Kanada a legbiztonságosabb ország a 2027-ben utazók számára. A tízes listán hat európai ország szerepel.",
-    "content_hu": "• **Kanada az első** a 2027-es utazási biztonsági rangsorban, amelyet a Berkshire Hathaway Travel Protection állított össze.\n\n• **Új-Zéland és Ausztrália követi** Kanadát a lista második és harmadik helyén.\n\n• **Hat európai ország került a tízes mezőnybe:** Izland, Ausztria, Írország, Hollandia, Dánia és Portugália. Izland a negyedik helyen végzett.\n\n• **Többféle mutatót vettek figyelembe** a kutatás során, köztük a Globális Békeindexet, a Numbeo adatait, az Egészségügyi Világszervezet információit, az Equaldex egyenlőségi indexét és a Globális Terrorizmus Indexet.\n\n• **Az Egyesült Arab Emírségek a tavalyi hetedik helyről a 16. helyre került**, így nem szerepel a 2027-es rangsor első tíz országában.",
-    "title_ro": "Canada, cea mai sigură destinație de călătorie în 2027, potrivit unui clasament recent",
-    "lead_ro": "Canada este țara considerată cea mai sigură pentru călători în 2027, potrivit unui studiu realizat de Berkshire Hathaway Travel Protection. Șase țări europene se află în clasamentul primelor zece.",
-    "content_ro": "• **Canada ocupă primul loc** în clasamentul siguranței destinațiilor de călătorie pentru 2027, realizat de Berkshire Hathaway Travel Protection.\n\n• **Noua Zeelandă și Australia urmează** pe locurile al doilea și al treilea.\n\n• **Șase țări europene sunt în primele zece:** Islanda, Austria, Irlanda, Olanda, Danemarca și Portugalia. Islanda s-a clasat pe locul al patrulea.\n\n• **Studiul a folosit mai mulți indicatori**, inclusiv Global Peace Index, datele Numbeo, informații ale Organizației Mondiale a Sănătății, Equaldex Equality Index și Global Terrorism Index.\n\n• **Emiratele Arabe Unite au coborât de pe locul al șaptelea pe locul al 16-lea**, ieșind astfel din primele zece poziții ale clasamentului pentru 2027.",
-    "kep_kereses": {
-      "wiki": "Kanada",
-      "wiki_en": "Canada"
-    },
-    "importance_score": 33.0,
-    "top_rank": 66,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4080,7 +4137,7 @@
     "lead_ro": "În prima zi de Crăciun, Péter Magyar a publicat pe Facebook un videoclip prezentat ca o transmisiune din locuința sa. Deși durata afișată era de 6 ore și 19 minute, înregistrarea de aproximativ 20 de minute se repeta.",
     "content_ro": "• **În prima zi de Crăciun** Péter Magyar a pornit, la ora 10, videoclipul de pe Facebook care părea o transmisiune din locuința sa.\n\n• **Înregistrare repetată** Materialul, afișat ca având peste șase ore, era de fapt o filmare de aproximativ 20 de minute redată în buclă; durata indicată era de 6 ore și 19 minute.\n\n• **Scene liniștite de acasă** În înregistrare, Magyar a pus lemne pe foc, a citit, și-a turnat o băutură și a aranjat ceva în brad. Nu a vorbit, iar pe fundal se auzea muzică ambientală.\n\n• **Mesaj pentru urmăritori** După videoclip, Magyar le-a mulțumit celor care s-au relaxat alături de el, a spus că s-a revigorat și și-a cerut scuze propagandiștilor și trollilor pentru munca suplimentară de Crăciun.",
     "importance_score": 33.0,
-    "top_rank": 67,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4132,7 +4189,7 @@
       "wiki_en": "Russo-Ukrainian War"
     },
     "importance_score": 30.0,
-    "top_rank": 68,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4184,7 +4241,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 69,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4236,7 +4293,7 @@
       "wiki_en": "United Airlines"
     },
     "importance_score": 30.0,
-    "top_rank": 70,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4291,7 +4348,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 71,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4343,7 +4400,100 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 72,
+    "top_rank": 75,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_21eaed7127",
+    "tags": [
+      "alban-riviera",
+      "turizmus",
+      "tulturizmus",
+      "fodor-lista"
+    ],
+    "fingerprint": "16041a4544a7ad67012125c0d8c4a09a",
+    "synth_links": [
+      "https://stirileprotv.ro/stiri/travel/destinatia-considerata-maldivele-europei-este-tot-mai-ravnita-turistii-care-vor-sa-o-viziteze-au-primit-insa-un-avertisment.html",
+      "https://www.mediafax.ro/turism/maldivele-europei-in-pericol-una-dintre-cele-mai-populare-zone-turistice-introdusa-pe-lista-destinatiilor-nerecomandate-23865798"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2025/04/8001830-hepta_mediafax_foto-zuma_press_hepta-1024x730.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Destinația considerată Maldivele Europei este tot mai râvnită. Turiștii care vor să o viziteze au primit însă un avertisment",
+        "link": "https://stirileprotv.ro/stiri/travel/destinatia-considerata-maldivele-europei-este-tot-mai-ravnita-turistii-care-vor-sa-o-viziteze-au-primit-insa-un-avertisment.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Maldivele Europei, în pericol. Una dintre cele mai populare zone turistice, introdusă pe lista destinațiilor nerecomandate",
+        "link": "https://www.mediafax.ro/turism/maldivele-europei-in-pericol-una-dintre-cele-mai-populare-zone-turistice-introdusa-pe-lista-destinatiilor-nerecomandate-23865798"
+      }
+    ],
+    "published_at": 1798289860,
+    "title_hu": "A túlzott turizmus miatt figyelmeztetést kapott az Albán Riviéra",
+    "lead_hu": "A Fodor’s utazási kiadvány 2027-es No Listájára került az Albán Riviéra, ahol az idegenforgalom gyors növekedése egyre nagyobb terhet ró a térségre. A lista nem a látogatás teljes mellőzésére, hanem a tudatosabb utazásra hívja fel a figyelmet.",
+    "content_hu": "• **Felkerült a 2027-es listára** Az amerikai Fodor’s az Albán Riviérát olyan úti célok közé sorolta, ahol a túlzott turizmus problémát jelent.\n\n• **Gyorsan nőtt a látogatók száma** Albániába 2025-ben 12,47 millió látogató érkezett, 2026 első nyolc hónapjában pedig 5,3 százalékkal emelkedett a turisták száma.\n\n• **Növekvő terhelés a partvidéken** Ksamilban és Dhërmiben a nyári keresletre válaszul sok szálloda épült, miközben a hulladékkezelés és a szennyvíztisztítás infrastruktúrája nem megfelelő.\n\n• **A helyieket és a látogatókat is érinti** A zsúfoltság és az árak gyors emelkedése rontja a turisták élményét, a túlzott idegenforgalom pedig a helyi lakosságra és az élővilágra is hatással van.\n\n• **A Fodor’s tudatosabb utazást javasol** A kiadvány arra ösztönzi az utazókat, hogy mérlegeljék, mikor, miért és milyen módon keresik fel a népszerű helyszíneket; nem szólít fel azok teljes elkerülésére.",
+    "title_ro": "Riviera Albaneză, avertizată din cauza turismului excesiv",
+    "lead_ro": "Publicația de călătorii Fodor’s a inclus Riviera Albaneză în lista No List pentru 2027, pe fondul creșterii rapide a turismului. Lista nu recomandă evitarea completă a zonei, ci îi îndeamnă pe turiști să călătorească mai responsabil.",
+    "content_ro": "• **Inclusă în lista pentru 2027** Fodor’s, publicație americană de turism, a trecut Riviera Albaneză pe lista destinațiilor unde turismul excesiv a devenit o problemă.\n\n• **Numărul vizitatorilor este în creștere** Albania a primit 12,47 milioane de vizitatori în 2025, iar în primele opt luni din 2026 numărul turiștilor a crescut cu 5,3%.\n\n• **Presiune tot mai mare asupra litoralului** În localități precum Ksamil și Dhërmi au fost construite numeroase hoteluri pentru a răspunde cererii din sezonul estival, însă infrastructura de gestionare a deșeurilor și de epurare a apelor uzate este insuficientă.\n\n• **Efecte asupra localnicilor și turiștilor** Aglomerarea și creșterea rapidă a prețurilor afectează experiența vizitatorilor, iar turismul excesiv are consecințe și pentru comunitățile locale și fauna sălbatică.\n\n• **Recomandarea este să se călătorească mai atent** Fodor’s îi îndeamnă pe turiști să se gândească la momentul, motivul și modul în care vizitează destinațiile populare, fără a le cere să le evite complet.",
+    "kep_kereses": {
+      "wiki": "Albán Riviéra",
+      "wiki_en": "Albanian Riviera"
+    },
+    "importance_score": 28.0,
+    "top_rank": 76,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_6daa4c1ef3",
+    "tags": [
+      "afd",
+      "andrij-melnyk",
+      "ukrajna",
+      "oroszorszag",
+      "nemetorszag"
+    ],
+    "fingerprint": "3d2e01f8f01702531ba18ee5752d7172",
+    "synth_links": [
+      "https://hotnews.ro/afd-acuzat-ca-este-coloana-a-cincea-a-lui-putin-in-germania-ambasadorul-ucrainei-la-onu-avertizeaza-europa-despre-perspectiva-care-ii-rapeste-somnul-2442533",
+      "https://www.digi24.ro/stiri/externe/ambasadorul-ucrainei-la-onu-acuza-afd-ca-reprezinta-interesele-lui-putin-in-germania-fac-jocul-rusiei-4095467"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI2JTJGMzE0MzY5NV8zMTQz/Njk1X0FtYmFzYWRvcnVsLVVjcmFpbmVp/LWxhLU9OVS1BbmRyaWktTWVsbmlrLmpw/ZyZoYXNoPWFmMDE5NGYxYjVlNjE1YTEwYmZmYzIyMGI3OTQ4Zjk5.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "HotNews.ro",
+        "title": "AfD, acuzat că este „coloana a cincea” a lui Putin în Germania. Un ambasador avertizează Europa despre perspectiva care „îi răpește somnul”",
+        "link": "https://hotnews.ro/afd-acuzat-ca-este-coloana-a-cincea-a-lui-putin-in-germania-ambasadorul-ucrainei-la-onu-avertizeaza-europa-despre-perspectiva-care-ii-rapeste-somnul-2442533"
+      },
+      {
+        "source": "Digi24",
+        "title": "Ambasadorul Ucrainei la ONU acuză AfD că reprezintă interesele lui Putin în Germania: „Fac jocul Rusiei”",
+        "link": "https://www.digi24.ro/stiri/externe/ambasadorul-ucrainei-la-onu-acuza-afd-ca-reprezinta-interesele-lui-putin-in-germania-fac-jocul-rusiei-4095467"
+      }
+    ],
+    "published_at": 1798289802,
+    "title_hu": "Az ukrán ENSZ-nagykövet szerint az AfD Putyin érdekeit képviseli Németországban",
+    "lead_hu": "Andrij Melnyk ukrán ENSZ-nagykövet azzal vádolta az Alternatíva Németországért pártot, hogy nyíltan képviseli Vlagyimir Putyin stratégiai érdekeit. A diplomata elismerte, hogy állítását nem tudja bizonyítékokkal alátámasztani, de szerinte Oroszország meghatározó szerepet játszott az AfD megerősödésében.",
+    "content_hu": "• **Melnyk vádja** Az ukrán ENSZ-nagykövet szerint az AfD nemcsak támogatja, hanem Németországban képviseli is az orosz elnök érdekeit; a párt politikusait Putyin céljait segítő szereplőknek nevezte.\n\n• **Bizonyítékok és aggodalmak** Melnyk közölte, hogy nincs bizonyítéka az orosz szerepvállalásra, ugyanakkor meggyőződése szerint Oroszország jelentősen hozzájárult az AfD mai erejének kialakulásához. Azt is mondta, hogy Ukrajna nem fog kapitulálni, és aggasztja, milyen következménye lehet, ha Európa meginog a támogatásban.\n\n• **Az AfD álláspontja** A párt orosz gázszállításokat szorgalmaz, ellenzi Ukrajna katonai támogatását, és a Moszkvával szembeni szankciók megszüntetését, valamint tárgyalásokat sürget. Az AfD visszautasítja a szoros moszkvai kapcsolatok vádját, és az olcsó orosz energia, illetve a kommunikációs csatornák fenntartása mellett érvel.",
+    "title_ro": "Ambasadorul Ucrainei la ONU acuză AfD că reprezintă interesele lui Putin în Germania",
+    "lead_ro": "Andrii Melnik, ambasadorul Ucrainei la ONU, a afirmat că partidul Alternativa pentru Germania (AfD) susține și reprezintă interesele strategice ale președintelui rus Vladimir Putin. Diplomatul a precizat că nu are dovezi pentru implicarea Rusiei în ascensiunea formațiunii, dar este convins că Moscova a avut un rol important.",
+    "content_ro": "• **Acuzațiile lui Melnik** Ambasadorul ucrainean a spus că AfD promovează în Germania interesele lui Putin și că reprezentanții partidului contribuie la obiectivele liderului rus.\n\n• **Afirmații fără dovezi prezentate** Melnik a declarat că nu dispune de probe privind rolul Rusiei, însă consideră că Moscova a contribuit decisiv la transformarea AfD într-o forță importantă. El a mai spus că Ucraina nu va capitula și că îl îngrijorează posibilitatea ca Europa să ezite în sprijinul acordat.\n\n• **Poziția AfD față de Rusia** Formațiunea susține reluarea importurilor de gaze rusești, respinge sprijinul militar pentru Ucraina și cere încheierea sancțiunilor împotriva Rusiei, precum și negocieri cu Moscova. AfD neagă existența unor legături strânse cu Kremlinul și susține că Germania are nevoie de energie ieftină și de canale de comunicare deschise.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": "Andrii Melnyk"
+    },
+    "importance_score": 28.0,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4389,7 +4539,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 73,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4435,7 +4585,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 74,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4481,7 +4631,7 @@
       "wiki_en": "Marius Șumudică"
     },
     "importance_score": 28.0,
-    "top_rank": 75,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4527,7 +4677,7 @@
       "wiki_en": "Mirra Andreeva"
     },
     "importance_score": 28.0,
-    "top_rank": 76,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4573,7 +4723,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 77,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4619,7 +4769,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 78,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4665,7 +4815,7 @@
       "wiki_en": "Pascal Jansen"
     },
     "importance_score": 28.0,
-    "top_rank": 79,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4711,7 +4861,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 80,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4757,7 +4907,7 @@
       "wiki_en": "Ion Țiriac"
     },
     "importance_score": 28.0,
-    "top_rank": 81,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4804,7 +4954,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 82,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4850,7 +5000,7 @@
       "wiki_en": "Armed Forces of Ukraine"
     },
     "importance_score": 28.0,
-    "top_rank": 83,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4896,7 +5046,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 84,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4943,7 +5093,7 @@
       "wiki_en": "Ricky Gervais"
     },
     "importance_score": 28.0,
-    "top_rank": 85,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4989,7 +5139,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 86,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5022,7 +5172,7 @@
     "lead_ro": "La aproape trei ani de la anunțul demolării restaurantului „Doi Cocoși”, unul dintre locurile emblematice ale fotbalului românesc de după Revoluție, Gazeta Sporturilor a vizitat șantierul de pe Șoseau…",
     "content_ro": "La aproape trei ani de la anunțul demolării restaurantului „Doi Cocoși”, unul dintre locurile emblematice ale fotbalului românesc de după Revoluție, Gazeta Sporturilor a vizitat șantierul de pe Șoseaua București - Târgoviște. Pe locul fostului restaurant, la mesele căruia s-au negociat zeci de transferuri, se înalță astăzi un ansamblu rezidențial cu 156 de apartamente. ...",
     "importance_score": 28.0,
-    "top_rank": 87,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5068,7 +5218,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 88,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5114,7 +5264,7 @@
       "wiki_en": "University of Edinburgh"
     },
     "importance_score": 28.0,
-    "top_rank": 89,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5161,7 +5311,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 90,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5207,7 +5357,7 @@
       "wiki_en": "Australia"
     },
     "importance_score": 28.0,
-    "top_rank": 91,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5240,53 +5390,53 @@
     "lead_ro": "După ce a câștigat Asia Express, alături de Alin Alexuc, Gabi Torje se pregătește pentru o nouă provocare televizată. Fostul fotbalist va participa la Survivor România 2027, însă nu s-a aflat printre …",
     "content_ro": "După ce a câștigat Asia Express, alături de Alin Alexuc, Gabi Torje se pregătește pentru o nouă provocare televizată. Fostul fotbalist va participa la Survivor România 2027, însă nu s-a aflat printre concurenții care au ajuns în Republica Dominicană de la începutul competiției. Acesta urmează să intre în concurs pe parcursul sezonului, într-un moment stabilit […]",
     "importance_score": 28.0,
-    "top_rank": 92,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_f7e1d33a70",
+    "group_id": "group_2109530405",
     "tags": [
-      "ebola",
-      "kongoi-demokratikus-koztarsasag",
-      "jarvany",
-      "kozegeszsegugy"
+      "utazas",
+      "biztonsag",
+      "orszagok",
+      "turizmus"
     ],
-    "fingerprint": "49c18950319911ed198ff3362c9a4eb0",
+    "fingerprint": "0e1d546ef5aa20c6e8a3f2faffd746c3",
     "synth_links": [
-      "https://www.digi24.ro/stiri/externe/epidemia-de-ebola-din-congo-a-provocat-peste-7-000-de-decese-numarul-infectarilor-se-apropie-de-14-000-4095299",
-      "https://www.news.ro/social/sanatate/bilantul-deceselor-cauzate-de-ebola-in-congo-a-depasit-7-000-1922403026002026121123090026"
+      "https://stirileprotv.ro/stiri/travel/top-10-cele-mai-sigure-tari-pe-care-le-poti-vizita-in-2027-mai-multe-destinatii-europene-se-afla-in-clasament.html",
+      "https://www.mediafax.ro/life-inedit/top-10-al-celor-mai-sigure-tari-pentru-calatoriile-din-2027-cele-mai-multe-sunt-din-europa-23865826"
     ],
     "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33588/23090026/1/ebola.jpg?width=800",
+    "image": "https://stirileprotv.ro/img/2026/12/25/135648/canada.jpg?fm=jpg&q=80&fit=crop&crop=2121%2C1414%2C0%2C0&w=1280",
     "is_synthesized": true,
     "rejected": false,
     "sources_count": 2,
     "sources": [
       {
-        "source": "Digi24",
-        "title": "Epidemia de Ebola din Congo a provocat peste 7.000 de decese. Numărul infectărilor se apropie de 14.000",
-        "link": "https://www.digi24.ro/stiri/externe/epidemia-de-ebola-din-congo-a-provocat-peste-7-000-de-decese-numarul-infectarilor-se-apropie-de-14-000-4095299"
+        "source": "Mediafax",
+        "title": "Top 10 al celor mai sigure țări pentru călătoriile din 2027. Cele mai multe sunt din Europa",
+        "link": "https://www.mediafax.ro/life-inedit/top-10-al-celor-mai-sigure-tari-pentru-calatoriile-din-2027-cele-mai-multe-sunt-din-europa-23865826"
       },
       {
-        "source": "News.ro",
-        "title": "Bilanţul deceselor cauzate de Ebola în Congo a depăşit 7.000",
-        "link": "https://www.news.ro/social/sanatate/bilantul-deceselor-cauzate-de-ebola-in-congo-a-depasit-7-000-1922403026002026121123090026"
+        "source": "ProTV Stiri",
+        "title": "Top 10 cele mai sigure țări pe care le poți vizita în 2027. Mai multe destinații europene se află în clasament",
+        "link": "https://stirileprotv.ro/stiri/travel/top-10-cele-mai-sigure-tari-pe-care-le-poti-vizita-in-2027-mai-multe-destinatii-europene-se-afla-in-clasament.html"
       }
     ],
-    "published_at": 1798278948,
-    "title_hu": "Hétezer fölé emelkedett az ebolajárvány halálos áldozatainak száma Kongóban",
-    "lead_hu": "A Kongói Demokratikus Köztársaságban pusztító ebolajárványban 7021 ember halt meg a szombaton ismertetett hivatalos adatok szerint. Az igazolt fertőzések száma megközelíti a 14 ezret.",
-    "content_hu": "• **Hivatalos adatok:** A járvány 7021 halálos áldozatot követelt, és csaknem 14 ezer igazolt esetet tartanak nyilván nyolc tartományban.\n\n• **Növekvő esetszámok:** December 15-én még 6635 halálesetről és 13 278 fertőzésről számoltak be.\n\n• **A járvány kezdete:** Az ország május 15-én jelentette be a 17. ebolajárványt; a mostani hullámot a Bundibugyo-vírustörzs okozza, amely ellen nincs engedélyezett vakcina vagy kezelés.\n\n• **Magas halálozási arány:** A járvány kezdete óta az arány meghaladta az 50 százalékot. Észak-Kivu egyes részein, például Beniben, 60 százalék fölötti értéket mértek, miközben az országos halálesetek több mint 60 százaléka ebolakezelő központokon kívül történik.",
-    "title_ro": "Epidemia de Ebola din Congo a făcut peste 7.000 de victime",
-    "lead_ro": "Datele oficiale publicate sâmbătă indică 7.021 de decese provocate de epidemia de Ebola din Republica Democratică Congo. Numărul cazurilor confirmate se apropie de 14.000.",
-    "content_ro": "• **Bilanțul oficial:** Epidemia a provocat 7.021 de decese, iar în opt provincii sunt înregistrate aproape 14.000 de cazuri confirmate.\n\n• **Creșterea raportată:** La 15 decembrie, autoritățile consemnaseră 6.635 de decese și 13.278 de infectări.\n\n• **Debutul epidemiei:** Republica Democratică Congo a anunțat la 15 mai al 17-lea focar de Ebola din țară. Actuala epidemie este cauzată de tulpina Bundibugyo, pentru care nu există vaccin sau tratament aprobat.\n\n• **Mortalitate ridicată:** Rata deceselor a trecut de 50% de la începutul focarului. În unele zone din provincia Kivu de Nord, inclusiv în Beni, aceasta depășește 60%, iar peste 60% dintre decesele la nivel național au loc în afara centrelor de tratament pentru Ebola.",
+    "published_at": 1798278915,
+    "title_hu": "Kanada lett 2027 legbiztonságosabb úti célja egy friss rangsorban",
+    "lead_hu": "A Berkshire Hathaway Travel Protection tanulmánya szerint Kanada a legbiztonságosabb ország a 2027-ben utazók számára. A tízes listán hat európai ország szerepel.",
+    "content_hu": "• **Kanada az első** a 2027-es utazási biztonsági rangsorban, amelyet a Berkshire Hathaway Travel Protection állított össze.\n\n• **Új-Zéland és Ausztrália követi** Kanadát a lista második és harmadik helyén.\n\n• **Hat európai ország került a tízes mezőnybe:** Izland, Ausztria, Írország, Hollandia, Dánia és Portugália. Izland a negyedik helyen végzett.\n\n• **Többféle mutatót vettek figyelembe** a kutatás során, köztük a Globális Békeindexet, a Numbeo adatait, az Egészségügyi Világszervezet információit, az Equaldex egyenlőségi indexét és a Globális Terrorizmus Indexet.\n\n• **Az Egyesült Arab Emírségek a tavalyi hetedik helyről a 16. helyre került**, így nem szerepel a 2027-es rangsor első tíz országában.",
+    "title_ro": "Canada, cea mai sigură destinație de călătorie în 2027, potrivit unui clasament recent",
+    "lead_ro": "Canada este țara considerată cea mai sigură pentru călători în 2027, potrivit unui studiu realizat de Berkshire Hathaway Travel Protection. Șase țări europene se află în clasamentul primelor zece.",
+    "content_ro": "• **Canada ocupă primul loc** în clasamentul siguranței destinațiilor de călătorie pentru 2027, realizat de Berkshire Hathaway Travel Protection.\n\n• **Noua Zeelandă și Australia urmează** pe locurile al doilea și al treilea.\n\n• **Șase țări europene sunt în primele zece:** Islanda, Austria, Irlanda, Olanda, Danemarca și Portugalia. Islanda s-a clasat pe locul al patrulea.\n\n• **Studiul a folosit mai mulți indicatori**, inclusiv Global Peace Index, datele Numbeo, informații ale Organizației Mondiale a Sănătății, Equaldex Equality Index și Global Terrorism Index.\n\n• **Emiratele Arabe Unite au coborât de pe locul al șaptelea pe locul al 16-lea**, ieșind astfel din primele zece poziții ale clasamentului pentru 2027.",
     "kep_kereses": {
-      "wiki": "Kongói Demokratikus Köztársaság",
-      "wiki_en": "Democratic Republic of the Congo"
+      "wiki": "Kanada",
+      "wiki_en": "Canada"
     },
     "importance_score": 28.0,
-    "top_rank": 93,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5328,7 +5478,7 @@
     "lead_ro": "Guvernul rus a anunțat punerea în funcțiune a unor noi unități în mai multe rafinării, cu scopul de a îmbunătăți aprovizionarea internă cu carburanți. Măsura vine pe fondul dificultăților de pe piață provocate de atacurile ucrainene cu drone asupra infrastructurii petroliere.",
     "content_ro": "• **Noi unități de producție:** Guvernul rus a anunțat vineri că mai multe rafinării au început să opereze instalații noi. Acestea ar urma să mărească volumul de țiței procesat și cantitatea de produse petroliere livrată pe piața internă.\n\n• **Situația aprovizionării:** Măsura a fost luată în contextul dificultăților de aprovizionare asociate atacurilor ucrainene cu drone asupra infrastructurii petroliere. Anunțul nu a precizat numărul rafinăriilor vizate și nici capacitatea suplimentară.\n\n• **Importuri și producție:** Potrivit unor surse din industrie și datelor LSEG, importurile maritime de carburanți ale Rusiei ar putea crește în decembrie cu 13% față de luna precedentă, până la aproximativ 440.000 de tone. Autoritățile estimează că producția de petrol din 2026 ar putea ajunge la cel mai scăzut nivel din ultimii 17 ani.\n\n• **Restricții:** Mai multe regiuni ruse au limitat vânzarea cu amănuntul a benzinei și motorinei. Penuria este mai puțin severă decât în timpul verii, când traficul rutier intens și lucrările agricole au dus la cozi la benzinării și la restricționarea vânzărilor.",
     "importance_score": 28.0,
-    "top_rank": 94,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5374,7 +5524,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 95,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5420,7 +5570,7 @@
       "wiki_en": "Shinjiro Koizumi"
     },
     "importance_score": 28.0,
-    "top_rank": 96,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5466,7 +5616,7 @@
       "wiki_en": "Lockheed Martin"
     },
     "importance_score": 28.0,
-    "top_rank": 97,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5512,7 +5662,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 28.0,
-    "top_rank": 98,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5558,7 +5708,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 99,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5604,7 +5754,7 @@
       "wiki_en": "Gadi Eisenkot"
     },
     "importance_score": 28.0,
-    "top_rank": 100,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5650,7 +5800,7 @@
       "wiki_en": "Turkish Republic of Northern Cyprus"
     },
     "importance_score": 25.0,
-    "top_rank": 101,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5696,7 +5846,53 @@
       "wiki_en": "Abaza, Russia"
     },
     "importance_score": 25.0,
-    "top_rank": 102,
+    "top_rank": 107,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_f7e1d33a70",
+    "tags": [
+      "ebola",
+      "kongoi-demokratikus-koztarsasag",
+      "jarvany",
+      "kozegeszsegugy"
+    ],
+    "fingerprint": "49c18950319911ed198ff3362c9a4eb0",
+    "synth_links": [
+      "https://www.digi24.ro/stiri/externe/epidemia-de-ebola-din-congo-a-provocat-peste-7-000-de-decese-numarul-infectarilor-se-apropie-de-14-000-4095299",
+      "https://www.news.ro/social/sanatate/bilantul-deceselor-cauzate-de-ebola-in-congo-a-depasit-7-000-1922403026002026121123090026"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33588/23090026/1/ebola.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Epidemia de Ebola din Congo a provocat peste 7.000 de decese. Numărul infectărilor se apropie de 14.000",
+        "link": "https://www.digi24.ro/stiri/externe/epidemia-de-ebola-din-congo-a-provocat-peste-7-000-de-decese-numarul-infectarilor-se-apropie-de-14-000-4095299"
+      },
+      {
+        "source": "News.ro",
+        "title": "Bilanţul deceselor cauzate de Ebola în Congo a depăşit 7.000",
+        "link": "https://www.news.ro/social/sanatate/bilantul-deceselor-cauzate-de-ebola-in-congo-a-depasit-7-000-1922403026002026121123090026"
+      }
+    ],
+    "published_at": 1798278948,
+    "title_hu": "Hétezer fölé emelkedett az ebolajárvány halálos áldozatainak száma Kongóban",
+    "lead_hu": "A Kongói Demokratikus Köztársaságban pusztító ebolajárványban 7021 ember halt meg a szombaton ismertetett hivatalos adatok szerint. Az igazolt fertőzések száma megközelíti a 14 ezret.",
+    "content_hu": "• **Hivatalos adatok:** A járvány 7021 halálos áldozatot követelt, és csaknem 14 ezer igazolt esetet tartanak nyilván nyolc tartományban.\n\n• **Növekvő esetszámok:** December 15-én még 6635 halálesetről és 13 278 fertőzésről számoltak be.\n\n• **A járvány kezdete:** Az ország május 15-én jelentette be a 17. ebolajárványt; a mostani hullámot a Bundibugyo-vírustörzs okozza, amely ellen nincs engedélyezett vakcina vagy kezelés.\n\n• **Magas halálozási arány:** A járvány kezdete óta az arány meghaladta az 50 százalékot. Észak-Kivu egyes részein, például Beniben, 60 százalék fölötti értéket mértek, miközben az országos halálesetek több mint 60 százaléka ebolakezelő központokon kívül történik.",
+    "title_ro": "Epidemia de Ebola din Congo a făcut peste 7.000 de victime",
+    "lead_ro": "Datele oficiale publicate sâmbătă indică 7.021 de decese provocate de epidemia de Ebola din Republica Democratică Congo. Numărul cazurilor confirmate se apropie de 14.000.",
+    "content_ro": "• **Bilanțul oficial:** Epidemia a provocat 7.021 de decese, iar în opt provincii sunt înregistrate aproape 14.000 de cazuri confirmate.\n\n• **Creșterea raportată:** La 15 decembrie, autoritățile consemnaseră 6.635 de decese și 13.278 de infectări.\n\n• **Debutul epidemiei:** Republica Democratică Congo a anunțat la 15 mai al 17-lea focar de Ebola din țară. Actuala epidemie este cauzată de tulpina Bundibugyo, pentru care nu există vaccin sau tratament aprobat.\n\n• **Mortalitate ridicată:** Rata deceselor a trecut de 50% de la începutul focarului. În unele zone din provincia Kivu de Nord, inclusiv în Beni, aceasta depășește 60%, iar peste 60% dintre decesele la nivel național au loc în afara centrelor de tratament pentru Ebola.",
+    "kep_kereses": {
+      "wiki": "Kongói Demokratikus Köztársaság",
+      "wiki_en": "Democratic Republic of the Congo"
+    },
+    "importance_score": 23.0,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5743,7 +5939,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 103,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5789,7 +5985,7 @@
       "wiki_en": "Boko Haram"
     },
     "importance_score": 23.0,
-    "top_rank": 104,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5835,7 +6031,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 105,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5881,7 +6077,7 @@
       "wiki_en": "LeBron James"
     },
     "importance_score": 23.0,
-    "top_rank": 106,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5927,7 +6123,7 @@
       "wiki_en": "Aryna Sabalenka"
     },
     "importance_score": 23.0,
-    "top_rank": 107,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5960,7 +6156,7 @@
     "lead_ro": "După săptămâni sau luni de muncă intensă, organismul pare să ne joace o festă exact atunci când avem timp să ne relaxăm. Cercetătorii au încercat să găsească o explicație pentru acest fenomen.",
     "content_ro": "După săptămâni sau luni de muncă intensă, organismul pare să ne joace o festă exact atunci când avem timp să ne relaxăm. Cercetătorii au încercat să găsească o explicație pentru acest fenomen.",
     "importance_score": 23.0,
-    "top_rank": 108,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6006,7 +6202,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 109,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6052,7 +6248,7 @@
       "wiki_en": "National Agency for Fiscal Administration"
     },
     "importance_score": 23.0,
-    "top_rank": 110,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6098,7 +6294,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 111,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6144,7 +6340,7 @@
       "wiki_en": "China"
     },
     "importance_score": 23.0,
-    "top_rank": 112,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6190,7 +6386,7 @@
       "wiki_en": "Agigea"
     },
     "importance_score": 23.0,
-    "top_rank": 113,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6236,7 +6432,7 @@
       "wiki_en": "Kyiv"
     },
     "importance_score": 23.0,
-    "top_rank": 114,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6282,7 +6478,7 @@
       "wiki_en": "Premier League"
     },
     "importance_score": 23.0,
-    "top_rank": 115,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6328,7 +6524,7 @@
       "wiki_en": "Jürgen Klopp"
     },
     "importance_score": 23.0,
-    "top_rank": 116,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6374,7 +6570,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 117,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6420,7 +6616,7 @@
       "wiki_en": "Black Sea"
     },
     "importance_score": 23.0,
-    "top_rank": 118,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6467,7 +6663,7 @@
       "wiki_en": "Israel"
     },
     "importance_score": 23.0,
-    "top_rank": 119,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6513,7 +6709,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 120,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6546,7 +6742,7 @@
     "lead_ro": "Poliţiştii din China, Myanmar şi Thailanda au arestat 478 de suspecţi în regiunea Myawaddy din Myanmar, cunoscută drept un centru al escrocheriilor prin telecomunicaţii, a anunţat vineri Ministerul ch…",
     "content_ro": "Poliţiştii din China, Myanmar şi Thailanda au arestat 478 de suspecţi în regiunea Myawaddy din Myanmar, cunoscută drept un centru al escrocheriilor prin telecomunicaţii, a anunţat vineri Ministerul chinez al Securităţii Publice, potrivit agenţiei Xinhua.",
     "importance_score": 23.0,
-    "top_rank": 121,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6592,7 +6788,7 @@
       "wiki_en": "Nexi"
     },
     "importance_score": 23.0,
-    "top_rank": 122,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6638,7 +6834,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 123,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6685,7 +6881,7 @@
       "wiki_en": "Cristian Chivu"
     },
     "importance_score": 23.0,
-    "top_rank": 124,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6731,7 +6927,7 @@
       "wiki_en": "Hilary Swank"
     },
     "importance_score": 23.0,
-    "top_rank": 125,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6777,7 +6973,7 @@
       "wiki_en": "Sorana Cîrstea"
     },
     "importance_score": 23.0,
-    "top_rank": 126,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6823,7 +7019,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 127,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6870,7 +7066,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 128,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6903,7 +7099,7 @@
     "lead_ro": "O femeie a avut parte de un cadou special de Crăciun. Ea a cumpărat un loz răzuibil de 20 de euro și a câștigat 5 milioane de euro. Inițial nu a știut că a luat marele premiu care se acordă o dată la …",
     "content_ro": "O femeie a avut parte de un cadou special de Crăciun. Ea a cumpărat un loz răzuibil de 20 de euro și a câștigat 5 milioane de euro. Inițial nu a știut că a luat marele premiu care se acordă o dată la 12 milioane de bilete.",
     "importance_score": 23.0,
-    "top_rank": 129,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6936,7 +7132,7 @@
     "lead_ro": "Pete Hegseth, secretarul apărării, l-a numit pe Ryan Higgins, un activist creştin evanghelic, despre care se spune că ar avea un istoric de declaraţii homofobe şi rasiste, în fruntea biroului nou-înfi…",
     "content_ro": "Pete Hegseth, secretarul apărării, l-a numit pe Ryan Higgins, un activist creştin evanghelic, despre care se spune că ar avea un istoric de declaraţii homofobe şi rasiste, în fruntea biroului nou-înfiinţat al Pentagonului, care supraveghează politica religioasă şi „pregătirea spirituală” a membrilor forţelor armate americane.",
     "importance_score": 23.0,
-    "top_rank": 130,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6979,7 +7175,7 @@
     "lead_ro": "Ceața a redus vizibilitatea în mai multe județe din România, unde au fost emise avertizări de cod galben. Cele mai multe au fost valabile până la ora 9:00, iar în unele zone din Maramureș și Satu Mare, până la ora 8:00.",
     "content_ro": "• **Ceața a afectat mai multe județe** – Avertizările au vizat, printre altele, județele Alba, Mureș, Caraș-Severin, Arad, Timiș, Buzău, Bihor și Hunedoara.\n\n• **Avertizările au avut ore diferite de expirare** – În cele mai multe zone, codul galben a fost valabil până la ora 9:00; în unele regiuni din Maramureș și Satu Mare, până la ora 8:00.\n\n• **Vizibilitatea a putut scădea considerabil** – Aceasta putea coborî sub 200 de metri și, izolat, sub 50 de metri.",
     "importance_score": 23.0,
-    "top_rank": 131,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7025,7 +7221,7 @@
       "wiki_en": "Hilary Swank"
     },
     "importance_score": 23.0,
-    "top_rank": 132,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7058,7 +7254,7 @@
     "lead_ro": "Boomul mondial al fuziunilor şi achiziţiilor (M&A) ar urma să continue în 2027, susţinut de soliditatea financiară a companiilor, tranzacţiile de mare amploare şi necesitatea adaptării la transformări…",
     "content_ro": "Boomul mondial al fuziunilor şi achiziţiilor (M&A) ar urma să continue în 2027, susţinut de soliditatea financiară a companiilor, tranzacţiile de mare amploare şi necesitatea adaptării la transformările generate de inteligenţa artificială, estimează bancherii de investiţii intervievaţi de Reuters.",
     "importance_score": 23.0,
-    "top_rank": 133,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7104,7 +7300,7 @@
       "wiki_en": "U-BT Cluj-Napoca"
     },
     "importance_score": 23.0,
-    "top_rank": 134,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7146,7 +7342,7 @@
     "lead_ro": "Un mascul de hipopotam pitic s-a născut pe 21 decembrie la Grădina Zoologică Metro Richmond din Virginia. Numărul adulților din această specie pe cale de dispariție care trăiesc în sălbăticie este estimat la mai puțin de 2.500.",
     "content_ro": "• **Naștere pe 21 decembrie** Puiul este urmașul lui Iris și Corwin, al patrulea al cuplului și primul mascul. La naștere cântărea aproximativ 5,9 kilograme.\n\n• **Puiul nu are încă un nume** Grădina zoologică va anunța ulterior când vizitatorii îl vor putea vedea alături de mama sa.\n\n• **Sora lui trăiește independent** Poppy a împlinit doi ani la începutul lunii decembrie și locuiește separat. Hipopotamii pitici sunt în general solitari, iar independența față de mamă face parte din dezvoltarea lor firească.",
     "importance_score": 20.0,
-    "top_rank": 135,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7194,7 +7390,7 @@
       "wiki_en": "Kata'ib Hezbollah"
     },
     "importance_score": 20.0,
-    "top_rank": 136,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7236,7 +7432,7 @@
     "lead_ro": "Jovo Lukić ar putea pleca de la U Cluj în perioada de transferuri din această iarnă, însă clubul nu a primit până acum o ofertă care să atingă suma solicitată. Printre echipele interesate de atacantul bosniac se află și formația chineză Shandong Taishan.",
     "content_ro": "• **Prețul cerut de club** U Cluj solicită trei milioane de euro pentru Jovo Lukić, în vârstă de 28 de ani, iar ofertele de până acum nu au ajuns la acest nivel.\n\n• **Interes din străinătate** Shandong Taishan, din China, se numără printre posibilii cumpărători; o mutare ar putea deveni de actualitate după redeschiderea perioadei de transferuri, pe 12 ianuarie.\n\n• **Bilanțul golurilor** Lukić a încheiat sezonul trecut pe primul loc în clasamentul marcatorilor din Superligă, cu 18 goluri. În actuala ediție a înscris de 11 ori și împarte prima poziție cu Simon Elisor.\n\n• **Poziția agentului** Vojislav Vranjković consideră că trebuie luate în calcul atât cerințele financiare ale clubului, cât și interesele jucătorului, având în vedere că perioada de vârf a carierei unui fotbalist este limitată.",
     "importance_score": 20.0,
-    "top_rank": 137,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7282,7 +7478,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 138,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7315,7 +7511,7 @@
     "lead_ro": "Anul 2027 ar putea fi ușor mai bun decât 2026 pentru economia României, însă nu sunt de așteptat îmbunătățiri semnificative ale nivelului de trai, a declarat economistul Christian Năsulea, în direct l…",
     "content_ro": "Anul 2027 ar putea fi ușor mai bun decât 2026 pentru economia României, însă nu sunt de așteptat îmbunătățiri semnificative ale nivelului de trai, a declarat economistul Christian Năsulea, în direct la Digi24. Acesta estimează că prețurile vor crește într-un ritm mai lent, iar perspectivele de revenire a economiei ar putea reduce riscurile privind pierderea locurilor de muncă.",
     "importance_score": 20.0,
-    "top_rank": 139,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7361,7 +7557,7 @@
       "wiki_en": "Teddy Riner"
     },
     "importance_score": 20.0,
-    "top_rank": 140,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7394,7 +7590,7 @@
     "lead_ro": "Eduard Bondoc, psiholog clinician şi psihoterapeut la Clinica de Psihiatrie 1 din Craiova, avertizează că, în perioada sărbătorilor, consumul de droguri şi alte substance creşte, pentru că tinerii fac…",
     "content_ro": "Eduard Bondoc, psiholog clinician şi psihoterapeut la Clinica de Psihiatrie 1 din Craiova, avertizează că, în perioada sărbătorilor, consumul de droguri şi alte substance creşte, pentru că tinerii fac petreceri numeroase şi sunt mai puţin supravegheaţi.",
     "importance_score": 20.0,
-    "top_rank": 141,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7440,7 +7636,7 @@
       "wiki_en": "Bistrița"
     },
     "importance_score": 20.0,
-    "top_rank": 142,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7486,7 +7682,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 143,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7528,7 +7724,7 @@
     "lead_ro": "Davyd Kasianok, în vârstă de șase ani, a admirat pentru prima dată bradul împodobit cu lumini din Zaporojie, în timpul armistițiului de Crăciun. Băiatul era bebeluș când Rusia a lansat invazia pe scară largă a Ucrainei.",
     "content_ro": "• **A văzut bradul iluminat pentru prima dată** Davyd Kasianok a mers în piața centrală împreună cu mama sa, Eleonora, și a privit bradul împodobit de sărbători. De la începutul războiului, nu mai avusese ocazia să vadă pomul orașului luminat.\n\n• **Armistițiul a adus un scurt răgaz** Apropierea frontului face ca activități obișnuite, precum o plimbare, să fie rare în Zaporojie. Mama băiatului a spus că încetarea temporară a focului le-a oferit locuitorilor ocazia de a se simți mai în siguranță.",
     "importance_score": 20.0,
-    "top_rank": 144,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7574,7 +7770,7 @@
       "wiki_en": "Zhang Zhizhen"
     },
     "importance_score": 20.0,
-    "top_rank": 145,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7620,7 +7816,7 @@
       "wiki_en": "Druzhkivka"
     },
     "importance_score": 20.0,
-    "top_rank": 146,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7667,7 +7863,7 @@
       "wiki_en": "Dacia Logan"
     },
     "importance_score": 20.0,
-    "top_rank": 147,
+    "top_rank": 153,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7713,7 +7909,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 148,
+    "top_rank": 154,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7759,7 +7955,7 @@
       "wiki_en": "United States"
     },
     "importance_score": 20.0,
-    "top_rank": 149,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7805,7 +8001,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 150,
+    "top_rank": 156,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7851,7 +8047,7 @@
       "wiki_en": "Alina Gorghiu"
     },
     "importance_score": 20.0,
-    "top_rank": 151,
+    "top_rank": 157,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7897,7 +8093,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 20.0,
-    "top_rank": 152,
+    "top_rank": 158,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7930,7 +8126,7 @@
     "lead_ro": "Operaţiuni de căutarea aveau loc vineri, de Crăciun, la Kinshasa, unde cel puţin 115 persoane au murit în urma unor ploi diluviene care au devastat capitala republicii Democratice Congo (RDC) în Ajunu…",
     "content_ro": "Operaţiuni de căutarea aveau loc vineri, de Crăciun, la Kinshasa, unde cel puţin 115 persoane au murit în urma unor ploi diluviene care au devastat capitala republicii Democratice Congo (RDC) în Ajunul Crăciunului, relatează AFP.",
     "importance_score": 20.0,
-    "top_rank": 153,
+    "top_rank": 159,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7976,156 +8172,155 @@
       "wiki_en": "Cosmin Olăroiu"
     },
     "importance_score": 20.0,
-    "top_rank": 154,
+    "top_rank": 160,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_c9a66550b4",
+    "group_id": "group_6a1fbe7fe5",
     "tags": [
       "altalanos"
     ],
     "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Iranul anunţă autorizarea unor nave chinezeşti prin Strâmtoarea Ormuz, în pofida unei blocade a SUA",
-        "link": "https://www.news.ro/externe/iranul-anunta-autorizarea-unor-nave-chinezesti-prin-stramtoarea-ormuz-in-pofida-unei-blocade-a-sua-1922400125212026121823088263"
-      },
-      {
-        "source": "News.ro",
-        "title": "Iranul anunţă autorizarea unor nave chinezeşti prin Strâmtoarea Ormuz, în pofida unei blocade a SUA",
-        "link": "https://www.news.ro/externe/iranul-anunta-autorizarea-unor-nave-chinezesti-prin-stramtoarea-ormuz-in-pofida-unei-blocade-a-sua-1922400125002026121823088263"
-      }
-    ],
-    "published_at": 1798214481,
-    "title_hu": "Iranul anunţă autorizarea unor nave chinezeşti prin Strâmtoarea Ormuz, în pofida unei blocade a SUA",
-    "lead_hu": "Iranul a permis unor nave chinezeşti să traverseze Strâmtoarea Ormuz, în pofida unei blocade americane, anunţă preşedintele Parlamentului iranian Mohammad Bagher Ghalibaf, scrie vineri presa de stat i…",
-    "content_hu": "Iranul a permis unor nave chinezeşti să traverseze Strâmtoarea Ormuz, în pofida unei blocade americane, anunţă preşedintele Parlamentului iranian Mohammad Bagher Ghalibaf, scrie vineri presa de stat iraniană, relatează AFP.",
-    "title_ro": "Iranul anunţă autorizarea unor nave chinezeşti prin Strâmtoarea Ormuz, în pofida unei blocade a SUA",
-    "lead_ro": "Iranul a permis unor nave chinezeşti să traverseze Strâmtoarea Ormuz, în pofida unei blocade americane, anunţă preşedintele Parlamentului iranian Mohammad Bagher Ghalibaf, scrie vineri presa de stat i…",
-    "content_ro": "Iranul a permis unor nave chinezeşti să traverseze Strâmtoarea Ormuz, în pofida unei blocade americane, anunţă preşedintele Parlamentului iranian Mohammad Bagher Ghalibaf, scrie vineri presa de stat iraniană, relatează AFP.",
-    "importance_score": 20.0,
-    "top_rank": 155,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_e63cd7e3f1",
-    "tags": [
-      "sportivi-romani",
-      "burse-prosport",
-      "gala-prosport-2026",
-      "canotaj",
-      "sah"
-    ],
-    "fingerprint": "4b7f0637e31b26fa50cc45cb7a21080c",
-    "synth_links": [
-      "https://www.mediafax.ro/sport/sapte-tineri-sportivi-au-primit-burse-de-cate-10-000-de-lei-la-gala-mari-sportivi-prosport-2026-cine-sunt-performerii-premiati-23865643",
-      "https://www.sfin.ro/burse-prosport-2026-tineri-sportivi/"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-25-at-17-19-24-1200x675.jpeg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Șapte tineri sportivi au primit burse ProSport de câte 10.000 de lei. Cine sunt performerii galei din 2026",
-        "link": "https://www.sfin.ro/burse-prosport-2026-tineri-sportivi/"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Șapte tineri sportivi au primit burse de câte 10.000 de lei la Gala Mari Sportivi ProSport 2026. Cine sunt performerii premiați",
-        "link": "https://www.mediafax.ro/sport/sapte-tineri-sportivi-au-primit-burse-de-cate-10-000-de-lei-la-gala-mari-sportivi-prosport-2026-cine-sunt-performerii-premiati-23865643"
-      }
-    ],
-    "published_at": 1798214332,
-    "title_hu": "Hét fiatal sportoló kapott ProSport-ösztöndíjat",
-    "lead_hu": "A 2026-os ProSport Gálán hét sportolónak ítéltek oda egyenként 10 ezer lejes ösztöndíjat. A díjazottak között világbajnoki és Európa-bajnoki érmes versenyzők is vannak.",
-    "content_hu": "• **Hét ösztöndíj** A 2026-os ProSport Gálán Bianca Ifteni, Maria Anistoroaei, Aniela Tudor, Rareș-Andrei Ciorteanu, Daria Silișteanu, Gabriela Dumitrescu és Alex Bologa részesült fejenként 10 ezer lejes támogatásban.\n\n• **Bianca Ifteni eredményei** Az evezős világbajnokságon aranyérmet szerzett egyesben, az U23-as Európa-bajnokságon pedig ezüstérmes lett.\n\n• **Maria Anistoroaei sikere** A 12 éves sakkozó 2026 októberében bronzérmet nyert az U13-as lányok mezőnyében a világbajnokságon. A spanyolországi versenyen 82 ország 721 sportolója indult; Anistoroaei 7,5 ponttal végzett a harmadik helyen.\n\n• **Aniela Tudor aranyérme** A tornász a zágrábi junior művészi torna Európa-bajnokságon ugrásban győzött. A gálán egy másik versenyen való részvétele miatt nem tudott jelen lenni, díját édesanyja vette át.",
-    "title_ro": "Șapte tineri sportivi au primit burse ProSport",
-    "lead_ro": "La Gala Mari Sportivi ProSport 2026, șapte sportivi au primit burse în valoare de câte 10.000 de lei. Printre laureați se numără medaliați la campionate mondiale și europene.",
-    "content_ro": "• **Șapte burse** La Gala ProSport 2026, Bianca Ifteni, Maria Anistoroaei, Aniela Tudor, Rareș-Andrei Ciorteanu, Daria Silișteanu, Gabriela Dumitrescu și Alex Bologa au primit câte 10.000 de lei.\n\n• **Rezultatele Biancăi Ifteni** Canotoarea a câștigat aurul la Campionatul Mondial, la simplu, și argintul la Campionatul European U23.\n\n• **Performanța Mariei Anistoroaei** Jucătoarea de șah, în vârstă de 12 ani, a obținut medalia de bronz la categoria fete U13, la Campionatul Mondial din octombrie 2026. Competiția din Spania a reunit 721 de sportivi din 82 de țări, iar Anistoroaei a încheiat pe locul al treilea, cu 7,5 puncte.\n\n• **Aurul Anielei Tudor** Gimnasta a câștigat proba de sărituri la Campionatele Europene de Gimnastică Artistică pentru Junioare de la Zagreb. Ea nu a putut participa la gală, fiind la o altă competiție, iar mama sa a ridicat premiul.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 20.0,
-    "top_rank": 156,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_7407de143d",
-    "tags": [
-      "donald-trump",
-      "groenlandia",
-      "egyesult-allamok",
-      "arktisz"
-    ],
-    "fingerprint": "e4b7125749c346b733df07113adf9082",
-    "synth_links": [
-      "https://www.digi24.ro/stiri/externe/sua/donald-trump-sustine-ca-sua-detin-controlul-total-asupra-groenlandei-puteti-sa-i-spuneti-proprietate-daca-vreti-4094823",
-      "https://www.sfin.ro/controlul-sua-asupra-groenlandei/"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI2JTJGMzA4ODQ1Ml8zMDg4/NDUyX2RvbmFsZC10cnVtcC1wcm9maW1l/ZGlhLTEuanBnJmhhc2g9YWUyMzk4NDdiYjhmZWMzYjkwNDhlNmY4NzRkOTBiYmY=.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Trump afirmă că SUA au „controlul total” asupra Groenlandei, fără transfer de suveranitate",
-        "link": "https://www.sfin.ro/controlul-sua-asupra-groenlandei/"
-      },
-      {
-        "source": "Digi24",
-        "title": "Donald Trump susține că SUA dețin „controlul total” asupra Groenlandei: „Puteți să-i spuneți proprietate, dacă vreți”",
-        "link": "https://www.digi24.ro/stiri/externe/sua/donald-trump-sustine-ca-sua-detin-controlul-total-asupra-groenlandei-puteti-sa-i-spuneti-proprietate-daca-vreti-4094823"
-      }
-    ],
-    "published_at": 1798214048,
-    "title_hu": "Trump szerint az Egyesült Államok teljes ellenőrzést gyakorol Grönland felett",
-    "lead_hu": "Donald Trump karácsony előestéjén azt állította, hogy az Egyesült Államok teljes ellenőrzést szerzett Grönland felett. A Dániával és a sziget vezetésével kötött megállapodás ugyanakkor az amerikai katonai jelenlét bővítését teszi lehetővé, szuverenitás-átruházásról nem rendelkezik.",
-    "content_hu": "• **Trump állítása** Az amerikai elnök december 24-én, a katonákkal folytatott karácsonyi beszélgetés során azt mondta, hogy az Egyesült Államok teljes ellenőrzést gyakorol Grönland felett, és a szeptemberi megállapodást tartósnak nevezte.\n\n• **A megállapodás tartalma** A 2026. szeptember 22-én New Yorkban aláírt dokumentum lehetővé teszi az amerikai katonai infrastruktúra és jelenlét jelentős bővítését a térségben, de nem ruházza át Grönland szuverenitását az Egyesült Államokra.\n\n• **A szerződő felek és időtartam** A dokumentumot Donald Trump, Mette Frederiksen dán miniszterelnök és Jens-Frederik Nielsen grönlandi miniszterelnök írta alá. A megállapodásnak nincs lejárati ideje, és a forrás szerint Grönland esetleges függetlenné válása után is érvényben maradna.",
-    "title_ro": "Trump afirmă că Statele Unite exercită controlul total asupra Groenlandei",
-    "lead_ro": "Donald Trump a declarat în Ajunul Crăciunului că Statele Unite dețin controlul total asupra Groenlandei. Acordul încheiat cu Danemarca și autoritățile insulei permite extinderea prezenței militare americane, dar nu transferă suveranitatea teritoriului.",
-    "content_ro": "• **Afirmația lui Trump** Președintele american a susținut pe 24 decembrie, în timpul unei convorbiri de Crăciun cu militari, că Statele Unite controlează complet Groenlanda și a descris drept permanent acordul încheiat în septembrie.\n\n• **Prevederile acordului** Documentul semnat la New York pe 22 septembrie 2026 permite extinderea semnificativă a infrastructurii și prezenței militare americane în regiune, fără să transfere suveranitatea Groenlandei către Statele Unite.\n\n• **Semnatarii și durata** Acordul a fost semnat de Donald Trump, premierul danez Mette Frederiksen și premierul groenlandez Jens-Frederik Nielsen. Documentul nu are termen de expirare și, potrivit sursei, ar rămâne în vigoare chiar dacă Groenlanda și-ar declara independența.",
-    "kep_kereses": {
-      "wiki": "Donald Trump",
-      "wiki_en": "Donald Trump"
-    },
-    "importance_score": 20.0,
-    "top_rank": 157,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_87ef36a6ed",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2025/04/closeup-shot-waving-flag-france-with-interesting-textures_181624-11057.jpg",
+    "image": "https://cdn.adh.reperio.news/image-c/ca882f4a-530b-4fcc-a8fc-166e1b9a8b52/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
     "is_synthesized": false,
     "sources_count": 1,
     "sources": [
       {
-        "source": "Mediafax",
-        "title": "Franța: Un bărbat a fost pus sub acuzare după ce ar fi aruncat doi bebeluși pe fereastră",
-        "link": "https://www.mediafax.ro/stirile-zilei/franta-un-barbat-a-fost-pus-sub-acuzare-dupa-ce-ar-fi-aruncat-doi-bebelusi-pe-fereastra-23865903"
+        "source": "Adevărul",
+        "title": "„Doamne, ce călăi!“ Destinul tragic al puștiului de 17 ani care a pus pe jar Securitatea. Colțul de țară unde s-a strigat „Jos comunismul!“ în anii '80, înaintea Bucureștiului și Timișoarei",
+        "link": "https://adevarul.ro/stil-de-viata/magazin/doamne-ce-calai-destinul-tragic-al-pustiului-2581792.html"
       }
     ],
-    "published_at": 1798300037,
-    "title_hu": "Franța: Un bărbat a fost pus sub acuzare după ce ar fi aruncat doi bebeluși pe fereastră",
-    "lead_hu": "Un bărbat în vârstă de 48 de ani a fost pus sub acuzare pentru omor și tentativă de omor, după ce ar fi aruncat doi bebeluși pe fereastra unui apartament din Pantin, o localitate de lângă Paris. Suspe...",
-    "content_hu": "Un bărbat în vârstă de 48 de ani a fost pus sub acuzare pentru omor și tentativă de omor, după ce ar fi aruncat doi bebeluși pe fereastra unui apartament din Pantin, o localitate de lângă Paris. Suspectul riscă închisoare pe viață.",
+    "published_at": 1798300620,
+    "title_hu": "„Doamne, ce călăi!“ Destinul tragic al puștiului de 17 ani care a pus pe jar Securitatea. Colțul de țară unde s-a strigat „Jos comunismul!“ în anii '80, înaintea Bucureștiului și Timișoarei",
+    "lead_hu": "Un puști de 17 ani a fost în anii '80 cel mai vânat dușman al poporului în România. „Jos comunismul!“ a fost „strigat“ atunci nici la București, nici la Timișoara, ci într-un colț de țară. „Inamicul d...",
+    "content_hu": "Un puști de 17 ani a fost în anii '80 cel mai vânat dușman al poporului în România. „Jos comunismul!“ a fost „strigat“ atunci nici la București, nici la Timișoara, ci într-un colț de țară. „Inamicul de clasă“ era elev la un liceu de elită din nordul țării, iar Securitatea l-a vrut mort.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_31390ad258",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/ZEGNA_Link-DEA-web_SS26-LOGO_JPG-RGB-33-e1775215101602-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Vânzările brandurilor de lux din România au crescut cu 120% în perioada 2019-2023, dar perspectivele rămân moderate",
+        "link": "https://www.sfin.ro/piata-hainelor-de-lux-romania/"
+      }
+    ],
+    "published_at": 1798300456,
+    "title_hu": "Vânzările brandurilor de lux din România au crescut cu 120% în perioada 2019-2023, dar perspectivele rămân moderate",
+    "lead_hu": "Vânzările brandurilor de lux au crescut cu 120% între 2019 și 2023, însă consumul mai slab și perspectivele moderate pun presiune pe piață....",
+    "content_hu": "Vânzările brandurilor de lux au crescut cu 120% între 2019 și 2023, însă consumul mai slab și perspectivele moderate pun presiune pe piață.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_56065754d8",
+    "tags": [
+      "kultura"
+    ],
+    "category": "Kultúra",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HotNews.ro",
+        "title": "Gripă și la casele mari: Regele Charles și familia, la slujba de Crăciun fără Camilla",
+        "link": "https://hotnews.ro/gripa-si-la-casele-mari-regele-charles-si-familia-la-slujba-de-craciun-fara-camilla-2442616"
+      }
+    ],
+    "published_at": 1798300414,
+    "title_hu": "Gripă și la casele mari: Regele Charles și familia, la slujba de Crăciun fără Camilla",
+    "lead_hu": "Un val de gripă s-a răspândit, în ultima perioadă, în Europa, inclusiv în România, și nici familia regală britanică nu a fost ocolită de sezonul virozelor. Regele Charles al III-lea și-a condus vineri...",
+    "content_hu": "Un val de gripă s-a răspândit, în ultima perioadă, în Europa, inclusiv în România, și nici familia regală britanică nu a fost ocolită de sezonul virozelor. Regele Charles al III-lea și-a condus vineri familia la tradiționala slujbă de Crăciun de la Biserica Sfânta Maria Magdalena de pe domeniul Sandringham, fără regina Camilla, care se reface …",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_ecc854cd0e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/iStock-2202824695-5ca75935-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Șapte metode prin care hackerii pot fura datele cardurilor de pe site-uri precum Lowe’s și Spectrum",
+        "link": "https://www.sfin.ro/furtul-datelor-cardurilor/"
+      }
+    ],
+    "published_at": 1798300343,
+    "title_hu": "Șapte metode prin care hackerii pot fura datele cardurilor de pe site-uri precum Lowe’s și Spectrum",
+    "lead_hu": "O firmă de securitate cibernetică descrie șapte metode prin care coduri malițioase pot fura datele cardurilor de pe site-uri....",
+    "content_hu": "O firmă de securitate cibernetică descrie șapte metode prin care coduri malițioase pot fura datele cardurilor de pe site-uri.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_579bc9eb80",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-5/58d94802-3c5b-49fe-8ec4-cd05e5571426/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26c%3D0%252C0.145%252C1%252C0.855%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Fetița deportată în Bărăgan la doar 8 ani și bradul pentru care tatăl ei și-a riscat viața. Cum au reușit comuniștii să-i fure copilăria, dar nu și bucuria Crăciunului",
+        "link": "https://adevarul.ro/stiri-interne/societate/fetita-deportata-in-baragan-la-doar-8-ani-si-2581922.html"
+      }
+    ],
+    "published_at": 1798300295,
+    "title_hu": "Fetița deportată în Bărăgan la doar 8 ani și bradul pentru care tatăl ei și-a riscat viața. Cum au reușit comuniștii să-i fure copilăria, dar nu și bucuria Crăciunului",
+    "lead_hu": "Un tată a mers într-o pădure îndepărtată și a furat o creangă de brad, deși știa că riscă să fie împușcat dacă era prins. Voia să-și bucure fiica de numai 8 ani, deportată împreună cu familia în Bărăg...",
+    "content_hu": "Un tată a mers într-o pădure îndepărtată și a furat o creangă de brad, deși știa că riscă să fie împușcat dacă era prins. Voia să-și bucure fiica de numai 8 ani, deportată împreună cu familia în Bărăgan, care plângea de dorul Crăciunului petrecut în Banat.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_b728884050",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/12/17/141621/62480035.jpg?fm=jpg&q=80&fit=crop&crop=1280%2C853%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Planta de Crăciun care poate trăi peste 100 de ani. Cum se îngrijește pentru a înflori în fiecare iarnă",
+        "link": "https://stirileprotv.ro/divers/planta-de-craciun-care-poate-trai-peste-100-de-ani-cum-se-ingrijeste-pentru-a-inflori-in-fiecare-iarna.html"
+      }
+    ],
+    "published_at": 1798300180,
+    "title_hu": "Planta de Crăciun care poate trăi peste 100 de ani. Cum se îngrijește pentru a înflori în fiecare iarnă",
+    "lead_hu": "Cactusul de Crăciun, cunoscut sub denumirea științifică de Schlumbergera, este una dintre cele mai apreciate plante decorative în sezonul sărbătorilor de iarnă....",
+    "content_hu": "Cactusul de Crăciun, cunoscut sub denumirea științifică de Schlumbergera, este una dintre cele mai apreciate plante decorative în sezonul sărbătorilor de iarnă.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8232,31 +8427,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_a7b161612a",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Două femei, o egipteancă şi o siriancă, ucise şi 24 de răniţi, inclusiv opt sirieni, la Riad, în urma interceptării unei rachete trase de către rebelii huhi din Yemen",
-        "link": "https://www.news.ro/externe/doua-femei-o-egipteanca-si-o-sirianca-ucise-si-24-de-raniti-inclusiv-opt-sirieni-la-riad-in-urma-interceptarii-unei-rachete-trase-de-catre-rebelii-huhi-din-yemen-1922403626532026121723090904"
-      }
-    ],
-    "published_at": 1798299413,
-    "title_hu": "Două femei, o egipteancă şi o siriancă, ucise şi 24 de răniţi, inclusiv opt sirieni, la Riad, în urma interceptării unei rachete trase de către rebelii huhi din Yemen",
-    "lead_hu": "Două femei au fost ucise, iar alte 24 de persoane au fost rănite, sâmbătă, la Riad, în urma ”căderi unor fragmente”, după interceptarea unei rachete trase de către rebelii huthi din Yemen, anunţă Apăr...",
-    "content_hu": "Două femei au fost ucise, iar alte 24 de persoane au fost rănite, sâmbătă, la Riad, în urma ”căderi unor fragmente”, după interceptarea unei rachete trase de către rebelii huthi din Yemen, anunţă Apărarea Civilă saudită, relatează AFP.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_a001e35cdb",
     "tags": [
       "sport"
@@ -8351,56 +8521,6 @@
     "title_hu": "Internaționalul spaniol, într-o nouă controversă după ce a dezvăluit ce a mâncat de Crăciun",
     "lead_hu": "Marcos Llorente (31 de ani) este din nou ținta criticilor pe rețelele sociale. Fundașul lateral al lui Atletico de Madrid a publicat meniul extravagant al cinei din Ajunul Crăciunului, provocând un va...",
     "content_hu": "Marcos Llorente (31 de ani) este din nou ținta criticilor pe rețelele sociale. Fundașul lateral al lui Atletico de Madrid a publicat meniul extravagant al cinei din Ajunul Crăciunului, provocând un val de reacții negative din cauza includerii unor specii aflate sub supraveghere ambientală, printre care una clasificată drept amenințată cu dispariția. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_7c44ab224c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/02/pexels-enginakyurt-16033965-1024x768.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Nigeria: Cel puțin 20 de morți în urma unei busculade la un eveniment de Crăciun. Al doilea incident mortal în două zile",
-        "link": "https://www.mediafax.ro/stirile-zilei/nigeria-cel-putin-20-de-morti-in-urma-unei-busculade-la-un-eveniment-de-craciun-al-doilea-incident-mortal-in-doua-zile-23865899"
-      }
-    ],
-    "published_at": 1798298244,
-    "title_hu": "Nigeria: Cel puțin 20 de morți în urma unei busculade la un eveniment de Crăciun. Al doilea incident mortal în două zile",
-    "lead_hu": "Cel puțin 20 de persoane au murit și mai multe au fost rănite sâmbătă, în statul Bauchi din nordul Nigeriei, după o busculadă produsă în timpul unui eveniment anual de Crăciun la care urmau să fie împ...",
-    "content_hu": "Cel puțin 20 de persoane au murit și mai multe au fost rănite sâmbătă, în statul Bauchi din nordul Nigeriei, după o busculadă produsă în timpul unui eveniment anual de Crăciun la care urmau să fie împărțite cadouri.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_a0b2b7c046",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33670/23090763/1/lindsey-vonn.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Schi: După nouă operaţii şi luptându-se cu cancerul de piele, Lindsey Vonn nu exclude o revenire pe pârtii",
-        "link": "https://www.news.ro/sport/schi-dupa-noua-operatii-si-luptandu-se-cu-cancerul-de-piele-lindsey-vonn-nu-exclude-o-revenire-pe-partii-1922401326382026121723090763"
-      }
-    ],
-    "published_at": 1798298018,
-    "title_hu": "Schi: După nouă operaţii şi luptându-se cu cancerul de piele, Lindsey Vonn nu exclude o revenire pe pârtii",
-    "lead_hu": "Într-un interviu acordat publicaţiei The Times, Lindsey Vonn nu a exclus posibilitatea unei reveniri. Aflată încă în recuperare după căderea suferită la Jocurile Olimpice Milano-Cortina din 2026, lege...",
-    "content_hu": "Într-un interviu acordat publicaţiei The Times, Lindsey Vonn nu a exclus posibilitatea unei reveniri. Aflată încă în recuperare după căderea suferită la Jocurile Olimpice Milano-Cortina din 2026, legenda americană a dezvăluit că se luptă şi cu cancerul de piele.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8563,34 +8683,6 @@
     "title_ro": "Leó pápa: gyakran az, aki békét kér, háborút akar",
     "lead_ro": "Hány alkalommal az, aki békét kér, háborút akar! Milyen gyakran mindenki javát ígérik, de kevesek érdekében cselekednek! – hangoztatta XIV. Leó pápa a vértanú Szent István ünnepén a Szent Péter téren …",
     "content_ro": "Hány alkalommal az, aki békét kér, háborút akar! Milyen gyakran mindenki javát ígérik, de kevesek érdekében cselekednek! – hangoztatta XIV. Leó pápa a vértanú Szent István ünnepén a Szent Péter téren szombaton.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_52a389100b",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "Televiziunea de stat rusă publică un clip în germană în care spune că NATO pregătește copiii pentru război: „E plăcut să mori în tranșee, atât de departe de casă”",
-        "link": "https://hotnews.ro/russia-today-videoclip-de-craciun-in-care-afirma-ca-nato-pregateste-copiii-pentru-razboi-e-placut-sa-mori-in-transee-atat-de-departe-de-casa-2442623"
-      }
-    ],
-    "published_at": 1798297137,
-    "title_hu": "Televiziunea de stat rusă publică un clip în germană în care spune că NATO pregătește copiii pentru război: „E plăcut să mori în tranșee, atât de departe de casă”",
-    "lead_hu": "„Un cadou de Crăciun din partea NATO” este numele sub care televizinea de stat Russia Today a publicat, pe 23 decembrie, un videoclip în limba germană, cu subtitrare în limba rusă, în care susține că …",
-    "content_hu": "„Un cadou de Crăciun din partea NATO” este numele sub care televizinea de stat Russia Today a publicat, pe 23 decembrie, un videoclip în limba germană, cu subtitrare în limba rusă, în care susține că NATO pregătește copiii europeni pentru război. Video-ul a fost realizat în stilul unei reclame tradiționale de Crăciun și prezintă o …",
-    "title_ro": "Televiziunea de stat rusă publică un clip în germană în care spune că NATO pregătește copiii pentru război: „E plăcut să mori în tranșee, atât de departe de casă”",
-    "lead_ro": "„Un cadou de Crăciun din partea NATO” este numele sub care televizinea de stat Russia Today a publicat, pe 23 decembrie, un videoclip în limba germană, cu subtitrare în limba rusă, în care susține că …",
-    "content_ro": "„Un cadou de Crăciun din partea NATO” este numele sub care televizinea de stat Russia Today a publicat, pe 23 decembrie, un videoclip în limba germană, cu subtitrare în limba rusă, în care susține că NATO pregătește copiii europeni pentru război. Video-ul a fost realizat în stilul unei reclame tradiționale de Crăciun și prezintă o …",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8868,34 +8960,6 @@
     "title_hu": "Bepillantás nagykarácsony szokásvilágába",
     "lead_hu": "A decemberi hónap a régi kalendáriumokban télelő, illetve karácsony hava néven szerepel. Ünnepekben, népszokásokban a leggazdagabb hónap. Bár a naptári év végét jelzi, valójában már adventtel elkezdőd...",
     "content_hu": "A decemberi hónap a régi kalendáriumokban télelő, illetve karácsony hava néven szerepel. Ünnepekben, népszokásokban a leggazdagabb hónap. Bár a naptári év végét jelzi, valójában már adventtel elkezdődik az… The post Bepillantás nagykarácsony szokásvilágába appeared first on RomKat.ro.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d6758eba82",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8039768-hepta_mediafax_foto-abacapress_hepta-1200x800.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Amazon pierde tot mai mult teren în fața Starlink în cursa pentru internetul prin satelit",
-        "link": "https://www.mediafax.ro/economic/amazon-pierde-tot-mai-mult-teren-in-fata-starlink-in-cursa-pentru-internetul-prin-satelit-23865891"
-      }
-    ],
-    "published_at": 1798295691,
-    "title_hu": "Amazon pierde tot mai mult teren în fața Starlink în cursa pentru internetul prin satelit",
-    "lead_hu": "Amazon pierde tot mai mult teren în fața Starlink, serviciul de internet prin satelit al companiei SpaceX, deținută de Elon Musk, din cauza dificultăților întâmpinate în lansarea sateliților pe orbită…",
-    "content_hu": "Amazon pierde tot mai mult teren în fața Starlink, serviciul de internet prin satelit al companiei SpaceX, deținută de Elon Musk, din cauza dificultăților întâmpinate în lansarea sateliților pe orbită, scrie Financial Times.",
-    "title_ro": "Amazon pierde tot mai mult teren în fața Starlink în cursa pentru internetul prin satelit",
-    "lead_ro": "Amazon pierde tot mai mult teren în fața Starlink, serviciul de internet prin satelit al companiei SpaceX, deținută de Elon Musk, din cauza dificultăților întâmpinate în lansarea sateliților pe orbită…",
-    "content_ro": "Amazon pierde tot mai mult teren în fața Starlink, serviciul de internet prin satelit al companiei SpaceX, deținută de Elon Musk, din cauza dificultăților întâmpinate în lansarea sateliților pe orbită, scrie Financial Times.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -18562,258 +18626,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_71fd60a943",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/08/cikk_lelekpercek_zold.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Lélekpercek: Te mit kívánnál karácsonyra, amit nem lehet becsomagolni? (VIDEÓ)",
-        "link": "https://maszol.ro/eletmod/Lelekpercek-Te-mit-kivannal-karacsonyra-amit-nem-lehet-becsomagolni-VIDEO"
-      }
-    ],
-    "published_at": 1798214463,
-    "title_hu": "Lélekpercek: Te mit kívánnál karácsonyra, amit nem lehet becsomagolni? (VIDEÓ)",
-    "lead_hu": "Karácsonyig minden nap más-más embert kérünk meg arra, mutassa meg lelkének egy apró darabkáját egy rövid videóban.",
-    "content_hu": "Karácsonyig minden nap más-más embert kérünk meg arra, mutassa meg lelkének egy apró darabkáját egy rövid videóban.",
-    "title_ro": "Lélekpercek: Te mit kívánnál karácsonyra, amit nem lehet becsomagolni? (VIDEÓ)",
-    "lead_ro": "Karácsonyig minden nap más-más embert kérünk meg arra, mutassa meg lelkének egy apró darabkáját egy rövid videóban.",
-    "content_ro": "Karácsonyig minden nap más-más embert kérünk meg arra, mutassa meg lelkének egy apró darabkáját egy rövid videóban.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_299ac20d3d",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261225/1798213877-temp-pu7rh8kbq53oefdalol_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Transtelex",
-        "title": "Jó karriert szeretnének, gyereket már kevesebben, és sokan külföldre is mennének a végzősök közül",
-        "link": "https://transtelex.ro/eletmod/2026/12/25/fiatalok-romania-felmeres-karrier-csalad-parkapcsolat"
-      }
-    ],
-    "published_at": 1798214436,
-    "title_hu": "Jó karriert szeretnének, gyereket már kevesebben, és sokan külföldre is mennének a végzősök közül",
-    "lead_hu": "Több mint kilencezer tizenkettedikest kérdeztek arról, mit szeretnének elérni a következő öt-tíz évben, miben látják a siker kulcsát, és szerintük mi nehezíti leginkább a fiatalok boldogulását Romániá…",
-    "content_hu": "Több mint kilencezer tizenkettedikest kérdeztek arról, mit szeretnének elérni a következő öt-tíz évben, miben látják a siker kulcsát, és szerintük mi nehezíti leginkább a fiatalok boldogulását Romániában.",
-    "title_ro": "Jó karriert szeretnének, gyereket már kevesebben, és sokan külföldre is mennének a végzősök közül",
-    "lead_ro": "Több mint kilencezer tizenkettedikest kérdeztek arról, mit szeretnének elérni a következő öt-tíz évben, miben látják a siker kulcsát, és szerintük mi nehezíti leginkább a fiatalok boldogulását Romániá…",
-    "content_ro": "Több mint kilencezer tizenkettedikest kérdeztek arról, mit szeretnének elérni a következő öt-tíz évben, miben látják a siker kulcsát, és szerintük mi nehezíti leginkább a fiatalok boldogulását Romániában.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_f54d8712c5",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/COLAJ-Cristina-Postolach-si-niste-escroci.jpg-1200x675.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "Vedeta din România care a fost escrocată de sărbători: „Mi-a făcut ceva la creier în timp ce vorbeam la telefon, m-a manipulat”",
-        "link": "https://www.cancan.ro/vedeta-din-romania-care-a-fost-escrocata-de-sarbatori-mi-a-facut-ceva-la-creier-in-timp-ce-vorbeam-la-telefon-m-a-manipulat-21571381"
-      }
-    ],
-    "published_at": 1798214344,
-    "title_hu": "Vedeta din România care a fost escrocată de sărbători: „Mi-a făcut ceva la creier în timp ce vorbeam la telefon, m-a manipulat”",
-    "lead_hu": "Deși este Crăciunul, escrocii nu își iau liber. Oricine poate cădea pradă acestora, mai ales de când inteligența artificială este din ce în ce mai credibilă. Victimă de această dată a fost actrița Cri…",
-    "content_hu": "Deși este Crăciunul, escrocii nu își iau liber. Oricine poate cădea pradă acestora, mai ales de când inteligența artificială este din ce în ce mai credibilă. Victimă de această dată a fost actrița Cristina Postolachi. Vedeta a povestit recent că a fost escrocată chiar de sărbători. Cristina Postolachi a pus un anunț pe o platformă […]",
-    "title_ro": "Vedeta din România care a fost escrocată de sărbători: „Mi-a făcut ceva la creier în timp ce vorbeam la telefon, m-a manipulat”",
-    "lead_ro": "Deși este Crăciunul, escrocii nu își iau liber. Oricine poate cădea pradă acestora, mai ales de când inteligența artificială este din ce în ce mai credibilă. Victimă de această dată a fost actrița Cri…",
-    "content_ro": "Deși este Crăciunul, escrocii nu își iau liber. Oricine poate cădea pradă acestora, mai ales de când inteligența artificială este din ce în ce mai credibilă. Victimă de această dată a fost actrița Cristina Postolachi. Vedeta a povestit recent că a fost escrocată chiar de sărbători. Cristina Postolachi a pus un anunț pe o platformă […]",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_72257f49eb",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/afp_6b2e860c8a37-1798211084-150x150.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "China avertizează SUA că legea controalelor la export ar putea provoca haos în lanțurile globale de aprovizionare",
-        "link": "https://www.sfin.ro/controale-la-export-china-sua/"
-      }
-    ],
-    "published_at": 1798214273,
-    "title_hu": "China avertizează SUA că legea controalelor la export ar putea provoca haos în lanțurile globale de aprovizionare",
-    "lead_hu": "Beijingul avertizează că proiectul american privind controalele la export ar putea perturba lanțurile globale de producție și aprovizionare.",
-    "content_hu": "Beijingul avertizează că proiectul american privind controalele la export ar putea perturba lanțurile globale de producție și aprovizionare.",
-    "title_ro": "China avertizează SUA că legea controalelor la export ar putea provoca haos în lanțurile globale de aprovizionare",
-    "lead_ro": "Beijingul avertizează că proiectul american privind controalele la export ar putea perturba lanțurile globale de producție și aprovizionare.",
-    "content_ro": "Beijingul avertizează că proiectul american privind controalele la export ar putea perturba lanțurile globale de producție și aprovizionare.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_8149f514b4",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/25122026/b02f570c-b6ae-4fde-b08b-7c5c96a43003.jpg?width=290&height=208",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Cum l-a descris John Mousinho pe Edi Iordănescu, înaintea meciului direct",
-        "link": "https://www.gsp.ro/international/campionate/antrenor-portsmouth-descriere-edi-iordanescu-watford-1012456.html"
-      }
-    ],
-    "published_at": 1798214267,
-    "title_hu": "Cum l-a descris John Mousinho pe Edi Iordănescu, înaintea meciului direct",
-    "lead_hu": "Watford, echipa antrenată de Edi Iordănescu (48 de ani), va evolua sâmbătă, în a doua zi de Crăciun, de la ora 17:00, pe terenul celor de la Portsmouth, în etapa a 23-a din Championship. Înaintea conf…",
-    "content_hu": "Watford, echipa antrenată de Edi Iordănescu (48 de ani), va evolua sâmbătă, în a doua zi de Crăciun, de la ora 17:00, pe terenul celor de la Portsmouth, în etapa a 23-a din Championship. Înaintea confruntării de pe „Fratton Park”, John Mousinho (40 de ani), antrenorul gazdelor, a avut cuvinte de laudă la adresa tehnicianului român, care a obținut etapa trecută primul succes de la instalarea pe banca celor de la Watford. ...",
-    "title_ro": "Cum l-a descris John Mousinho pe Edi Iordănescu, înaintea meciului direct",
-    "lead_ro": "Watford, echipa antrenată de Edi Iordănescu (48 de ani), va evolua sâmbătă, în a doua zi de Crăciun, de la ora 17:00, pe terenul celor de la Portsmouth, în etapa a 23-a din Championship. Înaintea conf…",
-    "content_ro": "Watford, echipa antrenată de Edi Iordănescu (48 de ani), va evolua sâmbătă, în a doua zi de Crăciun, de la ora 17:00, pe terenul celor de la Portsmouth, în etapa a 23-a din Championship. Înaintea confruntării de pe „Fratton Park”, John Mousinho (40 de ani), antrenorul gazdelor, a avut cuvinte de laudă la adresa tehnicianului român, care a obținut etapa trecută primul succes de la instalarea pe banca celor de la Watford. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_5a3b2011e9",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/25122026/87f9bc02-f688-4e44-8953-13bb68dd93a7.jpg?width=290&height=208",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Singurul aliment tradițional pe care Gigi Becali îl consumă de Crăciun: „Îmi place! O dată pe an, atât”",
-        "link": "https://www.gsp.ro/fotbal/liga-1/singurul-aliment-traditional-pe-care-gigi-becali-il-consuma-de-craciun-1012453.html"
-      }
-    ],
-    "published_at": 1798214222,
-    "title_hu": "Singurul aliment tradițional pe care Gigi Becali îl consumă de Crăciun: „Îmi place! O dată pe an, atât”",
-    "lead_hu": "Gigi Becali a vorbit despre obiceiurile sale alimentare. Patronul FCSB a dezvăluit singurul produs pe care îl consumă de sărbători, deși a renunțat la carne de câțiva ani. În ziua de Crăciun, omul de …",
-    "content_hu": "Gigi Becali a vorbit despre obiceiurile sale alimentare. Patronul FCSB a dezvăluit singurul produs pe care îl consumă de sărbători, deși a renunțat la carne de câțiva ani. În ziua de Crăciun, omul de afaceri a participat la slujba de la biserica pe care o construiește în Pipera. Întrebat dacă a pregătit preparate tradiționale după încheierea postului, Gigi Becali a oferit răspunsul. „Nu mai sunt eu cu de astea. ...",
-    "title_ro": "Singurul aliment tradițional pe care Gigi Becali îl consumă de Crăciun: „Îmi place! O dată pe an, atât”",
-    "lead_ro": "Gigi Becali a vorbit despre obiceiurile sale alimentare. Patronul FCSB a dezvăluit singurul produs pe care îl consumă de sărbători, deși a renunțat la carne de câțiva ani. În ziua de Crăciun, omul de …",
-    "content_ro": "Gigi Becali a vorbit despre obiceiurile sale alimentare. Patronul FCSB a dezvăluit singurul produs pe care îl consumă de sărbători, deși a renunțat la carne de câțiva ani. În ziua de Crăciun, omul de afaceri a participat la slujba de la biserica pe care o construiește în Pipera. Întrebat dacă a pregătit preparate tradiționale după încheierea postului, Gigi Becali a oferit răspunsul. „Nu mai sunt eu cu de astea. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_fd41e116db",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/metrou_retrospectiva1-150x150.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "VIDEO: Cum au avansat lucrările la Magistrala 6 de metrou în 2026, între 1 Mai și Aeroportul Henri Coandă",
-        "link": "https://www.sfin.ro/magistrala-6-metrou-lucrari-2026/"
-      }
-    ],
-    "published_at": 1798214065,
-    "title_hu": "VIDEO: Cum au avansat lucrările la Magistrala 6 de metrou în 2026, între 1 Mai și Aeroportul Henri Coandă",
-    "lead_hu": "Magistrala 6 de metrou a avansat în 2026, cu lucrări la stații și tuneluri pe traseul dintre 1 Mai și Aeroportul Henri Coandă.",
-    "content_hu": "Magistrala 6 de metrou a avansat în 2026, cu lucrări la stații și tuneluri pe traseul dintre 1 Mai și Aeroportul Henri Coandă.",
-    "title_ro": "VIDEO: Cum au avansat lucrările la Magistrala 6 de metrou în 2026, între 1 Mai și Aeroportul Henri Coandă",
-    "lead_ro": "Magistrala 6 de metrou a avansat în 2026, cu lucrări la stații și tuneluri pe traseul dintre 1 Mai și Aeroportul Henri Coandă.",
-    "content_ro": "Magistrala 6 de metrou a avansat în 2026, cu lucrări la stații și tuneluri pe traseul dintre 1 Mai și Aeroportul Henri Coandă.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_aedfc4d453",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2026/12/25/155348/ambelakia-shutterstock.jpg?fm=jpg&q=80&fit=crop&crop=5674%2C3783%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Un sat din Grecia a cucerit Europa cu un produs aparent banal. Ce îl făcea atât de special",
-        "link": "https://stirileprotv.ro/divers/un-sat-din-grecia-a-cucerit-europa-cu-un-produs-aparent-banal-ce-il-facea-atat-de-special.html"
-      }
-    ],
-    "published_at": 1798214048,
-    "title_hu": "Un sat din Grecia a cucerit Europa cu un produs aparent banal. Ce îl făcea atât de special",
-    "lead_hu": "În urmă cu aproape 250 de ani, un mic sat de munte din Grecia ascundea o afacere care ajunsese până în marile centre comerciale ale Europei.",
-    "content_hu": "În urmă cu aproape 250 de ani, un mic sat de munte din Grecia ascundea o afacere care ajunsese până în marile centre comerciale ale Europei.",
-    "title_ro": "Un sat din Grecia a cucerit Europa cu un produs aparent banal. Ce îl făcea atât de special",
-    "lead_ro": "În urmă cu aproape 250 de ani, un mic sat de munte din Grecia ascundea o afacere care ajunsese până în marile centre comerciale ale Europei.",
-    "content_ro": "În urmă cu aproape 250 de ani, un mic sat de munte din Grecia ascundea o afacere care ajunsese până în marile centre comerciale ale Europei.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_921249ff54",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/iStock-1207008253-1000x600-1-150x150.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Toyota și Nissan negociază un parteneriat pentru motoare, iar Toyota ar putea prelua o participație",
-        "link": "https://www.sfin.ro/parteneriat-toyota-nissan/"
-      }
-    ],
-    "published_at": 1798213945,
-    "title_hu": "Toyota și Nissan negociază un parteneriat pentru motoare, iar Toyota ar putea prelua o participație",
-    "lead_hu": "Toyota și Nissan pregătesc negocieri pentru motoare, iar Toyota ar putea deveni acționar Nissan. Compania investește și în producția din SUA.",
-    "content_hu": "Toyota și Nissan pregătesc negocieri pentru motoare, iar Toyota ar putea deveni acționar Nissan. Compania investește și în producția din SUA.",
-    "title_ro": "Toyota și Nissan negociază un parteneriat pentru motoare, iar Toyota ar putea prelua o participație",
-    "lead_ro": "Toyota și Nissan pregătesc negocieri pentru motoare, iar Toyota ar putea deveni acționar Nissan. Compania investește și în producția din SUA.",
-    "content_ro": "Toyota și Nissan pregătesc negocieri pentru motoare, iar Toyota ar putea deveni acționar Nissan. Compania investește și în producția din SUA.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_6987336d11",
     "tags": [
       "sbahle-mpisane",
@@ -18867,7 +18679,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 158,
+    "top_rank": 161,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -18925,7 +18737,7 @@
       "wiki_en": "Al Jazeera"
     },
     "importance_score": 43.0,
-    "top_rank": 159,
+    "top_rank": 162,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -18971,7 +18783,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 160,
+    "top_rank": 163,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -19017,7 +18829,7 @@
       "wiki_en": "Hansi Flick"
     },
     "importance_score": 23.0,
-    "top_rank": 161,
+    "top_rank": 164,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -19063,7 +18875,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 162,
+    "top_rank": 165,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -19110,7 +18922,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 163,
+    "top_rank": 166,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -19156,100 +18968,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 164,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_997e14fccc",
-    "tags": [
-      "papa-leon",
-      "karacsony",
-      "mesterseges-intelligencia",
-      "gaza",
-      "ukrajna"
-    ],
-    "fingerprint": "87b4bd25065aca84ca2c32c9f47133b5",
-    "synth_links": [
-      "https://hotnews.ro/papa-leon-trage-un-semnal-de-alarma-cu-privire-la-inteligenta-artificiala-in-predica-de-craciun-2441930",
-      "https://www.sfin.ro/mesaj-craciun-papa-leon-conflicte-ai/"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/afp_6b2e696cc64c-1798203756-150x150.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Papa Leon deplânge suferințele din Gaza, Sudan și Ucraina și avertizează asupra inteligenței artificiale",
-        "link": "https://www.sfin.ro/mesaj-craciun-papa-leon-conflicte-ai/"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Avertismentul lansat de Papa Leon cu privire la Inteligența Artificială",
-        "link": "https://hotnews.ro/papa-leon-trage-un-semnal-de-alarma-cu-privire-la-inteligenta-artificiala-in-predica-de-craciun-2441930"
-      }
-    ],
-    "published_at": 1798214016,
-    "title_hu": "A mesterséges intelligencia veszélyeire figyelmeztetett karácsonyi üzenetében Leó pápa",
-    "lead_hu": "Leó pápa karácsonyi beszédében a mesterséges intelligenciával kapcsolatos kihívásokra és az emberi élet gazdasági érdekeknek való alárendelésére hívta fel a figyelmet. A pápa a gázai, szudáni és ukrajnai konfliktusok szenvedéseiről is megemlékezett.",
-    "content_hu": "• **Mesterséges intelligencia** Leó pápa karácsonyi beszédében az MI jelentette, egyre összetettebbé váló kihívásokra figyelmeztetett.\n\n• **Gazdasági érdekek** Bírálta azokat a törekvéseket, amelyek a gazdasági hasznot és a hatalmat az emberi élet elé helyezik. A technológiai fejlődést akkor tartotta kedvezőnek, ha annak középpontjában az ember áll.\n\n• **Konfliktusok áldozatai** A pápa megemlékezett a gázai, szudáni és ukrajnai harcok által érintettek szenvedéseiről.",
-    "title_ro": "Papa Leon a avertizat în mesajul de Crăciun asupra riscurilor inteligenței artificiale",
-    "lead_ro": "În discursul său de Crăciun, Papa Leon a atras atenția asupra provocărilor asociate inteligenței artificiale și a criticat subordonarea vieții umane intereselor economice. Suveranul Pontif a amintit și suferințele provocate de conflictele din Gaza, Sudan și Ucraina.",
-    "content_ro": "• **Inteligența artificială** În mesajul de Crăciun, Papa Leon a avertizat asupra provocărilor tot mai complexe legate de AI.\n\n• **Interese economice** El a criticat tendințele care pun câștigul economic și puterea înaintea vieții umane. A apreciat progresul tehnologic atunci când dezvoltarea acestuia are în centru oamenii.\n\n• **Victimele conflictelor** Papa a amintit suferințele celor afectați de luptele din Gaza, Sudan și Ucraina.",
-    "kep_kereses": {
-      "wiki": "XIV. Leó pápa",
-      "wiki_en": "Pope Leo XIV"
-    },
-    "importance_score": 20.0,
-    "top_rank": 165,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_6f25f15e39",
-    "tags": [
-      "romania",
-      "angol-nyelvtudas",
-      "nyelvtudas",
-      "nemzetkozi-rangsor"
-    ],
-    "fingerprint": "9aecde6b6ab2f7db2aad655651aa5cc0",
-    "synth_links": [
-      "https://hotnews.ro/romania-alaturi-de-marile-tari-ale-lumii-la-cunoasterea-limbii-engleze-infografic-2442069",
-      "https://www.sfin.ro/cunoasterea-limbii-engleze-romania/"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/shutterstock_1153157282-150x150.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "România ocupă locul 12 într-un clasament mondial al cunoașterii limbii engleze, cu 593 de puncte",
-        "link": "https://www.sfin.ro/cunoasterea-limbii-engleze-romania/"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "România, alături de marile țări ale lumii la cunoașterea limbii engleze INFOGRAFIC",
-        "link": "https://hotnews.ro/romania-alaturi-de-marile-tari-ale-lumii-la-cunoasterea-limbii-engleze-infografic-2442069"
-      }
-    ],
-    "published_at": 1798213975,
-    "title_hu": "Románia a 12. helyen végzett az angoltudás világranglistáján",
-    "lead_hu": "Románia a 12. helyet szerezte meg 117 ország és terület között az EF English Proficiency Index 2026-os kiadásában. Az ország 593 pontot kapott a maximálisan elérhető 800-ból.",
-    "content_hu": "• **12. helyezés:** Románia 117 ország és terület rangsorában a 12. helyen szerepel az angol nyelvtudást vizsgáló 2026-os indexben.\n\n• **593 pont:** Az ország 800-ból 593 pontot ért el; az első 13 helyezett mind európai.\n\n• **Az élmezőny:** Svédország 615 ponttal vezeti a listát, amelyen Ausztria 613, Dánia 612, Németország pedig 611 ponttal követi.\n\n• **Közeli eredmények:** Románia egy ponttal maradt el Szlovákiától, és két ponttal Görögországtól.",
-    "title_ro": "România s-a clasat pe locul 12 în clasamentul mondial al cunoașterii limbii engleze",
-    "lead_ro": "România ocupă locul 12 între 117 țări și teritorii în ediția din 2026 a EF English Proficiency Index. A obținut 593 de puncte dintr-un total posibil de 800.",
-    "content_ro": "• **Locul 12:** România se află pe poziția a 12-a în clasamentul din 2026 care evaluează cunoașterea limbii engleze în 117 țări și teritorii.\n\n• **593 de puncte:** Scorul României este de 593 din 800, iar primele 13 poziții sunt ocupate de țări europene.\n\n• **Liderii clasamentului:** Suedia conduce cu 615 puncte, urmată de Austria, cu 613, Danemarca, cu 612, și Germania, cu 611.\n\n• **Diferențe mici:** România a obținut cu un punct mai puțin decât Slovacia și cu două mai puțin decât Grecia.",
-    "kep_kereses": {
-      "wiki": "Románia",
-      "wiki_en": "Romania"
-    },
-    "importance_score": 20.0,
-    "top_rank": 166,
+    "top_rank": 167,
     "is_top_hero": false,
     "is_top_list": true
   },
