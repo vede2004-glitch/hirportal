@@ -33027,17 +33027,17 @@
   },
   "group_e83828bf0c": {
    "d": "2026-12-26",
-   "s": "napsuteses-szaraz-szombat-igerkezik-zalaban-es-fejerben-2026-12-26-05-35-00",
-   "t": 1798263300,
-   "h": "Napsütéses, száraz szombat ígérkezik Zalában és Fejérben",
+   "s": "borult-paras-vasarnap-varhato-harom-dunantuli-varosban-2026-12-27-05-35-20",
+   "t": 1798349720,
+   "h": "Borult, párás vasárnap várható három dunántúli városban",
    "c": "Általános",
    "g": [
     "idojaras",
-    "zala-varmegye",
-    "fejer-varmegye",
-    "szombati-elorejelzes"
+    "kod",
+    "szitalas",
+    "vasarnap"
    ],
-   "n": 2
+   "n": 3
   },
   "group_caddc46b93": {
    "d": "2026-12-25",
@@ -33138,17 +33138,17 @@
   },
   "group_a9fafbed90": {
    "d": "2026-12-26",
-   "s": "suru-kod-es-teli-csapadek-johet-a-hetvegen-2026-12-26-16-00-00",
-   "t": 1798300800,
-   "h": "Sűrű köd és téli csapadék jöhet a hétvégén",
+   "s": "kod-onos-szitalas-es-erosodo-szel-kiserheti-a-hetvege-veget-2026-12-27-06-00-00",
+   "t": 1798351200,
+   "h": "Köd, ónos szitálás és erősödő szél kísérheti a hétvége végét",
    "c": "Általános",
    "g": [
     "idojaras",
     "kod",
-    "onos-eso",
-    "havazas"
+    "hidegfront",
+    "kozlekedes"
    ],
-   "n": 4
+   "n": 6
   },
   "group_2c93d2e542": {
    "d": "2026-12-26",
@@ -34158,6 +34158,63 @@
     "ujpest",
     "duna",
     "tuzoltas"
+   ],
+   "n": 2
+  },
+  "group_7ff16ab161": {
+   "d": "2026-12-27",
+   "s": "szoboszlai-golpassza-sem-mentette-meg-a-liverpoolt-a-pontvesztestol-2026-12-27-05-40-00",
+   "t": 1798350000,
+   "h": "Szoboszlai gólpassza sem mentette meg a Liverpoolt a pontvesztéstől",
+   "c": "Sport",
+   "g": [
+    "liverpool",
+    "szoboszlai-dominik",
+    "kerkez-milos",
+    "premier-league"
+   ],
+   "n": 2
+  },
+  "group_02c79e14d6": {
+   "d": "2026-12-27",
+   "s": "emelkedett-a-koronavirus-orokitoanyaganak-mennyisege-a-szennyvizben-2026-12-27-05-15-49",
+   "t": 1798348549,
+   "h": "Emelkedett a koronavírus örökítőanyagának mennyisége a szennyvízben",
+   "c": "Általános",
+   "g": [
+    "koronavirus",
+    "szennyviz",
+    "jarvanyugy",
+    "jarvanyfigyeles"
+   ],
+   "n": 2
+  },
+  "group_f00ec20b3e": {
+   "d": "2026-12-27",
+   "s": "tobb-ponton-modosul-a-horgaszrend-2027-tol-2026-12-27-05-00-40",
+   "t": 1798347640,
+   "h": "Több ponton módosul a horgászrend 2027-től",
+   "c": "Általános",
+   "g": [
+    "horgaszat",
+    "mohosz",
+    "horgaszati-szabalyok",
+    "halvedelem"
+   ],
+   "n": 2
+  },
+  "group_ea0edb4d7f": {
+   "d": "2026-12-27",
+   "s": "ujabb-utszakaszokert-kell-fizetni-2027-tol-2026-12-27-05-00-00",
+   "t": 1798347600,
+   "h": "Újabb útszakaszokért kell fizetni 2027-től",
+   "c": "Általános",
+   "g": [
+    "autopalya-matrica",
+    "utdij",
+    "m4",
+    "m49",
+    "kozlekedes"
    ],
    "n": 2
   }
@@ -38060,6 +38117,12 @@
   "150-millio-forintos-keret-jut-videki-mozik-korszerusitesere-2026-12-26-20-30-45": "group_b0bba74d75",
   "1-2-tonna-kokaint-talaltak-a-csendes-oceanon-2026-12-26-20-10-00": "group_f5344f45b4",
   "hajo-gyulladt-ki-a-duna-ujpesti-szakaszan-2026-12-26-22-01-42": "group_847cd3d4bb",
-  "a-valasztas-elott-is-egyeztetett-a-tisza-es-az-europai-bizottsag-2026-12-27-05-00-00": "group_f7c493faba"
+  "a-valasztas-elott-is-egyeztetett-a-tisza-es-az-europai-bizottsag-2026-12-27-05-00-00": "group_f7c493faba",
+  "kod-onos-szitalas-es-erosodo-szel-kiserheti-a-hetvege-veget-2026-12-27-06-00-00": "group_a9fafbed90",
+  "borult-paras-vasarnap-varhato-harom-dunantuli-varosban-2026-12-27-05-35-20": "group_e83828bf0c",
+  "szoboszlai-golpassza-sem-mentette-meg-a-liverpoolt-a-pontvesztestol-2026-12-27-05-40-00": "group_7ff16ab161",
+  "emelkedett-a-koronavirus-orokitoanyaganak-mennyisege-a-szennyvizben-2026-12-27-05-15-49": "group_02c79e14d6",
+  "tobb-ponton-modosul-a-horgaszrend-2027-tol-2026-12-27-05-00-40": "group_f00ec20b3e",
+  "ujabb-utszakaszokert-kell-fizetni-2027-tol-2026-12-27-05-00-00": "group_ea0edb4d7f"
  }
 }
