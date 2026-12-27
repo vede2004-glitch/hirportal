@@ -94,11 +94,6 @@
     "title_hu": "Rekordalacsony részvétel körvonalazódik a szerbiai elnökválasztáson",
     "lead_hu": "Este hat óráig a jogosultak 30,17 százaléka szavazott a szerbiai elnökválasztáson. Az addigi adatok alapján az elmúlt több mint két évtized legalacsonyabb részvételű államfőválasztása lehet az idei, miközben az SNS bojkottjára szólította fel támogatóit.",
     "content_hu": "• **Este hat óráig 30,17 százalékos volt a részvétel** A köztársasági választási bizottság adatai szerint délután négykor még 24,98 százalék, délután kettőkor pedig 19,25 százalék voksolt. A szavazóhelyiségek este nyolcig tartanak nyitva.\n\n• **A részvétel jóval elmaradt a korábbi választásokétól** Négy évvel korábban délután négy óráig 41,56 százalék adta le a voksát. Az októberi parlamenti választáson már délután kettőkor 46,53 százalékos részvételt mértek.\n\n• **Az idei választás történelmi mélypontot hozhat** A 2000 óta tartott szerbiai elnökválasztásokon 38,8 és 68,1 százalék között alakult a részvétel. A legalacsonyabb arányt 2003 novemberében jegyezték fel; az akkori 38,8 százalékos értéket is alulmúlhatja a mostani voksolás.\n\n• **A Vajdaságban 29,72 százalék szavazott hat óráig** Szabadkán 24,92, Újvidéken 35,6 százalékos részvételt regisztráltak. A délnyugat-szerbiai Szandzsák három településén, Novi Pazarban, Sjenicában és Tutinban 14 százalék alatt maradt az arány.\n\n• **Az SNS bojkottot hirdetett** A Szerb Haladó Párt nem indított jelöltet, és arra kérte támogatóit, hogy ne vegyenek részt a választáson. Aleksandar Vučić szeptember 27-én távozott az államfői tisztségből; a választást ezt követően írták ki.\n\n• **Három jelölt szerepel a szavazólapon** Bogoljub Karić, Ivica Dačić és Radomir Saičić indul az államfői posztért. A választást az október 25-i parlamenti voksolás részvételi adataihoz képest is alacsonyabb aktivitás kíséri.\n\n• **A megfigyelők nem jeleztek súlyos rendellenességet** A CRTA tájékoztatása szerint a feltárt szabálytalanságok főként eljárási jellegűek voltak. Az alacsony részvétel önmagában nem érvényteleníti a választást, mert a részvételi küszöböt 2004-ben eltörölték.",
-    "kep_kereses": {
-      "wiki": "Szerbia",
-      "wiki_en": "Serbia",
-      "probak": 2
-    },
     "importance_score": 135.0,
     "top_rank": 1,
     "is_top_hero": true,
@@ -1032,7 +1027,7 @@
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 78.0,
+    "importance_score": 73.0,
     "top_rank": 11,
     "is_top_hero": false,
     "is_top_list": true
@@ -1621,57 +1616,63 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_ffb9963097",
+    "group_id": "group_27b5a41bf1",
     "tags": [
       "ukrajna",
       "oroszorszag",
-      "fp-7",
-      "raketacsapas",
-      "zelenszkij"
+      "zelenszkij",
+      "kijev",
+      "tuzszunet"
     ],
-    "fingerprint": "c005f526fcd240099e79535d04fec958",
+    "fingerprint": "119d399e1b44de582e953880d13d23ef",
     "synth_links": [
-      "https://24.hu/kulfold/2026/12/27/ukrajna-zelenszkij-raketa-oroszorszag/",
-      "https://hvg.hu/vilag/20261227_zelenszkij-ukrajna-csapast-mert-egy-orosz-raketauzemre",
-      "https://index.hu/kulfold/2026/12/27/ukrajna-ukran-orosz-haboru-volodimir-zelenszkij-raketa-oroszorszag-raketatamadas/",
-      "https://telex.hu/kulfold/2026/12/27/ukran-csapas-orosz-raketauzem-orosz-ukran-haboru-karacsonyi-tuzszunet-utan"
+      "https://444.hu/2026/12/27/zelenszkij-szerint-oroszorszag-nagyszabasu-tamadasokat-tervez-a-kovetkezo-tuzszunet-elott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "https://index.hu/kulfold/2026/12/26/orosz-ukran-konfliktus-haboru-ukrajna-oroszorszag-tuzszunet/",
+      "https://telex.hu/kulfold/2026/12/27/oroszorszag-ukrajna-kijev-haboru-tuzszunet-energetikai-letesitmeny-tamadas",
+      "https://transtelex.ro/kulfold/2026/12/27/oroszorszag-ukrajna-kijev-haboru-tuzszunet-energetikai-letesitmeny-tamadas",
+      "https://www.vadhajtasok.hu/2026/12/26/a-legmagasabb-szintrol-erkezett-figyelmeztetes-elsopro-csapasra-keszulnek-az-oroszok"
     ],
     "category": "Politika",
-    "image": "https://s.24.hu/app/uploads/2026/12/afp__20261217__hl_bohier_3423612__v1__midres__franceukrainerussiawarconflictdefencep-e1798382556258.jpg",
+    "image": "https://kep.index.hu/1/0/7312/73122/731220/73122043_5385919_4d74940e26be74526c98aa6d55ff7ed1_wm.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 4,
+    "sources_count": 5,
     "sources": [
       {
         "source": "Telex - Belföld",
-        "title": "Ukrajna saját gyártmányú rakétával mért csapást egy orosz rakétagyárra",
-        "link": "https://telex.hu/kulfold/2026/12/27/ukran-csapas-orosz-raketauzem-orosz-ukran-haboru-karacsonyi-tuzszunet-utan"
+        "title": "Halálos áldozatai is vannak a karácsonyi tűzszünet után indított orosz támadásoknak Ukrajnában",
+        "link": "https://telex.hu/kulfold/2026/12/27/oroszorszag-ukrajna-kijev-haboru-tuzszunet-energetikai-letesitmeny-tamadas"
       },
       {
-        "source": "24.hu - Legfrissebb",
-        "title": "Ukrajna saját gyártású rakétával mért csapást egy orosz rakétaüzemre",
-        "link": "https://24.hu/kulfold/2026/12/27/ukrajna-zelenszkij-raketa-oroszorszag/"
+        "source": "444.hu",
+        "title": "Zelenszkij szerint Oroszország nagyszabású támadásokat tervez a következő tűzszünet előtt",
+        "link": "https://444.hu/2026/12/27/zelenszkij-szerint-oroszorszag-nagyszabasu-tamadasokat-tervez-a-kovetkezo-tuzszunet-elott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
       },
       {
         "source": "Index - Címlap",
-        "title": "Zelenszkij: Ukrajna először mért csapást saját gyártmányú rakétával egy orosz rakétaüzemre",
-        "link": "https://index.hu/kulfold/2026/12/27/ukrajna-ukran-orosz-haboru-volodimir-zelenszkij-raketa-oroszorszag-raketatamadas/"
+        "title": "Ennyit a fegyvernyugvásról? – Zelenszkij szerint az oroszok újabb nagyszabású támadásokra készülhetnek",
+        "link": "https://index.hu/kulfold/2026/12/26/orosz-ukran-konfliktus-haboru-ukrajna-oroszorszag-tuzszunet/"
       },
       {
-        "source": "HVG - Világ",
-        "title": "Zelenszkij: Ukrajna csapást mért egy orosz rakétaüzemre",
-        "link": "https://hvg.hu/vilag/20261227_zelenszkij-ukrajna-csapast-mert-egy-orosz-raketauzemre"
+        "source": "Vadhajtások",
+        "title": "A legmagasabb szintről érkezett figyelmeztetés: elsöprő csapásra készülnek az oroszok",
+        "link": "https://www.vadhajtasok.hu/2026/12/26/a-legmagasabb-szintrol-erkezett-figyelmeztetes-elsopro-csapasra-keszulnek-az-oroszok"
+      },
+      {
+        "source": "Transtelex",
+        "title": "Halálos áldozatai is vannak a karácsonyi tűzszünet után indított orosz támadásoknak Ukrajnában",
+        "link": "https://transtelex.ro/kulfold/2026/12/27/oroszorszag-ukrajna-kijev-haboru-tuzszunet-energetikai-letesitmeny-tamadas"
       }
     ],
-    "published_at": 1798388400,
-    "title_hu": "Ukrán FP-7-es rakétával támadtak meg egy brjanszki üzemet",
-    "lead_hu": "Volodimir Zelenszkij szerint az ukrán erők egy saját gyártású FP-7-es ballisztikus rakétát is bevetettek egy oroszországi hadiipari létesítmény ellen. A Brjanszki régióban működő üzemben Kinzsal és Iszkander rakétákhoz készülnek alkatrészek.",
-    "content_hu": "• **A célpont** Az Ukrajnával határos Brjanszki régióban található orosz üzemet érte a csapás; a létesítményben Kinzsal és Iszkander rakéták alkatrészeit gyártják.\n\n• **A bevetett fegyverek** Zelenszkij közlése szerint az ukrán erők FP-5, Neptun, Szapszan és FP-7 típusú rakétákat használtak. Az FP-7 ukrán fejlesztésű ballisztikus rakéta.\n\n• **Az ukrán elnök állítása** Zelenszkij ezt nevezte az első olyan, orosz terület elleni támadásnak, amely kizárólag ukrán ballisztikus rakétaképességekre támaszkodott.",
+    "published_at": 1798371524,
+    "title_hu": "A karácsonyi tűzszünet után újabb orosz támadások érték Ukrajnát",
+    "lead_hu": "A 48 órás, amerikai közvetítéssel létrejött karácsonyi tűzszünet december 26-i lejárta után orosz rakéták és drónok csaptak le ukrajnai célpontokra. Volodimir Zelenszkij szerint Moszkva a fegyvernyugvás idején saját pozícióit erősítette, és újabb nagyszabású támadásra készülhet.",
+    "content_hu": "• **A tűzszünet után** December 26-án, a 48 órás karácsonyi fegyvernyugvás lejárta után orosz támadás érte Kijevet és energetikai létesítményeket. Zelenszkij közlése szerint az orosz hadsereg észak-koreai gyártmányú ballisztikus rakétákat is bevetett.\n\n• **Kijevi károk és áldozatok** A fővárost ért csapásban egy ember meghalt, tizenhárman megsérültek; lakóépületek és egy oktatási intézmény is megrongálódott. Egyes városrészekben az áram- és vízellátás is akadozott, az áramszolgáltatás helyreállításán a DTEK dolgozott, különösen a Dnyeper keleti partján.\n\n• **Támadások más térségekben** Zaporizzsja megyében halálos áldozatokról számoltak be, drónok egy autót és egy kilencemeletes lakóházat is eltaláltak; az épületben tűz keletkezett. Zsitomir megyében polgári infrastruktúra sérült, Donyeck és Herszon megyéből is jelentettek áldozatokat.\n\n• **Figyelmeztetés és helyreállítás** Zelenszkij szerint Moszkva a 48 órás tűzszünetet saját pozícióinak megerősítésére használta, és az év utolsó napjaira újabb nagyszabású csapásra készülhet. Az elnök a helyreállítási munkák mielőbbi elvégzésére utasította a hatóságokat.",
     "kep_kereses": {
-      "wiki": "Ukrajna",
-      "wiki_en": "Ukraine"
+      "wiki": "Volodimir Zelenszkij",
+      "wiki_en": "Volodymyr Zelenskyy"
     },
-    "importance_score": 55.0,
+    "importance_score": 53.0,
     "top_rank": 21,
     "is_top_hero": false,
     "is_top_list": true
@@ -1738,6 +1739,107 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_72e0cdd7f6",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.magyarnemzet.hu/2026/12/YWs7onpoWCsN5TDy7zu16gsWs3JMlyKgWVistW13SO8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMjYvNWQ1MzlkOTIzMTg2MjE2NDk4NTAzODQxNGIxODczOTU2MDY2OWJjYzg2YjMyYTFkZDJjYzU5NTc4NmYyYjE2ZA.jpg",
+    "is_synthesized": false,
+    "sources_count": 5,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "„Ha udvarolni akarsz egy lánynak, előbb érdemes a barátnői szimpátiáját megnyerni”",
+        "link": "https://magyarnemzet.hu/kultura/2026/12/magyar-banda-szilveszter-fono?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Kvíz: „Pofa be, roló le!” – mennyire ismered a Reszkessetek, betörők! magyar szinkronját?",
+        "link": "https://24.hu/elet-stilus/2026/12/27/kviz-reszkessetek-betorok-szinkron/"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Horváth András Dezső: Új tenger (részlet)",
+        "link": "https://telex.hu/karakter/konyvespolc/2026/12/27/horvath-andras-dezso-uj-tenger-reszlet"
+      },
+      {
+        "source": "Bors",
+        "title": "Mikó István: „Nem bánom, hogy Micimackó bácsinak hívnak”",
+        "link": "https://borsonline.origo.hu/magyar-sztarhirek/2026/12/miko-istvan-micimacko-szinkron-hang"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Tóth Ildikó: Volt, hogy egy étteremben a szomszéd asztalnál a férj szólt a feleségének, tegye el a táskáját, mert „ott a Tóth Ildi”",
+        "link": "https://24.hu/elet-stilus/2026/12/27/toth-ildiko-ner-taska-luxizas/"
+      }
+    ],
+    "published_at": 1798346280,
+    "title_hu": "„Ha udvarolni akarsz egy lánynak, előbb érdemes a barátnői szimpátiáját megnyerni”",
+    "lead_hu": "Így készül a szilveszterre a Magyar Banda....",
+    "content_hu": "Így készül a szilveszterre a Magyar Banda.",
+    "importance_score": 50.0,
+    "top_rank": 23,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_ffb9963097",
+    "tags": [
+      "ukrajna",
+      "oroszorszag",
+      "fp-7",
+      "raketacsapas",
+      "zelenszkij"
+    ],
+    "fingerprint": "c005f526fcd240099e79535d04fec958",
+    "synth_links": [
+      "https://24.hu/kulfold/2026/12/27/ukrajna-zelenszkij-raketa-oroszorszag/",
+      "https://hvg.hu/vilag/20261227_zelenszkij-ukrajna-csapast-mert-egy-orosz-raketauzemre",
+      "https://index.hu/kulfold/2026/12/27/ukrajna-ukran-orosz-haboru-volodimir-zelenszkij-raketa-oroszorszag-raketatamadas/",
+      "https://telex.hu/kulfold/2026/12/27/ukran-csapas-orosz-raketauzem-orosz-ukran-haboru-karacsonyi-tuzszunet-utan"
+    ],
+    "category": "Politika",
+    "image": "https://s.24.hu/app/uploads/2026/12/afp__20261217__hl_bohier_3423612__v1__midres__franceukrainerussiawarconflictdefencep-e1798382556258.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Ukrajna saját gyártmányú rakétával mért csapást egy orosz rakétagyárra",
+        "link": "https://telex.hu/kulfold/2026/12/27/ukran-csapas-orosz-raketauzem-orosz-ukran-haboru-karacsonyi-tuzszunet-utan"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Ukrajna saját gyártású rakétával mért csapást egy orosz rakétaüzemre",
+        "link": "https://24.hu/kulfold/2026/12/27/ukrajna-zelenszkij-raketa-oroszorszag/"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Zelenszkij: Ukrajna először mért csapást saját gyártmányú rakétával egy orosz rakétaüzemre",
+        "link": "https://index.hu/kulfold/2026/12/27/ukrajna-ukran-orosz-haboru-volodimir-zelenszkij-raketa-oroszorszag-raketatamadas/"
+      },
+      {
+        "source": "HVG - Világ",
+        "title": "Zelenszkij: Ukrajna csapást mért egy orosz rakétaüzemre",
+        "link": "https://hvg.hu/vilag/20261227_zelenszkij-ukrajna-csapast-mert-egy-orosz-raketauzemre"
+      }
+    ],
+    "published_at": 1798388400,
+    "title_hu": "Ukrán FP-7-es rakétával támadtak meg egy brjanszki üzemet",
+    "lead_hu": "Volodimir Zelenszkij szerint az ukrán erők egy saját gyártású FP-7-es ballisztikus rakétát is bevetettek egy oroszországi hadiipari létesítmény ellen. A Brjanszki régióban működő üzemben Kinzsal és Iszkander rakétákhoz készülnek alkatrészek.",
+    "content_hu": "• **A célpont** Az Ukrajnával határos Brjanszki régióban található orosz üzemet érte a csapás; a létesítményben Kinzsal és Iszkander rakéták alkatrészeit gyártják.\n\n• **A bevetett fegyverek** Zelenszkij közlése szerint az ukrán erők FP-5, Neptun, Szapszan és FP-7 típusú rakétákat használtak. Az FP-7 ukrán fejlesztésű ballisztikus rakéta.\n\n• **Az ukrán elnök állítása** Zelenszkij ezt nevezte az első olyan, orosz terület elleni támadásnak, amely kizárólag ukrán ballisztikus rakétaképességekre támaszkodott.",
+    "kep_kereses": {
+      "wiki": "Ukrajna",
+      "wiki_en": "Ukraine"
+    },
+    "importance_score": 48.0,
+    "top_rank": 24,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_d22cffcfc9",
     "tags": [
       "nyugdij",
@@ -1788,7 +1890,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 23,
+    "top_rank": 25,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1839,7 +1941,7 @@
     "lead_hu": "A Liverpool 1–1-et játszott a Hull City otthonában december 26-án, Szoboszlai Dominik gólpassza után mégsem tudta megőrizni előnyét. A hazaiak egy vitatott jelenet után egyenlítettek, miközben Joe Gomez átmenetileg a pályán kívül volt.",
     "content_hu": "• **Szoboszlai gólpassza** A magyar középpályás szögletéből Alexis Mac Allister fejjel talált be az első félidő hosszabbításában, megszerezve a vezetést a Liverpoolnak.\n\n• **Vitatott jelenet az egyenlítés előtt** A 60. percben Joe Gomez lábát eltalálták egy párharcban. A játékvezető nem ítélt szabadrúgást, majd a védőnek rövid időre el kellett hagynia a pályát; a Hull City ezalatt egyenlített John Egan góljával.\n\n• **Liverpooli panaszok** Andoni Iraola vezetőedző szerint a játékvezető döntése miatt a Liverpool nem kapott szabadrúgást, és átmenetileg emberhátrányba került. A partjelző a gól után elnézést kért.\n\n• **A magyarok szereplése és a végeredmény** Szoboszlai végigjátszotta a mérkőzést, Kerkez Milost a hajrában lecserélték. A Liverpool nem szerzett újabb gólt, így 1–1-es döntetlennel zárult a találkozó.",
     "importance_score": 48.0,
-    "top_rank": 24,
+    "top_rank": 26,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1884,13 +1986,8 @@
     "title_hu": "Nem vitték el az 1,65 milliárdos Ötöslottó-főnyereményt",
     "lead_hu": "Az Ötöslottó december 27-i sorsolásán 1,65 milliárd forint volt a főnyeremény, de nem született telitalálat. A Joker-játékban ugyanakkor egy nyertes 49 174 000 forintot nyert.",
     "content_hu": "• **Elmaradt a telitalálat** A december 27-i, 52. heti Ötöslottó-sorsoláson nem találták el mind az öt számot, ezért az 1,65 milliárd forintos főnyeremény tovább halmozódott.\n\n• **Joker-nyeremény született** A Joker-sorsolás telitalálatos szelvényének tulajdonosa 49 174 000 forintot nyert.\n\n• **Nyolcéves sorozat** A források szerint 2018 és 2025 között egyetlen év decemberi utolsó Ötöslottó-sorsolásán sem volt telitalálat.\n\n• **Ritka az ötös találat** Az Ötöslottón 90 számból kell ötöt kiválasztani; egy alapjáték esetén a telitalálat esélye 1 a 43 949 268-hoz.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": "",
-      "probak": 2
-    },
     "importance_score": 45.0,
-    "top_rank": 25,
+    "top_rank": 27,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1939,7 +2036,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 26,
+    "top_rank": 28,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -1990,7 +2087,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 27,
+    "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2025,7 +2122,7 @@
     "lead_hu": "Szeged és Domaszék között történt a baleset vasárnap délután.",
     "content_hu": "Szeged és Domaszék között történt a baleset vasárnap délután.",
     "importance_score": 43.0,
-    "top_rank": 28,
+    "top_rank": 30,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2070,7 +2167,7 @@
     "lead_hu": "December 27-én kora reggel egy 59 éves férfi jelent meg a Nagyatádi Rendőrkapitányságon, és azt közölte, hogy előző éjjel megölte 81 éves édesanyját. A rendőrség emberölés gyanújával indított eljárást, a férfit őrizetbe vették, és kezdeményezték letartóztatását.",
     "content_hu": "• **December 27-én reggel** egy 59 éves nagyatádi férfi a rendőrségen arról számolt be, hogy az éjszaka megölte 81 éves édesanyját.\n\n• **A helyszíni ellenőrzés** során a járőrök megállapították, hogy a nő halálát idegenkezűség okozta.\n\n• **A nyomozás** emberölés gyanúja miatt folyik. A férfit gyanúsítottként hallgatták ki, őrizetbe vették, és indítványozták a letartóztatását.\n\n• **A körülményeket** szakértők bevonásával vizsgálják.",
     "importance_score": 43.0,
-    "top_rank": 29,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2125,7 +2222,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 30,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2180,7 +2277,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 31,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2223,7 +2320,7 @@
       "wiki_en": "Robert Fico"
     },
     "importance_score": 40.0,
-    "top_rank": 32,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2267,7 +2364,7 @@
       "wiki_en": "United States Air Force"
     },
     "importance_score": 40.0,
-    "top_rank": 33,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2310,7 +2407,7 @@
       "wiki_en": "Danube"
     },
     "importance_score": 40.0,
-    "top_rank": 34,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2353,7 +2450,7 @@
       "wiki_en": "Mike Waltz"
     },
     "importance_score": 40.0,
-    "top_rank": 35,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2404,7 +2501,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 36,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2465,7 +2562,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 37,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2508,7 +2605,7 @@
       "wiki_en": "Manchester United F.C."
     },
     "importance_score": 35.0,
-    "top_rank": 38,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2552,7 +2649,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 39,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2592,7 +2689,7 @@
     "lead_hu": "A szerb hadsereg egy azonosítatlan drónt semmisített meg a bariči Prva Iskra–Namenska gyár körüli tiltott légtérben. A rendőrség a roncsokat keresi, és vizsgálja az eszköz eredetét; a hatóságok nem közöltek kapcsolatot a december 12-i gyári robbanással.",
     "content_hu": "• **A drón lelövése:** A szerb katonák szombat este észlelték az eszközt a gyár biztonsági övezetében, majd lelőtték.\n\n• **A vizsgálat:** A rendőrség a helyszínre vonult, hogy felkutassa a drón maradványait, és megállapítsa, ki irányította, illetve miért lépett be a tiltott légtérbe. Az eszköz típusáról és kezelőjéről egyelőre nincs hivatalos információ.\n\n• **A légtér korlátozása:** A szerb hatóságok december 12-én megtiltották a polgári drónok repülését a Barič környéki területen. Később a médiát és a dróntulajdonosokat is figyelmeztették, hogy az eszközök veszélyeztethetik a mentési munkát.\n\n• **A korábbi robbanás:** A gyárban december 12-én történt robbanás, amelynek halálos áldozatairól eltérő adatokat közöltek: az egyik beszámoló 20, a másik 16 halottról írt. A sérültek száma a közlések szerint megközelítette vagy meghaladta az 1700-at.\n\n• **A lehetséges összefüggés:** A hatóságok nem jelentették be, hogy a most lelőtt drónnak köze lenne a robbanáshoz vagy az ügyben vizsgált szabotázsgyanúhoz.",
     "importance_score": 35.0,
-    "top_rank": 40,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2634,7 +2731,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 41,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2677,7 +2774,7 @@
       "wiki_en": "International Space Station"
     },
     "importance_score": 35.0,
-    "top_rank": 42,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2720,7 +2817,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 43,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2759,7 +2856,7 @@
     "lead_hu": "João Pedro három gólt szerzett a Coventry elleni mérkőzésen, miután hosszabb kihagyás után újra a kezdőcsapatba került. A Chelsea brazil csatárát sérülés miatt a 62. percben le kellett cserélni.",
     "content_hu": "• **Két hónapos kihagyás után tért vissza** João Pedro combsérülése miatt október közepétől nem játszott; hétfőn, az Aston Villa ellen 28 percet kapott.\n\n• **Három gólt szerzett a Coventry ellen** A Chelsea támadója a 7., az 56. és a 62. percben talált be, így mesterhármast ért el.\n\n• **Újabb sérülés miatt cserélték le** João Pedro a 62. perc után nem folytathatta a játékot. A mérkőzésen a Coventry jamaicai játékosa, Ephron Mason-Clark a 76. percben szépített.",
     "importance_score": 35.0,
-    "top_rank": 44,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2802,7 +2899,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 45,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2845,7 +2942,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 46,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2888,7 +2985,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 47,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2931,7 +3028,7 @@
       "wiki_en": "Respect and Freedom Party"
     },
     "importance_score": 33.0,
-    "top_rank": 48,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2974,7 +3071,7 @@
       "wiki_en": "Respect and Freedom Party"
     },
     "importance_score": 33.0,
-    "top_rank": 49,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3009,7 +3106,7 @@
     "lead_hu": "A szegedi Szent István téren olyan cetli került az oszlopra, aminek minden sorát érdemes elolvasni",
     "content_hu": "A szegedi Szent István téren olyan cetli került az oszlopra, aminek minden sorát érdemes elolvasni",
     "importance_score": 33.0,
-    "top_rank": 50,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3059,7 +3156,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 51,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3094,7 +3191,7 @@
     "lead_hu": "A tűzoltók rövid időn belül megfékezték a lángokat....",
     "content_hu": "A tűzoltók rövid időn belül megfékezték a lángokat.",
     "importance_score": 30.0,
-    "top_rank": 52,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3143,7 +3240,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 53,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3187,7 +3284,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 54,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3227,7 +3324,7 @@
     "lead_hu": "A 2026. december 14–20. közötti szennyvízminták alapján országosan emelkedik a koronavírus örökítőanyagának koncentrációja, és az influenza A terjedése is erősödik. A hatósági előrejelzés szerint mindkét fertőzésből több eset várható a következő időszakban.",
     "content_hu": "• **Országos emelkedés** A 51. heti vizsgálatokban a SARS-CoV-2 örökítőanyaga minden vizsgált ellátási terület mintájában kimutatható volt. A koncentráció a legtöbb helyszínen nőtt, a hatóságok további fertőzésszám-emelkedésre számítanak.\n\n• **Erősödő influenza A-jelzés** Az influenza A örökítőanyagának országos szintje emelkedett; az elmúlt két hét során a víruskoncentráció közel a háromszorosára nőtt. Az influenza B esetében stagnálást mértek, ezért ott nem várható a fertőzöttek számának emelkedése.\n\n• **Eltérő helyi adatok** Salgótarjánban a koronavírus-koncentráció a legutóbbi méréskor stagnált, de az előző három hétben az emelkedett kategóriába tartozott. Egerben a SARS-CoV-2 örökítőanyagának szintje továbbra is emelkedett volt.",
     "importance_score": 28.0,
-    "top_rank": 55,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3257,7 +3354,7 @@
     "lead_hu": "Megszűnik a nyugodt időjárás a Kárpát-medencében: a hét során egymást követő frontok hatására az átlagosnál enyhébb, óceáni eredetű levegő áramlik a térségbe, az óév utolsó napjain pedig kifejezetten …",
     "content_hu": "Megszűnik a nyugodt időjárás a Kárpát-medencében: a hét során egymást követő frontok hatására az átlagosnál enyhébb, óceáni eredetű levegő áramlik a térségbe, az óév utolsó napjain pedig kifejezetten esős időre van kilátás – hívta fel a figyelmet Baszkó András Imre meteorológus a HungaroMet Facebook-posztjában.",
     "importance_score": 28.0,
-    "top_rank": 56,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3300,7 +3397,7 @@
       "wiki_en": "Lyukman Adams"
     },
     "importance_score": 28.0,
-    "top_rank": 57,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3343,7 +3440,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 58,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3386,7 +3483,7 @@
       "wiki_en": "Samsung"
     },
     "importance_score": 28.0,
-    "top_rank": 59,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3429,7 +3526,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 60,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3472,7 +3569,7 @@
       "wiki_en": "United States Armed Forces"
     },
     "importance_score": 28.0,
-    "top_rank": 61,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3515,7 +3612,7 @@
       "wiki_en": "Sarajevo"
     },
     "importance_score": 28.0,
-    "top_rank": 62,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3559,7 +3656,7 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 28.0,
-    "top_rank": 63,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3602,7 +3699,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 64,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3641,7 +3738,7 @@
     "lead_hu": "Baba Vangának 2027-re is több jövendölést tulajdonítanak, köztük egy ismeretlen betegség megjelenését és Vlagyimir Putyin távozását. A beszámolók az arany áráról és egy új energiaforrás időzítéséről eltérően írnak.",
     "content_hu": "• **Ismeretlen betegség** A jóslatok szerint egy új kór világszerte elterjedhet, és egyes megbetegedetteknél szokatlan, emberfeletti képességek jelenhetnek meg.\n\n• **Oroszország vezetése** A bolgár jósnőnek tulajdonított egyik előrejelzés szerint Putyin 2027 elején távozhat az orosz államfői posztról; a beszámolók nem nevezik meg az utódját.\n\n• **Eltérő aranyár-jóslatok** Az egyik cikk az arany árának eséséről, a másik 25–40 százalékos drágulásáról számol be, mindkettő pénzügyi zavarokkal kapcsolja össze a változást.\n\n• **Új energiaforrás** A források különbözően jelölik meg az időpontot: az egyik 2027-re teszi az új energiaforrás megjelenését, a másik 2028-ra, előző évi tudományos áttöréssel.",
     "importance_score": 28.0,
-    "top_rank": 65,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3685,7 +3782,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 66,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3728,7 +3825,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 67,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3771,7 +3868,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 68,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3814,7 +3911,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 69,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3854,7 +3951,7 @@
     "lead_hu": "Több ezren tiltakoztak szombaton Tel-Avivban az új izraeli kormány ellen, a demonstráció pedig erőszakba torkollott. A rendőrség tájékoztatása szerint legalább 31 rendőr megsérült, és mintegy száz embert őrizetbe vettek.",
     "content_hu": "• **Tömeges demonstráció** Több ezer ember vonult utcára szombaton Tel-Avivban az új kormány ellen; a megmozduláson Benjamin Netanjahu hívei is részt vettek.\n\n• **Összecsapások és károkozás** A tüntetők egy része rendőrökkel került összetűzésbe, és egy rendőrségi járművet is felgyújtottak.\n\n• **Sérültek és őrizetbe vettek** A rendőrség legalább 31 sérült rendőrről és körülbelül száz őrizetbe vett emberről számolt be.\n\n• **Folytatódó tiltakozások** A Netanjahu támogatói által szervezett demonstrációk közel három hete tartanak.",
     "importance_score": 28.0,
-    "top_rank": 70,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3899,7 +3996,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 28.0,
-    "top_rank": 71,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3942,7 +4039,7 @@
       "wiki_en": "Frumoasa, Harghita"
     },
     "importance_score": 28.0,
-    "top_rank": 72,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3985,7 +4082,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 73,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4028,7 +4125,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 74,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4071,7 +4168,7 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 23.0,
-    "top_rank": 75,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4115,7 +4212,7 @@
       "wiki_en": "Nigeria"
     },
     "importance_score": 23.0,
-    "top_rank": 76,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4158,7 +4255,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 77,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4201,7 +4298,7 @@
       "wiki_en": "János Bóka"
     },
     "importance_score": 23.0,
-    "top_rank": 78,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4244,7 +4341,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 79,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4274,7 +4371,7 @@
     "lead_hu": "Az őshonos fajokra december 31-én déli 12 óráig lehet szavazni. The post Holtversenyben a karikakeszeg és a dunai küllő, de még nevető harmadikként a leánykoncér is beúszhat az élre – talán soha nem v…",
     "content_hu": "Az őshonos fajokra december 31-én déli 12 óráig lehet szavazni. The post Holtversenyben a karikakeszeg és a dunai küllő, de még nevető harmadikként a leánykoncér is beúszhat az élre – talán soha nem volt még ilyen szoros a verseny az év hala címért first appeared on 24.hu.",
     "importance_score": 23.0,
-    "top_rank": 80,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4304,7 +4401,7 @@
     "lead_hu": "A cukorbetegség hazánk egyik leggyakoribb krónikus betegsége, beható ismerete pedig akár életmentő is lehet. The post Kevesen tudják, hogy kettőnél több típusa létezik a cukorbetegségnek first appeare…",
     "content_hu": "A cukorbetegség hazánk egyik leggyakoribb krónikus betegsége, beható ismerete pedig akár életmentő is lehet. The post Kevesen tudják, hogy kettőnél több típusa létezik a cukorbetegségnek first appeared on 24.hu.",
     "importance_score": 23.0,
-    "top_rank": 81,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4347,7 +4444,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 82,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4390,7 +4487,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 23.0,
-    "top_rank": 83,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4433,7 +4530,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 84,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4476,7 +4573,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 85,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4519,7 +4616,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 86,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4562,7 +4659,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 23.0,
-    "top_rank": 87,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4605,7 +4702,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 88,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4648,7 +4745,7 @@
       "wiki_en": "Coinbase"
     },
     "importance_score": 23.0,
-    "top_rank": 89,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4678,7 +4775,7 @@
     "lead_hu": "Bár a webáruházaknak még az ünnepeket megelőző napokban is jelentős volt a forgalmuk, az elmúlt hetek számai már visszaestek, a két ünnep között viszont ismét élénkülés jöhet.",
     "content_hu": "Bár a webáruházaknak még az ünnepeket megelőző napokban is jelentős volt a forgalmuk, az elmúlt hetek számai már visszaestek, a két ünnep között viszont ismét élénkülés jöhet.",
     "importance_score": 23.0,
-    "top_rank": 90,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4721,7 +4818,7 @@
       "wiki_en": "J. K. Rowling"
     },
     "importance_score": 23.0,
-    "top_rank": 91,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4781,7 +4878,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 92,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4811,7 +4908,7 @@
     "lead_hu": "A győri kézilabdaszurkolók összefogtak, de ez aligha lesz elég a csőd elkerüléséhez. December 30-án telt ház előtt rendezik meg a Vác elleni NB I-es bajnokit. A nagy kérdés, hogy kik lesznek ott a pál…",
     "content_hu": "A győri kézilabdaszurkolók összefogtak, de ez aligha lesz elég a csőd elkerüléséhez. December 30-án telt ház előtt rendezik meg a Vác elleni NB I-es bajnokit. A nagy kérdés, hogy kik lesznek ott a pályán?",
     "importance_score": 20.0,
-    "top_rank": 93,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4841,7 +4938,7 @@
     "lead_hu": "A tűzoltók két gázpalackot találtak az épületben.",
     "content_hu": "A tűzoltók két gázpalackot találtak az épületben.",
     "importance_score": 20.0,
-    "top_rank": 94,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4871,7 +4968,7 @@
     "lead_hu": "Lesz zene, a buli, de az irodalmi, kulturális és gyerekprogramok se hiányozhanak.",
     "content_hu": "Lesz zene, a buli, de az irodalmi, kulturális és gyerekprogramok se hiányozhanak.",
     "importance_score": 20.0,
-    "top_rank": 95,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4914,7 +5011,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 96,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4957,7 +5054,7 @@
       "wiki_en": "Dominik Szoboszlai"
     },
     "importance_score": 20.0,
-    "top_rank": 97,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5001,7 +5098,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 98,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5031,7 +5128,7 @@
     "lead_hu": "Godfrey Bitok Stephen 26 éves volt. The post Összeesett edzésen, meghalt a korábbi NB I-es labdarúgó first appeared on 24.hu.",
     "content_hu": "Godfrey Bitok Stephen 26 éves volt. The post Összeesett edzésen, meghalt a korábbi NB I-es labdarúgó first appeared on 24.hu.",
     "importance_score": 20.0,
-    "top_rank": 99,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5074,7 +5171,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 100,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5117,7 +5214,7 @@
       "wiki_en": "Mexico"
     },
     "importance_score": 20.0,
-    "top_rank": 101,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5147,39 +5244,84 @@
     "lead_hu": "Több üzlet bejárati ajtaját is betörték karácsony estéjén Budapest XIII. kerületében.",
     "content_hu": "Több üzlet bejárati ajtaját is betörték karácsony estéjén Budapest XIII. kerületében.",
     "importance_score": 20.0,
-    "top_rank": 102,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_671dba1cc1",
+    "group_id": "group_ebd95152e7",
     "tags": [
       "altalanos"
     ],
     "category": "Általános",
-    "image": "https://cdn.duol.hu/2026/12/RZM5BTG2lHwQZP0WbPOGzm1SxV83N3njOv09FEngp8s/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1kdW9sL2ltYWdlcy8yMDI2LzEyLzI2LzU4OWJmYTM3ZWVjODk5ZWM2MDE5YzIzYWExMDFkMzc5MjgxZTZmMGFkOGUzNmJiNTUyZjhmNjM5MTMzMTZjZTE.jpg",
+    "image": "",
     "is_synthesized": false,
-    "sources_count": 2,
+    "sources_count": 1,
     "sources": [
       {
-        "source": "DUOL (Dunaújváros)",
-        "title": "A dunaújvárosi tűzoltók közül karácsony másnapján ők vigyáznak ránk – köszönet a hősöknek",
-        "link": "https://www.duol.hu/helyi-kozelet/2026/12/dunaujvarosi-tuzoltok-karacsony-masnapja-szolgalat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "SONLINE (Somogy)",
-        "title": "Ők vigyáztak ránk karácsony idején Somogyban",
-        "link": "https://www.sonline.hu/helyi-kozelet/2026/12/ok-vigyaznak-rank-az-unnepek-alatt-somogyban?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+        "source": "ATV",
+        "title": "Innen indult világhódító útjára az egyik legnépszerűbb kocsmasport, de miért így kerültek fel a számok a dartstáblára?",
+        "link": "https://www.atv.hu/kulfold/20261227/darts-vb-nepszeru-kocsmasport/"
       }
     ],
-    "published_at": 1798312317,
-    "title_hu": "A dunaújvárosi tűzoltók közül karácsony másnapján ők vigyáznak ránk – köszönet a hősöknek",
-    "lead_hu": "December 26-án a család helyett az A-csoport van ünnepi szolgálatban.",
-    "content_hu": "December 26-án a család helyett az A-csoport van ünnepi szolgálatban.",
-    "importance_score": 20.0,
-    "top_rank": 103,
+    "published_at": 1798399200,
+    "title_hu": "Innen indult világhódító útjára az egyik legnépszerűbb kocsmasport, de miért így kerültek fel a számok a dartstáblára?",
+    "lead_hu": "Ezekben a hetekben mindenki dobálni akar, a darts története azonban jóval több, mint amit a legtöbben ismernek róla....",
+    "content_hu": "Ezekben a hetekben mindenki dobálni akar, a darts története azonban jóval több, mint amit a legtöbben ismernek róla.",
+    "importance_score": 0.0,
+    "top_rank": null,
     "is_top_hero": false,
-    "is_top_list": true
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_eb32512f1d",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://cdn.magyarnemzet.hu/2026/12/EnWw2Wib9554tAvevz7Lof-WzGGzwMcYN49f2r13bts/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMjcvMTlhYzA2ZWZiNTdlNjQ3ZWVlZmZjMjI0MTViMTFhZDVkODE1YzMyYmFiNDkwYzRjYWZkYjI4OGE2ZWUzOTk1Yw.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Szűcs Gábor: Magyar Péter gyűlöletkeltéssel és politikai leszámolásokkal leplezi a kormányzás kudarcait",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/szucs-gabor-magyar-peter-gyuloletkeltes-politikai-leszamolas-kormanyzas-kudarc?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798399043,
+    "title_hu": "Szűcs Gábor: Magyar Péter gyűlöletkeltéssel és politikai leszámolásokkal leplezi a kormányzás kudarcait",
+    "lead_hu": "A fideszes politikus sorra vette a Tisza-kormány botrányait, az egészségügyi ellátás problémáitól a korrupciógyanús ügyeken át az ellenzéket sújtó intézkedésekig....",
+    "content_hu": "A fideszes politikus sorra vette a Tisza-kormány botrányait, az egészségügyi ellátás problémáitól a korrupciógyanús ügyeken át az ellenzéket sújtó intézkedésekig.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_d218fd37b8",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.beol.hu/2026/12/BkEtpgudegME67iLNxltV0vU_wNwf58857iotXDt70c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzI3L2MyY2U1MzZiNzI3MzNmMGI3OWQxMTI3NDEyMDRiYTMyZTUwOGYwYzRlYWJhZmNjOTM5YjliMzNhOWU5OGM0ZmQ.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BEOL (Békés)",
+        "title": "Szomorú hír és példamutató emberi történet az év utolsó vasárnapján",
+        "link": "https://www.beol.hu/helyi-kozelet/2026/12/hirosszefoglalo-halalos-lakastuz-rendor?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798398900,
+    "title_hu": "Szomorú hír és példamutató emberi történet az év utolsó vasárnapján",
+    "lead_hu": "Halálos lakástűz, változó fogorvosi körzetek és újabb NAV-szabályok a vasárnapi hírösszefoglalóban....",
+    "content_hu": "Halálos lakástűz, változó fogorvosi körzetek és újabb NAV-szabályok a vasárnapi hírösszefoglalóban.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_a0b5c41e32",
@@ -5226,6 +5368,31 @@
     "title_hu": "Márki-Zay Péter meghamisította Várkonyi Andrea Blikknek adott karácsonyi interjúját, feljelentették",
     "lead_hu": "\"Minden eddiginél mélyebbre süllyedt a mai tiszások öt évvel ezelőtti Messiás-jelöltje\" - fogalmazott a történtek kapcsán Mandula Viktor....",
     "content_hu": "\"Minden eddiginél mélyebbre süllyedt a mai tiszások öt évvel ezelőtti Messiás-jelöltje\" - fogalmazott a történtek kapcsán Mandula Viktor.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_42afb13822",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.bama.hu/2026/12/8cu46RhGzin5YaefEB4plB-58kL9lUQn07Iepp-s8jQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW1hL2ltYWdlcy8yMDI2LzEyLzI3LzUyZTQwMTEyNmExYzI4MDAyNzA4NTZkYzNhNTMyM2U3MzkwNzUyNWE3OWJjMzY5OTRmZWIxODFmMWE2ZmUzYjc.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BAMA (Baranya)",
+        "title": "A listavezető ellen zárja az évet az NKA Universitas Pécs",
+        "link": "https://www.bama.hu/helyi-sport/2026/12/a-listavezeto-ellen-zarja-az-evet-az-nka-universitas-pecs?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798398354,
+    "title_hu": "A listavezető ellen zárja az évet az NKA Universitas Pécs",
+    "lead_hu": "Sereghajtóként fogadja az éllovast a baranyai kosárlabdacsapat, ám az ősz végi szoros csaták bizakodásra adhatnak okot....",
+    "content_hu": "Sereghajtóként fogadja az éllovast a baranyai kosárlabdacsapat, ám az ősz végi szoros csaták bizakodásra adhatnak okot.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -5307,6 +5474,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_41e2c5403b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.bama.hu/2026/08/1Cezykyo_fzRCjxa9pWbDNB_nEyQYuCd7uLiLysGGJU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW1hL2ltYWdlcy8yMDI2LzA4LzE0LzlmMjI3ZGYzZjYwOGVhOTQ1MDE3Mjk5MGFiZjMzOWE4ZWQwOWEyNzUzNzkxZDg5NjNjMTdhZDcxYzFlZDY2NWY.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BAMA (Baranya)",
+        "title": "Egy rossz mozdulat is tragédiát okozhat: erre figyelmeztetnek a szilveszteri tűzijátékok előtt",
+        "link": "https://www.bama.hu/helyi-kozelet/2026/12/egy-rossz-mozdulat-is-tragediat-okozhat-erre-figyelmeztetnek-a-szilveszteri-tuzijatekok-elott?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798398052,
+    "title_hu": "Egy rossz mozdulat is tragédiát okozhat: erre figyelmeztetnek a szilveszteri tűzijátékok előtt",
+    "lead_hu": "A tűzijáték komoly veszélyeket rejt....",
+    "content_hu": "A tűzijáték komoly veszélyeket rejt.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_5e1c196570",
     "tags": [
       "altalanos"
@@ -5326,6 +5518,81 @@
     "title_hu": "Kormányváltás után – szebb holnapot vagy megbosszult tegnapot akarnak a magyarok?",
     "lead_hu": "Kormányváltás történt, de vajon egy társadalmi korszak is lezárult?",
     "content_hu": "Kormányváltás történt, de vajon egy társadalmi korszak is lezárult?",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f0abb3ed4e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "FEOL (Fejér)",
+        "title": "Kutyabarát hely és díjnyertes édesség – nagyot ment 2026-ban ez a fehérvári cukrászda",
+        "link": "https://www.feol.hu/helyi-eletstilus/2026/12/damniczki-cukraszda-kutyabarat-hely-szaloncukor-2026?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798398042,
+    "title_hu": "Kutyabarát hely és díjnyertes édesség – nagyot ment 2026-ban ez a fehérvári cukrászda",
+    "lead_hu": "Két rangos díjat is nyert idén a Fejér megyei cukrászda....",
+    "content_hu": "Két rangos díjat is nyert idén a Fejér megyei cukrászda.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_94d4c0ac3b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.sonline.hu/2026/12/YG0Vszu_0zc2iewFn1rpJkw-8KZXvXxPeai7U6PsyBI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zb25saW5lL2ltYWdlcy8yMDI2LzEyLzI3LzI5MGYyMTc2NDgzNGNkODFjOTdlZDU1ZjcwMzgyN2ExNWYyN2NmYTBmMDFkNTAyNmM5N2Q0N2VjYTE0YWQ2YWM.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "SONLINE (Somogy)",
+        "title": "Lángosillat csalogatta az embereket az év utolsó vásárában (GALÉRIA)",
+        "link": "https://www.sonline.hu/helyi-kozelet/2026/12/kaposvari-vasar-retro-kincsek-langos-bonyhadi-edenyek?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798398039,
+    "title_hu": "Lángosillat csalogatta az embereket az év utolsó vásárában (GALÉRIA)",
+    "lead_hu": "A múlt kincsei között barangoltunk, miközben a fokhagymás lángos illata csábított....",
+    "content_hu": "A múlt kincsei között barangoltunk, miközben a fokhagymás lángos illata csábított.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_e059b00d2a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.veol.hu/2026/12/RuM85JR4PiR1ngKpJBaDoxi9NDnkInpgPwyUVTqMO8c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12ZW9sL2ltYWdlcy8yMDI2LzEyLzI2L2I0M2FlNWE0NjI5ZTBiYjU0ZGNhN2YyY2YzMTI3ZGQyODUxMTExMTM1NDJkMGQ2ODAwZjk5NjgxMzg5YTE5MjA.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "VEOL (Veszprém)",
+        "title": "Hány bolt jut tízezer lakosra? Veszprém megye meglepő helyen áll az országos listán",
+        "link": "https://www.veol.hu/helyi-gazdasag/2026/12/veszprem-megye-uzletek-szama-orszagos-rangsor?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798398025,
+    "title_hu": "Hány bolt jut tízezer lakosra? Veszprém megye meglepő helyen áll az országos listán",
+    "lead_hu": "A régióban az élen járunk, de még Budapesttel is tartjuk a lépést....",
+    "content_hu": "A régióban az élen járunk, de még Budapesttel is tartjuk a lépést.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -5376,6 +5643,31 @@
     "title_hu": "Kiderült a felmérés eredménye – visszaszorulóban az inváziós rágcsáló Zalában",
     "lead_hu": "Csökkent a nutriák száma Nyugat-Zalában.",
     "content_hu": "Csökkent a nutriák száma Nyugat-Zalában.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_0e26edaf7f",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.teol.hu/2026/12/JzsFwfvh0FXnIKD3_GNpSyT4O0tdNwkcU1yZAXYIIpo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC10ZW9sL2ltYWdlcy8yMDI2LzEyLzI3LzlhYmFlOTBiNzAyYzEzOGNiZGIyZjQ1ZDkzNDQ3NjRhODY2OTdiNTk4ZTE2OTA5MjIxY2I0NWQyOTJmMDc3NTA.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "TEOL (Tolna)",
+        "title": "Négyfokos vízbe merültek a bátrak, egyre többen csatlakoznak a különös hagyományhoz (GALÉRIA, VIDEÓ)",
+        "link": "https://www.teol.hu/helyi-kozelet/2026/12/merules-csorge-to-halasz-gabor-szekszard?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798398000,
+    "title_hu": "Négyfokos vízbe merültek a bátrak, egyre többen csatlakoznak a különös hagyományhoz (GALÉRIA, VIDEÓ)",
+    "lead_hu": "Egyedül kezdte, mára mozgalom lett belőle...",
+    "content_hu": "Egyedül kezdte, mára mozgalom lett belőle",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -5476,6 +5768,31 @@
     "title_hu": "Miért nem tudnak egyesek bocsánatot kérni, és ez mit árul el róluk?",
     "lead_hu": "Pszichológussal kerestük a válaszokat, miért nehéz belátni, ha nincs igazunk egy vitában – és miért nagyobb kihívás bocsánatot is kérni érte. The post Miért nem tudnak egyesek bocsánatot kérni, és ez …",
     "content_hu": "Pszichológussal kerestük a válaszokat, miért nehéz belátni, ha nincs igazunk egy vitában – és miért nagyobb kihívás bocsánatot is kérni érte. The post Miért nem tudnak egyesek bocsánatot kérni, és ez mit árul el róluk? first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_8cd587053e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.heol.hu/2026/12/vCpqVYg8VZ1rRMERx0HwMOSQLl4ko_ixHLVVV29xMBA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzI3LzM3ZGE1ZGQwMThjY2U2NWI3YzNkM2I0NzUxN2YyNjdjOTQ5YjkwNTExMWZmZTU0MjdhZWNhYWEyNzhmNTU1Zjg.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "Függő van a családban? - sok hozzátartozó rosszul akar segíteni rajta",
+        "link": "https://www.heol.hu/helyi-kozelet/2026/12/kiut-drog-alkohol-fuggoseg-csaladi-segitseg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798397563,
+    "title_hu": "Függő van a családban? - sok hozzátartozó rosszul akar segíteni rajta",
+    "lead_hu": "A szerfüggő családtagért legjobban aggódó hozzátartozó okozhatja akár a legnagyobb bajt...",
+    "content_hu": "A szerfüggő családtagért legjobban aggódó hozzátartozó okozhatja akár a legnagyobb bajt",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -20280,143 +20597,6 @@
     "top_rank": null,
     "is_top_hero": false,
     "is_top_list": false
-  },
-  {
-    "group_id": "group_c186cae880",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.hirtv.hu/2026/12/hTQr6TWVjwrZaNZak6fZlcv4nlk5C8wYirQe9YFeaAk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8yNi80ZWYzYjA1NThmNjE5MmE3ZjVlNzdlMWU2NzdhODY0MWI1MmExNmE2NmJkOTYwNWZjMWEwMGNmYTI4NGM3NmMz.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Hír TV",
-        "title": "Kövér László: Nem elszámoltatás, hanem leszámolás zajlik",
-        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/kover-laszlo-nem-elszamoltatas-hanem-leszamolas-zajlik-2"
-      }
-    ],
-    "published_at": 1798312834,
-    "title_hu": "Kövér László: Nem elszámoltatás, hanem leszámolás zajlik",
-    "lead_hu": "A jövőt illetően a politikus reményét fejezte ki, és hangsúlyozta, hogy Orbán Viktorral együtt továbbra is rendelkezésre állnak, ha szükség van rájuk.",
-    "content_hu": "A jövőt illetően a politikus reményét fejezte ki, és hangsúlyozta, hogy Orbán Viktorral együtt továbbra is rendelkezésre állnak, ha szükség van rájuk.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_c60ca3ab3d",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.vg.hu/2026/07/NPpKPQ2oW32WuLgO2c9-lBfxYjp5axxm6XRKsTbyIc8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzA3LzI1LzcwNjlhYzFjZGFlNjNjYmFiMjBhYTFkNjM4OWYyYzIzMjIxMWY5MjE4MjczN2I5ZTdmOTVhZGI1N2RkYzgxZGU.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Világgazdaság",
-        "title": "Elszabadult a lincselés a Bajcsy-kórházban történt tragédia után – már kivégzésre buzdítanak, közbelépett a Nemzeti Védelmi Szolgálat",
-        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/bajcsy-korhaz-lincseles-a-nemzeti-vedelmi-szolgalat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798312826,
-    "title_hu": "Elszabadult a lincselés a Bajcsy-kórházban történt tragédia után – már kivégzésre buzdítanak, közbelépett a Nemzeti Védelmi Szolgálat",
-    "lead_hu": "A verbális lincselés és uszítás megfékezése össztársadalmi érdek.",
-    "content_hu": "A verbális lincselés és uszítás megfékezése össztársadalmi érdek.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_5563f17a59",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.baon.hu/2026/12/6g30KeXV6pclA-Jx3JoU971oZdtEJAkmwEdADgRoCnM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW9uL2ltYWdlcy8yMDI2LzEyLzI2LzE5NGI2NzE3MjMwMjU0NDIzYTU3ODEyYWI4M2Q2ZTJmYjc5N2Y0MGNmMDdhZDYyODI1ZTNkZjhiYjk1YWRiMzA.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "BAON (Bács-Kiskun)",
-        "title": "Nyolc napig nyitva a szeretet konyhája Kecskeméten, meleg étellel várják a szegényeket + fotók",
-        "link": "https://www.baon.hu/helyi-kozelet/2026/12/jotekonysagi-ebed-kecskemet-szilveszterig?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798312500,
-    "title_hu": "Nyolc napig nyitva a szeretet konyhája Kecskeméten, meleg étellel várják a szegényeket + fotók",
-    "lead_hu": "Az elmúlt három napban délben már sorra érkeztek a rászorulók.",
-    "content_hu": "Az elmúlt három napban délben már sorra érkeztek a rászorulók.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_27b5a41bf1",
-    "tags": [
-      "ukrajna",
-      "oroszorszag",
-      "zelenszkij",
-      "kijev",
-      "tuzszunet"
-    ],
-    "fingerprint": "119d399e1b44de582e953880d13d23ef",
-    "synth_links": [
-      "https://444.hu/2026/12/27/zelenszkij-szerint-oroszorszag-nagyszabasu-tamadasokat-tervez-a-kovetkezo-tuzszunet-elott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "https://index.hu/kulfold/2026/12/26/orosz-ukran-konfliktus-haboru-ukrajna-oroszorszag-tuzszunet/",
-      "https://telex.hu/kulfold/2026/12/27/oroszorszag-ukrajna-kijev-haboru-tuzszunet-energetikai-letesitmeny-tamadas",
-      "https://transtelex.ro/kulfold/2026/12/27/oroszorszag-ukrajna-kijev-haboru-tuzszunet-energetikai-letesitmeny-tamadas",
-      "https://www.vadhajtasok.hu/2026/12/26/a-legmagasabb-szintrol-erkezett-figyelmeztetes-elsopro-csapasra-keszulnek-az-oroszok"
-    ],
-    "category": "Politika",
-    "image": "https://kep.index.hu/1/0/7312/73122/731220/73122043_5385919_4d74940e26be74526c98aa6d55ff7ed1_wm.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Halálos áldozatai is vannak a karácsonyi tűzszünet után indított orosz támadásoknak Ukrajnában",
-        "link": "https://telex.hu/kulfold/2026/12/27/oroszorszag-ukrajna-kijev-haboru-tuzszunet-energetikai-letesitmeny-tamadas"
-      },
-      {
-        "source": "444.hu",
-        "title": "Zelenszkij szerint Oroszország nagyszabású támadásokat tervez a következő tűzszünet előtt",
-        "link": "https://444.hu/2026/12/27/zelenszkij-szerint-oroszorszag-nagyszabasu-tamadasokat-tervez-a-kovetkezo-tuzszunet-elott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Ennyit a fegyvernyugvásról? – Zelenszkij szerint az oroszok újabb nagyszabású támadásokra készülhetnek",
-        "link": "https://index.hu/kulfold/2026/12/26/orosz-ukran-konfliktus-haboru-ukrajna-oroszorszag-tuzszunet/"
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "A legmagasabb szintről érkezett figyelmeztetés: elsöprő csapásra készülnek az oroszok",
-        "link": "https://www.vadhajtasok.hu/2026/12/26/a-legmagasabb-szintrol-erkezett-figyelmeztetes-elsopro-csapasra-keszulnek-az-oroszok"
-      },
-      {
-        "source": "Transtelex",
-        "title": "Halálos áldozatai is vannak a karácsonyi tűzszünet után indított orosz támadásoknak Ukrajnában",
-        "link": "https://transtelex.ro/kulfold/2026/12/27/oroszorszag-ukrajna-kijev-haboru-tuzszunet-energetikai-letesitmeny-tamadas"
-      }
-    ],
-    "published_at": 1798371524,
-    "title_hu": "A karácsonyi tűzszünet után újabb orosz támadások érték Ukrajnát",
-    "lead_hu": "A 48 órás, amerikai közvetítéssel létrejött karácsonyi tűzszünet december 26-i lejárta után orosz rakéták és drónok csaptak le ukrajnai célpontokra. Volodimir Zelenszkij szerint Moszkva a fegyvernyugvás idején saját pozícióit erősítette, és újabb nagyszabású támadásra készülhet.",
-    "content_hu": "• **A tűzszünet után** December 26-án, a 48 órás karácsonyi fegyvernyugvás lejárta után orosz támadás érte Kijevet és energetikai létesítményeket. Zelenszkij közlése szerint az orosz hadsereg észak-koreai gyártmányú ballisztikus rakétákat is bevetett.\n\n• **Kijevi károk és áldozatok** A fővárost ért csapásban egy ember meghalt, tizenhárman megsérültek; lakóépületek és egy oktatási intézmény is megrongálódott. Egyes városrészekben az áram- és vízellátás is akadozott, az áramszolgáltatás helyreállításán a DTEK dolgozott, különösen a Dnyeper keleti partján.\n\n• **Támadások más térségekben** Zaporizzsja megyében halálos áldozatokról számoltak be, drónok egy autót és egy kilencemeletes lakóházat is eltaláltak; az épületben tűz keletkezett. Zsitomir megyében polgári infrastruktúra sérült, Donyeck és Herszon megyéből is jelentettek áldozatokat.\n\n• **Figyelmeztetés és helyreállítás** Zelenszkij szerint Moszkva a 48 órás tűzszünetet saját pozícióinak megerősítésére használta, és az év utolsó napjaira újabb nagyszabású csapásra készülhet. Az elnök a helyreállítási munkák mielőbbi elvégzésére utasította a hatóságokat.",
-    "kep_kereses": {
-      "wiki": "Volodimir Zelenszkij",
-      "wiki_en": "Volodymyr Zelenskyy"
-    },
-    "importance_score": 53.0,
-    "top_rank": 104,
-    "is_top_hero": false,
-    "is_top_list": true
   },
   {
     "group_id": "group_da8faa4fb7",
