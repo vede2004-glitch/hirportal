@@ -5,23 +5,32 @@
       "szerbia",
       "elnokvalasztas",
       "radomir-saicic",
-      "sns",
+      "egyetemista-lista",
       "reszvetel"
     ],
-    "fingerprint": "77b0fe01e356cc6756eb16c827d62b91",
+    "fingerprint": "82a8cb387238c2cc5a39b51771fc95b0",
     "synth_links": [
       "https://24.hu/kulfold/2026/12/27/szerb-elnokvalasztas-reszvetel/",
       "https://24.hu/kulfold/2026/12/27/szerbia-elnokvalasztas-allamfo-vucic-elszamoltatas/",
+      "https://24.hu/kulfold/2026/12/27/szerbiai-valasztas-koztarsasagi-elnok-radomir-saicic/",
       "https://444.hu/2026/12/27/senkit-se-erdekelt-az-elnokvalasztas-elso-forduloja-szerbiaban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
       "https://hang.hu/kulfold/ujra-diadalmaskodhatnak-a-szerb-egyetemistak-194950",
       "https://hirtv.origo.hu/ahirtvhirei/2026/12/elnokvalasztas-szerbiaban-harom-jelolt",
       "https://hvg.hu/vilag/20261227_alacsony-a-reszvetel-a-szerbiai-elnokvalasztason",
       "https://hvg.hu/vilag/20261227_az-utobbi-ket-evtized-legalacsonyabb-reszvetelet-hozhatja-a-szerbiai-elnokvalasztas",
+      "https://hvg.hu/vilag/20261227_hatalmas-tobbseggel-nyerte-az-egyetemista-mozgalom-jelolte-radomir-szaicsics-a-szerbiai-elnokvalasztast",
+      "https://hvg.hu/vilag/20261227_radomir-szaicsics-megtartotta-gyozelmi-beszedet",
       "https://hvg.hu/vilag/20261227_szerbia-elnokvalasztas-bogoljub-karic-ivica-dacic-radomir-saicic",
+      "https://index.hu/kulfold/2026/12/27/szerbia-elnokvalasztas-alekszandar-vucsics-radomir-szaicsics/",
       "https://index.hu/kulfold/2026/12/27/szerbia-elnokvalasztas-bogoljub-karic-ivica-dacsics-radomir-saicsics/",
       "https://magyarnemzet.hu/kulfold/2026/12/harman-maradtak-a-szavazolapon-ma-dontenek-szerbia-uj-elnokerol?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://magyarnemzet.hu/kulfold/2026/12/radomir-saicsics-egyetemista-lista-szerb-elnokvalasztas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
       "https://maszol.ro/kulfold/Elnokvalasztast-tartanak-vasarnap-Szerbiaban",
+      "https://telex.hu/kulfold/2026/12/27/szerbia-elnokvalasztas-radomir-saicic",
+      "https://telex.hu/kulfold/2026/12/27/szerbia-elnokvalasztas-radomir-saicic-egyetemista-lista-soskic-vucic",
+      "https://www.portfolio.hu/gazdasag/20261227/foldindulasszeru-gyozelem-magyarorszag-szomszedjaban-megvan-ki-lephet-aleksandar-vucic-helyere-885825",
       "https://www.portfolio.hu/gazdasag/20261227/megjottek-a-hivatalos-adatok-konganak-az-uressegtol-a-szavazokorok-deli-szomszedunknal-delig-a-valasztok-alig-tobb-mint-tizede-ment-el-885801",
+      "https://www.vadhajtasok.hu/2026/12/27/bejott-az-ellenzek-huzasa-tomegek-bojkottaltak-a-szerb-elnokvalasztast",
       "https://www.vadhajtasok.hu/2026/12/27/ket-honappal-alekszandar-vucsics-bukasa-utan-uj-elnokot-valaszt-szerbia",
       "https://www.vg.hu/kozelet/2026/12/szerbia-elnokvalssztas-vucic-saicic-2026?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
       "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/szerb-valasztas-elnok-szavazas-urna-alacsony-reszvetel?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
@@ -30,7 +39,7 @@
     "image": "https://s.24.hu/app/uploads/2026/12/central-1146943406-e1798351079307-1024x577.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 14,
+    "sources_count": 20,
     "sources": [
       {
         "source": "Vadhajtások",
@@ -101,13 +110,48 @@
         "source": "444.hu",
         "title": "Senkit se érdekelt az elnökválasztás első fordulója Szerbiában",
         "link": "https://444.hu/2026/12/27/senkit-se-erdekelt-az-elnokvalasztas-elso-forduloja-szerbiaban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      },
+      {
+        "source": "HVG - Világ",
+        "title": "Radomir Szaicsics megtartotta győzelmi beszédét",
+        "link": "https://hvg.hu/vilag/20261227_radomir-szaicsics-megtartotta-gyozelmi-beszedet"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Földindulásszerű győzelem Magyarország szomszédjában - Megvan, ki léphet Aleksandar Vučić helyére",
+        "link": "https://www.portfolio.hu/gazdasag/20261227/foldindulasszeru-gyozelem-magyarorszag-szomszedjaban-megvan-ki-lephet-aleksandar-vucic-helyere-885825"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Lezárult az elnökválasztás Szerbiában",
+        "link": "https://24.hu/kulfold/2026/12/27/szerbiai-valasztas-koztarsasagi-elnok-radomir-saicic/"
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Radomir Saicsics, az Egyetemista Lista jelöltje nyerte a szerb elnökválasztást",
+        "link": "https://www.vadhajtasok.hu/2026/12/27/bejott-az-ellenzek-huzasa-tomegek-bojkottaltak-a-szerb-elnokvalasztast"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Szerb elnökválasztás: 84 százalékot vitt az Egyetemista Lista jelöltje, Radomir Saičić Szerbia új elnöke",
+        "link": "https://telex.hu/kulfold/2026/12/27/szerbia-elnokvalasztas-radomir-saicic"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Elsöprő győzelmet arattak a szerb egyetemisták: kémiaprofesszor váltja Alekszandar Vucsicsot az elnöki székben",
+        "link": "https://index.hu/kulfold/2026/12/27/szerbia-elnokvalasztas-alekszandar-vucsics-radomir-szaicsics/"
       }
     ],
-    "published_at": 1798401720,
-    "title_hu": "Történelmi mélypontra süllyedhetett a szerb elnökválasztás részvétele",
-    "lead_hu": "Vasárnap este nyolckor bezártak a szerbiai szavazóhelyiségek. A hivatalos adatok szerint 18 óráig a választók 30,17 százaléka voksolt, a Crta pedig 19 órára 31,8 százalékos részvételt becsült; ez elmarad a 2003-as, 38,8 százalékos korábbi minimumtól.",
-    "content_hu": "• **A szavazóhelyiségek este nyolckor zártak be** A köztársasági választási bizottság 18 órakor 30,17 százalékos részvételt közölt. A Crta civil szervezet 19 órára 31,8 százalékot becsült.\n\n• **A mostani voksolás új részvételi mélypontot hozhat** A 2003-as elnökválasztáson a jogosultak 38,8 százaléka szavazott, míg a 2008-as második fordulóban 68,1 százalékot mértek. A legutóbbi, 2022-es államfőválasztáson 58,4 százalékos volt az arány.\n\n• **A részvétel napközben is jelentősen elmaradt a korábbi választásokétól** Délután 16 órakor 24,98, 14 órakor 19,25 százalékos részvételt mértek; 12 óráig az arány alig haladta meg a 12 százalékot. Négy évvel korábban délután négykor 41,56 százalék voksolt, az október 25-i parlamenti választáson pedig már 14 órakor 46,53 százalékot regisztráltak.\n\n• **A névjegyzék mérete is befolyásolhatja a hivatalos arányt** A szerb választói nyilvántartásban mintegy 880 ezerrel több személy szerepel, mint ahány nagykorú lakosa van az országnak. Emiatt a közzétett részvételi adat alacsonyabb lehet az országban ténylegesen élő választásra jogosultak körében mért aránynál.\n\n• **A Vajdaságban 29,72 százalékos volt a részvétel 18 óráig** Szabadkán 24,92, Újvidéken 35,6 százalékot mértek. A délnyugat-szerbiai Novi Pazarban, Sjenicában és Tutinban 14 százalék alatt maradt a részvétel.\n\n• **Az SNS távol maradt a választástól és bojkottot kért** A Szerb Haladó Párt nem nevezett saját jelöltet, támogatóit pedig a távolmaradásra biztatta. A párt októberben elveszítette a parlamenti választást, miután az Egyetemista Lista abszolút többséget szerzett a belgrádi törvényhozásban.\n\n• **Három jelölt közül választhattak a szavazók** A mintegy 6,4 millió jogosult Radomir Saičić akadémikusra, Ivica Dačićra, a Szerbiai Szocialista Párt vezetőjére, illetve Bogoljub Karić üzletemberre szavazhatott. Az előzetes várakozások Saičićot tartották a legesélyesebbnek.\n\n• **Vučić lemondása után írták ki az elnökválasztást** Aleksandar Vučić szeptemberben távozott az államfői tisztségből. Az alacsony részvétel nem érvényteleníti a választást, mert a korábbi, 50 százalékos részvételi feltételt 2004-ben megszüntették.\n\n• **A megfigyelők főként eljárási szabálytalanságokról számoltak be** A CRTA tájékoztatása szerint az észlelt problémák jellemzően az eljárás lebonyolításához kapcsolódtak, súlyos rendellenességet nem jeleztek.",
-    "importance_score": 155.0,
+    "published_at": 1798405269,
+    "title_hu": "Radomir Saičić nyerte a szerb elnökválasztást, rekordalacsony részvétel mellett",
+    "lead_hu": "A CRTA előzetes becslése szerint Radomir Saičić a szavazatok mintegy 84 százalékával nyerte meg a december 27-i szerb elnökválasztást. A részvétel 33,2 százalék körül alakult, ami a XXI. század szerbiai elnökválasztásainak eddigi legalacsonyabb értéke.",
+    "content_hu": "• **Este nyolckor zártak az urnák** A szerb választási bizottság 18 óráig 30,17 százalékos részvételt jelzett. A CRTA becslése a választás lezárulta után 33,2 százalékos arányt mutatott, ami hozzávetőleg 2,14 millió szavazót jelentett a 6,45 milliós névjegyzékből.\n\n• **Saičić nagy fölénnyel győzött** A CRTA előzetes eredménybecslése a voksok 83,7, illetve 83,8 százalékát tulajdonította Radomir Saičićnak; a Telex által közölt becslés szerint mintegy 1,8 millió szavazatot szerzett. Ivica Dačić 9,2, Bogoljub Karić pedig 4,1 százalékot kapott. A hivatalos végeredményre még várni kellett.\n\n• **A részvétel új mélypontot jelenthet** A 33,2 százalékos becslés elmarad a korábbi, 2003-as 38,8 százalékos minimumtól. A 2008-as második fordulóban 68,1, a 2022-es elnökválasztáson pedig 58,4 százalékos részvételt regisztráltak. A CRTA becslése ötszáz, véletlenszerűen kiválasztott szavazóhelyiség adataira épült.\n\n• **Napközben is alacsony volt a voksolási kedv** Délután 16 órakor 24,98, 14 órakor 19,25 százalékos részvételt mértek, 12 óráig pedig alig haladta meg a 12 százalékot az arány. A CRTA 19 órára 31,8 százalékos részvételt becsült. Összehasonlításként négy évvel korábban 16 óráig 41,56 százalék szavazott, az októberi parlamenti választáson pedig már 14 órakor 46,53 százalékot mértek.\n\n• **A bojkott is hozzájárulhatott a távolmaradáshoz** Aleksandar Vučić pártja, a Szerb Haladó Párt nem indított jelöltet, és híveit a választástól való távolmaradásra kérte. A CRTA szerint az alacsony részvételhez több körülmény együttesen vezetett, köztük a bojkott.\n\n• **A névjegyzék pontatlansága torzíthatja a részvételi arányt** A nyilvántartásban mintegy 880 ezerrel több választó szerepel, mint ahány nagykorú lakosa van Szerbiának. Emiatt a hivatalos százalékos adat alacsonyabb lehet az országban életvitelszerűen élő választásra jogosultak körében mért tényleges aránynál.\n\n• **A Vajdaságban 29,72 százalék voksolt 18 óráig** Szabadkán 24,92, Újvidéken 35,6 százalékos részvételt közöltek. Délnyugat-Szerbiában, Novi Pazarban, Sjenicában és Tutinban 14 százalék alatt maradt az arány.\n\n• **Három jelölt közül választhattak a szavazók** A mintegy 6,4 millió választásra jogosult Radomir Saičić kémiaprofesszorra, Ivica Dačićra, a Szerbiai Szocialista Párt vezetőjére, valamint Bogoljub Karić üzletemberre adhatta le voksát. Saičićot az előzetes várakozások is a legesélyesebbnek tartották.\n\n• **Saičić párbeszédet és önálló döntéshozatalt ígért** Győzelmi beszédében a nemzetközi szereplőkkel való együttműködésről és a szomszédos országokkal folytatandó tárgyalásokról beszélt. Azt is jelezte, hogy Szerbia saját állampolgárainak érdekei alapján hozná meg döntéseit, és védelmezné az országban élő közösségek jogait és kultúráját. Kiemelte a parlament szerepét és a tisztségviselők felelősségét is.\n\n• **Vučić gratulált a győztesnek** A korábbi elnök az eredmények után üdvözölte Saičić sikerét, és a 2022-es választásra utalva azt mondta, akkor egyedül több szavazatot kapott, mint most a három jelölt együtt, az érvénytelen voksokat is számítva.\n\n• **A kampányt egy halálos robbanás miatt félbeszakították** A baricsi lőszergyárban december 12-én történt robbanássorozat húsz ember halálát okozta. Saičić a tragédia után a károsultak megsegítésére hivatkozva a kampány megszakításáról beszélt.\n\n• **Vučić lemondása miatt tartottak előrehozott elnökválasztást** A korábbi államfő szeptemberben távozott tisztségéből, majd az októberi parlamenti választáson miniszterelnöki szerepre törekedett. A Szerb Haladó Párt tizennégy év kormányzás után elveszítette a választást; a győztes Egyetemista Lista önállóan alakíthatott kormányt.\n\n• **Az alacsony részvétel nem érvényteleníti a voksolást** A korábbi, 50 százalékos részvételi küszöböt 2004-ben eltörölték, így a választás érvényessége nem függött attól, hányan járultak az urnákhoz.\n\n• **A megfigyelők főként eljárási problémákat jeleztek** A CRTA beszámolója szerint az észlelt kifogások jellemzően a szavazás lebonyolításához kapcsolódtak, súlyos rendellenességről nem számoltak be.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": "",
+      "probak": 1
+    },
+    "importance_score": 215.0,
     "top_rank": 1,
     "is_top_hero": true,
     "is_top_list": true
@@ -440,7 +484,7 @@
     "title_hu": "Ittasan, sérült autóval haladt szembe a forgalommal az M6-oson",
     "lead_hu": "Egy 60 éves pécsi férfi kilométereken át a menetiránnyal szemben vezetett az M6-os autópályán, Dunaszentgyörgy térségében. A rendőrök a pihenőnél találtak rá: autójának bal eleje sérült volt, bal első kerekéről hiányzott a gumiabroncs.",
     "content_hu": "• **A rendőrség értesítése** Az autópálya üzemmérnökségének egyik munkatársa jelentette, hogy a Pécs felé vezető oldalon, Dunaszentgyörgy közelében egy autó a forgalommal szemben halad. A sofőr később betért a dunaszentgyörgyi pihenőbe, és ott megállt.\n\n• **A sofőr állapota** A kiérkező rendőrök a járműben találták a 60 éves pécsi férfit, aki erősen ittas volt, és nem tudott kiszállni. Nem emlékezett arra, hol és mikor sérült meg az autó, mikor veszett le a gumiabroncs, illetve hol hajtott fel az autópályára.\n\n• **A sérült jármű** A kocsi bal első részén sérülés volt, a bal első kerékről pedig hiányzott a gumi, így a férfi a felnin haladt. Az autóban egy üres vodkásüveget is találtak.\n\n• **Rendőrségi intézkedés** Az alkoholszonda magas értéket jelzett, ezért a férfit további mintavételre előállították, vezetői engedélyét pedig bevonták. Ittas járművezetés gyanúja miatt büntetőeljárás indult; a hatóságok vizsgálják, mekkora veszélyt jelentett a többi közlekedőre.\n\n• **A rendőrség figyelmeztetése** A hatóság arra hívta fel a figyelmet, hogy az ittas vezetés különösen veszélyes az autópályán, ahol a szemből érkező járműre a nagy sebesség miatt nehéz időben felkészülni.",
-    "importance_score": 123.0,
+    "importance_score": 120.0,
     "top_rank": 4,
     "is_top_hero": false,
     "is_top_list": true
@@ -2076,17 +2120,27 @@
   {
     "group_id": "group_4dfd46bbf0",
     "tags": [
-      "altalanos"
+      "darts",
+      "darts-vb",
+      "martin-schindler",
+      "krzysztof-ratajski"
     ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
+    "fingerprint": "73e94f65cd887ea4286d9e9983d6b97c",
+    "synth_links": [
+      "https://444.hu/2026/12/27/martin-schindler-megdobta-a-9-nyilast-a-darts-vb-n?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "https://index.hu/sport/2026/12/27/pdc-dartsvilagbajnoksag-2027-martin-schindler-kilencnyilas-video/",
+      "https://www.kisalfold.hu/helyi-sport/2026/12/darts-vb-kilencnyilas-martin-schindler?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Sport",
+    "image": "https://cdn.kisalfold.hu/2026/12/JiyzWajBCUGT9ofMZTsC2kvivlyrOYwbF3-FuXIanXc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMjcvY2JlNDVkNzI5OWFlMGIwNzhmOGFhYjYwZjVhNGUzNDU5NTFkZTJlNzAxMTVmYjJkOTk0ZjFmNDc1NmI0NjVmZg.jpg",
+    "is_synthesized": true,
+    "rejected": false,
     "sources_count": 3,
     "sources": [
       {
-        "source": "Index - Címlap",
-        "title": "Schindler is felkerült a listára: két év után először van kilencnyilas a vb-n – videó!",
-        "link": "https://index.hu/sport/2026/12/27/pdc-dartsvilagbajnoksag-2027-martin-schindler-kilencnyilas-video/"
+        "source": "Kisalföld (Győr)",
+        "title": "Megvan a darts-vb első kilenc nyilasa!",
+        "link": "https://www.kisalfold.hu/helyi-sport/2026/12/darts-vb-kilencnyilas-martin-schindler?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
       },
       {
         "source": "444.hu",
@@ -2094,15 +2148,20 @@
         "link": "https://444.hu/2026/12/27/martin-schindler-megdobta-a-9-nyilast-a-darts-vb-n?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
       },
       {
-        "source": "Kisalföld (Győr)",
-        "title": "Megvan a darts-vb első kilenc nyilasa!",
-        "link": "https://www.kisalfold.hu/helyi-sport/2026/12/darts-vb-kilencnyilas-martin-schindler?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+        "source": "Index - Címlap",
+        "title": "Schindler is felkerült a listára: két év után először van kilencnyilas a vb-n – videó!",
+        "link": "https://index.hu/sport/2026/12/27/pdc-dartsvilagbajnoksag-2027-martin-schindler-kilencnyilas-video/"
       }
     ],
-    "published_at": 1798403880,
-    "title_hu": "Schindler is felkerült a listára: két év után először van kilencnyilas a vb-n – videó!",
-    "lead_hu": "A 17. tökéletes leg a világbajnokságok történetében....",
-    "content_hu": "A 17. tökéletes leg a világbajnokságok történetében.",
+    "published_at": 1798405336,
+    "title_hu": "Martin Schindler dobta a darts-vb első kilencnyilasát",
+    "lead_hu": "Martin Schindler kilenc tökéletes nyíllal zárt le egy leget Krzysztof Ratajski ellen a 2026/27-es darts-világbajnokságon. A német 4–2-re nyerte meg a mérkőzést, és bejutott a következő fordulóba.",
+    "content_hu": "• **Megszületett a torna első kilencnyilasa:** Martin Schindler a lengyel Krzysztof Ratajski elleni mérkőzés harmadik szettjében dobott tökéletes leget. Ez volt a világbajnokságok történetének 17. kilencnyilasa.\n\n• **Schindler 4–2-re győzött:** A német a mérkőzés végén 144 pontról szállt ki, ezzel biztosította továbbjutását.\n\n• **Ratajski magas átlagot ért el:** A lengyel játékos 101,96-os átlaggal zárt, míg Schindler átlaga 98,98 volt.\n\n• **Két év után született újabb kilencnyilas:** A világbajnokságon a mostani volt az első ilyen tökéletes leg több mint két év elteltével.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": "Martin Schindler",
+      "probak": 1
+    },
     "importance_score": 45.0,
     "top_rank": 28,
     "is_top_hero": false,
@@ -2264,36 +2323,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_12df0cae11",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-518592552-orszaghaz-parlament-budapest-magyarorszag-varoskep-epulet-epiteszet-859730.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Tisza-kormány: a tervezettnél lassabban halad a törvényhozás, de az év végén sem pihen a kormány",
-        "link": "https://www.portfolio.hu/gazdasag/20261227/tisza-kormany-a-tervezettnel-lassabban-halad-a-torvenyhozas-de-az-ev-vegen-sem-pihen-a-kormany-885761"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Tisza-kormány: a tervezettnél lassabban halad a törvénykezés, de az év végén sem pihen a kormány",
-        "link": "https://www.portfolio.hu/gazdasag/20261227/tisza-kormany-a-tervezettnel-lassabban-halad-a-torvenykezes-de-az-ev-vegen-sem-pihen-a-kormany-885761"
-      }
-    ],
-    "published_at": 1798395780,
-    "title_hu": "Tisza-kormány: a tervezettnél lassabban halad a törvényhozás, de az év végén sem pihen a kormány",
-    "lead_hu": "Jönnek az év utolsó napjai, ez azonban nem jelenti azt, hogy politikai uborkaszezon lenne. A friss adatok szerint ősszel a tervezettnél lassabban haladt a kormány törvénykezése. Lassan már a 2027-es é…",
-    "content_hu": "Jönnek az év utolsó napjai, ez azonban nem jelenti azt, hogy politikai uborkaszezon lenne. A friss adatok szerint ősszel a tervezettnél lassabban haladt a kormány törvénykezése. Lassan már a 2027-es év előkészítése kezdődik meg, jövőre újabb fontos feladatok várnak a kormányra.",
-    "importance_score": 40.0,
-    "top_rank": 32,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_ca5df5748e",
     "tags": [
       "hosszu-hetvege",
@@ -2344,7 +2373,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 33,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2379,7 +2408,7 @@
     "lead_hu": "Szeged és Domaszék között történt a baleset vasárnap délután.",
     "content_hu": "Szeged és Domaszék között történt a baleset vasárnap délután.",
     "importance_score": 38.0,
-    "top_rank": 34,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2424,7 +2453,93 @@
     "lead_hu": "December 27-én kora reggel egy 59 éves férfi jelent meg a Nagyatádi Rendőrkapitányságon, és azt közölte, hogy előző éjjel megölte 81 éves édesanyját. A rendőrség emberölés gyanújával indított eljárást, a férfit őrizetbe vették, és kezdeményezték letartóztatását.",
     "content_hu": "• **December 27-én reggel** egy 59 éves nagyatádi férfi a rendőrségen arról számolt be, hogy az éjszaka megölte 81 éves édesanyját.\n\n• **A helyszíni ellenőrzés** során a járőrök megállapították, hogy a nő halálát idegenkezűség okozta.\n\n• **A nyomozás** emberölés gyanúja miatt folyik. A férfit gyanúsítottként hallgatták ki, őrizetbe vették, és indítványozták a letartóztatását.\n\n• **A körülményeket** szakértők bevonásával vizsgálják.",
     "importance_score": 38.0,
+    "top_rank": 34,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_7779a52949",
+    "tags": [
+      "paks-ii",
+      "paksi-atomeromu",
+      "duna",
+      "atomenergia"
+    ],
+    "fingerprint": "f068fe4fd6393f5dd6aaeb6dd04dd939",
+    "synth_links": [
+      "https://24.hu/belfold/2026/12/27/paks-ii-hatosagi-eljaras-alacsony-dunai-vizallas/",
+      "https://hang.hu/belfold/paks-ii-ugyeben-is-hatosagi-eljaras-indult-a-nyari-alacsony-dunai-vizallas-miatt-194937"
+    ],
+    "category": "Gazdaság",
+    "image": "https://s.24.hu/app/uploads/2026/12/central-0897402863-e1798401832604-1024x577.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Hatósági eljárás indult Paks II. ügyében a Duna vízállása miatt",
+        "link": "https://24.hu/belfold/2026/12/27/paks-ii-hatosagi-eljaras-alacsony-dunai-vizallas/"
+      },
+      {
+        "source": "Magyar Hang",
+        "title": "Paks II. ügyében is hatósági eljárás indult a nyári alacsony dunai vízállás miatt",
+        "link": "https://hang.hu/belfold/paks-ii-ugyeben-is-hatosagi-eljaras-indult-a-nyari-alacsony-dunai-vizallas-miatt-194937"
+      }
+    ],
+    "published_at": 1798402477,
+    "title_hu": "Hatósági vizsgálat indult a paksi erőművek dunai hűtése miatt",
+    "lead_hu": "Az Országos Atomenergia Hivatal a nyári alacsony vízállás miatt eljárást indított a működő paksi atomerőmű és a Paks II. beruházás ügyében. A vizsgálat azt értékeli, hogyan befolyásolhatják a vízállási és vízhozamviszonyok az erőművek működését és a tervezési alapokat.",
+    "content_hu": "• **Eljárások indultak** Az Országos Atomenergia Hivatal hivatalból vizsgálja a jelenleg működő paksi atomerőművet és az épülő Paks II.-t a nyári rendkívül alacsony dunai vízállás miatt.\n\n• **Korlátozott teljesítmény** A nyári vízszintcsökkenés miatt a működő erőmű blokkjainak teljesítményét korlátozni kellett. Az OAH tájékoztatása szerint az akkori helyzet nem veszélyeztette a nukleáris biztonságot.\n\n• **A vizsgálat tárgya** A hivatal az engedélyesek elemzéseit értékeli, különös tekintettel arra, hogy az alacsony vízállás és vízhozam miként hat a normál működésre, illetve a tervezéskor figyelembe vett adatokra.\n\n• **Ellátásbiztonsági kockázat** A Gazdasági és Energetikai Minisztérium szerint bizonyos körülmények között a Duna a jelenlegi erőmű hűtéséhez sem biztosít elegendő vizet, a régi és az új blokkok egyidejű működése pedig kockázatot jelenthet az ellátás biztonságára.",
+    "kep_kereses": {
+      "wiki": "Paks II.",
+      "wiki_en": "Paks II Nuclear Power Plant"
+    },
+    "importance_score": 35.0,
     "top_rank": 35,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_f5a73384ae",
+    "tags": [
+      "duna",
+      "arhullam",
+      "budapest",
+      "vizvisszatartas"
+    ],
+    "fingerprint": "7ac50ecd659b5874b27326c6bf1e956d",
+    "synth_links": [
+      "https://www.portfolio.hu/gazdasag/20261227/nagy-fordulat-a-dunan-par-nap-alatt-egyhavi-eso-hullott-a-szomszedban-megindult-az-arhullam-885823",
+      "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/duna-vizszint-budapest-arhullam-eso?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Általános",
+    "image": "https://pcdn.hu/articles/images-xl/d/u/n/duna-budapest-879969.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Világgazdaság",
+        "title": "Jön az árhullám: hatalmasat emelkedik a Duna vízszintje Budapesten – pár nap alatt egyhavi eső zúdult a szomszédunkra",
+        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/duna-vizszint-budapest-arhullam-eso?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Nagy fordulat a Dunán: pár nap alatt egyhavi eső hullott a szomszédban, megindult az árhullám",
+        "link": "https://www.portfolio.hu/gazdasag/20261227/nagy-fordulat-a-dunan-par-nap-alatt-egyhavi-eso-hullott-a-szomszedban-megindult-az-arhullam-885823"
+      }
+    ],
+    "published_at": 1798402383,
+    "title_hu": "Árhullám érte el Budapestet, kedden tetőzhet a Duna",
+    "lead_hu": "Az ausztriai vízgyűjtőn néhány nap alatt egy hónapnyi csapadék hullott, ennek hatására emelkedni kezdett a Duna vízszintje. Budapesten kedd reggel 440 centiméter körüli tetőzést várnak, de a folyó várhatóan a medrében marad.",
+    "content_hu": "• **Budapesti vízállás** A Duna szintje a főváros térségében már több mint másfél métert emelkedett; vasárnap délelőtt 350 centimétert mértek. Az előrejelzés szerint kedden reggel nagyjából 440 centiméteren tetőzhet, majd szerdától apadás indulhat.\n\n• **A csapadék és az árhullám** Az ausztriai vízgyűjtő területre karácsony környékén néhány nap alatt egyhavi csapadéknak megfelelő mennyiség érkezett. Ausztriában, Bajorországban és a Duna magyarországi felső szakaszán már apad a folyó, a Dunakanyarban és Budapesten viszont még árad.\n\n• **Várható következmények** A következő hat napban nem számítanak jelentős csapadékra a vízgyűjtőn. A jelenlegi előrejelzés alapján Budapesten nem lesz szükség árvízvédelmi intézkedésre vagy rakpartlezárásra.\n\n• **Vízvisszatartás** A Tiszán is emelkedik a vízszint, ezért ahol lehet, visszatartják a vizet. A cigándi tározónál karácsony első napján megnyitott zsilipek várhatóan december 30-ig maradnak nyitva; az intézkedéssel mintegy 1,5 millió köbméter víz juthat vissza a tájba.",
+    "kep_kereses": {
+      "wiki": "Duna",
+      "wiki_en": "Danube"
+    },
+    "importance_score": 35.0,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2467,7 +2582,7 @@
       "wiki_en": "Iran"
     },
     "importance_score": 35.0,
-    "top_rank": 36,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2528,7 +2643,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 37,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2570,36 +2685,6 @@
       "wiki": "Manchester United FC",
       "wiki_en": "Manchester United F.C."
     },
-    "importance_score": 35.0,
-    "top_rank": 38,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_f5a73384ae",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/d/u/n/duna-budapest-879969.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Nagy fordulat a Dunán: pár nap alatt egyhavi eső hullott a szomszédban, megindult az árhullám",
-        "link": "https://www.portfolio.hu/gazdasag/20261227/nagy-fordulat-a-dunan-par-nap-alatt-egyhavi-eso-hullott-a-szomszedban-megindult-az-arhullam-885823"
-      },
-      {
-        "source": "Világgazdaság",
-        "title": "Jön az árhullám: hatalmasat emelkedik a Duna vízszintje Budapesten – pár nap alatt egyhavi eső zúdult a szomszédunkra",
-        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/duna-vizszint-budapest-arhullam-eso?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798395780,
-    "title_hu": "Nagy fordulat a Dunán: pár nap alatt egyhavi eső hullott a szomszédban, megindult az árhullám",
-    "lead_hu": "A Duna árhulláma 1,5 métert is meghaladó áradással érkezett meg Budapestre, és további 1 méter vízszintemelkedés várható a keddi tetőzésig – számolt be az RTL Híradó.",
-    "content_hu": "A Duna árhulláma 1,5 métert is meghaladó áradással érkezett meg Budapestre, és további 1 méter vízszintemelkedés várható a keddi tetőzésig – számolt be az RTL Híradó.",
     "importance_score": 35.0,
     "top_rank": 39,
     "is_top_hero": false,
@@ -3462,36 +3547,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_1f8328f315",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.portfolio.hu/articles/images-xl/i/d/o/idojaras-zold-vilag-felmelegedes-idojaras-elorejelzes-magyarorszag-idojaras-hidegfron-879961.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Ónos eső és havazás is lecsaphat az éjjel, majd teljes fordulatot vesz az időjárás Magyarországon",
-        "link": "https://www.portfolio.hu/gazdasag/20261227/onos-eso-es-havazas-is-lecsaphat-az-ejjel-majd-teljes-fordulatot-vesz-az-idojaras-magyarorszagon-885815"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Nincs megállás: az éjszakai havazás után azonnal újabb frontok csapnak le Magyarországra",
-        "link": "https://www.portfolio.hu/gazdasag/20261227/nincs-megallas-az-ejszakai-havazas-utan-azonnal-ujabb-frontok-csapnak-le-magyarorszagra-885791"
-      }
-    ],
-    "published_at": 1798386360,
-    "title_hu": "Ónos eső és havazás is lecsaphat az éjjel, majd teljes fordulatot vesz az időjárás Magyarországon",
-    "lead_hu": "Megszűnik a nyugodt időjárás a Kárpát-medencében: a hét során egymást követő frontok hatására az átlagosnál enyhébb, óceáni eredetű levegő áramlik a térségbe, az óév utolsó napjain pedig kifejezetten …",
-    "content_hu": "Megszűnik a nyugodt időjárás a Kárpát-medencében: a hét során egymást követő frontok hatására az átlagosnál enyhébb, óceáni eredetű levegő áramlik a térségbe, az óév utolsó napjain pedig kifejezetten esős időre van kilátás – hívta fel a figyelmet Baszkó András Imre meteorológus a HungaroMet Facebook-posztjában.",
-    "importance_score": 28.0,
-    "top_rank": 60,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_06b6546853",
     "tags": [
       "atletika",
@@ -3530,37 +3585,7 @@
       "wiki_en": "Lyukman Adams"
     },
     "importance_score": 28.0,
-    "top_rank": 61,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_7779a52949",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Magyar Hang",
-        "title": "Paks II. ügyében is hatósági eljárás indult a nyári alacsony dunai vízállás miatt",
-        "link": "https://hang.hu/belfold/paks-ii-ugyeben-is-hatosagi-eljaras-indult-a-nyari-alacsony-dunai-vizallas-miatt-194937"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Hatósági eljárás indult Paks II. ügyében a Duna vízállása miatt",
-        "link": "https://24.hu/belfold/2026/12/27/paks-ii-hatosagi-eljaras-alacsony-dunai-vizallas/"
-      }
-    ],
-    "published_at": 1798385880,
-    "title_hu": "Paks II. ügyében is hatósági eljárás indult a nyári alacsony dunai vízállás miatt",
-    "lead_hu": "A nyári rendkívül alacsony dunai vízállás miatt az Országos Atomenergia Hivatal (OAH) mind a jelenleg működő, mind az épülő paksi atomerőmű esetében hivatalból hatósági eljárást indított – tudta meg l…",
-    "content_hu": "A nyári rendkívül alacsony dunai vízállás miatt az Országos Atomenergia Hivatal (OAH) mind a jelenleg működő, mind az épülő paksi atomerőmű esetében hivatalból hatósági eljárást indított – tudta meg lapunk.",
-    "importance_score": 28.0,
-    "top_rank": 62,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3603,7 +3628,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 63,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3646,7 +3671,7 @@
       "wiki_en": "Respect and Freedom Party"
     },
     "importance_score": 28.0,
-    "top_rank": 64,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3689,7 +3714,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 65,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3732,7 +3757,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 66,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3775,7 +3800,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 67,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3815,7 +3840,7 @@
     "lead_hu": "Több ezren tiltakoztak szombaton Tel-Avivban az új izraeli kormány ellen, a demonstráció pedig erőszakba torkollott. A rendőrség tájékoztatása szerint legalább 31 rendőr megsérült, és mintegy száz embert őrizetbe vettek.",
     "content_hu": "• **Tömeges demonstráció** Több ezer ember vonult utcára szombaton Tel-Avivban az új kormány ellen; a megmozduláson Benjamin Netanjahu hívei is részt vettek.\n\n• **Összecsapások és károkozás** A tüntetők egy része rendőrökkel került összetűzésbe, és egy rendőrségi járművet is felgyújtottak.\n\n• **Sérültek és őrizetbe vettek** A rendőrség legalább 31 sérült rendőrről és körülbelül száz őrizetbe vett emberről számolt be.\n\n• **Folytatódó tiltakozások** A Netanjahu támogatói által szervezett demonstrációk közel három hete tartanak.",
     "importance_score": 25.0,
-    "top_rank": 68,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3860,7 +3885,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 25.0,
-    "top_rank": 69,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3903,7 +3928,7 @@
       "wiki_en": "Frumoasa, Harghita"
     },
     "importance_score": 25.0,
-    "top_rank": 70,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3946,7 +3971,7 @@
       "wiki_en": "Samsung"
     },
     "importance_score": 23.0,
-    "top_rank": 71,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3989,7 +4014,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 72,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4032,7 +4057,7 @@
       "wiki_en": "United States Armed Forces"
     },
     "importance_score": 23.0,
-    "top_rank": 73,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4075,7 +4100,7 @@
       "wiki_en": "Sarajevo"
     },
     "importance_score": 23.0,
-    "top_rank": 74,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4119,7 +4144,7 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 23.0,
-    "top_rank": 75,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4162,7 +4187,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 76,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4201,7 +4226,7 @@
     "lead_hu": "Baba Vangának 2027-re is több jövendölést tulajdonítanak, köztük egy ismeretlen betegség megjelenését és Vlagyimir Putyin távozását. A beszámolók az arany áráról és egy új energiaforrás időzítéséről eltérően írnak.",
     "content_hu": "• **Ismeretlen betegség** A jóslatok szerint egy új kór világszerte elterjedhet, és egyes megbetegedetteknél szokatlan, emberfeletti képességek jelenhetnek meg.\n\n• **Oroszország vezetése** A bolgár jósnőnek tulajdonított egyik előrejelzés szerint Putyin 2027 elején távozhat az orosz államfői posztról; a beszámolók nem nevezik meg az utódját.\n\n• **Eltérő aranyár-jóslatok** Az egyik cikk az arany árának eséséről, a másik 25–40 százalékos drágulásáról számol be, mindkettő pénzügyi zavarokkal kapcsolja össze a változást.\n\n• **Új energiaforrás** A források különbözően jelölik meg az időpontot: az egyik 2027-re teszi az új energiaforrás megjelenését, a másik 2028-ra, előző évi tudományos áttöréssel.",
     "importance_score": 23.0,
-    "top_rank": 77,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4245,7 +4270,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 78,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4288,7 +4313,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 79,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4331,7 +4356,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 80,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4374,7 +4399,7 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 23.0,
-    "top_rank": 81,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4418,7 +4443,7 @@
       "wiki_en": "Nigeria"
     },
     "importance_score": 23.0,
-    "top_rank": 82,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4461,7 +4486,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 83,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4504,7 +4529,7 @@
       "wiki_en": "János Bóka"
     },
     "importance_score": 23.0,
-    "top_rank": 84,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4547,37 +4572,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 85,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_ab476e669e",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.24.hu/app/uploads/2026/12/central-1124076614-e1798368391105-1024x577.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Holtversenyben a karikakeszeg és a dunai küllő, de még nevető harmadikként a leánykoncér is beúszhat az élre – talán soha nem volt még ilyen szoros a verseny az év hala címért",
-        "link": "https://24.hu/tudomany/2026/12/27/holtversenyben-a-karikakeszeg-es-a-dunai-kullo-de-meg-neveto-harmadikkent-a-leanykoncer-is-beuszhat-az-elre-talan-soha-nem-volt-meg-ilyen-szoros-a-verseny-az-ev-hala-cimert/"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Holtversenyben a karikakeszeg és a dunai küllő, de még nevető harmadikként a leánykoncér is beúszhat az élre – talán soha nem volt még ilyen szoros a verseny az év hala címért",
-        "link": "https://24.hu/tudomany/2026/12/27/ev-hala-verseny-dunai-kullo-karikakeszeg-leanykoncer/"
-      }
-    ],
-    "published_at": 1798368532,
-    "title_hu": "Holtversenyben a karikakeszeg és a dunai küllő, de még nevető harmadikként a leánykoncér is beúszhat az élre – talán soha nem volt még ilyen szoros a verseny az év hala címért",
-    "lead_hu": "Az őshonos fajokra december 31-én déli 12 óráig lehet szavazni. The post Holtversenyben a karikakeszeg és a dunai küllő, de még nevető harmadikként a leánykoncér is beúszhat az élre – talán soha nem v…",
-    "content_hu": "Az őshonos fajokra december 31-én déli 12 óráig lehet szavazni. The post Holtversenyben a karikakeszeg és a dunai küllő, de még nevető harmadikként a leánykoncér is beúszhat az élre – talán soha nem volt még ilyen szoros a verseny az év hala címért first appeared on 24.hu.",
-    "importance_score": 23.0,
-    "top_rank": 86,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4607,7 +4602,7 @@
     "lead_hu": "A cukorbetegség hazánk egyik leggyakoribb krónikus betegsége, beható ismerete pedig akár életmentő is lehet. The post Kevesen tudják, hogy kettőnél több típusa létezik a cukorbetegségnek first appeare…",
     "content_hu": "A cukorbetegség hazánk egyik leggyakoribb krónikus betegsége, beható ismerete pedig akár életmentő is lehet. The post Kevesen tudják, hogy kettőnél több típusa létezik a cukorbetegségnek first appeared on 24.hu.",
     "importance_score": 23.0,
-    "top_rank": 87,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4650,7 +4645,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 88,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4693,7 +4688,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 23.0,
-    "top_rank": 89,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4736,37 +4731,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 90,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_f047594b53",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://s.24.hu/app/uploads/2026/12/afp__20261226__e3fd28g__v1__highres__fblengprhullliverpool-e1798365480422-1024x575.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Kiakadtak Liverpoolban a Hull City elleni meccs játékvezetőjére",
-        "link": "https://24.hu/sport/foci/2026/12/27/hull-city-liverpool-joe-gomez-szabalytalansag/"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Döbbenetes hiba a City sztárkapusától – így fájhat igazán a Liverpoolnak, hogy nem sikerült nyernie",
-        "link": "https://24.hu/sport/foci/2026/12/27/premier-league-newcastle-manchester-city-gianluigi-donnarumma/"
-      }
-    ],
-    "published_at": 1798365662,
-    "title_hu": "Kiakadtak Liverpoolban a Hull City elleni meccs játékvezetőjére",
-    "lead_hu": "Szabadrúgás helyett gólt kapott a Liverpool, begőzöltek a szurkolóik. The post Kiakadtak Liverpoolban a Hull City elleni meccs játékvezetőjére first appeared on 24.hu.",
-    "content_hu": "Szabadrúgás helyett gólt kapott a Liverpool, begőzöltek a szurkolóik. The post Kiakadtak Liverpoolban a Hull City elleni meccs játékvezetőjére first appeared on 24.hu.",
-    "importance_score": 23.0,
-    "top_rank": 91,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4809,7 +4774,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 92,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4852,7 +4817,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 93,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4895,7 +4860,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 23.0,
-    "top_rank": 94,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4938,7 +4903,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 95,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4981,7 +4946,7 @@
       "wiki_en": "Coinbase"
     },
     "importance_score": 20.0,
-    "top_rank": 96,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5011,7 +4976,7 @@
     "lead_hu": "Bár a webáruházaknak még az ünnepeket megelőző napokban is jelentős volt a forgalmuk, az elmúlt hetek számai már visszaestek, a két ünnep között viszont ismét élénkülés jöhet.",
     "content_hu": "Bár a webáruházaknak még az ünnepeket megelőző napokban is jelentős volt a forgalmuk, az elmúlt hetek számai már visszaestek, a két ünnep között viszont ismét élénkülés jöhet.",
     "importance_score": 20.0,
-    "top_rank": 97,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5054,7 +5019,7 @@
       "wiki_en": "J. K. Rowling"
     },
     "importance_score": 20.0,
-    "top_rank": 98,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5114,7 +5079,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 99,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5144,7 +5109,7 @@
     "lead_hu": "A győri kézilabdaszurkolók összefogtak, de ez aligha lesz elég a csőd elkerüléséhez. December 30-án telt ház előtt rendezik meg a Vác elleni NB I-es bajnokit. A nagy kérdés, hogy kik lesznek ott a pál…",
     "content_hu": "A győri kézilabdaszurkolók összefogtak, de ez aligha lesz elég a csőd elkerüléséhez. December 30-án telt ház előtt rendezik meg a Vác elleni NB I-es bajnokit. A nagy kérdés, hogy kik lesznek ott a pályán?",
     "importance_score": 20.0,
-    "top_rank": 100,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5174,7 +5139,7 @@
     "lead_hu": "A tűzoltók két gázpalackot találtak az épületben.",
     "content_hu": "A tűzoltók két gázpalackot találtak az épületben.",
     "importance_score": 20.0,
-    "top_rank": 101,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5204,7 +5169,7 @@
     "lead_hu": "Lesz zene, a buli, de az irodalmi, kulturális és gyerekprogramok se hiányozhanak.",
     "content_hu": "Lesz zene, a buli, de az irodalmi, kulturális és gyerekprogramok se hiányozhanak.",
     "importance_score": 20.0,
-    "top_rank": 102,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5247,7 +5212,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 103,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5290,7 +5255,7 @@
       "wiki_en": "Dominik Szoboszlai"
     },
     "importance_score": 20.0,
-    "top_rank": 104,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5334,9 +5299,34 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 105,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_177335ba2a",
+    "tags": [
+      "kultura"
+    ],
+    "category": "Kultúra",
+    "image": "https://raketa.hu/uploads/2026/12/Klasszikus-Nokia-1100-telefonok.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Rakéta.hu",
+        "title": "A világ legnépszerűbb mobiltelefonja volt, pedig alig tudott valamit: 5+1 érdekesség a Nokia 1100-ról",
+        "link": "https://raketa.hu/a-vilag-legnepszerubb-mobiltelefonja-volt-pedig-alig-tudott-valamit-51-erdekesseg-a-nokia-1100-rol/"
+      }
+    ],
+    "published_at": 1798405606,
+    "title_hu": "A világ legnépszerűbb mobiltelefonja volt, pedig alig tudott valamit: 5+1 érdekesség a Nokia 1100-ról",
+    "lead_hu": "A Nokia 1100-nak nem volt kamerája, sem színes kijelzője, mégis minden idők egyik legnagyobb példányszámban értékesített mobiltelefonja lett. A 2003-ban bemutatott készülékből több mint 250 millió dar…",
+    "content_hu": "A Nokia 1100-nak nem volt kamerája, sem színes kijelzője, mégis minden idők egyik legnagyobb példányszámban értékesített mobiltelefonja lett. A 2003-ban bemutatott készülékből több mint 250 millió darabot adtak el, és néhány egészen különleges tulajdonsága is hozzájárult a sikeréhez.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_3baf816fb0",
@@ -5356,7 +5346,7 @@
     ],
     "published_at": 1798405220,
     "title_hu": "„Az uniónak vége – ezt írásba adom” – Földi László és Szentesi Zöldi László Bayer Zsoltnál",
-    "lead_hu": "Európa jövőjéről és az unió sorsáról beszélgetnek Bayer Zsoltnál....",
+    "lead_hu": "Európa jövőjéről és az unió sorsáról beszélgetnek Bayer Zsoltnál.",
     "content_hu": "Európa jövőjéről és az unió sorsáról beszélgetnek Bayer Zsoltnál.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5381,7 +5371,7 @@
     ],
     "published_at": 1798405037,
     "title_hu": "Döntött a parlament: vége a dohányellátó monopóliumának",
-    "lead_hu": "Az ODBE pályázat nélkül kapta a jogot, és tíz év alatt közel 67 milliárdos nyereséget termelt: a parlament most véget vet az egyeduralmának. The post Döntött a parlament: vége a dohányellátó monopóliu...",
+    "lead_hu": "Az ODBE pályázat nélkül kapta a jogot, és tíz év alatt közel 67 milliárdos nyereséget termelt: a parlament most véget vet az egyeduralmának. The post Döntött a parlament: vége a dohányellátó monopóliu…",
     "content_hu": "Az ODBE pályázat nélkül kapta a jogot, és tíz év alatt közel 67 milliárdos nyereséget termelt: a parlament most véget vet az egyeduralmának. The post Döntött a parlament: vége a dohányellátó monopóliumának first appeared on 24.hu.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5406,7 +5396,7 @@
     ],
     "published_at": 1798404532,
     "title_hu": "Egy 22 éves fiatal nekiment a Bookingnak és az Expediának: Dubajból forgatnák fel a világ turizmusát, jóval olcsóbb utazásokat ígérnek – a mesterséges intelligencia is besegít",
-    "lead_hu": "Új kihívója akadt a világ legnagyobb online utazási irodáinak, ráadásul a vállalkozás mögött egy mindössze huszonéves fiatal áll. A Dubajban alapított cég a mesterséges intelligenciával forradalmasíta...",
+    "lead_hu": "Új kihívója akadt a világ legnagyobb online utazási irodáinak, ráadásul a vállalkozás mögött egy mindössze huszonéves fiatal áll. A Dubajban alapított cég a mesterséges intelligenciával forradalmasíta…",
     "content_hu": "Új kihívója akadt a világ legnagyobb online utazási irodáinak, ráadásul a vállalkozás mögött egy mindössze huszonéves fiatal áll. A Dubajban alapított cég a mesterséges intelligenciával forradalmasítaná az utazásszervezést, miközben az árak terén is versenyre kelne a piac óriásaival. A vállalatnak már több ezer regisztrált felhasználója van.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5431,7 +5421,7 @@
     ],
     "published_at": 1798403940,
     "title_hu": "Várkonyi Andrea bepereli Márki-Zay Pétert egy Facebook-poszt miatt",
-    "lead_hu": "A polgármester egy hamis képet osztott meg, melyet később „mémnek” nevezett....",
+    "lead_hu": "A polgármester egy hamis képet osztott meg, melyet később „mémnek” nevezett.",
     "content_hu": "A polgármester egy hamis képet osztott meg, melyet később „mémnek” nevezett.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5456,58 +5446,8 @@
     ],
     "published_at": 1798403520,
     "title_hu": "Karácsonyi ajándékok: mutatjuk, hogyan cserélhetőek ki a termékek",
-    "lead_hu": "Más szabályok vonatkoznak a hagyományos-, illetve az online vásárlásra....",
+    "lead_hu": "Más szabályok vonatkoznak a hagyományos-, illetve az online vásárlásra.",
     "content_hu": "Más szabályok vonatkoznak a hagyományos-, illetve az online vásárlásra.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_177335ba2a",
-    "tags": [
-      "kultura"
-    ],
-    "category": "Kultúra",
-    "image": "https://raketa.hu/uploads/2026/12/Klasszikus-Nokia-1100-telefonok.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Rakéta.hu",
-        "title": "A világ legnépszerűbb mobiltelefonja volt, pedig alig tudott valamit: 5+1 érdekesség a Nokia 1100-ról",
-        "link": "https://raketa.hu/a-vilag-legnepszerubb-mobiltelefonja-volt-pedig-alig-tudott-valamit-51-erdekesseg-a-nokia-1100-rol/"
-      }
-    ],
-    "published_at": 1798403514,
-    "title_hu": "A világ legnépszerűbb mobiltelefonja volt, pedig alig tudott valamit: 5+1 érdekesség a Nokia 1100-ról",
-    "lead_hu": "A Nokia 1100-nak nem volt kamerája, sem színes kijelzője, mégis minden idők egyik legnagyobb példányszámban értékesített mobiltelefonja lett. A 2003-ban bemutatott készülékből több mint 250 millió dar...",
-    "content_hu": "A Nokia 1100-nak nem volt kamerája, sem színes kijelzője, mégis minden idők egyik legnagyobb példányszámban értékesített mobiltelefonja lett. A 2003-ban bemutatott készülékből több mint 250 millió darabot adtak el, és néhány egészen különleges tulajdonsága is hozzájárult a sikeréhez.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_a0a1fc42d7",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7312/73126/731266/73126609_3a78c01cc5d1c9c7b085a3f4aea61964_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Johnny Depp miatt hiúsulhatott meg Robert Eggers sötét karácsonyi rémálma",
-        "link": "https://index.hu/mindekozben/poszt/2026/12/27/johnny-depp-miatt-hiusulhatott-meg-robert-eggers-sotet-karacsonyi-remalma/"
-      }
-    ],
-    "published_at": 1798403224,
-    "title_hu": "Johnny Depp miatt hiúsulhatott meg Robert Eggers sötét karácsonyi rémálma",
-    "lead_hu": "",
-    "content_hu": "",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -5531,7 +5471,7 @@
     ],
     "published_at": 1798402545,
     "title_hu": "„Soha nem mehetek nyugdíjba a diákhitelem miatt” – hiába múlt el 65 éves, még mindig 125 millió forintnyi tartozása van az amerikai nőnek",
-    "lead_hu": "Több mint 3 millió 62 év feletti amerikai törleszt még mindig a diákhitele után....",
+    "lead_hu": "Több mint 3 millió 62 év feletti amerikai törleszt még mindig a diákhitele után.",
     "content_hu": "Több mint 3 millió 62 év feletti amerikai törleszt még mindig a diákhitele után.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5556,7 +5496,7 @@
     ],
     "published_at": 1798402469,
     "title_hu": "Visszaült a trónra a Csomós Tamás Emlékteam – emlékezetes végjátékkal ért véget a 15. Focival a gyógyulásért",
-    "lead_hu": "A rendezvényen befolyt összeg 8 millió 433 ezer forint volt, ezt osztották ki a támogatottaknak....",
+    "lead_hu": "A rendezvényen befolyt összeg 8 millió 433 ezer forint volt, ezt osztották ki a támogatottaknak.",
     "content_hu": "A rendezvényen befolyt összeg 8 millió 433 ezer forint volt, ezt osztották ki a támogatottaknak.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5581,7 +5521,7 @@
     ],
     "published_at": 1798402403,
     "title_hu": "Megvannak a Kék Mókus kupa idei bajnokai",
-    "lead_hu": "Izgalmas és fordulatos meccsekkel zárult a torna....",
+    "lead_hu": "Izgalmas és fordulatos meccsekkel zárult a torna.",
     "content_hu": "Izgalmas és fordulatos meccsekkel zárult a torna.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5606,7 +5546,7 @@
     ],
     "published_at": 1798402290,
     "title_hu": "A nap legfontosabb hírei – 2026.12.27.",
-    "lead_hu": "Éhségsztrájk, ukrán csapás, tízezer riasztás. The post A nap legfontosabb hírei – 2026.12.27. first appeared on 24.hu....",
+    "lead_hu": "Éhségsztrájk, ukrán csapás, tízezer riasztás. The post A nap legfontosabb hírei – 2026.12.27. first appeared on 24.hu.",
     "content_hu": "Éhségsztrájk, ukrán csapás, tízezer riasztás. The post A nap legfontosabb hírei – 2026.12.27. first appeared on 24.hu.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5631,7 +5571,7 @@
     ],
     "published_at": 1798402140,
     "title_hu": "Meghalt Robbie Williams és más világsztárok kedvenc vokalistája, Denosh Bennett",
-    "lead_hu": "Hosszú éveken át volt Robbie Williams élő zenekarának meghatározó háttérénekese....",
+    "lead_hu": "Hosszú éveken át volt Robbie Williams élő zenekarának meghatározó háttérénekese.",
     "content_hu": "Hosszú éveken át volt Robbie Williams élő zenekarának meghatározó háttérénekese.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5706,7 +5646,7 @@
     ],
     "published_at": 1798401600,
     "title_hu": "Órákat mobiloznak a kétévesek is – erre figyelmeztetnek a gyermekorvosok",
-    "lead_hu": "A kétévesnél fiatalabb gyermekek is naponta órákat töltenek okostelefonozással....",
+    "lead_hu": "A kétévesnél fiatalabb gyermekek is naponta órákat töltenek okostelefonozással.",
     "content_hu": "A kétévesnél fiatalabb gyermekek is naponta órákat töltenek okostelefonozással.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -5731,7 +5671,7 @@
     ],
     "published_at": 1798401600,
     "title_hu": "Már látszik, milyen időjárással búcsúzik az óév, erre készülhetünk a Jászkunságban",
-    "lead_hu": "Enyhe, esős és szeles idővel búcsúzhat az óév a Jászkunságban....",
+    "lead_hu": "Enyhe, esős és szeles idővel búcsúzhat az óév a Jászkunságban.",
     "content_hu": "Enyhe, esős és szeles idővel búcsúzhat az óév a Jászkunságban.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -7033,6 +6973,31 @@
     "title_hu": "A halál torkából menekült meg egy turista Peruban, videón mutatta meg a karácsonyi rémálmot",
     "lead_hu": "Amiből végül karácsonyi csoda lett.",
     "content_hu": "Amiből végül karácsonyi csoda lett.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_12df0cae11",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-518592552-orszaghaz-parlament-budapest-magyarorszag-varoskep-epulet-epiteszet-859730.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Tisza-kormány: a tervezettnél lassabban halad a törvényhozás, de az év végén sem pihen a kormány",
+        "link": "https://www.portfolio.hu/gazdasag/20261227/tisza-kormany-a-tervezettnel-lassabban-halad-a-torvenyhozas-de-az-ev-vegen-sem-pihen-a-kormany-885761"
+      }
+    ],
+    "published_at": 1798395780,
+    "title_hu": "Tisza-kormány: a tervezettnél lassabban halad a törvényhozás, de az év végén sem pihen a kormány",
+    "lead_hu": "Jönnek az év utolsó napjai, ez azonban nem jelenti azt, hogy politikai uborkaszezon lenne. A friss adatok szerint ősszel a tervezettnél lassabban haladt a kormány törvénykezése. Lassan már a 2027-es é…",
+    "content_hu": "Jönnek az év utolsó napjai, ez azonban nem jelenti azt, hogy politikai uborkaszezon lenne. A friss adatok szerint ősszel a tervezettnél lassabban haladt a kormány törvénykezése. Lassan már a 2027-es év előkészítése kezdődik meg, jövőre újabb fontos feladatok várnak a kormányra.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -9383,6 +9348,31 @@
     "title_hu": "MOHU-változások, villanyszámla és darázsinvázió – ezek voltak szeptember legolvasottabb hírei",
     "lead_hu": "A MOHU bejelentéseitől az egri darázsfészekig: ezekre kattintottak sokan szeptemberben.",
     "content_hu": "A MOHU bejelentéseitől az egri darázsfészekig: ezekre kattintottak sokan szeptemberben.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_1f8328f315",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.portfolio.hu/articles/images-xl/i/d/o/idojaras-zold-vilag-felmelegedes-idojaras-elorejelzes-magyarorszag-idojaras-hidegfron-879961.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Ónos eső és havazás is lecsaphat az éjjel, majd teljes fordulatot vesz az időjárás Magyarországon",
+        "link": "https://www.portfolio.hu/gazdasag/20261227/onos-eso-es-havazas-is-lecsaphat-az-ejjel-majd-teljes-fordulatot-vesz-az-idojaras-magyarorszagon-885815"
+      }
+    ],
+    "published_at": 1798386360,
+    "title_hu": "Ónos eső és havazás is lecsaphat az éjjel, majd teljes fordulatot vesz az időjárás Magyarországon",
+    "lead_hu": "Megszűnik a nyugodt időjárás a Kárpát-medencében: a hét során egymást követő frontok hatására az átlagosnál enyhébb, óceáni eredetű levegő áramlik a térségbe, az óév utolsó napjain pedig kifejezetten …",
+    "content_hu": "Megszűnik a nyugodt időjárás a Kárpát-medencében: a hét során egymást követő frontok hatására az átlagosnál enyhébb, óceáni eredetű levegő áramlik a térségbe, az óév utolsó napjain pedig kifejezetten esős időre van kilátás – hívta fel a figyelmet Baszkó András Imre meteorológus a HungaroMet Facebook-posztjában.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -14214,6 +14204,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_ab476e669e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/central-1124076614-e1798368391105-1024x577.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Holtversenyben a karikakeszeg és a dunai küllő, de még nevető harmadikként a leánykoncér is beúszhat az élre – talán soha nem volt még ilyen szoros a verseny az év hala címért",
+        "link": "https://24.hu/tudomany/2026/12/27/holtversenyben-a-karikakeszeg-es-a-dunai-kullo-de-meg-neveto-harmadikkent-a-leanykoncer-is-beuszhat-az-elre-talan-soha-nem-volt-meg-ilyen-szoros-a-verseny-az-ev-hala-cimert/"
+      }
+    ],
+    "published_at": 1798368532,
+    "title_hu": "Holtversenyben a karikakeszeg és a dunai küllő, de még nevető harmadikként a leánykoncér is beúszhat az élre – talán soha nem volt még ilyen szoros a verseny az év hala címért",
+    "lead_hu": "Az őshonos fajokra december 31-én déli 12 óráig lehet szavazni. The post Holtversenyben a karikakeszeg és a dunai küllő, de még nevető harmadikként a leánykoncér is beúszhat az élre – talán soha nem v…",
+    "content_hu": "Az őshonos fajokra december 31-én déli 12 óráig lehet szavazni. The post Holtversenyben a karikakeszeg és a dunai küllő, de még nevető harmadikként a leánykoncér is beúszhat az élre – talán soha nem volt még ilyen szoros a verseny az év hala címért first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_536c42684f",
     "tags": [
       "altalanos"
@@ -14983,6 +14998,31 @@
     "title_hu": "Három autó csúszott árokba a 86-os úton",
     "lead_hu": "Karácsony második napján is volt dolguk a tűzoltóknak. Vas megyében három autó csúszott árokba.",
     "content_hu": "Karácsony második napján is volt dolguk a tűzoltóknak. Vas megyében három autó csúszott árokba.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f047594b53",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://s.24.hu/app/uploads/2026/12/afp__20261226__e3fd28g__v1__highres__fblengprhullliverpool-e1798365480422-1024x575.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Kiakadtak Liverpoolban a Hull City elleni meccs játékvezetőjére",
+        "link": "https://24.hu/sport/foci/2026/12/27/hull-city-liverpool-joe-gomez-szabalytalansag/"
+      }
+    ],
+    "published_at": 1798365662,
+    "title_hu": "Kiakadtak Liverpoolban a Hull City elleni meccs játékvezetőjére",
+    "lead_hu": "Szabadrúgás helyett gólt kapott a Liverpool, begőzöltek a szurkolóik. The post Kiakadtak Liverpoolban a Hull City elleni meccs játékvezetőjére first appeared on 24.hu.",
+    "content_hu": "Szabadrúgás helyett gólt kapott a Liverpool, begőzöltek a szurkolóik. The post Kiakadtak Liverpoolban a Hull City elleni meccs játékvezetőjére first appeared on 24.hu.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -18006,7 +18046,7 @@
     ],
     "published_at": 1798355923,
     "title_hu": "Szemtanúk mondták el, hogyan halt meg az NB I-ben is játszó 26 éves futballista",
-    "lead_hu": "Nigériában nagy megdöbbenéssel fogadták Godfrey Bitok Stephen halálhírét....",
+    "lead_hu": "Nigériában nagy megdöbbenéssel fogadták Godfrey Bitok Stephen halálhírét.",
     "content_hu": "Nigériában nagy megdöbbenéssel fogadták Godfrey Bitok Stephen halálhírét.",
     "importance_score": 0.0,
     "top_rank": null,
@@ -20827,9 +20867,34 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 106,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_a0a1fc42d7",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7312/73126/731266/73126609_3a78c01cc5d1c9c7b085a3f4aea61964_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Johnny Depp miatt hiúsulhatott meg Robert Eggers sötét karácsonyi rémálma",
+        "link": "https://index.hu/mindekozben/poszt/2026/12/27/johnny-depp-miatt-hiusulhatott-meg-robert-eggers-sotet-karacsonyi-remalma/"
+      }
+    ],
+    "published_at": 1798403224,
+    "title_hu": "Johnny Depp miatt hiúsulhatott meg Robert Eggers sötét karácsonyi rémálma",
+    "lead_hu": "",
+    "content_hu": "",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_8f48d162dc",
