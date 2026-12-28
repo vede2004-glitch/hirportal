@@ -286,7 +286,7 @@
     "kep_kereses": {
       "wiki": "Kuba",
       "wiki_en": "Cuba",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 405.0,
     "top_rank": 1,
@@ -3646,6 +3646,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_71233fa834",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://maszol.ro/resized/2026_December/28/cikk_kartyas_fizetes_online_pexels.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Egyre többen vásárolnak online, az idősebbek körében is nőtt az arány",
+        "link": "https://maszol.ro/gazdasag/Egyre-tobben-vasarolnak-online-az-idosebbek-koreben-is-nott-az-arany"
+      },
+      {
+        "source": "Maszol",
+        "title": "Meghaladta a 9 milliót a hazai online vásárlók száma",
+        "link": "https://maszol.ro/gazdasag/Meghaladta-a-9-milliot-a-hazai-online-vasarlok-szama"
+      }
+    ],
+    "published_at": 1798480680,
+    "title_hu": "Egyre többen vásárolnak online, az idősebbek körében is nőtt az arány",
+    "lead_hu": "Romániában idén mintegy 9,1 millióan vásároltak termékeket vagy szolgáltatásokat az interneten, 600 ezerrel, azaz 7,1 százalékkal többen, mint tavaly.",
+    "content_hu": "Romániában idén mintegy 9,1 millióan vásároltak termékeket vagy szolgáltatásokat az interneten, 600 ezerrel, azaz 7,1 százalékkal többen, mint tavaly.",
+    "importance_score": 35.0,
+    "top_rank": 51,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_ac357e6a3c",
     "tags": [
       "magyar-orvosi-kamara",
@@ -3684,7 +3714,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 51,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3728,7 +3758,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 52,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3771,7 +3801,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 53,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3814,7 +3844,7 @@
       "wiki_en": "Csopak"
     },
     "importance_score": 35.0,
-    "top_rank": 54,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3857,7 +3887,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 55,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3900,7 +3930,7 @@
       "wiki_en": "Harry Potter (TV series)"
     },
     "importance_score": 35.0,
-    "top_rank": 56,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3943,7 +3973,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 57,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4002,49 +4032,6 @@
     "kep_kereses": {
       "wiki": "",
       "wiki_en": ""
-    },
-    "importance_score": 35.0,
-    "top_rank": 58,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_2570ea68bb",
-    "tags": [
-      "tata",
-      "tuzok",
-      "termeszetvedelem",
-      "madarfotozas"
-    ],
-    "fingerprint": "7642dac9d2fc44b9a0d5d5a685913a0f",
-    "synth_links": [
-      "https://hirtv.origo.hu/ahirtvhirei/2026/12/kulonleges-ritka-madar-kerult-lencsevegre-tatan-szokatlanul-reagalt",
-      "https://www.kemma.hu/helyi-kozelet/2026/12/ritka-madarat-fotoztak-tata-mellett-tuzok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.kemma.hu/2026/12/Yy4OiYqIxqsCn3w9S5UO_u3Y5OdlDVOgVa3QJ_g8FV4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1rZW1tYS9pbWFnZXMvMjAyNi8xMi8yNy9iYTU3NzdhMzc2OGY0ZDU3MjZiNWUwNTdhNzUwOTc0ZjkxZTE4MGI5MTliMmZiYzFlYTM0MDE0YTQ4OWE1NTlk.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Hír TV",
-        "title": "Különleges, ritka madár került lencsevégre Tatán, szokatlanul reagált",
-        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/kulonleges-ritka-madar-kerult-lencsevegre-tatan-szokatlanul-reagalt"
-      },
-      {
-        "source": "KEMMA (Komárom)",
-        "title": "Igazi ritkaság tűnt fel Tata mellett: fotón a szuperritka madár",
-        "link": "https://www.kemma.hu/helyi-kozelet/2026/12/ritka-madarat-fotoztak-tata-mellett-tuzok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798474108,
-    "title_hu": "Túzokot fotóztak Tata közelében",
-    "lead_hu": "December 25-én egy madárfotós közösségi csoportban jelent meg a hír, hogy egy nő túzokot fényképezett Tata mellett. A fokozottan védett madár feltehetően vándorlás közben került a térségbe.",
-    "content_hu": "• **Tata közelében bukkant fel** Egy nő túzokot örökített meg a város környékén; a fotóról december 25-én számoltak be egy madárfotós csoportban.\n\n• **Valószínűleg átvonuló madár volt** Természetvédők szerint a fényképen egy vándorló vagy átutazó tojó látható.\n\n• **Fokozottan védett faj** A túzok Magyarországon kiemelt védelem alatt áll, természetvédelmi értéke egymillió forint.\n\n• **A Körös-Maros Nemzeti Park jelképe** A faj az Alföldhöz kötődik, és a nemzeti park címerállata.",
-    "kep_kereses": {
-      "wiki": "Túzok",
-      "wiki_en": "Great bustard"
     },
     "importance_score": 35.0,
     "top_rank": 59,
@@ -4533,6 +4520,49 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_2570ea68bb",
+    "tags": [
+      "tata",
+      "tuzok",
+      "termeszetvedelem",
+      "madarfotozas"
+    ],
+    "fingerprint": "7642dac9d2fc44b9a0d5d5a685913a0f",
+    "synth_links": [
+      "https://hirtv.origo.hu/ahirtvhirei/2026/12/kulonleges-ritka-madar-kerult-lencsevegre-tatan-szokatlanul-reagalt",
+      "https://www.kemma.hu/helyi-kozelet/2026/12/ritka-madarat-fotoztak-tata-mellett-tuzok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.kemma.hu/2026/12/Yy4OiYqIxqsCn3w9S5UO_u3Y5OdlDVOgVa3QJ_g8FV4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1rZW1tYS9pbWFnZXMvMjAyNi8xMi8yNy9iYTU3NzdhMzc2OGY0ZDU3MjZiNWUwNTdhNzUwOTc0ZjkxZTE4MGI5MTliMmZiYzFlYTM0MDE0YTQ4OWE1NTlk.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Hír TV",
+        "title": "Különleges, ritka madár került lencsevégre Tatán, szokatlanul reagált",
+        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/kulonleges-ritka-madar-kerult-lencsevegre-tatan-szokatlanul-reagalt"
+      },
+      {
+        "source": "KEMMA (Komárom)",
+        "title": "Igazi ritkaság tűnt fel Tata mellett: fotón a szuperritka madár",
+        "link": "https://www.kemma.hu/helyi-kozelet/2026/12/ritka-madarat-fotoztak-tata-mellett-tuzok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798474108,
+    "title_hu": "Túzokot fotóztak Tata közelében",
+    "lead_hu": "December 25-én egy madárfotós közösségi csoportban jelent meg a hír, hogy egy nő túzokot fényképezett Tata mellett. A fokozottan védett madár feltehetően vándorlás közben került a térségbe.",
+    "content_hu": "• **Tata közelében bukkant fel** Egy nő túzokot örökített meg a város környékén; a fotóról december 25-én számoltak be egy madárfotós csoportban.\n\n• **Valószínűleg átvonuló madár volt** Természetvédők szerint a fényképen egy vándorló vagy átutazó tojó látható.\n\n• **Fokozottan védett faj** A túzok Magyarországon kiemelt védelem alatt áll, természetvédelmi értéke egymillió forint.\n\n• **A Körös-Maros Nemzeti Park jelképe** A faj az Alföldhöz kötődik, és a nemzeti park címerállata.",
+    "kep_kereses": {
+      "wiki": "Túzok",
+      "wiki_en": "Great bustard"
+    },
+    "importance_score": 28.0,
+    "top_rank": 70,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_1bbdd6bbd1",
     "tags": [
       "altalanos"
@@ -4558,7 +4588,7 @@
     "lead_hu": "Szoboszlai szerint csapatának mindenképpen javítania kell az eredményességén, ha az élmezőnyben akar maradni.",
     "content_hu": "Szoboszlai szerint csapatának mindenképpen javítania kell az eredményességén, ha az élmezőnyben akar maradni.",
     "importance_score": 28.0,
-    "top_rank": 70,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4601,7 +4631,7 @@
       "wiki_en": "European Union Aviation Safety Agency"
     },
     "importance_score": 28.0,
-    "top_rank": 71,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4631,7 +4661,7 @@
     "lead_hu": "Közös szabadtéri szilveszterezésre hívják a gyer­gyó­szentmiklósiakat. A művelődési központ szervezésében koncertre és tűzijátékra fog sor kerülni.",
     "content_hu": "Közös szabadtéri szilveszterezésre hívják a gyer­gyó­szentmiklósiakat. A művelődési központ szervezésében koncertre és tűzijátékra fog sor kerülni.",
     "importance_score": 28.0,
-    "top_rank": 72,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4670,7 +4700,7 @@
     "lead_hu": "A Nébih laboratóriuma madárinfluenzát igazolt egy mintegy 13 500 állatot tartó fonyódi telepen. A hatóság megkezdte az állomány felszámolását, és védő-, illetve felügyeleti körzetet jelölt ki.",
     "content_hu": "• **H5N1 Fonyódon** A Nébih laboratóriuma a Somogy megyei telepen elhullott állatokból vett mintákban azonosította a vírus H5N1 altípusát.\n\n• **Növekvő elhullás** A mintegy 13 500 pulykát tartó gazdaságban az állatok gyakoribb pusztulása miatt merült fel a fertőzés gyanúja.\n\n• **Járványügyi intézkedések** Megkezdték az állomány felszámolását, a telep körül pedig 3 kilométeres védőkörzetet és 10 kilométeres felügyeleti körzetet jelöltek ki.\n\n• **Felhívás az állattartóknak** A Nébih a járványvédelmi előírások következetes betartását kéri.",
     "importance_score": 28.0,
-    "top_rank": 73,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4713,7 +4743,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 74,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4756,7 +4786,7 @@
       "wiki_en": "Fonyód"
     },
     "importance_score": 28.0,
-    "top_rank": 75,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4799,7 +4829,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 76,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4843,7 +4873,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 77,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4886,7 +4916,7 @@
       "wiki_en": "Balatonalmádi"
     },
     "importance_score": 28.0,
-    "top_rank": 78,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4929,7 +4959,7 @@
       "wiki_en": "National Assembly of Hungary"
     },
     "importance_score": 28.0,
-    "top_rank": 79,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4972,7 +5002,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 80,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5015,7 +5045,7 @@
       "wiki_en": "Ferencvárosi TC"
     },
     "importance_score": 28.0,
-    "top_rank": 81,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5060,7 +5090,7 @@
       "wiki_en": "George Simion"
     },
     "importance_score": 28.0,
-    "top_rank": 82,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5090,7 +5120,7 @@
     "lead_hu": "A szomszédok értek elsőként a helyszínre, az önkormányzat is segít a bajba jutott családnak.",
     "content_hu": "A szomszédok értek elsőként a helyszínre, az önkormányzat is segít a bajba jutott családnak.",
     "importance_score": 28.0,
-    "top_rank": 83,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5133,7 +5163,7 @@
       "wiki_en": "János Bóka"
     },
     "importance_score": 28.0,
-    "top_rank": 84,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5176,7 +5206,7 @@
       "wiki_en": "Giorgia Meloni"
     },
     "importance_score": 28.0,
-    "top_rank": 85,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5206,7 +5236,7 @@
     "lead_hu": "Tizenhat év kormányzás után kormányváltás, új politikai erőviszonyok és változó gazdasági kilátások. A Tisza Párt áprilisi kétharmados győzelme után a szakértők úgy vélik, a Fidesz súlyos válságba ker…",
     "content_hu": "Tizenhat év kormányzás után kormányváltás, új politikai erőviszonyok és változó gazdasági kilátások. A Tisza Párt áprilisi kétharmados győzelme után a szakértők úgy vélik, a Fidesz súlyos válságba került, a párt frakcióvezetője azonban másként látja a helyzetet, pártját pedig politikai leszámolás áldozatának tekinti.",
     "importance_score": 25.0,
-    "top_rank": 86,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5236,7 +5266,7 @@
     "lead_hu": "Csőtörések, vízhiány, közúti balesetek és életmentés is történt Vas vármegyében a karácsonyi ünnepek alatt....",
     "content_hu": "Csőtörések, vízhiány, közúti balesetek és életmentés is történt Vas vármegyében a karácsonyi ünnepek alatt.",
     "importance_score": 25.0,
-    "top_rank": 87,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5279,7 +5309,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 88,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5322,7 +5352,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 89,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5366,7 +5396,7 @@
       "wiki_en": "Swietelsky"
     },
     "importance_score": 23.0,
-    "top_rank": 90,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5409,7 +5439,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 91,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5452,7 +5482,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 92,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5495,7 +5525,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 93,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5538,7 +5568,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 94,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5582,7 +5612,7 @@
       "wiki_en": "Russia"
     },
     "importance_score": 23.0,
-    "top_rank": 95,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5625,7 +5655,7 @@
       "wiki_en": "TV2 (Hungary)"
     },
     "importance_score": 23.0,
-    "top_rank": 96,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5668,7 +5698,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 97,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5713,7 +5743,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 98,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5752,7 +5782,7 @@
     "lead_hu": "Hargita megyében 137 712 juhot és kecskét immunizáltak himlő ellen, ami a 210 ezres állomány csaknem 75 százaléka. A kampányt év végéig szeretnék befejezni, az oltóanyag ingyenes.",
     "content_hu": "• **137 712 állat kapott oltást** Hargita megyében; a juhok és kecskék teljes állománya mintegy 210 ezer egyedből áll.\n\n• **További 30 ezer adag vakcinát szereznek be** a korábban rendelkezésre álló 180 ezer mellé. A kampányban csak fülszámmal ellátott állatokat oltanak be, a vakcina díjmentes.\n\n• **Az oltási program idején korlátozzák az állatok mozgatását** az érintett térségekben. A korlátozás megszűnése után csak beoltott állatokat lehet szállítani.\n\n• **A megyei állategészségügyi szakember szerint az oltás nem okoz vetélést**, és vemhes állatok is megkaphatják. A beoltott anyák bárányai körülbelül három hónapig védettséget élvezhetnek.",
     "importance_score": 23.0,
-    "top_rank": 99,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5795,7 +5825,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 100,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5838,7 +5868,7 @@
       "wiki_en": "Tatiana Tarasova"
     },
     "importance_score": 23.0,
-    "top_rank": 101,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5868,7 +5898,7 @@
     "lead_hu": "Az elismerést a Győr-Moson-Sopron Megyei Kereskedelmi és Iparkamara elnöksége adományozta....",
     "content_hu": "Az elismerést a Győr-Moson-Sopron Megyei Kereskedelmi és Iparkamara elnöksége adományozta.",
     "importance_score": 23.0,
-    "top_rank": 102,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5911,7 +5941,7 @@
       "wiki_en": "Budapest Transport Centre"
     },
     "importance_score": 23.0,
-    "top_rank": 103,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5954,7 +5984,7 @@
       "wiki_en": "Keszthely"
     },
     "importance_score": 23.0,
-    "top_rank": 104,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5997,7 +6027,37 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 105,
+    "top_rank": 106,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_d99541fb98",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Heti horoszkóp: évzáró héten tisztulnak a fókuszok, és a lényeg kerülhet előtérbe",
+        "link": "https://nlc.hu/horoszkop/20261228/heti-horoszkop-2026-12-28/stvj77s"
+      },
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Heti angyalhoroszkóp: angyali iránytű a fordulóponton - így tisztulhatnak a szándékaid az új év küszöbén",
+        "link": "https://nlc.hu/horoszkop/20261228/heti-angyalhoroszkop-2026-12-28/zqgd80b"
+      }
+    ],
+    "published_at": 1798452180,
+    "title_hu": "Heti horoszkóp: évzáró héten tisztulnak a fókuszok, és a lényeg kerülhet előtérbe",
+    "lead_hu": "Az év utolsó napjai és az újév első napja most nem a nagy rohanásról, hanem a rendeződésről szólnak. A heti horoszkóp segít meglátni, hol érdemes lassítani vagy hol jöhet egy fontos felismerés. Készen…",
+    "content_hu": "Az év utolsó napjai és az újév első napja most nem a nagy rohanásról, hanem a rendeződésről szólnak. A heti horoszkóp segít meglátni, hol érdemes lassítani vagy hol jöhet egy fontos felismerés. Készen állsz arra, hogy az évkezdésben már tisztább szívvel és fejjel indulj tovább? The post Heti horoszkóp: évzáró héten tisztulnak a fókuszok, és a lényeg kerülhet előtérbe first appeared on nlc.",
+    "importance_score": 23.0,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6027,7 +6087,7 @@
     "lead_hu": "A Csorba Győző Könyvtár idén már tizedik alkalommal szervezte meg karácsonyi cipősdoboz-akcióját.",
     "content_hu": "A Csorba Győző Könyvtár idén már tizedik alkalommal szervezte meg karácsonyi cipősdoboz-akcióját.",
     "importance_score": 23.0,
-    "top_rank": 106,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6070,7 +6130,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 23.0,
-    "top_rank": 107,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6113,7 +6173,7 @@
       "wiki_en": "Balatonföldvár"
     },
     "importance_score": 23.0,
-    "top_rank": 108,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6156,7 +6216,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 109,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6199,7 +6259,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 110,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6242,7 +6302,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 111,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6285,7 +6345,7 @@
       "wiki_en": "Cuba"
     },
     "importance_score": 23.0,
-    "top_rank": 112,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6328,7 +6388,37 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 113,
+    "top_rank": 115,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_065295fcc1",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.kisalfold.hu/2026/12/h_TDPhUK1rAqqunA_SqFH81d8p5wvZnpYfdqVeUZ_Y0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMjYvMTZmYjQwZDM2M2Q3YzA4MGU2OWNlZGViMGIzMjBhNGFmNGYxNGRkZGY5NzViMzk2Zjc3NTk4M2M2YzkyYjM3Mw.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Kisalföld (Győr)",
+        "title": "120 helyen gyűjtik a karácsonyfákat Győrben – Mutatjuk, meddig lehet leadni a fenyőket",
+        "link": "https://www.kisalfold.hu/helyi-kozelet/2026/12/fenyofagyujto-hely-2026-gyor-gyhg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Kisalföld (Győr)",
+        "title": "Mutatjuk, hol lehet leadni a karácsonyfákat Győrben: 120 gyűjtőpontot jelöltek ki",
+        "link": "https://www.kisalfold.hu/helyi-kozelet/2026/12/mutatjuk-hol-lehet-leadni-a-karacsonyfakat-gyorben-120-gyujtopontot-jeloltek-ki?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798445578,
+    "title_hu": "120 helyen gyűjtik a karácsonyfákat Győrben – Mutatjuk, meddig lehet leadni a fenyőket",
+    "lead_hu": "December 28-tól már megszabadulhatunk az ünnepi időszak után a karácsonyfáktól Győrben. A GYHG összesen 120 kijelölt fenyőfagyűjtő helyet biztosít a városban.",
+    "content_hu": "December 28-tól már megszabadulhatunk az ünnepi időszak után a karácsonyfáktól Győrben. A GYHG összesen 120 kijelölt fenyőfagyűjtő helyet biztosít a városban.",
+    "importance_score": 23.0,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6371,7 +6461,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 114,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6414,7 +6504,37 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 115,
+    "top_rank": 118,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_193ad506c4",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Milliós svájci sílécekkel jelent meg Kim Dzsongun lánya – pedig ilyen luxuscikkeket tilos Észak-Koreába exportálni",
+        "link": "https://nlc.hu/szabadido/20261228/kim-dzsongun-lanya-svajci-luxus-silec/30w1qf1"
+      },
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Milliós svájci sílécekkel jelent meg Kim Dzsongun lánya – pedig ilyen luxuscikkeket tilos Észak-Koreába exportálni",
+        "link": "https://nlc.hu/ezvan/20261228/kim-dzsongun-lanya-svajci-luxus-silec/55b8njk"
+      }
+    ],
+    "published_at": 1798443180,
+    "title_hu": "Milliós svájci sílécekkel jelent meg Kim Dzsongun lánya – pedig ilyen luxuscikkeket tilos Észak-Koreába exportálni",
+    "lead_hu": "Nem akármilyen felszereléssel próbálhatta ki Észak-Korea új síközpontját Kim Dzsongun tinédzser lánya. A róla készült felvételeken egy méregdrága svájci márka logójára emlékeztető jelzés látható a síl…",
+    "content_hu": "Nem akármilyen felszereléssel próbálhatta ki Észak-Korea új síközpontját Kim Dzsongun tinédzser lánya. A róla készült felvételeken egy méregdrága svájci márka logójára emlékeztető jelzés látható a sílécein, noha az ENSZ-szankciók tiltják az ilyen luxuscikkek exportját az országba. A gyártó tagadja, hogy Észak-Koreába szállított volna, a felszerelés eredetét pedig egyelőre nem sikerült tisztázni. The post Milliós svájci sílécekkel jelent meg Kim Dzsongun lánya – pedig ilyen luxuscikkeket tilos Észak-Koreába exportálni first appeared on nlc.",
+    "importance_score": 23.0,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6444,7 +6564,7 @@
     "lead_hu": "Elhunyt egy orvos, a nagykanizsai kórház anaesthesiológiai osztálya közölte a szomorú hírt.",
     "content_hu": "Elhunyt egy orvos, a nagykanizsai kórház anaesthesiológiai osztálya közölte a szomorú hírt.",
     "importance_score": 20.0,
-    "top_rank": 116,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6487,7 +6607,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 20.0,
-    "top_rank": 117,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6530,7 +6650,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 118,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6560,7 +6680,7 @@
     "lead_hu": "Bóka János írása a Facebookon....",
     "content_hu": "Bóka János írása a Facebookon.",
     "importance_score": 20.0,
-    "top_rank": 119,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6603,7 +6723,7 @@
       "wiki_en": "Paks II Nuclear Power Plant"
     },
     "importance_score": 20.0,
-    "top_rank": 120,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6646,7 +6766,7 @@
       "wiki_en": "Danube"
     },
     "importance_score": 20.0,
-    "top_rank": 121,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6745,6 +6865,31 @@
     "title_hu": "Miért műttetik magukat felismerhetetlenre Trump lojalistái?",
     "lead_hu": "Kíváncsiak voltunk, miért szabatja át az arcát a republikánus elit akár a megbotránkoztatás árán is. The post Miért műttetik magukat felismerhetetlenre Trump lojalistái? first appeared on 24.hu.",
     "content_hu": "Kíváncsiak voltunk, miért szabatja át az arcát a republikánus elit akár a megbotránkoztatás árán is. The post Miért műttetik magukat felismerhetetlenre Trump lojalistái? first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_9155fb8ee8",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.nool.hu/2026/12/4diKzvX1FFY8BuzhJPSU8Hf2nurXT89bkWD33iEmU4c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ub29sL2ltYWdlcy8yMDI2LzEyLzIzL2UzMjJjODY0ZTRmZGU4MzczZmI3ZTU4NWUyZWY3MmE5YTBlMDQwOGU4YmQyMGZmMGFlZDZjM2VjMzRhNTU3OGE.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "NOOL (Nógrád)",
+        "title": "Meglepő kivétel a KRESZ-ben: ott is mérhet a traffipax, ahol totál biztonságban érzed magad",
+        "link": "https://www.nool.hu/helyi-kozelet/2026/12/traffipax-sebessegmeres-auto-rendor-kresz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798484079,
+    "title_hu": "Meglepő kivétel a KRESZ-ben: ott is mérhet a traffipax, ahol totál biztonságban érzed magad",
+    "lead_hu": "A traffipaxos rendőrautó olyan helyen is megállhat, ahol más járműveknek ezt tiltja a KRESZ....",
+    "content_hu": "A traffipaxos rendőrautó olyan helyen is megállhat, ahol más járműveknek ezt tiltja a KRESZ.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -7620,31 +7765,6 @@
     "title_hu": "Ziccer Top10: a 2026-os futballév legfontosabb eseményei Messi és CR búcsújától a Szoboszlai-Tóth Alex pacsiig",
     "lead_hu": "Messi és Ronaldo búcsúja, Szoboszlai Dominik szettjei, a Fradiváros, a debreceni ultrák akkugyáras molinója és Infantino 72 órás vb-eladása: a Ziccer évzáró különkiadásában összeállítottuk 2026 legfon…",
     "content_hu": "Messi és Ronaldo búcsúja, Szoboszlai Dominik szettjei, a Fradiváros, a debreceni ultrák akkugyáras molinója és Infantino 72 órás vb-eladása: a Ziccer évzáró különkiadásában összeállítottuk 2026 legfontosabb, legviccesebb és legbizarrabb futballtörténeteinek toplistáját. The post Ziccer Top10: a 2026-os futballév legfontosabb eseményei Messi és CR búcsújától a Szoboszlai-Tóth Alex pacsiig first appeared on 24.hu.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_71233fa834",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/28/cikk_kartyas_fizetes_online_pexels.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Egyre többen vásárolnak online, az idősebbek körében is nőtt az arány",
-        "link": "https://maszol.ro/gazdasag/Egyre-tobben-vasarolnak-online-az-idosebbek-koreben-is-nott-az-arany"
-      }
-    ],
-    "published_at": 1798480680,
-    "title_hu": "Egyre többen vásárolnak online, az idősebbek körében is nőtt az arány",
-    "lead_hu": "Romániában idén mintegy 9,1 millióan vásároltak termékeket vagy szolgáltatásokat az interneten, 600 ezerrel, azaz 7,1 százalékkal többen, mint tavaly.",
-    "content_hu": "Romániában idén mintegy 9,1 millióan vásároltak termékeket vagy szolgáltatásokat az interneten, 600 ezerrel, azaz 7,1 százalékkal többen, mint tavaly.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -15801,31 +15921,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_d99541fb98",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "Heti horoszkóp: évzáró héten tisztulnak a fókuszok, és a lényeg kerülhet előtérbe",
-        "link": "https://nlc.hu/horoszkop/20261228/heti-horoszkop-2026-12-28/stvj77s"
-      }
-    ],
-    "published_at": 1798452180,
-    "title_hu": "Heti horoszkóp: évzáró héten tisztulnak a fókuszok, és a lényeg kerülhet előtérbe",
-    "lead_hu": "Az év utolsó napjai és az újév első napja most nem a nagy rohanásról, hanem a rendeződésről szólnak. A heti horoszkóp segít meglátni, hol érdemes lassítani vagy hol jöhet egy fontos felismerés. Készen…",
-    "content_hu": "Az év utolsó napjai és az újév első napja most nem a nagy rohanásról, hanem a rendeződésről szólnak. A heti horoszkóp segít meglátni, hol érdemes lassítani vagy hol jöhet egy fontos felismerés. Készen állsz arra, hogy az évkezdésben már tisztább szívvel és fejjel indulj tovább? The post Heti horoszkóp: évzáró héten tisztulnak a fókuszok, és a lényeg kerülhet előtérbe first appeared on nlc.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_a278dff781",
     "tags": [
       "kultura"
@@ -17626,31 +17721,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_065295fcc1",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.kisalfold.hu/2026/12/h_TDPhUK1rAqqunA_SqFH81d8p5wvZnpYfdqVeUZ_Y0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMjYvMTZmYjQwZDM2M2Q3YzA4MGU2OWNlZGViMGIzMjBhNGFmNGYxNGRkZGY5NzViMzk2Zjc3NTk4M2M2YzkyYjM3Mw.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Kisalföld (Győr)",
-        "title": "120 helyen gyűjtik a karácsonyfákat Győrben – Mutatjuk, meddig lehet leadni a fenyőket",
-        "link": "https://www.kisalfold.hu/helyi-kozelet/2026/12/fenyofagyujto-hely-2026-gyor-gyhg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798445578,
-    "title_hu": "120 helyen gyűjtik a karácsonyfákat Győrben – Mutatjuk, meddig lehet leadni a fenyőket",
-    "lead_hu": "December 28-tól már megszabadulhatunk az ünnepi időszak után a karácsonyfáktól Győrben. A GYHG összesen 120 kijelölt fenyőfagyűjtő helyet biztosít a városban.",
-    "content_hu": "December 28-tól már megszabadulhatunk az ünnepi időszak után a karácsonyfáktól Győrben. A GYHG összesen 120 kijelölt fenyőfagyűjtő helyet biztosít a városban.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_40b9b5a7a8",
     "tags": [
       "altalanos"
@@ -18420,31 +18490,6 @@
     "title_hu": "Zseniális takarítási trükkök a lakásban, amikre kevesen gondolnak: videón mutatjuk a megoldást",
     "lead_hu": "A lakás rendben tartása könnyebb, ha ismersz néhány egyszerű trükköt, amelyekkel a rejtett koszfoltok is eltűnnek.",
     "content_hu": "A lakás rendben tartása könnyebb, ha ismersz néhány egyszerű trükköt, amelyekkel a rejtett koszfoltok is eltűnnek.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_193ad506c4",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "Milliós svájci sílécekkel jelent meg Kim Dzsongun lánya – pedig ilyen luxuscikkeket tilos Észak-Koreába exportálni",
-        "link": "https://nlc.hu/szabadido/20261228/kim-dzsongun-lanya-svajci-luxus-silec/30w1qf1"
-      }
-    ],
-    "published_at": 1798443180,
-    "title_hu": "Milliós svájci sílécekkel jelent meg Kim Dzsongun lánya – pedig ilyen luxuscikkeket tilos Észak-Koreába exportálni",
-    "lead_hu": "Nem akármilyen felszereléssel próbálhatta ki Észak-Korea új síközpontját Kim Dzsongun tinédzser lánya. A róla készült felvételeken egy méregdrága svájci márka logójára emlékeztető jelzés látható a síl…",
-    "content_hu": "Nem akármilyen felszereléssel próbálhatta ki Észak-Korea új síközpontját Kim Dzsongun tinédzser lánya. A róla készült felvételeken egy méregdrága svájci márka logójára emlékeztető jelzés látható a sílécein, noha az ENSZ-szankciók tiltják az ilyen luxuscikkek exportját az országba. A gyártó tagadja, hogy Észak-Koreába szállított volna, a felszerelés eredetét pedig egyelőre nem sikerült tisztázni. The post Milliós svájci sílécekkel jelent meg Kim Dzsongun lánya – pedig ilyen luxuscikkeket tilos Észak-Koreába exportálni first appeared on nlc.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
