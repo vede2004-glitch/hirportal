@@ -803,100 +803,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_4cdda4de38",
-    "tags": [
-      "szucsava",
-      "robbanas",
-      "egesi-serulesek",
-      "gazszivargas"
-    ],
-    "fingerprint": "8b1ca581e7f71c583bda614fd927a41d",
-    "synth_links": [
-      "https://adevarul.ro/stiri-locale/suceava/explozie-intr-un-bloc-de-locuinte-din-suceava-2581976.html",
-      "https://maszol.ro/belfold/Negyen-serultek-meg-egy-tombhazban-tortent-robbanasban",
-      "https://stirileprotv.ro/stiri/actualitate/explozie-devastatoare-intr-un-bloc-din-suceava-in-a-doua-zi-de-craciun-o-familie-lupta-pentru-viata.html",
-      "https://stirileprotv.ro/stiri/actualitate/explozie-intr-un-bloc-din-suceava-trei-persoane-au-suferit-arsuri-iar-o-alta-victima-a-facut-atac-de-panica.html",
-      "https://www.digi24.ro/stiri/explozie-intr-un-bloc-de-locuinte-din-suceava-mai-multe-persoane-au-fost-duse-la-spital-dupa-ce-au-suferit-arsuri-4095931",
-      "https://www.g4media.ro/explozie-intr-un-bloc-de-locuinte-din-suceava-trei-persoane-au-suferit-arsuri-fiind-transportate-la-spital.html",
-      "https://www.mediafax.ro/social/explozie-puternica-intr-un-bloc-din-suceava-mai-multe-persoane-au-nevoie-de-ingrijiri-medicale-23866068",
-      "https://www.news.ro/social/sanatate/doi-dintre-pacientii-raniti-in-explozia-din-suceava-sunt-in-stare-grava-tanarul-de-18-ani-se-afla-intr-o-stare-satisfacatoare-1922404627002026121723093264",
-      "https://www.sfin.ro/explozia-din-suceava-victime-stare-grava/",
-      "https://www.sfin.ro/explozie-bloc-suceava/"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33631/23092029/1/pompierii.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 10,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Explozie într-un bloc de locuințe din Suceava. Mai multe persoane au fost duse la spital după ce au suferit arsuri",
-        "link": "https://www.digi24.ro/stiri/explozie-intr-un-bloc-de-locuinte-din-suceava-mai-multe-persoane-au-fost-duse-la-spital-dupa-ce-au-suferit-arsuri-4095931"
-      },
-      {
-        "source": "Maszol",
-        "title": "Négyen sérültek meg egy tömbházban történt robbanásban",
-        "link": "https://maszol.ro/belfold/Negyen-serultek-meg-egy-tombhazban-tortent-robbanasban"
-      },
-      {
-        "source": "G4Media",
-        "title": "Explozie într-un bloc de locuințe din Suceava / Trei persoane au suferit arsuri, fiind transportate la spital",
-        "link": "https://www.g4media.ro/explozie-intr-un-bloc-de-locuinte-din-suceava-trei-persoane-au-suferit-arsuri-fiind-transportate-la-spital.html"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Explozie într-un bloc de locuințe din Suceava. Trei persoane au ajuns la spital cu arsuri",
-        "link": "https://adevarul.ro/stiri-locale/suceava/explozie-intr-un-bloc-de-locuinte-din-suceava-2581976.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Explozie într-un bloc din Suceava. Trei persoane au suferit arsuri, iar o altă victimă a făcut atac de panică",
-        "link": "https://stirileprotv.ro/stiri/actualitate/explozie-intr-un-bloc-din-suceava-trei-persoane-au-suferit-arsuri-iar-o-alta-victima-a-facut-atac-de-panica.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Explozie puternică într-un bloc din Suceava. Mai multe persoane au nevoie de îngrijiri medicale",
-        "link": "https://www.mediafax.ro/social/explozie-puternica-intr-un-bloc-din-suceava-mai-multe-persoane-au-nevoie-de-ingrijiri-medicale-23866068"
-      },
-      {
-        "source": "News.ro",
-        "title": "Doi dintre pacienţii răniţi în explozia din Suceava sunt în stare gravă / Tânărul de 18 ani se află într-o stare ”satisfăcătoare”",
-        "link": "https://www.news.ro/social/sanatate/doi-dintre-pacientii-raniti-in-explozia-din-suceava-sunt-in-stare-grava-tanarul-de-18-ani-se-afla-intr-o-stare-satisfacatoare-1922404627002026121723093264"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Explozie într-un bloc din Suceava: trei persoane au fost transportate la spital, iar o alta a suferit un atac de panică",
-        "link": "https://www.sfin.ro/explozie-bloc-suceava/"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Explozie devastatoare într-un bloc din Suceava, în a doua zi de Crăciun. O familie luptă pentru viață",
-        "link": "https://stirileprotv.ro/stiri/actualitate/explozie-devastatoare-intr-un-bloc-din-suceava-in-a-doua-zi-de-craciun-o-familie-lupta-pentru-viata.html"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Explozia din Suceava: două victime sunt în stare gravă, iar tânărul de 18 ani este „satisfăcător”",
-        "link": "https://www.sfin.ro/explozia-din-suceava-victime-stare-grava/"
-      }
-    ],
-    "published_at": 1798439043,
-    "title_hu": "Szucsávai robbanás: egy család három tagja sérült meg, ketten súlyos állapotban vannak",
-    "lead_hu": "A szucsávai tömbházban történt gázrobbanásban egy 58 éves férfi, 54 éves felesége és 18 éves fiuk sérült meg. A szülők állapota súlyos, a fiatalé kielégítő; a férfit külföldi égéscentrumba is átszállíthatják.",
-    "content_hu": "• **Három családtag sérült meg** A robbanás után egy 58 éves férfit, 54 éves feleségét és 18 éves fiukat vitték kórházba. A férfi testfelületének közel 90 százaléka megégett, intubálták és gépi lélegeztetésre szorul. Feleségének égési sérülései testfelületének 19 százalékát érintik, a légutak is károsodtak; őt szintén intubálták és intenzív osztályon kezelik.\n\n• **A fiatal állapota kielégítő** A 18 éves fiú testfelületének 10 százalékán keletkeztek égési sérülések. Állapota stabilizálódott, és kielégítőnek minősítették.\n\n• **Külföldi ellátást kereshetnek az apának** A sajtóban megjelent tájékoztatás szerint Romániában nem találtak szabad helyet a súlyos égési sérültek ellátására, ezért a férfi külföldi kórházba, akár Brüsszelbe kerülhet. A nő kezelésének helyéről nem közöltek ilyen tervet.\n\n• **Tíz másik lakás is károsodott** A beszámolók szerint a robbanás egy, a gázkazánhoz engedély nélkül csatlakoztatott palackból eredhetett. A detonáció ajtókat és ablakokat rongált meg, tíz másik lakásban is károkat okozott, és a földszinti lakások egyikét sem kímélte. Tűz nem keletkezett; egy negyedik ember pánikroham miatt kapott ellátást.",
-    "title_ro": "Explozia din Suceava a rănit trei membri ai unei familii; doi sunt în stare gravă",
-    "lead_ro": "Un bărbat de 58 de ani, soția sa de 54 de ani și fiul lor de 18 ani au fost răniți în explozia produsă într-un bloc din Suceava. Părinții sunt în stare gravă, în timp ce starea tânărului este satisfăcătoare; bărbatul ar putea fi transferat la un centru pentru mari arși din străinătate.",
-    "content_ro": "• **Au fost răniți trei membri ai aceleiași familii** După deflagrație, un bărbat de 58 de ani, soția sa de 54 de ani și fiul lor de 18 ani au ajuns la spital. Aproape 90% din suprafața corporală a bărbatului a suferit arsuri; acesta a fost intubat și respiră cu ajutorul aparatelor. Soția are arsuri pe 19% din corp, inclusiv la nivelul căilor respiratorii, și este intubată, fiind tratată la terapie intensivă.\n\n• **Starea fiului este satisfăcătoare** Tânărul de 18 ani are arsuri pe 10% din suprafața corpului. Medicii au reușit să-i stabilizeze starea, descrisă ca satisfăcătoare.\n\n• **Se caută o posibilă soluție de transfer în străinătate** Potrivit informațiilor publicate, în România nu au fost găsite locuri disponibile pentru marii arși, astfel că bărbatul ar putea fi dus la un spital din afara țării, inclusiv la Bruxelles. Nu a fost anunțat un plan similar pentru tratamentul femeii.\n\n• **Alte zece locuințe au fost afectate** Deflagrația ar fi pornit de la o butelie conectată fără avize la centrala pe gaz. Suflul a avariat uși și ferestre și a afectat alte zece apartamente; niciun apartament de la parter nu a rămas neatins. Nu a izbucnit un incendiu, iar o a patra persoană a primit îngrijiri pentru un atac de panică.",
-    "kep_kereses": {
-      "wiki": "Szucsáva",
-      "wiki_en": "Suceava"
-    },
-    "importance_score": 108.0,
-    "top_rank": 7,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_c1750867c5",
     "tags": [
       "izraeli-politika",
@@ -987,6 +893,100 @@
       "wiki_en": "Benjamin Netanyahu"
     },
     "importance_score": 105.0,
+    "top_rank": 7,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_4cdda4de38",
+    "tags": [
+      "szucsava",
+      "robbanas",
+      "egesi-serulesek",
+      "gazszivargas"
+    ],
+    "fingerprint": "8b1ca581e7f71c583bda614fd927a41d",
+    "synth_links": [
+      "https://adevarul.ro/stiri-locale/suceava/explozie-intr-un-bloc-de-locuinte-din-suceava-2581976.html",
+      "https://maszol.ro/belfold/Negyen-serultek-meg-egy-tombhazban-tortent-robbanasban",
+      "https://stirileprotv.ro/stiri/actualitate/explozie-devastatoare-intr-un-bloc-din-suceava-in-a-doua-zi-de-craciun-o-familie-lupta-pentru-viata.html",
+      "https://stirileprotv.ro/stiri/actualitate/explozie-intr-un-bloc-din-suceava-trei-persoane-au-suferit-arsuri-iar-o-alta-victima-a-facut-atac-de-panica.html",
+      "https://www.digi24.ro/stiri/explozie-intr-un-bloc-de-locuinte-din-suceava-mai-multe-persoane-au-fost-duse-la-spital-dupa-ce-au-suferit-arsuri-4095931",
+      "https://www.g4media.ro/explozie-intr-un-bloc-de-locuinte-din-suceava-trei-persoane-au-suferit-arsuri-fiind-transportate-la-spital.html",
+      "https://www.mediafax.ro/social/explozie-puternica-intr-un-bloc-din-suceava-mai-multe-persoane-au-nevoie-de-ingrijiri-medicale-23866068",
+      "https://www.news.ro/social/sanatate/doi-dintre-pacientii-raniti-in-explozia-din-suceava-sunt-in-stare-grava-tanarul-de-18-ani-se-afla-intr-o-stare-satisfacatoare-1922404627002026121723093264",
+      "https://www.sfin.ro/explozia-din-suceava-victime-stare-grava/",
+      "https://www.sfin.ro/explozie-bloc-suceava/"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33631/23092029/1/pompierii.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 10,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Explozie într-un bloc de locuințe din Suceava. Mai multe persoane au fost duse la spital după ce au suferit arsuri",
+        "link": "https://www.digi24.ro/stiri/explozie-intr-un-bloc-de-locuinte-din-suceava-mai-multe-persoane-au-fost-duse-la-spital-dupa-ce-au-suferit-arsuri-4095931"
+      },
+      {
+        "source": "Maszol",
+        "title": "Négyen sérültek meg egy tömbházban történt robbanásban",
+        "link": "https://maszol.ro/belfold/Negyen-serultek-meg-egy-tombhazban-tortent-robbanasban"
+      },
+      {
+        "source": "G4Media",
+        "title": "Explozie într-un bloc de locuințe din Suceava / Trei persoane au suferit arsuri, fiind transportate la spital",
+        "link": "https://www.g4media.ro/explozie-intr-un-bloc-de-locuinte-din-suceava-trei-persoane-au-suferit-arsuri-fiind-transportate-la-spital.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Explozie într-un bloc de locuințe din Suceava. Trei persoane au ajuns la spital cu arsuri",
+        "link": "https://adevarul.ro/stiri-locale/suceava/explozie-intr-un-bloc-de-locuinte-din-suceava-2581976.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Explozie într-un bloc din Suceava. Trei persoane au suferit arsuri, iar o altă victimă a făcut atac de panică",
+        "link": "https://stirileprotv.ro/stiri/actualitate/explozie-intr-un-bloc-din-suceava-trei-persoane-au-suferit-arsuri-iar-o-alta-victima-a-facut-atac-de-panica.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Explozie puternică într-un bloc din Suceava. Mai multe persoane au nevoie de îngrijiri medicale",
+        "link": "https://www.mediafax.ro/social/explozie-puternica-intr-un-bloc-din-suceava-mai-multe-persoane-au-nevoie-de-ingrijiri-medicale-23866068"
+      },
+      {
+        "source": "News.ro",
+        "title": "Doi dintre pacienţii răniţi în explozia din Suceava sunt în stare gravă / Tânărul de 18 ani se află într-o stare ”satisfăcătoare”",
+        "link": "https://www.news.ro/social/sanatate/doi-dintre-pacientii-raniti-in-explozia-din-suceava-sunt-in-stare-grava-tanarul-de-18-ani-se-afla-intr-o-stare-satisfacatoare-1922404627002026121723093264"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Explozie într-un bloc din Suceava: trei persoane au fost transportate la spital, iar o alta a suferit un atac de panică",
+        "link": "https://www.sfin.ro/explozie-bloc-suceava/"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Explozie devastatoare într-un bloc din Suceava, în a doua zi de Crăciun. O familie luptă pentru viață",
+        "link": "https://stirileprotv.ro/stiri/actualitate/explozie-devastatoare-intr-un-bloc-din-suceava-in-a-doua-zi-de-craciun-o-familie-lupta-pentru-viata.html"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Explozia din Suceava: două victime sunt în stare gravă, iar tânărul de 18 ani este „satisfăcător”",
+        "link": "https://www.sfin.ro/explozia-din-suceava-victime-stare-grava/"
+      }
+    ],
+    "published_at": 1798439043,
+    "title_hu": "Szucsávai robbanás: egy család három tagja sérült meg, ketten súlyos állapotban vannak",
+    "lead_hu": "A szucsávai tömbházban történt gázrobbanásban egy 58 éves férfi, 54 éves felesége és 18 éves fiuk sérült meg. A szülők állapota súlyos, a fiatalé kielégítő; a férfit külföldi égéscentrumba is átszállíthatják.",
+    "content_hu": "• **Három családtag sérült meg** A robbanás után egy 58 éves férfit, 54 éves feleségét és 18 éves fiukat vitték kórházba. A férfi testfelületének közel 90 százaléka megégett, intubálták és gépi lélegeztetésre szorul. Feleségének égési sérülései testfelületének 19 százalékát érintik, a légutak is károsodtak; őt szintén intubálták és intenzív osztályon kezelik.\n\n• **A fiatal állapota kielégítő** A 18 éves fiú testfelületének 10 százalékán keletkeztek égési sérülések. Állapota stabilizálódott, és kielégítőnek minősítették.\n\n• **Külföldi ellátást kereshetnek az apának** A sajtóban megjelent tájékoztatás szerint Romániában nem találtak szabad helyet a súlyos égési sérültek ellátására, ezért a férfi külföldi kórházba, akár Brüsszelbe kerülhet. A nő kezelésének helyéről nem közöltek ilyen tervet.\n\n• **Tíz másik lakás is károsodott** A beszámolók szerint a robbanás egy, a gázkazánhoz engedély nélkül csatlakoztatott palackból eredhetett. A detonáció ajtókat és ablakokat rongált meg, tíz másik lakásban is károkat okozott, és a földszinti lakások egyikét sem kímélte. Tűz nem keletkezett; egy negyedik ember pánikroham miatt kapott ellátást.",
+    "title_ro": "Explozia din Suceava a rănit trei membri ai unei familii; doi sunt în stare gravă",
+    "lead_ro": "Un bărbat de 58 de ani, soția sa de 54 de ani și fiul lor de 18 ani au fost răniți în explozia produsă într-un bloc din Suceava. Părinții sunt în stare gravă, în timp ce starea tânărului este satisfăcătoare; bărbatul ar putea fi transferat la un centru pentru mari arși din străinătate.",
+    "content_ro": "• **Au fost răniți trei membri ai aceleiași familii** După deflagrație, un bărbat de 58 de ani, soția sa de 54 de ani și fiul lor de 18 ani au ajuns la spital. Aproape 90% din suprafața corporală a bărbatului a suferit arsuri; acesta a fost intubat și respiră cu ajutorul aparatelor. Soția are arsuri pe 19% din corp, inclusiv la nivelul căilor respiratorii, și este intubată, fiind tratată la terapie intensivă.\n\n• **Starea fiului este satisfăcătoare** Tânărul de 18 ani are arsuri pe 10% din suprafața corpului. Medicii au reușit să-i stabilizeze starea, descrisă ca satisfăcătoare.\n\n• **Se caută o posibilă soluție de transfer în străinătate** Potrivit informațiilor publicate, în România nu au fost găsite locuri disponibile pentru marii arși, astfel că bărbatul ar putea fi dus la un spital din afara țării, inclusiv la Bruxelles. Nu a fost anunțat un plan similar pentru tratamentul femeii.\n\n• **Alte zece locuințe au fost afectate** Deflagrația ar fi pornit de la o butelie conectată fără avize la centrala pe gaz. Suflul a avariat uși și ferestre și a afectat alte zece apartamente; niciun apartament de la parter nu a rămas neatins. Nu a izbucnit un incendiu, iar o a patra persoană a primit îngrijiri pentru un atac de panică.",
+    "kep_kereses": {
+      "wiki": "Szucsáva",
+      "wiki_en": "Suceava"
+    },
+    "importance_score": 103.0,
     "top_rank": 8,
     "is_top_hero": false,
     "is_top_list": true
@@ -1925,7 +1925,7 @@
       "wiki": "Mamaia",
       "wiki_en": "Mamaia"
     },
-    "importance_score": 78.0,
+    "importance_score": 73.0,
     "top_rank": 19,
     "is_top_hero": false,
     "is_top_list": true
@@ -2295,136 +2295,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_1c6c7f9cbf",
-    "tags": [
-      "japan",
-      "kivegzes",
-      "satoshi-uematsu",
-      "halalbuntetes"
-    ],
-    "fingerprint": "7e2078993ad5c7aa5bfd7569e3591bae",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/in-lume/japonia-a-executat-doi-condamnati-la-moarte-unul-2582116.html",
-      "https://stirileprotv.ro/stiri/international/doi-barbati-condamnati-la-moarte-au-fost-executati-in-japonia-unul-dintre-ei-a-masacrat-19-persoane-cu-dizabilitati.html",
-      "https://www.digi24.ro/stiri/externe/executii-prin-spanzurare-in-japonia-barbatul-care-a-ucis-cu-sange-rece-19-persoane-cu-dizabilitati-mintale-a-fost-spanzurat-4096901",
-      "https://www.mediafax.ro/externe/japonia-a-executat-doi-condamnati-la-moarte-unul-dintre-ei-este-autorul-celui-mai-sangeros-atac-in-masa-din-tara-de-dupa-al-doilea-razboi-mondial-23866461",
-      "https://www.news.ro/externe/japonia-a-executat-doi-condamnati-la-moarte-printre-care-un-barbat-care-a-ucis-19-persoane-cu-dizabilitati-mintale-1922403828362026120723094104"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33639/23094104/1/satoshi-uematsu.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Execuții prin spânzurare în Japonia: Bărbatul care a ucis cu sânge rece 19 persoane cu dizabilități mintale a fost spânzurat",
-        "link": "https://www.digi24.ro/stiri/externe/executii-prin-spanzurare-in-japonia-barbatul-care-a-ucis-cu-sange-rece-19-persoane-cu-dizabilitati-mintale-a-fost-spanzurat-4096901"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Japonia a executat doi condamnați la moarte. Unul dintre ei a ucis 19 persoane cu dizabilități în 2016",
-        "link": "https://adevarul.ro/stiri-externe/in-lume/japonia-a-executat-doi-condamnati-la-moarte-unul-2582116.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Japonia a executat doi condamnaţi la moarte, printre care un bărbat care a ucis 19 persoane cu dizabilităţi mintale",
-        "link": "https://www.news.ro/externe/japonia-a-executat-doi-condamnati-la-moarte-printre-care-un-barbat-care-a-ucis-19-persoane-cu-dizabilitati-mintale-1922403828362026120723094104"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Japonia a executat doi condamnați la moarte. Unul dintre ei este autorul celui mai sângeros atac în masă din țară de după al Doilea Război Mondial.",
-        "link": "https://www.mediafax.ro/externe/japonia-a-executat-doi-condamnati-la-moarte-unul-dintre-ei-este-autorul-celui-mai-sangeros-atac-in-masa-din-tara-de-dupa-al-doilea-razboi-mondial-23866461"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Doi bărbați condamnați la moarte au fost executați în Japonia. Unul dintre ei a masacrat 19 persoane cu dizabilități",
-        "link": "https://stirileprotv.ro/stiri/international/doi-barbati-condamnati-la-moarte-au-fost-executati-in-japonia-unul-dintre-ei-a-masacrat-19-persoane-cu-dizabilitati.html"
-      }
-    ],
-    "published_at": 1798450032,
-    "title_hu": "Kivégezték Satoshi Uematsut és egy másik halálraítéltet Japánban",
-    "lead_hu": "Japán hétfőn két halálraítéltet végzett ki, köztük Satoshi Uematsut, aki 19 ember haláláért felelt a 2016-os sagamiharai támadásban. A 36 éves férfit 26 ember megsebesítéséért is elítélték; a másik kivégzett, a 73 éves Shozo Nishiyama egy 1992-es rablógyilkosság miatt kapott halálbüntetést.",
-    "content_hu": "• **Két kivégzés** Japánban hétfőn két halálraítélt büntetését hajtották végre; mindkét kivégzés akasztással történt.\n\n• **A sagamiharai támadás** Satoshi Uematsu 2016. július 26-án késsel támadt a Yamayuri-en nevű, fogyatékossággal élő embereket ellátó intézmény lakóira. Tizenkilencen meghaltak, 26-an megsérültek, köztük az intézmény két dolgozója; a sebesültek fele súlyos állapotba került.\n\n• **Uematsu ítélete** A 36 éves férfit 2020 márciusában ítélte halálra a jokohamai bíróság. A tárgyalás során nem mutatott megbánást, és a fogyatékossággal élő emberekről ellenségesen beszélt.\n\n• **Shozo Nishiyama ügye** A 73 éves férfit egy 1992-es rablás közben elkövetett emberölésért ítélték halálra. A bűncselekményt feltételes szabadságra bocsátása idején követte el, miután korábban hasonló ügyben börtönbüntetést töltött le.\n\n• **A kivégzések jóváhagyása** Takashi Yamashita igazságügyi miniszter sajtótájékoztatón jelentette be a végrehajtást. Uematsu két perújítási kérelmét korábban elutasította a japán legfelsőbb bíróság.\n\n• **Halálraítéltek Japánban** Yamashita közlése szerint az országban 97 ember vár kivégzésre, közülük 42-en perújítást kértek. Japán és az Egyesült Államok a G7 egyetlen olyan tagja, amely továbbra is alkalmazza a halálbüntetést.",
-    "title_ro": "Satoshi Uematsu și un alt condamnat la moarte au fost executați în Japonia",
-    "lead_ro": "Japonia a executat luni doi bărbați condamnați la moarte, printre care Satoshi Uematsu, responsabil pentru uciderea a 19 persoane în atacul din Sagamihara din 2016. Uematsu, în vârstă de 36 de ani, a fost condamnat și pentru rănirea altor 26 de persoane; celălalt executat, Shozo Nishiyama, avea 73 de ani și fusese condamnat pentru o crimă comisă în timpul unui jaf în 1992.",
-    "content_ro": "• **Două execuții** Japonia a pus luni în aplicare pedepsele capitale pentru doi condamnați. Ambele execuții au fost efectuate prin spânzurare.\n\n• **Atacul din Sagamihara** La 26 iulie 2016, Satoshi Uematsu a atacat cu un cuțit rezidenții centrului Yamayuri-en, care oferea îngrijire persoanelor cu dizabilități. Nouăsprezece oameni au murit, iar 26 au fost răniți, inclusiv doi angajați ai instituției; jumătate dintre răniți au suferit leziuni grave.\n\n• **Condamnarea lui Uematsu** Bărbatul de 36 de ani a fost condamnat la moarte în martie 2020 de o instanță din Yokohama. În timpul procesului nu și-a exprimat regretul și a făcut declarații ostile despre persoanele cu dizabilități.\n\n• **Cazul lui Shozo Nishiyama** Nishiyama, în vârstă de 73 de ani, a primit pedeapsa capitală pentru uciderea unei femei în cursul unui jaf din 1992. Fapta a avut loc în perioada în care se afla în libertate condiționată, după ce executase o pedeapsă pentru o infracțiune asemănătoare.\n\n• **Aprobarea execuțiilor** Ministrul Justiției, Takashi Yamashita, a făcut anunțul în cadrul unei conferințe de presă. Curtea Supremă a Japoniei respinsese anterior două solicitări ale lui Uematsu pentru rejudecarea cazului.\n\n• **Persoanele condamnate la moarte în Japonia** Potrivit lui Yamashita, în țară sunt 97 de persoane condamnate la moarte, dintre care 42 au cerut rejudecarea. Japonia și Statele Unite sunt singurele state din G7 care păstrează pedeapsa capitală.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 65.0,
-    "top_rank": 25,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_1035d3fcee",
-    "tags": [
-      "donald-trump",
-      "kuba",
-      "egyesult-allamok",
-      "marco-rubio",
-      "dronprogram"
-    ],
-    "fingerprint": "ef182c60da8da6ec21244a46d704be3b",
-    "synth_links": [
-      "https://hotnews.ro/prima-declaratie-a-secretarului-de-stat-american-dupa-atacul-asupra-cubei-2443640",
-      "https://stirileprotv.ro/stiri/international/de-ce-este-cuba-atat-de-importanta-pentru-sua-pozitia-strategica-a-insulei-si-legaturile-cu-rusia-si-china.html",
-      "https://www.digi24.ro/stiri/externe/cuba-revendica-dreptul-legitim-de-a-se-apara-in-fata-unui-atac-american-4096861",
-      "https://www.g4media.ro/cuba-isi-revendica-dreptul-legitim-de-a-se-apara-in-fata-unui-atac-american-trump-a-afirmat-ca-statele-unite-au-ocazia-de-a-elibera-cuba.html",
-      "https://www.g4media.ro/de-ce-sunt-atat-de-proaste-relatiile-dintre-sua-si-cuba.html",
-      "https://www.mediafax.ro/stirile-zilei/poporul-cubanez-merita-libertate-prosperitate-si-pace-marco-rubio-sprijina-decizia-lui-trump-privind-atacul-asupra-cubei-23866453"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI4JTJGMzE0NDQ1OF8zMTQ0/NDU4X0N1YmEtcHJvZmltZWRpYS0xMTYy/NDk4NjMzLmpwZyZoYXNoPTU2MjIyNjRiMzQxYjRmMGFkNjk3YTViN2RhM2U5OWI0.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Cuba își revendică „dreptul legitim” de a se apăra în fața unui atac american / Trump a afirmat că Statele Unite au „ocazia de a elibera Cuba”",
-        "link": "https://www.g4media.ro/cuba-isi-revendica-dreptul-legitim-de-a-se-apara-in-fata-unui-atac-american-trump-a-afirmat-ca-statele-unite-au-ocazia-de-a-elibera-cuba.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Cuba revendică „dreptul legitim” de a se apăra în faţa unui atac american",
-        "link": "https://www.digi24.ro/stiri/externe/cuba-revendica-dreptul-legitim-de-a-se-apara-in-fata-unui-atac-american-4096861"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "De ce este Cuba atât de importantă pentru SUA. Poziția strategică a insulei și legăturile cu Rusia și China",
-        "link": "https://stirileprotv.ro/stiri/international/de-ce-este-cuba-atat-de-importanta-pentru-sua-pozitia-strategica-a-insulei-si-legaturile-cu-rusia-si-china.html"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Prima declarație a secretarului de stat american după atacul asupra Cubei",
-        "link": "https://hotnews.ro/prima-declaratie-a-secretarului-de-stat-american-dupa-atacul-asupra-cubei-2443640"
-      },
-      {
-        "source": "Mediafax",
-        "title": "„Poporul cubanez merită libertate, prosperitate și pace”. Marco Rubio sprijină decizia lui Trump privind atacul asupra Cubei",
-        "link": "https://www.mediafax.ro/stirile-zilei/poporul-cubanez-merita-libertate-prosperitate-si-pace-marco-rubio-sprijina-decizia-lui-trump-privind-atacul-asupra-cubei-23866453"
-      }
-    ],
-    "published_at": 1798449787,
-    "title_hu": "Trump kubai csapásról számolt be, Rubio a drónprogramot nevezte fenyegetésnek",
-    "lead_hu": "Donald Trump amerikai elnök közlése szerint az amerikai légierő csapást mért egy havannai katonai létesítményre és hajógyárra. Marco Rubio külügyminiszter a kubai drónprogramot az Egyesült Államok biztonságát fenyegető veszélyként jellemezte, és a kubaiak szabadságát, jólétét és békéjét sürgette.",
-    "content_hu": "• **A csapás bejelentése** Donald Trump hétfőn azt mondta, az amerikai légierő korlátozott támadást hajtott végre Kuba ellen. Közlése szerint a havannai kikötőben egy katonai létesítményt és hajógyárat ért a csapás, ahol a kubai vezetés támadó drónokat fejlesztett és tesztelt.\n\n• **Rubio indoklása és üzenete** Marco Rubio külügyminiszter a kubai drónprogramot az Egyesült Államok nemzetbiztonságát fenyegető veszélynek nevezte. A 2026. december 28-i bejegyzésében célzott és sikeres akcióként értékelte a csapást, és azt írta, hogy a kubaiak szabadságot, jólétet és békét érdemelnek. A kubai rendszert 68 éve tartó elnyomással és szegénységgel kapcsolta össze. A Fehér Ház által közzétett felvételeken a közlésük szerint kubai drónok és rakéták láthatók.\n\n• **Kuba önvédelmi álláspontja** Bruno Rodríguez kubai külügyminiszter korábban azt mondta, országa nem jelent katonai fenyegetést az Egyesült Államokra, de joga van megvédeni lakosságát, függetlenségét és szuverenitását. Trump korábban Kuba „felszabadításának” lehetőségéről és a kubai fegyverfejlesztésekről is beszélt.\n\n• **Kína tiltakozása és Kuba stratégiai helyzete** Guo Jiakun kínai külügyi szóvivő az amerikai katonai fenyegetések, a blokád és a szankciók megszüntetését sürgette, egyúttal támogatásáról biztosította Kubát. A Floridától kevesebb mint 150 kilométerre fekvő sziget katonai és hírszerzési szempontból is jelentős. A CSIS elemzése négy kubai létesítményt nevez meg, amelyek kínai elektronikus hírszerzési műveleteket segíthetnek.\n\n• **Katonai mozgások és nyomásgyakorlás** Az AFP adatelemzése szerint az előző napokban legalább 22 amerikai légi utántöltő repülőgép érkezett floridai támaszpontokra, emellett amerikai katonák a guantánamói bázis közelében is gyakorlatoztak. Washington 2026 eleje óta olajblokáddal és új szankciókkal fokozta a Havannára nehezedő nyomást.",
-    "title_ro": "Trump a anunțat un atac asupra Cubei, iar Rubio a denunțat programul de drone",
-    "lead_ro": "Președintele american Donald Trump a declarat că forțele aeriene ale SUA au lovit o instalație militară și un șantier naval din Havana. Secretarul de stat Marco Rubio a prezentat programul cubanez de drone drept o amenințare la adresa securității SUA și a afirmat că populația Cubei merită libertate, prosperitate și pace.",
-    "content_ro": "• **Anunțul atacului** Donald Trump a declarat luni că forțele aeriene americane au desfășurat o operațiune limitată împotriva Cubei. Potrivit președintelui, atacul a vizat o instalație militară și un șantier naval din portul Havanei, unde conducerea cubaneză ar fi dezvoltat și testat drone de atac.\n\n• **Argumentele și mesajul lui Rubio** Secretarul de stat Marco Rubio a descris programul cubanez de drone drept o amenințare la adresa securității naționale a SUA. Într-o postare din 28 decembrie 2026, el a caracterizat operațiunea ca fiind țintită și reușită și a spus că populația Cubei merită libertate, prosperitate și pace. Rubio a asociat sistemul cubanez cu 68 de ani de opresiune și sărăcie. Imaginile publicate de Casa Albă ar arăta, potrivit instituției, drone și rachete cubaneze.\n\n• **Poziția Cubei privind autoapărarea** Ministrul cubanez de externe Bruno Rodríguez declarase anterior că țara sa nu reprezintă o amenințare militară pentru SUA, dar are dreptul să-și apere populația, independența și suveranitatea. Trump vorbise în trecut despre posibilitatea „eliberării” Cubei și despre dezvoltarea de armament pe insulă.\n\n• **Protestul Chinei și poziția strategică a Cubei** Purtătorul de cuvânt al diplomației chineze, Guo Jiakun, a cerut oprirea amenințărilor militare americane, a blocadei și a sancțiunilor și a reafirmat sprijinul Beijingului pentru Cuba. Insula, aflată la mai puțin de 150 de kilometri de Florida, are importanță militară și de intelligence. O analiză CSIS menționează patru instalații cubaneze care ar putea sprijini activități chineze de intelligence electronic.\n\n• **Mișcări militare și presiuni** O analiză a datelor realizată de AFP a indicat că cel puțin 22 de avioane americane de realimentare au ajuns în zilele precedente la baze din Florida. Militari americani au desfășurat și un exercițiu în apropierea bazei de la Guantánamo. De la începutul lui 2026, Washingtonul a intensificat presiunea asupra Havanei printr-o blocadă petrolieră și noi sancțiuni.",
-    "kep_kereses": {
-      "wiki": "Kuba",
-      "wiki_en": "Cuba"
-    },
-    "importance_score": 65.0,
-    "top_rank": 26,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_1c42de5fdc",
     "tags": [
       "bucuresti",
@@ -2480,7 +2350,7 @@
       "wiki_en": ""
     },
     "importance_score": 60.0,
-    "top_rank": 27,
+    "top_rank": 25,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2538,7 +2408,7 @@
       "wiki_en": ""
     },
     "importance_score": 60.0,
-    "top_rank": 28,
+    "top_rank": 26,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2609,7 +2479,7 @@
       "wiki_en": ""
     },
     "importance_score": 60.0,
-    "top_rank": 29,
+    "top_rank": 27,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2679,7 +2549,7 @@
       "wiki_en": "Eugeniu Carada"
     },
     "importance_score": 60.0,
-    "top_rank": 30,
+    "top_rank": 28,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2749,7 +2619,7 @@
       "wiki_en": "Iran"
     },
     "importance_score": 60.0,
-    "top_rank": 31,
+    "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2819,7 +2689,187 @@
       "wiki_en": ""
     },
     "importance_score": 60.0,
+    "top_rank": 30,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_b510e273b7",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2025/04/7925497-mediafax-foto-andreea-alexandru-1024x683.jpg",
+    "is_synthesized": false,
+    "sources_count": 6,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Două aeronave F-16 au decolat după detectarea unui contact radar în apropierea graniței cu Ucraina",
+        "link": "https://www.mediafax.ro/social/doua-aeronave-f-16-au-decolat-dupa-detectarea-unui-contact-radar-in-apropierea-granitei-cu-ucraina-23866196"
+      },
+      {
+        "source": "News.ro",
+        "title": "Radarele Armatei au detectat un contact radar la nord-est de Vâlcove, în Ucraina / Două aeronave F-16 au decolat de la Baza 86 Aeriană Feteşti",
+        "link": "https://www.news.ro/eveniment/radarele-armatei-au-detectat-un-contact-radar-la-nord-est-de-valcove-in-ucraina-doua-aeronave-f-16-au-decolat-de-la-baza-86-aeriana-fetesti-1922404427002026121623093124"
+      },
+      {
+        "source": "Digi24",
+        "title": "Radarele Armatei au detectat un contact radar la nord-est de Vâlcov, în Ucraina. Două aeronave F-16 au decolat în misiune",
+        "link": "https://www.digi24.ro/stiri/radarele-armatei-au-detectat-un-contact-radar-la-nord-est-de-valcov-in-ucraina-doua-aeronave-f-16-au-decolat-in-misiune-4096421"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Nouă alertă în județul Tulcea, după detectarea unui contact radar în Ucraina. Două avioane F-16 au decolat de la Fetești",
+        "link": "https://stirileprotv.ro/stiri/actualitate/noua-alerta-in-judetul-tulcea-dupa-detectarea-unui-contact-radar-in-ucraina-doua-avioane-f-16-au-decolat-de-la-fetesti.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Radarele Armatei au detectat un nou contact radar la nord-est de Vâlcove, în Ucraina / Două aeronave F-16 au decolat de la Baza 86 Aeriană Feteşti",
+        "link": "https://www.news.ro/eveniment/radarele-armatei-au-detectat-un-nou-contact-radar-la-nord-est-de-valcove-in-ucraina-doua-aeronave-f-16-au-decolat-de-la-baza-86-aeriana-fetesti-1922404427002026121623093124"
+      },
+      {
+        "source": "Mediafax",
+        "title": "MApN: O nouă țintă aeriană, detectată în apropierea graniței cu România. A fost emis un mesaj RO-Alert în nordul județului Tulcea",
+        "link": "https://www.mediafax.ro/social/mapn-o-noua-tinta-aeriana-detectata-in-apropierea-granitei-cu-romania-a-fost-emis-un-mesaj-ro-alert-in-nordul-judetului-tulcea-23866196"
+      }
+    ],
+    "published_at": 1798382688,
+    "title_hu": "Două aeronave F-16 au decolat după detectarea unui contact radar în apropierea graniței cu Ucraina",
+    "lead_hu": "Sistemul de supraveghere radar al Ministerului Apărării Naționale a detectat duminică un contact radar la nord-est de localitatea Vâlcove, din Ucraina. În urma semnalării acestuia, două aeronave F-16 ...",
+    "content_hu": "Sistemul de supraveghere radar al Ministerului Apărării Naționale a detectat duminică un contact radar la nord-est de localitatea Vâlcove, din Ucraina. În urma semnalării acestuia, două aeronave F-16 ale Forțelor Aeriene Române au decolat de la Baza 86 Aeriană Fetești.",
+    "importance_score": 60.0,
+    "top_rank": 31,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_1c6c7f9cbf",
+    "tags": [
+      "japan",
+      "kivegzes",
+      "satoshi-uematsu",
+      "halalbuntetes"
+    ],
+    "fingerprint": "7e2078993ad5c7aa5bfd7569e3591bae",
+    "synth_links": [
+      "https://adevarul.ro/stiri-externe/in-lume/japonia-a-executat-doi-condamnati-la-moarte-unul-2582116.html",
+      "https://stirileprotv.ro/stiri/international/doi-barbati-condamnati-la-moarte-au-fost-executati-in-japonia-unul-dintre-ei-a-masacrat-19-persoane-cu-dizabilitati.html",
+      "https://www.digi24.ro/stiri/externe/executii-prin-spanzurare-in-japonia-barbatul-care-a-ucis-cu-sange-rece-19-persoane-cu-dizabilitati-mintale-a-fost-spanzurat-4096901",
+      "https://www.mediafax.ro/externe/japonia-a-executat-doi-condamnati-la-moarte-unul-dintre-ei-este-autorul-celui-mai-sangeros-atac-in-masa-din-tara-de-dupa-al-doilea-razboi-mondial-23866461",
+      "https://www.news.ro/externe/japonia-a-executat-doi-condamnati-la-moarte-printre-care-un-barbat-care-a-ucis-19-persoane-cu-dizabilitati-mintale-1922403828362026120723094104"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33639/23094104/1/satoshi-uematsu.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 5,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Execuții prin spânzurare în Japonia: Bărbatul care a ucis cu sânge rece 19 persoane cu dizabilități mintale a fost spânzurat",
+        "link": "https://www.digi24.ro/stiri/externe/executii-prin-spanzurare-in-japonia-barbatul-care-a-ucis-cu-sange-rece-19-persoane-cu-dizabilitati-mintale-a-fost-spanzurat-4096901"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Japonia a executat doi condamnați la moarte. Unul dintre ei a ucis 19 persoane cu dizabilități în 2016",
+        "link": "https://adevarul.ro/stiri-externe/in-lume/japonia-a-executat-doi-condamnati-la-moarte-unul-2582116.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Japonia a executat doi condamnaţi la moarte, printre care un bărbat care a ucis 19 persoane cu dizabilităţi mintale",
+        "link": "https://www.news.ro/externe/japonia-a-executat-doi-condamnati-la-moarte-printre-care-un-barbat-care-a-ucis-19-persoane-cu-dizabilitati-mintale-1922403828362026120723094104"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Japonia a executat doi condamnați la moarte. Unul dintre ei este autorul celui mai sângeros atac în masă din țară de după al Doilea Război Mondial.",
+        "link": "https://www.mediafax.ro/externe/japonia-a-executat-doi-condamnati-la-moarte-unul-dintre-ei-este-autorul-celui-mai-sangeros-atac-in-masa-din-tara-de-dupa-al-doilea-razboi-mondial-23866461"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Doi bărbați condamnați la moarte au fost executați în Japonia. Unul dintre ei a masacrat 19 persoane cu dizabilități",
+        "link": "https://stirileprotv.ro/stiri/international/doi-barbati-condamnati-la-moarte-au-fost-executati-in-japonia-unul-dintre-ei-a-masacrat-19-persoane-cu-dizabilitati.html"
+      }
+    ],
+    "published_at": 1798450032,
+    "title_hu": "Kivégezték Satoshi Uematsut és egy másik halálraítéltet Japánban",
+    "lead_hu": "Japán hétfőn két halálraítéltet végzett ki, köztük Satoshi Uematsut, aki 19 ember haláláért felelt a 2016-os sagamiharai támadásban. A 36 éves férfit 26 ember megsebesítéséért is elítélték; a másik kivégzett, a 73 éves Shozo Nishiyama egy 1992-es rablógyilkosság miatt kapott halálbüntetést.",
+    "content_hu": "• **Két kivégzés** Japánban hétfőn két halálraítélt büntetését hajtották végre; mindkét kivégzés akasztással történt.\n\n• **A sagamiharai támadás** Satoshi Uematsu 2016. július 26-án késsel támadt a Yamayuri-en nevű, fogyatékossággal élő embereket ellátó intézmény lakóira. Tizenkilencen meghaltak, 26-an megsérültek, köztük az intézmény két dolgozója; a sebesültek fele súlyos állapotba került.\n\n• **Uematsu ítélete** A 36 éves férfit 2020 márciusában ítélte halálra a jokohamai bíróság. A tárgyalás során nem mutatott megbánást, és a fogyatékossággal élő emberekről ellenségesen beszélt.\n\n• **Shozo Nishiyama ügye** A 73 éves férfit egy 1992-es rablás közben elkövetett emberölésért ítélték halálra. A bűncselekményt feltételes szabadságra bocsátása idején követte el, miután korábban hasonló ügyben börtönbüntetést töltött le.\n\n• **A kivégzések jóváhagyása** Takashi Yamashita igazságügyi miniszter sajtótájékoztatón jelentette be a végrehajtást. Uematsu két perújítási kérelmét korábban elutasította a japán legfelsőbb bíróság.\n\n• **Halálraítéltek Japánban** Yamashita közlése szerint az országban 97 ember vár kivégzésre, közülük 42-en perújítást kértek. Japán és az Egyesült Államok a G7 egyetlen olyan tagja, amely továbbra is alkalmazza a halálbüntetést.",
+    "title_ro": "Satoshi Uematsu și un alt condamnat la moarte au fost executați în Japonia",
+    "lead_ro": "Japonia a executat luni doi bărbați condamnați la moarte, printre care Satoshi Uematsu, responsabil pentru uciderea a 19 persoane în atacul din Sagamihara din 2016. Uematsu, în vârstă de 36 de ani, a fost condamnat și pentru rănirea altor 26 de persoane; celălalt executat, Shozo Nishiyama, avea 73 de ani și fusese condamnat pentru o crimă comisă în timpul unui jaf în 1992.",
+    "content_ro": "• **Două execuții** Japonia a pus luni în aplicare pedepsele capitale pentru doi condamnați. Ambele execuții au fost efectuate prin spânzurare.\n\n• **Atacul din Sagamihara** La 26 iulie 2016, Satoshi Uematsu a atacat cu un cuțit rezidenții centrului Yamayuri-en, care oferea îngrijire persoanelor cu dizabilități. Nouăsprezece oameni au murit, iar 26 au fost răniți, inclusiv doi angajați ai instituției; jumătate dintre răniți au suferit leziuni grave.\n\n• **Condamnarea lui Uematsu** Bărbatul de 36 de ani a fost condamnat la moarte în martie 2020 de o instanță din Yokohama. În timpul procesului nu și-a exprimat regretul și a făcut declarații ostile despre persoanele cu dizabilități.\n\n• **Cazul lui Shozo Nishiyama** Nishiyama, în vârstă de 73 de ani, a primit pedeapsa capitală pentru uciderea unei femei în cursul unui jaf din 1992. Fapta a avut loc în perioada în care se afla în libertate condiționată, după ce executase o pedeapsă pentru o infracțiune asemănătoare.\n\n• **Aprobarea execuțiilor** Ministrul Justiției, Takashi Yamashita, a făcut anunțul în cadrul unei conferințe de presă. Curtea Supremă a Japoniei respinsese anterior două solicitări ale lui Uematsu pentru rejudecarea cazului.\n\n• **Persoanele condamnate la moarte în Japonia** Potrivit lui Yamashita, în țară sunt 97 de persoane condamnate la moarte, dintre care 42 au cerut rejudecarea. Japonia și Statele Unite sunt singurele state din G7 care păstrează pedeapsa capitală.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 58.0,
     "top_rank": 32,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_1035d3fcee",
+    "tags": [
+      "donald-trump",
+      "kuba",
+      "egyesult-allamok",
+      "marco-rubio",
+      "dronprogram"
+    ],
+    "fingerprint": "ef182c60da8da6ec21244a46d704be3b",
+    "synth_links": [
+      "https://hotnews.ro/prima-declaratie-a-secretarului-de-stat-american-dupa-atacul-asupra-cubei-2443640",
+      "https://stirileprotv.ro/stiri/international/de-ce-este-cuba-atat-de-importanta-pentru-sua-pozitia-strategica-a-insulei-si-legaturile-cu-rusia-si-china.html",
+      "https://www.digi24.ro/stiri/externe/cuba-revendica-dreptul-legitim-de-a-se-apara-in-fata-unui-atac-american-4096861",
+      "https://www.g4media.ro/cuba-isi-revendica-dreptul-legitim-de-a-se-apara-in-fata-unui-atac-american-trump-a-afirmat-ca-statele-unite-au-ocazia-de-a-elibera-cuba.html",
+      "https://www.g4media.ro/de-ce-sunt-atat-de-proaste-relatiile-dintre-sua-si-cuba.html",
+      "https://www.mediafax.ro/stirile-zilei/poporul-cubanez-merita-libertate-prosperitate-si-pace-marco-rubio-sprijina-decizia-lui-trump-privind-atacul-asupra-cubei-23866453"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI4JTJGMzE0NDQ1OF8zMTQ0/NDU4X0N1YmEtcHJvZmltZWRpYS0xMTYy/NDk4NjMzLmpwZyZoYXNoPTU2MjIyNjRiMzQxYjRmMGFkNjk3YTViN2RhM2U5OWI0.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 5,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "Cuba își revendică „dreptul legitim” de a se apăra în fața unui atac american / Trump a afirmat că Statele Unite au „ocazia de a elibera Cuba”",
+        "link": "https://www.g4media.ro/cuba-isi-revendica-dreptul-legitim-de-a-se-apara-in-fata-unui-atac-american-trump-a-afirmat-ca-statele-unite-au-ocazia-de-a-elibera-cuba.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Cuba revendică „dreptul legitim” de a se apăra în faţa unui atac american",
+        "link": "https://www.digi24.ro/stiri/externe/cuba-revendica-dreptul-legitim-de-a-se-apara-in-fata-unui-atac-american-4096861"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "De ce este Cuba atât de importantă pentru SUA. Poziția strategică a insulei și legăturile cu Rusia și China",
+        "link": "https://stirileprotv.ro/stiri/international/de-ce-este-cuba-atat-de-importanta-pentru-sua-pozitia-strategica-a-insulei-si-legaturile-cu-rusia-si-china.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Prima declarație a secretarului de stat american după atacul asupra Cubei",
+        "link": "https://hotnews.ro/prima-declaratie-a-secretarului-de-stat-american-dupa-atacul-asupra-cubei-2443640"
+      },
+      {
+        "source": "Mediafax",
+        "title": "„Poporul cubanez merită libertate, prosperitate și pace”. Marco Rubio sprijină decizia lui Trump privind atacul asupra Cubei",
+        "link": "https://www.mediafax.ro/stirile-zilei/poporul-cubanez-merita-libertate-prosperitate-si-pace-marco-rubio-sprijina-decizia-lui-trump-privind-atacul-asupra-cubei-23866453"
+      }
+    ],
+    "published_at": 1798449787,
+    "title_hu": "Trump kubai csapásról számolt be, Rubio a drónprogramot nevezte fenyegetésnek",
+    "lead_hu": "Donald Trump amerikai elnök közlése szerint az amerikai légierő csapást mért egy havannai katonai létesítményre és hajógyárra. Marco Rubio külügyminiszter a kubai drónprogramot az Egyesült Államok biztonságát fenyegető veszélyként jellemezte, és a kubaiak szabadságát, jólétét és békéjét sürgette.",
+    "content_hu": "• **A csapás bejelentése** Donald Trump hétfőn azt mondta, az amerikai légierő korlátozott támadást hajtott végre Kuba ellen. Közlése szerint a havannai kikötőben egy katonai létesítményt és hajógyárat ért a csapás, ahol a kubai vezetés támadó drónokat fejlesztett és tesztelt.\n\n• **Rubio indoklása és üzenete** Marco Rubio külügyminiszter a kubai drónprogramot az Egyesült Államok nemzetbiztonságát fenyegető veszélynek nevezte. A 2026. december 28-i bejegyzésében célzott és sikeres akcióként értékelte a csapást, és azt írta, hogy a kubaiak szabadságot, jólétet és békét érdemelnek. A kubai rendszert 68 éve tartó elnyomással és szegénységgel kapcsolta össze. A Fehér Ház által közzétett felvételeken a közlésük szerint kubai drónok és rakéták láthatók.\n\n• **Kuba önvédelmi álláspontja** Bruno Rodríguez kubai külügyminiszter korábban azt mondta, országa nem jelent katonai fenyegetést az Egyesült Államokra, de joga van megvédeni lakosságát, függetlenségét és szuverenitását. Trump korábban Kuba „felszabadításának” lehetőségéről és a kubai fegyverfejlesztésekről is beszélt.\n\n• **Kína tiltakozása és Kuba stratégiai helyzete** Guo Jiakun kínai külügyi szóvivő az amerikai katonai fenyegetések, a blokád és a szankciók megszüntetését sürgette, egyúttal támogatásáról biztosította Kubát. A Floridától kevesebb mint 150 kilométerre fekvő sziget katonai és hírszerzési szempontból is jelentős. A CSIS elemzése négy kubai létesítményt nevez meg, amelyek kínai elektronikus hírszerzési műveleteket segíthetnek.\n\n• **Katonai mozgások és nyomásgyakorlás** Az AFP adatelemzése szerint az előző napokban legalább 22 amerikai légi utántöltő repülőgép érkezett floridai támaszpontokra, emellett amerikai katonák a guantánamói bázis közelében is gyakorlatoztak. Washington 2026 eleje óta olajblokáddal és új szankciókkal fokozta a Havannára nehezedő nyomást.",
+    "title_ro": "Trump a anunțat un atac asupra Cubei, iar Rubio a denunțat programul de drone",
+    "lead_ro": "Președintele american Donald Trump a declarat că forțele aeriene ale SUA au lovit o instalație militară și un șantier naval din Havana. Secretarul de stat Marco Rubio a prezentat programul cubanez de drone drept o amenințare la adresa securității SUA și a afirmat că populația Cubei merită libertate, prosperitate și pace.",
+    "content_ro": "• **Anunțul atacului** Donald Trump a declarat luni că forțele aeriene americane au desfășurat o operațiune limitată împotriva Cubei. Potrivit președintelui, atacul a vizat o instalație militară și un șantier naval din portul Havanei, unde conducerea cubaneză ar fi dezvoltat și testat drone de atac.\n\n• **Argumentele și mesajul lui Rubio** Secretarul de stat Marco Rubio a descris programul cubanez de drone drept o amenințare la adresa securității naționale a SUA. Într-o postare din 28 decembrie 2026, el a caracterizat operațiunea ca fiind țintită și reușită și a spus că populația Cubei merită libertate, prosperitate și pace. Rubio a asociat sistemul cubanez cu 68 de ani de opresiune și sărăcie. Imaginile publicate de Casa Albă ar arăta, potrivit instituției, drone și rachete cubaneze.\n\n• **Poziția Cubei privind autoapărarea** Ministrul cubanez de externe Bruno Rodríguez declarase anterior că țara sa nu reprezintă o amenințare militară pentru SUA, dar are dreptul să-și apere populația, independența și suveranitatea. Trump vorbise în trecut despre posibilitatea „eliberării” Cubei și despre dezvoltarea de armament pe insulă.\n\n• **Protestul Chinei și poziția strategică a Cubei** Purtătorul de cuvânt al diplomației chineze, Guo Jiakun, a cerut oprirea amenințărilor militare americane, a blocadei și a sancțiunilor și a reafirmat sprijinul Beijingului pentru Cuba. Insula, aflată la mai puțin de 150 de kilometri de Florida, are importanță militară și de intelligence. O analiză CSIS menționează patru instalații cubaneze care ar putea sprijini activități chineze de intelligence electronic.\n\n• **Mișcări militare și presiuni** O analiză a datelor realizată de AFP a indicat că cel puțin 22 de avioane americane de realimentare au ajuns în zilele precedente la baze din Florida. Militari americani au desfășurat și un exercițiu în apropierea bazei de la Guantánamo. De la începutul lui 2026, Washingtonul a intensificat presiunea asupra Havanei printr-o blocadă petrolieră și noi sancțiuni.",
+    "kep_kereses": {
+      "wiki": "Kuba",
+      "wiki_en": "Cuba"
+    },
+    "importance_score": 58.0,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2867,7 +2917,7 @@
     "lead_ro": "Primăria Municipiului Szatmárnémeti îi invită pe sătmăreni să întâmpine împreună anul 2027 în Piața Libertății, unde administrația locală pregătește un program festiv, cu muzică și un spectacol pirote…",
     "content_ro": "Primăria Municipiului Szatmárnémeti îi invită pe sătmăreni să întâmpine împreună anul 2027 în Piața Libertății, unde administrația locală pregătește un program festiv, cu muzică și un spectacol pirotehnic la miezul nopții. Spre deosebire de spectacolele pirotehnic…",
     "importance_score": 58.0,
-    "top_rank": 33,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2925,7 +2975,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 34,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2985,7 +3035,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 55.0,
-    "top_rank": 35,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3043,7 +3093,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 36,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3103,7 +3153,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 37,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3163,7 +3213,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 38,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3223,7 +3273,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 39,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3288,7 +3338,7 @@
       "wiki_en": "Andy Burnham"
     },
     "importance_score": 55.0,
-    "top_rank": 40,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3348,7 +3398,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 53.0,
-    "top_rank": 41,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3396,7 +3446,7 @@
     "lead_ro": "Altex este liderul incontestabil al pieţei de produse electronice, electrocasnice, IT&C şi multimedia din România. Astăzi, grupul Altex, care include şi magazinele Media Galaxy, numără peste 135 de un…",
     "content_ro": "Altex este liderul incontestabil al pieţei de produse electronice, electrocasnice, IT&C şi multimedia din România. Astăzi, grupul Altex, care include şi magazinele Media Galaxy, numără peste 135 de unităţi sub cele două branduri.",
     "importance_score": 50.0,
-    "top_rank": 42,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3457,7 +3507,7 @@
     "lead_ro": "Răzvan Lucescu a vorbit într-un interviu despre moartea tatălui său, Mircea Lucescu, și despre plecarea de la PAOK. În decembrie, antrenorul lui Al-Sadd a câștigat două trofee, în timp ce familia a petrecut primul Crăciun fără Mircea Lucescu.",
     "content_ro": "• **Moartea lui Mircea Lucescu** Tatăl lui Răzvan Lucescu a murit pe 7 aprilie. Antrenorul a descris anul 2026 ca pe o perioadă dificilă, marcată de pierderea personală și de despărțirea de PAOK, în luna iunie.\n\n• **O nouă echipă în Qatar** Lucescu a semnat în iulie cu Al-Sadd, formație pe care o pregătește în prezent. El a spus că primul Crăciun fără tatăl său l-a petrecut alături de familie, rememorând momentele petrecute împreună.\n\n• **Două trofee în decembrie** Cu Al-Sadd, antrenorul a câștigat Cupa Qatarului și Supercupa Qatar–Emiratele Arabe Unite, la un interval de patru zile. Lucescu a povestit și că, atunci când a făcut un videoclip cu familia, primul impuls a fost să i-l trimită tatălui său.",
     "importance_score": 50.0,
-    "top_rank": 43,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3521,7 +3571,7 @@
       "wiki_en": "Tatiana Tarasova"
     },
     "importance_score": 50.0,
-    "top_rank": 44,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3585,7 +3635,7 @@
       "wiki_en": ""
     },
     "importance_score": 50.0,
-    "top_rank": 45,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3650,7 +3700,7 @@
       "wiki_en": "Serbian Armed Forces"
     },
     "importance_score": 50.0,
-    "top_rank": 46,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3715,7 +3765,7 @@
       "wiki_en": ""
     },
     "importance_score": 50.0,
-    "top_rank": 47,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3774,7 +3824,7 @@
       "wiki_en": "Smolensk"
     },
     "importance_score": 48.0,
-    "top_rank": 48,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3833,7 +3883,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 49,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3870,62 +3920,6 @@
     "title_ro": "Grindeanu nu exclude susținerea unor candidați AUR pentru funcții de conducere: Pot să existe majorități PSD-AUR",
     "lead_ro": "Președintele PSD, Sorin Grindeanu, nu exclude ca social-democrații să susțină, în noua sesiune parlamentară, numirea unor reprezentanți AUR în funcții de conducere ale unor instituții sau în comisiile…",
     "content_ro": "Președintele PSD, Sorin Grindeanu, nu exclude ca social-democrații să susțină, în noua sesiune parlamentară, numirea unor reprezentanți AUR în funcții de conducere ale unor instituții sau în comisiile Parlamentului.",
-    "importance_score": 45.0,
-    "top_rank": 50,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_84b8ae634a",
-    "tags": [
-      "romania",
-      "unios-forrasok",
-      "eu",
-      "beruhazasok"
-    ],
-    "fingerprint": "1afe114de061afe8d42c53026a74bf05",
-    "synth_links": [
-      "https://hotnews.ro/se-euroizeaza-romania-inainte-de-a-adopta-euro-ce-ne-spun-banii-din-conturile-populatiei-si-firmelor-2443702",
-      "https://stirileprotv.ro/stiri/financiar/cum-s-a-dezvoltat-romania-cu-bani-europeni-in-ultimii-20-de-ani-bilantul-investitiilor-europene.html",
-      "https://www.digi24.ro/stiri/actualitate/ce-a-platit-azi-33-de-miliarde-euro-catre-romania-italia-si-slovacia-tara-noastra-mai-putini-bani-pentru-ratarea-unor-jaloane-pnrr-4097387",
-      "https://www.mediafax.ro/economic/comisia-europeana-a-virat-42-miliarde-de-euro-romaniei-pentru-ultimele-doua-cereri-de-plata-din-cadrul-pnrr-bruxellesul-a-retinut-preliminar-11-din-total-pentru-obiectivele-neindeplinite-23866545",
-      "https://www.news.ro/economic/comisia-europeana-efectuat-plati-valoare-4-2-miliarde-euro-catre-romania-corespunzatoare-celei-cincea-celei-sasea-cereri-plata-cadrul-mecanismului-redresare-rezilienta-romania-indeplinit-multe-1922404928542026121323095227",
-      "https://www.news.ro/politic-intern/20-de-ani-de-ue-aproape-80-de-miliarde-de-euro-bani-europeni-ajunsi-in-romania-din-2007-absorbiti-in-autostrazi-spitale-scoli-proiecte-locale-1922401628002026120723092651",
-      "https://www.sfin.ro/fonduri-europene-romania/"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33605/23092651/1/steag-ue.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Cum s-a dezvoltat România cu bani europeni în ultimii 20 de ani. Bilanțul investițiilor europene",
-        "link": "https://stirileprotv.ro/stiri/financiar/cum-s-a-dezvoltat-romania-cu-bani-europeni-in-ultimii-20-de-ani-bilantul-investitiilor-europene.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "20 DE ANI DE UE - Aproape 80 de miliarde de euro, bani europeni ajunşi în România din 2007, absorbiţi în autostrăzi, spitale, şcoli, proiecte locale",
-        "link": "https://www.news.ro/politic-intern/20-de-ani-de-ue-aproape-80-de-miliarde-de-euro-bani-europeni-ajunsi-in-romania-din-2007-absorbiti-in-autostrazi-spitale-scoli-proiecte-locale-1922401628002026120723092651"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "România a atras aproape 80 de miliarde de euro din fonduri UE: investiții în autostrăzi, spitale și școli",
-        "link": "https://www.sfin.ro/fonduri-europene-romania/"
-      }
-    ],
-    "published_at": 1798450252,
-    "title_hu": "78,85 milliárd euró nettó uniós forrás érkezett Romániába",
-    "lead_hu": "Románia 2007 óta 117,66 milliárd eurót kapott az uniós költségvetésből, miközben 38,81 milliárd eurót fizetett be. A 78,85 milliárd eurós pénzügyi többlet jelentős közberuházásokat tett lehetővé, amelyekre a román állami költségvetés önmagában nem biztosított volna elegendő forrást.",
-    "content_hu": "• **Uniós pénzügyi mérleg** A román pénzügyminisztérium 2026. szeptember 30-ig összesített adatai szerint az ország 117,66 milliárd euró uniós forráshoz jutott, a befizetései pedig 38,81 milliárd eurót értek el. A két adat különbsége 78,85 milliárd euró.\n\n• **A számítás tartalma** Az összegzés a 2007 óta beérkezett uniós költségvetési pénzeket foglalja magában, közöttük 8,65 milliárd eurónyi PNRR-támogatást és a 2007 után lehívott előcsatlakozási forrásokat. A visszatérítendő PNRR- és SAFE-hiteleket nem számították bele.\n\n• **Beruházások és finanszírozásuk** Az uniós támogatások autópályák, kórházak, iskolák, víz- és csatornahálózatok, valamint korszerű közösségi közlekedési rendszerek fejlesztését segítették. A források olyan nagyszabású közberuházásokhoz is hozzájárultak, amelyeket a román költségvetés egyedül nem tudott volna finanszírozni.\n\n• **Eltérő becslés** Az Európai Parlament kutatószolgálata a 2007 és 2025 közötti időszakra 100,2 milliárd euró uniós bevételt és 35,2 milliárd euró román befizetést becsült, ami körülbelül 65 milliárd eurós nettó előnyt jelent. A különbség hátterében az eltérő időszak és számítási módszer áll.\n\n• **A felzárkózás még nem teljes** Bár az uniós pénzek nyomán számos infrastrukturális fejlesztés valósult meg, Románia gazdasági és infrastrukturális lemaradása az EU fejlettebb országaihoz képest nem tűnt el teljesen.",
-    "title_ro": "România a beneficiat de un surplus net de 78,85 miliarde de euro din fonduri UE",
-    "lead_ro": "Din 2007, România a primit 117,66 miliarde de euro de la bugetul Uniunii Europene și a contribuit cu 38,81 miliarde de euro. Surplusul de 78,85 miliarde de euro a susținut investiții publice importante, pe care bugetul național nu le-ar fi putut finanța singur.",
-    "content_ro": "• **Balanța financiară cu UE** Potrivit datelor Ministerului român al Finanțelor, până la 30 septembrie 2026 România a primit 117,66 miliarde de euro din fonduri europene și a virat 38,81 miliarde de euro. Diferența dintre cele două valori este de 78,85 miliarde de euro.\n\n• **Ce include calculul** Totalul cuprinde fondurile din bugetul UE primite începând din 2007, inclusiv 8,65 miliarde de euro prin PNRR și fondurile de preaderare încasate după 2007. Împrumuturile PNRR și SAFE, care trebuie rambursate, nu au fost incluse.\n\n• **Investiții și finanțare** Fondurile europene au sprijinit dezvoltarea autostrăzilor, spitalelor, școlilor, rețelelor de apă și canalizare, precum și a transportului public modern. Acestea au contribuit și la proiecte publice ample pe care bugetul României nu le-ar fi putut susține singur.\n\n• **O estimare diferită** Serviciul de Cercetare al Parlamentului European a estimat pentru perioada 2007–2025 venituri de 100,2 miliarde de euro din fonduri UE și contribuții românești de 35,2 miliarde de euro, rezultând un avantaj net de aproximativ 65 de miliarde de euro. Diferența față de alte calcule ține de perioada și metodologia folosite.\n\n• **Decalajele nu au dispărut** Deși finanțarea europeană a permis numeroase lucrări de infrastructură, România nu a eliminat complet diferențele economice și de infrastructură față de statele mai dezvoltate ale Uniunii.",
-    "kep_kereses": {
-      "wiki": "Románia",
-      "wiki_en": "Romania"
-    },
     "importance_score": 45.0,
     "top_rank": 51,
     "is_top_hero": false,
@@ -4693,6 +4687,62 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_84b8ae634a",
+    "tags": [
+      "romania",
+      "unios-forrasok",
+      "eu",
+      "beruhazasok"
+    ],
+    "fingerprint": "1afe114de061afe8d42c53026a74bf05",
+    "synth_links": [
+      "https://hotnews.ro/se-euroizeaza-romania-inainte-de-a-adopta-euro-ce-ne-spun-banii-din-conturile-populatiei-si-firmelor-2443702",
+      "https://stirileprotv.ro/stiri/financiar/cum-s-a-dezvoltat-romania-cu-bani-europeni-in-ultimii-20-de-ani-bilantul-investitiilor-europene.html",
+      "https://www.digi24.ro/stiri/actualitate/ce-a-platit-azi-33-de-miliarde-euro-catre-romania-italia-si-slovacia-tara-noastra-mai-putini-bani-pentru-ratarea-unor-jaloane-pnrr-4097387",
+      "https://www.mediafax.ro/economic/comisia-europeana-a-virat-42-miliarde-de-euro-romaniei-pentru-ultimele-doua-cereri-de-plata-din-cadrul-pnrr-bruxellesul-a-retinut-preliminar-11-din-total-pentru-obiectivele-neindeplinite-23866545",
+      "https://www.news.ro/economic/comisia-europeana-efectuat-plati-valoare-4-2-miliarde-euro-catre-romania-corespunzatoare-celei-cincea-celei-sasea-cereri-plata-cadrul-mecanismului-redresare-rezilienta-romania-indeplinit-multe-1922404928542026121323095227",
+      "https://www.news.ro/politic-intern/20-de-ani-de-ue-aproape-80-de-miliarde-de-euro-bani-europeni-ajunsi-in-romania-din-2007-absorbiti-in-autostrazi-spitale-scoli-proiecte-locale-1922401628002026120723092651",
+      "https://www.sfin.ro/fonduri-europene-romania/"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33605/23092651/1/steag-ue.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Cum s-a dezvoltat România cu bani europeni în ultimii 20 de ani. Bilanțul investițiilor europene",
+        "link": "https://stirileprotv.ro/stiri/financiar/cum-s-a-dezvoltat-romania-cu-bani-europeni-in-ultimii-20-de-ani-bilantul-investitiilor-europene.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "20 DE ANI DE UE - Aproape 80 de miliarde de euro, bani europeni ajunşi în România din 2007, absorbiţi în autostrăzi, spitale, şcoli, proiecte locale",
+        "link": "https://www.news.ro/politic-intern/20-de-ani-de-ue-aproape-80-de-miliarde-de-euro-bani-europeni-ajunsi-in-romania-din-2007-absorbiti-in-autostrazi-spitale-scoli-proiecte-locale-1922401628002026120723092651"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "România a atras aproape 80 de miliarde de euro din fonduri UE: investiții în autostrăzi, spitale și școli",
+        "link": "https://www.sfin.ro/fonduri-europene-romania/"
+      }
+    ],
+    "published_at": 1798450252,
+    "title_hu": "78,85 milliárd euró nettó uniós forrás érkezett Romániába",
+    "lead_hu": "Románia 2007 óta 117,66 milliárd eurót kapott az uniós költségvetésből, miközben 38,81 milliárd eurót fizetett be. A 78,85 milliárd eurós pénzügyi többlet jelentős közberuházásokat tett lehetővé, amelyekre a román állami költségvetés önmagában nem biztosított volna elegendő forrást.",
+    "content_hu": "• **Uniós pénzügyi mérleg** A román pénzügyminisztérium 2026. szeptember 30-ig összesített adatai szerint az ország 117,66 milliárd euró uniós forráshoz jutott, a befizetései pedig 38,81 milliárd eurót értek el. A két adat különbsége 78,85 milliárd euró.\n\n• **A számítás tartalma** Az összegzés a 2007 óta beérkezett uniós költségvetési pénzeket foglalja magában, közöttük 8,65 milliárd eurónyi PNRR-támogatást és a 2007 után lehívott előcsatlakozási forrásokat. A visszatérítendő PNRR- és SAFE-hiteleket nem számították bele.\n\n• **Beruházások és finanszírozásuk** Az uniós támogatások autópályák, kórházak, iskolák, víz- és csatornahálózatok, valamint korszerű közösségi közlekedési rendszerek fejlesztését segítették. A források olyan nagyszabású közberuházásokhoz is hozzájárultak, amelyeket a román költségvetés egyedül nem tudott volna finanszírozni.\n\n• **Eltérő becslés** Az Európai Parlament kutatószolgálata a 2007 és 2025 közötti időszakra 100,2 milliárd euró uniós bevételt és 35,2 milliárd euró román befizetést becsült, ami körülbelül 65 milliárd eurós nettó előnyt jelent. A különbség hátterében az eltérő időszak és számítási módszer áll.\n\n• **A felzárkózás még nem teljes** Bár az uniós pénzek nyomán számos infrastrukturális fejlesztés valósult meg, Románia gazdasági és infrastrukturális lemaradása az EU fejlettebb országaihoz képest nem tűnt el teljesen.",
+    "title_ro": "România a beneficiat de un surplus net de 78,85 miliarde de euro din fonduri UE",
+    "lead_ro": "Din 2007, România a primit 117,66 miliarde de euro de la bugetul Uniunii Europene și a contribuit cu 38,81 miliarde de euro. Surplusul de 78,85 miliarde de euro a susținut investiții publice importante, pe care bugetul național nu le-ar fi putut finanța singur.",
+    "content_ro": "• **Balanța financiară cu UE** Potrivit datelor Ministerului român al Finanțelor, până la 30 septembrie 2026 România a primit 117,66 miliarde de euro din fonduri europene și a virat 38,81 miliarde de euro. Diferența dintre cele două valori este de 78,85 miliarde de euro.\n\n• **Ce include calculul** Totalul cuprinde fondurile din bugetul UE primite începând din 2007, inclusiv 8,65 miliarde de euro prin PNRR și fondurile de preaderare încasate după 2007. Împrumuturile PNRR și SAFE, care trebuie rambursate, nu au fost incluse.\n\n• **Investiții și finanțare** Fondurile europene au sprijinit dezvoltarea autostrăzilor, spitalelor, școlilor, rețelelor de apă și canalizare, precum și a transportului public modern. Acestea au contribuit și la proiecte publice ample pe care bugetul României nu le-ar fi putut susține singur.\n\n• **O estimare diferită** Serviciul de Cercetare al Parlamentului European a estimat pentru perioada 2007–2025 venituri de 100,2 miliarde de euro din fonduri UE și contribuții românești de 35,2 miliarde de euro, rezultând un avantaj net de aproximativ 65 de miliarde de euro. Diferența față de alte calcule ține de perioada și metodologia folosite.\n\n• **Decalajele nu au dispărut** Deși finanțarea europeană a permis numeroase lucrări de infrastructură, România nu a eliminat complet diferențele economice și de infrastructură față de statele mai dezvoltate ale Uniunii.",
+    "kep_kereses": {
+      "wiki": "Románia",
+      "wiki_en": "Romania"
+    },
+    "importance_score": 38.0,
+    "top_rank": 66,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_db9bb3dccb",
     "tags": [
       "atv-baleset",
@@ -4740,7 +4790,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 66,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4786,7 +4836,7 @@
       "wiki_en": "Sighișoara"
     },
     "importance_score": 35.0,
-    "top_rank": 67,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4832,7 +4882,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 68,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4880,7 +4930,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 35.0,
-    "top_rank": 69,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4926,7 +4976,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 35.0,
-    "top_rank": 70,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4972,7 +5022,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 71,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5018,7 +5068,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 35.0,
-    "top_rank": 72,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5064,7 +5114,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 73,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5110,7 +5160,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 74,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5153,7 +5203,7 @@
     "lead_ro": "Până luni, 137.712 oi și capre din județul Harghita au fost imunizate împotriva variolei. Specialiștii urmăresc să vaccineze până la sfârșitul anului cea mai mare parte a efectivului de 210.000 de animale.",
     "content_ro": "• **137.712 de animale vaccinate** Până luni, acesta era numărul oilor și caprelor imunizate împotriva variolei în județul Harghita, reprezentând aproape 75% din efectivul total.\n\n• **Se pregătește achiziția de doze suplimentare** Pe lângă cele 180.000 de doze cumpărate anterior, autoritățile intenționează să mai procure 30.000. Vaccinul este gratuit, însă pot fi vaccinate doar animalele cu crotalii.\n\n• **Campania continuă până la sfârșitul anului** Autoritățile urmăresc imunizarea majorității efectivului județean de 210.000 de ovine și caprine. În timpul campaniei, deplasarea animalelor este restricționată în anumite zone, iar după ridicarea restricțiilor vor putea fi transportate doar animalele vaccinate.\n\n• **Pot fi vaccinate și animalele gestante** Fodor Levente, șeful compartimentului epidemiologic al direcției sanitar-veterinare județene, a precizat că vaccinul nu provoacă avorturi. Mieii proveniți de la femelele vaccinate pot beneficia de protecție timp de aproximativ trei luni, iar până acum nu au fost raportate reacții negative de către proprietari.",
     "importance_score": 35.0,
-    "top_rank": 75,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5186,7 +5236,7 @@
     "lead_ro": "Este de aşteptat ca preşedintele Donald Trump să ţină o conferinţă de presă mai târziu în dimineaţa zilei de luni pentru a discuta despre atacurile SUA asupra Cubei, relatează CNN citând un oficial.",
     "content_ro": "Este de aşteptat ca preşedintele Donald Trump să ţină o conferinţă de presă mai târziu în dimineaţa zilei de luni pentru a discuta despre atacurile SUA asupra Cubei, relatează CNN citând un oficial.",
     "importance_score": 35.0,
-    "top_rank": 76,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5232,7 +5282,7 @@
       "wiki_en": "Yair Lapid"
     },
     "importance_score": 35.0,
-    "top_rank": 77,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5265,7 +5315,7 @@
     "lead_ro": "Omul de afaceri Viorel Cataramă susține că România este printre puținele țări din UE cu toleranță zero în ceea ce privește alcoolemia la șoferi. El face comparație cu alte state membre UE și cere „raț…",
     "content_ro": "Omul de afaceri Viorel Cataramă susține că România este printre puținele țări din UE cu toleranță zero în ceea ce privește alcoolemia la șoferi. El face comparație cu alte state membre UE și cere „rațiune și proporționalitate în legislație”.",
     "importance_score": 35.0,
-    "top_rank": 78,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5312,7 +5362,7 @@
       "wiki_en": "Sam Altman"
     },
     "importance_score": 35.0,
-    "top_rank": 79,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5358,7 +5408,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 80,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5405,7 +5455,7 @@
       "wiki_en": "Darabani"
     },
     "importance_score": 35.0,
-    "top_rank": 81,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5451,7 +5501,7 @@
       "wiki_en": "National Bank of Romania"
     },
     "importance_score": 35.0,
-    "top_rank": 82,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5484,7 +5534,7 @@
     "lead_ro": "Un nou scandal de proporții se conturează între Prințul Marco și Frankie. De data aceasta, totul a pornit după ce fostul concurent Insula Iubirii a dat în vileag relația dintre ispită și bunul său pri…",
     "content_ro": "Un nou scandal de proporții se conturează între Prințul Marco și Frankie. De data aceasta, totul a pornit după ce fostul concurent Insula Iubirii a dat în vileag relația dintre ispită și bunul său prieten. Marco a lansat acuzații grave, susținând că Frankie l-ar fi mințit pe prietenul său că este însărcinată, doar pentru a […]",
     "importance_score": 35.0,
-    "top_rank": 83,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5530,7 +5580,40 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 84,
+    "top_rank": 85,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_9e370c572f",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/28122026/5bd1552b-2458-4286-aad1-69210a2f3137.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Marele campion mondial, la un pas de faliment » Autoritățile au trecut la fapte",
+        "link": "https://www.gsp.ro/sporturi/snooker/stephen-hendry-probleme-faliment-autoritati-1013089.html"
+      },
+      {
+        "source": "G4Media",
+        "title": "Legendarul Stephen Hendry, în pragul falimentului – A câștigat șapte titluri mondiale în snooker",
+        "link": "https://www.g4media.ro/legendarul-stephen-hendry-in-pragul-falimentului-a-castigat-sapte-titluri-mondiale-in-snooker.html"
+      }
+    ],
+    "published_at": 1798452123,
+    "title_hu": "Marele campion mondial, la un pas de faliment » Autoritățile au trecut la fapte",
+    "lead_hu": "Stephen Hendry (57 de ani), septuplu campion mondial la snooker și unul dintre cei mai mari jucători din istoria acestui sport, riscă să fie declarat falit, după ce autoritățile fiscale din Marea Brit…",
+    "content_hu": "Stephen Hendry (57 de ani), septuplu campion mondial la snooker și unul dintre cei mai mari jucători din istoria acestui sport, riscă să fie declarat falit, după ce autoritățile fiscale din Marea Britanie au deschis o acțiune în instanță pentru recuperarea unor datorii neachitate. ...",
+    "title_ro": "Marele campion mondial, la un pas de faliment » Autoritățile au trecut la fapte",
+    "lead_ro": "Stephen Hendry (57 de ani), septuplu campion mondial la snooker și unul dintre cei mai mari jucători din istoria acestui sport, riscă să fie declarat falit, după ce autoritățile fiscale din Marea Brit…",
+    "content_ro": "Stephen Hendry (57 de ani), septuplu campion mondial la snooker și unul dintre cei mai mari jucători din istoria acestui sport, riscă să fie declarat falit, după ce autoritățile fiscale din Marea Britanie au deschis o acțiune în instanță pentru recuperarea unor datorii neachitate. ...",
+    "importance_score": 35.0,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5576,53 +5659,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 85,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_c34e0b99e2",
-    "tags": [
-      "tuzoltok",
-      "karacsony",
-      "katasztrofavedelem",
-      "surgossegi-ellatas"
-    ],
-    "fingerprint": "afd64152a81ea442681b7991670210f4",
-    "synth_links": [
-      "https://maszol.ro/belfold/Tobb-mint-hetezer-riasztast-kaptak-a-tuzoltok-karacsony-idejen",
-      "https://www.mediafax.ro/social/incendii-accidente-rutiere-si-mii-de-urgente-medicale-in-minivacanta-de-craciun-bilant-in-crestere-fata-de-anul-trecut-23866471"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/28/cikk_tuzese_Kisbacs_tuzoltok_Foto_Kolozs_megyei_katasztrofavedelem_1.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Incendii, accidente rutiere și mii de urgențe medicale în minivacanța de Crăciun. Bilanț în creștere față de anul trecut",
-        "link": "https://www.mediafax.ro/social/incendii-accidente-rutiere-si-mii-de-urgente-medicale-in-minivacanta-de-craciun-bilant-in-crestere-fata-de-anul-trecut-23866471"
-      },
-      {
-        "source": "Maszol",
-        "title": "Több mint hétezer riasztást kaptak a tűzoltók karácsony idején",
-        "link": "https://maszol.ro/belfold/Tobb-mint-hetezer-riasztast-kaptak-a-tuzoltok-karacsony-idejen"
-      }
-    ],
-    "published_at": 1798450071,
-    "title_hu": "Több mint 7200 beavatkozást végeztek a tűzoltók karácsonykor",
-    "lead_hu": "A romániai tűzoltók december 24. és 27. között 7201 sürgősségi esethez vonultak ki, mintegy nyolc százalékkal többször, mint egy évvel korábban. A legtöbb riasztás egészségügyi segítségnyújtást igényelt.",
-    "content_hu": "• **7201 beavatkozás** A tűzoltók december 24. és 27. között ennyi sürgősségi esetet kezeltek; ez 545-tel haladta meg az előző év azonos időszakának adatát.\n\n• **Egészségügyi ellátás** A SMURD-egységek több mint hatezer embernek nyújtottak segítséget, és ez a feladatkör állt a riasztások számának növekedése mögött.\n\n• **Tűzesetek és mentések** A tűzoltók 269 tüzet oltottak el, mintegy 800 egyéb, a lakosság védelmét szolgáló feladatot láttak el, továbbá 24 közúti balesetnél végeztek műszaki mentést.\n\n• **Téli biztonság** A katasztrófavédelem a lakástüzek fokozott veszélyére figyelmeztetett. Azt javasolta, hogy a fűtőberendezéseket biztonságosan használják, ne terheljék túl az elektromos hálózatot, és ne hagyjanak felügyelet nélkül égő tüzet.",
-    "title_ro": "Pompierii au intervenit de peste 7.200 de ori în perioada Crăciunului",
-    "lead_ro": "Pompierii din România au gestionat 7.201 de situații de urgență între 24 și 27 decembrie, cu aproximativ 8% mai multe decât în aceeași perioadă a anului precedent. Cele mai multe solicitări au necesitat asistență medicală.",
-    "content_ro": "• **7.201 de intervenții** Pompierii au gestionat acest număr de situații de urgență între 24 și 27 decembrie, cu 545 mai multe decât în aceeași perioadă a anului precedent.\n\n• **Asistență medicală** Echipajele SMURD au acordat ajutor pentru peste 6.000 de persoane, iar creșterea solicitărilor medicale a contribuit la majorarea numărului total de intervenții.\n\n• **Incendii și salvări** Pompierii au stins 269 de incendii, au desfășurat aproximativ 800 de alte misiuni pentru protejarea populației și au intervenit pentru descarcerare în 24 de accidente rutiere.\n\n• **Siguranța pe timp de iarnă** Autoritățile pentru situații de urgență au avertizat asupra riscului crescut de incendii în locuințe. Acestea au recomandat folosirea în siguranță a echipamentelor de încălzire, evitarea suprasolicitării instalațiilor electrice și supravegherea focului.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 35.0,
-    "top_rank": 86,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5674,7 +5711,7 @@
       "wiki_en": "Simon Harris"
     },
     "importance_score": 35.0,
-    "top_rank": 87,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5726,7 +5763,7 @@
       "wiki_en": "Premier League"
     },
     "importance_score": 35.0,
-    "top_rank": 88,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5772,7 +5809,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 89,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5819,7 +5856,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 33.0,
-    "top_rank": 90,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5871,7 +5908,7 @@
       "wiki_en": "Poland"
     },
     "importance_score": 30.0,
-    "top_rank": 91,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5924,7 +5961,7 @@
       "wiki_en": "Vonovia"
     },
     "importance_score": 30.0,
-    "top_rank": 92,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5972,7 +6009,7 @@
     "lead_ro": "La 15 decembrie 2026, Comisia Europeană a prezentat proiectul Actului privind locurile de muncă de calitate. Inițiativa ar permite angajaților să nu fie obligați să răspundă comunicărilor profesionale în afara programului de lucru.",
     "content_ro": "• **Inițiativa Comisiei** Proiectul Quality Jobs Act ar reglementa la nivelul UE disponibilitatea angajaților în timpul liber. Statele membre ar urma să stabilească modalitățile de aplicare în consultare cu partenerii sociali, cu posibile excepții, inclusiv pentru situații de forță majoră.\n\n• **Deciziile algoritmice** Propunerea ar limita luarea deciziilor importante privind angajații exclusiv pe baza inteligenței artificiale sau a algoritmilor. Potrivit datelor Comisiei, aproximativ 48 de milioane de salariați din UE sunt monitorizați de sisteme algoritmice.\n\n• **Protecția la locul de muncă** Inițiativa urmărește și extinderea măsurilor de securitate profesională și protejarea sănătății fizice și mintale. Între 2019 și 2024, procentul angajaților din UE contactați în scop profesional în timpul liber a crescut de la 14,3% la 21,4%; 13 state membre au deja norme naționale privind dreptul la deconectare.",
     "importance_score": 30.0,
-    "top_rank": 93,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6024,7 +6061,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 94,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6072,7 +6109,53 @@
     "lead_ro": "Un bărbat de 26 de ani din comuna Tisău a fost reținut pentru 24 de ore, fiind suspectat că a luat o boxă portabilă din curtea unei locuințe din Buzău. Bunul, evaluat la 1.000 de lei, a fost recuperat și urmează să fie înapoiat persoanei păgubite.",
     "content_ro": "• **Suspiciunea de furt:** Bărbatul ar fi ajuns în curtea locuinței împreună cu alte persoane, sub pretextul că mergeau la colindat, și ar fi luat boxa portabilă.\n\n• **Sesizarea poliției:** Un bărbat de 41 de ani a reclamat în 25 decembrie că, în aceeași zi, dispăruse o boxă din curtea locuinței.\n\n• **Reținerea suspectului:** Polițiștii au identificat drept principal suspect un tânăr de 26 de ani din comuna Tisău. Acesta a fost reținut pentru 24 de ore, în 26 decembrie, fiind cercetat pentru furt.\n\n• **Recuperarea bunului:** Boxa a fost evaluată la 1.000 de lei și recuperată de polițiști, urmând să fie restituită persoanei vătămate. Cercetările continuă sub coordonarea procurorului de caz.",
     "importance_score": 30.0,
-    "top_rank": 95,
+    "top_rank": 96,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_c34e0b99e2",
+    "tags": [
+      "tuzoltok",
+      "karacsony",
+      "katasztrofavedelem",
+      "surgossegi-ellatas"
+    ],
+    "fingerprint": "afd64152a81ea442681b7991670210f4",
+    "synth_links": [
+      "https://maszol.ro/belfold/Tobb-mint-hetezer-riasztast-kaptak-a-tuzoltok-karacsony-idejen",
+      "https://www.mediafax.ro/social/incendii-accidente-rutiere-si-mii-de-urgente-medicale-in-minivacanta-de-craciun-bilant-in-crestere-fata-de-anul-trecut-23866471"
+    ],
+    "category": "Általános",
+    "image": "https://maszol.ro/resized/2026_December/28/cikk_tuzese_Kisbacs_tuzoltok_Foto_Kolozs_megyei_katasztrofavedelem_1.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Incendii, accidente rutiere și mii de urgențe medicale în minivacanța de Crăciun. Bilanț în creștere față de anul trecut",
+        "link": "https://www.mediafax.ro/social/incendii-accidente-rutiere-si-mii-de-urgente-medicale-in-minivacanta-de-craciun-bilant-in-crestere-fata-de-anul-trecut-23866471"
+      },
+      {
+        "source": "Maszol",
+        "title": "Több mint hétezer riasztást kaptak a tűzoltók karácsony idején",
+        "link": "https://maszol.ro/belfold/Tobb-mint-hetezer-riasztast-kaptak-a-tuzoltok-karacsony-idejen"
+      }
+    ],
+    "published_at": 1798450071,
+    "title_hu": "Több mint 7200 beavatkozást végeztek a tűzoltók karácsonykor",
+    "lead_hu": "A romániai tűzoltók december 24. és 27. között 7201 sürgősségi esethez vonultak ki, mintegy nyolc százalékkal többször, mint egy évvel korábban. A legtöbb riasztás egészségügyi segítségnyújtást igényelt.",
+    "content_hu": "• **7201 beavatkozás** A tűzoltók december 24. és 27. között ennyi sürgősségi esetet kezeltek; ez 545-tel haladta meg az előző év azonos időszakának adatát.\n\n• **Egészségügyi ellátás** A SMURD-egységek több mint hatezer embernek nyújtottak segítséget, és ez a feladatkör állt a riasztások számának növekedése mögött.\n\n• **Tűzesetek és mentések** A tűzoltók 269 tüzet oltottak el, mintegy 800 egyéb, a lakosság védelmét szolgáló feladatot láttak el, továbbá 24 közúti balesetnél végeztek műszaki mentést.\n\n• **Téli biztonság** A katasztrófavédelem a lakástüzek fokozott veszélyére figyelmeztetett. Azt javasolta, hogy a fűtőberendezéseket biztonságosan használják, ne terheljék túl az elektromos hálózatot, és ne hagyjanak felügyelet nélkül égő tüzet.",
+    "title_ro": "Pompierii au intervenit de peste 7.200 de ori în perioada Crăciunului",
+    "lead_ro": "Pompierii din România au gestionat 7.201 de situații de urgență între 24 și 27 decembrie, cu aproximativ 8% mai multe decât în aceeași perioadă a anului precedent. Cele mai multe solicitări au necesitat asistență medicală.",
+    "content_ro": "• **7.201 de intervenții** Pompierii au gestionat acest număr de situații de urgență între 24 și 27 decembrie, cu 545 mai multe decât în aceeași perioadă a anului precedent.\n\n• **Asistență medicală** Echipajele SMURD au acordat ajutor pentru peste 6.000 de persoane, iar creșterea solicitărilor medicale a contribuit la majorarea numărului total de intervenții.\n\n• **Incendii și salvări** Pompierii au stins 269 de incendii, au desfășurat aproximativ 800 de alte misiuni pentru protejarea populației și au intervenit pentru descarcerare în 24 de accidente rutiere.\n\n• **Siguranța pe timp de iarnă** Autoritățile pentru situații de urgență au avertizat asupra riscului crescut de incendii în locuințe. Acestea au recomandat folosirea în siguranță a echipamentelor de încălzire, evitarea suprasolicitării instalațiilor electrice și supravegherea focului.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 28.0,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6118,7 +6201,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 96,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6164,7 +6247,7 @@
       "wiki_en": "Bruce Willis"
     },
     "importance_score": 28.0,
-    "top_rank": 97,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6210,7 +6293,7 @@
       "wiki_en": "Raúl Castro"
     },
     "importance_score": 28.0,
-    "top_rank": 98,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6256,7 +6339,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 99,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6303,7 +6386,7 @@
       "wiki_en": "JD Vance"
     },
     "importance_score": 28.0,
-    "top_rank": 100,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6349,7 +6432,7 @@
       "wiki_en": "Rheinmetall"
     },
     "importance_score": 28.0,
-    "top_rank": 101,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6395,7 +6478,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 102,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6441,7 +6524,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 103,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6487,7 +6570,7 @@
       "wiki_en": "Inter Milan"
     },
     "importance_score": 28.0,
-    "top_rank": 104,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6535,7 +6618,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 28.0,
-    "top_rank": 105,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6581,7 +6664,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 106,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6627,7 +6710,7 @@
       "wiki_en": "Sergey Lavrov"
     },
     "importance_score": 28.0,
-    "top_rank": 107,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6660,7 +6743,7 @@
     "lead_ro": "Mina de magneziu Valea Dobra, situată în dealurile Transilvaniei, a fost prezentată de dezvoltatori drept o soluție simplă la una dintre cele mai mari probleme ale Europei: dependența covârșitoare a c…",
     "content_ro": "Mina de magneziu Valea Dobra, situată în dealurile Transilvaniei, a fost prezentată de dezvoltatori drept o soluție simplă la una dintre cele mai mari probleme ale Europei: dependența covârșitoare a continentului de China în ceea ce privește mineralele critice, arată un reportaj Politico. Însă aceștia nu au luat în calcul faptul că democrația directă la […] © G4Media.ro.",
     "importance_score": 28.0,
-    "top_rank": 108,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6706,7 +6789,7 @@
       "wiki_en": "Beijing–Shanghai high-speed railway"
     },
     "importance_score": 28.0,
-    "top_rank": 109,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6752,7 +6835,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 110,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6798,7 +6881,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 111,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6844,7 +6927,7 @@
       "wiki_en": "Bucharest"
     },
     "importance_score": 28.0,
-    "top_rank": 112,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6888,99 +6971,6 @@
     "kep_kereses": {
       "wiki": "Sheikh Hasina",
       "wiki_en": "Sheikh Hasina"
-    },
-    "importance_score": 28.0,
-    "top_rank": 113,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_6125f155d3",
-    "tags": [
-      "donald-trump",
-      "chip-export",
-      "egyesult-allamok",
-      "kina"
-    ],
-    "fingerprint": "9130131f8ce6a52587d41cef6426c663",
-    "synth_links": [
-      "https://www.digi24.ro/stiri/externe/trump-spune-ca-nu-va-semna-legea-privind-restrictionarea-exporturilor-de-cipuri-dar-o-va-lasa-sa-intre-in-vigoare-4096883",
-      "https://www.mediafax.ro/externe/trump-anunta-ca-legea-care-reglementeaza-exporturile-de-cipuri-poate-intra-in-vigoare-insa-nu-o-va-semna-23866312"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/jensen-huang-directorul-general-al-nvidia-alaturi-de-presedintele-american-donald-trump-1200x804.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Trump spune că nu va semna legea privind restricţionarea exporturilor de cipuri, dar o va lăsa să intre în vigoare",
-        "link": "https://www.digi24.ro/stiri/externe/trump-spune-ca-nu-va-semna-legea-privind-restrictionarea-exporturilor-de-cipuri-dar-o-va-lasa-sa-intre-in-vigoare-4096883"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Trump anunță că legea care reglementează exporturile de cipuri poate intra în vigoare, însă nu o va semna",
-        "link": "https://www.mediafax.ro/externe/trump-anunta-ca-legea-care-reglementeaza-exporturile-de-cipuri-poate-intra-in-vigoare-insa-nu-o-va-semna-23866312"
-      }
-    ],
-    "published_at": 1798439410,
-    "title_hu": "Trump nem írja alá a chipexportot korlátozó törvényt, de hatályba léphet",
-    "lead_hu": "Donald Trump közölte, hogy nem írja alá az amerikai chipexportot szigorító törvényt, de nem akadályozza meg annak hatálybalépését. Az új szabályok január 1-jétől lépnek életbe.",
-    "content_hu": "• **Trump döntése** Az amerikai elnök vasárnap bejelentette, hogy nem írja alá a törvényt, ugyanakkor hagyja, hogy az hatályba lépjen. Indoklása szerint az intézkedés káros lehet az Egyesült Államokra és nemzetbiztonságára, valamint feszültséget okozhat Kínával.\n\n• **A törvény tartalma** Az amerikai kongresszus egyhangúlag fogadta el a fejlett chipek exportjára vonatkozó szigorításokat. A kivitt félvezetőkbe helymeghatározásra alkalmas technológiát vagy más ellenőrzési megoldást kell építeni, hogy megakadályozzák az illetéktelen átirányítást.\n\n• **Hatálybalépés és további intézkedések** A szabályozás január 1-jén lép életbe, emellett növeli az exportszabályok megszegéséért kiszabható büntetéseket, és szorosabb együttműködést ír elő az amerikai szövetségi szervek és az ország partnerei között.",
-    "title_ro": "Trump nu va semna legea privind exporturile de cipuri, dar o va lăsa să intre în vigoare",
-    "lead_ro": "Donald Trump a anunțat că nu va semna legea americană care înăsprește regulile pentru exportul de cipuri, însă nu îi va bloca intrarea în vigoare. Noile prevederi se aplică de la 1 ianuarie.",
-    "content_ro": "• **Decizia lui Trump** Președintele american a declarat duminică faptul că nu va semna legea, dar va permite intrarea ei în vigoare. El a susținut că măsura ar putea dăuna Statelor Unite și securității naționale, precum și afecta relațiile cu China.\n\n• **Prevederile legii** Congresul american a adoptat în unanimitate restricțiile privind exportul cipurilor avansate. Semiconductoarele exportate trebuie să includă tehnologie de localizare sau alte mijloace de control, pentru a preveni redirecționarea lor neautorizată.\n\n• **Intrarea în vigoare și alte măsuri** Regulile se aplică de la 1 ianuarie. Legea majorează și sancțiunile pentru încălcarea controalelor la export și prevede o colaborare mai strânsă între agențiile federale americane și aliații SUA.",
-    "kep_kereses": {
-      "wiki": "Donald Trump",
-      "wiki_en": "Donald Trump"
-    },
-    "importance_score": 28.0,
-    "top_rank": 114,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_f13fa0ed4a",
-    "tags": [
-      "kozuti-baleset",
-      "dn-7",
-      "lazaret",
-      "szeben-megye"
-    ],
-    "fingerprint": "d053e54e32fc2f398895f3b1a5660fea",
-    "synth_links": [
-      "https://maszol.ro/belfold/Egy-negyeves-gyermek-is-megserult-egy-kozuti-balesetben-a-DN-7-es-orszaguton",
-      "https://www.news.ro/eveniment/accident-pe-dn-7-in-judetul-sibiu-patru-persoane-sunt-implicate-1922405127002026122023093566",
-      "https://www.news.ro/eveniment/update-accident-pe-dn-7-in-judetul-sibiu-patru-persoane-transportate-la-spital-cum-s-a-produs-evenimentul-rutier-1922405127002026122023093566"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33631/23093566/1/335490385-1213689449289726-159593402081784026-n.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Egy négyéves gyermek is megsérült egy közúti balesetben a DN 7-es országúton",
-        "link": "https://maszol.ro/belfold/Egy-negyeves-gyermek-is-megserult-egy-kozuti-balesetben-a-DN-7-es-orszaguton"
-      },
-      {
-        "source": "News.ro",
-        "title": "Accident pe DN 7, în judeţul Sibiu / Patru persoane sunt implicate",
-        "link": "https://www.news.ro/eveniment/accident-pe-dn-7-in-judetul-sibiu-patru-persoane-sunt-implicate-1922405127002026122023093566"
-      }
-    ],
-    "published_at": 1798438969,
-    "title_hu": "Négyen sérültek meg két autó ütközésekor Lazaret közelében",
-    "lead_hu": "Vasárnap este két személygépkocsi karambolozott a DN 7-es úton, a Szeben megyei Lazaret közelében. Négy embert, köztük egy négyéves gyermeket kórházba vittek.",
-    "content_hu": "• **Négy sérültet szállítottak kórházba** a vasárnap esti baleset után; az érintettek között egy négyéves gyermek is volt.\n\n• **A DN 7-es úton, Lazaret közelében történt az ütközés.** Az első vizsgálatok szerint egy Temes megyei, 39 éves sofőr elvesztette uralmát az autója felett, áttért a szemközti sávba, majd összeütközött egy Vâlcea megyei, 26 éves férfi járművével.\n\n• **A másik autóban egy 24 éves nő és a gyermek utazott.** A balesetben mindkét sofőr, a nő és a gyermek sérült meg; a hatóságok vizsgálják az ütközés körülményeit.",
-    "title_ro": "Patru persoane rănite după coliziunea a două mașini lângă Lazaret",
-    "lead_ro": "Două autoturisme s-au ciocnit duminică seară pe DN 7, în apropiere de localitatea Lazaret din județul Sibiu. Patru persoane, inclusiv un copil de patru ani, au fost duse la spital.",
-    "content_ro": "• **Patru persoane au fost transportate la spital** după accidentul produs duminică seară; printre răniți se află și un copil de patru ani.\n\n• **Coliziunea a avut loc pe DN 7, lângă Lazaret.** Potrivit primelor verificări, un șofer de 39 de ani din județul Timiș ar fi pierdut controlul mașinii, ar fi ajuns pe sensul opus și s-ar fi ciocnit cu autoturismul condus de un bărbat de 26 de ani din județul Vâlcea.\n\n• **În cel de-al doilea autoturism se aflau o femeie de 24 de ani și copilul.** Ambii conducători auto, femeia și copilul au fost răniți, iar autoritățile continuă cercetările pentru a stabili împrejurările accidentului.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
     },
     "importance_score": 28.0,
     "top_rank": 115,
@@ -7294,6 +7284,99 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_6125f155d3",
+    "tags": [
+      "donald-trump",
+      "chip-export",
+      "egyesult-allamok",
+      "kina"
+    ],
+    "fingerprint": "9130131f8ce6a52587d41cef6426c663",
+    "synth_links": [
+      "https://www.digi24.ro/stiri/externe/trump-spune-ca-nu-va-semna-legea-privind-restrictionarea-exporturilor-de-cipuri-dar-o-va-lasa-sa-intre-in-vigoare-4096883",
+      "https://www.mediafax.ro/externe/trump-anunta-ca-legea-care-reglementeaza-exporturile-de-cipuri-poate-intra-in-vigoare-insa-nu-o-va-semna-23866312"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/jensen-huang-directorul-general-al-nvidia-alaturi-de-presedintele-american-donald-trump-1200x804.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Trump spune că nu va semna legea privind restricţionarea exporturilor de cipuri, dar o va lăsa să intre în vigoare",
+        "link": "https://www.digi24.ro/stiri/externe/trump-spune-ca-nu-va-semna-legea-privind-restrictionarea-exporturilor-de-cipuri-dar-o-va-lasa-sa-intre-in-vigoare-4096883"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Trump anunță că legea care reglementează exporturile de cipuri poate intra în vigoare, însă nu o va semna",
+        "link": "https://www.mediafax.ro/externe/trump-anunta-ca-legea-care-reglementeaza-exporturile-de-cipuri-poate-intra-in-vigoare-insa-nu-o-va-semna-23866312"
+      }
+    ],
+    "published_at": 1798439410,
+    "title_hu": "Trump nem írja alá a chipexportot korlátozó törvényt, de hatályba léphet",
+    "lead_hu": "Donald Trump közölte, hogy nem írja alá az amerikai chipexportot szigorító törvényt, de nem akadályozza meg annak hatálybalépését. Az új szabályok január 1-jétől lépnek életbe.",
+    "content_hu": "• **Trump döntése** Az amerikai elnök vasárnap bejelentette, hogy nem írja alá a törvényt, ugyanakkor hagyja, hogy az hatályba lépjen. Indoklása szerint az intézkedés káros lehet az Egyesült Államokra és nemzetbiztonságára, valamint feszültséget okozhat Kínával.\n\n• **A törvény tartalma** Az amerikai kongresszus egyhangúlag fogadta el a fejlett chipek exportjára vonatkozó szigorításokat. A kivitt félvezetőkbe helymeghatározásra alkalmas technológiát vagy más ellenőrzési megoldást kell építeni, hogy megakadályozzák az illetéktelen átirányítást.\n\n• **Hatálybalépés és további intézkedések** A szabályozás január 1-jén lép életbe, emellett növeli az exportszabályok megszegéséért kiszabható büntetéseket, és szorosabb együttműködést ír elő az amerikai szövetségi szervek és az ország partnerei között.",
+    "title_ro": "Trump nu va semna legea privind exporturile de cipuri, dar o va lăsa să intre în vigoare",
+    "lead_ro": "Donald Trump a anunțat că nu va semna legea americană care înăsprește regulile pentru exportul de cipuri, însă nu îi va bloca intrarea în vigoare. Noile prevederi se aplică de la 1 ianuarie.",
+    "content_ro": "• **Decizia lui Trump** Președintele american a declarat duminică faptul că nu va semna legea, dar va permite intrarea ei în vigoare. El a susținut că măsura ar putea dăuna Statelor Unite și securității naționale, precum și afecta relațiile cu China.\n\n• **Prevederile legii** Congresul american a adoptat în unanimitate restricțiile privind exportul cipurilor avansate. Semiconductoarele exportate trebuie să includă tehnologie de localizare sau alte mijloace de control, pentru a preveni redirecționarea lor neautorizată.\n\n• **Intrarea în vigoare și alte măsuri** Regulile se aplică de la 1 ianuarie. Legea majorează și sancțiunile pentru încălcarea controalelor la export și prevede o colaborare mai strânsă între agențiile federale americane și aliații SUA.",
+    "kep_kereses": {
+      "wiki": "Donald Trump",
+      "wiki_en": "Donald Trump"
+    },
+    "importance_score": 23.0,
+    "top_rank": 123,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_f13fa0ed4a",
+    "tags": [
+      "kozuti-baleset",
+      "dn-7",
+      "lazaret",
+      "szeben-megye"
+    ],
+    "fingerprint": "d053e54e32fc2f398895f3b1a5660fea",
+    "synth_links": [
+      "https://maszol.ro/belfold/Egy-negyeves-gyermek-is-megserult-egy-kozuti-balesetben-a-DN-7-es-orszaguton",
+      "https://www.news.ro/eveniment/accident-pe-dn-7-in-judetul-sibiu-patru-persoane-sunt-implicate-1922405127002026122023093566",
+      "https://www.news.ro/eveniment/update-accident-pe-dn-7-in-judetul-sibiu-patru-persoane-transportate-la-spital-cum-s-a-produs-evenimentul-rutier-1922405127002026122023093566"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33631/23093566/1/335490385-1213689449289726-159593402081784026-n.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Egy négyéves gyermek is megsérült egy közúti balesetben a DN 7-es országúton",
+        "link": "https://maszol.ro/belfold/Egy-negyeves-gyermek-is-megserult-egy-kozuti-balesetben-a-DN-7-es-orszaguton"
+      },
+      {
+        "source": "News.ro",
+        "title": "Accident pe DN 7, în judeţul Sibiu / Patru persoane sunt implicate",
+        "link": "https://www.news.ro/eveniment/accident-pe-dn-7-in-judetul-sibiu-patru-persoane-sunt-implicate-1922405127002026122023093566"
+      }
+    ],
+    "published_at": 1798438969,
+    "title_hu": "Négyen sérültek meg két autó ütközésekor Lazaret közelében",
+    "lead_hu": "Vasárnap este két személygépkocsi karambolozott a DN 7-es úton, a Szeben megyei Lazaret közelében. Négy embert, köztük egy négyéves gyermeket kórházba vittek.",
+    "content_hu": "• **Négy sérültet szállítottak kórházba** a vasárnap esti baleset után; az érintettek között egy négyéves gyermek is volt.\n\n• **A DN 7-es úton, Lazaret közelében történt az ütközés.** Az első vizsgálatok szerint egy Temes megyei, 39 éves sofőr elvesztette uralmát az autója felett, áttért a szemközti sávba, majd összeütközött egy Vâlcea megyei, 26 éves férfi járművével.\n\n• **A másik autóban egy 24 éves nő és a gyermek utazott.** A balesetben mindkét sofőr, a nő és a gyermek sérült meg; a hatóságok vizsgálják az ütközés körülményeit.",
+    "title_ro": "Patru persoane rănite după coliziunea a două mașini lângă Lazaret",
+    "lead_ro": "Două autoturisme s-au ciocnit duminică seară pe DN 7, în apropiere de localitatea Lazaret din județul Sibiu. Patru persoane, inclusiv un copil de patru ani, au fost duse la spital.",
+    "content_ro": "• **Patru persoane au fost transportate la spital** după accidentul produs duminică seară; printre răniți se află și un copil de patru ani.\n\n• **Coliziunea a avut loc pe DN 7, lângă Lazaret.** Potrivit primelor verificări, un șofer de 39 de ani din județul Timiș ar fi pierdut controlul mașinii, ar fi ajuns pe sensul opus și s-ar fi ciocnit cu autoturismul condus de un bărbat de 26 de ani din județul Vâlcea.\n\n• **În cel de-al doilea autoturism se aflau o femeie de 24 de ani și copilul.** Ambii conducători auto, femeia și copilul au fost răniți, iar autoritățile continuă cercetările pentru a stabili împrejurările accidentului.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 23.0,
+    "top_rank": 124,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_11d78ef21b",
     "tags": [
       "lexus",
@@ -7335,7 +7418,53 @@
       "wiki_en": "Lexus"
     },
     "importance_score": 23.0,
-    "top_rank": 123,
+    "top_rank": 125,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_c1d2afe907",
+    "tags": [
+      "google",
+      "gemini",
+      "kriptografia",
+      "kiberbiztonsag"
+    ],
+    "fingerprint": "97f2ae56fa2620f8be9ea5dca5cba070",
+    "synth_links": [
+      "https://www.mediafax.ro/tehnologie/google-restrictioneaza-gemini-ce-nu-mai-are-voie-sa-faca-23866330",
+      "https://www.sfin.ro/filtre-gemini-criptografie/"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/gemini-1200x800.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Google introduce filtre în Gemini Carbon și Neon pentru a bloca cererile care pot slăbi criptografia",
+        "link": "https://www.sfin.ro/filtre-gemini-criptografie/"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Google restricționează Gemini: ce nu mai are voie să facă",
+        "link": "https://www.mediafax.ro/tehnologie/google-restrictioneaza-gemini-ce-nu-mai-are-voie-sa-faca-23866330"
+      }
+    ],
+    "published_at": 1798438329,
+    "title_hu": "Korlátozza a Gemini kriptográfiai képességeit a Google",
+    "lead_hu": "A Google szűrőket vezet be a Gemini Carbon és Gemini Neon modellekben, hogy megakadályozza a széles körben használt titkosítás feltörését vagy az alapjául szolgáló matematikai problémák gyengítését célzó kéréseket. A vállalat szerint a korlátozások kevés, pontosan meghatározott kérésre vonatkoznak, miközben a biztonságos és oktatási felhasználás továbbra is lehetséges.",
+    "content_hu": "• **Új szűrők a Gemini modellekben** A Google a Gemini Carbon és Gemini Neon rendszerekben korlátozza azokat a kéréseket, amelyek elterjedt titkosítási eljárások feltörésére vagy a hozzájuk kapcsolódó matematikai feladatok gyengítésére irányulnak.\n\n• **A mesterséges intelligencia jelentette kockázat** A Google DeepMind szerint az MI felgyorsíthatja a kriptográfiai rendszerek gyenge pontjainak feltárását. Hasonló veszélyt jelenthetnek a kvantumszámítógépek is.\n\n• **A megengedett használat megmarad** A szűrők a vállalat tájékoztatása szerint csak kevés, célzott kérésre vonatkoznak. A Gemini továbbra is használható kriptográfiai tanulásra, alkalmazások ellenőrzésére és védelmére, valamint kvantumszámítógépekhez igazított kód fejlesztésére.\n\n• **Módosulnak a felhasználási szabályok** A Google biztonsági szakértőkkel és az amerikai kormánnyal folytatott egyeztetések után pontosítja szabályait. A vállalat elismerte, hogy a rendszer időnként ártalmatlan kéréseket is elutasíthat, és dolgozik a téves szűrések mérséklésén.\n\n• **Korábbi bejelentések és szakértői értékelés** Az Anthropic és az OpenAI december 5-én közölte, hogy interneten használt titkosítási módszerekben gyenge pontokat találtak, de ezek nem jelentenek közvetlen veszélyt a nyilvánosságra. A két cég még decemberben korlátozásokat vezetett be, a Google lépése előtt. Jeffrey Hoffstein, a Brown Egyetem matematikusa szerint az internet biztonságának közeli összeomlása valószínűtlen, az új bejelentések ugyanakkor aggodalomra adnak okot.",
+    "title_ro": "Google limitează funcțiile Gemini legate de criptografie",
+    "lead_ro": "Google introduce filtre în modelele Gemini Carbon și Gemini Neon pentru a bloca solicitările care urmăresc spargerea criptării utilizate pe scară largă sau slăbirea problemelor matematice pe care aceasta se bazează. Compania afirmă că restricțiile vizează un număr redus de cereri precise, iar utilizările educaționale și cele de securizare rămân disponibile.",
+    "content_ro": "• **Filtre noi pentru modelele Gemini** Google restricționează în Gemini Carbon și Gemini Neon solicitările care urmăresc compromiterea metodelor de criptare răspândite sau slăbirea problemelor matematice asociate acestora.\n\n• **Riscurile inteligenței artificiale** Google DeepMind avertizează că inteligența artificială poate accelera găsirea punctelor vulnerabile din sistemele criptografice. Un risc asemănător ar putea proveni și de la calculatoarele cuantice.\n\n• **Utilizările permise continuă** Potrivit companiei, filtrele se aplică doar unui număr limitat de cereri bine delimitate. Gemini poate fi folosit în continuare pentru studierea criptografiei, verificarea și protejarea aplicațiilor, precum și pentru adaptarea codului la calculatoarele cuantice.\n\n• **Regulile de utilizare vor fi actualizate** Google își clarifică politicile după discuții cu experți în securitate și cu guvernul american. Compania admite că unele cereri legitime pot fi respinse din greșeală și spune că încearcă să reducă astfel de situații.\n\n• **Anunțuri anterioare și evaluarea unui specialist** Pe 5 decembrie, Anthropic și OpenAI au anunțat că au identificat vulnerabilități în metode de criptare folosite pe internet, precizând că acestea nu reprezintă un pericol imediat pentru public. Ambele companii au introdus restricții în decembrie, înaintea Google. Jeffrey Hoffstein, matematician la Universitatea Brown, consideră improbabilă o prăbușire iminentă a securității internetului, însă spune că anunțurile justifică îngrijorarea.",
+    "kep_kereses": {
+      "wiki": "Google",
+      "wiki_en": "Google"
+    },
+    "importance_score": 23.0,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7381,7 +7510,7 @@
       "wiki_en": "Corunca"
     },
     "importance_score": 23.0,
-    "top_rank": 124,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7427,7 +7556,7 @@
       "wiki_en": "Marine Le Pen"
     },
     "importance_score": 23.0,
-    "top_rank": 125,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7473,7 +7602,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 126,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7519,7 +7648,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 23.0,
-    "top_rank": 127,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7565,7 +7694,7 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 23.0,
-    "top_rank": 128,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7611,7 +7740,7 @@
       "wiki_en": "Air Caraïbes"
     },
     "importance_score": 23.0,
-    "top_rank": 129,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7654,7 +7783,7 @@
     "lead_ro": "Comunitatea Caraibelor a propus să sprijine dialogul dintre Statele Unite și Cuba în rol de mediator. Inițiativa urmărește reducerea tensiunilor și evitarea unei confruntări militare.",
     "content_ro": "• **Oferta de mediere** CARICOM a anunțat duminică faptul că, dacă părțile sunt de acord, ar putea intermedia discuțiile diplomatice dintre Statele Unite și Cuba.\n\n• **Obiectivele inițiativei** Organizația regională a menționat reducerea tensiunilor, prevenirea unui conflict militar și îmbunătățirea situației umanitare.\n\n• **Componența organizației** CARICOM reunește 23 de state și teritorii din regiunea Caraibelor; Statele Unite și Cuba nu sunt membre.\n\n• **Poziții divergente** Guyana și-a exprimat rezervele, iar Trinidad și Tobago s-a distanțat de declarație.\n\n• **Tensiuni în creștere** Potrivit informațiilor apărute în presă, armata americană a trimis cel puțin 25 de avioane către baze din Florida. Donald Trump a declarat că ar putea lua în următoarele săptămâni o decizie privind o eventuală operațiune militară.",
     "importance_score": 20.0,
-    "top_rank": 130,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7696,7 +7825,7 @@
     "lead_ro": "Avengers: Doomsday a obținut 118 milioane de dolari în cinematografele nord-americane în weekendul de Crăciun. După două weekenduri, încasările sale mondiale au ajuns la 1,54 miliarde de dolari.",
     "content_ro": "• **Rezultatul din America de Nord:** Filmul a ocupat primul loc, cu 118 milioane de dolari într-un singur weekend; totalul încasărilor din Statele Unite și Canada a ajuns la 637 de milioane de dolari.\n\n• **Încasările internaționale:** Piețele din afara Americii de Nord au contribuit cu 908 milioane de dolari, ducând suma globală la 1,54 miliarde de dolari.\n\n• **Celelalte filme din clasament:** Jumanji: Open World a debutat pe locul al doilea, cu 56 de milioane de dolari, iar Dune: Part Three s-a situat pe poziția a treia, cu 39,3 milioane de dolari în America de Nord.",
     "importance_score": 20.0,
-    "top_rank": 131,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7742,7 +7871,7 @@
       "wiki_en": "Arsenal F.C."
     },
     "importance_score": 20.0,
-    "top_rank": 132,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7788,7 +7917,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 20.0,
-    "top_rank": 133,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7834,7 +7963,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 134,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7880,7 +8009,7 @@
       "wiki_en": "Strait of Hormuz"
     },
     "importance_score": 20.0,
-    "top_rank": 135,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7926,7 +8055,7 @@
       "wiki_en": "Elon Musk"
     },
     "importance_score": 20.0,
-    "top_rank": 136,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7973,7 +8102,7 @@
       "wiki_en": "Nostradamus"
     },
     "importance_score": 20.0,
-    "top_rank": 137,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8019,7 +8148,7 @@
       "wiki_en": "J. K. Rowling"
     },
     "importance_score": 20.0,
-    "top_rank": 138,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8065,7 +8194,7 @@
       "wiki_en": "Sinaia"
     },
     "importance_score": 20.0,
-    "top_rank": 139,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8111,7 +8240,7 @@
       "wiki_en": "Timișoara"
     },
     "importance_score": 20.0,
-    "top_rank": 140,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8157,7 +8286,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 141,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8200,7 +8329,7 @@
     "lead_ro": "Medicii Spitalului Universitar de Urgență Militar Central „Dr. Carol Davila” atrag atenția asupra riscurilor asociate temperaturilor scăzute, mai ales pentru persoanele cu afecțiuni cronice. Expunerea la frig poate provoca hipotermie și degerături, dar și agravarea unor boli sau accidentări prin cădere.",
     "content_ro": "• **Riscurile expunerii la frig** Temperaturile scăzute pot duce la hipotermie și degerături și pot agrava bolile cardiace sau respiratorii. Pe suprafețele alunecoase crește și pericolul căderilor și al traumatismelor.\n\n• **Persoanele vulnerabile** Cei cu afecțiuni cardiovasculare ori respiratorii, diabet sau alte boli cronice trebuie să fie deosebit de precauți. Vântul și umezeala accentuează senzația de frig și pot mări riscul complicațiilor.\n\n• **Prudență în deplasări** În condiții de ger, vânt puternic, ninsoare abundentă sau polei, călătoriile care nu sunt urgente ar trebui amânate. Îmbrăcămintea călduroasă, impermeabilă și purtată în straturi, alături de mănuși, căciulă și fular, oferă protecție suplimentară.\n\n• **Reducerea timpului petrecut în frig** Medicii recomandă evitarea expunerii prelungite, pauze în spații încălzite, consum regulat de lichide și alimente și evitarea alcoolului înainte de ieșirea în frig.\n\n• **Cine a prezentat recomandările** Sfaturile au fost transmise de Caius Bogdan Teușdea, șeful Unității Clinice de Primire Urgențe din cadrul Spitalului Universitar de Urgență Militar Central „Dr. Carol Davila”.",
     "importance_score": 20.0,
-    "top_rank": 142,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8246,7 +8375,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 143,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8292,7 +8421,7 @@
       "wiki_en": "Cristian Chivu"
     },
     "importance_score": 20.0,
-    "top_rank": 144,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8338,7 +8467,7 @@
       "wiki_en": "Tel Aviv"
     },
     "importance_score": 20.0,
-    "top_rank": 145,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8384,7 +8513,7 @@
       "wiki_en": "Max Verstappen"
     },
     "importance_score": 20.0,
-    "top_rank": 146,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8417,7 +8546,7 @@
     "lead_ro": "Proiectul bugetului pentru 2027 prevede un deficit de 5,3% din PIB, investiții de 130,5 miliarde de lei și venituri de 737,3 miliarde.",
     "content_ro": "Proiectul bugetului pentru 2027 prevede un deficit de 5,3% din PIB, investiții de 130,5 miliarde de lei și venituri de 737,3 miliarde.",
     "importance_score": 20.0,
-    "top_rank": 147,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8463,7 +8592,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 148,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8509,7 +8638,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 149,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8561,7 +8690,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 20.0,
-    "top_rank": 150,
+    "top_rank": 153,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8594,7 +8723,7 @@
     "lead_ro": "Cu ochii în lacrimi și cu teama că va petrece sărbătorile departe de fiica sa, Roxana Vașniuc a făcut, recent, mărturisiri care au înduioșat o țară întreagă. Există, însă, un episod din războiul cu Io…",
     "content_ro": "Cu ochii în lacrimi și cu teama că va petrece sărbătorile departe de fiica sa, Roxana Vașniuc a făcut, recent, mărturisiri care au înduioșat o țară întreagă. Există, însă, un episod din războiul cu Ionuț Lorin despre care prezentatoarea TV a păstrat discreția. CANCAN.RO a aflat ce decizie surprinzătoare a luat aceasta cu doar nouă […]",
     "importance_score": 20.0,
-    "top_rank": 151,
+    "top_rank": 154,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8640,7 +8769,7 @@
       "wiki_en": "Gabriel Tamaș"
     },
     "importance_score": 20.0,
-    "top_rank": 152,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8686,7 +8815,7 @@
       "wiki_en": "Geoffrey Hinton"
     },
     "importance_score": 20.0,
-    "top_rank": 153,
+    "top_rank": 156,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8719,7 +8848,7 @@
     "lead_ro": "Relatarea lui vine în timp ce Rusia continuă să sufere pierderi grele pe câmpul de luptă și recrutează noi militari pentru a-și susține războiul de aproape cinci ani împotriva Ucrainei. Banii și teama…",
     "content_ro": "Relatarea lui vine în timp ce Rusia continuă să sufere pierderi grele pe câmpul de luptă și recrutează noi militari pentru a-și susține războiul de aproape cinci ani împotriva Ucrainei. Banii și teama de pedeapsă, nu patriotismul, îi motivează pe militarii ruși care luptă în războiul președintelui Vladimir Putin. Asta este ceea ce spune pentru …",
     "importance_score": 20.0,
-    "top_rank": 154,
+    "top_rank": 157,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8765,7 +8894,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 155,
+    "top_rank": 158,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8798,7 +8927,7 @@
     "lead_ro": "Sone Aluko, fost internaţional nigerian, antrenorul interimar al lui Ipswich Town, a devenit de sâmbătă primul tehnician african care a condus o echipă din Premier League.",
     "content_ro": "Sone Aluko, fost internaţional nigerian, antrenorul interimar al lui Ipswich Town, a devenit de sâmbătă primul tehnician african care a condus o echipă din Premier League.",
     "importance_score": 20.0,
-    "top_rank": 156,
+    "top_rank": 159,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8831,7 +8960,7 @@
     "lead_ro": "Alimente, fructe și dulciuri au fost donate, în preajma Crăciunului, Asociației Handicapaților Neuromotor Sever din Nagyvárad de către Doamnele Ortodoxe, cum sunt cunoscute membrele Asociației Femeilo…",
     "content_ro": "Alimente, fructe și dulciuri au fost donate, în preajma Crăciunului, Asociației Handicapaților Neuromotor Sever din Nagyvárad de către Doamnele Ortodoxe, cum sunt cunoscute membrele Asociației Femeilor Ortodoxe Române din Episcopia Oradiei (AFOREO). Acțiunea a devenit o tradiție, fiind organizată de mai mulți ani în sprijinul persoanelor cu dizabilități și al familiilor acestora.",
     "importance_score": 20.0,
-    "top_rank": 157,
+    "top_rank": 160,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8878,7 +9007,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 158,
+    "top_rank": 161,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8911,7 +9040,7 @@
     "lead_ro": "Gazele extrase din Marea Neagră ar putea concura cu cele americane pe piețele din Europa de Est. România beneficiază de un avantaj important în privința costurilor de transport, arată o analiză intern…",
     "content_ro": "Gazele extrase din Marea Neagră ar putea concura cu cele americane pe piețele din Europa de Est. România beneficiază de un avantaj important în privința costurilor de transport, arată o analiză internațională.",
     "importance_score": 20.0,
-    "top_rank": 159,
+    "top_rank": 162,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8955,7 +9084,7 @@
     "lead_ro": "Un adolescent de 15 ani din județul Gorj este tratat la secția de chirurgie pediatrică a spitalului județean din Craiova, după ce o petardă i-a provocat o amputație traumatică la mâna stângă. Ministrul Sănătății, Alexandru Rogobete, a cerut prudență în folosirea materialelor pirotehnice.",
     "content_ro": "• **Cum s-a produs incidentul** Adolescentul a fost transferat din județul Gorj la spitalul din Craiova și a ajuns acolo duminică, în jurul orei 3:00.\n\n• **Leziunea suferită** Petarda i-a provocat amputarea traumatică a falangei distale a degetului mijlociu de la mâna stângă; băiatul a fost internat la chirurgie pediatrică.\n\n• **Avertismentul ministrului** Alexandru Rogobete a spus că tot mai mulți copii ajung la spital cu arsuri și traumatisme provocate de petarde, artificii și alte materiale pirotehnice.\n\n• **Apel la prudență** Ministrul a îndemnat la folosirea responsabilă și atentă a acestor materiale, mai ales în preajma copiilor, întrucât rănile pot fi grave și permanente.",
     "importance_score": 20.0,
-    "top_rank": 160,
+    "top_rank": 163,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9001,7 +9130,7 @@
       "wiki_en": "Volodymyr Zelenskyy"
     },
     "importance_score": 20.0,
-    "top_rank": 161,
+    "top_rank": 164,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9047,7 +9176,7 @@
       "wiki_en": "Baia Mare"
     },
     "importance_score": 20.0,
-    "top_rank": 162,
+    "top_rank": 165,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9093,7 +9222,7 @@
       "wiki_en": "Lyukman Adams"
     },
     "importance_score": 20.0,
-    "top_rank": 163,
+    "top_rank": 166,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9140,7 +9269,7 @@
       "wiki_en": "Prahova County"
     },
     "importance_score": 20.0,
-    "top_rank": 164,
+    "top_rank": 167,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9186,7 +9315,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 165,
+    "top_rank": 168,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9232,7 +9361,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 166,
+    "top_rank": 169,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9262,9 +9391,259 @@
     "lead_hu": "Prețurile serviciilor de frizerie au crescut considerabil în ultimii ani, iar o tunsoare poate ajunge să coste peste 200 de lei în unele saloane din București. Nici frizeriile de cartier nu au rămas l...",
     "content_hu": "Prețurile serviciilor de frizerie au crescut considerabil în ultimii ani, iar o tunsoare poate ajunge să coste peste 200 de lei în unele saloane din București. Nici frizeriile de cartier nu au rămas la tarifele de altădată.",
     "importance_score": 20.0,
-    "top_rank": 167,
+    "top_rank": 170,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_46bc413c90",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI4JTJGMzE0NjEyM18zMTQ2/MTIzX1NjZW5hLW5hdGl2aXRhdGlpLWlu/LWludGVycHJldGFyZWEtZGUtbGEtTHZv/dl8tRm90by1jYXB0dXJhLXZpZGVvLXgu/cG5nJmhhc2g9ZmZlN2Q2OTVmZWYxYjc4N2VmNjYwYTFhOThkZGI5MWE=.png",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Trump, înfățișat ca un măgar în scena Nașterii Domnului, la Liov",
+        "link": "https://www.digi24.ro/stiri/externe/trump-infatisat-ca-un-magar-in-scena-nasterii-domnului-la-liov-4097493"
+      }
+    ],
+    "published_at": 1798461046,
+    "title_hu": "Trump, înfățișat ca un măgar în scena Nașterii Domnului, la Liov",
+    "lead_hu": "O scenă a Nașterii Domnului a fost amenajată în orașul ucrainean Liov, înfățișând politicieni europeni care îi oferă arme Pruncului Iisus, iar președintele SUA este reprezentat sub forma unui măgar, s...",
+    "content_hu": "O scenă a Nașterii Domnului a fost amenajată în orașul ucrainean Liov, înfățișând politicieni europeni care îi oferă arme Pruncului Iisus, iar președintele SUA este reprezentat sub forma unui măgar, scrie spzh.eu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_a05b2277b2",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/apa-calda.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "24 kW, 28 kW sau 35 kW: cum corelezi puterea centralei cu locuința și necesarul de apă caldă (P)",
+        "link": "https://www.mediafax.ro/publicitate/24-kw-28-kw-sau-35-kw-cum-corelezi-puterea-centralei-cu-locuinta-si-necesarul-de-apa-calda-p-23866628"
+      }
+    ],
+    "published_at": 1798461027,
+    "title_hu": "24 kW, 28 kW sau 35 kW: cum corelezi puterea centralei cu locuința și necesarul de apă caldă (P)",
+    "lead_hu": "Dacă vrei să obții confort termic, consum eficient și suficientă apă caldă menajeră, trebuie să corelezi puterea centralei cu necesarul real al locuinței tale. Cele mai întâlnite variante pentru centr...",
+    "content_hu": "Dacă vrei să obții confort termic, consum eficient și suficientă apă caldă menajeră, trebuie să corelezi puterea centralei cu necesarul real al locuinței tale. Cele mai întâlnite variante pentru centralele termice sunt cele de 24 kW, 28 kW și 35 kW, însă fiecare răspunde unor nevoi diferite.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_21e97d496a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.zi-de-zi.ro/wp-content/uploads/2026/12/SCJU-Targu-Mures.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Zi de Zi (Marosvásárhely)",
+        "title": "Program de vizită modificat la Spitalul Clinic Județean de Urgență Târgu Mureș",
+        "link": "https://www.zi-de-zi.ro/2026/12/28/program-de-vizita-modificat-la-spitalul-clinic-judetean-de-urgenta-targu-mures/"
+      }
+    ],
+    "published_at": 1798461000,
+    "title_hu": "Program de vizită modificat la Spitalul Clinic Județean de Urgență Târgu Mureș",
+    "lead_hu": "Pentru prevenirea și limitarea infecțiilor asociate asistenței medicale, în special a infecțiilor cu cale de transmitere aeriană, conducerea… Post-ul Program de vizită modificat la Spitalul Clinic Jud...",
+    "content_hu": "Pentru prevenirea și limitarea infecțiilor asociate asistenței medicale, în special a infecțiilor cu cale de transmitere aeriană, conducerea… Post-ul Program de vizită modificat la Spitalul Clinic Județean de Urgență Târgu Mureș apare prima dată în Zi de Zi.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_0376aed29f",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HotNews.ro",
+        "title": "VIDEO Cătălin Tolontan: „Momentul în care am scăpat din mâinile lor”",
+        "link": "https://hotnews.ro/video-catalin-tolontan-momentul-in-care-am-scapat-din-mainile-lor-2443880"
+      }
+    ],
+    "published_at": 1798460941,
+    "title_hu": "VIDEO Cătălin Tolontan: „Momentul în care am scăpat din mâinile lor”",
+    "lead_hu": "Fotbalul românesc e dator oamenilor precum Ion Crăciunescu nu doar pentru valoarea, ci și pentru atitudinea lor. „Cooperativa” este unul dintre cuvintele cheie ale fotbalului nostru. La ani de zile du...",
+    "content_hu": "Fotbalul românesc e dator oamenilor precum Ion Crăciunescu nu doar pentru valoarea, ci și pentru atitudinea lor. „Cooperativa” este unul dintre cuvintele cheie ale fotbalului nostru. La ani de zile după ce s-a desființat, ea continuă să-și producă efectele, precum un Ku Klux Klan sportiv. Coaliția președinților de club „șmecheri” nu a linșat oameni, dar …",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_6980cf149f",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/iarna.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Europa se pregătește pentru noul sezon de iarnă: competiții de schi, vacanțe montane și alternative pentru cei care caută destinații calde (P)",
+        "link": "https://www.mediafax.ro/publicitate/europa-se-pregateste-pentru-noul-sezon-de-iarna-competitii-de-schi-vacante-montane-si-alternative-pentru-cei-care-cauta-destinatii-calde-p-23866621"
+      }
+    ],
+    "published_at": 1798460884,
+    "title_hu": "Europa se pregătește pentru noul sezon de iarnă: competiții de schi, vacanțe montane și alternative pentru cei care caută destinații calde (P)",
+    "lead_hu": "Europa se pregătește pentru noul sezon de iarnă: competiții de schi, vacanțe montane și alternative pentru cei care caută destinații calde. ....",
+    "content_hu": "Europa se pregătește pentru noul sezon de iarnă: competiții de schi, vacanțe montane și alternative pentru cei care caută destinații calde. .",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_4f21a2fa89",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "La volan fără permis, de Crăciun. Un tânăr din Bihor a abandonat mașina și a luat-o la fugă când a dat de polițiști",
+        "link": "https://www.ebihoreanul.ro/stiri/la-volan-fara-permis-de-craciun-un-tanar-din-bihor-a-abandonat-masina-si-a-luat-o-la-fuga-cand-a-dat-de-politisti-207683.html"
+      }
+    ],
+    "published_at": 1798460820,
+    "title_hu": "La volan fără permis, de Crăciun. Un tânăr din Bihor a abandonat mașina și a luat-o la fugă când a dat de polițiști",
+    "lead_hu": "Un tânăr de 28 de ani din comuna bihoreană Tinca a fost reținut de polițiști, a doua zi de Crăciun. Surprins în trafic chiar în ziua sărbătorii, bărbatul a refuzat să oprească la semnalul polițiștilor...",
+    "content_hu": "Un tânăr de 28 de ani din comuna bihoreană Tinca a fost reținut de polițiști, a doua zi de Crăciun. Surprins în trafic chiar în ziua sărbătorii, bărbatul a refuzat să oprească la semnalul polițiștilor, a abandonat în cele din urmă mașina și a luat-o la fugă...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_9247bc2c4e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HotNews.ro",
+        "title": "Noi reguli și tarife la cadastru, după „Legea Nordis”. Ce costuri ar putea scădea pentru dezvoltatorii imobiliari și ce servicii noi vor putea accesa firmele",
+        "link": "https://hotnews.ro/noi-reguli-si-tarife-la-cadastru-dupa-legea-nordis-ce-costuri-ar-putea-scadea-pentru-dezvoltatorii-imobiliari-si-ce-servicii-noi-vor-putea-accesa-firmele-2443910"
+      }
+    ],
+    "published_at": 1798460740,
+    "title_hu": "Noi reguli și tarife la cadastru, după „Legea Nordis”. Ce costuri ar putea scădea pentru dezvoltatorii imobiliari și ce servicii noi vor putea accesa firmele",
+    "lead_hu": "Dezvoltatorii imobiliari ar putea plăti un tarif fix de 120 de lei pe clădire pentru refacerea preapartamentării unui bloc aflat în faza de proiect sau de construcție, indiferent de numărul apartament...",
+    "content_hu": "Dezvoltatorii imobiliari ar putea plăti un tarif fix de 120 de lei pe clădire pentru refacerea preapartamentării unui bloc aflat în faza de proiect sau de construcție, indiferent de numărul apartamentelor. Agenția Națională de Cadastru și Publicitate Imobiliară (ANCPI) propune, totodată, extinderea gratuității unor servicii de cadastru și introducerea unor abonamente pentru accesul la imagini …",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_2c39143169",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "https://maszol.ro/resized/2026_December/28/cikk_799869154_1049748501222933_3961752821569932960_n.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Év végéig átmeneti rend szerint szállítják el a szemetet Hargita megyében",
+        "link": "https://maszol.ro/belfold/Ev-vegen-atmeneti-rend-szerint-szallitjak-el-a-szemetet-Hargita-megyeben"
+      }
+    ],
+    "published_at": 1798460586,
+    "title_hu": "Év végéig átmeneti rend szerint szállítják el a szemetet Hargita megyében",
+    "lead_hu": "Január elsejétől már az új, településekre lebontott program szerint folytatódik a hulladékszállítás....",
+    "content_hu": "Január elsejétől már az új, településekre lebontott program szerint folytatódik a hulladékszállítás.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_73b191963c",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/26102026/c0989676-6e12-40c5-be70-0d959cf59706.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Mundo Deportivo, sub titulatura „Strict secret”: „Vincius își oferă serviciile Barcelonei”",
+        "link": "https://www.gsp.ro/international/campionate/mundo-deportivo-farsa-vinicius-real-madrid-barcelona-1013126.html"
+      }
+    ],
+    "published_at": 1798460470,
+    "title_hu": "Mundo Deportivo, sub titulatura „Strict secret”: „Vincius își oferă serviciile Barcelonei”",
+    "lead_hu": "Pe 28 decembrie, în Spania este „Ziua Sfinților Inocenți”, echivalentul lui „1 Aprilie” în restul Europei. Vinicius de la Real Madrid la Barcelona ar fi un transfer care, realizat, ar „incendia” Spani...",
+    "content_hu": "Pe 28 decembrie, în Spania este „Ziua Sfinților Inocenți”, echivalentul lui „1 Aprilie” în restul Europei. Vinicius de la Real Madrid la Barcelona ar fi un transfer care, realizat, ar „incendia” Spania, mai ales din cauza imensei rivalități dintre cele două superputeri. Cotidianul „Mundo Deportivo” a scris luni, 28 decembrie, despre o posibilă mutare a brazilianului sub titlul spectaculos „Strict secret: Vinícius își oferă serviciile Barcelonei!”. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_302c1103ac",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://maszol.ro/resized/2026_December/28/cikk_stevepb-calculator-385506.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Nem nőnek a helyi adók Marosvásárhelyen, néhány belépő ára drágul",
+        "link": "https://maszol.ro/belfold/Nem-nonek-a-helyi-adok-Marosvasarhelyen-nehany-belepo-ara-dragul"
+      }
+    ],
+    "published_at": 1798460460,
+    "title_hu": "Nem nőnek a helyi adók Marosvásárhelyen, néhány belépő ára drágul",
+    "lead_hu": "A Városi Tanács döntött, nem veszik figyelembe az inflációt....",
+    "content_hu": "A Városi Tanács döntött, nem veszik figyelembe az inflációt.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_c16f117dd8",
@@ -9286,6 +9665,31 @@
     "title_hu": "Comunicat de presă: AUR propune soluții pentru ca fondurile europene și banii pentru firme să nu mai rămână blocați în anul 2027",
     "lead_hu": "AUR propune soluții pentru ca fondurile europene și banii pentru firme să nu mai rămână blocați în anul 2027....",
     "content_hu": "AUR propune soluții pentru ca fondurile europene și banii pentru firme să nu mai rămână blocați în anul 2027.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f84cdfb790",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "https://www.presasm.ro/uploads/2026/12/Colaj-filtru.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "PresaSM (Szatmár)",
+        "title": "Ce „cadouri” de Crăciun au împărțit polițiștii sătmăreni: amenzi de peste 220.000 de lei, 31 de permise suspendate și dosare penale",
+        "link": "https://www.presasm.ro/ce-cadouri-de-craciun-au-impartit-politistii-satmareni-amenzi-de-peste-220-000-de-lei-31-de-permise/55021"
+      }
+    ],
+    "published_at": 1798460400,
+    "title_hu": "Ce „cadouri” de Crăciun au împărțit polițiștii sătmăreni: amenzi de peste 220.000 de lei, 31 de permise suspendate și dosare penale",
+    "lead_hu": "Polițiștii sătmăreni nu au venit cu mâna goală de Crăciun pentru cei care au confundat sărbătorile cu o perioadă de suspendare a legii. În doar patru zile, oamenii legii au aplicat peste 500 de sancți...",
+    "content_hu": "Polițiștii sătmăreni nu au venit cu mâna goală de Crăciun pentru cei care au confundat sărbătorile cu o perioadă de suspendare a legii. În doar patru zile, oamenii legii au aplicat peste 500 de sancțiuni contravenționale, în valoare de peste 220.000 de lei, au…",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -11845,34 +12249,6 @@
     "title_ro": "Câţi bani au românii în bănci? BNR: Depozitele populaţiei au ajuns la aproape 429 mld. lei la finalul lunii noiembrie. Economiile în valută, exprimate în lei, au crescut cu 13,2% an/an, faţă de 4,6% în cazul celor în lei",
     "lead_ro": "",
     "content_ro": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9e370c572f",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/28122026/5bd1552b-2458-4286-aad1-69210a2f3137.jpg?width=290&height=208",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Marele campion mondial, la un pas de faliment » Autoritățile au trecut la fapte",
-        "link": "https://www.gsp.ro/sporturi/snooker/stephen-hendry-probleme-faliment-autoritati-1013089.html"
-      }
-    ],
-    "published_at": 1798452123,
-    "title_hu": "Marele campion mondial, la un pas de faliment » Autoritățile au trecut la fapte",
-    "lead_hu": "Stephen Hendry (57 de ani), septuplu campion mondial la snooker și unul dintre cei mai mari jucători din istoria acestui sport, riscă să fie declarat falit, după ce autoritățile fiscale din Marea Brit…",
-    "content_hu": "Stephen Hendry (57 de ani), septuplu campion mondial la snooker și unul dintre cei mai mari jucători din istoria acestui sport, riscă să fie declarat falit, după ce autoritățile fiscale din Marea Britanie au deschis o acțiune în instanță pentru recuperarea unor datorii neachitate. ...",
-    "title_ro": "Marele campion mondial, la un pas de faliment » Autoritățile au trecut la fapte",
-    "lead_ro": "Stephen Hendry (57 de ani), septuplu campion mondial la snooker și unul dintre cei mai mari jucători din istoria acestui sport, riscă să fie declarat falit, după ce autoritățile fiscale din Marea Brit…",
-    "content_ro": "Stephen Hendry (57 de ani), septuplu campion mondial la snooker și unul dintre cei mai mari jucători din istoria acestui sport, riscă să fie declarat falit, după ce autoritățile fiscale din Marea Britanie au deschis o acțiune în instanță pentru recuperarea unor datorii neachitate. ...",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -23163,118 +23539,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_af2cd27d79",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ebihoreanul (Nagyvárad/Bihar)",
-        "title": "Plafar, în pragul unei noi insolvențe, după 77 de ani de existență. Compania de stat a adunat pierderi de aproape 8 milioane de lei",
-        "link": "https://www.ebihoreanul.ro/stiri/plafar-in-pragul-unei-noi-insolvente-dupa-77-de-ani-de-existenta-compania-de-stat-a-adunat-pierderi-de-aproape-8-milioane-de-lei-207668.html"
-      }
-    ],
-    "published_at": 1798374660,
-    "title_hu": "Plafar, în pragul unei noi insolvențe, după 77 de ani de existență. Compania de stat a adunat pierderi de aproape 8 milioane de lei",
-    "lead_hu": "Unul dintre cele mai cunoscute branduri românești, cu o istorie de 77 de ani, se confruntă din nou cu probleme financiare grave. Societatea Națională Plafar, producătorul de ceaiuri și preparate din p…",
-    "content_hu": "Unul dintre cele mai cunoscute branduri românești, cu o istorie de 77 de ani, se confruntă din nou cu probleme financiare grave. Societatea Națională Plafar, producătorul de ceaiuri și preparate din plante medicinale, și-a cerut insolvența chiar în Ajunul Crăciunului, după cinci ani consecutivi de pierderi și o încercare eșuată de a-și redresa situația financiară prin concordat preventiv.",
-    "title_ro": "Plafar, în pragul unei noi insolvențe, după 77 de ani de existență. Compania de stat a adunat pierderi de aproape 8 milioane de lei",
-    "lead_ro": "Unul dintre cele mai cunoscute branduri românești, cu o istorie de 77 de ani, se confruntă din nou cu probleme financiare grave. Societatea Națională Plafar, producătorul de ceaiuri și preparate din p…",
-    "content_ro": "Unul dintre cele mai cunoscute branduri românești, cu o istorie de 77 de ani, se confruntă din nou cu probleme financiare grave. Societatea Națională Plafar, producătorul de ceaiuri și preparate din plante medicinale, și-a cerut insolvența chiar în Ajunul Crăciunului, după cinci ani consecutivi de pierderi și o încercare eșuată de a-și redresa situația financiară prin concordat preventiv.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_b923b5c4ec",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/27/cikk_autok_parkolo_unsplash.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Törvényjavaslat: éjszakánként ingyen parkolhatnánk a bevásárlóközpontok parkolóiban",
-        "link": "https://maszol.ro/belfold/Torvenyjavaslat-ejszakankent-ingyen-parkolhatnank-a-bevasarlokozpontok-parkoloiban"
-      }
-    ],
-    "published_at": 1798374480,
-    "title_hu": "Törvényjavaslat: éjszakánként ingyen parkolhatnánk a bevásárlóközpontok parkolóiban",
-    "lead_hu": "Éjszakánként ingyenesen használhatnák a lakosok a szupermarketek és más, 150 négyzetméternél nagyobb beépített területű kereskedelmi létesítmények parkolóit.",
-    "content_hu": "Éjszakánként ingyenesen használhatnák a lakosok a szupermarketek és más, 150 négyzetméternél nagyobb beépített területű kereskedelmi létesítmények parkolóit.",
-    "title_ro": "Törvényjavaslat: éjszakánként ingyen parkolhatnánk a bevásárlóközpontok parkolóiban",
-    "lead_ro": "Éjszakánként ingyenesen használhatnák a lakosok a szupermarketek és más, 150 négyzetméternél nagyobb beépített területű kereskedelmi létesítmények parkolóit.",
-    "content_ro": "Éjszakánként ingyenesen használhatnák a lakosok a szupermarketek és más, 150 négyzetméternél nagyobb beépített területű kereskedelmi létesítmények parkolóit.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_63942df62c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2026/12/https___www.g4media.ro_wp-content_uploads_2026_07_Lia-Savonea-si-Elena-Udrea-si-Marian-Vanghelie-si-Darius-Valcov-scaled-1.webp",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "ANALIZĂ Ce trebuie să facă justiția pentru a respecta hotărârile CJUE privind prescripția și pentru a evita condamnarea României în procedura de infringement / Ce se întâmplă cu hoții condamnați care au scăpat din pușcărie pe prescripție / Verdictul experților G4Media.ro",
-        "link": "https://www.g4media.ro/analiza-ce-trebuie-sa-faca-justitia-pentru-a-respecta-hotararile-cjue-privind-prescriptia-si-pentru-a-evita-condamnarea-romaniei-in-procedura-de-infringement-ce-se-intampla-cu-hotii-condamnati-care.html"
-      }
-    ],
-    "published_at": 1798374336,
-    "title_hu": "ANALIZĂ Ce trebuie să facă justiția pentru a respecta hotărârile CJUE privind prescripția și pentru a evita condamnarea României în procedura de infringement / Ce se întâmplă cu hoții condamnați care au scăpat din pușcărie pe prescripție / Verdictul experților G4Media.ro",
-    "lead_hu": "Instanțele naționale, în frunte cu Înalta Curte de Casație și Justiție, trebuie pur și simplu să aplice deciziile Curții de Justiție ale UE (CJUE) privind prescripția și să lase neaplicate deciziile Î…",
-    "content_hu": "Instanțele naționale, în frunte cu Înalta Curte de Casație și Justiție, trebuie pur și simplu să aplice deciziile Curții de Justiție ale UE (CJUE) privind prescripția și să lase neaplicate deciziile ÎCCJ din 2022 și 2024 care au extins perioada în care faptele penale se prescriu mai repede, au explicat experții consultați de G4Media.ro. E […] © G4Media.ro.",
-    "title_ro": "ANALIZĂ Ce trebuie să facă justiția pentru a respecta hotărârile CJUE privind prescripția și pentru a evita condamnarea României în procedura de infringement / Ce se întâmplă cu hoții condamnați care au scăpat din pușcărie pe prescripție / Verdictul experților G4Media.ro",
-    "lead_ro": "Instanțele naționale, în frunte cu Înalta Curte de Casație și Justiție, trebuie pur și simplu să aplice deciziile Curții de Justiție ale UE (CJUE) privind prescripția și să lase neaplicate deciziile Î…",
-    "content_ro": "Instanțele naționale, în frunte cu Înalta Curte de Casație și Justiție, trebuie pur și simplu să aplice deciziile Curții de Justiție ale UE (CJUE) privind prescripția și să lase neaplicate deciziile ÎCCJ din 2022 și 2024 care au extins perioada în care faptele penale se prescriu mai repede, au explicat experții consultați de G4Media.ro. E […] © G4Media.ro.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_ead00be378",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/27122026/6c134de0-4cbc-4472-8b65-11ebd7439c65.jpg?width=290&height=208",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Surpriză de final de an la FCSB: „L-ați cerut. L-ați așteptat. Acum se întoarce”",
-        "link": "https://www.gsp.ro/fotbal/liga-1/fcsb-echipament-dungi-suporteri-1012889.html"
-      }
-    ],
-    "published_at": 1798374245,
-    "title_hu": "Surpriză de final de an la FCSB: „L-ați cerut. L-ați așteptat. Acum se întoarce”",
-    "lead_hu": "FCSB le-a pregătit o surpriză suporterilor, cu doar câteva zile înainte de finalul anului 2026. Bucureștenii au anunțat revenirea tricourilor cu dungi verticale roșii și albastre, unul dintre cele mai…",
-    "content_hu": "FCSB le-a pregătit o surpriză suporterilor, cu doar câteva zile înainte de finalul anului 2026. Bucureștenii au anunțat revenirea tricourilor cu dungi verticale roșii și albastre, unul dintre cele mai apreciate modele din istoria clubului. ...",
-    "title_ro": "Surpriză de final de an la FCSB: „L-ați cerut. L-ați așteptat. Acum se întoarce”",
-    "lead_ro": "FCSB le-a pregătit o surpriză suporterilor, cu doar câteva zile înainte de finalul anului 2026. Bucureștenii au anunțat revenirea tricourilor cu dungi verticale roșii și albastre, unul dintre cele mai…",
-    "content_ro": "FCSB le-a pregătit o surpriză suporterilor, cu doar câteva zile înainte de finalul anului 2026. Bucureștenii au anunțat revenirea tricourilor cu dungi verticale roșii și albastre, unul dintre cele mai apreciate modele din istoria clubului. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_b062ff9179",
     "tags": [
       "donald-trump",
@@ -23323,53 +23587,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 45.0,
-    "top_rank": 168,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_c1d2afe907",
-    "tags": [
-      "google",
-      "gemini",
-      "kriptografia",
-      "kiberbiztonsag"
-    ],
-    "fingerprint": "97f2ae56fa2620f8be9ea5dca5cba070",
-    "synth_links": [
-      "https://www.mediafax.ro/tehnologie/google-restrictioneaza-gemini-ce-nu-mai-are-voie-sa-faca-23866330",
-      "https://www.sfin.ro/filtre-gemini-criptografie/"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/gemini-1200x800.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Google introduce filtre în Gemini Carbon și Neon pentru a bloca cererile care pot slăbi criptografia",
-        "link": "https://www.sfin.ro/filtre-gemini-criptografie/"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Google restricționează Gemini: ce nu mai are voie să facă",
-        "link": "https://www.mediafax.ro/tehnologie/google-restrictioneaza-gemini-ce-nu-mai-are-voie-sa-faca-23866330"
-      }
-    ],
-    "published_at": 1798438329,
-    "title_hu": "Korlátozza a Gemini kriptográfiai képességeit a Google",
-    "lead_hu": "A Google szűrőket vezet be a Gemini Carbon és Gemini Neon modellekben, hogy megakadályozza a széles körben használt titkosítás feltörését vagy az alapjául szolgáló matematikai problémák gyengítését célzó kéréseket. A vállalat szerint a korlátozások kevés, pontosan meghatározott kérésre vonatkoznak, miközben a biztonságos és oktatási felhasználás továbbra is lehetséges.",
-    "content_hu": "• **Új szűrők a Gemini modellekben** A Google a Gemini Carbon és Gemini Neon rendszerekben korlátozza azokat a kéréseket, amelyek elterjedt titkosítási eljárások feltörésére vagy a hozzájuk kapcsolódó matematikai feladatok gyengítésére irányulnak.\n\n• **A mesterséges intelligencia jelentette kockázat** A Google DeepMind szerint az MI felgyorsíthatja a kriptográfiai rendszerek gyenge pontjainak feltárását. Hasonló veszélyt jelenthetnek a kvantumszámítógépek is.\n\n• **A megengedett használat megmarad** A szűrők a vállalat tájékoztatása szerint csak kevés, célzott kérésre vonatkoznak. A Gemini továbbra is használható kriptográfiai tanulásra, alkalmazások ellenőrzésére és védelmére, valamint kvantumszámítógépekhez igazított kód fejlesztésére.\n\n• **Módosulnak a felhasználási szabályok** A Google biztonsági szakértőkkel és az amerikai kormánnyal folytatott egyeztetések után pontosítja szabályait. A vállalat elismerte, hogy a rendszer időnként ártalmatlan kéréseket is elutasíthat, és dolgozik a téves szűrések mérséklésén.\n\n• **Korábbi bejelentések és szakértői értékelés** Az Anthropic és az OpenAI december 5-én közölte, hogy interneten használt titkosítási módszerekben gyenge pontokat találtak, de ezek nem jelentenek közvetlen veszélyt a nyilvánosságra. A két cég még decemberben korlátozásokat vezetett be, a Google lépése előtt. Jeffrey Hoffstein, a Brown Egyetem matematikusa szerint az internet biztonságának közeli összeomlása valószínűtlen, az új bejelentések ugyanakkor aggodalomra adnak okot.",
-    "title_ro": "Google limitează funcțiile Gemini legate de criptografie",
-    "lead_ro": "Google introduce filtre în modelele Gemini Carbon și Gemini Neon pentru a bloca solicitările care urmăresc spargerea criptării utilizate pe scară largă sau slăbirea problemelor matematice pe care aceasta se bazează. Compania afirmă că restricțiile vizează un număr redus de cereri precise, iar utilizările educaționale și cele de securizare rămân disponibile.",
-    "content_ro": "• **Filtre noi pentru modelele Gemini** Google restricționează în Gemini Carbon și Gemini Neon solicitările care urmăresc compromiterea metodelor de criptare răspândite sau slăbirea problemelor matematice asociate acestora.\n\n• **Riscurile inteligenței artificiale** Google DeepMind avertizează că inteligența artificială poate accelera găsirea punctelor vulnerabile din sistemele criptografice. Un risc asemănător ar putea proveni și de la calculatoarele cuantice.\n\n• **Utilizările permise continuă** Potrivit companiei, filtrele se aplică doar unui număr limitat de cereri bine delimitate. Gemini poate fi folosit în continuare pentru studierea criptografiei, verificarea și protejarea aplicațiilor, precum și pentru adaptarea codului la calculatoarele cuantice.\n\n• **Regulile de utilizare vor fi actualizate** Google își clarifică politicile după discuții cu experți în securitate și cu guvernul american. Compania admite că unele cereri legitime pot fi respinse din greșeală și spune că încearcă să reducă astfel de situații.\n\n• **Anunțuri anterioare și evaluarea unui specialist** Pe 5 decembrie, Anthropic și OpenAI au anunțat că au identificat vulnerabilități în metode de criptare folosite pe internet, precizând că acestea nu reprezintă un pericol imediat pentru public. Ambele companii au introdus restricții în decembrie, înaintea Google. Jeffrey Hoffstein, matematician la Universitatea Brown, consideră improbabilă o prăbușire iminentă a securității internetului, însă spune că anunțurile justifică îngrijorarea.",
-    "kep_kereses": {
-      "wiki": "Google",
-      "wiki_en": "Google"
-    },
-    "importance_score": 23.0,
-    "top_rank": 169,
+    "top_rank": 171,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23415,7 +23633,7 @@
       "wiki_en": "China"
     },
     "importance_score": 23.0,
-    "top_rank": 170,
+    "top_rank": 172,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23462,7 +23680,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 171,
+    "top_rank": 173,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23508,7 +23726,7 @@
       "wiki_en": "Daniel Hagari"
     },
     "importance_score": 20.0,
-    "top_rank": 172,
+    "top_rank": 174,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23554,7 +23772,7 @@
       "wiki_en": "Belarus"
     },
     "importance_score": 20.0,
-    "top_rank": 173,
+    "top_rank": 175,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23587,7 +23805,7 @@
     "lead_ro": "În a treia zi de Crăciun, cel mai mare aeroport din țară a devenit și cel mai aglomerat. După ce au petrecut cu familia, mulți români și-au făcut bagajele și au plecat în statele în care locuiesc.",
     "content_ro": "În a treia zi de Crăciun, cel mai mare aeroport din țară a devenit și cel mai aglomerat. După ce au petrecut cu familia, mulți români și-au făcut bagajele și au plecat în statele în care locuiesc.",
     "importance_score": 20.0,
-    "top_rank": 174,
+    "top_rank": 176,
     "is_top_hero": false,
     "is_top_list": true
   },
