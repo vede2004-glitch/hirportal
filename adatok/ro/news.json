@@ -1820,83 +1820,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_301ccc64be",
-    "tags": [
-      "google",
-      "gemini",
-      "kibertamadas",
-      "mesterseges-intelligencia"
-    ],
-    "fingerprint": "4cbe86a06f48c88013923472dd8cd4a1",
-    "synth_links": [
-      "https://hotnews.ro/un-hacker-a-furat-cod-de-la-doua-modele-ai-gemini-anuntul-google-e-o-premiera-spun-expertii-2445146",
-      "https://stirileprotv.ro/stiri/international/atac-cibernetic-la-google-hackeri-au-furat-codul-a-doua-modele-gemini.html",
-      "https://www.g4media.ro/bresa-de-securitate-la-google-un-atacator-cibernetic-a-obtinut-copii-ale-codului-sursa-pentru-doua-modele-de-inteligenta-artificiala-gemini.html",
-      "https://www.g4media.ro/bresa-de-securitate-la-google-un-hacker-a-obtinut-copii-ale-codului-sursa-pentru-doua-modele-de-inteligenta-artificiala-gemini.html",
-      "https://www.mediafax.ro/externe/google-sustine-ca-hackerii-au-furat-un-cod-legat-de-modelele-de-inteligenta-artificiala-gemini-in-timpul-craciunului-23867291",
-      "https://www.news.ro/economic/atac-cibernetic-la-google-codul-a-doua-modele-de-inteligenta-artificiala-gemini-a-fost-furat-1922404929002026122023100003",
-      "https://www.sfin.ro/cod-modele-gemini/",
-      "https://www.zf.ro/business-hi-tech/google-una-dintre-cele-sigure-companii-lume-sparta-hackeri-craciun-au-furate-copii-codului-spatele-doua-dintre-cele-modele-gemini-ar-putea-face-hackerii-datele-furate-23321320"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/6b33cefe616bd8d572a46b0d-150x150.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 7,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Google susține că hackerii au furat un cod legat de modelele de inteligență artificială Gemini în timpul Crăciunului",
-        "link": "https://www.mediafax.ro/externe/google-sustine-ca-hackerii-au-furat-un-cod-legat-de-modelele-de-inteligenta-artificiala-gemini-in-timpul-craciunului-23867291"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Google anunță că un hacker a copiat cod din două modele AI Gemini după un atac de Crăciun asupra mediului de testare",
-        "link": "https://www.sfin.ro/cod-modele-gemini/"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Un hacker a furat cod de la două modele AI Gemini. Anunțul Google e o premieră, spun experții",
-        "link": "https://hotnews.ro/un-hacker-a-furat-cod-de-la-doua-modele-ai-gemini-anuntul-google-e-o-premiera-spun-expertii-2445146"
-      },
-      {
-        "source": "News.ro",
-        "title": "Atac cibernetic la Google: codul a două modele de inteligenţă artificială Gemini a fost furat",
-        "link": "https://www.news.ro/economic/atac-cibernetic-la-google-codul-a-doua-modele-de-inteligenta-artificiala-gemini-a-fost-furat-1922404929002026122023100003"
-      },
-      {
-        "source": "G4Media",
-        "title": "Breșă de securitate la Google: Un atacator cibernetic a obținut copii ale codului sursă pentru două modele de inteligență artificială Gemini",
-        "link": "https://www.g4media.ro/bresa-de-securitate-la-google-un-atacator-cibernetic-a-obtinut-copii-ale-codului-sursa-pentru-doua-modele-de-inteligenta-artificiala-gemini.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Atac cibernetic la Google. Hackeri au furat codul a două modele Gemini",
-        "link": "https://stirileprotv.ro/stiri/international/atac-cibernetic-la-google-hackeri-au-furat-codul-a-doua-modele-gemini.html"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "Google, una dintre cele mai sigure companii din lume, spartă de hackeri chiar de Crăciun: au fost furate copii ale codului din spatele a două dintre cele mai noi modele AI Gemini. Ce ar putea face hackerii cu datele furate",
-        "link": "https://www.zf.ro/business-hi-tech/google-una-dintre-cele-sigure-companii-lume-sparta-hackeri-craciun-au-furate-copii-codului-spatele-doua-dintre-cele-modele-gemini-ar-putea-face-hackerii-datele-furate-23321320"
-      }
-    ],
-    "published_at": 1798573701,
-    "title_hu": "Gemini-modellek kódját másolta le egy támadó a Google tesztkörnyezetéből",
-    "lead_hu": "A Google szerint december 24-én és 25-én illetéktelen másolatok készültek a Gemini 4 Hydrogen és a Gemini 4 Carbon egyes változatainak kódjáról. A vállalat nem közölte, pontosan mekkora mennyiség került ki, és azt sem tudja egyelőre, használtak-e mesterséges intelligenciát a támadáshoz.",
-    "content_hu": "• **December 24–25-én történt a behatolás:** a Google közlése szerint a támadó egy munkatárs hitelesítési adataihoz kapcsolódó sérülékenységet kihasználva jutott be a modelleket tároló tesztkörnyezetbe, és kódmásolatokat szerzett a Gemini 4 Hydrogen, valamint a Gemini 4 Carbon egyes változataiból. Az esetről az Alphabet az amerikai tőzsdefelügyeletnek is tájékoztatást adott.\n\n• **A másolt adatok pontos köre nem ismert:** a Google nem árulta el, mennyi kódhoz fértek hozzá, és az sem tisztázott, hogy a támadáshoz alkalmaztak-e AI-eszközöket. A cég biztonsági csapata megszüntette a behatoló hozzáférését.\n\n• **A vállalat nem talált bizonyítékot további károkra:** nincs jel arra, hogy a modelleket megváltoztatták, belső munkatárs segítette volna a támadást, vagy ügyfél-, felhasználói, illetve tanítási adatokhoz fértek volna hozzá. A Google szerint más, köztük még be nem mutatott modellek sem érintettek, a szolgáltatások pedig rendben működnek. A cég hatóságokkal együtt vizsgálja az ügyet.\n\n• **A megszerzett anyag jellege határozza meg a kockázatot:** Heidy Khlaaf, az AI Now Institute vezető kutatója szerint a tanításhoz használt kód a modellek fejlesztési módszereiről árulhat el részleteket. Ha viszont a teljes paraméterkészlet is kikerült volna, abból a támadó saját példányt futtathatna és alakíthatna át; a Google nem közölte, hogy ilyen adatokhoz hozzájutottak-e.\n\n• **A tőzsdei reakció vegyes volt:** az Alphabet részvényei kedden körülbelül 1,6 százalékot veszítettek értékükből, míg a CrowdStrike és a Palo Alto Networks papírjai nagyjából 2 százalékkal erősödtek. A Google arról is beszámolt, hogy AI-modellek kódjának megszerzésére vagy lemásolására más próbálkozások is történtek.\n\n• **Az esetet az első nyilvánosan ismert, vezető AI-céget érintő kódlopásként jellemezte Isaac Evans, a Semgrep vezetője.** A Google bejelentése előtt a Mistral szintén tesztkörnyezetet érintő biztonsági eseményről adott hírt, de annak részleteit nem ismertette.",
-    "title_ro": "Un atacator a copiat cod din mediul de testare al unor modele Gemini",
-    "lead_ro": "Google a anunțat că, în 24 și 25 decembrie, au fost copiate fragmente de cod din anumite versiuni Gemini 4 Hydrogen și Gemini 4 Carbon. Compania nu a precizat volumul exact al datelor sustrase și nici dacă atacul a implicat instrumente de inteligență artificială.",
-    "content_ro": "• **Accesul neautorizat a avut loc în 24 și 25 decembrie:** potrivit Google, atacatorul a exploatat o vulnerabilitate asociată datelor de autentificare ale unui angajat pentru a intra în mediul de testare și a copia cod din anumite versiuni Gemini 4 Hydrogen și Gemini 4 Carbon. Alphabet a informat și autoritatea americană de supraveghere a pieței de capital.\n\n• **Amploarea copierii nu a fost făcută publică:** Google nu a indicat cantitatea de cod sustrasă și nici dacă au fost folosite instrumente AI în atac. Echipele de securitate ale companiei au blocat accesul intrusului.\n\n• **Google nu a identificat dovezi privind alte prejudicii:** compania nu a găsit indicii că modelele au fost modificate, că a participat o persoană din interior sau că au fost accesate date ale clienților, utilizatorilor ori date de antrenare. Potrivit Google, nici alte modele, inclusiv cele nelansate, nu au fost afectate, iar serviciile funcționează normal. Ancheta se desfășoară împreună cu autoritățile.\n\n• **Riscul depinde de tipul materialelor copiate:** Heidy Khlaaf, cercetător-șef la AI Now Institute, a explicat că accesul la codul de antrenare ar putea dezvălui metode folosite la dezvoltarea modelelor. Dacă ar fi fost copiate și toate ponderile, atacatorul ar putea rula și modifica o versiune proprie; Google nu a precizat dacă acestea au fost obținute.\n\n• **Reacția bursieră a fost diferită de la o companie la alta:** marți, acțiunile Alphabet au scăzut cu aproximativ 1,6%, în timp ce titlurile CrowdStrike și Palo Alto Networks au avansat cu circa 2%. Google a menționat și alte tentative de accesare sau copiere a codului unor modele AI.\n\n• **Isaac Evans, directorul Semgrep, a descris cazul drept primul furt de cod cunoscut public la o companie AI de top.** Înaintea anunțului Google, Mistral raportase la rândul său un incident de securitate într-un mediu de testare, fără să ofere detalii.",
-    "kep_kereses": {
-      "wiki": "Google",
-      "wiki_en": "Google"
-    },
-    "importance_score": 85.0,
-    "top_rank": 17,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_9b025cccd8",
     "tags": [
       "aur",
@@ -1974,7 +1897,7 @@
     "lead_ro": "Camera Deputaților nu a putut adopta proiectul care propune ca 29 decembrie să devină zi de comemorare a victimelor legionarilor, din cauza lipsei de cvorum. Reprezentanții AUR și-au retras cartelele electronice în semn de protest, iar inițiativa ar putea fi reintrodusă pe agenda următoarei sesiuni parlamentare.",
     "content_ro": "• **Votul final nu a avut loc:** Camera Deputaților a încercat de două ori să voteze proiectul privind declararea zilei de 29 decembrie drept zi națională de comemorare, însă nu a fost întrunit cvorumul necesar. La un vot anterior asupra legislației rutiere au participat 230 de deputați, iar 228 au susținut propunerea.\n\n• **AUR și-a motivat retragerea prin protest:** Formațiunea a confirmat că parlamentarii săi și-au scos cartelele din sistemul electronic. Reprezentanții AUR au spus că nu au participat la vot pentru a protesta față de etichetarea lor drept extremiști și față de inițiative legislative îndreptate împotriva partidului. Purtătoarea de cuvânt Cristina Dumitrescu a afirmat că aplicarea legislației existente nu ar depinde de instituirea unei zile comemorative.\n\n• **Mai multe formațiuni au criticat gestul:** PNL a atribuit AUR pierderea cvorumului, iar deputata USR Oana Țoiu a reproșat, de asemenea, scoaterea cartelelor. Csoma Botond, liderul grupului UDMR din Camera Deputaților, a descris mișcarea legionară drept fascistă, antisemită și ultranaționalistă, care recurgea la violență. El a mai amintit că și comunitatea maghiară din Transilvania, precum și numeroși evrei, au fost ținte ale acesteia.\n\n• **Parcursul inițiativei:** Proiectul a fost depus la finalul anului precedent de parlamentari PNL și adoptat de Senat în februarie. Inițiativa ar putea fi înscrisă din nou pe agenda Camerei Deputaților în următoarea sesiune parlamentară. Deputatul UDMR Szabó Ödön a cerut și el reluarea votului.\n\n• **Data amintește de uciderea lui Ion Gheorghe Duca:** La 29 decembrie 1933, legionarii l-au omorât pe premierul României în gara din Sinaia. Printre victimele legionare s-au mai numărat premierul Armand Călinescu, istoricul Nicolae Iorga și economistul Virgil Madgearu.",
     "importance_score": 83.0,
-    "top_rank": 18,
+    "top_rank": 17,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2044,7 +1967,7 @@
       "wiki_en": "Ilie Bolojan"
     },
     "importance_score": 80.0,
-    "top_rank": 19,
+    "top_rank": 18,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2127,77 +2050,84 @@
       "wiki_en": "Emmanuel Macron"
     },
     "importance_score": 80.0,
-    "top_rank": 20,
+    "top_rank": 19,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_770d1d76df",
+    "group_id": "group_301ccc64be",
     "tags": [
-      "romania",
-      "koltsegvetesi-hiany",
-      "allamhaztartas",
-      "kozberuhazas"
+      "google",
+      "gemini",
+      "kibertamadas",
+      "mesterseges-intelligencia"
     ],
-    "fingerprint": "484dfe6f9c8efbcc249b2ed2c82e4633",
+    "fingerprint": "4cbe86a06f48c88013923472dd8cd4a1",
     "synth_links": [
-      "https://adevarul.ro/economie/cum-a-reusit-romania-sa-adune-mai-multi-bani-la-2582612.html",
-      "https://adevarul.ro/economie/romania-a-cheltuit-cu-93-de-miliarde-de-lei-mai-2582579.html",
-      "https://hotnews.ro/deficitul-scade-factura-dobanzilor-creste-ce-arata-bugetul-romaniei-dupa-11-luni-2444884",
-      "https://maszol.ro/gazdasag/Negy-eve-nem-volt-ennyire-alacsony-a-tizenegyhavi-koltsegvetesi-hiany",
-      "https://www.mediafax.ro/economic/ministerul-finantelor-romania-inregistreaza-cel-mai-mic-deficit-bugetar-la-11-luni-23867225",
-      "https://www.news.ro/economic/ministerul-finantelor-romania-inregistreaza-cel-mic-deficit-bugetar-11-luni-raportat-pib-ultimii-patru-ani-deficit-redus-4-40-pib-28-84-miliarde-lei-mic-fata-2025-investitiile-publice-mari-26-5-1922404629002026121623099291"
+      "https://hotnews.ro/un-hacker-a-furat-cod-de-la-doua-modele-ai-gemini-anuntul-google-e-o-premiera-spun-expertii-2445146",
+      "https://stirileprotv.ro/stiri/international/atac-cibernetic-la-google-hackeri-au-furat-codul-a-doua-modele-gemini.html",
+      "https://www.g4media.ro/bresa-de-securitate-la-google-un-atacator-cibernetic-a-obtinut-copii-ale-codului-sursa-pentru-doua-modele-de-inteligenta-artificiala-gemini.html",
+      "https://www.g4media.ro/bresa-de-securitate-la-google-un-hacker-a-obtinut-copii-ale-codului-sursa-pentru-doua-modele-de-inteligenta-artificiala-gemini.html",
+      "https://www.mediafax.ro/externe/google-sustine-ca-hackerii-au-furat-un-cod-legat-de-modelele-de-inteligenta-artificiala-gemini-in-timpul-craciunului-23867291",
+      "https://www.news.ro/economic/atac-cibernetic-la-google-codul-a-doua-modele-de-inteligenta-artificiala-gemini-a-fost-furat-1922404929002026122023100003",
+      "https://www.sfin.ro/cod-modele-gemini/",
+      "https://www.zf.ro/business-hi-tech/google-una-dintre-cele-sigure-companii-lume-sparta-hackeri-craciun-au-furate-copii-codului-spatele-doua-dintre-cele-modele-gemini-ar-putea-face-hackerii-datele-furate-23321320"
     ],
-    "category": "Gazdaság",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/01/8101610-mediafax_foto-alexandru_dobre-1024x683.jpg",
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/6b33cefe616bd8d572a46b0d-150x150.jpg",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 6,
+    "sources_count": 7,
     "sources": [
       {
         "source": "Mediafax",
-        "title": "Ministerul Finanțelor: România înregistreazã cel mai mic deficit bugetar la 11 luni",
-        "link": "https://www.mediafax.ro/economic/ministerul-finantelor-romania-inregistreaza-cel-mai-mic-deficit-bugetar-la-11-luni-23867225"
+        "title": "Google susține că hackerii au furat un cod legat de modelele de inteligență artificială Gemini în timpul Crăciunului",
+        "link": "https://www.mediafax.ro/externe/google-sustine-ca-hackerii-au-furat-un-cod-legat-de-modelele-de-inteligenta-artificiala-gemini-in-timpul-craciunului-23867291"
       },
       {
-        "source": "News.ro",
-        "title": "Ministerul Finanţelor: România înregistrează cel mai mic deficit bugetar la 11 luni, raportat la PIB, din ultimii patru ani/ Deficit redus la 4,40% din PIB, cu 28,84 miliarde de lei mai mic faţă de 2025/ Investiţiile publice, mai mari cu 26,5%",
-        "link": "https://www.news.ro/economic/ministerul-finantelor-romania-inregistreaza-cel-mic-deficit-bugetar-11-luni-raportat-pib-ultimii-patru-ani-deficit-redus-4-40-pib-28-84-miliarde-lei-mic-fata-2025-investitiile-publice-mari-26-5-1922404629002026121623099291"
+        "source": "Săptămâna Financiară",
+        "title": "Google anunță că un hacker a copiat cod din două modele AI Gemini după un atac de Crăciun asupra mediului de testare",
+        "link": "https://www.sfin.ro/cod-modele-gemini/"
       },
       {
         "source": "HotNews.ro",
-        "title": "Deficitul scade, factura dobânzilor crește: ce arată bugetul României după 11 luni",
-        "link": "https://hotnews.ro/deficitul-scade-factura-dobanzilor-creste-ce-arata-bugetul-romaniei-dupa-11-luni-2444884"
+        "title": "Un hacker a furat cod de la două modele AI Gemini. Anunțul Google e o premieră, spun experții",
+        "link": "https://hotnews.ro/un-hacker-a-furat-cod-de-la-doua-modele-ai-gemini-anuntul-google-e-o-premiera-spun-expertii-2445146"
       },
       {
-        "source": "Adevărul",
-        "title": "România a cheltuit cu 93 de miliarde de lei mai mult decât a încasat. Dobânzile au depășit 61 de miliarde",
-        "link": "https://adevarul.ro/economie/romania-a-cheltuit-cu-93-de-miliarde-de-lei-mai-2582579.html"
+        "source": "News.ro",
+        "title": "Atac cibernetic la Google: codul a două modele de inteligenţă artificială Gemini a fost furat",
+        "link": "https://www.news.ro/economic/atac-cibernetic-la-google-codul-a-doua-modele-de-inteligenta-artificiala-gemini-a-fost-furat-1922404929002026122023100003"
       },
       {
-        "source": "Adevărul",
-        "title": "Cum a reușit România să adune mai mulți bani la buget și cât din creșterea veniturilor se datorează majorărilor de taxe",
-        "link": "https://adevarul.ro/economie/cum-a-reusit-romania-sa-adune-mai-multi-bani-la-2582612.html"
+        "source": "G4Media",
+        "title": "Breșă de securitate la Google: Un atacator cibernetic a obținut copii ale codului sursă pentru două modele de inteligență artificială Gemini",
+        "link": "https://www.g4media.ro/bresa-de-securitate-la-google-un-atacator-cibernetic-a-obtinut-copii-ale-codului-sursa-pentru-doua-modele-de-inteligenta-artificiala-gemini.html"
       },
       {
-        "source": "Maszol",
-        "title": "Négy éve nem volt ennyire alacsony a tizenegyhavi költségvetési hiány",
-        "link": "https://maszol.ro/gazdasag/Negy-eve-nem-volt-ennyire-alacsony-a-tizenegyhavi-koltsegvetesi-hiany"
+        "source": "ProTV Stiri",
+        "title": "Atac cibernetic la Google. Hackeri au furat codul a două modele Gemini",
+        "link": "https://stirileprotv.ro/stiri/international/atac-cibernetic-la-google-hackeri-au-furat-codul-a-doua-modele-gemini.html"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Google, una dintre cele mai sigure companii din lume, spartă de hackeri chiar de Crăciun: au fost furate copii ale codului din spatele a două dintre cele mai noi modele AI Gemini. Ce ar putea face hackerii cu datele furate",
+        "link": "https://www.zf.ro/business-hi-tech/google-una-dintre-cele-sigure-companii-lume-sparta-hackeri-craciun-au-furate-copii-codului-spatele-doua-dintre-cele-modele-gemini-ar-putea-face-hackerii-datele-furate-23321320"
       }
     ],
-    "published_at": 1798573427,
-    "title_hu": "Négy éve nem volt ilyen alacsony Románia tizenegyhavi költségvetési hiánya",
-    "lead_hu": "Románia költségvetési hiánya 2026 első tizenegy hónapjában a GDP 4,40 százalékára csökkent, ami 2022 óta a legalacsonyabb ilyen időszaki adat. A bevételek gyorsabban nőttek a kiadásoknál, miközben a beruházásokra fordított összeg 137,12 milliárd lejre emelkedett.",
-    "content_hu": "• **92,94 milliárd lejes hiány** 2026 januárja és novembere között az állam 658,03 milliárd lej bevételhez jutott, kiadásai pedig 750,97 milliárd lejt értek el. A deficit a GDP 4,40 százalékát tette ki, ami a 2022 óta mért legalacsonyabb január–novemberi érték.\n\n• **Mérséklődés egy év alatt** A 2025-ös első tizenegy hónapban 121,77 milliárd lej volt a hiány, a GDP 6,31 százaléka. A mostani adat 28,84 milliárd lejjel, illetve 1,91 százalékponttal alacsonyabb.\n\n• **A bevételek gyorsabban emelkedtek** Az állami bevételek éves összevetésben 11,2 százalékkal, a kiadások 5,2 százalékkal nőttek. A bevételek növekedéséhez az adóemelések is hozzájárultak; a kiadások összességükben nem csökkentek.\n\n• **Több jutott beruházásokra** Az állami beruházások összege 28,74 milliárd lejjel, 26,5 százalékkal 137,12 milliárd lejre emelkedett. November végéig 72,29 milliárd lej érkezett uniós támogatásként.\n\n• **Kamatok és személyi kiadások** Az államadósság kamatterhe 61,37 milliárd lej volt, 12,55 milliárddal több az előző év azonos időszakánál; ez a GDP 2,9 százalékának felelt meg. A közszféra személyi kiadásai mintegy 4,8 milliárd lejjel, 149,32 milliárdra csökkentek. A kamatok nélkül számított elsődleges hiány 31,57 milliárd lejre mérséklődött a 2025-ös 72,96 milliárdról.\n\n• **Az éves deficitcél 6,2 százalék** A kormány a költségvetési tervezetben ekkora GDP-arányos hiányt jelölt meg 2026-ra.",
-    "title_ro": "Deficitul bugetar al României din primele 11 luni, la cel mai redus nivel din ultimii patru ani",
-    "lead_ro": "În primele 11 luni din 2026, deficitul bugetar al României a coborât la 4,40% din PIB, cel mai mic nivel pentru această perioadă începând din 2022. Veniturile au avansat mai rapid decât cheltuielile, iar investițiile publice au ajuns la 137,12 miliarde de lei.",
-    "content_ro": "• **Deficit de 92,94 miliarde de lei** În perioada ianuarie-noiembrie 2026, statul a încasat 658,03 miliarde de lei și a cheltuit 750,97 miliarde. Deficitul a reprezentat 4,40% din PIB, cel mai redus nivel pentru primele 11 luni din 2022 încoace.\n\n• **Scădere față de anul precedent** În primele 11 luni din 2025, deficitul fusese de 121,77 miliarde de lei, echivalentul a 6,31% din PIB. Reducerea este de 28,84 miliarde de lei, respectiv 1,91 puncte procentuale din PIB.\n\n• **Veniturile au crescut într-un ritm mai rapid** Față de aceeași perioadă din 2025, încasările bugetare au urcat cu 11,2%, iar cheltuielile cu 5,2%. Majorările de taxe au contribuit la sporirea veniturilor; cheltuielile totale nu au scăzut.\n\n• **Investiții publice mai mari** Suma alocată investițiilor a crescut cu 28,74 miliarde de lei, adică 26,5%, până la 137,12 miliarde. Până la sfârșitul lunii noiembrie, România primise 72,29 miliarde de lei din fonduri europene.\n\n• **Cheltuieli cu dobânzile și personalul** Plățile pentru dobânzile datoriei publice au însumat 61,37 miliarde de lei, cu 12,55 miliarde mai mult decât în aceeași perioadă din 2025, reprezentând 2,9% din PIB. Cheltuielile de personal din sectorul public s-au redus cu aproximativ 4,8 miliarde de lei, la 149,32 miliarde. Deficitul primar, fără dobânzi, a coborât la 31,57 miliarde de lei, de la 72,96 miliarde în anul precedent.\n\n• **Ținta anuală este de 6,2% din PIB** Proiectul de buget al guvernului a stabilit acest nivel pentru deficitul din 2026.",
+    "published_at": 1798573701,
+    "title_hu": "Gemini-modellek kódját másolta le egy támadó a Google tesztkörnyezetéből",
+    "lead_hu": "A Google szerint december 24-én és 25-én illetéktelen másolatok készültek a Gemini 4 Hydrogen és a Gemini 4 Carbon egyes változatainak kódjáról. A vállalat nem közölte, pontosan mekkora mennyiség került ki, és azt sem tudja egyelőre, használtak-e mesterséges intelligenciát a támadáshoz.",
+    "content_hu": "• **December 24–25-én történt a behatolás:** a Google közlése szerint a támadó egy munkatárs hitelesítési adataihoz kapcsolódó sérülékenységet kihasználva jutott be a modelleket tároló tesztkörnyezetbe, és kódmásolatokat szerzett a Gemini 4 Hydrogen, valamint a Gemini 4 Carbon egyes változataiból. Az esetről az Alphabet az amerikai tőzsdefelügyeletnek is tájékoztatást adott.\n\n• **A másolt adatok pontos köre nem ismert:** a Google nem árulta el, mennyi kódhoz fértek hozzá, és az sem tisztázott, hogy a támadáshoz alkalmaztak-e AI-eszközöket. A cég biztonsági csapata megszüntette a behatoló hozzáférését.\n\n• **A vállalat nem talált bizonyítékot további károkra:** nincs jel arra, hogy a modelleket megváltoztatták, belső munkatárs segítette volna a támadást, vagy ügyfél-, felhasználói, illetve tanítási adatokhoz fértek volna hozzá. A Google szerint más, köztük még be nem mutatott modellek sem érintettek, a szolgáltatások pedig rendben működnek. A cég hatóságokkal együtt vizsgálja az ügyet.\n\n• **A megszerzett anyag jellege határozza meg a kockázatot:** Heidy Khlaaf, az AI Now Institute vezető kutatója szerint a tanításhoz használt kód a modellek fejlesztési módszereiről árulhat el részleteket. Ha viszont a teljes paraméterkészlet is kikerült volna, abból a támadó saját példányt futtathatna és alakíthatna át; a Google nem közölte, hogy ilyen adatokhoz hozzájutottak-e.\n\n• **A tőzsdei reakció vegyes volt:** az Alphabet részvényei kedden körülbelül 1,6 százalékot veszítettek értékükből, míg a CrowdStrike és a Palo Alto Networks papírjai nagyjából 2 százalékkal erősödtek. A Google arról is beszámolt, hogy AI-modellek kódjának megszerzésére vagy lemásolására más próbálkozások is történtek.\n\n• **Az esetet az első nyilvánosan ismert, vezető AI-céget érintő kódlopásként jellemezte Isaac Evans, a Semgrep vezetője.** A Google bejelentése előtt a Mistral szintén tesztkörnyezetet érintő biztonsági eseményről adott hírt, de annak részleteit nem ismertette.",
+    "title_ro": "Un atacator a copiat cod din mediul de testare al unor modele Gemini",
+    "lead_ro": "Google a anunțat că, în 24 și 25 decembrie, au fost copiate fragmente de cod din anumite versiuni Gemini 4 Hydrogen și Gemini 4 Carbon. Compania nu a precizat volumul exact al datelor sustrase și nici dacă atacul a implicat instrumente de inteligență artificială.",
+    "content_ro": "• **Accesul neautorizat a avut loc în 24 și 25 decembrie:** potrivit Google, atacatorul a exploatat o vulnerabilitate asociată datelor de autentificare ale unui angajat pentru a intra în mediul de testare și a copia cod din anumite versiuni Gemini 4 Hydrogen și Gemini 4 Carbon. Alphabet a informat și autoritatea americană de supraveghere a pieței de capital.\n\n• **Amploarea copierii nu a fost făcută publică:** Google nu a indicat cantitatea de cod sustrasă și nici dacă au fost folosite instrumente AI în atac. Echipele de securitate ale companiei au blocat accesul intrusului.\n\n• **Google nu a identificat dovezi privind alte prejudicii:** compania nu a găsit indicii că modelele au fost modificate, că a participat o persoană din interior sau că au fost accesate date ale clienților, utilizatorilor ori date de antrenare. Potrivit Google, nici alte modele, inclusiv cele nelansate, nu au fost afectate, iar serviciile funcționează normal. Ancheta se desfășoară împreună cu autoritățile.\n\n• **Riscul depinde de tipul materialelor copiate:** Heidy Khlaaf, cercetător-șef la AI Now Institute, a explicat că accesul la codul de antrenare ar putea dezvălui metode folosite la dezvoltarea modelelor. Dacă ar fi fost copiate și toate ponderile, atacatorul ar putea rula și modifica o versiune proprie; Google nu a precizat dacă acestea au fost obținute.\n\n• **Reacția bursieră a fost diferită de la o companie la alta:** marți, acțiunile Alphabet au scăzut cu aproximativ 1,6%, în timp ce titlurile CrowdStrike și Palo Alto Networks au avansat cu circa 2%. Google a menționat și alte tentative de accesare sau copiere a codului unor modele AI.\n\n• **Isaac Evans, directorul Semgrep, a descris cazul drept primul furt de cod cunoscut public la o companie AI de top.** Înaintea anunțului Google, Mistral raportase la rândul său un incident de securitate într-un mediu de testare, fără să ofere detalii.",
     "kep_kereses": {
-      "wiki": "Románia",
-      "wiki_en": "Romania"
+      "wiki": "Google",
+      "wiki_en": "Google"
     },
-    "importance_score": 75.0,
-    "top_rank": 21,
+    "importance_score": 78.0,
+    "top_rank": 20,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2268,7 +2198,7 @@
       "wiki_en": "Italy"
     },
     "importance_score": 73.0,
-    "top_rank": 22,
+    "top_rank": 21,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2344,7 +2274,7 @@
       "wiki_en": "Ministry of National Defence (Romania)"
     },
     "importance_score": 73.0,
-    "top_rank": 23,
+    "top_rank": 22,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2421,7 +2351,7 @@
       "wiki_en": ""
     },
     "importance_score": 73.0,
-    "top_rank": 24,
+    "top_rank": 23,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2498,6 +2428,76 @@
       "wiki_en": "Finland"
     },
     "importance_score": 73.0,
+    "top_rank": 24,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_770d1d76df",
+    "tags": [
+      "romania",
+      "koltsegvetesi-hiany",
+      "allamhaztartas",
+      "kozberuhazas"
+    ],
+    "fingerprint": "484dfe6f9c8efbcc249b2ed2c82e4633",
+    "synth_links": [
+      "https://adevarul.ro/economie/cum-a-reusit-romania-sa-adune-mai-multi-bani-la-2582612.html",
+      "https://adevarul.ro/economie/romania-a-cheltuit-cu-93-de-miliarde-de-lei-mai-2582579.html",
+      "https://hotnews.ro/deficitul-scade-factura-dobanzilor-creste-ce-arata-bugetul-romaniei-dupa-11-luni-2444884",
+      "https://maszol.ro/gazdasag/Negy-eve-nem-volt-ennyire-alacsony-a-tizenegyhavi-koltsegvetesi-hiany",
+      "https://www.mediafax.ro/economic/ministerul-finantelor-romania-inregistreaza-cel-mai-mic-deficit-bugetar-la-11-luni-23867225",
+      "https://www.news.ro/economic/ministerul-finantelor-romania-inregistreaza-cel-mic-deficit-bugetar-11-luni-raportat-pib-ultimii-patru-ani-deficit-redus-4-40-pib-28-84-miliarde-lei-mic-fata-2025-investitiile-publice-mari-26-5-1922404629002026121623099291"
+    ],
+    "category": "Gazdaság",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/01/8101610-mediafax_foto-alexandru_dobre-1024x683.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 6,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Ministerul Finanțelor: România înregistreazã cel mai mic deficit bugetar la 11 luni",
+        "link": "https://www.mediafax.ro/economic/ministerul-finantelor-romania-inregistreaza-cel-mai-mic-deficit-bugetar-la-11-luni-23867225"
+      },
+      {
+        "source": "News.ro",
+        "title": "Ministerul Finanţelor: România înregistrează cel mai mic deficit bugetar la 11 luni, raportat la PIB, din ultimii patru ani/ Deficit redus la 4,40% din PIB, cu 28,84 miliarde de lei mai mic faţă de 2025/ Investiţiile publice, mai mari cu 26,5%",
+        "link": "https://www.news.ro/economic/ministerul-finantelor-romania-inregistreaza-cel-mic-deficit-bugetar-11-luni-raportat-pib-ultimii-patru-ani-deficit-redus-4-40-pib-28-84-miliarde-lei-mic-fata-2025-investitiile-publice-mari-26-5-1922404629002026121623099291"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Deficitul scade, factura dobânzilor crește: ce arată bugetul României după 11 luni",
+        "link": "https://hotnews.ro/deficitul-scade-factura-dobanzilor-creste-ce-arata-bugetul-romaniei-dupa-11-luni-2444884"
+      },
+      {
+        "source": "Adevărul",
+        "title": "România a cheltuit cu 93 de miliarde de lei mai mult decât a încasat. Dobânzile au depășit 61 de miliarde",
+        "link": "https://adevarul.ro/economie/romania-a-cheltuit-cu-93-de-miliarde-de-lei-mai-2582579.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Cum a reușit România să adune mai mulți bani la buget și cât din creșterea veniturilor se datorează majorărilor de taxe",
+        "link": "https://adevarul.ro/economie/cum-a-reusit-romania-sa-adune-mai-multi-bani-la-2582612.html"
+      },
+      {
+        "source": "Maszol",
+        "title": "Négy éve nem volt ennyire alacsony a tizenegyhavi költségvetési hiány",
+        "link": "https://maszol.ro/gazdasag/Negy-eve-nem-volt-ennyire-alacsony-a-tizenegyhavi-koltsegvetesi-hiany"
+      }
+    ],
+    "published_at": 1798573427,
+    "title_hu": "Négy éve nem volt ilyen alacsony Románia tizenegyhavi költségvetési hiánya",
+    "lead_hu": "Románia költségvetési hiánya 2026 első tizenegy hónapjában a GDP 4,40 százalékára csökkent, ami 2022 óta a legalacsonyabb ilyen időszaki adat. A bevételek gyorsabban nőttek a kiadásoknál, miközben a beruházásokra fordított összeg 137,12 milliárd lejre emelkedett.",
+    "content_hu": "• **92,94 milliárd lejes hiány** 2026 januárja és novembere között az állam 658,03 milliárd lej bevételhez jutott, kiadásai pedig 750,97 milliárd lejt értek el. A deficit a GDP 4,40 százalékát tette ki, ami a 2022 óta mért legalacsonyabb január–novemberi érték.\n\n• **Mérséklődés egy év alatt** A 2025-ös első tizenegy hónapban 121,77 milliárd lej volt a hiány, a GDP 6,31 százaléka. A mostani adat 28,84 milliárd lejjel, illetve 1,91 százalékponttal alacsonyabb.\n\n• **A bevételek gyorsabban emelkedtek** Az állami bevételek éves összevetésben 11,2 százalékkal, a kiadások 5,2 százalékkal nőttek. A bevételek növekedéséhez az adóemelések is hozzájárultak; a kiadások összességükben nem csökkentek.\n\n• **Több jutott beruházásokra** Az állami beruházások összege 28,74 milliárd lejjel, 26,5 százalékkal 137,12 milliárd lejre emelkedett. November végéig 72,29 milliárd lej érkezett uniós támogatásként.\n\n• **Kamatok és személyi kiadások** Az államadósság kamatterhe 61,37 milliárd lej volt, 12,55 milliárddal több az előző év azonos időszakánál; ez a GDP 2,9 százalékának felelt meg. A közszféra személyi kiadásai mintegy 4,8 milliárd lejjel, 149,32 milliárdra csökkentek. A kamatok nélkül számított elsődleges hiány 31,57 milliárd lejre mérséklődött a 2025-ös 72,96 milliárdról.\n\n• **Az éves deficitcél 6,2 százalék** A kormány a költségvetési tervezetben ekkora GDP-arányos hiányt jelölt meg 2026-ra.",
+    "title_ro": "Deficitul bugetar al României din primele 11 luni, la cel mai redus nivel din ultimii patru ani",
+    "lead_ro": "În primele 11 luni din 2026, deficitul bugetar al României a coborât la 4,40% din PIB, cel mai mic nivel pentru această perioadă începând din 2022. Veniturile au avansat mai rapid decât cheltuielile, iar investițiile publice au ajuns la 137,12 miliarde de lei.",
+    "content_ro": "• **Deficit de 92,94 miliarde de lei** În perioada ianuarie-noiembrie 2026, statul a încasat 658,03 miliarde de lei și a cheltuit 750,97 miliarde. Deficitul a reprezentat 4,40% din PIB, cel mai redus nivel pentru primele 11 luni din 2022 încoace.\n\n• **Scădere față de anul precedent** În primele 11 luni din 2025, deficitul fusese de 121,77 miliarde de lei, echivalentul a 6,31% din PIB. Reducerea este de 28,84 miliarde de lei, respectiv 1,91 puncte procentuale din PIB.\n\n• **Veniturile au crescut într-un ritm mai rapid** Față de aceeași perioadă din 2025, încasările bugetare au urcat cu 11,2%, iar cheltuielile cu 5,2%. Majorările de taxe au contribuit la sporirea veniturilor; cheltuielile totale nu au scăzut.\n\n• **Investiții publice mai mari** Suma alocată investițiilor a crescut cu 28,74 miliarde de lei, adică 26,5%, până la 137,12 miliarde. Până la sfârșitul lunii noiembrie, România primise 72,29 miliarde de lei din fonduri europene.\n\n• **Cheltuieli cu dobânzile și personalul** Plățile pentru dobânzile datoriei publice au însumat 61,37 miliarde de lei, cu 12,55 miliarde mai mult decât în aceeași perioadă din 2025, reprezentând 2,9% din PIB. Cheltuielile de personal din sectorul public s-au redus cu aproximativ 4,8 miliarde de lei, la 149,32 miliarde. Deficitul primar, fără dobânzi, a coborât la 31,57 miliarde de lei, de la 72,96 miliarde în anul precedent.\n\n• **Ținta anuală este de 6,2% din PIB** Proiectul de buget al guvernului a stabilit acest nivel pentru deficitul din 2026.",
+    "kep_kereses": {
+      "wiki": "Románia",
+      "wiki_en": "Romania"
+    },
+    "importance_score": 68.0,
     "top_rank": 25,
     "is_top_hero": false,
     "is_top_list": true
@@ -2574,6 +2574,135 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_b5ac5e5133",
+    "tags": [
+      "romania",
+      "autostrazi",
+      "infrastructura",
+      "a7"
+    ],
+    "fingerprint": "e1e3371be37e8bf8d27baa66b1e14ee9",
+    "synth_links": [
+      "https://adevarul.ro/stiri-interne/evenimente/romania-dupa-aproape-20-de-ani-in-ue-1600-de-2582387.html",
+      "https://stirileprotv.ro/stiri/actualitate/cum-a-schimbat-aderarea-la-ue-harta-rutiera-a-romaniei-de-la-281-la-aproape-1-600-de-kilometri-de-sosea-rapida-in-20-de-ani.html",
+      "https://www.g4media.ro/pro-infrastructura-romania-a-deschis-in-acest-an-180-km-de-drumuri-rapide-dar-a-ratat-recordul-debuturi-blocate-sau-amanate-pe-marile-proiecte.html",
+      "https://www.mediafax.ro/economic/saltul-romaniei-in-ue-cati-kilometri-de-drumuri-moderne-s-au-construit-in-20-de-ani-cu-fonduri-europene-23860841",
+      "https://www.news.ro/economic/20-de-ani-de-ue-cum-au-schimbat-autostrazile-harta-romaniei-1922400029002026120723092764"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33613/23092764/1/cnair.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 5,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Cum a schimbat aderarea la UE harta rutieră a României. De la 281 la aproape 1.600 de kilometri de șosea rapidă în 20 de ani",
+        "link": "https://stirileprotv.ro/stiri/actualitate/cum-a-schimbat-aderarea-la-ue-harta-rutiera-a-romaniei-de-la-281-la-aproape-1-600-de-kilometri-de-sosea-rapida-in-20-de-ani.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "România, după aproape 20 de ani în UE: 1.600 de kilometri de drumuri rapide, dar încă departe de o rețea rutieră unitară",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/romania-dupa-aproape-20-de-ani-in-ue-1600-de-2582387.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "20 DE ANI DE UE - Cum au schimbat autostrăzile harta României",
+        "link": "https://www.news.ro/economic/20-de-ani-de-ue-cum-au-schimbat-autostrazile-harta-romaniei-1922400029002026120723092764"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Saltul României în UE. Câți kilometri de drumuri moderne s-au construit în 20 de ani cu fonduri europene",
+        "link": "https://www.mediafax.ro/economic/saltul-romaniei-in-ue-cati-kilometri-de-drumuri-moderne-s-au-construit-in-20-de-ani-cu-fonduri-europene-23860841"
+      },
+      {
+        "source": "G4Media",
+        "title": "Pro Infrastructura: România a deschis în acest an 180 km de drumuri rapide, dar a ratat recordul / Debuturi blocate sau amânate pe marile proiecte",
+        "link": "https://www.g4media.ro/pro-infrastructura-romania-a-deschis-in-acest-an-180-km-de-drumuri-rapide-dar-a-ratat-recordul-debuturi-blocate-sau-amanate-pe-marile-proiecte.html"
+      }
+    ],
+    "published_at": 1798576015,
+    "title_hu": "Románia gyorsforgalmi úthálózata 1596 kilométerre bővült 2026 végére",
+    "lead_hu": "Románia 2026-ban közel 180 kilométernyi autópályát és gyorsforgalmi utat adott át, így a hálózat hossza elérte az 1596 kilométert. Az év elején várt bővülésből mintegy 65 kilométert 2027-re halasztottak.",
+    "content_hu": "• **Húsz év alatt jelentős növekedés** Romániának 2007-es uniós csatlakozásakor körülbelül 228 kilométernyi autópályája volt, gyorsforgalmi útja pedig még nem volt. 2026 végére az autópályák és gyorsforgalmi utak együttes hossza 1596 kilométerre nőtt.\n\n• **Elmaradt az év eleji cél** 2026-ban közel 180 kilométernyi új szakaszt nyitottak meg. Az év elején 244 kilométer átadását tartották elérhetőnek, ám az elemzés szerint mintegy 65 kilométer munkálatai 2027-re csúsztak.\n\n• **Az A7-es autópálya bővítése** December 23-án megnyílt a Bákó és Roman Sud közötti, 30,3 kilométeres szakasz. A Roman Sud és Pașcani közötti 47,1 kilométer átadása 2027-re maradt.\n\n• **További késések** A Galați és Brăila közötti DEx6 gyorsforgalmi út 10,77 kilométeres szakasza szintén a következő évre csúszott. A két, az UMB vállalatcsoporthoz kötődő beruházásból összesen közel 58 kilométer átadását halasztották el.",
+    "title_ro": "Rețeaua de drumuri rapide din România a ajuns la 1.596 de kilometri la finalul lui 2026",
+    "lead_ro": "În 2026, România a deschis aproape 180 de kilometri de autostradă și drum expres, iar rețeaua a ajuns la 1.596 de kilometri. Aproximativ 65 de kilometri care erau estimați pentru acest an au fost amânați pentru 2027.",
+    "content_ro": "• **Creștere în două decenii** La aderarea României la Uniunea Europeană, în 2007, țara avea aproximativ 228 de kilometri de autostradă și nu avea drumuri expres. La sfârșitul lui 2026, lungimea cumulată a autostrăzilor și drumurilor expres a ajuns la 1.596 de kilometri.\n\n• **Ținta anuală nu a fost atinsă** În 2026 au fost deschiși aproape 180 de kilometri de drumuri noi. La începutul anului era considerată realizabilă inaugurarea a 244 de kilometri, însă analiza indică amânarea pentru 2027 a circa 65 de kilometri.\n\n• **Extinderea autostrăzii A7** La 23 decembrie a fost deschis tronsonul de 30,3 kilometri dintre Bacău și Roman Sud. Darea în trafic a celor 47,1 kilometri dintre Roman Sud și Pașcani a fost reprogramată pentru 2027.\n\n• **Alte întârzieri** Tronsonul de 10,77 kilometri al drumului expres DEx6, între Galați și Brăila, a fost de asemenea amânat pentru anul următor. Aproape 58 de kilometri de pe cele două proiecte asociate grupului UMB au fost reportați pentru 2027.",
+    "kep_kereses": {
+      "wiki": "Románia",
+      "wiki_en": "Romania"
+    },
+    "importance_score": 65.0,
+    "top_rank": 27,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_659aa92e03",
+    "tags": [
+      "mongolia",
+      "budizmus",
+      "dalai-lama",
+      "kina"
+    ],
+    "fingerprint": "4ea8a68cd70409dfc36bf1ba5f02b3f5",
+    "synth_links": [
+      "https://hotnews.ro/un-baietel-de-11-ani-a-fost-ales-lider-religios-in-mongolia-china-reactionat-imediat-si-a-cerut-sa-fie-luata-in-serios-2444613",
+      "https://stirileprotv.ro/stiri/international/noul-lider-spiritual-al-mongoliei-are-11-ani-dalai-lama-l-a-recunoscut-ca-fiind-reincarnarea-predecesorului-sau.html",
+      "https://www.digi24.ro/stiri/externe/mapamond/un-copil-de-11-ani-recunoscut-drept-noul-lider-spiritual-al-mongoliei-beijingul-avertizeaza-impotriva-interferentelor-externe-4098937",
+      "https://www.mediafax.ro/externe/china-cere-mongoliei-sa-respecte-pozitia-beijingului-privind-dalai-lama-dupa-instalarea-unui-baiat-de-11-ani-ca-lider-budist-23867028",
+      "https://www.news.ro/externe/un-baiat-de-11-ani-devine-liderul-spiritual-al-budismului-mongol-cu-riscul-de-a-infuria-beijingul-1922401529002026122223100143",
+      "https://www.news.ro/externe/un-baiat-de-11-ani-devine-liderul-spiritual-al-budismului-mongol-cu-riscul-de-a-infuria-beijingul-1922401529462026122223100143"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI5JTJGMzE0ODc3NF8zMTQ4/Nzc0X3Byb2ZpbWVkaWEtMTE2Mjc2NzY5/NS5qcGcmaGFzaD1iNjVmMmZiMTA2NTgxODE1ZjllYzU5ZGI1NTk1MzNhMA==.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 5,
+    "sources": [
+      {
+        "source": "HotNews.ro",
+        "title": "Un băiețel de 11 ani a fost ales lider religios în Mongolia. China reacționat imediat și a cerut să fie luată în serios",
+        "link": "https://hotnews.ro/un-baietel-de-11-ani-a-fost-ales-lider-religios-in-mongolia-china-reactionat-imediat-si-a-cerut-sa-fie-luata-in-serios-2444613"
+      },
+      {
+        "source": "Mediafax",
+        "title": "China cere Mongoliei să respecte poziția Beijingului privind Dalai Lama, după instalarea unui băiat de 11 ani ca lider budist",
+        "link": "https://www.mediafax.ro/externe/china-cere-mongoliei-sa-respecte-pozitia-beijingului-privind-dalai-lama-dupa-instalarea-unui-baiat-de-11-ani-ca-lider-budist-23867028"
+      },
+      {
+        "source": "Digi24",
+        "title": "Un copil de 11 ani, recunoscut drept noul lider spiritual al Mongoliei. Beijingul avertizează împotriva „interferențelor externe”",
+        "link": "https://www.digi24.ro/stiri/externe/mapamond/un-copil-de-11-ani-recunoscut-drept-noul-lider-spiritual-al-mongoliei-beijingul-avertizeaza-impotriva-interferentelor-externe-4098937"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Noul lider spiritual al Mongoliei are 11 ani. Dalai Lama l-a recunoscut ca fiind reîncarnarea predecesorului său",
+        "link": "https://stirileprotv.ro/stiri/international/noul-lider-spiritual-al-mongoliei-are-11-ani-dalai-lama-l-a-recunoscut-ca-fiind-reincarnarea-predecesorului-sau.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Un băiat de 11 ani devine liderul spiritual al budismului mongol, cu riscul de a înfuria Beijingul",
+        "link": "https://www.news.ro/externe/un-baiat-de-11-ani-devine-liderul-spiritual-al-budismului-mongol-cu-riscul-de-a-infuria-beijingul-1922401529462026122223100143"
+      }
+    ],
+    "published_at": 1798575346,
+    "title_hu": "Beiktatták a mongol buddhizmus 11 éves vezetőjét",
+    "lead_hu": "Kedden az ulánbátori Gandan kolostorban trónra emelték a mongol buddhizmus tizedik Jebtsundamba Khutuktuját, egy 11 éves fiút. A szertartás újabb feszültséget kelthet Pekinggel, amely vitatja a Dalai Láma szerepét a buddhista vezetők kiválasztásában.",
+    "content_hu": "• **A beiktatás** A fiút, akit tizedik Bogdként is említenek, hagyományos trónra ültették a Gandan kolostorban. Vörös buddhista öltözéket viselt; a szertartáson szerzetesek és hívek is részt vettek. A ceremóniát Javzandorj Dulamragchaa, a kolostor apátja vezette.\n\n• **A fiú és a tisztség** A korábban nyilvánosan A. Altannarként megnevezett gyermek 2015 májusában született az Egyesült Államokban, és ikertestvére van. A család és a buddhista vezetők nem közölték, melyik fiú tölti be a Bogd tisztséget; mindkettőjüket együtt nevelik és tanítják.\n\n• **A reinkarnáció elismerése** A Dalai Láma 2016-os mongóliai útján ismerte fel a fiút a kilencedik Jebtsundamba Khutuktu reinkarnációjaként. A személyazonosságot 2023 márciusában hozták nyilvánosságra. A tisztség története a 17. századig nyúlik vissza; az első Bogd, Zanabazar 1635 és 1723 között élt, vallási vezető és szobrász volt, nevéhez fűződik a szójombó írás megalkotása.\n\n• **Üzenet és évforduló** A fiú a beiktatás után a mongolokat az ország szabadságának és függetlenségének helyreállításától számított 115. évforduló alkalmából köszöntötte; ezt december 29-én tartják. Tanulmányai folytatását és a buddhizmus, valamint Mongólia jövőbeli gyarapodását jelölte meg célként.\n\n• **Peking és a vallási kinevezések** Kína saját hatáskörének tekinti a buddhista vezetők kiválasztását, és korábban arra intette Mongóliát, hogy ne engedjen külső befolyásnak. Peking szeparatistának tartja a Dalai Lámát, aki tagadja ezt a minősítést, és Tibet valódi autonómiáját támogatja.",
+    "title_ro": "A fost întronizat liderul budismului mongol, în vârstă de 11 ani",
+    "lead_ro": "Marți, un băiat de 11 ani a fost instalat în funcția de al zecelea Jebtsundamba Khutuktu, în Mănăstirea Gandan din Ulaanbaatar. Ceremonia ar putea amplifica tensiunile cu Beijingul, care contestă rolul Dalai Lamei în desemnarea liderilor budiști.",
+    "content_ro": "• **Întronizarea** Băiatul, numit și al zecelea Bogd, a fost așezat pe un tron tradițional la Mănăstirea Gandan. A purtat veșminte budiste roșii, iar la ceremonie au participat călugări și credincioși. Evenimentul a fost condus de Javzandorj Dulamragchaa, abatele mănăstirii.\n\n• **Băiatul și funcția** Copilul identificat anterior în public drept A. Altannar s-a născut în mai 2015 în Statele Unite și are un frate geamăn. Familia și liderii budiști nu au precizat care dintre cei doi băieți ocupă funcția de Bogd; ambii sunt crescuți și educați împreună.\n\n• **Recunoașterea reîncarnării** Dalai Lama l-a identificat pe băiat drept reîncarnarea celui de-al nouălea Jebtsundamba Khutuktu în timpul vizitei sale în Mongolia din 2016. Identitatea copilului a fost făcută publică în martie 2023. Linia de conducători datează din secolul al XVII-lea; primul Bogd, Zanabazar, a trăit între 1635 și 1723, a fost lider religios și sculptor și a creat scrierea Soyombo.\n\n• **Mesajul și aniversarea** După ceremonie, băiatul i-a felicitat pe mongoli cu ocazia a 115 ani de la restabilirea libertății și independenței țării, aniversare marcată pe 29 decembrie. El și-a exprimat intenția de a-și continua studiile și a vorbit despre prosperitatea budismului și a Mongoliei.\n\n• **Beijing și numirile religioase** China consideră că alegerea liderilor budiști ține de propria sa competență și korábban Mongóliát arra intette, hogy utasítsa el a külső beavatkozást. Peking szeparatistának tartja a Dalai Lámát, aki ezt visszautasítja, és Tibet valódi autonómiáját támogatja.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 65.0,
+    "top_rank": 28,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_abf97eeef1",
     "tags": [
       "roman-sport",
@@ -2637,135 +2766,6 @@
     "kep_kereses": {
       "wiki": "",
       "wiki_en": "Luca Niculescu"
-    },
-    "importance_score": 68.0,
-    "top_rank": 27,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_b5ac5e5133",
-    "tags": [
-      "romania",
-      "autostrazi",
-      "infrastructura",
-      "a7"
-    ],
-    "fingerprint": "e1e3371be37e8bf8d27baa66b1e14ee9",
-    "synth_links": [
-      "https://adevarul.ro/stiri-interne/evenimente/romania-dupa-aproape-20-de-ani-in-ue-1600-de-2582387.html",
-      "https://stirileprotv.ro/stiri/actualitate/cum-a-schimbat-aderarea-la-ue-harta-rutiera-a-romaniei-de-la-281-la-aproape-1-600-de-kilometri-de-sosea-rapida-in-20-de-ani.html",
-      "https://www.g4media.ro/pro-infrastructura-romania-a-deschis-in-acest-an-180-km-de-drumuri-rapide-dar-a-ratat-recordul-debuturi-blocate-sau-amanate-pe-marile-proiecte.html",
-      "https://www.mediafax.ro/economic/saltul-romaniei-in-ue-cati-kilometri-de-drumuri-moderne-s-au-construit-in-20-de-ani-cu-fonduri-europene-23860841",
-      "https://www.news.ro/economic/20-de-ani-de-ue-cum-au-schimbat-autostrazile-harta-romaniei-1922400029002026120723092764"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33613/23092764/1/cnair.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Cum a schimbat aderarea la UE harta rutieră a României. De la 281 la aproape 1.600 de kilometri de șosea rapidă în 20 de ani",
-        "link": "https://stirileprotv.ro/stiri/actualitate/cum-a-schimbat-aderarea-la-ue-harta-rutiera-a-romaniei-de-la-281-la-aproape-1-600-de-kilometri-de-sosea-rapida-in-20-de-ani.html"
-      },
-      {
-        "source": "Adevărul",
-        "title": "România, după aproape 20 de ani în UE: 1.600 de kilometri de drumuri rapide, dar încă departe de o rețea rutieră unitară",
-        "link": "https://adevarul.ro/stiri-interne/evenimente/romania-dupa-aproape-20-de-ani-in-ue-1600-de-2582387.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "20 DE ANI DE UE - Cum au schimbat autostrăzile harta României",
-        "link": "https://www.news.ro/economic/20-de-ani-de-ue-cum-au-schimbat-autostrazile-harta-romaniei-1922400029002026120723092764"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Saltul României în UE. Câți kilometri de drumuri moderne s-au construit în 20 de ani cu fonduri europene",
-        "link": "https://www.mediafax.ro/economic/saltul-romaniei-in-ue-cati-kilometri-de-drumuri-moderne-s-au-construit-in-20-de-ani-cu-fonduri-europene-23860841"
-      },
-      {
-        "source": "G4Media",
-        "title": "Pro Infrastructura: România a deschis în acest an 180 km de drumuri rapide, dar a ratat recordul / Debuturi blocate sau amânate pe marile proiecte",
-        "link": "https://www.g4media.ro/pro-infrastructura-romania-a-deschis-in-acest-an-180-km-de-drumuri-rapide-dar-a-ratat-recordul-debuturi-blocate-sau-amanate-pe-marile-proiecte.html"
-      }
-    ],
-    "published_at": 1798576015,
-    "title_hu": "Románia gyorsforgalmi úthálózata 1596 kilométerre bővült 2026 végére",
-    "lead_hu": "Románia 2026-ban közel 180 kilométernyi autópályát és gyorsforgalmi utat adott át, így a hálózat hossza elérte az 1596 kilométert. Az év elején várt bővülésből mintegy 65 kilométert 2027-re halasztottak.",
-    "content_hu": "• **Húsz év alatt jelentős növekedés** Romániának 2007-es uniós csatlakozásakor körülbelül 228 kilométernyi autópályája volt, gyorsforgalmi útja pedig még nem volt. 2026 végére az autópályák és gyorsforgalmi utak együttes hossza 1596 kilométerre nőtt.\n\n• **Elmaradt az év eleji cél** 2026-ban közel 180 kilométernyi új szakaszt nyitottak meg. Az év elején 244 kilométer átadását tartották elérhetőnek, ám az elemzés szerint mintegy 65 kilométer munkálatai 2027-re csúsztak.\n\n• **Az A7-es autópálya bővítése** December 23-án megnyílt a Bákó és Roman Sud közötti, 30,3 kilométeres szakasz. A Roman Sud és Pașcani közötti 47,1 kilométer átadása 2027-re maradt.\n\n• **További késések** A Galați és Brăila közötti DEx6 gyorsforgalmi út 10,77 kilométeres szakasza szintén a következő évre csúszott. A két, az UMB vállalatcsoporthoz kötődő beruházásból összesen közel 58 kilométer átadását halasztották el.",
-    "title_ro": "Rețeaua de drumuri rapide din România a ajuns la 1.596 de kilometri la finalul lui 2026",
-    "lead_ro": "În 2026, România a deschis aproape 180 de kilometri de autostradă și drum expres, iar rețeaua a ajuns la 1.596 de kilometri. Aproximativ 65 de kilometri care erau estimați pentru acest an au fost amânați pentru 2027.",
-    "content_ro": "• **Creștere în două decenii** La aderarea României la Uniunea Europeană, în 2007, țara avea aproximativ 228 de kilometri de autostradă și nu avea drumuri expres. La sfârșitul lui 2026, lungimea cumulată a autostrăzilor și drumurilor expres a ajuns la 1.596 de kilometri.\n\n• **Ținta anuală nu a fost atinsă** În 2026 au fost deschiși aproape 180 de kilometri de drumuri noi. La începutul anului era considerată realizabilă inaugurarea a 244 de kilometri, însă analiza indică amânarea pentru 2027 a circa 65 de kilometri.\n\n• **Extinderea autostrăzii A7** La 23 decembrie a fost deschis tronsonul de 30,3 kilometri dintre Bacău și Roman Sud. Darea în trafic a celor 47,1 kilometri dintre Roman Sud și Pașcani a fost reprogramată pentru 2027.\n\n• **Alte întârzieri** Tronsonul de 10,77 kilometri al drumului expres DEx6, între Galați și Brăila, a fost de asemenea amânat pentru anul următor. Aproape 58 de kilometri de pe cele două proiecte asociate grupului UMB au fost reportați pentru 2027.",
-    "kep_kereses": {
-      "wiki": "Románia",
-      "wiki_en": "Romania"
-    },
-    "importance_score": 65.0,
-    "top_rank": 28,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_659aa92e03",
-    "tags": [
-      "mongolia",
-      "budizmus",
-      "dalai-lama",
-      "kina"
-    ],
-    "fingerprint": "4ea8a68cd70409dfc36bf1ba5f02b3f5",
-    "synth_links": [
-      "https://hotnews.ro/un-baietel-de-11-ani-a-fost-ales-lider-religios-in-mongolia-china-reactionat-imediat-si-a-cerut-sa-fie-luata-in-serios-2444613",
-      "https://stirileprotv.ro/stiri/international/noul-lider-spiritual-al-mongoliei-are-11-ani-dalai-lama-l-a-recunoscut-ca-fiind-reincarnarea-predecesorului-sau.html",
-      "https://www.digi24.ro/stiri/externe/mapamond/un-copil-de-11-ani-recunoscut-drept-noul-lider-spiritual-al-mongoliei-beijingul-avertizeaza-impotriva-interferentelor-externe-4098937",
-      "https://www.mediafax.ro/externe/china-cere-mongoliei-sa-respecte-pozitia-beijingului-privind-dalai-lama-dupa-instalarea-unui-baiat-de-11-ani-ca-lider-budist-23867028",
-      "https://www.news.ro/externe/un-baiat-de-11-ani-devine-liderul-spiritual-al-budismului-mongol-cu-riscul-de-a-infuria-beijingul-1922401529002026122223100143",
-      "https://www.news.ro/externe/un-baiat-de-11-ani-devine-liderul-spiritual-al-budismului-mongol-cu-riscul-de-a-infuria-beijingul-1922401529462026122223100143"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI5JTJGMzE0ODc3NF8zMTQ4/Nzc0X3Byb2ZpbWVkaWEtMTE2Mjc2NzY5/NS5qcGcmaGFzaD1iNjVmMmZiMTA2NTgxODE1ZjllYzU5ZGI1NTk1MzNhMA==.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "Un băiețel de 11 ani a fost ales lider religios în Mongolia. China reacționat imediat și a cerut să fie luată în serios",
-        "link": "https://hotnews.ro/un-baietel-de-11-ani-a-fost-ales-lider-religios-in-mongolia-china-reactionat-imediat-si-a-cerut-sa-fie-luata-in-serios-2444613"
-      },
-      {
-        "source": "Mediafax",
-        "title": "China cere Mongoliei să respecte poziția Beijingului privind Dalai Lama, după instalarea unui băiat de 11 ani ca lider budist",
-        "link": "https://www.mediafax.ro/externe/china-cere-mongoliei-sa-respecte-pozitia-beijingului-privind-dalai-lama-dupa-instalarea-unui-baiat-de-11-ani-ca-lider-budist-23867028"
-      },
-      {
-        "source": "Digi24",
-        "title": "Un copil de 11 ani, recunoscut drept noul lider spiritual al Mongoliei. Beijingul avertizează împotriva „interferențelor externe”",
-        "link": "https://www.digi24.ro/stiri/externe/mapamond/un-copil-de-11-ani-recunoscut-drept-noul-lider-spiritual-al-mongoliei-beijingul-avertizeaza-impotriva-interferentelor-externe-4098937"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Noul lider spiritual al Mongoliei are 11 ani. Dalai Lama l-a recunoscut ca fiind reîncarnarea predecesorului său",
-        "link": "https://stirileprotv.ro/stiri/international/noul-lider-spiritual-al-mongoliei-are-11-ani-dalai-lama-l-a-recunoscut-ca-fiind-reincarnarea-predecesorului-sau.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Un băiat de 11 ani devine liderul spiritual al budismului mongol, cu riscul de a înfuria Beijingul",
-        "link": "https://www.news.ro/externe/un-baiat-de-11-ani-devine-liderul-spiritual-al-budismului-mongol-cu-riscul-de-a-infuria-beijingul-1922401529462026122223100143"
-      }
-    ],
-    "published_at": 1798575346,
-    "title_hu": "Beiktatták a mongol buddhizmus 11 éves vezetőjét",
-    "lead_hu": "Kedden az ulánbátori Gandan kolostorban trónra emelték a mongol buddhizmus tizedik Jebtsundamba Khutuktuját, egy 11 éves fiút. A szertartás újabb feszültséget kelthet Pekinggel, amely vitatja a Dalai Láma szerepét a buddhista vezetők kiválasztásában.",
-    "content_hu": "• **A beiktatás** A fiút, akit tizedik Bogdként is említenek, hagyományos trónra ültették a Gandan kolostorban. Vörös buddhista öltözéket viselt; a szertartáson szerzetesek és hívek is részt vettek. A ceremóniát Javzandorj Dulamragchaa, a kolostor apátja vezette.\n\n• **A fiú és a tisztség** A korábban nyilvánosan A. Altannarként megnevezett gyermek 2015 májusában született az Egyesült Államokban, és ikertestvére van. A család és a buddhista vezetők nem közölték, melyik fiú tölti be a Bogd tisztséget; mindkettőjüket együtt nevelik és tanítják.\n\n• **A reinkarnáció elismerése** A Dalai Láma 2016-os mongóliai útján ismerte fel a fiút a kilencedik Jebtsundamba Khutuktu reinkarnációjaként. A személyazonosságot 2023 márciusában hozták nyilvánosságra. A tisztség története a 17. századig nyúlik vissza; az első Bogd, Zanabazar 1635 és 1723 között élt, vallási vezető és szobrász volt, nevéhez fűződik a szójombó írás megalkotása.\n\n• **Üzenet és évforduló** A fiú a beiktatás után a mongolokat az ország szabadságának és függetlenségének helyreállításától számított 115. évforduló alkalmából köszöntötte; ezt december 29-én tartják. Tanulmányai folytatását és a buddhizmus, valamint Mongólia jövőbeli gyarapodását jelölte meg célként.\n\n• **Peking és a vallási kinevezések** Kína saját hatáskörének tekinti a buddhista vezetők kiválasztását, és korábban arra intette Mongóliát, hogy ne engedjen külső befolyásnak. Peking szeparatistának tartja a Dalai Lámát, aki tagadja ezt a minősítést, és Tibet valódi autonómiáját támogatja.",
-    "title_ro": "A fost întronizat liderul budismului mongol, în vârstă de 11 ani",
-    "lead_ro": "Marți, un băiat de 11 ani a fost instalat în funcția de al zecelea Jebtsundamba Khutuktu, în Mănăstirea Gandan din Ulaanbaatar. Ceremonia ar putea amplifica tensiunile cu Beijingul, care contestă rolul Dalai Lamei în desemnarea liderilor budiști.",
-    "content_ro": "• **Întronizarea** Băiatul, numit și al zecelea Bogd, a fost așezat pe un tron tradițional la Mănăstirea Gandan. A purtat veșminte budiste roșii, iar la ceremonie au participat călugări și credincioși. Evenimentul a fost condus de Javzandorj Dulamragchaa, abatele mănăstirii.\n\n• **Băiatul și funcția** Copilul identificat anterior în public drept A. Altannar s-a născut în mai 2015 în Statele Unite și are un frate geamăn. Familia și liderii budiști nu au precizat care dintre cei doi băieți ocupă funcția de Bogd; ambii sunt crescuți și educați împreună.\n\n• **Recunoașterea reîncarnării** Dalai Lama l-a identificat pe băiat drept reîncarnarea celui de-al nouălea Jebtsundamba Khutuktu în timpul vizitei sale în Mongolia din 2016. Identitatea copilului a fost făcută publică în martie 2023. Linia de conducători datează din secolul al XVII-lea; primul Bogd, Zanabazar, a trăit între 1635 și 1723, a fost lider religios și sculptor și a creat scrierea Soyombo.\n\n• **Mesajul și aniversarea** După ceremonie, băiatul i-a felicitat pe mongoli cu ocazia a 115 ani de la restabilirea libertății și independenței țării, aniversare marcată pe 29 decembrie. El și-a exprimat intenția de a-și continua studiile și a vorbit despre prosperitatea budismului și a Mongoliei.\n\n• **Beijing și numirile religioase** China consideră că alegerea liderilor budiști ține de propria sa competență și korábban Mongóliát arra intette, hogy utasítsa el a külső beavatkozást. Peking szeparatistának tartja a Dalai Lámát, aki ezt visszautasítja, és Tibet valódi autonómiáját támogatja.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
     },
     "importance_score": 65.0,
     "top_rank": 29,
@@ -2844,6 +2844,76 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_7c24b1778e",
+    "tags": [
+      "george-simion",
+      "aur",
+      "parlament",
+      "adrian-solomon"
+    ],
+    "fingerprint": "fd53d167c2924f85f14dfd343156abe6",
+    "synth_links": [
+      "https://adevarul.ro/politica/v-ati-ingrasat-ca-un-porc-si-nu-v-au-taiat-2582523.html",
+      "https://hotnews.ro/derapaj-al-lui-george-simion-in-parlament-liderul-aur-catre-solomon-v-ati-ingrasat-ca-un-porc-si-de-craciun-vad-ca-nu-v-am-taiat-replica-deputatului-psd-2444707",
+      "https://maszol.ro/belfold/Ugy-meghizott-mint-egy-diszno-nem-vagtuk-le-karacsonyra-igy-sertegette-kepviselotarsat-George-Simion-a-parlamentben",
+      "https://stirileprotv.ro/stiri/politic/parlamentarii-au-facut-circ-in-ultima-sedinta-a-anului-simion-catre-un-deputat-psd-v-ati-ingrasat-ca-un-porc-in-parlament.html",
+      "https://www.digi24.ro/stiri/actualitate/politica/simion-derapaj-in-parlament-v-ati-ingrasat-ca-un-porc-si-de-craciun-vad-ca-nu-v-am-taiat-replica-lui-solomon-vizat-de-atac-4098719",
+      "https://www.news.ro/politic-intern/derapaj-verbal-a-liderului-aur-george-simion-in-plenul-camerei-deputatilor-mesaj-catre-un-deputat-psd-v-ati-ingrasat-ca-un-porc-in-parlamentul-asta-si-de-craciun-vad-ca-nu-v-am-taiat-1922403729392026121723099365"
+    ],
+    "category": "Politika",
+    "image": "https://stirileprotv.ro/img/2026/10/20/121134/george-simion-agerpres-19692715.jpg?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&w=1280",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 6,
+    "sources": [
+      {
+        "source": "HotNews.ro",
+        "title": "Derapaj al lui George Simion în Parlament. Liderul AUR, către Solomon: „V-aţi îngrăşat ca un porc. Și de Crăciun văd că nu v-am tăiat”. Replica deputatului PSD",
+        "link": "https://hotnews.ro/derapaj-al-lui-george-simion-in-parlament-liderul-aur-catre-solomon-v-ati-ingrasat-ca-un-porc-si-de-craciun-vad-ca-nu-v-am-taiat-replica-deputatului-psd-2444707"
+      },
+      {
+        "source": "Adevărul",
+        "title": "„V-ați îngrășat ca un porc și nu v-au tăiat”. George Simion, derapaj la adresa unui deputat PSD, în plenul Camerei Deputaților",
+        "link": "https://adevarul.ro/politica/v-ati-ingrasat-ca-un-porc-si-nu-v-au-taiat-2582523.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Simion, derapaj în Parlament: „V-aţi îngrăşat ca un porc și de Crăciun văd că nu v-am tăiat\". Replica lui Solomon, vizat de atac",
+        "link": "https://www.digi24.ro/stiri/actualitate/politica/simion-derapaj-in-parlament-v-ati-ingrasat-ca-un-porc-si-de-craciun-vad-ca-nu-v-am-taiat-replica-lui-solomon-vizat-de-atac-4098719"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Parlamentarii au făcut circ în ultima ședință a anului. Simion, către un deputat PSD: V-ați îngrășat ca un porc în Parlament",
+        "link": "https://stirileprotv.ro/stiri/politic/parlamentarii-au-facut-circ-in-ultima-sedinta-a-anului-simion-catre-un-deputat-psd-v-ati-ingrasat-ca-un-porc-in-parlament.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Derapaj verbal a liderului AUR, George Simion, în plenul Camerei Deputaţilor. Mesaj către un deputat PSD: V-aţi îngrăşat ca un porc în Parlamentul ăsta. Şi de Crăciun văd că nu v-am tăiat!",
+        "link": "https://www.news.ro/politic-intern/derapaj-verbal-a-liderului-aur-george-simion-in-plenul-camerei-deputatilor-mesaj-catre-un-deputat-psd-v-ati-ingrasat-ca-un-porc-in-parlamentul-asta-si-de-craciun-vad-ca-nu-v-am-taiat-1922403729392026121723099365"
+      },
+      {
+        "source": "Maszol",
+        "title": "„Úgy meghízott, mint egy disznó”, „nem vágtuk le karácsonyra” – így sértegette képviselőtársát George Simion a parlamentben",
+        "link": "https://maszol.ro/belfold/Ugy-meghizott-mint-egy-diszno-nem-vagtuk-le-karacsonyra-igy-sertegette-kepviselotarsat-George-Simion-a-parlamentben"
+      }
+    ],
+    "published_at": 1798558659,
+    "title_hu": "Személyeskedő kijelentésekkel illette Adrian Solomont George Simion",
+    "lead_hu": "George Simion, az AUR elnöke a képviselőház idei utolsó plenáris ülésén sértő megjegyzéseket tett Adrian Solomon PSD-s képviselőre. A szóváltás az alternatív személyszállítás szabályozásáról szóló javaslat vitájában alakult ki.",
+    "content_hu": "• **A vita témája:** A képviselők az alternatív személyszállítási szolgáltatások működését szabályozó tervezetről tárgyaltak. Simion azt vetette a döntéshozók szemére, hogy nem veszik figyelembe a romániai sofőrök érdekeit, majd személyeskedő hangnemre váltott.\n\n• **Simion megjegyzése:** Az AUR vezetője Adrian Solomont a parlamenti vita közben egy disznóhoz hasonlította, és karácsonyi utalással is sértegette.\n\n• **Solomon válasza:** A PSD képviselője ironikusan azt mondta, hogy ilyen teljesítményre képes Románia jövőbeli elnöke. Solomon válaszában Simion nevét tévesen Eugenként említette.\n\n• **Az ülés és a javaslat:** Sorin Grindeanu ülésvezető a hangnem betartására intette Simiont, majd válaszlehetőséget adott Solomonnak. A képviselőház döntéshozó fórumként elfogadta a fuvarmegosztás szabályait módosító tervezetet.",
+    "title_ro": "George Simion l-a insultat pe Adrian Solomon în plenul Parlamentului",
+    "lead_ro": "George Simion, liderul AUR, a făcut remarci jignitoare la adresa deputatului PSD Adrian Solomon în ultima ședință plenară a Camerei Deputaților din acest an. Schimbul de replici a avut loc în timpul dezbaterii unui proiect privind reglementarea serviciilor de transport alternativ.",
+    "content_ro": "• **Tema dezbaterii:** Deputații au discutat un proiect care reglementează activitatea serviciilor de transport alternativ. Simion i-a acuzat pe decidenți că ignoră interesele șoferilor din România, apoi a trecut la atacuri personale.\n\n• **Remarca lui Simion:** În timpul dezbaterii, liderul AUR l-a comparat pe Adrian Solomon cu un porc și a făcut o aluzie jignitoare la Crăciun.\n\n• **Replica lui Solomon:** Deputatul PSD a afirmat ironic că acesta este nivelul viitorului președinte al României. În răspuns, Solomon i-a pronunțat greșit prenumele lui Simion, spunând Eugen în loc de George.\n\n• **Ședința și proiectul:** Sorin Grindeanu, care conducea ședința, i-a cerut lui Simion să-și controleze tonul și i-a oferit apoi cuvântul lui Solomon. Camera Deputaților a adoptat proiectul privind modificarea regulilor pentru serviciile de transport prin aplicații.",
+    "kep_kereses": {
+      "wiki": "George Simion",
+      "wiki_en": "George Simion"
+    },
+    "importance_score": 63.0,
+    "top_rank": 31,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_c17e352435",
     "tags": [
       "romania",
@@ -2909,7 +2979,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 63.0,
-    "top_rank": 31,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2979,7 +3049,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 63.0,
-    "top_rank": 32,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3049,7 +3119,7 @@
       "wiki_en": "Raúl Castro"
     },
     "importance_score": 63.0,
-    "top_rank": 33,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3108,7 +3178,7 @@
       "wiki_en": "Ilie Bolojan"
     },
     "importance_score": 60.0,
-    "top_rank": 34,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3178,7 +3248,7 @@
       "wiki_en": "Carrefour"
     },
     "importance_score": 60.0,
-    "top_rank": 35,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3249,7 +3319,7 @@
       "wiki_en": "Mamaia"
     },
     "importance_score": 60.0,
-    "top_rank": 36,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3320,7 +3390,7 @@
       "wiki_en": "Vrancea County"
     },
     "importance_score": 60.0,
-    "top_rank": 37,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3392,7 +3462,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 60.0,
-    "top_rank": 38,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3456,7 +3526,7 @@
       "wiki_en": ""
     },
     "importance_score": 58.0,
-    "top_rank": 39,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3521,7 +3591,7 @@
       "wiki_en": "Marcel Ciolacu"
     },
     "importance_score": 58.0,
-    "top_rank": 40,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3581,7 +3651,7 @@
     "lead_ro": "Guvernul României a aprobat, pe 28 decembrie, o contribuție de trei milioane de dolari pentru Muzeul Victimelor Comunismului din Washington. Banii, asigurați din bugetul Ministerului Afacerilor Externe, vor sprijini activitatea instituției și amenajarea unei expoziții despre victimele din România.",
     "content_ro": "• **Contribuție de trei milioane de dolari** Guvernul a autorizat alocarea voluntară pe 28 decembrie, iar echivalentul în lei va proveni din bugetul Ministerului Afacerilor Externe.\n\n• **Funcționarea muzeului și expoziția românească** Finanțarea va susține activitatea instituției și amenajarea unui spațiu expozițional dedicat victimelor comunismului din România. Muzeul din Washington s-a deschis în iunie 2022.\n\n• **Modificarea destinației inițiale** Parlamentul României a adoptat în ianuarie 2023 legea privind contribuția de trei milioane de dolari, prevăzută inițial pentru construcția muzeului și amenajarea secțiunii românești. Guvernul a schimbat în decembrie destinația fondurilor.\n\n• **Suspendarea unor indemnizații** O ordonanță adoptată de Guvern pe 18 decembrie prevede suspendarea, începând din ianuarie, a unor indemnizații acordate copiilor persoanelor persecutate politic sau etnic, deportaților și foștilor prizonieri de război. Copiii martirilor Revoluției din 1989 sunt exceptați de la măsură.",
     "importance_score": 55.0,
-    "top_rank": 41,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3639,7 +3709,7 @@
       "wiki_en": ""
     },
     "importance_score": 53.0,
-    "top_rank": 42,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3697,7 +3767,7 @@
       "wiki_en": ""
     },
     "importance_score": 53.0,
-    "top_rank": 43,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3745,7 +3815,7 @@
     "lead_ro": "Rewe România, compania prin care grupul german Rewe, unul dintre cele mai mari grupuri de retail din lume, operează reţeaua de discount PENNY, ocupă locul 35 în ediţia din acest an a topului celor mai…",
     "content_ro": "Rewe România, compania prin care grupul german Rewe, unul dintre cele mai mari grupuri de retail din lume, operează reţeaua de discount PENNY, ocupă locul 35 în ediţia din acest an a topului celor mai valoroase 100 de companii din România, cu o evaluare de 1,23 mld. euro, în creştere cu 18,4% faţă de anul trecut.",
     "importance_score": 53.0,
-    "top_rank": 44,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3810,7 +3880,7 @@
       "wiki_en": "Ed Miliband"
     },
     "importance_score": 53.0,
-    "top_rank": 45,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3875,7 +3945,7 @@
       "wiki_en": "Romanian Border Police"
     },
     "importance_score": 53.0,
-    "top_rank": 46,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3939,7 +4009,7 @@
       "wiki_en": "Bianca Andreescu"
     },
     "importance_score": 53.0,
-    "top_rank": 47,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3997,7 +4067,7 @@
       "wiki_en": "Sergey Lavrov"
     },
     "importance_score": 48.0,
-    "top_rank": 48,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4057,7 +4127,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 48.0,
-    "top_rank": 49,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4116,7 +4186,7 @@
       "wiki_en": "Alberto Núñez Feijóo"
     },
     "importance_score": 48.0,
-    "top_rank": 50,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4174,7 +4244,7 @@
       "wiki_en": "Donald Tusk"
     },
     "importance_score": 48.0,
-    "top_rank": 51,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4232,7 +4302,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 52,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4290,7 +4360,7 @@
       "wiki_en": "Gaza Strip"
     },
     "importance_score": 45.0,
-    "top_rank": 53,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4348,7 +4418,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 54,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4406,7 +4476,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 55,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4465,7 +4535,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 56,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4524,7 +4594,7 @@
       "wiki_en": "Alliance for the Union of Romanians"
     },
     "importance_score": 43.0,
-    "top_rank": 57,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4582,7 +4652,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 58,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4640,7 +4710,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 59,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4698,7 +4768,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 60,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4752,7 +4822,53 @@
     "lead_ro": "Pro TV va produce „Marea Scotoceală”, versiunea românească a formatului internațional „Finders Keepers”. Familiile vor avea la dispoziție o jumătate de oră pentru a găsi banii ascunși în propria locuință, însă data premierei nu a fost anunțată.",
     "content_ro": "• **Adaptare a unui format internațional** Pro TV pregătește „Marea Scotoceală” după modelul „Finders Keepers”, prezent și în Belgia, Germania, Spania și Portugalia.\n\n• **30 de minute pentru găsirea banilor** În fiecare ediție, o familie va căuta în propria locuință suma ascunsă, iar banii găsiți îi vor reveni.\n\n• **Premii de până la 100.000 de lei** Suma maximă poate fi atinsă într-o ediție. Banii pot fi ascunși în pungi sigilate cu cereale, sticle de vin nedesfăcute, console de jocuri sau în spatele unor pereți falși amenajați pentru emisiune.\n\n• **Doar zece secunde pentru ieșire** După încheierea timpului de căutare, concurenții trebuie să părăsească locuința în zece secunde. Dacă nu reușesc, pierd jumătate din suma câștigată.\n\n• **Data lansării nu a fost precizată** Pro TV nu a comunicat deocamdată când va începe emisiunea. Familiile interesate se pot înscrie la casting, iar directorul de programe al postului, Unai Iparragirre, și-a prezentat așteptările legate de producție.",
     "importance_score": 43.0,
-    "top_rank": 61,
+    "top_rank": 62,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_a805a9f7ed",
+    "tags": [
+      "jd-vance",
+      "donald-trump",
+      "kuba",
+      "amerikai-kulpolitika"
+    ],
+    "fingerprint": "991efdaed818caab42bc8cf15dcabc91",
+    "synth_links": [
+      "https://adevarul.ro/stiri-externe/sua/jd-vance-nu-s-ar-fi-implicat-in-planificarea-2582656.html",
+      "https://www.digi24.ro/stiri/externe/jd-vance-nu-a-participat-in-mod-semnificativ-la-planurile-de-atacare-a-cubei-dezvaluie-presa-americana-4099557"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjE0JTJGMzAxMjg5MV8zMDEy/ODkxX3RydW1wLWpkLXZhbmNlLmpwZyZo/YXNoPWI2MTkyNDU5M2Q0M2M4ZDMxYWI3NmU1NGQ2M2M3MWU4.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "JD Vance nu a participat în mod semnificativ la planurile de atacare a Cubei, dezvăluie presa americană",
+        "link": "https://www.digi24.ro/stiri/externe/jd-vance-nu-a-participat-in-mod-semnificativ-la-planurile-de-atacare-a-cubei-dezvaluie-presa-americana-4099557"
+      },
+      {
+        "source": "Adevărul",
+        "title": "JD Vance nu s-ar fi implicat în planificarea atacului american asupra Cubei. Unde se afla vicepreședintele SUA în timpul operațiunii",
+        "link": "https://adevarul.ro/stiri-externe/sua/jd-vance-nu-s-ar-fi-implicat-in-planificarea-2582656.html"
+      }
+    ],
+    "published_at": 1798580742,
+    "title_hu": "JD Vance nem vett részt érdemben a Kuba elleni támadás tervezésében",
+    "lead_hu": "A CBS-nek nyilatkozó, az amerikai kormányzathoz közel álló források szerint JD Vance tudott a Kuba elleni műveletről, de annak tervezésében és végrehajtásában nem játszott jelentős szerepet. Az alelnök nem tartózkodott Donald Trump floridai rezidenciáján, ahonnan az elnök felügyelte az akciót.",
+    "content_hu": "• **Vance szerepe** A CBS által idézett források szerint az alelnök értesült a műveletről, de nem vett részt érdemben a katonai akció megtervezésében vagy végrehajtásában.\n\n• **A művelet idején** Vance nem volt a floridai Mar-a-Lagóban, ahonnan Donald Trump irányította a beavatkozást. Egy forrás szerint egy utolsó pillanatban tett látogatás veszélyeztethette volna a művelet biztonságát; Vance Ohióból készült Trump elé utazni.\n\n• **A Kuba-politika** A beszámolók szerint Vance nem vett részt közvetlenül a Kubával kapcsolatos amerikai döntésekben, és nem ellenezte a korlátozottnak mondott támadást. A terület egyik meghatározó kormányzati szereplője Marco Rubio külügyminiszter.\n\n• **Az amerikai indoklás** A Trump-adminisztráció szerint a célba vett kubai létesítmények veszélyes fegyvereket tároltak, amelyek fenyegették az Egyesült Államok nemzetbiztonságát. Az akció újabb feszültséget jelent Washington és Havanna között.",
+    "title_ro": "JD Vance nu a participat semnificativ la planificarea atacului asupra Cubei",
+    "lead_ro": "Potrivit unor surse apropiate administrației americane, citate de CBS, JD Vance fusese informat despre operațiunea împotriva Cubei, dar nu a avut un rol important în planificarea sau desfășurarea acesteia. Vicepreședintele nu se afla la reședința lui Donald Trump din Florida, de unde președintele a supravegheat intervenția.",
+    "content_ro": "• **Rolul lui Vance** Sursele citate de CBS au declarat că vicepreședintele știa despre operațiune, însă nu s-a implicat semnificativ în planificarea sau desfășurarea atacului.\n\n• **Locul în care se afla** Vance nu era la Mar-a-Lago, reședința din Florida de unde Donald Trump a coordonat intervenția. Potrivit unei surse, o deplasare făcută în ultimul moment ar fi putut pune în pericol securitatea operațiunii; vicepreședintele urma să plece din Ohio pentru a se întâlni cu Trump.\n\n• **Politica față de Cuba** Conform relatărilor, Vance nu a participat direct la deciziile americane privind Cuba și nu s-a opus atacului, descris ca limitat. Secretarul de stat Marco Rubio este unul dintre principalii responsabili de acest dosar în cadrul administrației.\n\n• **Justificarea americană** Administrația Trump a susținut că instalațiile cubaneze vizate adăposteau arme periculoase, considerate o amenințare la adresa securității naționale a Statelor Unite. Operațiunea a amplificat tensiunile dintre Washington și Havana.",
+    "kep_kereses": {
+      "wiki": "J. D. Vance",
+      "wiki_en": "JD Vance"
+    },
+    "importance_score": 40.0,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4809,54 +4925,8 @@
       "wiki": "Novak Đoković",
       "wiki_en": "Novak Djokovic"
     },
-    "importance_score": 43.0,
-    "top_rank": 62,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_a805a9f7ed",
-    "tags": [
-      "jd-vance",
-      "donald-trump",
-      "kuba",
-      "amerikai-kulpolitika"
-    ],
-    "fingerprint": "991efdaed818caab42bc8cf15dcabc91",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/sua/jd-vance-nu-s-ar-fi-implicat-in-planificarea-2582656.html",
-      "https://www.digi24.ro/stiri/externe/jd-vance-nu-a-participat-in-mod-semnificativ-la-planurile-de-atacare-a-cubei-dezvaluie-presa-americana-4099557"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjE0JTJGMzAxMjg5MV8zMDEy/ODkxX3RydW1wLWpkLXZhbmNlLmpwZyZo/YXNoPWI2MTkyNDU5M2Q0M2M4ZDMxYWI3NmU1NGQ2M2M3MWU4.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "JD Vance nu a participat în mod semnificativ la planurile de atacare a Cubei, dezvăluie presa americană",
-        "link": "https://www.digi24.ro/stiri/externe/jd-vance-nu-a-participat-in-mod-semnificativ-la-planurile-de-atacare-a-cubei-dezvaluie-presa-americana-4099557"
-      },
-      {
-        "source": "Adevărul",
-        "title": "JD Vance nu s-ar fi implicat în planificarea atacului american asupra Cubei. Unde se afla vicepreședintele SUA în timpul operațiunii",
-        "link": "https://adevarul.ro/stiri-externe/sua/jd-vance-nu-s-ar-fi-implicat-in-planificarea-2582656.html"
-      }
-    ],
-    "published_at": 1798580742,
-    "title_hu": "JD Vance nem vett részt érdemben a Kuba elleni támadás tervezésében",
-    "lead_hu": "A CBS-nek nyilatkozó, az amerikai kormányzathoz közel álló források szerint JD Vance tudott a Kuba elleni műveletről, de annak tervezésében és végrehajtásában nem játszott jelentős szerepet. Az alelnök nem tartózkodott Donald Trump floridai rezidenciáján, ahonnan az elnök felügyelte az akciót.",
-    "content_hu": "• **Vance szerepe** A CBS által idézett források szerint az alelnök értesült a műveletről, de nem vett részt érdemben a katonai akció megtervezésében vagy végrehajtásában.\n\n• **A művelet idején** Vance nem volt a floridai Mar-a-Lagóban, ahonnan Donald Trump irányította a beavatkozást. Egy forrás szerint egy utolsó pillanatban tett látogatás veszélyeztethette volna a művelet biztonságát; Vance Ohióból készült Trump elé utazni.\n\n• **A Kuba-politika** A beszámolók szerint Vance nem vett részt közvetlenül a Kubával kapcsolatos amerikai döntésekben, és nem ellenezte a korlátozottnak mondott támadást. A terület egyik meghatározó kormányzati szereplője Marco Rubio külügyminiszter.\n\n• **Az amerikai indoklás** A Trump-adminisztráció szerint a célba vett kubai létesítmények veszélyes fegyvereket tároltak, amelyek fenyegették az Egyesült Államok nemzetbiztonságát. Az akció újabb feszültséget jelent Washington és Havanna között.",
-    "title_ro": "JD Vance nu a participat semnificativ la planificarea atacului asupra Cubei",
-    "lead_ro": "Potrivit unor surse apropiate administrației americane, citate de CBS, JD Vance fusese informat despre operațiunea împotriva Cubei, dar nu a avut un rol important în planificarea sau desfășurarea acesteia. Vicepreședintele nu se afla la reședința lui Donald Trump din Florida, de unde președintele a supravegheat intervenția.",
-    "content_ro": "• **Rolul lui Vance** Sursele citate de CBS au declarat că vicepreședintele știa despre operațiune, însă nu s-a implicat semnificativ în planificarea sau desfășurarea atacului.\n\n• **Locul în care se afla** Vance nu era la Mar-a-Lago, reședința din Florida de unde Donald Trump a coordonat intervenția. Potrivit unei surse, o deplasare făcută în ultimul moment ar fi putut pune în pericol securitatea operațiunii; vicepreședintele urma să plece din Ohio pentru a se întâlni cu Trump.\n\n• **Politica față de Cuba** Conform relatărilor, Vance nu a participat direct la deciziile americane privind Cuba și nu s-a opus atacului, descris ca limitat. Secretarul de stat Marco Rubio este unul dintre principalii responsabili de acest dosar în cadrul administrației.\n\n• **Justificarea americană** Administrația Trump a susținut că instalațiile cubaneze vizate adăposteau arme periculoase, considerate o amenințare la adresa securității naționale a Statelor Unite. Operațiunea a amplificat tensiunile dintre Washington și Havana.",
-    "kep_kereses": {
-      "wiki": "J. D. Vance",
-      "wiki_en": "JD Vance"
-    },
     "importance_score": 40.0,
-    "top_rank": 63,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4915,7 +4985,7 @@
       "wiki_en": "Robert Fico"
     },
     "importance_score": 40.0,
-    "top_rank": 64,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4974,7 +5044,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 65,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5033,7 +5103,7 @@
       "wiki_en": "Pranav Venkatesh"
     },
     "importance_score": 40.0,
-    "top_rank": 66,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5085,7 +5155,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 67,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5137,7 +5207,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 68,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5189,7 +5259,7 @@
       "wiki_en": "Gibraltar"
     },
     "importance_score": 38.0,
-    "top_rank": 69,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5242,7 +5312,7 @@
       "wiki_en": "Alliance for the Union of Romanians"
     },
     "importance_score": 38.0,
-    "top_rank": 70,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5284,7 +5354,7 @@
     "lead_ro": "Mexicul ia în calcul să primească oficiali cubanezi care ar solicita refugiu, dacă măsura ar contribui la soluționarea pașnică a crizei. Pentru un asemenea aranjament ar fi necesară și o înțelegere cu Statele Unite.",
     "content_ro": "• **Posibilitatea acordării refugiului** Doi oficiali mexicani, care au vorbit sub protecția anonimatului, au declarat că țara ar putea primi oficiali cubanezi solicitanți de refugiu, dacă acest lucru ar ajuta la rezolvarea pașnică a crizei.\n\n• **Rolul Washingtonului** Potrivit celor doi oficiali, un asemenea aranjament ar presupune un acord cu Statele Unite. Mexicul încearcă astfel să își echilibreze relațiile îndelungate cu Cuba și legăturile cu SUA, principalul său partener comercial.\n\n• **Nu sunt cunoscute discuții cu Havana** Niciuna dintre cele două surse nu știa despre negocieri purtate cu oficiali cubanezi privind acordarea refugiului. Un al treilea oficial guvernamental mexican a amintit că țara oferă în mod tradițional azil celor care îl solicită.\n\n• **Inițiativă diplomatică** Președinta Mexicului, Claudia Sheinbaum, a condamnat atacul militar american asupra Cubei și a cerut o soluție diplomatică. Marți, ea a vorbit telefonic cu președintele cubanez Miguel Díaz-Canel; Mexicul s-a oferit să faciliteze dialogul, dar nu a primit o solicitare concretă de mediere.",
     "importance_score": 35.0,
-    "top_rank": 71,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5317,7 +5387,7 @@
     "lead_ro": "Cinci persoane, între care un copil, au fost rănite, fiind transportate la spital, în urma unui accident produs, marţi seară, pe drumul naţional 1, în comuna Floreşti din judeţul Kolozsvár. În evenime…",
     "content_ro": "Cinci persoane, între care un copil, au fost rănite, fiind transportate la spital, în urma unui accident produs, marţi seară, pe drumul naţional 1, în comuna Floreşti din judeţul Kolozsvár. În evenimentul rutier au fost implicate cinci autovehicule.",
     "importance_score": 35.0,
-    "top_rank": 72,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5365,7 +5435,7 @@
       "wiki_en": "Emily in Paris"
     },
     "importance_score": 35.0,
-    "top_rank": 73,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5410,7 +5480,7 @@
       "wiki_en": "Alessandro Del Piero"
     },
     "importance_score": 35.0,
-    "top_rank": 74,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5452,7 +5522,7 @@
     "lead_ro": "Mouez Kattoursi, în vârstă de 47 de ani, a fost eliberat în decembrie după ce o instanță de apel din Paris a depășit termenul legal pentru a decide asupra detenției sale. Condamnat la 12 ani de închisoare, el a încălcat condițiile arestului la domiciliu și nu s-a prezentat la poliție pe 25 decembrie; pe numele său a fost emis un mandat de arestare.",
     "content_ro": "• **Condamnare la 12 ani:** Mouez Kattoursi executa o pedeapsă pentru trafic de droguri în penitenciarul Condé-sur-Sarthe. El a contestat condamnarea și a cerut să fie eliberat pe durata judecării apelului.\n\n• **Depășirea termenului legal:** Instanța din Paris avea la dispoziție două luni pentru a examina cererea, însă a decis după expirarea termenului. În consecință, detenția a devenit ilegală, iar Kattoursi a trebuit să fie eliberat.\n\n• **Condițiile arestului la domiciliu:** Bărbatul a fost monitorizat electronic și putea părăsi locuința din Aubervilliers zilnic, între orele 8:00 și 12:00. Potrivit relatărilor, a încălcat intervalul permis pe 23 și 24 decembrie; au fost semnalate și probleme de funcționare ale brățării electronice.\n\n• **Mandat de arestare și anchetă:** Kattoursi nu s-a prezentat la poliție pe 25 decembrie și nu a răspuns apelurilor autorităților. Instanța a emis un mandat de arestare, iar ministrul justiției, Gérald Darmanin, a dispus anchete interne pentru clarificarea eliberării.",
     "importance_score": 35.0,
-    "top_rank": 75,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5499,7 +5569,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 76,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5545,7 +5615,7 @@
       "wiki_en": "Lionel Messi"
     },
     "importance_score": 35.0,
-    "top_rank": 77,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5591,7 +5661,7 @@
       "wiki_en": "National Basketball Association"
     },
     "importance_score": 35.0,
-    "top_rank": 78,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5637,7 +5707,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 79,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5670,7 +5740,7 @@
     "lead_ro": "Avertisment. Această poveste probabil o să vă provoace dor de ducă şi este posibil să vă amintească de romanele lui Hemingway. Din mai multe motive. Implică mult alcool, mai exact rom. Se adaugă din a…",
     "content_ro": "Avertisment. Această poveste probabil o să vă provoace dor de ducă şi este posibil să vă amintească de romanele lui Hemingway. Din mai multe motive. Implică mult alcool, mai exact rom. Se adaugă din abundenţă voie bună, muzică live şi, la final, un strop de nebunie. Şi să nu uit. Este o poveste de dragoste. La fel ca şi pe Hemingway, şi pe mine Cuba m-a cucerit iremediabil. A fost dragoste la prima vedere, şi la a doua, şi la fiecare dintre cele care au urmat. Dar să încep cu începutul.",
     "importance_score": 35.0,
-    "top_rank": 80,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5723,7 +5793,7 @@
       "wiki_en": "United Nations Security Council"
     },
     "importance_score": 35.0,
-    "top_rank": 81,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5770,7 +5840,7 @@
       "wiki_en": "Ionuț Radu"
     },
     "importance_score": 33.0,
-    "top_rank": 82,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5816,7 +5886,7 @@
       "wiki_en": "Michael Schumacher"
     },
     "importance_score": 33.0,
-    "top_rank": 83,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5862,7 +5932,7 @@
       "wiki_en": "Government of France"
     },
     "importance_score": 33.0,
-    "top_rank": 84,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5908,7 +5978,7 @@
       "wiki_en": "Jay-Jay Okocha"
     },
     "importance_score": 33.0,
-    "top_rank": 85,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5950,7 +6020,7 @@
     "lead_ro": "Propunerea de restructurare a companiei de stat din industria de apărare va fi analizată de Consiliul Suprem de Apărare a Țării, iar o decizie a Guvernului este așteptată în ianuarie. Sindicatele solicită reluarea negocierilor și avertizează că planul ar putea pune în pericol inclusiv fabricile încă profitabile.",
     "content_ro": "• **Avizul CSAT:** Planul de reorganizare a ROMARM, companie care coordonează 15 fabrici militare de stat, va fi analizat de Consiliul Suprem de Apărare a Țării; potrivit ministrului Economiei, ședința este prevăzută cel târziu până la 15 ianuarie 2027.\n\n• **Decizia Guvernului:** După avizare, Executivul ar putea aproba reorganizarea prin hotărâre, iar ROMARM ar urma să preia filialele companiei.\n\n• **Obiectivele propunerii:** Planul ar centraliza conducerea companiilor la nivelul ROMARM, ar scurta procesul de aprobare a investițiilor și ar reduce numărul unor funcții de conducere și administrare.\n\n• **Rezervele sindicatelor:** Reprezentanții angajaților resping forma actuală a proiectului și cer reluarea discuțiilor cu Ministerul Economiei. Ei susțin că aplicarea măsurilor ar putea afecta activitatea fabricilor din industria de apărare care încă obțin profit.",
     "importance_score": 33.0,
-    "top_rank": 86,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6002,7 +6072,7 @@
       "wiki_en": "Timur Ivanov"
     },
     "importance_score": 33.0,
-    "top_rank": 87,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6054,7 +6124,7 @@
       "wiki_en": "Bucharest"
     },
     "importance_score": 33.0,
-    "top_rank": 88,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6106,7 +6176,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 89,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6160,7 +6230,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 90,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6212,7 +6282,7 @@
       "wiki_en": "International Space Station"
     },
     "importance_score": 33.0,
-    "top_rank": 91,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6260,7 +6330,7 @@
     "lead_ro": "Un proiect legislativ depus la Senatul României ar încadra trotinetele electrice de mare putere în categoria mopedelor. Inițiativa ar impune, printre altele, permis de conducere, cască, omologare, înregistrare și asigurare RCA.",
     "content_ro": "• **Vehiculele vizate** Proiectul ar include în categoria trotinetelor electrice de mare putere vehiculele cu o viteză maximă constructivă de peste 25 km/h sau cu o putere mai mare de 0,51 kW, dar de cel mult 45 km/h, respectiv 4 kW. Acestea ar urma să respecte regulile aplicabile mopedelor.\n\n• **Condiții pentru conducători** Utilizatorii ar trebui să aibă cel puțin 16 ani, permis valabil categoria AM sau o altă categorie și cască de protecție omologată. Transportul pasagerilor ar fi interzis, iar circulația ar fi permisă doar pe partea carosabilă.\n\n• **Omologare și asigurare** Trotinetele ar trebui omologate de Registrul Auto Român (RAR), înregistrate la primărie și asigurate prin RCA.\n\n• **Inițiatorul propunerii** Robert Cazanciuc, președintele Comisiei pentru transporturi din Senat, a inițiat modificarea Codului rutier. Proiectul ar interzice și circulația pe drumurile publice a vehiculelor care depășesc 45 km/h sau 4 kW, precum și a celor modificate pentru a depăși valorile tehnice aprobate.\n\n• **Vânzare și închiriere** Comercializarea trotinetelor neomologate ar rămâne permisă, însă cumpărătorii ar trebui informați în scris că acestea nu pot fi folosite pe drumurile publice din România. Închirierea, inclusiv în regim self-service, ar fi permisă doar pentru trotinetele omologate și înregistrate.",
     "importance_score": 33.0,
-    "top_rank": 92,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6312,7 +6382,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 93,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6365,7 +6435,7 @@
       "wiki_en": "Food and Drug Administration"
     },
     "importance_score": 33.0,
-    "top_rank": 94,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6417,7 +6487,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 33.0,
-    "top_rank": 95,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6468,8 +6538,8 @@
       "wiki": "",
       "wiki_en": "Eve Brenner"
     },
-    "importance_score": 33.0,
-    "top_rank": 96,
+    "importance_score": 30.0,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6521,7 +6591,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 97,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6575,7 +6645,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 98,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6627,7 +6697,7 @@
       "wiki_en": "Harry Potter"
     },
     "importance_score": 30.0,
-    "top_rank": 99,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6679,7 +6749,7 @@
       "wiki_en": "Podlaskie Voivodeship"
     },
     "importance_score": 30.0,
-    "top_rank": 100,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6717,7 +6787,7 @@
     "lead_ro": "În cursul dimineţii de marţi, un nou contact radar a fost detectat la aproximativ 60 de kilometri de Insula Şerpilor, anunţă Ministerul Apărării. La ora 06.12 a fost transmis un mesaj RO-Alert pentru …",
     "content_ro": "În cursul dimineţii de marţi, un nou contact radar a fost detectat la aproximativ 60 de kilometri de Insula Şerpilor, anunţă Ministerul Apărării. La ora 06.12 a fost transmis un mesaj RO-Alert pentru populaţia din zonele de nord şi de est ale judeţului Tulcea.",
     "importance_score": 30.0,
-    "top_rank": 101,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6763,7 +6833,7 @@
       "wiki_en": "Greece"
     },
     "importance_score": 28.0,
-    "top_rank": 102,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6796,7 +6866,7 @@
     "lead_ro": "Doi copii, de patru şi şase ani, şi două femei au fost răniţi, marţi seară, într-un accident rutier produs pe DN 3C, în judeţul Constanţa, după ce o maşină de gunoi s-a răsturnat. O femeie care conduc…",
     "content_ro": "Doi copii, de patru şi şase ani, şi două femei au fost răniţi, marţi seară, într-un accident rutier produs pe DN 3C, în judeţul Constanţa, după ce o maşină de gunoi s-a răsturnat. O femeie care conducea un autoturism a încercat să evite impactul şi a ajuns pe contrasens, unde s-a ciocnit de un alt autoturism. Şoferul maşinii de gunoi, în vârstă de 51 de ani, avea o concentraţie de 0,52 mg/l alcool pur în aerul expirat, fiind transportat la spital pentru recoltarea de probe de sânge.",
     "importance_score": 28.0,
-    "top_rank": 103,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6838,7 +6908,7 @@
     "lead_ro": "România a acumulat 38 de puncte în indicele care a evaluat 35 de țări prin 47 de indicatori. Raportul arată că, deși există rezultate economice, educația, sănătatea și funcționarea instituțiilor publice continuă să fie domenii problematice.",
     "content_ro": "• **Rezultatul României** Țara a primit 38 de puncte, la fel ca Muntenegru. Cu 36 de puncte, Bulgaria a obținut un scor cu două puncte mai mic.\n\n• **Metodologia raportului** Analiza a inclus 35 de state europene și 47 de indicatori, grupați în economie, calitatea vieții, democrație și guvernare. Fiecare dintre cele patru categorii a avut aceeași pondere în calcularea rezultatului final.\n\n• **Scoruri diferite pe domenii** România a înregistrat 42 de puncte la economie și 41 la democrație. Bulgaria a obținut 46 de puncte la economie și 35 la democrație.\n\n• **Domenii în care persistă întârzieri** Raportul indică educația, sănătatea și funcționarea instituțiilor publice drept zone în care România continuă să rămână în urmă. Creșterea veniturilor și a consumului nu a fost însoțită de progrese comparabile în aceste domenii.",
     "importance_score": 28.0,
-    "top_rank": 104,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6885,7 +6955,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 105,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6931,7 +7001,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 106,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6964,7 +7034,7 @@
     "lead_ro": "În situația în care rămâneți sau veniți special în București, aveți la dispoziție evenimente pentru toate gusturile și buzunarele.",
     "content_ro": "În situația în care rămâneți sau veniți special în București, aveți la dispoziție evenimente pentru toate gusturile și buzunarele.",
     "importance_score": 28.0,
-    "top_rank": 107,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7010,7 +7080,7 @@
       "wiki_en": "Manipur"
     },
     "importance_score": 28.0,
-    "top_rank": 108,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7043,7 +7113,7 @@
     "lead_ro": "Patru turişti care au fost surprinşi de o avalanşă, în Munţii Făgăraş, dar care au reuşit să plece din zonă, se află, marţi seară, în refugiul Viştea Mare, după ce intervenţia salvamontiştilor din Bra…",
     "content_ro": "Patru turişti care au fost surprinşi de o avalanşă, în Munţii Făgăraş, dar care au reuşit să plece din zonă, se află, marţi seară, în refugiul Viştea Mare, după ce intervenţia salvamontiştilor din Braşov pentru a-i recupera a fost oprită, din cauza condiţiilor meteorologice. O nouă intervenţie este programată să înceapă în cursul nopţii, dinspre judeţul Argeş, la aceasta urmând să participe 16 salvamontişti. Acţiunea este estimată să dureze între 18 şi 24 de ore de la plecarea efectivă a echipelor în teren.",
     "importance_score": 28.0,
-    "top_rank": 109,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7089,7 +7159,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 110,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7135,7 +7205,7 @@
       "wiki_en": "Kata'ib Hezbollah"
     },
     "importance_score": 28.0,
-    "top_rank": 111,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7181,7 +7251,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 112,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7227,7 +7297,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 113,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7273,7 +7343,7 @@
       "wiki_en": "HiSky"
     },
     "importance_score": 28.0,
-    "top_rank": 114,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7306,7 +7376,7 @@
     "lead_ro": "Începând de marți este disponibilă aplicația pentru restituirea sumei rovinietelor expirate de 1 octombrie, după operaționalizarea sistemului TollRo, potrivit comunicatului publicat de CNAIR.",
     "content_ro": "Începând de marți este disponibilă aplicația pentru restituirea sumei rovinietelor expirate de 1 octombrie, după operaționalizarea sistemului TollRo, potrivit comunicatului publicat de CNAIR.",
     "importance_score": 28.0,
-    "top_rank": 115,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7351,39 +7421,6 @@
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 28.0,
-    "top_rank": 116,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_0b82329d14",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33586/23099646/1/987145682-1684403090393084-5120300110719251173-n.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Ambasadorul României în Israel a înmânat paşapoarte româneşti pentru doi dintre copiii unei femei cu origini româneşti şi a cărei familie se numără prince cele îndoliate în urma atacului din 7 octombroe 2023",
-        "link": "https://www.news.ro/social/ambasadorul-romaniei-israel-inmanat-pasapoarte-romanesti-doi-dintre-copiii-unei-femei-origini-romanesti-carei-familie-numara-prince-cele-indoliate-urma-atacului-7-octombroe-2023-1922404729192026121823099646"
-      },
-      {
-        "source": "News.ro",
-        "title": "Ambasadorul României în Israel a înmânat paşapoarte româneşti pentru doi dintre copiii unei femei cu origini româneşti şi a cărei familie se numără printre cele îndoliate în urma atacului din 7 octombrie 2023",
-        "link": "https://www.news.ro/social/ambasadorul-romaniei-israel-inmanat-pasapoarte-romanesti-doi-dintre-copiii-unei-femei-origini-romanesti-carei-familie-numara-printre-cele-indoliate-urma-atacului-7-octombrie-2023-1922404729192026121823099646"
-      }
-    ],
-    "published_at": 1798562839,
-    "title_hu": "Ambasadorul României în Israel a înmânat paşapoarte româneşti pentru doi dintre copiii unei femei cu origini româneşti şi a cărei familie se numără prince cele îndoliate în urma atacului din 7 octombroe 2023",
-    "lead_hu": "Ambasadorul României în Israel, Radu Ioanid, a înmânat, marţi, unei femei cu origini româneşti paşapoarte pentru doi dintre copiii ei. Familia Advei se numără printre cele îndoliate în urma atacului t…",
-    "content_hu": "Ambasadorul României în Israel, Radu Ioanid, a înmânat, marţi, unei femei cu origini româneşti paşapoarte pentru doi dintre copiii ei. Familia Advei se numără printre cele îndoliate în urma atacului terorist din 7 octombrie 2023.",
-    "title_ro": "Ambasadorul României în Israel a înmânat paşapoarte româneşti pentru doi dintre copiii unei femei cu origini româneşti şi a cărei familie se numără prince cele îndoliate în urma atacului din 7 octombroe 2023",
-    "lead_ro": "Ambasadorul României în Israel, Radu Ioanid, a înmânat, marţi, unei femei cu origini româneşti paşapoarte pentru doi dintre copiii ei. Familia Advei se numără printre cele îndoliate în urma atacului t…",
-    "content_ro": "Ambasadorul României în Israel, Radu Ioanid, a înmânat, marţi, unei femei cu origini româneşti paşapoarte pentru doi dintre copiii ei. Familia Advei se numără printre cele îndoliate în urma atacului terorist din 7 octombrie 2023.",
     "importance_score": 28.0,
     "top_rank": 117,
     "is_top_hero": false,
@@ -7761,6 +7798,39 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_0b82329d14",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33586/23099646/1/987145682-1684403090393084-5120300110719251173-n.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Ambasadorul României în Israel a înmânat paşapoarte româneşti pentru doi dintre copiii unei femei cu origini româneşti şi a cărei familie se numără prince cele îndoliate în urma atacului din 7 octombroe 2023",
+        "link": "https://www.news.ro/social/ambasadorul-romaniei-israel-inmanat-pasapoarte-romanesti-doi-dintre-copiii-unei-femei-origini-romanesti-carei-familie-numara-prince-cele-indoliate-urma-atacului-7-octombroe-2023-1922404729192026121823099646"
+      },
+      {
+        "source": "News.ro",
+        "title": "Ambasadorul României în Israel a înmânat paşapoarte româneşti pentru doi dintre copiii unei femei cu origini româneşti şi a cărei familie se numără printre cele îndoliate în urma atacului din 7 octombrie 2023",
+        "link": "https://www.news.ro/social/ambasadorul-romaniei-israel-inmanat-pasapoarte-romanesti-doi-dintre-copiii-unei-femei-origini-romanesti-carei-familie-numara-printre-cele-indoliate-urma-atacului-7-octombrie-2023-1922404729192026121823099646"
+      }
+    ],
+    "published_at": 1798562839,
+    "title_hu": "Ambasadorul României în Israel a înmânat paşapoarte româneşti pentru doi dintre copiii unei femei cu origini româneşti şi a cărei familie se numără prince cele îndoliate în urma atacului din 7 octombroe 2023",
+    "lead_hu": "Ambasadorul României în Israel, Radu Ioanid, a înmânat, marţi, unei femei cu origini româneşti paşapoarte pentru doi dintre copiii ei. Familia Advei se numără printre cele îndoliate în urma atacului t…",
+    "content_hu": "Ambasadorul României în Israel, Radu Ioanid, a înmânat, marţi, unei femei cu origini româneşti paşapoarte pentru doi dintre copiii ei. Familia Advei se numără printre cele îndoliate în urma atacului terorist din 7 octombrie 2023.",
+    "title_ro": "Ambasadorul României în Israel a înmânat paşapoarte româneşti pentru doi dintre copiii unei femei cu origini româneşti şi a cărei familie se numără prince cele îndoliate în urma atacului din 7 octombroe 2023",
+    "lead_ro": "Ambasadorul României în Israel, Radu Ioanid, a înmânat, marţi, unei femei cu origini româneşti paşapoarte pentru doi dintre copiii ei. Familia Advei se numără printre cele îndoliate în urma atacului t…",
+    "content_ro": "Ambasadorul României în Israel, Radu Ioanid, a înmânat, marţi, unei femei cu origini româneşti paşapoarte pentru doi dintre copiii ei. Familia Advei se numără printre cele îndoliate în urma atacului terorist din 7 octombrie 2023.",
+    "importance_score": 23.0,
+    "top_rank": 126,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_a6155bb0b1",
     "tags": [
       "bukarest",
@@ -7803,7 +7873,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 126,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7849,7 +7919,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 127,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7882,7 +7952,7 @@
     "lead_ro": "Etapa a 18-a, penultima a turului din Premier League 2026/2027, duce primele patru clasate în deplasări complicate, cu Man. City și Brighton plecate în cursa de urmărire a liderului Arsenal și cu un V…",
     "content_ro": "Etapa a 18-a, penultima a turului din Premier League 2026/2027, duce primele patru clasate în deplasări complicate, cu Man. City și Brighton plecate în cursa de urmărire a liderului Arsenal și cu un Villa - Liverpool în postura de cel mai echilibrat meci al rundei. Ai SuperPariuri, BetBuilder, SuperAvantaj și SuperSub pe etapa de Premier League! Everton - City: \"albaștrii\" vor să mute presiunea pe Arsenal Manchester City e pe 2, cu 34 de puncte, și e neînvinsă de șapte etape. ...",
     "importance_score": 23.0,
-    "top_rank": 128,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7928,7 +7998,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 129,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7974,7 +8044,7 @@
       "wiki_en": "Chamber of Deputies (Romania)"
     },
     "importance_score": 23.0,
-    "top_rank": 130,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8020,7 +8090,7 @@
       "wiki_en": "Danube"
     },
     "importance_score": 23.0,
-    "top_rank": 131,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8050,7 +8120,7 @@
     "lead_hu": "Doi tineri, în vârstă de 18 și 27 de ani, bănuiți că dădeau spargeri în vile din Oradea, au fost arestați preventiv marți, după ce, în a doua zi de Crăciun, au fost prinși în flagrant în timp ce încer...",
     "content_hu": "Doi tineri, în vârstă de 18 și 27 de ani, bănuiți că dădeau spargeri în vile din Oradea, au fost arestați preventiv marți, după ce, în a doua zi de Crăciun, au fost prinși în flagrant în timp ce încercau să dea o nouă lovitură. Polițiștii, care îi filau deja pe cei doi, tras două focuri de avertisment pentru a-i opri.",
     "importance_score": 23.0,
-    "top_rank": 132,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8083,7 +8153,7 @@
     "lead_ro": "Ucraina este pe cale să înregistreze în 2026 cea mai mare creștere a capacității de producție a energiei regenerabile de la începutul invaziei ruse la scară largă, în februarie 2022, în ciuda atacuril…",
     "content_ro": "Ucraina este pe cale să înregistreze în 2026 cea mai mare creștere a capacității de producție a energiei regenerabile de la începutul invaziei ruse la scară largă, în februarie 2022, în ciuda atacurilor repetate asupra infrastructurii energetice.",
     "importance_score": 23.0,
-    "top_rank": 133,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8129,7 +8199,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 134,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8175,7 +8245,7 @@
       "wiki_en": "Havana Club"
     },
     "importance_score": 23.0,
-    "top_rank": 135,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8208,7 +8278,7 @@
     "lead_ro": "Cu 4 puncte câștigate în ultimele două runde din liga a doua engleză de fotbal, Watford FC primește vizita lui Wolves, ocupanta locului 2, în această seară, de la 21.45. Edi Iordănescu recunoaște că „…",
     "content_ro": "Cu 4 puncte câștigate în ultimele două runde din liga a doua engleză de fotbal, Watford FC primește vizita lui Wolves, ocupanta locului 2, în această seară, de la 21.45. Edi Iordănescu recunoaște că „va fi una dintre cele mai dificile provocări de când am sosit aici.”",
     "importance_score": 23.0,
-    "top_rank": 136,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8254,7 +8324,7 @@
       "wiki_en": "Paul Pogba"
     },
     "importance_score": 23.0,
-    "top_rank": 137,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8300,7 +8370,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 138,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8346,7 +8416,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 139,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8379,7 +8449,7 @@
     "lead_ro": "Bărbatul a fost transportat și la Institutul Național de Medicină Legală pentru recoltarea probelor biologice. Poliția Capitalei a anunțat că testele efectuate pentru depistarea consumului de alcool ș…",
     "content_ro": "Bărbatul a fost transportat și la Institutul Național de Medicină Legală pentru recoltarea probelor biologice. Poliția Capitalei a anunțat că testele efectuate pentru depistarea consumului de alcool și de substanțe psihoactive au avut rezultate negative.",
     "importance_score": 23.0,
-    "top_rank": 140,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8425,7 +8495,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 141,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8458,7 +8528,7 @@
     "lead_ro": "Nepoata lui Iuliu Maniu i-a scris lui Ceaușescu și i-a cerut identificarea locului în care fusese înmormântat unchiul său care murise în detenție la închisoarea de la Sighetș și osemintele acestuia. D…",
     "content_ro": "Nepoata lui Iuliu Maniu i-a scris lui Ceaușescu și i-a cerut identificarea locului în care fusese înmormântat unchiul său care murise în detenție la închisoarea de la Sighetș și osemintele acestuia. Deși cererea a fost aprobată, marele om politic nu a fost reînhumat în mormântul pregătit în satul natal pentru că familia nu a avut certitudinea că osemintele prezentate de comuniști îi aparțineau lui Iuliu Maniu.",
     "importance_score": 23.0,
-    "top_rank": 142,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8504,7 +8574,7 @@
       "wiki_en": "Ro Khanna"
     },
     "importance_score": 23.0,
-    "top_rank": 143,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8537,7 +8607,7 @@
     "lead_ro": "Fostul lider mondial Andy Murray (39 de ani) și soția sa, Kim, dețin un hotel de lux în apropiere de Dunblane, care a înregistrat pierderi de peste 700.000 de euro în ultimul an financiar. Andy și Kim…",
     "content_ro": "Fostul lider mondial Andy Murray (39 de ani) și soția sa, Kim, dețin un hotel de lux în apropiere de Dunblane, care a înregistrat pierderi de peste 700.000 de euro în ultimul an financiar. Andy și Kim Murray au luat o decizie riscantă și sentimentală în februarie 2013, atunci când au achiziționat o proprietate în apropiere de Dunblane pentru suma de aproximativ 1,8 milioane de lire sterline – conform unor surse din presa britanică. ...",
     "importance_score": 23.0,
-    "top_rank": 144,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8584,7 +8654,7 @@
       "wiki_en": "Romanian Football Federation"
     },
     "importance_score": 23.0,
-    "top_rank": 145,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8630,7 +8700,7 @@
       "wiki_en": "Carlos Alcaraz"
     },
     "importance_score": 23.0,
-    "top_rank": 146,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8676,7 +8746,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 23.0,
-    "top_rank": 147,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8722,7 +8792,7 @@
       "wiki_en": "Lautaro Martínez"
     },
     "importance_score": 23.0,
-    "top_rank": 148,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8768,7 +8838,7 @@
       "wiki_en": "Leverkusen"
     },
     "importance_score": 23.0,
-    "top_rank": 149,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8814,7 +8884,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 150,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8861,7 +8931,7 @@
       "wiki_en": "Mihai Covaliu"
     },
     "importance_score": 23.0,
-    "top_rank": 151,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8907,7 +8977,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 152,
+    "top_rank": 153,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8953,7 +9023,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 153,
+    "top_rank": 154,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8999,7 +9069,7 @@
       "wiki_en": "Shanghai"
     },
     "importance_score": 23.0,
-    "top_rank": 154,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9045,7 +9115,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 155,
+    "top_rank": 156,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9091,7 +9161,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 156,
+    "top_rank": 157,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9137,7 +9207,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 157,
+    "top_rank": 158,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9183,7 +9253,7 @@
       "wiki_en": "Marco Rubio"
     },
     "importance_score": 23.0,
-    "top_rank": 158,
+    "top_rank": 159,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9229,7 +9299,7 @@
       "wiki_en": "Odorheiu Secuiesc"
     },
     "importance_score": 23.0,
-    "top_rank": 159,
+    "top_rank": 160,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9262,7 +9332,7 @@
     "lead_ro": "„Sunt Melany a lu’ Văsîi lu’ Bădârcă și a lu’ Mariana lu’ Drăgan din Cămărzana, Țara Oașului”. Așa se prezintă Melany Pașca, o tânără de doar 28 de ani, cu studii la universități prestigioase din Mare…",
     "content_ro": "„Sunt Melany a lu’ Văsîi lu’ Bădârcă și a lu’ Mariana lu’ Drăgan din Cămărzana, Țara Oașului”. Așa se prezintă Melany Pașca, o tânără de doar 28 de ani, cu studii la universități prestigioase din Marea Britanie și Franța, doctorandă în Drept la Sorbona și cu p…",
     "importance_score": 20.0,
-    "top_rank": 160,
+    "top_rank": 161,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9308,7 +9378,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 161,
+    "top_rank": 162,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9363,7 +9433,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 20.0,
-    "top_rank": 162,
+    "top_rank": 163,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9409,7 +9479,7 @@
       "wiki_en": "Harvard T.H. Chan School of Public Health"
     },
     "importance_score": 20.0,
-    "top_rank": 163,
+    "top_rank": 164,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9455,7 +9525,7 @@
       "wiki_en": "Julián Quiñones"
     },
     "importance_score": 20.0,
-    "top_rank": 164,
+    "top_rank": 165,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9501,7 +9571,7 @@
       "wiki_en": "Julián Quiñones"
     },
     "importance_score": 20.0,
-    "top_rank": 165,
+    "top_rank": 166,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9547,7 +9617,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 166,
+    "top_rank": 167,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9580,7 +9650,7 @@
     "lead_ro": "Iraklis este foarte aproape să-i găsească înlocuitor lui Walter Mazzarri. După ce negocierile cu Marius Șumudică și cu Rubén Albés - fost la Hermannstadt - au eșuat, echipa greacă s-a înțeles cu Sebas…",
     "content_ro": "Iraklis este foarte aproape să-i găsească înlocuitor lui Walter Mazzarri. După ce negocierile cu Marius Șumudică și cu Rubén Albés - fost la Hermannstadt - au eșuat, echipa greacă s-a înțeles cu Sebastián Méndez (49 de ani). Antrenorul argentinian, liber de contract, a fost „secundul” lui Diego Maradona în 2019-2010 la Gimnasia. ...",
     "importance_score": 20.0,
-    "top_rank": 167,
+    "top_rank": 168,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9626,7 +9696,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 168,
+    "top_rank": 169,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9672,7 +9742,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 169,
+    "top_rank": 170,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9714,7 +9784,7 @@
     "lead_ro": "Programul eMonumente vizează inventarierea și documentarea digitală a cel puțin 20.000 de obiective înscrise în Lista Monumentelor Istorice din România. Licitația lansată de Ministerul Culturii are o valoare estimată de 16,5 milioane de lei, iar ofertele pot fi depuse până la 18 ianuarie 2027.",
     "content_ro": "• **Cel puțin 20.000 de monumente** – Programul eMonumente urmărește inventarierea și documentarea digitală a obiectivelor incluse în Lista Monumentelor Istorice din România.\n\n• **Licitație estimată la 16,5 milioane de lei** – Ministerul Culturii a lansat procedura de achiziție publică pentru proiect.\n\n• **Termenul-limită este 18 ianuarie 2027** – Până la această dată pot fi depuse ofertele.\n\n• **Cofinanțare europeană** – Proiectul beneficiază de sprijin din partea Uniunii Europene, prin programul pentru creștere inteligentă, digitalizare și instrumente financiare 2021–2027.",
     "importance_score": 20.0,
-    "top_rank": 170,
+    "top_rank": 171,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9760,7 +9830,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 171,
+    "top_rank": 172,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9806,7 +9876,7 @@
       "wiki_en": "Michelin"
     },
     "importance_score": 20.0,
-    "top_rank": 172,
+    "top_rank": 173,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9852,7 +9922,7 @@
       "wiki_en": "Cristiano Ronaldo"
     },
     "importance_score": 20.0,
-    "top_rank": 173,
+    "top_rank": 174,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9899,7 +9969,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 20.0,
-    "top_rank": 174,
+    "top_rank": 175,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9946,7 +10016,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 175,
+    "top_rank": 176,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9992,7 +10062,7 @@
       "wiki_en": "Christian Stocker"
     },
     "importance_score": 20.0,
-    "top_rank": 176,
+    "top_rank": 177,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10038,7 +10108,7 @@
       "wiki_en": "Wang Yi (politician)"
     },
     "importance_score": 20.0,
-    "top_rank": 177,
+    "top_rank": 178,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10084,7 +10154,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 178,
+    "top_rank": 179,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10130,7 +10200,7 @@
       "wiki_en": "Lisbon"
     },
     "importance_score": 20.0,
-    "top_rank": 179,
+    "top_rank": 180,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10176,7 +10246,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 20.0,
-    "top_rank": 180,
+    "top_rank": 181,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10223,7 +10293,7 @@
       "wiki_en": "Dolly Parton"
     },
     "importance_score": 20.0,
-    "top_rank": 181,
+    "top_rank": 182,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10269,7 +10339,7 @@
       "wiki_en": "Financial Conduct Authority"
     },
     "importance_score": 20.0,
-    "top_rank": 182,
+    "top_rank": 183,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10315,7 +10385,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 183,
+    "top_rank": 184,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10361,7 +10431,7 @@
       "wiki_en": "Anthony Albanese"
     },
     "importance_score": 20.0,
-    "top_rank": 184,
+    "top_rank": 185,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10394,7 +10464,7 @@
     "lead_ro": "ANM a emis marți un cod galben de ceață ce vizează județele Brăila. Gorj și Vâlcea. Vizibilitatea va scădea sub 200 de metri și izolat sub 50 de metri. În unele zone, condițiile meteorologice favorize…",
     "content_ro": "ANM a emis marți un cod galben de ceață ce vizează județele Brăila. Gorj și Vâlcea. Vizibilitatea va scădea sub 200 de metri și izolat sub 50 de metri. În unele zone, condițiile meteorologice favorizează formarea ghețușului.",
     "importance_score": 20.0,
-    "top_rank": 185,
+    "top_rank": 186,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10440,7 +10510,7 @@
       "wiki_en": "Dave Asprey"
     },
     "importance_score": 20.0,
-    "top_rank": 186,
+    "top_rank": 187,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10482,7 +10552,7 @@
     "lead_ro": "Petrolul s-a scumpit moderat marți, după ce două petroliere au fost lovite în apropiere de Oman, în timp ce traversau Strâmtoarea Ormuz. Cotațiile crescuseră temporar și după atacurile aeriene ordonate de Donald Trump asupra unor obiective militare din Cuba.",
     "content_ro": "• **Cotațiile au urcat marți:** petrolul Brent s-a apreciat cu 41 de cenți, la 90,56 dolari pe baril, iar WTI a câștigat 44 de cenți, ajungând la 80,33 dolari, la ora 01:05 GMT.\n\n• **Brent a încheiat ședința de luni în scădere:** prețul său a coborât cu 65 de cenți, adică 0,7%, până la 90,15 dolari pe baril, după ce în cursul zilei crescuse temporar.\n\n• **Atacurile asupra Cubei au amplificat riscurile geopolitice:** președintele american Donald Trump a ordonat lovituri aeriene asupra unor instalații militare din Havana, iar prețurile petrolului au crescut pentru scurt timp.\n\n• **Două petroliere au fost lovite în Strâmtoarea Ormuz:** incidentele s-au produs în apropiere de Oman. Iranul a anunțat luni că va negocia cu Statele Unite numai dacă sunt ridicate sancțiunile și este încheiată blocada navală americană.\n\n• **Brent s-a scumpit cu peste 48% de la începutul anului:** oferta globală a fost afectată atât de războiul din Iran, cât și de atacurile ucrainene asupra infrastructurii energetice rusești.",
     "importance_score": 20.0,
-    "top_rank": 187,
+    "top_rank": 188,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10532,7 +10602,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 188,
+    "top_rank": 189,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10565,7 +10635,7 @@
     "lead_ro": "Fosta vicepreşedintă a SUA, Kamala Harris, condamnă „din toată inima” „atacurile militare nesăbuite şi ilegale ale lui Trump asupra Havanei”, relatează BBC.",
     "content_ro": "Fosta vicepreşedintă a SUA, Kamala Harris, condamnă „din toată inima” „atacurile militare nesăbuite şi ilegale ale lui Trump asupra Havanei”, relatează BBC.",
     "importance_score": 20.0,
-    "top_rank": 189,
+    "top_rank": 190,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -26898,7 +26968,7 @@
       "wiki_en": ""
     },
     "importance_score": 110.0,
-    "top_rank": 190,
+    "top_rank": 191,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -26992,76 +27062,6 @@
       "wiki_en": "Parliament of Romania"
     },
     "importance_score": 108.0,
-    "top_rank": 191,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_7c24b1778e",
-    "tags": [
-      "george-simion",
-      "aur",
-      "parlament",
-      "adrian-solomon"
-    ],
-    "fingerprint": "fd53d167c2924f85f14dfd343156abe6",
-    "synth_links": [
-      "https://adevarul.ro/politica/v-ati-ingrasat-ca-un-porc-si-nu-v-au-taiat-2582523.html",
-      "https://hotnews.ro/derapaj-al-lui-george-simion-in-parlament-liderul-aur-catre-solomon-v-ati-ingrasat-ca-un-porc-si-de-craciun-vad-ca-nu-v-am-taiat-replica-deputatului-psd-2444707",
-      "https://maszol.ro/belfold/Ugy-meghizott-mint-egy-diszno-nem-vagtuk-le-karacsonyra-igy-sertegette-kepviselotarsat-George-Simion-a-parlamentben",
-      "https://stirileprotv.ro/stiri/politic/parlamentarii-au-facut-circ-in-ultima-sedinta-a-anului-simion-catre-un-deputat-psd-v-ati-ingrasat-ca-un-porc-in-parlament.html",
-      "https://www.digi24.ro/stiri/actualitate/politica/simion-derapaj-in-parlament-v-ati-ingrasat-ca-un-porc-si-de-craciun-vad-ca-nu-v-am-taiat-replica-lui-solomon-vizat-de-atac-4098719",
-      "https://www.news.ro/politic-intern/derapaj-verbal-a-liderului-aur-george-simion-in-plenul-camerei-deputatilor-mesaj-catre-un-deputat-psd-v-ati-ingrasat-ca-un-porc-in-parlamentul-asta-si-de-craciun-vad-ca-nu-v-am-taiat-1922403729392026121723099365"
-    ],
-    "category": "Politika",
-    "image": "https://stirileprotv.ro/img/2026/10/20/121134/george-simion-agerpres-19692715.jpg?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&w=1280",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 6,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "Derapaj al lui George Simion în Parlament. Liderul AUR, către Solomon: „V-aţi îngrăşat ca un porc. Și de Crăciun văd că nu v-am tăiat”. Replica deputatului PSD",
-        "link": "https://hotnews.ro/derapaj-al-lui-george-simion-in-parlament-liderul-aur-catre-solomon-v-ati-ingrasat-ca-un-porc-si-de-craciun-vad-ca-nu-v-am-taiat-replica-deputatului-psd-2444707"
-      },
-      {
-        "source": "Adevărul",
-        "title": "„V-ați îngrășat ca un porc și nu v-au tăiat”. George Simion, derapaj la adresa unui deputat PSD, în plenul Camerei Deputaților",
-        "link": "https://adevarul.ro/politica/v-ati-ingrasat-ca-un-porc-si-nu-v-au-taiat-2582523.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Simion, derapaj în Parlament: „V-aţi îngrăşat ca un porc și de Crăciun văd că nu v-am tăiat\". Replica lui Solomon, vizat de atac",
-        "link": "https://www.digi24.ro/stiri/actualitate/politica/simion-derapaj-in-parlament-v-ati-ingrasat-ca-un-porc-si-de-craciun-vad-ca-nu-v-am-taiat-replica-lui-solomon-vizat-de-atac-4098719"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Parlamentarii au făcut circ în ultima ședință a anului. Simion, către un deputat PSD: V-ați îngrășat ca un porc în Parlament",
-        "link": "https://stirileprotv.ro/stiri/politic/parlamentarii-au-facut-circ-in-ultima-sedinta-a-anului-simion-catre-un-deputat-psd-v-ati-ingrasat-ca-un-porc-in-parlament.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Derapaj verbal a liderului AUR, George Simion, în plenul Camerei Deputaţilor. Mesaj către un deputat PSD: V-aţi îngrăşat ca un porc în Parlamentul ăsta. Şi de Crăciun văd că nu v-am tăiat!",
-        "link": "https://www.news.ro/politic-intern/derapaj-verbal-a-liderului-aur-george-simion-in-plenul-camerei-deputatilor-mesaj-catre-un-deputat-psd-v-ati-ingrasat-ca-un-porc-in-parlamentul-asta-si-de-craciun-vad-ca-nu-v-am-taiat-1922403729392026121723099365"
-      },
-      {
-        "source": "Maszol",
-        "title": "„Úgy meghízott, mint egy disznó”, „nem vágtuk le karácsonyra” – így sértegette képviselőtársát George Simion a parlamentben",
-        "link": "https://maszol.ro/belfold/Ugy-meghizott-mint-egy-diszno-nem-vagtuk-le-karacsonyra-igy-sertegette-kepviselotarsat-George-Simion-a-parlamentben"
-      }
-    ],
-    "published_at": 1798558659,
-    "title_hu": "Személyeskedő kijelentésekkel illette Adrian Solomont George Simion",
-    "lead_hu": "George Simion, az AUR elnöke a képviselőház idei utolsó plenáris ülésén sértő megjegyzéseket tett Adrian Solomon PSD-s képviselőre. A szóváltás az alternatív személyszállítás szabályozásáról szóló javaslat vitájában alakult ki.",
-    "content_hu": "• **A vita témája:** A képviselők az alternatív személyszállítási szolgáltatások működését szabályozó tervezetről tárgyaltak. Simion azt vetette a döntéshozók szemére, hogy nem veszik figyelembe a romániai sofőrök érdekeit, majd személyeskedő hangnemre váltott.\n\n• **Simion megjegyzése:** Az AUR vezetője Adrian Solomont a parlamenti vita közben egy disznóhoz hasonlította, és karácsonyi utalással is sértegette.\n\n• **Solomon válasza:** A PSD képviselője ironikusan azt mondta, hogy ilyen teljesítményre képes Románia jövőbeli elnöke. Solomon válaszában Simion nevét tévesen Eugenként említette.\n\n• **Az ülés és a javaslat:** Sorin Grindeanu ülésvezető a hangnem betartására intette Simiont, majd válaszlehetőséget adott Solomonnak. A képviselőház döntéshozó fórumként elfogadta a fuvarmegosztás szabályait módosító tervezetet.",
-    "title_ro": "George Simion l-a insultat pe Adrian Solomon în plenul Parlamentului",
-    "lead_ro": "George Simion, liderul AUR, a făcut remarci jignitoare la adresa deputatului PSD Adrian Solomon în ultima ședință plenară a Camerei Deputaților din acest an. Schimbul de replici a avut loc în timpul dezbaterii unui proiect privind reglementarea serviciilor de transport alternativ.",
-    "content_ro": "• **Tema dezbaterii:** Deputații au discutat un proiect care reglementează activitatea serviciilor de transport alternativ. Simion i-a acuzat pe decidenți că ignoră interesele șoferilor din România, apoi a trecut la atacuri personale.\n\n• **Remarca lui Simion:** În timpul dezbaterii, liderul AUR l-a comparat pe Adrian Solomon cu un porc și a făcut o aluzie jignitoare la Crăciun.\n\n• **Replica lui Solomon:** Deputatul PSD a afirmat ironic că acesta este nivelul viitorului președinte al României. În răspuns, Solomon i-a pronunțat greșit prenumele lui Simion, spunând Eugen în loc de George.\n\n• **Ședința și proiectul:** Sorin Grindeanu, care conducea ședința, i-a cerut lui Simion să-și controleze tonul și i-a oferit apoi cuvântul lui Solomon. Camera Deputaților a adoptat proiectul privind modificarea regulilor pentru serviciile de transport prin aplicații.",
-    "kep_kereses": {
-      "wiki": "George Simion",
-      "wiki_en": "George Simion"
-    },
-    "importance_score": 63.0,
     "top_rank": 192,
     "is_top_hero": false,
     "is_top_list": true
