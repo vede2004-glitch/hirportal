@@ -2185,11 +2185,6 @@
     "title_hu": "Adatvédelmi incidens érte az IBUSZ informatikai rendszerét",
     "lead_hu": "December 24-én külső támadók jutottak be az IBUSZ ügyviteli rendszerébe. A vizsgálat eddigi eredménye szerint egy szűk ügyfélkör online befizetéseihez tartozó e-mail-címek kerültek illetéktelenekhez, bankkártyaszámokat nem találtak az érintett fájlokban.",
     "content_hu": "• **A támadás időpontja** Az IBUSZ informatikai rendszerét december 24-én érte külső támadás; az elkövetők jogosulatlanul fértek hozzá az utazási megrendelésekhez kapcsolódó adatokat is tartalmazó adatbázishoz.\n\n• **Az érintett adatok köre** A jelenlegi vizsgálat szerint egy kisebb ügyfélcsoport korábbi online befizetéseihez kapcsolódó e-mail-címek kerültek illetéktelen kézbe. Más személyes adatok eltulajdonítására egyelőre nem találtak bizonyítékot, az azonosított fájlokban pedig nem voltak bankkártyaszámok.\n\n• **A honlap és a helyreállítás** A vállalat elővigyázatosságból átmenetileg leállította weboldalát, informatikai szakemberei pedig az incidens feltárásán és a biztonságos működés helyreállításán dolgoznak.\n\n• **Figyelmeztetés az ügyfeleknek** Az IBUSZ azt javasolja, hogy az ügyfelek legyenek óvatosak az olyan megkeresésekkel, amelyek újabb befizetést kérnek, vagy visszatérítést és kártérítést ígérnek. Kétség esetén korábbról ismert, hivatalos elérhetőségen ellenőrizzék az üzenet valódiságát.",
-    "kep_kereses": {
-      "wiki": "IBUSZ",
-      "wiki_en": "",
-      "probak": 2
-    },
     "importance_score": 65.0,
     "top_rank": 21,
     "is_top_hero": false,
@@ -2318,67 +2313,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_20b69cecf4",
-    "tags": [
-      "minimalber",
-      "garantalt-berminimum",
-      "berek",
-      "adojovairas"
-    ],
-    "fingerprint": "da269040e0393daaf03bf09e6eff4138",
-    "synth_links": [
-      "https://hvg.hu/gazdasag/20261228_minimalber-kozlony-garantalt-berminimum-oraber",
-      "https://index.hu/gazdasag/2026/12/28/oraber-minimalber-garantalt-berminimum-fizetes/",
-      "https://www.portfolio.hu/gazdasag/20261228/megjelent-a-szabaly-itt-van-minden-a-2027-es-minimalberrol-es-garantalt-berminimumrol-886013",
-      "https://www.szon.hu/helyi-kozelet/2026/12/minimalber-2027-garantalt-berminimum-jogszabaly?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/minimalber-2027-garantalt-berminimum-rendelet-dolgozok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/w/o/r/worker-dolgozo-munkas-637901.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "HVG - Gazdaság",
-        "title": "Januártól 1995 forint a legkisebb órabér",
-        "link": "https://hvg.hu/gazdasag/20261228_minimalber-kozlony-garantalt-berminimum-oraber"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Mutatjuk, pontosan mennyi lesz a legalacsonyabb fizetés 2027-ben",
-        "link": "https://index.hu/gazdasag/2026/12/28/oraber-minimalber-garantalt-berminimum-fizetes/"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Megjelent a szabály: itt van minden a 2027-es minimálbérről és garantált bérminimumról",
-        "link": "https://www.portfolio.hu/gazdasag/20261228/megjelent-a-szabaly-itt-van-minden-a-2027-es-minimalberrol-es-garantalt-berminimumrol-886013"
-      },
-      {
-        "source": "SZON (Szabolcs)",
-        "title": "Január 1-jétől lép életbe a változás: mutatjuk mennyi lesz minimálbér és a garantált bérminimum összege!",
-        "link": "https://www.szon.hu/helyi-kozelet/2026/12/minimalber-2027-garantalt-berminimum-jogszabaly?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Világgazdaság",
-        "title": "Minimálbér 2027: hivatalos, megjelent a rendelet az év végén – ennyi pénzt vihetnek haza a magyar dolgozók januártól",
-        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/minimalber-2027-garantalt-berminimum-rendelet-dolgozok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798536000,
-    "title_hu": "347 ezer forint lesz a minimálbér 2027-ben",
-    "lead_hu": "A 2027. január 1-jétől érvényes összegeket a december 28-án kihirdetett kormányrendelet rögzíti: a minimálbér bruttó 347 ezer, a garantált bérminimum 396 ezer forintra emelkedik. A növekedés rendre 7,5, illetve 6,1 százalékos; az alacsonyabb keresetűeket adójóváírás is érinti.",
-    "content_hu": "• **2027. január 1-jétől** A teljes munkaidős minimálbér havi bruttó összege 347 000 forint lesz; ez heti 79 780, napi 15 960, óránként pedig 1995 forintnak felel meg. Az emelés mértéke 7,5 százalék.\n\n• **Garantált bérminimum** A legalább középfokú végzettséget vagy szakképzettséget megkövetelő munkakörökben havi bruttó 396 000 forint jár, 6,1 százalékos emelés után. A heti összeg 91 040, a napi 18 210, az órabér 2276 forint lesz.\n\n• **A rendelet és az alkalmazás** A 818/2026. (XII. 28.) kormányrendelet a Magyar Közlöny 205. számában jelent meg. Az új tételeket először a 2027 januárjára járó munkabérek megállapításakor kell figyelembe venni; eltérő munkaidő esetén arányosan kell számolni. Teljesítménybérezésnél is a 347 000, illetve 396 000 forintos havi minimum érvényes, ha a dolgozó teljesíti az előírt követelményeket és a teljes munkaidőt.\n\n• **Adójóváírás** Az alacsonyabb keresetűeknél az intézkedés a minimálbér utáni személyi jövedelemadó tényleges kulcsát 15-ről 9 százalékra mérsékli. A kedvezmény a bruttó kereset növekedésével fokozatosan csökken, havi 694 000 forintos bérnél pedig megszűnik.\n\n• **Eltérés a korábbi tervtől** A 2024-es hároméves bérmegállapodás 2027-re 374 600 forintos minimálbérrel számolt, ami 27 600 forinttal haladja meg a most kihirdetett összeget. A munkáltatók a gazdasági teljesítmény gyengülésére hivatkozva már korábban jelezték, hogy nem tartják megvalósíthatónak a kétszámjegyű emelést.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 63.0,
-    "top_rank": 24,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_771b70cfe1",
     "tags": [
       "idojaras",
@@ -2441,7 +2375,7 @@
       "wiki_en": ""
     },
     "importance_score": 63.0,
-    "top_rank": 25,
+    "top_rank": 24,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2520,63 +2454,7 @@
       "wiki_en": ""
     },
     "importance_score": 63.0,
-    "top_rank": 26,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_bd329e88a1",
-    "tags": [
-      "gattyan-gyorgy",
-      "docler",
-      "livejasmin",
-      "adougy",
-      "nyomozas"
-    ],
-    "fingerprint": "882493102253f6f002383f7de2666601",
-    "synth_links": [
-      "https://hvg.hu/gazdasag/20261229_gattyan-gyorgy-docler-livejasmin-nyomozas-adocsalas-nav-tiszolczi-lajos-megoldas-mozgalom",
-      "https://telex.hu/gazdasag/2026/12/29/legfobb-ugyeszseg-adocsalas-ugy-nyomozas-ujrainditas-gattyan-gyorgy",
-      "https://www.portfolio.hu/gazdasag/20261229/ujraindul-a-nyomozas-gattyan-gyorgy-cegcsoportjanak-adougyeben-886089",
-      "https://www.vg.hu/kozelet/2026/12/gattyan-gyorgy-ujra-elovettek-a-milliardos-adougyet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Politika",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7b8731c9-4be0-4544-b121-c5bc6179fbf3.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Újraindította a nyomozást a Legfőbb Ügyészség Gattyán György cégének adócsalási ügyében",
-        "link": "https://telex.hu/gazdasag/2026/12/29/legfobb-ugyeszseg-adocsalas-ugy-nyomozas-ujrainditas-gattyan-gyorgy"
-      },
-      {
-        "source": "HVG - Gazdaság",
-        "title": "A Legfőbb Ügyészség újraindította a nyomozást a Gattyán György elleni adóügyben",
-        "link": "https://hvg.hu/gazdasag/20261229_gattyan-gyorgy-docler-livejasmin-nyomozas-adocsalas-nav-tiszolczi-lajos-megoldas-mozgalom"
-      },
-      {
-        "source": "Világgazdaság",
-        "title": "Fordulat: újra elővették az egyik leggazdagabb magyar milliárdos adóügyét – nyomoznak Gattyán György üzleti érdekeltségei miatt",
-        "link": "https://www.vg.hu/kozelet/2026/12/gattyan-gyorgy-ujra-elovettek-a-milliardos-adougyet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Újraindul a nyomozás Gattyán György cégcsoportjának adóügyében",
-        "link": "https://www.portfolio.hu/gazdasag/20261229/ujraindul-a-nyomozas-gattyan-gyorgy-cegcsoportjanak-adougyeben-886089"
-      }
-    ],
-    "published_at": 1798546610,
-    "title_hu": "Folytatódik a nyomozás Gattyán György üzleti érdekeltségeinek adóügyében",
-    "lead_hu": "A Legfőbb Ügyészség érvénytelenítette a Gattyán György érdekeltségeihez kötődő ügy nyomozását lezáró döntést, és elrendelte az eljárás folytatását. A vizsgálat irányítását a Csongrád-Csanád Vármegyei Főügyészségre bízták, mert a tényállás feltárását nem tartották elégségesnek.",
-    "content_hu": "• **Folytatódik az eljárás** A Legfőbb Ügyészség hatályon kívül helyezte a nyomozást megszüntető korábbi határozatot, és a további vizsgálat irányítására a Csongrád-Csanád Vármegyei Főügyészséget jelölte ki.\n\n• **A 2024-es lezárás** A NAV 2024-ben fejezte be a nyomozást. A Legfőbb Ügyészség indoklása szerint az ügy körülményeit korábban nem tárták fel kellő alapossággal.\n\n• **A vizsgálat tárgya** Az ügy a LiveJasmin platform mögött álló Docler-cégcsoporthoz kapcsolódik; a NAV azt vizsgálta, hogy a portugáliai adózási konstrukcióval elkerültek-e magyarországi áfafizetést.\n\n• **A vitatott összeg** Tiszolczi Lajos volt NAV-nyomozó 19,4 milliárd forint be nem fizetett adóról beszélt. Egy 2016-os bírósági döntés egy korábbi NAV-határozatot helyezett hatályon kívül; az akkori adó- és bírságkövetelést 50–60 milliárd forintra tették.\n\n• **Politikai nyomásra vonatkozó állítás** Tiszolczi korábban azt állította, hogy politikai beavatkozás vezetett a nyomozás lezárásához, és ezt Gattyán György politikai szerepvállalásával, valamint a Megoldás Mozgalommal hozta összefüggésbe. A NAV és az ügyészség tagadta a politikai beavatkozást.",
-    "kep_kereses": {
-      "wiki": "Gattyán György",
-      "wiki_en": "György Gattyán"
-    },
-    "importance_score": 60.0,
-    "top_rank": 27,
+    "top_rank": 25,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2640,7 +2518,7 @@
     "lead_hu": "A Galatasaray hétfőn, zárt kapuk mögött folytatta és megnyerte a Fenerbahçe elleni Török Kupa-döntőt. Juhász Dorka 13 percet játszott, öt lepattanót szerzett és két gólpasszt adott.",
     "content_hu": "• **A harmadik negyedben szakadt félbe a döntő:** Vasárnap, 1 perc 42 másodperccel a játékrész vége előtt a Galatasaray 42–35-re vezetett, amikor szurkolói rendbontás miatt leállították a mérkőzést.\n\n• **Tárgyak és pirotechnikai eszközök kerültek a pályára:** A nézőtérről dobált tárgyak és görögtüzek miatt a parketta is megsérült, a rendőrség pedig kiürítette a lelátót.\n\n• **Hétfőn, zárt kapuk mögött folytatták a finálét:** A találkozó egy másik isztambuli helyszínen, a Galatasaray 42–35-ös előnyéről ment tovább.\n\n• **Juhász Dorka öt lepattanóval és két gólpasszal segítette csapatát:** A magyar kosárlabdázó 13 percet töltött a pályán, pontot nem szerzett.\n\n• **A Galatasaray 2014 óta először hódította el a kupát:** A csapat az azóta eltelt időszakban harmadszor jutott be a döntőbe.",
     "importance_score": 60.0,
-    "top_rank": 28,
+    "top_rank": 26,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2702,7 +2580,68 @@
       "wiki_en": "Fidesz"
     },
     "importance_score": 58.0,
-    "top_rank": 29,
+    "top_rank": 27,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_20b69cecf4",
+    "tags": [
+      "minimalber",
+      "garantalt-berminimum",
+      "berek",
+      "adojovairas"
+    ],
+    "fingerprint": "da269040e0393daaf03bf09e6eff4138",
+    "synth_links": [
+      "https://hvg.hu/gazdasag/20261228_minimalber-kozlony-garantalt-berminimum-oraber",
+      "https://index.hu/gazdasag/2026/12/28/oraber-minimalber-garantalt-berminimum-fizetes/",
+      "https://www.portfolio.hu/gazdasag/20261228/megjelent-a-szabaly-itt-van-minden-a-2027-es-minimalberrol-es-garantalt-berminimumrol-886013",
+      "https://www.szon.hu/helyi-kozelet/2026/12/minimalber-2027-garantalt-berminimum-jogszabaly?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/minimalber-2027-garantalt-berminimum-rendelet-dolgozok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-xl/w/o/r/worker-dolgozo-munkas-637901.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 5,
+    "sources": [
+      {
+        "source": "HVG - Gazdaság",
+        "title": "Januártól 1995 forint a legkisebb órabér",
+        "link": "https://hvg.hu/gazdasag/20261228_minimalber-kozlony-garantalt-berminimum-oraber"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Mutatjuk, pontosan mennyi lesz a legalacsonyabb fizetés 2027-ben",
+        "link": "https://index.hu/gazdasag/2026/12/28/oraber-minimalber-garantalt-berminimum-fizetes/"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Megjelent a szabály: itt van minden a 2027-es minimálbérről és garantált bérminimumról",
+        "link": "https://www.portfolio.hu/gazdasag/20261228/megjelent-a-szabaly-itt-van-minden-a-2027-es-minimalberrol-es-garantalt-berminimumrol-886013"
+      },
+      {
+        "source": "SZON (Szabolcs)",
+        "title": "Január 1-jétől lép életbe a változás: mutatjuk mennyi lesz minimálbér és a garantált bérminimum összege!",
+        "link": "https://www.szon.hu/helyi-kozelet/2026/12/minimalber-2027-garantalt-berminimum-jogszabaly?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Világgazdaság",
+        "title": "Minimálbér 2027: hivatalos, megjelent a rendelet az év végén – ennyi pénzt vihetnek haza a magyar dolgozók januártól",
+        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/minimalber-2027-garantalt-berminimum-rendelet-dolgozok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798536000,
+    "title_hu": "347 ezer forint lesz a minimálbér 2027-ben",
+    "lead_hu": "A 2027. január 1-jétől érvényes összegeket a december 28-án kihirdetett kormányrendelet rögzíti: a minimálbér bruttó 347 ezer, a garantált bérminimum 396 ezer forintra emelkedik. A növekedés rendre 7,5, illetve 6,1 százalékos; az alacsonyabb keresetűeket adójóváírás is érinti.",
+    "content_hu": "• **2027. január 1-jétől** A teljes munkaidős minimálbér havi bruttó összege 347 000 forint lesz; ez heti 79 780, napi 15 960, óránként pedig 1995 forintnak felel meg. Az emelés mértéke 7,5 százalék.\n\n• **Garantált bérminimum** A legalább középfokú végzettséget vagy szakképzettséget megkövetelő munkakörökben havi bruttó 396 000 forint jár, 6,1 százalékos emelés után. A heti összeg 91 040, a napi 18 210, az órabér 2276 forint lesz.\n\n• **A rendelet és az alkalmazás** A 818/2026. (XII. 28.) kormányrendelet a Magyar Közlöny 205. számában jelent meg. Az új tételeket először a 2027 januárjára járó munkabérek megállapításakor kell figyelembe venni; eltérő munkaidő esetén arányosan kell számolni. Teljesítménybérezésnél is a 347 000, illetve 396 000 forintos havi minimum érvényes, ha a dolgozó teljesíti az előírt követelményeket és a teljes munkaidőt.\n\n• **Adójóváírás** Az alacsonyabb keresetűeknél az intézkedés a minimálbér utáni személyi jövedelemadó tényleges kulcsát 15-ről 9 százalékra mérsékli. A kedvezmény a bruttó kereset növekedésével fokozatosan csökken, havi 694 000 forintos bérnél pedig megszűnik.\n\n• **Eltérés a korábbi tervtől** A 2024-es hároméves bérmegállapodás 2027-re 374 600 forintos minimálbérrel számolt, ami 27 600 forinttal haladja meg a most kihirdetett összeget. A munkáltatók a gazdasági teljesítmény gyengülésére hivatkozva már korábban jelezték, hogy nem tartják megvalósíthatónak a kétszámjegyű emelést.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 58.0,
+    "top_rank": 28,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2753,7 +2692,7 @@
     "lead_hu": "Az új Harry Potter-sorozat első epizódját három nap alatt 46,8 millióan nézték meg világszerte, a második részt pedig 43,1 millióan. A premier új nézettségi csúcsot állított fel az HBO-nál.",
     "content_hu": "• **46,8 millió néző** Az első epizód három nap alatt elért nézettsége új rekordot jelentett az HBO-nál.\n\n• **A második rész is sok nézőt vonzott** A bemutatót követő első három napban 43,1 millióan látták.\n\n• **Meglelték a korábbi csúcsot** A Sárkányok háza 2022-es, 28,8 milliós nézettségét 18 millióval haladta meg az új rekord.\n\n• **Karácsonykor debütált** Az első két epizód december 25-én vált elérhetővé; Magyarországon reggel 9 órától lehetett megnézni.\n\n• **Január 3-án érkezik a folytatás** A nyolcrészes évad harmadik epizódja ezen a napon jelenik meg, a további részek hetente követik.\n\n• **Újabb rekord a sorozat előzetesénél** A márciusban közzétett első trailert 48 óra alatt 277 millió alkalommal nézték meg.",
     "importance_score": 55.0,
-    "top_rank": 30,
+    "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2808,7 +2747,7 @@
       "wiki_en": ""
     },
     "importance_score": 55.0,
-    "top_rank": 31,
+    "top_rank": 30,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2875,57 +2814,7 @@
       "wiki_en": ""
     },
     "importance_score": 53.0,
-    "top_rank": 32,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_5011d6b7cc",
-    "tags": [
-      "robert-fico",
-      "szlovakia",
-      "oroszorszag",
-      "energia"
-    ],
-    "fingerprint": "cf3ada557f39638ee887db0f70491c2d",
-    "synth_links": [
-      "https://telex.hu/kulfold/2026/12/28/fico-moszkvai-latogatas-eu-tajekoztatas",
-      "https://www.vadhajtasok.hu/2026/12/29/fico-szlovakia-hiteles-akar-maradni-fuggetlen-kulpolitikat-folytat",
-      "https://www.vg.hu/kozelet/2026/12/robert-fico-kuba-egyesult-allamok-eu-allasfoglalas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.vg.hu/kozelet/2026/12/robert-fico-vlagyimi-putyin-targyalas-moszva-europa?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261228/1798483087-temp-4c59s2rmmo5q2ccpkha_cimlap-normal.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Világgazdaság",
-        "title": "Robert Fico előre szólt, hogy Putyinhoz megy – dermesztő jóslattal tért vissza Moszkvából a szlovák kormányfő: 2027-ben nagy energiaválság lesz",
-        "link": "https://www.vg.hu/kozelet/2026/12/robert-fico-vlagyimi-putyin-targyalas-moszva-europa?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Fico Szlovákia érdekeiért harcol, ezért ment Putyinhoz, igaz a kormánykoalíció nem hatalmazta fel erre",
-        "link": "https://telex.hu/kulfold/2026/12/28/fico-moszkvai-latogatas-eu-tajekoztatas"
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "Fico: Szlovákia hiteles akar maradni, független külpolitikát folytat",
-        "link": "https://www.vadhajtasok.hu/2026/12/29/fico-szlovakia-hiteles-akar-maradni-fuggetlen-kulpolitikat-folytat"
-      }
-    ],
-    "published_at": 1798546731,
-    "title_hu": "Fico a Putyinnal folytatott egyeztetésen az energiaellátás alternatíváiról is beszélt",
-    "lead_hu": "Robert Fico szlovák miniszterelnök hétfőn Moszkvában tárgyalt Vlagyimir Putyin orosz elnökkel. A megbeszélésen az ukrajnai háború mellett az orosz gáz- és olajszállítások lehetséges jogszerű alternatívái is szóba kerültek; Fico az import megszüntetésétől 2027-re energiaválságot vár.",
-    "content_hu": "• **Moszkvai egyeztetés** Fico előzetesen tájékoztatta António Costát, az Európai Tanács elnökét és Ursula von der Leyent, az Európai Bizottság vezetőjét arról, hogy Putyinnal találkozik.\n\n• **A háború lezárása** A szlovák kormányfő szerint Putyinnak és Volodimir Zelenszkijnek személyesen kellene tárgyalnia a békéről, amelyhez jelentős engedményekre lehet szükség.\n\n• **Önálló külpolitika** Fico azt mondta, Szlovákia a saját érdekeit képviseli, és nem csatlakozik az Ukrajnának szánt uniós kölcsönhöz. A nem katonai támogatás folytatását ugyanakkor pártolja.\n\n• **Energiaellátási lehetőségek** Putyinnal arról is egyeztetett, milyen jogszerű megoldások válthatják fel az orosz gáz- és olajszállításokat. Szlovákia bíróságon támadta meg az orosz energiahordozók behozatalának kivezetését célzó REPowerEU-döntést; Fico az import leállítását 2027-re energiaválsággal és drágulással kapcsolta össze.",
-    "kep_kereses": {
-      "wiki": "Robert Fico",
-      "wiki_en": "Robert Fico"
-    },
-    "importance_score": 50.0,
-    "top_rank": 33,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2986,7 +2875,7 @@
       "wiki_en": "Ursula von der Leyen"
     },
     "importance_score": 50.0,
-    "top_rank": 34,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3041,7 +2930,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 35,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3076,7 +2965,7 @@
     "lead_hu": "Eséssel indult a hét az amerikai tőzsdéken, kedd reggelre azonban javult a hangulat, miután Kuba egyelőre nem vágott vissza a hétfői amerikai légicsapásokra. A chiprészvények vezetésével emelkedtek re…",
     "content_hu": "Eséssel indult a hét az amerikai tőzsdéken, kedd reggelre azonban javult a hangulat, miután Kuba egyelőre nem vágott vissza a hétfői amerikai légicsapásokra. A chiprészvények vezetésével emelkedtek reggel az ázsiai tőzsdék, Európában pedig enyhe emelkedéssel telik a kereskedés, a magyar tőzsde erősen teljesít, az OTP ismét 40 000 forint fölé emelkedett, a Telekom pedig november után először ért el új történelmi csúcsot.",
     "importance_score": 45.0,
-    "top_rank": 36,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3125,7 +3014,7 @@
       "wiki_en": "Somogy County"
     },
     "importance_score": 45.0,
-    "top_rank": 37,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3175,7 +3064,7 @@
       "wiki_en": "Hungarian National Police"
     },
     "importance_score": 45.0,
-    "top_rank": 38,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3226,6 +3115,111 @@
     "lead_hu": "A kormány 117,3 milliárd forintot csoportosított át a befizetett kiegészítő bányajáradék és a kapcsolódó kamatok visszatérítésére. A lépés az Európai Unió Bíróságának 2026. január 22-i ítéletét követi, amely jogsértőnek minősítette a járulék szabályozását.",
     "content_hu": "• **117,3 milliárd forint azonnali átcsoportosítása** A hétfői Magyar Közlönyben megjelent kormányhatározat a költségvetésen belül különítette el az összeget a kiegészítő bányajáradék visszafizetésére.\n\n• **Uniós jogsértés miatt jár vissza a befizetés** Az Európai Unió Bírósága szerint az építőanyagok értékesítéséhez kötött szabályozás hátrányosan érintette a külföldi piaci szereplőket, és korlátozta a letelepedés szabadságát. Az ítélet nyomán az államnak vissza kell térítenie a járulékot befizetők pénzét.\n\n• **A kamatokat is rendezni kell** A visszafizetés a befizetett járulék mellett az ahhoz kapcsolódó kamatokra, köztük a késedelmi kamatra is kiterjed.\n\n• **A 2026-os költségvetésben biztosították a fedezetet** A költségvetést módosító törvény tartalmazza a 117,3 milliárd forintot, a kifizetésekhez pedig külön jogcímcsoportot hoztak létre.\n\n• **A KDNP korábban bírálta a visszafizetést** A párt kifogásolta, hogy a kifizetések a német Heidelberg- és Schwenk-csoporthoz, valamint a francia Lafarge- és Colas-csoporthoz kerülhetnek.",
     "importance_score": 45.0,
+    "top_rank": 37,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_5011d6b7cc",
+    "tags": [
+      "robert-fico",
+      "szlovakia",
+      "oroszorszag",
+      "energia"
+    ],
+    "fingerprint": "cf3ada557f39638ee887db0f70491c2d",
+    "synth_links": [
+      "https://telex.hu/kulfold/2026/12/28/fico-moszkvai-latogatas-eu-tajekoztatas",
+      "https://www.vadhajtasok.hu/2026/12/29/fico-szlovakia-hiteles-akar-maradni-fuggetlen-kulpolitikat-folytat",
+      "https://www.vg.hu/kozelet/2026/12/robert-fico-kuba-egyesult-allamok-eu-allasfoglalas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.vg.hu/kozelet/2026/12/robert-fico-vlagyimi-putyin-targyalas-moszva-europa?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Politika",
+    "image": "https://assets.telex.hu/images/20261228/1798483087-temp-4c59s2rmmo5q2ccpkha_cimlap-normal.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Világgazdaság",
+        "title": "Robert Fico előre szólt, hogy Putyinhoz megy – dermesztő jóslattal tért vissza Moszkvából a szlovák kormányfő: 2027-ben nagy energiaválság lesz",
+        "link": "https://www.vg.hu/kozelet/2026/12/robert-fico-vlagyimi-putyin-targyalas-moszva-europa?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Fico Szlovákia érdekeiért harcol, ezért ment Putyinhoz, igaz a kormánykoalíció nem hatalmazta fel erre",
+        "link": "https://telex.hu/kulfold/2026/12/28/fico-moszkvai-latogatas-eu-tajekoztatas"
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Fico: Szlovákia hiteles akar maradni, független külpolitikát folytat",
+        "link": "https://www.vadhajtasok.hu/2026/12/29/fico-szlovakia-hiteles-akar-maradni-fuggetlen-kulpolitikat-folytat"
+      }
+    ],
+    "published_at": 1798546731,
+    "title_hu": "Fico a Putyinnal folytatott egyeztetésen az energiaellátás alternatíváiról is beszélt",
+    "lead_hu": "Robert Fico szlovák miniszterelnök hétfőn Moszkvában tárgyalt Vlagyimir Putyin orosz elnökkel. A megbeszélésen az ukrajnai háború mellett az orosz gáz- és olajszállítások lehetséges jogszerű alternatívái is szóba kerültek; Fico az import megszüntetésétől 2027-re energiaválságot vár.",
+    "content_hu": "• **Moszkvai egyeztetés** Fico előzetesen tájékoztatta António Costát, az Európai Tanács elnökét és Ursula von der Leyent, az Európai Bizottság vezetőjét arról, hogy Putyinnal találkozik.\n\n• **A háború lezárása** A szlovák kormányfő szerint Putyinnak és Volodimir Zelenszkijnek személyesen kellene tárgyalnia a békéről, amelyhez jelentős engedményekre lehet szükség.\n\n• **Önálló külpolitika** Fico azt mondta, Szlovákia a saját érdekeit képviseli, és nem csatlakozik az Ukrajnának szánt uniós kölcsönhöz. A nem katonai támogatás folytatását ugyanakkor pártolja.\n\n• **Energiaellátási lehetőségek** Putyinnal arról is egyeztetett, milyen jogszerű megoldások válthatják fel az orosz gáz- és olajszállításokat. Szlovákia bíróságon támadta meg az orosz energiahordozók behozatalának kivezetését célzó REPowerEU-döntést; Fico az import leállítását 2027-re energiaválsággal és drágulással kapcsolta össze.",
+    "kep_kereses": {
+      "wiki": "Robert Fico",
+      "wiki_en": "Robert Fico"
+    },
+    "importance_score": 43.0,
+    "top_rank": 38,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_597c5aa338",
+    "tags": [
+      "bubbles",
+      "adatvedelem",
+      "kibertamadas",
+      "ugyfeladatok"
+    ],
+    "fingerprint": "5026779642920bedec582cb404fea422",
+    "synth_links": [
+      "https://24.hu/belfold/2026/12/29/adatszivargas-bubbles-mosoda-breaking/",
+      "https://index.hu/belfold/2026/12/29/mosoda-biztonsag-adatok-hacker-adat-bazis-visszaeles/",
+      "https://telex.hu/belfold/2026/12/29/bubbles-mosoda-adatszivargas",
+      "https://www.portfolio.hu/gazdasag/20261229/adatszivargas-tortent-a-magyar-mosodanal-886029"
+    ],
+    "category": "Általános",
+    "image": "https://pcdn.hu/articles/images-xl/b/u/b/bubble-433512.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Több ezer ügyfél adatait lophatták el a Bubbles mosodahálózat rendszeréből",
+        "link": "https://telex.hu/belfold/2026/12/29/bubbles-mosoda-adatszivargas"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Adatszivárgás történt a magyar mosodánál",
+        "link": "https://www.portfolio.hu/gazdasag/20261229/adatszivargas-tortent-a-magyar-mosodanal-886029"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Hackertámadás érte a Bubbles rendszerét, több ezer ügyfél adatai kerülhettek veszélybe",
+        "link": "https://index.hu/belfold/2026/12/29/mosoda-biztonsag-adatok-hacker-adat-bazis-visszaeles/"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Több ezer felhasználó adatai szivároghattak ki a magyar mosodacégtől",
+        "link": "https://24.hu/belfold/2026/12/29/adatszivargas-bubbles-mosoda-breaking/"
+      }
+    ],
+    "published_at": 1798535460,
+    "title_hu": "Adatvédelmi incidens érintette a Bubbles ügyfeleit",
+    "lead_hu": "A Bubbles korábbi platformfejlesztőjének rendszerébe 2026. december 12. és 22. között illetéktelenül jutottak be, és a mosodahálózat szervere is elérhetővé vált. Több ezer ügyfél adatait próbálták letölteni; a cég nem talált bizonyítékot visszaélésre, de ennek lehetőségét nem zárja ki.",
+    "content_hu": "• **Az incidens időszaka** A fejlesztő cég december 23-án jelezte a Bubblesnek, hogy 2026. december 12. és 22. között illetéktelen hozzáférés történt a rendszerében. Ezen keresztül a mosodahálózat szervere is elérhetővé vált.\n\n• **Érintett adatok** A behatoló hozzáfért egy személyes adatokat tartalmazó adatbázishoz, és több ezer ügyfél adatainak letöltésével próbálkozott. Az érintett adatok között nevek, e-mail-címek, felhasználónevek, telefonszámok, számlázási címek, valamint a gépindítások időpontjai és helyszínei szerepeltek.\n\n• **A visszaélés és a jelszavak** A Bubbles nem rendelkezik bizonyítékkal arra, hogy az adatokat ténylegesen megszerezték vagy felhasználták, de ezt nem tudja teljes bizonyossággal kizárni. A jelszavakat védett formában tárolták, így a cég szerint azokhoz nem fértek hozzá.\n\n• **A cég intézkedései** A vállalat megkezdte az eset kivizsgálását, megerősítette informatikai védelmét, megszüntette a feltárt biztonsági rést, és további óvintézkedéseket vezetett be. Az incidenst bejelentette a Nemzeti Adatvédelmi és Információszabadság Hatóságnak, az ügyfeleknek pedig tájékoztatást küldött.\n\n• **Javasolt óvintézkedések** A Bubbles azt kéri a saját jelszót használó ügyfelektől, hogy a my.bubbles.hu oldalon állítsanak be új, máshol nem használt jelszót. A vállalat arra is figyelmeztetett, hogy kéretlen megkeresésre ne adják meg jelszavukat vagy belépési kódjukat.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 43.0,
     "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
@@ -4284,6 +4278,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_b0c241dfd9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/6934/69345/693456/69345687_5117601_7007cc8538f1667cdc32a32f64953d3b_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Új pályázatot kell kiírni a Nemzeti Közszolgálati Egyetem rektori tisztségére",
+        "link": "https://index.hu/belfold/2026/12/29/nemzeti-kozszolgalati-egyetem-oktatas-rektor-palyazat/"
+      },
+      {
+        "source": "Magyar Nemzet",
+        "title": "Eredménytelenné nyilvánították a Nemzeti Közszolgálati Egyetem rektori pályázatát",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/eredmenytelenne-nyilvanitottak-a-nemzeti-kozszolgalati-egyetem-rektori-palyazatat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798548900,
+    "title_hu": "Új pályázatot kell kiírni a Nemzeti Közszolgálati Egyetem rektori tisztségére",
+    "lead_hu": "A minisztérium szerint nem volt valódi verseny.",
+    "content_hu": "A minisztérium szerint nem volt valódi verseny.",
+    "importance_score": 35.0,
+    "top_rank": 63,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_75ecf3e87f",
     "tags": [
       "nyiregyhaza",
@@ -4322,7 +4346,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 63,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4365,7 +4389,7 @@
       "wiki_en": "Respect and Freedom Party"
     },
     "importance_score": 35.0,
-    "top_rank": 64,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4408,7 +4432,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 65,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4459,7 +4483,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 66,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4489,7 +4513,7 @@
     "lead_hu": "Kórházba szállították a sérültet az M3-ason történt baleset után.",
     "content_hu": "Kórházba szállították a sérültet az M3-ason történt baleset után.",
     "importance_score": 33.0,
-    "top_rank": 67,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4535,7 +4559,7 @@
     "lead_hu": "2026. december 31-én a legtöbb nagy üzletlánc a szokásosnál korábban zár, 2027. január 1-jén pedig zárva marad. Január 2-tól visszatér a hétvégi nyitvatartási rend, az egyes üzletek pontos órái azonban eltérhetnek.",
     "content_hu": "• **December 31-én rövidített nyitvatartás lesz:** az Aldi, a Lidl és az Auchan üzletei 16 órakor, a Penny 15 órakor, a Tesco pedig 18 órakor zár. A SPAR és a City SPAR boltjainál üzletenként változhat a zárás; a szupermarketek többsége legalább 14 óráig, az INTERSPAR hipermarketek általában 17 óráig tart nyitva.\n\n• **A METRO áruházak december 31-én 5.30 és 14 óra között várják a vásárlókat.**\n\n• **A franchise- és önálló üzletek nyitvatartása helyenként eltérhet:** a CBA, a Príma, a COOP és a Reál boltjainál a helyi tájékoztatás az irányadó.\n\n• **Január 1-jén a nagy üzletláncok zárva tartanak:** ez az Aldi, a Lidl, a Penny, a Tesco, az Auchan, a SPAR és az INTERSPAR üzleteire is vonatkozik. Nyitva lehetnek egyes benzinkúti boltok, éjjel-nappali egységek, kisebb magánüzletek, valamint a Liszt Ferenc Nemzetközi Repülőtéren működő City SPAR.\n\n• **Január 2-án és 3-án a hétvégi rend tér vissza:** szombaton a szokásos szombati, vasárnap pedig a vasárnapi nyitvatartás szerint működnek az üzletek. A pontos időpontot érdemes az adott bolt üzletkeresőjében vagy helyi tájékoztatásában ellenőrizni.",
     "importance_score": 33.0,
-    "top_rank": 68,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4570,7 +4594,7 @@
     "lead_hu": "A fideszes képviselő hiányolja Magyar Márton nyilatkozatát a kamu Zsolti bácsi-ügyben.",
     "content_hu": "A fideszes képviselő hiányolja Magyar Márton nyilatkozatát a kamu Zsolti bácsi-ügyben.",
     "importance_score": 30.0,
-    "top_rank": 69,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4619,7 +4643,7 @@
       "wiki_en": "Anita Orbán"
     },
     "importance_score": 30.0,
-    "top_rank": 70,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4662,7 +4686,7 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 28.0,
-    "top_rank": 71,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4705,7 +4729,7 @@
       "wiki_en": "Ferencvárosi TC"
     },
     "importance_score": 28.0,
-    "top_rank": 72,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4750,7 +4774,7 @@
       "wiki_en": "Dominik Szoboszlai"
     },
     "importance_score": 28.0,
-    "top_rank": 73,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4793,7 +4817,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 74,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4837,7 +4861,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 75,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4880,7 +4904,7 @@
       "wiki_en": "Odorheiu Secuiesc"
     },
     "importance_score": 28.0,
-    "top_rank": 76,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4923,7 +4947,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 28.0,
-    "top_rank": 77,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4968,7 +4992,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 78,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5011,7 +5035,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 79,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5054,7 +5078,7 @@
       "wiki_en": "Springer Nature"
     },
     "importance_score": 28.0,
-    "top_rank": 80,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5097,7 +5121,7 @@
       "wiki_en": "Respect and Freedom Party"
     },
     "importance_score": 28.0,
-    "top_rank": 81,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5140,7 +5164,7 @@
       "wiki_en": "Tisza Party"
     },
     "importance_score": 28.0,
-    "top_rank": 82,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5183,7 +5207,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 83,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5226,7 +5250,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 84,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5265,7 +5289,7 @@
     "lead_hu": "December 29-én nem változtak a hazai benzin- és dízelárak országos átlagai. Egy 50 literes tankolás benzinből 29 100, gázolajból 33 200 forintba került.",
     "content_hu": "• **December 29-én nem mozdultak az átlagárak**: a karácsonyt megelőző emelések után a benzin és a gázolaj ára is változatlan maradt a magyar kutakon.\n\n• **Ötven liter benzin 29 100 forintba került**: ugyanekkora mennyiségű dízelért 33 200 forintot kellett fizetni az országos átlagárakkal számolva.\n\n• **A nemzetközi olajárak emelkedtek**: a közel-keleti feszültségek és a Hormuzi-szoros térségében történt hajóincidensek nyomán a Brent jegyzése 90 dollár fölé, a WTI-é megközelítőleg 81 dollárra került hordónként.",
     "importance_score": 28.0,
-    "top_rank": 85,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5306,49 +5330,6 @@
     "kep_kereses": {
       "wiki": "Daryl Gurney",
       "wiki_en": "Daryl Gurney"
-    },
-    "importance_score": 28.0,
-    "top_rank": 86,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_5df9a4e5b7",
-    "tags": [
-      "uzletek",
-      "nyitvatartas",
-      "szilveszter",
-      "ujev"
-    ],
-    "fingerprint": "c35ae59f5da9fea4806ac02c10ee94b5",
-    "synth_links": [
-      "https://www.beol.hu/helyi-kozelet/2026/12/boltok-nyitvatartasa-szilveszterkor-bekes-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.szoljon.hu/helyi-kozelet/2026/12/szilveszteri-nyitva-tartas-boltok-szolnok-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.beol.hu/2026/12/X8KOrxd-EhPuqBN3LdfsHF-FVRO82p_KyiRLNtDeyk4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzI4L2NlODVhZTJhMWFhNGIxM2FiZWFhNTZiY2JlM2Q4NmZiMTZhMjIzZDFkM2I4NzcyZTk5NTM4MGUzYWEyYjM0ZjQ.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "SZOLJON (Szolnok)",
-        "title": "Szilveszterkor korábban zárnak, újév napján zárva tartanak a nagyobb üzletek",
-        "link": "https://www.szoljon.hu/helyi-kozelet/2026/12/szilveszteri-nyitva-tartas-boltok-szolnok-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "BEOL (Békés)",
-        "title": "Aki későn indul bevásárolni szilveszterkor, könnyen zárt ajtókba ütközhet",
-        "link": "https://www.beol.hu/helyi-kozelet/2026/12/boltok-nyitvatartasa-szilveszterkor-bekes-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798536000,
-    "title_hu": "Rövidített nyitvatartásra készülhetnek az üzletek szilveszterkor",
-    "lead_hu": "December 31-én a nagyobb üzletek a megszokottól eltérő, jellemzően rövidebb nyitvatartással működnek. Január 1-jén a nagyobb élelmiszerláncok zárva lesznek, de egyes benzinkutakon és nonstop boltokban lehet vásárolni.",
-    "content_hu": "• **Szilveszteri nyitvatartás** December 31-én az üzletek zárási ideje eltérhet, ezért vásárlás előtt érdemes ellenőrizni a kiválasztott bolt ünnepi rendjét.\n\n• **Újévi boltzár** Január 1-jén a nagyobb élelmiszerüzletek zárva tartanak.\n\n• **Lehetséges kivételek** Egyes benzinkutak üzletei és nonstop kisboltok az ünnepnapon is nyitva lehetnek.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
     },
     "importance_score": 28.0,
     "top_rank": 87,
@@ -5588,6 +5569,49 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_5df9a4e5b7",
+    "tags": [
+      "uzletek",
+      "nyitvatartas",
+      "szilveszter",
+      "ujev"
+    ],
+    "fingerprint": "c35ae59f5da9fea4806ac02c10ee94b5",
+    "synth_links": [
+      "https://www.beol.hu/helyi-kozelet/2026/12/boltok-nyitvatartasa-szilveszterkor-bekes-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.szoljon.hu/helyi-kozelet/2026/12/szilveszteri-nyitva-tartas-boltok-szolnok-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.beol.hu/2026/12/X8KOrxd-EhPuqBN3LdfsHF-FVRO82p_KyiRLNtDeyk4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzI4L2NlODVhZTJhMWFhNGIxM2FiZWFhNTZiY2JlM2Q4NmZiMTZhMjIzZDFkM2I4NzcyZTk5NTM4MGUzYWEyYjM0ZjQ.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "SZOLJON (Szolnok)",
+        "title": "Szilveszterkor korábban zárnak, újév napján zárva tartanak a nagyobb üzletek",
+        "link": "https://www.szoljon.hu/helyi-kozelet/2026/12/szilveszteri-nyitva-tartas-boltok-szolnok-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "BEOL (Békés)",
+        "title": "Aki későn indul bevásárolni szilveszterkor, könnyen zárt ajtókba ütközhet",
+        "link": "https://www.beol.hu/helyi-kozelet/2026/12/boltok-nyitvatartasa-szilveszterkor-bekes-megye?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798536000,
+    "title_hu": "Rövidített nyitvatartásra készülhetnek az üzletek szilveszterkor",
+    "lead_hu": "December 31-én a nagyobb üzletek a megszokottól eltérő, jellemzően rövidebb nyitvatartással működnek. Január 1-jén a nagyobb élelmiszerláncok zárva lesznek, de egyes benzinkutakon és nonstop boltokban lehet vásárolni.",
+    "content_hu": "• **Szilveszteri nyitvatartás** December 31-én az üzletek zárási ideje eltérhet, ezért vásárlás előtt érdemes ellenőrizni a kiválasztott bolt ünnepi rendjét.\n\n• **Újévi boltzár** Január 1-jén a nagyobb élelmiszerüzletek zárva tartanak.\n\n• **Lehetséges kivételek** Egyes benzinkutak üzletei és nonstop kisboltok az ünnepnapon is nyitva lehetnek.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 23.0,
+    "top_rank": 94,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_41a97be070",
     "tags": [
       "kozlekedes",
@@ -5627,7 +5651,7 @@
       "wiki_en": "Gyál"
     },
     "importance_score": 23.0,
-    "top_rank": 94,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5670,7 +5694,7 @@
       "wiki_en": "Leverkusen"
     },
     "importance_score": 23.0,
-    "top_rank": 95,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5713,7 +5737,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 23.0,
-    "top_rank": 96,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5756,7 +5780,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 97,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5799,7 +5823,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 98,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5860,7 +5884,7 @@
       "wiki_en": "Strabag"
     },
     "importance_score": 23.0,
-    "top_rank": 99,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5903,7 +5927,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 100,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5946,7 +5970,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 101,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5989,7 +6013,7 @@
       "wiki_en": "Corund"
     },
     "importance_score": 23.0,
-    "top_rank": 102,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6032,7 +6056,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 103,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6062,7 +6086,7 @@
     "lead_hu": "A Bokor utcába helyi, badacsonytomaji és köveskáli tűzoltók vonultak....",
     "content_hu": "A Bokor utcába helyi, badacsonytomaji és köveskáli tűzoltók vonultak.",
     "importance_score": 23.0,
-    "top_rank": 104,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6105,7 +6129,7 @@
       "wiki_en": "MVM Group"
     },
     "importance_score": 23.0,
-    "top_rank": 105,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6135,7 +6159,7 @@
     "lead_hu": "Újabb családok életét tette boldogabbá gyermeke megszületése.",
     "content_hu": "Újabb családok életét tette boldogabbá gyermeke megszületése.",
     "importance_score": 23.0,
-    "top_rank": 106,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6178,7 +6202,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 107,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6221,7 +6245,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 108,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6264,7 +6288,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 109,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6294,7 +6318,7 @@
     "lead_hu": "Kvízünkben azt kell eltalálni, milyen 8 meghatározó esemény történt 2006-ban. The post Kvíz: Utazás 2006-ba – emlékszel, mik történtek 20 évvel ezelőtt? first appeared on 24.hu.",
     "content_hu": "Kvízünkben azt kell eltalálni, milyen 8 meghatározó esemény történt 2006-ban. The post Kvíz: Utazás 2006-ba – emlékszel, mik történtek 20 évvel ezelőtt? first appeared on 24.hu.",
     "importance_score": 23.0,
-    "top_rank": 110,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6337,7 +6361,7 @@
       "wiki_en": "Putnok"
     },
     "importance_score": 20.0,
-    "top_rank": 111,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6380,7 +6404,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 112,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6423,7 +6447,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 113,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6453,7 +6477,7 @@
     "lead_hu": "Pluszpénz, fényárban úszó traktorok és nagyszabású beruházás. Mutatjuk a nap híreit!",
     "content_hu": "Pluszpénz, fényárban úszó traktorok és nagyszabású beruházás. Mutatjuk a nap híreit!",
     "importance_score": 20.0,
-    "top_rank": 114,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6498,7 +6522,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 115,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6541,7 +6565,7 @@
       "wiki_en": "National Tax and Customs Administration of Hungary"
     },
     "importance_score": 20.0,
-    "top_rank": 116,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6584,7 +6608,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 117,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6627,7 +6651,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 118,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6670,7 +6694,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 119,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6731,9 +6755,164 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 120,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_ca5eb943cd",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://hargitanepe.ro//images/data/423x222/1734970593_szilveszter_ilusztr_lfcs (2)_web.JPG",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Hargita Népe",
+        "title": "Petárda helyett tűzijáték",
+        "link": "https://hargitanepe.ro/petarda-helyett-tuzijatek"
+      },
+      {
+        "source": "DUOL (Dunaújváros)",
+        "title": "Ingyenes buli lesz szilveszterkor a főtéren virslivel, pezsgővel, zenével",
+        "link": "https://www.duol.hu/helyi-kozelet/2026/12/szilveszteri-buli-dunaujvaros-program-2026?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798471528,
+    "title_hu": "Petárda helyett tűzijáték",
+    "lead_hu": "Közös szabadtéri szilveszterezésre hívják a gyer­gyó­szentmiklósiakat. A művelődési központ szervezésében koncertre és tűzijátékra fog sor kerülni....",
+    "content_hu": "Közös szabadtéri szilveszterezésre hívják a gyer­gyó­szentmiklósiakat. A művelődési központ szervezésében koncertre és tűzijátékra fog sor kerülni.",
+    "importance_score": 20.0,
+    "top_rank": 122,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_868bfdb3e5",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Itt az új olasz költségvetést, az ellenzék szerint Meloni csalit dobott a választóknak",
+        "link": "https://index.hu/belfold/2026/12/29/olaszorszag-parlament-koltsegvetes-2027-georgia-meloni-valasztas/"
+      }
+    ],
+    "published_at": 1798557540,
+    "title_hu": "Itt az új olasz költségvetést, az ellenzék szerint Meloni csalit dobott a választóknak",
+    "lead_hu": "A kritikusok leginkább a gazdasági növekedés ösztönzését és az egészségügy fejlesztését hiányolják....",
+    "content_hu": "A kritikusok leginkább a gazdasági növekedés ösztönzését és az egészségügy fejlesztését hiányolják.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_23f6beb47d",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/981320353_1189808740127198_6686849039118868319_n-1024x576.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Szolgálati kutya találta meg az árokba esett, kimerült idős sümegi férfit, akit eltűnés miatt már nagy erőkkel kerestek",
+        "link": "https://24.hu/belfold/2026/12/29/eltunt-sumegi-ferfi-rendorkutya-arok/"
+      }
+    ],
+    "published_at": 1798557502,
+    "title_hu": "Szolgálati kutya találta meg az árokba esett, kimerült idős sümegi férfit, akit eltűnés miatt már nagy erőkkel kerestek",
+    "lead_hu": "Az idős férfi sétálni indult, de megcsúszott és árokba esett. Rendőrök, civilek és egy szolgálati kutya segítségével találták meg a hidegben. The post Szolgálati kutya találta meg az árokba esett, kim...",
+    "content_hu": "Az idős férfi sétálni indult, de megcsúszott és árokba esett. Rendőrök, civilek és egy szolgálati kutya segítségével találták meg a hidegben. The post Szolgálati kutya találta meg az árokba esett, kimerült idős sümegi férfit, akit eltűnés miatt már nagy erőkkel kerestek first appeared on 24.hu.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_37c099272a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://vadhajtasok.b-cdn.net/photos/shares/hegedus-1792232382.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Vadhajtások",
+        "title": "Távozik Rényi Balázs, a táncikáló Hegedűs sajtófőnöke",
+        "link": "https://www.vadhajtasok.hu/2026/12/29/tavozik-a-tancikalo-hegedus-sajtofonoke"
+      }
+    ],
+    "published_at": 1798557257,
+    "title_hu": "Távozik Rényi Balázs, a táncikáló Hegedűs sajtófőnöke",
+    "lead_hu": "Három hónapig sem bírta a tiszás egészségügyi miniszter sajtófőnöke! \"Rényi Balázs a közösségi oldalán jelentette be, hogy távozik Hegedűs Zsolt mellől. Döntését családi okokkal magyarázza. Az elmúlt ...",
+    "content_hu": "Három hónapig sem bírta a tiszás egészségügyi miniszter sajtófőnöke! \"Rényi Balázs a közösségi oldalán jelentette be, hogy távozik Hegedűs Zsolt mellől. Döntését családi okokkal magyarázza. Az elmúlt időszakban azért akadt bőven magyaráznivalója a miniszternek. A János Kórház szülészeti osztályán…",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_b62166b1c1",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.portfolio.hu/articles/images-xl/a/l/p/alphabet-google-hacker-hackertamadas-adatlopas-adatszivargas-kiberbiztonsag-kibertamadas-mes-880209.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Megtörtént, amitől a fejlesztők tartottak: illetéktelenek szerezték meg a Google két AI-modelljének forráskódját",
+        "link": "https://www.portfolio.hu/gazdasag/20261229/megtortent-amitol-a-fejlesztok-tartottak-illetektelenek-szereztek-meg-a-google-ket-ai-modelljenek-forraskodjat-886133"
+      }
+    ],
+    "published_at": 1798557180,
+    "title_hu": "Megtörtént, amitől a fejlesztők tartottak: illetéktelenek szerezték meg a Google két AI-modelljének forráskódját",
+    "lead_hu": "Feltörték a Google egyik felhőalapú tesztkörnyezetét a karácsonyi ünnepek alatt, a támadó pedig lemásolta a vállalat két AI-modelljének forráskódját - írta meg a Reuters....",
+    "content_hu": "Feltörték a Google egyik felhőalapú tesztkörnyezetét a karácsonyi ünnepek alatt, a támadó pedig lemásolta a vállalat két AI-modelljének forráskódját - írta meg a Reuters.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_6f7c093305",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "444.hu",
+        "title": "5 játék, ha borzongani szeretnél a karácsonyi sötétben",
+        "link": "https://444.hu/2026/12/29/5-jatek-ha-borzongani-szeretnel-a-karacsonyi-sotetben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      }
+    ],
+    "published_at": 1798556896,
+    "title_hu": "5 játék, ha borzongani szeretnél a karácsonyi sötétben",
+    "lead_hu": "Ha te is azok közé tartozol, akik az ünnepi szeretetbombákat némi zombiirtással, vagy sötétben bujkálással kompenzálnák, segítünk megtalálni a tökéletes interaktív terrorszimulátorokat!...",
+    "content_hu": "Ha te is azok közé tartozol, akik az ünnepi szeretetbombákat némi zombiirtással, vagy sötétben bujkálással kompenzálnák, segítünk megtalálni a tökéletes interaktív terrorszimulátorokat!",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_0b76022222",
@@ -7061,6 +7240,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_3c4b7f4b4e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.kisalfold.hu/2026/12/5m-vHTZSqsh_PNPCiVmi1InqNgHL5tK7CF9sSn55evk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMjcvOWI5YjU3YzNiMzhiZTc2NzczYmY1NDg0ODk5YTNkY2M0NTYwYWQxMTI1NjUxMmQ2NDk0ZWI5YjIxNDczYTAzOQ.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Kisalföld (Győr)",
+        "title": "Legolvasottabb híreink ezek voltak Sopronban az év során",
+        "link": "https://www.kisalfold.hu/helyi-kozelet/2026/12/legolvasottabb-hireink-ezek-voltak-sopronban-az-evben?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798555768,
+    "title_hu": "Legolvasottabb híreink ezek voltak Sopronban az év során",
+    "lead_hu": "Felelevenítjük a legolvasottabb, legérdekesebb és legviccesebb híreinket az évből...",
+    "content_hu": "Felelevenítjük a legolvasottabb, legérdekesebb és legviccesebb híreinket az évből",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_f1678b22b9",
     "tags": [
       "altalanos"
@@ -7155,6 +7359,31 @@
     "title_hu": "Megmondták a jutalmazott rendőrök, mivel csökkenthető minimálisra a balesetek száma",
     "lead_hu": "Hagyomány, hogy az autóklubosok elismerik azokat, akik sokat tesznek a balesetek megelőzéséért....",
     "content_hu": "Hagyomány, hogy az autóklubosok elismerik azokat, akik sokat tesznek a balesetek megelőzéséért.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_15e2554d81",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.szoljon.hu/2026/12/7ahelQiqRUi1NHzZFd5gK5ozBMixawiDlLRx4EhTcnE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zem9sam9uL2ltYWdlcy8yMDI2LzEyLzI5LzYyOTZhZjYxYjMzMWFmOTcwNjkwYTMyODZhMmZkYTFlZDIyN2YxOGY4NWJkNTdlYjY1M2QyOTdhYjgxY2ZjODk.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "SZOLJON (Szolnok)",
+        "title": "Birodalmiak szállták meg a RepTárt, de a Lázadók sem hagyják magukat – videóval, galériával",
+        "link": "https://www.szoljon.hu/helyi-kozelet/2026/12/star-fans-day-szolnok-video-galeria?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798555500,
+    "title_hu": "Birodalmiak szállták meg a RepTárt, de a Lázadók sem hagyják magukat – videóval, galériával",
+    "lead_hu": "Átjárta az Erő kedden a szolnoki RepTárt. Óriási érdeklődés mellett tartották meg a Star Fans Dayt....",
+    "content_hu": "Átjárta az Erő kedden a szolnoki RepTárt. Óriási érdeklődés mellett tartották meg a Star Fans Dayt.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -9280,31 +9509,6 @@
     "title_hu": "Magyar kutatók is részt vesznek az univerzum eddigi legátfogóbb égboltfelmérésében",
     "lead_hu": "Kiderülhet, vajon van-e 9. bolygó a Neptunuszon túl.",
     "content_hu": "Kiderülhet, vajon van-e 9. bolygó a Neptunuszon túl.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_b0c241dfd9",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/6934/69345/693456/69345687_5117601_7007cc8538f1667cdc32a32f64953d3b_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Új pályázatot kell kiírni a Nemzeti Közszolgálati Egyetem rektori tisztségére",
-        "link": "https://index.hu/belfold/2026/12/29/nemzeti-kozszolgalati-egyetem-oktatas-rektor-palyazat/"
-      }
-    ],
-    "published_at": 1798548900,
-    "title_hu": "Új pályázatot kell kiírni a Nemzeti Közszolgálati Egyetem rektori tisztségére",
-    "lead_hu": "A minisztérium szerint nem volt valódi verseny.",
-    "content_hu": "A minisztérium szerint nem volt valódi verseny.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -24036,207 +24240,58 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_ab05faba8f",
+    "group_id": "group_bd329e88a1",
     "tags": [
-      "altalanos"
+      "gattyan-gyorgy",
+      "docler",
+      "livejasmin",
+      "adougy",
+      "nyomozas"
     ],
-    "category": "Általános",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/204c81e5-3bce-402d-8961-d374abc3e365.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HVG - Itthon",
-        "title": "Osztrák motorvonatokkal helyettesítik a MÁV megbízhatatlan járműveit Győr és Bécs között",
-        "link": "https://hvg.hu/itthon/20261228_osztrak-motorvonat-helyettesit-mav-megbizhatatlan-jarmu-gyor-becs-gysev"
-      }
-    ],
-    "published_at": 1798471234,
-    "title_hu": "Osztrák motorvonatokkal helyettesítik a MÁV megbízhatatlan járműveit Győr és Bécs között",
-    "lead_hu": "Vitézy Dávid szerint a megállapodás jó példa arra, hogy a Lázár János-féle konfliktuskeresés helyett miért éri meg jobban partnerségben gondolkodni.",
-    "content_hu": "Vitézy Dávid szerint a megállapodás jó példa arra, hogy a Lázár János-féle konfliktuskeresés helyett miért éri meg jobban partnerségben gondolkodni.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_f6a27efdf5",
-    "tags": [
-      "politika"
+    "fingerprint": "882493102253f6f002383f7de2666601",
+    "synth_links": [
+      "https://hvg.hu/gazdasag/20261229_gattyan-gyorgy-docler-livejasmin-nyomozas-adocsalas-nav-tiszolczi-lajos-megoldas-mozgalom",
+      "https://telex.hu/gazdasag/2026/12/29/legfobb-ugyeszseg-adocsalas-ugy-nyomozas-ujrainditas-gattyan-gyorgy",
+      "https://www.portfolio.hu/gazdasag/20261229/ujraindul-a-nyomozas-gattyan-gyorgy-cegcsoportjanak-adougyeben-886089",
+      "https://www.vg.hu/kozelet/2026/12/gattyan-gyorgy-ujra-elovettek-a-milliardos-adougyet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
     ],
     "category": "Politika",
-    "image": "https://maszol.ro/resized/2026_December/28/cikk_grindeanu_fboldal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Grindeanu nem zárja ki a PSD és az AUR parlamenti együttműködését",
-        "link": "https://maszol.ro/belfold/Grindeanu-nem-zarja-ki-a-PSD-es-az-AUR-parlamenti-egyuttmukodeset"
-      }
-    ],
-    "published_at": 1798471157,
-    "title_hu": "Grindeanu nem zárja ki a PSD és az AUR parlamenti együttműködését",
-    "lead_hu": "Sorin Grindeanu szociáldemokrata pártelnök nem zárja ki a Románok Egyesüléséért Szövetséggel (AUR) való parlamenti együttműködés lehetőségét a következő ülésszakban.",
-    "content_hu": "Sorin Grindeanu szociáldemokrata pártelnök nem zárja ki a Románok Egyesüléséért Szövetséggel (AUR) való parlamenti együttműködés lehetőségét a következő ülésszakban.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_88bbec943f",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.sonline.hu/2026/12/T93-1UaCkMJbThW0LjHNJe6ivTGECGRdCPLvVTQIRz8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zb25saW5lL2ltYWdlcy8yMDI2LzEyLzI4L2E2MzAwZGE3YTdmMjQ1OGQ2ODFjMjkyNTg1YjhlZGJiNTU2MTQwZjYyYWFmMTViYWQ2NzI0N2UwNTA1M2NlNmY.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "SONLINE (Somogy)",
-        "title": "Látrány, Lelle, Boglár – fénykígyó tekergett a Balatonnál: kamion, autóbusz és betonkeverő is részt vett a jótékonysági felvonuláson",
-        "link": "https://www.sonline.hu/helyi-kozelet/2026/12/traktoros-karacsonyi-jotekonysagi-felvonulas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798470933,
-    "title_hu": "Látrány, Lelle, Boglár – fénykígyó tekergett a Balatonnál: kamion, autóbusz és betonkeverő is részt vett a jótékonysági felvonuláson",
-    "lead_hu": "Mintegy hetven ünnepi fényekbe öltöztetett jármű vonult végig vasárnap este Látrány, Balatonlelle és Balatonboglár utcáin",
-    "content_hu": "Mintegy hetven ünnepi fényekbe öltöztetett jármű vonult végig vasárnap este Látrány, Balatonlelle és Balatonboglár utcáin",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_5a2f7fe623",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.bama.hu/2026/12/h8qzdcst42wEeJd2qbTX1d8U0GRqDojJmcAUQxkNI9k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW1hL2ltYWdlcy8yMDI2LzEyLzI3L2JhMWZjYmY0MDgwOWYwZDAzZjY1ZmJiNDQ0NTgxMzIyN2Q5MmRiMzcyMGUwZDI5ODljOTY1NTIxMjI5MTZjNDk.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "BAMA (Baranya)",
-        "title": "Karácsony éjszakáján szúrta szíven haragosát: egy fiatal mohácsi férfi gyilkossága rázta meg a várost",
-        "link": "https://www.bama.hu/helyi-kek-hirek/2026/12/mohacsi-ferfi-gyilkossaga-razta-meg-a-varost-karacsony?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798470926,
-    "title_hu": "Karácsony éjszakáján szúrta szíven haragosát: egy fiatal mohácsi férfi gyilkossága rázta meg a várost",
-    "lead_hu": "A húszévesnél is fiatalabb mohácsi fiatalember végül az esküdtszék előtt felelt tettéért.",
-    "content_hu": "A húszévesnél is fiatalabb mohácsi fiatalember végül az esküdtszék előtt felelt tettéért.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d7a47f5995",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.boon.hu/2026/12/_zh5Pxlrt3g_YsJs_p4ZNtVJ-65KKqu8J7XDPgkNNkY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib29uL2ltYWdlcy8yMDI2LzEyLzI0LzRmMjc2MDRiMmFiYjA3YmI1ZDI3ZmY0Mzg0NDZjMTY5NTcyMDE3NjEzYzRkYjk2ODQ4OTRjNzBhZWVhYTBmMTc.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "BOON (Borsod)",
-        "title": "Segélykiáltások törték meg az Avas nyugalmát - tíz emelet választott el az élettől és a haláltól egy nőt",
-        "link": "https://www.boon.hu/helyi-kozelet/2026/12/avas-berhaz-horror-julius-legolvasottabb-cikkei?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798470923,
-    "title_hu": "Segélykiáltások törték meg az Avas nyugalmát - tíz emelet választott el az élettől és a haláltól egy nőt",
-    "lead_hu": "Megrázó bűnügyek, súlyos balesetek és országos visszhangot kiváltó események borzolták a kedélyeket 2026 júliusában Borsodban.",
-    "content_hu": "Megrázó bűnügyek, súlyos balesetek és országos visszhangot kiváltó események borzolták a kedélyeket 2026 júliusában Borsodban.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_4ec2fb48b2",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.heol.hu/2026/12/GBnmTf31jpgWOjJU28EYO1mbctEgQAwVL2zlmZ-5GKQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzI4L2MyMzlmMTdjMmFhNjhjYTQzMGUxNTI4Yjc1Mjk3NDg2OWQ3MzgxZTZmZWI3M2I5OTE1MTBlY2U3ZDEzZjg0NDk.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HEOL (Heves)",
-        "title": "A beteg gyerekeknek akarta felajánlani a támogatását a kerekesszékes futballista, Sándor Attila",
-        "link": "https://www.heol.hu/helyi-sport/2026/12/sandor-attila-kerekesszek-beteg-gyerekek-felajanlas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798470833,
-    "title_hu": "A beteg gyerekeknek akarta felajánlani a támogatását a kerekesszékes futballista, Sándor Attila",
-    "lead_hu": "A gyöngyösi összefogás ereje ugyanakkor nagyon megérintette.",
-    "content_hu": "A gyöngyösi összefogás ereje ugyanakkor nagyon megérintette.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_597c5aa338",
-    "tags": [
-      "bubbles",
-      "adatvedelem",
-      "kibertamadas",
-      "ugyfeladatok"
-    ],
-    "fingerprint": "5026779642920bedec582cb404fea422",
-    "synth_links": [
-      "https://24.hu/belfold/2026/12/29/adatszivargas-bubbles-mosoda-breaking/",
-      "https://index.hu/belfold/2026/12/29/mosoda-biztonsag-adatok-hacker-adat-bazis-visszaeles/",
-      "https://telex.hu/belfold/2026/12/29/bubbles-mosoda-adatszivargas",
-      "https://www.portfolio.hu/gazdasag/20261229/adatszivargas-tortent-a-magyar-mosodanal-886029"
-    ],
-    "category": "Általános",
-    "image": "https://pcdn.hu/articles/images-xl/b/u/b/bubble-433512.jpg",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7b8731c9-4be0-4544-b121-c5bc6179fbf3.jpg",
     "is_synthesized": true,
     "rejected": false,
     "sources_count": 4,
     "sources": [
       {
         "source": "Telex - Belföld",
-        "title": "Több ezer ügyfél adatait lophatták el a Bubbles mosodahálózat rendszeréből",
-        "link": "https://telex.hu/belfold/2026/12/29/bubbles-mosoda-adatszivargas"
+        "title": "Újraindította a nyomozást a Legfőbb Ügyészség Gattyán György cégének adócsalási ügyében",
+        "link": "https://telex.hu/gazdasag/2026/12/29/legfobb-ugyeszseg-adocsalas-ugy-nyomozas-ujrainditas-gattyan-gyorgy"
+      },
+      {
+        "source": "HVG - Gazdaság",
+        "title": "A Legfőbb Ügyészség újraindította a nyomozást a Gattyán György elleni adóügyben",
+        "link": "https://hvg.hu/gazdasag/20261229_gattyan-gyorgy-docler-livejasmin-nyomozas-adocsalas-nav-tiszolczi-lajos-megoldas-mozgalom"
+      },
+      {
+        "source": "Világgazdaság",
+        "title": "Fordulat: újra elővették az egyik leggazdagabb magyar milliárdos adóügyét – nyomoznak Gattyán György üzleti érdekeltségei miatt",
+        "link": "https://www.vg.hu/kozelet/2026/12/gattyan-gyorgy-ujra-elovettek-a-milliardos-adougyet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
       },
       {
         "source": "Portfolio - Gazdaság",
-        "title": "Adatszivárgás történt a magyar mosodánál",
-        "link": "https://www.portfolio.hu/gazdasag/20261229/adatszivargas-tortent-a-magyar-mosodanal-886029"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Hackertámadás érte a Bubbles rendszerét, több ezer ügyfél adatai kerülhettek veszélybe",
-        "link": "https://index.hu/belfold/2026/12/29/mosoda-biztonsag-adatok-hacker-adat-bazis-visszaeles/"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Több ezer felhasználó adatai szivároghattak ki a magyar mosodacégtől",
-        "link": "https://24.hu/belfold/2026/12/29/adatszivargas-bubbles-mosoda-breaking/"
+        "title": "Újraindul a nyomozás Gattyán György cégcsoportjának adóügyében",
+        "link": "https://www.portfolio.hu/gazdasag/20261229/ujraindul-a-nyomozas-gattyan-gyorgy-cegcsoportjanak-adougyeben-886089"
       }
     ],
-    "published_at": 1798535460,
-    "title_hu": "Adatvédelmi incidens érintette a Bubbles ügyfeleit",
-    "lead_hu": "A Bubbles korábbi platformfejlesztőjének rendszerébe 2026. december 12. és 22. között illetéktelenül jutottak be, és a mosodahálózat szervere is elérhetővé vált. Több ezer ügyfél adatait próbálták letölteni; a cég nem talált bizonyítékot visszaélésre, de ennek lehetőségét nem zárja ki.",
-    "content_hu": "• **Az incidens időszaka** A fejlesztő cég december 23-án jelezte a Bubblesnek, hogy 2026. december 12. és 22. között illetéktelen hozzáférés történt a rendszerében. Ezen keresztül a mosodahálózat szervere is elérhetővé vált.\n\n• **Érintett adatok** A behatoló hozzáfért egy személyes adatokat tartalmazó adatbázishoz, és több ezer ügyfél adatainak letöltésével próbálkozott. Az érintett adatok között nevek, e-mail-címek, felhasználónevek, telefonszámok, számlázási címek, valamint a gépindítások időpontjai és helyszínei szerepeltek.\n\n• **A visszaélés és a jelszavak** A Bubbles nem rendelkezik bizonyítékkal arra, hogy az adatokat ténylegesen megszerezték vagy felhasználták, de ezt nem tudja teljes bizonyossággal kizárni. A jelszavakat védett formában tárolták, így a cég szerint azokhoz nem fértek hozzá.\n\n• **A cég intézkedései** A vállalat megkezdte az eset kivizsgálását, megerősítette informatikai védelmét, megszüntette a feltárt biztonsági rést, és további óvintézkedéseket vezetett be. Az incidenst bejelentette a Nemzeti Adatvédelmi és Információszabadság Hatóságnak, az ügyfeleknek pedig tájékoztatást küldött.\n\n• **Javasolt óvintézkedések** A Bubbles azt kéri a saját jelszót használó ügyfelektől, hogy a my.bubbles.hu oldalon állítsanak be új, máshol nem használt jelszót. A vállalat arra is figyelmeztetett, hogy kéretlen megkeresésre ne adják meg jelszavukat vagy belépési kódjukat.",
+    "published_at": 1798546610,
+    "title_hu": "Folytatódik a nyomozás Gattyán György üzleti érdekeltségeinek adóügyében",
+    "lead_hu": "A Legfőbb Ügyészség érvénytelenítette a Gattyán György érdekeltségeihez kötődő ügy nyomozását lezáró döntést, és elrendelte az eljárás folytatását. A vizsgálat irányítását a Csongrád-Csanád Vármegyei Főügyészségre bízták, mert a tényállás feltárását nem tartották elégségesnek.",
+    "content_hu": "• **Folytatódik az eljárás** A Legfőbb Ügyészség hatályon kívül helyezte a nyomozást megszüntető korábbi határozatot, és a további vizsgálat irányítására a Csongrád-Csanád Vármegyei Főügyészséget jelölte ki.\n\n• **A 2024-es lezárás** A NAV 2024-ben fejezte be a nyomozást. A Legfőbb Ügyészség indoklása szerint az ügy körülményeit korábban nem tárták fel kellő alapossággal.\n\n• **A vizsgálat tárgya** Az ügy a LiveJasmin platform mögött álló Docler-cégcsoporthoz kapcsolódik; a NAV azt vizsgálta, hogy a portugáliai adózási konstrukcióval elkerültek-e magyarországi áfafizetést.\n\n• **A vitatott összeg** Tiszolczi Lajos volt NAV-nyomozó 19,4 milliárd forint be nem fizetett adóról beszélt. Egy 2016-os bírósági döntés egy korábbi NAV-határozatot helyezett hatályon kívül; az akkori adó- és bírságkövetelést 50–60 milliárd forintra tették.\n\n• **Politikai nyomásra vonatkozó állítás** Tiszolczi korábban azt állította, hogy politikai beavatkozás vezetett a nyomozás lezárásához, és ezt Gattyán György politikai szerepvállalásával, valamint a Megoldás Mozgalommal hozta összefüggésbe. A NAV és az ügyészség tagadta a politikai beavatkozást.",
     "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
+      "wiki": "Gattyán György",
+      "wiki_en": "György Gattyán"
     },
-    "importance_score": 43.0,
-    "top_rank": 121,
+    "importance_score": 53.0,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
