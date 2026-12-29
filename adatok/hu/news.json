@@ -2188,7 +2188,7 @@
     "kep_kereses": {
       "wiki": "IBUSZ",
       "wiki_en": "",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 65.0,
     "top_rank": 21,
@@ -3046,56 +3046,36 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_597c5aa338",
+    "group_id": "group_d51614519b",
     "tags": [
-      "bubbles",
-      "adatvedelem",
-      "kibertamadas",
-      "ugyfeladatok"
+      "gazdasag"
     ],
-    "fingerprint": "5026779642920bedec582cb404fea422",
-    "synth_links": [
-      "https://24.hu/belfold/2026/12/29/adatszivargas-bubbles-mosoda-breaking/",
-      "https://index.hu/belfold/2026/12/29/mosoda-biztonsag-adatok-hacker-adat-bazis-visszaeles/",
-      "https://telex.hu/belfold/2026/12/29/bubbles-mosoda-adatszivargas",
-      "https://www.portfolio.hu/gazdasag/20261229/adatszivargas-tortent-a-magyar-mosodanal-886029"
-    ],
-    "category": "Általános",
-    "image": "https://pcdn.hu/articles/images-xl/b/u/b/bubble-433512.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-165999267-tozsde-technikai-elemzes-grafikon-arfolyam-eses-zuhanas-reszveny-reszv-877812.jpg",
+    "is_synthesized": false,
+    "sources_count": 3,
     "sources": [
       {
-        "source": "Telex - Belföld",
-        "title": "Több ezer ügyfél adatait lophatták el a Bubbles mosodahálózat rendszeréből",
-        "link": "https://telex.hu/belfold/2026/12/29/bubbles-mosoda-adatszivargas"
+        "source": "Portfolio - Befektetés",
+        "title": "Történelmi csúcson a Magyar Telekom",
+        "link": "https://www.portfolio.hu/befektetes/20261229/tortenelmi-csucson-a-magyar-telekom-886033"
       },
       {
-        "source": "Portfolio - Gazdaság",
-        "title": "Adatszivárgás történt a magyar mosodánál",
-        "link": "https://www.portfolio.hu/gazdasag/20261229/adatszivargas-tortent-a-magyar-mosodanal-886029"
+        "source": "Portfolio - Befektetés",
+        "title": "Erősen kezdte a napot a magyar tőzsde",
+        "link": "https://www.portfolio.hu/befektetes/20261229/erosen-kezdte-a-napot-a-magyar-tozsde-886033"
       },
       {
-        "source": "Index - Címlap",
-        "title": "Hackertámadás érte a Bubbles rendszerét, több ezer ügyfél adatai kerülhettek veszélybe",
-        "link": "https://index.hu/belfold/2026/12/29/mosoda-biztonsag-adatok-hacker-adat-bazis-visszaeles/"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Több ezer felhasználó adatai szivároghattak ki a magyar mosodacégtől",
-        "link": "https://24.hu/belfold/2026/12/29/adatszivargas-bubbles-mosoda-breaking/"
+        "source": "Portfolio - Befektetés",
+        "title": "40 ezer forint felett az OTP!",
+        "link": "https://www.portfolio.hu/befektetes/20261229/40-ezer-forint-felett-az-otp-886033"
       }
     ],
-    "published_at": 1798535460,
-    "title_hu": "Adatvédelmi incidens érintette a Bubbles ügyfeleit",
-    "lead_hu": "A Bubbles korábbi platformfejlesztőjének rendszerébe 2026. december 12. és 22. között illetéktelenül jutottak be, és a mosodahálózat szervere is elérhetővé vált. Több ezer ügyfél adatait próbálták letölteni; a cég nem talált bizonyítékot visszaélésre, de ennek lehetőségét nem zárja ki.",
-    "content_hu": "• **Az incidens időszaka** A fejlesztő cég december 23-án jelezte a Bubblesnek, hogy 2026. december 12. és 22. között illetéktelen hozzáférés történt a rendszerében. Ezen keresztül a mosodahálózat szervere is elérhetővé vált.\n\n• **Érintett adatok** A behatoló hozzáfért egy személyes adatokat tartalmazó adatbázishoz, és több ezer ügyfél adatainak letöltésével próbálkozott. Az érintett adatok között nevek, e-mail-címek, felhasználónevek, telefonszámok, számlázási címek, valamint a gépindítások időpontjai és helyszínei szerepeltek.\n\n• **A visszaélés és a jelszavak** A Bubbles nem rendelkezik bizonyítékkal arra, hogy az adatokat ténylegesen megszerezték vagy felhasználták, de ezt nem tudja teljes bizonyossággal kizárni. A jelszavakat védett formában tárolták, így a cég szerint azokhoz nem fértek hozzá.\n\n• **A cég intézkedései** A vállalat megkezdte az eset kivizsgálását, megerősítette informatikai védelmét, megszüntette a feltárt biztonsági rést, és további óvintézkedéseket vezetett be. Az incidenst bejelentette a Nemzeti Adatvédelmi és Információszabadság Hatóságnak, az ügyfeleknek pedig tájékoztatást küldött.\n\n• **Javasolt óvintézkedések** A Bubbles azt kéri a saját jelszót használó ügyfelektől, hogy a my.bubbles.hu oldalon állítsanak be új, máshol nem használt jelszót. A vállalat arra is figyelmeztetett, hogy kéretlen megkeresésre ne adják meg jelszavukat vagy belépési kódjukat.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 48.0,
+    "published_at": 1798554900,
+    "title_hu": "Történelmi csúcson a Magyar Telekom",
+    "lead_hu": "Eséssel indult a hét az amerikai tőzsdéken, kedd reggelre azonban javult a hangulat, miután Kuba egyelőre nem vágott vissza a hétfői amerikai légicsapásokra. A chiprészvények vezetésével emelkedtek re…",
+    "content_hu": "Eséssel indult a hét az amerikai tőzsdéken, kedd reggelre azonban javult a hangulat, miután Kuba egyelőre nem vágott vissza a hétfői amerikai légicsapásokra. A chiprészvények vezetésével emelkedtek reggel az ázsiai tőzsdék, Európában pedig enyhe emelkedéssel telik a kereskedés, a magyar tőzsde erősen teljesít, az OTP ismét 40 000 forint fölé emelkedett, a Telekom pedig november után először ért el új történelmi csúcsot.",
+    "importance_score": 45.0,
     "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
@@ -4484,6 +4464,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_2772bf97cc",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.heol.hu/2026/12/jzpo00kJtK____h7h_HlIu0K14BOFoKrtGAHPQHEMD4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzIzL2JiMTZkMTVjNWMyMzkwYTA4MTAzMmZlMmM3YTgzYWVhNjU1NGEyNGIzYWRkOGUyOGUyMzVmY2JhYTU4ZDMxN2Q.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "Válaszoltak a mentők, kiderült, ki sérült meg az M3-ason felborult autóban",
+        "link": "https://www.heol.hu/helyi-kek-hirek/2026/12/m3-autopalya-serult-mento-korhaz-felborult-auto?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "HEOL (Heves)",
+        "title": "Szalagkorlátnak ütközött, majd felborult egy autó az M3-ason, mentők is a helyszínen",
+        "link": "https://www.heol.hu/helyi-kek-hirek/2026/12/m3-autopalya-baleset-felborult-mento-tuzolto?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798544206,
+    "title_hu": "Válaszoltak a mentők, kiderült, ki sérült meg az M3-ason felborult autóban",
+    "lead_hu": "Kórházba szállították a sérültet az M3-ason történt baleset után.",
+    "content_hu": "Kórházba szállították a sérültet az M3-ason történt baleset után.",
+    "importance_score": 33.0,
+    "top_rank": 67,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_dee07ea91d",
     "tags": [
       "uzletek",
@@ -4525,7 +4535,7 @@
     "lead_hu": "2026. december 31-én a legtöbb nagy üzletlánc a szokásosnál korábban zár, 2027. január 1-jén pedig zárva marad. Január 2-tól visszatér a hétvégi nyitvatartási rend, az egyes üzletek pontos órái azonban eltérhetnek.",
     "content_hu": "• **December 31-én rövidített nyitvatartás lesz:** az Aldi, a Lidl és az Auchan üzletei 16 órakor, a Penny 15 órakor, a Tesco pedig 18 órakor zár. A SPAR és a City SPAR boltjainál üzletenként változhat a zárás; a szupermarketek többsége legalább 14 óráig, az INTERSPAR hipermarketek általában 17 óráig tart nyitva.\n\n• **A METRO áruházak december 31-én 5.30 és 14 óra között várják a vásárlókat.**\n\n• **A franchise- és önálló üzletek nyitvatartása helyenként eltérhet:** a CBA, a Príma, a COOP és a Reál boltjainál a helyi tájékoztatás az irányadó.\n\n• **Január 1-jén a nagy üzletláncok zárva tartanak:** ez az Aldi, a Lidl, a Penny, a Tesco, az Auchan, a SPAR és az INTERSPAR üzleteire is vonatkozik. Nyitva lehetnek egyes benzinkúti boltok, éjjel-nappali egységek, kisebb magánüzletek, valamint a Liszt Ferenc Nemzetközi Repülőtéren működő City SPAR.\n\n• **Január 2-án és 3-án a hétvégi rend tér vissza:** szombaton a szokásos szombati, vasárnap pedig a vasárnapi nyitvatartás szerint működnek az üzletek. A pontos időpontot érdemes az adott bolt üzletkeresőjében vagy helyi tájékoztatásában ellenőrizni.",
     "importance_score": 33.0,
-    "top_rank": 67,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4560,7 +4570,7 @@
     "lead_hu": "A fideszes képviselő hiányolja Magyar Márton nyilatkozatát a kamu Zsolti bácsi-ügyben.",
     "content_hu": "A fideszes képviselő hiányolja Magyar Márton nyilatkozatát a kamu Zsolti bácsi-ügyben.",
     "importance_score": 30.0,
-    "top_rank": 68,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4609,7 +4619,7 @@
       "wiki_en": "Anita Orbán"
     },
     "importance_score": 30.0,
-    "top_rank": 69,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4652,7 +4662,7 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 28.0,
-    "top_rank": 70,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4695,7 +4705,7 @@
       "wiki_en": "Ferencvárosi TC"
     },
     "importance_score": 28.0,
-    "top_rank": 71,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4740,7 +4750,7 @@
       "wiki_en": "Dominik Szoboszlai"
     },
     "importance_score": 28.0,
-    "top_rank": 72,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4783,7 +4793,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 73,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4827,7 +4837,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 74,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4870,7 +4880,7 @@
       "wiki_en": "Odorheiu Secuiesc"
     },
     "importance_score": 28.0,
-    "top_rank": 75,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4913,7 +4923,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 28.0,
-    "top_rank": 76,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4958,7 +4968,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 77,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5001,7 +5011,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 78,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5044,7 +5054,7 @@
       "wiki_en": "Springer Nature"
     },
     "importance_score": 28.0,
-    "top_rank": 79,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5087,7 +5097,7 @@
       "wiki_en": "Respect and Freedom Party"
     },
     "importance_score": 28.0,
-    "top_rank": 80,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5130,7 +5140,7 @@
       "wiki_en": "Tisza Party"
     },
     "importance_score": 28.0,
-    "top_rank": 81,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5173,7 +5183,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 82,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5216,7 +5226,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 83,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5255,7 +5265,7 @@
     "lead_hu": "December 29-én nem változtak a hazai benzin- és dízelárak országos átlagai. Egy 50 literes tankolás benzinből 29 100, gázolajból 33 200 forintba került.",
     "content_hu": "• **December 29-én nem mozdultak az átlagárak**: a karácsonyt megelőző emelések után a benzin és a gázolaj ára is változatlan maradt a magyar kutakon.\n\n• **Ötven liter benzin 29 100 forintba került**: ugyanekkora mennyiségű dízelért 33 200 forintot kellett fizetni az országos átlagárakkal számolva.\n\n• **A nemzetközi olajárak emelkedtek**: a közel-keleti feszültségek és a Hormuzi-szoros térségében történt hajóincidensek nyomán a Brent jegyzése 90 dollár fölé, a WTI-é megközelítőleg 81 dollárra került hordónként.",
     "importance_score": 28.0,
-    "top_rank": 84,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5298,7 +5308,7 @@
       "wiki_en": "Daryl Gurney"
     },
     "importance_score": 28.0,
-    "top_rank": 85,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5339,50 +5349,6 @@
     "kep_kereses": {
       "wiki": "",
       "wiki_en": ""
-    },
-    "importance_score": 28.0,
-    "top_rank": 86,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_41a97be070",
-    "tags": [
-      "kozlekedes",
-      "baleset",
-      "m5-os-autopalya",
-      "m0-autout",
-      "gyal"
-    ],
-    "fingerprint": "1613685a2ceaa8c516005a1bc9bee0a3",
-    "synth_links": [
-      "https://www.baon.hu/helyi-kek-hirek/2026/12/baleset-m5-os-autopalya-tuzolto?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.delmagyar.hu/helyi-kek-hirek/2026/12/felborult-auto-m5-os-m0-s-csomopont-szeged?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.delmagyar.hu/2026/12/_QU4AiMPfye1XiE5PuVEYxw_zvNxx-Fbv6G19ES1SHo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1kZWxtYWd5YXIvaW1hZ2VzLzIwMjYvMTIvMTMvZTQ2MWI4MzNkMzAxNTM5MGI0MTlmYzVhZWNkMmZiZGZiZTQ4YjgyMzMzYWY4MjdhM2ZjYWI4MGY2NTU3YWMzNA.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "BAON (Bács-Kiskun)",
-        "title": "Felborult egy autó az M5-ös és az M0-s csomópontjában",
-        "link": "https://www.baon.hu/helyi-kek-hirek/2026/12/baleset-m5-os-autopalya-tuzolto?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Délmagyar (Csongrád)",
-        "title": "Felborult egy autó az M5-ös és az M0-s csomópontjában, a Szeged felé vezető lehajtón",
-        "link": "https://www.delmagyar.hu/helyi-kek-hirek/2026/12/felborult-auto-m5-os-m0-s-csomopont-szeged?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798535421,
-    "title_hu": "Felborult egy autó az M0–M5-ös csomópontban",
-    "lead_hu": "Gyál közelében, az M0-s autóútról az M5-ösre, Szeged felé vezető lehajtón egy személyautó lesodródott az útról és felborult. A benne utazó ember ki tudott szállni, a helyszínen műszaki mentés zajlik, és forgalmi akadályra kell számítani.",
-    "content_hu": "• **A baleset helyszíne** Az autó az M0-s autóútról az M5-ös autópályára vezető, Szeged felé tartó lehajtón borult fel Gyál közelében.\n\n• **A jármű és az utas** A személyautó lecsúszott a rézsűn, majd a tetején állt meg; az egyetlen utas ki tudott szállni.\n\n• **A mentés** A fővárosi hivatásos és a gyáli önkéntes tűzoltók műszaki mentést végeznek. A helyszínen forgalmi akadályra kell számítani.",
-    "kep_kereses": {
-      "wiki": "Gyál",
-      "wiki_en": "Gyál"
     },
     "importance_score": 28.0,
     "top_rank": 87,
@@ -5622,6 +5588,50 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_41a97be070",
+    "tags": [
+      "kozlekedes",
+      "baleset",
+      "m5-os-autopalya",
+      "m0-autout",
+      "gyal"
+    ],
+    "fingerprint": "1613685a2ceaa8c516005a1bc9bee0a3",
+    "synth_links": [
+      "https://www.baon.hu/helyi-kek-hirek/2026/12/baleset-m5-os-autopalya-tuzolto?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.delmagyar.hu/helyi-kek-hirek/2026/12/felborult-auto-m5-os-m0-s-csomopont-szeged?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.delmagyar.hu/2026/12/_QU4AiMPfye1XiE5PuVEYxw_zvNxx-Fbv6G19ES1SHo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1kZWxtYWd5YXIvaW1hZ2VzLzIwMjYvMTIvMTMvZTQ2MWI4MzNkMzAxNTM5MGI0MTlmYzVhZWNkMmZiZGZiZTQ4YjgyMzMzYWY4MjdhM2ZjYWI4MGY2NTU3YWMzNA.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "BAON (Bács-Kiskun)",
+        "title": "Felborult egy autó az M5-ös és az M0-s csomópontjában",
+        "link": "https://www.baon.hu/helyi-kek-hirek/2026/12/baleset-m5-os-autopalya-tuzolto?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Délmagyar (Csongrád)",
+        "title": "Felborult egy autó az M5-ös és az M0-s csomópontjában, a Szeged felé vezető lehajtón",
+        "link": "https://www.delmagyar.hu/helyi-kek-hirek/2026/12/felborult-auto-m5-os-m0-s-csomopont-szeged?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798535421,
+    "title_hu": "Felborult egy autó az M0–M5-ös csomópontban",
+    "lead_hu": "Gyál közelében, az M0-s autóútról az M5-ösre, Szeged felé vezető lehajtón egy személyautó lesodródott az útról és felborult. A benne utazó ember ki tudott szállni, a helyszínen műszaki mentés zajlik, és forgalmi akadályra kell számítani.",
+    "content_hu": "• **A baleset helyszíne** Az autó az M0-s autóútról az M5-ös autópályára vezető, Szeged felé tartó lehajtón borult fel Gyál közelében.\n\n• **A jármű és az utas** A személyautó lecsúszott a rézsűn, majd a tetején állt meg; az egyetlen utas ki tudott szállni.\n\n• **A mentés** A fővárosi hivatásos és a gyáli önkéntes tűzoltók műszaki mentést végeznek. A helyszínen forgalmi akadályra kell számítani.",
+    "kep_kereses": {
+      "wiki": "Gyál",
+      "wiki_en": "Gyál"
+    },
+    "importance_score": 23.0,
+    "top_rank": 94,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_aed8123b67",
     "tags": [
       "leverkusen",
@@ -5660,7 +5670,7 @@
       "wiki_en": "Leverkusen"
     },
     "importance_score": 23.0,
-    "top_rank": 94,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5703,7 +5713,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 23.0,
-    "top_rank": 95,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5746,7 +5756,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 96,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5789,7 +5799,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 97,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5850,7 +5860,7 @@
       "wiki_en": "Strabag"
     },
     "importance_score": 23.0,
-    "top_rank": 98,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5893,7 +5903,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 99,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5936,7 +5946,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 100,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5979,7 +5989,7 @@
       "wiki_en": "Corund"
     },
     "importance_score": 23.0,
-    "top_rank": 101,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6022,7 +6032,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 102,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6052,7 +6062,7 @@
     "lead_hu": "A Bokor utcába helyi, badacsonytomaji és köveskáli tűzoltók vonultak....",
     "content_hu": "A Bokor utcába helyi, badacsonytomaji és köveskáli tűzoltók vonultak.",
     "importance_score": 23.0,
-    "top_rank": 103,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6095,7 +6105,7 @@
       "wiki_en": "MVM Group"
     },
     "importance_score": 23.0,
-    "top_rank": 104,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6125,7 +6135,7 @@
     "lead_hu": "Újabb családok életét tette boldogabbá gyermeke megszületése.",
     "content_hu": "Újabb családok életét tette boldogabbá gyermeke megszületése.",
     "importance_score": 23.0,
-    "top_rank": 105,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6168,7 +6178,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 106,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6211,7 +6221,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 107,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6254,7 +6264,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 108,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6284,7 +6294,7 @@
     "lead_hu": "Kvízünkben azt kell eltalálni, milyen 8 meghatározó esemény történt 2006-ban. The post Kvíz: Utazás 2006-ba – emlékszel, mik történtek 20 évvel ezelőtt? first appeared on 24.hu.",
     "content_hu": "Kvízünkben azt kell eltalálni, milyen 8 meghatározó esemény történt 2006-ban. The post Kvíz: Utazás 2006-ba – emlékszel, mik történtek 20 évvel ezelőtt? first appeared on 24.hu.",
     "importance_score": 23.0,
-    "top_rank": 109,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6327,7 +6337,7 @@
       "wiki_en": "Putnok"
     },
     "importance_score": 20.0,
-    "top_rank": 110,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6370,7 +6380,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 111,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6413,7 +6423,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 112,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6443,7 +6453,7 @@
     "lead_hu": "Pluszpénz, fényárban úszó traktorok és nagyszabású beruházás. Mutatjuk a nap híreit!",
     "content_hu": "Pluszpénz, fényárban úszó traktorok és nagyszabású beruházás. Mutatjuk a nap híreit!",
     "importance_score": 20.0,
-    "top_rank": 113,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6488,7 +6498,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 114,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6531,7 +6541,7 @@
       "wiki_en": "National Tax and Customs Administration of Hungary"
     },
     "importance_score": 20.0,
-    "top_rank": 115,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6574,7 +6584,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 116,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6617,7 +6627,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 117,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6660,7 +6670,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 118,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6721,36 +6731,6 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 119,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_ca5eb943cd",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://hargitanepe.ro//images/data/423x222/1734970593_szilveszter_ilusztr_lfcs (2)_web.JPG",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Hargita Népe",
-        "title": "Petárda helyett tűzijáték",
-        "link": "https://hargitanepe.ro/petarda-helyett-tuzijatek"
-      },
-      {
-        "source": "DUOL (Dunaújváros)",
-        "title": "Ingyenes buli lesz szilveszterkor a főtéren virslivel, pezsgővel, zenével",
-        "link": "https://www.duol.hu/helyi-kozelet/2026/12/szilveszteri-buli-dunaujvaros-program-2026?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798470407,
-    "title_hu": "Petárda helyett tűzijáték",
-    "lead_hu": "Közös szabadtéri szilveszterezésre hívják a gyer­gyó­szentmiklósiakat. A művelődési központ szervezésében koncertre és tűzijátékra fog sor kerülni.",
-    "content_hu": "Közös szabadtéri szilveszterezésre hívják a gyer­gyó­szentmiklósiakat. A művelődési központ szervezésében koncertre és tűzijátékra fog sor kerülni.",
-    "importance_score": 20.0,
     "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
@@ -6806,6 +6786,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_9d110d5ed0",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.vg.hu/2026/12/8FLcsHzjrGkqYUgrSgvgxpSuARgMyu9vdQSaJH5NVb4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzI5LzYzMDgzNGY5YzlhZTQ0YTAxNDYyOTA0NzA4ODJiODUyZDRhYTgzYTQwYTBmYzYxYjgxZjE2MTdiMTk0MTZhZWE.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Világgazdaság",
+        "title": "Oroszország megfenyegette Lengyelországot és Romániát – megszólalt Donald Tusk, a NATO vezetőit is figyelmezteti",
+        "link": "https://www.vg.hu/kozelet/2026/12/oroszorszag-fenyegetes-nato-donald-tusk?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798556663,
+    "title_hu": "Oroszország megfenyegette Lengyelországot és Romániát – megszólalt Donald Tusk, a NATO vezetőit is figyelmezteti",
+    "lead_hu": "Oroszország katonai csapásokkal fenyegette meg Lengyelországot és Romániát. Donald Tusk szerint Moszkva megpróbálja megosztani a NATO-t....",
+    "content_hu": "Oroszország katonai csapásokkal fenyegette meg Lengyelországot és Romániát. Donald Tusk szerint Moszkva megpróbálja megosztani a NATO-t.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_2cd8c566d2",
     "tags": [
       "kultura"
@@ -6825,6 +6830,31 @@
     "title_hu": "Csak most derült ki a váratlan szívhalálról: az EKG már korábban jelzi, csak épp eddig nem vették észre",
     "lead_hu": "Egy egészségesnek tűnő ember hirtelen a szívéhez kap, összeesik, és kezelés nélkül percek alatt meghal. A hirtelen szívhalál váratlanul és látszólag előzmények nélkül csap le. Amerikai kutatók a meste…",
     "content_hu": "Egy egészségesnek tűnő ember hirtelen a szívéhez kap, összeesik, és kezelés nélkül percek alatt meghal. A hirtelen szívhalál váratlanul és látszólag előzmények nélkül csap le. Amerikai kutatók a mesterséges intelligencia segítéségével felfedeztek olyan jeleltéréseket a szívben, amelyek már korábban figyelmeztethetnek e nem kívánt eseményre. Nem egy új, drága képalkotó eljárásról vagy egy teljesen új diagnosztikai eszközről van szó, hanem egy jól ismert vizsgálat új lehetőségéről.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_487c2d50a4",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "20 élethű babát nevel, és milliókat keres vele: megosztja az internetet a nő különös hobbija",
+        "link": "https://nlc.hu/szabadido/20261229/reborn-baba-elethu-influenszer/pqvk4k6"
+      }
+    ],
+    "published_at": 1798556580,
+    "title_hu": "20 élethű babát nevel, és milliókat keres vele: megosztja az internetet a nő különös hobbija",
+    "lead_hu": "Gina Kasoff úgy éli a mindennapjait, mintha húsz kisgyerekről gondoskodna. Eteti, öltözteti, fürdeti és még bevásárolni is viszi őket. Csakhogy a gyerekek valójában élethű játékbabák. Az amerikai nő k...",
+    "content_hu": "Gina Kasoff úgy éli a mindennapjait, mintha húsz kisgyerekről gondoskodna. Eteti, öltözteti, fürdeti és még bevásárolni is viszi őket. Csakhogy a gyerekek valójában élethű játékbabák. Az amerikai nő különös hobbija mára jövedelmező vállalkozássá nőtte ki magát, miközben egyre többen teszik fel a kérdést: hol ér véget az ártalmatlan játék, és hol kezdődik az egészségtelen kötődés? The post 20 élethű babát nevel, és milliókat keres vele: megosztja az internetet a nő különös hobbija first appeared on nlc.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -7081,6 +7111,56 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_460fbbf55f",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.baon.hu/2026/12/OO2Be1fKbEP1uGKY0HKnhKRRqP8Zgi1hrFi3RofbtYc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW9uL2ltYWdlcy8yMDI2LzEyLzI5L2QwOTY0OTdjMzRmZjFkY2E2OGFiOTk5NDUwZDU3YWM5MGI2MTVlODk4M2FjYTY2YWJkMzhkNzkyOTVhMjEwMTY.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BAON (Bács-Kiskun)",
+        "title": "Rossz vagy hibás a karácsonyi ajándék? Mutatjuk, mikor jár pénzvisszatérítés, csere vagy garancia!",
+        "link": "https://www.baon.hu/helyi-kozelet/2026/12/karacsonyi-ajandek-online-vasarlas-blokk-bacs-kiskun?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798555500,
+    "title_hu": "Rossz vagy hibás a karácsonyi ajándék? Mutatjuk, mikor jár pénzvisszatérítés, csere vagy garancia!",
+    "lead_hu": "Ketyeg az óra, van olyan jogunk, mely csak három napig érvényesíthető...",
+    "content_hu": "Ketyeg az óra, van olyan jogunk, mely csak három napig érvényesíthető",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_cdb8ee68dd",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.beol.hu/2026/12/Uew5ayWq68edIUray0P6JOQ93GzUCkWmB5zKY2_EW8s/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzI5LzczMzZjNjVjMWQ0ZDMxNTliOWE3ZTcyODgwMDM4MTY1YzMzYTA1NmNjNDRiMDE4NzdkNDMwYWZkMTA3NWM2ZmI.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BEOL (Békés)",
+        "title": "Megmondták a jutalmazott rendőrök, mivel csökkenthető minimálisra a balesetek száma",
+        "link": "https://www.beol.hu/helyi-kozelet/2026/12/rendor-autoklub-bekes-megye-balesetek-megelozese?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798555500,
+    "title_hu": "Megmondták a jutalmazott rendőrök, mivel csökkenthető minimálisra a balesetek száma",
+    "lead_hu": "Hagyomány, hogy az autóklubosok elismerik azokat, akik sokat tesznek a balesetek megelőzéséért....",
+    "content_hu": "Hagyomány, hogy az autóklubosok elismerik azokat, akik sokat tesznek a balesetek megelőzéséért.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_6997f0f144",
     "tags": [
       "gazdasag"
@@ -7175,31 +7255,6 @@
     "title_hu": "Halálos gázolás történt Nagykanizsán",
     "lead_hu": "Halálos közlekedési baleset történt kedden Nagykanizsán, a Trippammer Gyula utcában.",
     "content_hu": "Halálos közlekedési baleset történt kedden Nagykanizsán, a Trippammer Gyula utcában.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d51614519b",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-165999267-tozsde-technikai-elemzes-grafikon-arfolyam-eses-zuhanas-reszveny-reszv-877812.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "Történelmi csúcson a Magyar Telekom",
-        "link": "https://www.portfolio.hu/befektetes/20261229/tortenelmi-csucson-a-magyar-telekom-886033"
-      }
-    ],
-    "published_at": 1798554900,
-    "title_hu": "Történelmi csúcson a Magyar Telekom",
-    "lead_hu": "Eséssel indult a hét az amerikai tőzsdéken, kedd reggelre azonban javult a hangulat, miután Kuba egyelőre nem vágott vissza a hétfői amerikai légicsapásokra. A chiprészvények vezetésével emelkedtek re…",
-    "content_hu": "Eséssel indult a hét az amerikai tőzsdéken, kedd reggelre azonban javult a hangulat, miután Kuba egyelőre nem vágott vissza a hétfői amerikai légicsapásokra. A chiprészvények vezetésével emelkedtek reggel az ázsiai tőzsdék, Európában pedig enyhe emelkedéssel telik a kereskedés, a magyar tőzsde erősen teljesít, az OTP ismét 40 000 forint fölé emelkedett, a Telekom pedig november után először ért el új történelmi csúcsot.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -11125,31 +11180,6 @@
     "title_hu": "Forsthoffer Ágnes szerint ez a garancia arra, hogy a Tisza-kormányt nem fertőzi meg a korrupció",
     "lead_hu": "A házelnök az ellenzék felelősségéről, a miniszterelnöki felszólalások rendjének lehetséges alternatívájáról és arról is beszélt, mi a garancia, hogy a Tisza-kormány nem válik korrupttá.",
     "content_hu": "A házelnök az ellenzék felelősségéről, a miniszterelnöki felszólalások rendjének lehetséges alternatívájáról és arról is beszélt, mi a garancia, hogy a Tisza-kormány nem válik korrupttá.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_2772bf97cc",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.heol.hu/2026/12/jzpo00kJtK____h7h_HlIu0K14BOFoKrtGAHPQHEMD4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzIzL2JiMTZkMTVjNWMyMzkwYTA4MTAzMmZlMmM3YTgzYWVhNjU1NGEyNGIzYWRkOGUyOGUyMzVmY2JhYTU4ZDMxN2Q.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HEOL (Heves)",
-        "title": "Válaszoltak a mentők, kiderült, ki sérült meg az M3-ason felborult autóban",
-        "link": "https://www.heol.hu/helyi-kek-hirek/2026/12/m3-autopalya-serult-mento-korhaz-felborult-auto?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798544206,
-    "title_hu": "Válaszoltak a mentők, kiderült, ki sérült meg az M3-ason felborult autóban",
-    "lead_hu": "Kórházba szállították a sérültet az M3-ason történt baleset után.",
-    "content_hu": "Kórházba szállították a sérültet az M3-ason történt baleset után.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -24154,6 +24184,61 @@
     "top_rank": null,
     "is_top_hero": false,
     "is_top_list": false
+  },
+  {
+    "group_id": "group_597c5aa338",
+    "tags": [
+      "bubbles",
+      "adatvedelem",
+      "kibertamadas",
+      "ugyfeladatok"
+    ],
+    "fingerprint": "5026779642920bedec582cb404fea422",
+    "synth_links": [
+      "https://24.hu/belfold/2026/12/29/adatszivargas-bubbles-mosoda-breaking/",
+      "https://index.hu/belfold/2026/12/29/mosoda-biztonsag-adatok-hacker-adat-bazis-visszaeles/",
+      "https://telex.hu/belfold/2026/12/29/bubbles-mosoda-adatszivargas",
+      "https://www.portfolio.hu/gazdasag/20261229/adatszivargas-tortent-a-magyar-mosodanal-886029"
+    ],
+    "category": "Általános",
+    "image": "https://pcdn.hu/articles/images-xl/b/u/b/bubble-433512.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Több ezer ügyfél adatait lophatták el a Bubbles mosodahálózat rendszeréből",
+        "link": "https://telex.hu/belfold/2026/12/29/bubbles-mosoda-adatszivargas"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Adatszivárgás történt a magyar mosodánál",
+        "link": "https://www.portfolio.hu/gazdasag/20261229/adatszivargas-tortent-a-magyar-mosodanal-886029"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Hackertámadás érte a Bubbles rendszerét, több ezer ügyfél adatai kerülhettek veszélybe",
+        "link": "https://index.hu/belfold/2026/12/29/mosoda-biztonsag-adatok-hacker-adat-bazis-visszaeles/"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Több ezer felhasználó adatai szivároghattak ki a magyar mosodacégtől",
+        "link": "https://24.hu/belfold/2026/12/29/adatszivargas-bubbles-mosoda-breaking/"
+      }
+    ],
+    "published_at": 1798535460,
+    "title_hu": "Adatvédelmi incidens érintette a Bubbles ügyfeleit",
+    "lead_hu": "A Bubbles korábbi platformfejlesztőjének rendszerébe 2026. december 12. és 22. között illetéktelenül jutottak be, és a mosodahálózat szervere is elérhetővé vált. Több ezer ügyfél adatait próbálták letölteni; a cég nem talált bizonyítékot visszaélésre, de ennek lehetőségét nem zárja ki.",
+    "content_hu": "• **Az incidens időszaka** A fejlesztő cég december 23-án jelezte a Bubblesnek, hogy 2026. december 12. és 22. között illetéktelen hozzáférés történt a rendszerében. Ezen keresztül a mosodahálózat szervere is elérhetővé vált.\n\n• **Érintett adatok** A behatoló hozzáfért egy személyes adatokat tartalmazó adatbázishoz, és több ezer ügyfél adatainak letöltésével próbálkozott. Az érintett adatok között nevek, e-mail-címek, felhasználónevek, telefonszámok, számlázási címek, valamint a gépindítások időpontjai és helyszínei szerepeltek.\n\n• **A visszaélés és a jelszavak** A Bubbles nem rendelkezik bizonyítékkal arra, hogy az adatokat ténylegesen megszerezték vagy felhasználták, de ezt nem tudja teljes bizonyossággal kizárni. A jelszavakat védett formában tárolták, így a cég szerint azokhoz nem fértek hozzá.\n\n• **A cég intézkedései** A vállalat megkezdte az eset kivizsgálását, megerősítette informatikai védelmét, megszüntette a feltárt biztonsági rést, és további óvintézkedéseket vezetett be. Az incidenst bejelentette a Nemzeti Adatvédelmi és Információszabadság Hatóságnak, az ügyfeleknek pedig tájékoztatást küldött.\n\n• **Javasolt óvintézkedések** A Bubbles azt kéri a saját jelszót használó ügyfelektől, hogy a my.bubbles.hu oldalon állítsanak be új, máshol nem használt jelszót. A vállalat arra is figyelmeztetett, hogy kéretlen megkeresésre ne adják meg jelszavukat vagy belépési kódjukat.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 43.0,
+    "top_rank": 121,
+    "is_top_hero": false,
+    "is_top_list": true
   },
   {
     "group_id": "group_cd463592ec",
