@@ -754,7 +754,7 @@
       "wiki": "Ursula von der Leyen",
       "wiki_en": "Ursula von der Leyen"
     },
-    "importance_score": 115.0,
+    "importance_score": 108.0,
     "top_rank": 6,
     "is_top_hero": false,
     "is_top_list": true
@@ -2362,71 +2362,49 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_53c5e1fd99",
+    "group_id": "group_f146591d3f",
     "tags": [
-      "romania",
-      "befektetes",
-      "penzugyi-felugyelet",
-      "cei-szamlak"
+      "politika"
     ],
-    "fingerprint": "4e980bc46ad64cc9e68f125a3cbec92f",
-    "synth_links": [
-      "https://adevarul.ro/economie/asf-aproba-regulile-pentru-noile-conturi-de-2582782.html",
-      "https://hotnews.ro/un-nou-mod-de-a-strange-bani-pentru-pensie-cu-avantaje-fiscale-asf-a-aprobat-regulile-cum-functioneaza-si-ce-riscuri-implica-2445579",
-      "https://www.mediafax.ro/economic/noi-oportunitati-pentru-romanii-care-vor-sa-investeasca-pe-piata-de-capital-asf-a-aprobat-cadrul-de-reglementare-23867636",
-      "https://www.news.ro/economic/asf-a-aprobat-cadrul-de-reglementare-pentru-conturile-de-economii-si-de-investitii-instrumentul-incurajeaza-participarea-investitorilor-individuali-la-piata-de-capital-1922402230002026121223102006",
-      "https://www.sfin.ro/conturi-economii-investitii-asf/",
-      "https://www.zf.ro/burse-fonduri-mutuale/asf-a-aprobat-regulamentul-conturilor-de-economii-si-de-investitii-titularii-vor-putea-indica-in-mandatul-dat-administratorului-instrumentele-financiare-pe-care-le-vor-in-portofoliu-23322004"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33613/23102006/1/asf.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 6,
+    "category": "Politika",
+    "image": "http://i0.1616.ro/media/2/2701/33605/23103426/1/982384959-1503359681142566-8145953521147582255-n.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 5,
     "sources": [
       {
-        "source": "HotNews.ro",
-        "title": "Un nou mod de a strânge bani pentru pensie, cu avantaje fiscale. ASF a aprobat regulile: cum funcționează și ce riscuri implică",
-        "link": "https://hotnews.ro/un-nou-mod-de-a-strange-bani-pentru-pensie-cu-avantaje-fiscale-asf-a-aprobat-regulile-cum-functioneaza-si-ce-riscuri-implica-2445579"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "ASF a aprobat regulamentul conturilor de economii şi de investiţii: Titularii vor putea indica în mandatul dat administratorului instrumentele financiare pe care le vor în portofoliu",
-        "link": "https://www.zf.ro/burse-fonduri-mutuale/asf-a-aprobat-regulamentul-conturilor-de-economii-si-de-investitii-titularii-vor-putea-indica-in-mandatul-dat-administratorului-instrumentele-financiare-pe-care-le-vor-in-portofoliu-23322004"
-      },
-      {
         "source": "News.ro",
-        "title": "ASF a aprobat cadrul de reglementare pentru conturile de economii şi de investiţii / Instrumentul încurajează participarea investitorilor individuali la piaţa de capital",
-        "link": "https://www.news.ro/economic/asf-a-aprobat-cadrul-de-reglementare-pentru-conturile-de-economii-si-de-investitii-instrumentul-incurajeaza-participarea-investitorilor-individuali-la-piata-de-capital-1922402230002026121223102006"
+        "title": "Rogobete anunţă că pensionarii cu pensiile majorate de la 1 ianuarie nu vor pierde compensarea de 90% la medicamente: Creştem plafonul de venit pentru acordarea medicamentelor compensate cu 90%, de la 2.020 de lei la 2.168 de lei pe lună",
+        "link": "https://www.news.ro/politic-intern/rogobete-anunta-pensionarii-pensiile-majorate-1-ianuarie-vor-pierde-compensarea-90-medicamente-crestem-plafonul-venit-acordarea-medicamentelor-compensate-90-2-020-lei-2-168-lei-luna-1922405630002026121823103426"
       },
       {
-        "source": "Săptămâna Financiară",
-        "title": "ASF aprobă regulile pentru conturile de economii și investiții destinate accesului populației la piața de capital",
-        "link": "https://www.sfin.ro/conturi-economii-investitii-asf/"
-      },
-      {
-        "source": "Adevărul",
-        "title": "ASF aprobă regulile pentru noile conturi de economii și investiții. Ce avantaje fiscale au și când pot fi retrași banii",
-        "link": "https://adevarul.ro/economie/asf-aproba-regulile-pentru-noile-conturi-de-2582782.html"
+        "source": "Digi24",
+        "title": "Ce se întâmplă cu compensarea de 90% la medicamente pentru cei cu pensiile majorate de la 1 ianuarie. Explicațiile ministrului Rogobete",
+        "link": "https://www.digi24.ro/stiri/actualitate/sanatate/ce-se-intampla-cu-compensarea-de-90-la-medicamente-pentru-cei-cu-pensiile-majorate-de-la-1-ianuarie-explicatiile-ministrului-rogobete-4100737"
       },
       {
         "source": "Mediafax",
-        "title": "Noi oportunități pentru românii care vor să investească pe piața de capital. ASF a aprobat cadrul de reglementare",
-        "link": "https://www.mediafax.ro/economic/noi-oportunitati-pentru-romanii-care-vor-sa-investeasca-pe-piata-de-capital-asf-a-aprobat-cadrul-de-reglementare-23867636"
+        "title": "Crește plafonul de venit pentru acordarea medicamentelor compensate cu 90%",
+        "link": "https://www.mediafax.ro/social/creste-plafonul-de-venit-pentru-acordarea-medicamentelor-compensate-cu-90-23867813"
+      },
+      {
+        "source": "G4Media",
+        "title": "Crește plafonul de venit pentru acordarea medicamentelor compensate cu 90% / ”Era firesc să ne asigurăm că își pot continua tratamentul”",
+        "link": "https://www.g4media.ro/creste-plafonul-de-venit-pentru-acordarea-medicamentelor-compensate-cu-90-era-firesc-sa-ne-asiguram-ca-isi-pot-continua-tratamentul.html"
+      },
+      {
+        "source": "Maszol",
+        "title": "Emelkednek a nyugdíjak, nő az ártámogatott gyógyszerekre jogosító jövedelemhatár is",
+        "link": "https://maszol.ro/belfold/Emelkednek-a-nyugdijak-no-az-artamogatott-gyogyszerekre-jogosito-jovedelemhatar-is"
       }
     ],
-    "published_at": 1798631465,
-    "title_hu": "Új részletek derültek ki a román befektetési számlákról",
-    "lead_hu": "A román pénzügyi felügyelet december 29-én elfogadta a megtakarítási és befektetési számlák működési szabályait. A konstrukció egyéni portfóliók létrehozását teszi lehetővé, adózási előnyei pedig a számla típusától függnek.",
-    "content_hu": "• **Elfogadott szabályozás:** Az ASF tanácsa 2026. december 29-én hagyta jóvá a CEI-számlák létrehozásának és működtetésének feltételeit. A rendeletet közzétételre továbbítják a román Hivatalos Közlönynek.\n\n• **A számlák célja és kezelése:** A konstrukcióval a lakossági megtakarításokat a tőkepiacra irányítanák, és bővítenék a gazdaság finanszírozási forrásait. A számlákat portfóliókezelési szolgáltatás keretében kezelik; a tulajdonos megjelölheti, milyen pénzügyi eszközöket vegyenek figyelembe a portfólió kialakításakor.\n\n• **Hozzáférés és befizetések:** Magánszemélyek egy vagy több CEI-számlát is nyithatnak, akár különböző kezelőknél. A befizetés önkéntes, nincs minden szolgáltatóra érvényes jogszabályi minimum; egyes számlákra a munkáltató is fizethet a törvényi feltételek szerint.\n\n• **Befektetési forma:** A CEI nem kamatozó bankbetét: a befizetett összegeket részvényekbe, kötvényekbe vagy befektetési alapokba helyezhetik. A szolgáltatást erre jogosult bankok és befektetési szolgáltatók nyújthatják.\n\n• **Ügyfélvédelem és adminisztráció:** A szabályok kitérnek a kezelők feltételeire, az ügyfélszerződésekre, a tájékoztatásra, a díjakra és az ASF felé történő jelentésekre. Előírják a számlák elkülönített nyilvántartását és az éves kimutatást, továbbá rendezik az áthelyezést és az örökösök jogait.\n\n• **Adózás és hozzáférés:** A CEI-S és a CEI-D eltérő időpontban biztosít adóelőnyt: az egyik a befizetés, a másik a pénzfelvétel idején. Az adózási rendelkezések 2027. január 1-jén lépnek életbe; a megtakarítás főszabály szerint nyugdíjba vonuláskor vagy 65 éves kortól vehető fel.\n\n• **Előzetes egyeztetés:** A tervezetet 2026. november 26. és december 11. között bocsátották nyilvános konzultációra; az ASF a tőkepiaci szereplőktől, szakmai és fogyasztói szervezetektől, valamint magánszemélyektől is kapott észrevételeket.",
-    "title_ro": "ASF a aprobat regulile pentru conturile de economii și investiții",
-    "lead_ro": "Autoritatea de Supraveghere Financiară a aprobat, la 29 decembrie, normele de funcționare a conturilor CEI. Acestea permit constituirea unor portofolii individuale, iar facilitățile fiscale depind de tipul contului.",
-    "content_ro": "• **Reguli aprobate:** Consiliul ASF a validat la 29 decembrie 2026 condițiile de înființare și funcționare a conturilor CEI. Regulamentul urmează să fie transmis pentru publicare în Monitorul Oficial.\n\n• **Scopul și administrarea conturilor:** Instrumentul urmărește atragerea economiilor populației către piața de capital și diversificarea finanțării economiei. Conturile vor fi gestionate prin servicii de administrare a portofoliilor, iar titularii pot indica instrumentele financiare care să fie luate în calcul la alcătuirea acestora.\n\n• **Acces și contribuții:** Persoanele fizice pot deschide unul sau mai multe conturi CEI, inclusiv la administratori diferiți. Contribuțiile sunt voluntare și nu există o sumă minimă universală stabilită prin lege; în cazul anumitor conturi, poate contribui și angajatorul, în condițiile legale.\n\n• **Investiții, nu depozite:** CEI nu reprezintă un depozit bancar purtător de dobândă. Sumele pot fi investite în acțiuni, obligațiuni sau fonduri de investiții, iar serviciul poate fi oferit de bănci și firme de investiții autorizate.\n\n• **Administrare și drepturile clienților:** Regulamentul stabilește condițiile pentru administratori, regulile contractuale și obligațiile de informare, comisioanele și raportările către ASF. Sunt prevăzute evidența separată a conturilor, transmiterea unui extras anual, transferul către alt administrator și drepturile moștenitorilor.\n\n• **Fiscalitate și retrageri:** CEI-S și CEI-D oferă avantaje fiscale în momente diferite: la depunerea contribuției, respectiv la retragerea banilor. Dispozițiile fiscale intră în vigoare la 1 ianuarie 2027; în general, economiile pot fi accesate la pensionare sau după împlinirea vârstei de 65 de ani.\n\n• **Consultare publică:** Proiectul a fost supus consultării între 26 noiembrie și 11 decembrie 2026. ASF a primit observații din partea participanților la piața de capital, a organizațiilor profesionale și de protecție a consumatorilor, precum și a unor persoane fizice.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 68.0,
+    "published_at": 1798649760,
+    "title_hu": "Rogobete anunţă că pensionarii cu pensiile majorate de la 1 ianuarie nu vor pierde compensarea de 90% la medicamente: Creştem plafonul de venit pentru acordarea medicamentelor compensate cu 90%, de la 2.020 de lei la 2.168 de lei pe lună",
+    "lead_hu": "Alexandru Rogobete , ministrul Sănătăţii, anunţă miercuri că, odată cu majorarea pensiilor, creşte şi plafonul de venit pentru acordarea medicamentelor compensate cu 90%, de la 2.020 de lei la 2.168 d…",
+    "content_hu": "Alexandru Rogobete , ministrul Sănătăţii, anunţă miercuri că, odată cu majorarea pensiilor, creşte şi plafonul de venit pentru acordarea medicamentelor compensate cu 90%, de la 2.020 de lei la 2.168 de lei pe lună, astfel că pensionarii care vor avea pensiile majorate nu pierd compensarea de 90% la medicamente. Măsura a fost aprobată în şedinţa de Guvern şi se va aplica începând cu 1 ianuarie 2027.",
+    "title_ro": "Rogobete anunţă că pensionarii cu pensiile majorate de la 1 ianuarie nu vor pierde compensarea de 90% la medicamente: Creştem plafonul de venit pentru acordarea medicamentelor compensate cu 90%, de la 2.020 de lei la 2.168 de lei pe lună",
+    "lead_ro": "Alexandru Rogobete , ministrul Sănătăţii, anunţă miercuri că, odată cu majorarea pensiilor, creşte şi plafonul de venit pentru acordarea medicamentelor compensate cu 90%, de la 2.020 de lei la 2.168 d…",
+    "content_ro": "Alexandru Rogobete , ministrul Sănătăţii, anunţă miercuri că, odată cu majorarea pensiilor, creşte şi plafonul de venit pentru acordarea medicamentelor compensate cu 90%, de la 2.020 de lei la 2.168 de lei pe lună, astfel că pensionarii care vor avea pensiile majorate nu pierd compensarea de 90% la medicamente. Măsura a fost aprobată în şedinţa de Guvern şi se va aplica începând cu 1 ianuarie 2027.",
+    "importance_score": 65.0,
     "top_rank": 28,
     "is_top_hero": false,
     "is_top_list": true
@@ -2566,6 +2544,76 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_53c5e1fd99",
+    "tags": [
+      "romania",
+      "befektetes",
+      "penzugyi-felugyelet",
+      "cei-szamlak"
+    ],
+    "fingerprint": "4e980bc46ad64cc9e68f125a3cbec92f",
+    "synth_links": [
+      "https://adevarul.ro/economie/asf-aproba-regulile-pentru-noile-conturi-de-2582782.html",
+      "https://hotnews.ro/un-nou-mod-de-a-strange-bani-pentru-pensie-cu-avantaje-fiscale-asf-a-aprobat-regulile-cum-functioneaza-si-ce-riscuri-implica-2445579",
+      "https://www.mediafax.ro/economic/noi-oportunitati-pentru-romanii-care-vor-sa-investeasca-pe-piata-de-capital-asf-a-aprobat-cadrul-de-reglementare-23867636",
+      "https://www.news.ro/economic/asf-a-aprobat-cadrul-de-reglementare-pentru-conturile-de-economii-si-de-investitii-instrumentul-incurajeaza-participarea-investitorilor-individuali-la-piata-de-capital-1922402230002026121223102006",
+      "https://www.sfin.ro/conturi-economii-investitii-asf/",
+      "https://www.zf.ro/burse-fonduri-mutuale/asf-a-aprobat-regulamentul-conturilor-de-economii-si-de-investitii-titularii-vor-putea-indica-in-mandatul-dat-administratorului-instrumentele-financiare-pe-care-le-vor-in-portofoliu-23322004"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33613/23102006/1/asf.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 6,
+    "sources": [
+      {
+        "source": "HotNews.ro",
+        "title": "Un nou mod de a strânge bani pentru pensie, cu avantaje fiscale. ASF a aprobat regulile: cum funcționează și ce riscuri implică",
+        "link": "https://hotnews.ro/un-nou-mod-de-a-strange-bani-pentru-pensie-cu-avantaje-fiscale-asf-a-aprobat-regulile-cum-functioneaza-si-ce-riscuri-implica-2445579"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "ASF a aprobat regulamentul conturilor de economii şi de investiţii: Titularii vor putea indica în mandatul dat administratorului instrumentele financiare pe care le vor în portofoliu",
+        "link": "https://www.zf.ro/burse-fonduri-mutuale/asf-a-aprobat-regulamentul-conturilor-de-economii-si-de-investitii-titularii-vor-putea-indica-in-mandatul-dat-administratorului-instrumentele-financiare-pe-care-le-vor-in-portofoliu-23322004"
+      },
+      {
+        "source": "News.ro",
+        "title": "ASF a aprobat cadrul de reglementare pentru conturile de economii şi de investiţii / Instrumentul încurajează participarea investitorilor individuali la piaţa de capital",
+        "link": "https://www.news.ro/economic/asf-a-aprobat-cadrul-de-reglementare-pentru-conturile-de-economii-si-de-investitii-instrumentul-incurajeaza-participarea-investitorilor-individuali-la-piata-de-capital-1922402230002026121223102006"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "ASF aprobă regulile pentru conturile de economii și investiții destinate accesului populației la piața de capital",
+        "link": "https://www.sfin.ro/conturi-economii-investitii-asf/"
+      },
+      {
+        "source": "Adevărul",
+        "title": "ASF aprobă regulile pentru noile conturi de economii și investiții. Ce avantaje fiscale au și când pot fi retrași banii",
+        "link": "https://adevarul.ro/economie/asf-aproba-regulile-pentru-noile-conturi-de-2582782.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Noi oportunități pentru românii care vor să investească pe piața de capital. ASF a aprobat cadrul de reglementare",
+        "link": "https://www.mediafax.ro/economic/noi-oportunitati-pentru-romanii-care-vor-sa-investeasca-pe-piata-de-capital-asf-a-aprobat-cadrul-de-reglementare-23867636"
+      }
+    ],
+    "published_at": 1798631465,
+    "title_hu": "Új részletek derültek ki a román befektetési számlákról",
+    "lead_hu": "A román pénzügyi felügyelet december 29-én elfogadta a megtakarítási és befektetési számlák működési szabályait. A konstrukció egyéni portfóliók létrehozását teszi lehetővé, adózási előnyei pedig a számla típusától függnek.",
+    "content_hu": "• **Elfogadott szabályozás:** Az ASF tanácsa 2026. december 29-én hagyta jóvá a CEI-számlák létrehozásának és működtetésének feltételeit. A rendeletet közzétételre továbbítják a román Hivatalos Közlönynek.\n\n• **A számlák célja és kezelése:** A konstrukcióval a lakossági megtakarításokat a tőkepiacra irányítanák, és bővítenék a gazdaság finanszírozási forrásait. A számlákat portfóliókezelési szolgáltatás keretében kezelik; a tulajdonos megjelölheti, milyen pénzügyi eszközöket vegyenek figyelembe a portfólió kialakításakor.\n\n• **Hozzáférés és befizetések:** Magánszemélyek egy vagy több CEI-számlát is nyithatnak, akár különböző kezelőknél. A befizetés önkéntes, nincs minden szolgáltatóra érvényes jogszabályi minimum; egyes számlákra a munkáltató is fizethet a törvényi feltételek szerint.\n\n• **Befektetési forma:** A CEI nem kamatozó bankbetét: a befizetett összegeket részvényekbe, kötvényekbe vagy befektetési alapokba helyezhetik. A szolgáltatást erre jogosult bankok és befektetési szolgáltatók nyújthatják.\n\n• **Ügyfélvédelem és adminisztráció:** A szabályok kitérnek a kezelők feltételeire, az ügyfélszerződésekre, a tájékoztatásra, a díjakra és az ASF felé történő jelentésekre. Előírják a számlák elkülönített nyilvántartását és az éves kimutatást, továbbá rendezik az áthelyezést és az örökösök jogait.\n\n• **Adózás és hozzáférés:** A CEI-S és a CEI-D eltérő időpontban biztosít adóelőnyt: az egyik a befizetés, a másik a pénzfelvétel idején. Az adózási rendelkezések 2027. január 1-jén lépnek életbe; a megtakarítás főszabály szerint nyugdíjba vonuláskor vagy 65 éves kortól vehető fel.\n\n• **Előzetes egyeztetés:** A tervezetet 2026. november 26. és december 11. között bocsátották nyilvános konzultációra; az ASF a tőkepiaci szereplőktől, szakmai és fogyasztói szervezetektől, valamint magánszemélyektől is kapott észrevételeket.",
+    "title_ro": "ASF a aprobat regulile pentru conturile de economii și investiții",
+    "lead_ro": "Autoritatea de Supraveghere Financiară a aprobat, la 29 decembrie, normele de funcționare a conturilor CEI. Acestea permit constituirea unor portofolii individuale, iar facilitățile fiscale depind de tipul contului.",
+    "content_ro": "• **Reguli aprobate:** Consiliul ASF a validat la 29 decembrie 2026 condițiile de înființare și funcționare a conturilor CEI. Regulamentul urmează să fie transmis pentru publicare în Monitorul Oficial.\n\n• **Scopul și administrarea conturilor:** Instrumentul urmărește atragerea economiilor populației către piața de capital și diversificarea finanțării economiei. Conturile vor fi gestionate prin servicii de administrare a portofoliilor, iar titularii pot indica instrumentele financiare care să fie luate în calcul la alcătuirea acestora.\n\n• **Acces și contribuții:** Persoanele fizice pot deschide unul sau mai multe conturi CEI, inclusiv la administratori diferiți. Contribuțiile sunt voluntare și nu există o sumă minimă universală stabilită prin lege; în cazul anumitor conturi, poate contribui și angajatorul, în condițiile legale.\n\n• **Investiții, nu depozite:** CEI nu reprezintă un depozit bancar purtător de dobândă. Sumele pot fi investite în acțiuni, obligațiuni sau fonduri de investiții, iar serviciul poate fi oferit de bănci și firme de investiții autorizate.\n\n• **Administrare și drepturile clienților:** Regulamentul stabilește condițiile pentru administratori, regulile contractuale și obligațiile de informare, comisioanele și raportările către ASF. Sunt prevăzute evidența separată a conturilor, transmiterea unui extras anual, transferul către alt administrator și drepturile moștenitorilor.\n\n• **Fiscalitate și retrageri:** CEI-S și CEI-D oferă avantaje fiscale în momente diferite: la depunerea contribuției, respectiv la retragerea banilor. Dispozițiile fiscale intră în vigoare la 1 ianuarie 2027; în general, economiile pot fi accesate la pensionare sau după împlinirea vârstei de 65 de ani.\n\n• **Consultare publică:** Proiectul a fost supus consultării între 26 noiembrie și 11 decembrie 2026. ASF a primit observații din partea participanților la piața de capital, a organizațiilor profesionale și de protecție a consumatorilor, precum și a unor persoane fizice.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 63.0,
+    "top_rank": 31,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_ecb1d0f47e",
     "tags": [
       "aur",
@@ -2631,7 +2679,7 @@
       "wiki_en": "Alliance for the Union of Romanians"
     },
     "importance_score": 63.0,
-    "top_rank": 31,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2701,7 +2749,7 @@
       "wiki_en": ""
     },
     "importance_score": 63.0,
-    "top_rank": 32,
+    "top_rank": 33,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2771,7 +2819,7 @@
       "wiki_en": "Marco Rubio"
     },
     "importance_score": 63.0,
-    "top_rank": 33,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2829,7 +2877,7 @@
       "wiki_en": "Boris Pistorius"
     },
     "importance_score": 60.0,
-    "top_rank": 34,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2888,7 +2936,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 60.0,
-    "top_rank": 35,
+    "top_rank": 36,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2949,7 +2997,7 @@
     "lead_ro": "Luca de Meo, directorul general al Kering, a vorbit despre cei mai mari cumpărători ai Gucci în cadrul unei reuniuni interne desfășurate la Florența pe 4 decembrie. Într-o înregistrare ajunsă în spațiul public, el s-a referit la cheltuielile anuale ale acestor clienți și la relația companiei cu ei.",
     "content_ro": "• **Reuniunea din 4 decembrie** De Meo a discutat la un eveniment intern Gucci, organizat la Florența, despre clienții din categoria Very Important Customer, prescurtat VIC. Înregistrarea a devenit publică marți.\n\n• **Cheltuielile clienților VIP** Potrivit înregistrării, directorul a vorbit despre cumpărători care alocă anual 20.000, 30.000, 50.000 sau chiar 100.000 de euro produselor de lux. El a menționat și un grup recurent de 20–30 de persoane, invitate la cine și alte evenimente, cu care compania ajunge să dezvolte relații apropiate.\n\n• **Reacția Kering și a unui client** Un purtător de cuvânt al grupului nu a contestat exactitatea relatării, dar a spus că afirmațiile nu redau fondul și atmosfera discuției. Un client Gucci citat de Financial Times a apreciat comentariile drept jignitoare.\n\n• **Un alt fragment al înregistrării** În Ajunul Crăciunului a apărut o nouă secvență de la aceeași reuniune. Francesca Bellettini, CEO-ul Gucci, a discutat despre prețuri și a folosit geanta Marmont ca exemplu: prețul de vânzare crescuse, deși costul pielii scăzuse la jumătate, ceea ce a mărit marja produsului.\n\n• **Situația grupului** Pe lângă Gucci, Kering deține Saint Laurent, Bottega Veneta, Balenciaga și Alexander McQueen. Vânzările Gucci au scăzut, iar acțiunile Kering au pierdut aproape 50% în 2026, atingând în decembrie minimul ultimilor zece ani.",
     "importance_score": 58.0,
-    "top_rank": 36,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3017,49 +3065,6 @@
       "wiki_en": ""
     },
     "importance_score": 58.0,
-    "top_rank": 37,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_f146591d3f",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "http://i0.1616.ro/media/2/2701/33605/23103426/1/982384959-1503359681142566-8145953521147582255-n.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Rogobete anunţă că pensionarii cu pensiile majorate de la 1 ianuarie nu vor pierde compensarea de 90% la medicamente: Creştem plafonul de venit pentru acordarea medicamentelor compensate cu 90%, de la 2.020 de lei la 2.168 de lei pe lună",
-        "link": "https://www.news.ro/politic-intern/rogobete-anunta-pensionarii-pensiile-majorate-1-ianuarie-vor-pierde-compensarea-90-medicamente-crestem-plafonul-venit-acordarea-medicamentelor-compensate-90-2-020-lei-2-168-lei-luna-1922405630002026121823103426"
-      },
-      {
-        "source": "Digi24",
-        "title": "Ce se întâmplă cu compensarea de 90% la medicamente pentru cei cu pensiile majorate de la 1 ianuarie. Explicațiile ministrului Rogobete",
-        "link": "https://www.digi24.ro/stiri/actualitate/sanatate/ce-se-intampla-cu-compensarea-de-90-la-medicamente-pentru-cei-cu-pensiile-majorate-de-la-1-ianuarie-explicatiile-ministrului-rogobete-4100737"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Crește plafonul de venit pentru acordarea medicamentelor compensate cu 90%",
-        "link": "https://www.mediafax.ro/social/creste-plafonul-de-venit-pentru-acordarea-medicamentelor-compensate-cu-90-23867813"
-      },
-      {
-        "source": "G4Media",
-        "title": "Crește plafonul de venit pentru acordarea medicamentelor compensate cu 90% / ”Era firesc să ne asigurăm că își pot continua tratamentul”",
-        "link": "https://www.g4media.ro/creste-plafonul-de-venit-pentru-acordarea-medicamentelor-compensate-cu-90-era-firesc-sa-ne-asiguram-ca-isi-pot-continua-tratamentul.html"
-      }
-    ],
-    "published_at": 1798649760,
-    "title_hu": "Rogobete anunţă că pensionarii cu pensiile majorate de la 1 ianuarie nu vor pierde compensarea de 90% la medicamente: Creştem plafonul de venit pentru acordarea medicamentelor compensate cu 90%, de la 2.020 de lei la 2.168 de lei pe lună",
-    "lead_hu": "Alexandru Rogobete , ministrul Sănătăţii, anunţă miercuri că, odată cu majorarea pensiilor, creşte şi plafonul de venit pentru acordarea medicamentelor compensate cu 90%, de la 2.020 de lei la 2.168 d…",
-    "content_hu": "Alexandru Rogobete , ministrul Sănătăţii, anunţă miercuri că, odată cu majorarea pensiilor, creşte şi plafonul de venit pentru acordarea medicamentelor compensate cu 90%, de la 2.020 de lei la 2.168 de lei pe lună, astfel că pensionarii care vor avea pensiile majorate nu pierd compensarea de 90% la medicamente. Măsura a fost aprobată în şedinţa de Guvern şi se va aplica începând cu 1 ianuarie 2027.",
-    "title_ro": "Rogobete anunţă că pensionarii cu pensiile majorate de la 1 ianuarie nu vor pierde compensarea de 90% la medicamente: Creştem plafonul de venit pentru acordarea medicamentelor compensate cu 90%, de la 2.020 de lei la 2.168 de lei pe lună",
-    "lead_ro": "Alexandru Rogobete , ministrul Sănătăţii, anunţă miercuri că, odată cu majorarea pensiilor, creşte şi plafonul de venit pentru acordarea medicamentelor compensate cu 90%, de la 2.020 de lei la 2.168 d…",
-    "content_ro": "Alexandru Rogobete , ministrul Sănătăţii, anunţă miercuri că, odată cu majorarea pensiilor, creşte şi plafonul de venit pentru acordarea medicamentelor compensate cu 90%, de la 2.020 de lei la 2.168 de lei pe lună, astfel că pensionarii care vor avea pensiile majorate nu pierd compensarea de 90% la medicamente. Măsura a fost aprobată în şedinţa de Guvern şi se va aplica începând cu 1 ianuarie 2027.",
-    "importance_score": 55.0,
     "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
@@ -4096,181 +4101,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_bf8a7840b1",
-    "tags": [
-      "lavina",
-      "fogarasi-havasok",
-      "hegyimentes",
-      "turistak"
-    ],
-    "fingerprint": "ef986049b795b4f7de3c43ce6db237a3",
-    "synth_links": [
-      "https://www.g4media.ro/operatiune-a-salvamontistilor-de-peste-24-de-ore-pentru-recuperarea-a-patru-turisti-surprinsi-de-avalansa-in-muntii-fagaras.html",
-      "https://www.news.ro/eveniment/brasov-patru-turisti-surprinsi-avalansa-muntii-fagaras-au-reusit-ajunga-refugiul-vistea-mare-prima-interventie-salvamontistilor-oprita-cauza-vremii-actiune-salvare-ar-urma-inceapa-cursul-noptii-1922402829002026121923099704",
-      "https://www.news.ro/eveniment/brasov-patru-turisti-surprinsi-avalansa-muntii-fagaras-au-reusit-ajunga-refugiul-vistea-mare-prima-interventie-salvamontistilor-oprita-cauza-vremii-actiune-salvare-ar-urma-inceapa-cursul-noptii-1922402829012026121923099704",
-      "https://www.news.ro/eveniment/turistii-surprinsi-de-o-avalansa-in-amuntii-fagaras-coborati-in-siguranta-la-baza-muntelui-1922404630062026121323102413",
-      "https://www.news.ro/eveniment/turistii-surprinsi-de-o-avalansa-in-muntii-fagaras-coborati-in-siguranta-la-baza-muntelui-1922404630062026121323102413"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33631/23099704/1/salvamont-brasov.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Operaţiune a salvamontiştilor de peste 24 de ore pentru recuperarea a patru turişti surprinşi de avalanşă în Munţii Făgăraş",
-        "link": "https://www.g4media.ro/operatiune-a-salvamontistilor-de-peste-24-de-ore-pentru-recuperarea-a-patru-turisti-surprinsi-de-avalansa-in-muntii-fagaras.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Braşov: Patru turişti surprinşi de o avalanşă în Munţii Făgăraş au reuşit să ajungă la refugiul Viştea Mare/ O primă intervenţie a salvamontiştilor, oprită din cauza vremii/ O nouă acţiune de salvare ar urma să înceapă în cursul nopţii, dinspre Argeş",
-        "link": "https://www.news.ro/eveniment/brasov-patru-turisti-surprinsi-avalansa-muntii-fagaras-au-reusit-ajunga-refugiul-vistea-mare-prima-interventie-salvamontistilor-oprita-cauza-vremii-actiune-salvare-ar-urma-inceapa-cursul-noptii-1922402829012026121923099704"
-      },
-      {
-        "source": "News.ro",
-        "title": "Turiştii surprinşi de o avalanşă în âMunţii Făgăraş, coborâţi în siguranţă la baza muntelui",
-        "link": "https://www.news.ro/eveniment/turistii-surprinsi-de-o-avalansa-in-amuntii-fagaras-coborati-in-siguranta-la-baza-muntelui-1922404630062026121323102413"
-      },
-      {
-        "source": "News.ro",
-        "title": "Turiştii surprinşi de o avalanşă în Munţii Făgăraş, coborâţi în siguranţă la baza muntelui",
-        "link": "https://www.news.ro/eveniment/turistii-surprinsi-de-o-avalansa-in-muntii-fagaras-coborati-in-siguranta-la-baza-muntelui-1922404630062026121323102413"
-      }
-    ],
-    "published_at": 1798631166,
-    "title_hu": "Biztonságban lehozták a Fogarasi-havasokban lavinát átélt négy turistát",
-    "lead_hu": "A brassói és az argesi hegyimentők szerda délutánra a hegy lábához kísérték a Fogarasi-havasokban lavinát átélt négy turistát. A mentést a jeges terep, a gyenge látási viszonyok és a szél által felkavart hó nehezítette; a csoport egyik tagja korábban karjának sérüléséről számolt be.",
-    "content_hu": "• **Szerda délután befejeződött a mentés**: A négy turistát biztonságban lehozták a hegyről, és eljuttatták annak lábához. A műveletben brassói és argesi hegyimentők vettek részt.\n\n• **Nehéz körülmények között haladtak a mentők**: Az útvonal több szakaszát jég borította, a látást az alacsonyan húzódó felhőzet és a szél által felvert hó is rontotta.\n\n• **A turisták a Viștea Mare menedékhelyen töltötték az éjszakát**: A csoport egyik tagja korábban felső végtagi sérülést jelzett. A mentés első kísérletét a rossz időjárás és a veszélyes terep miatt félbeszakították.",
-    "title_ro": "Patru turiști surprinși de avalanșă în Munții Făgăraș au fost coborâți în siguranță",
-    "lead_ro": "Salvamontiști din Brașov și Argeș au ajuns cu cei patru turiști la baza muntelui miercuri după-amiază. Intervenția a fost îngreunată de gheața de pe traseu, vizibilitatea redusă și zăpada purtată de vânt; unul dintre turiști semnalase anterior o rană la braț.",
-    "content_ro": "• **Intervenția s-a încheiat miercuri după-amiază**: Cei patru turiști au fost coborâți în siguranță de pe munte până la baza acestuia. La acțiune au participat salvamontiști din județele Brașov și Argeș.\n\n• **Condițiile de pe traseu au îngreunat deplasarea**: Mai multe porțiuni erau acoperite cu gheață, iar plafonul coborât de nori și zăpada spulberată de vânt au redus vizibilitatea.\n\n• **Turiștii au petrecut noaptea la refugiul Viștea Mare**: Un membru al grupului semnalase anterior o leziune la un braț. Prima încercare de intervenție fusese întreruptă din cauza vremii nefavorabile și a terenului periculos.",
-    "kep_kereses": {
-      "wiki": "Fogarasi-havasok",
-      "wiki_en": "Făgăraș Mountains"
-    },
-    "importance_score": 48.0,
-    "top_rank": 56,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_38333b9623",
-    "tags": [
-      "fogarasi-havasok",
-      "hegyimentes",
-      "lavina",
-      "mentoakcio"
-    ],
-    "fingerprint": "ec4ec9a204647fcab1a17b7e27b39bae",
-    "synth_links": [
-      "https://adevarul.ro/stiri-locale/brasov/salvamontisti-din-arges-si-brasov-misiune-de-2582663.html",
-      "https://stirileprotv.ro/stiri/actualitate/misiune-de-salvare-in-conditii-extreme-in-muntii-fagaras-patru-turisti-asteapta-ajutor-de-peste-doua-zile.html",
-      "https://www.digi24.ro/stiri/actualitate/operatiune-de-salvare-in-muntii-fagaras-salvamontistii-vor-sa-recupereze-patru-turisti-ramasi-blocati-in-refugiul-portita-vistei-4099617",
-      "https://www.news.ro/eveniment/salvamontistii-din-arges-si-brasov-operatiune-de-recuperare-a-patru-turisti-ramasi-in-refugiul-portita-vistei-conditiile-meteorologice-din-zona-sunt-aspre-video-1922404030002026120623100864"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33631/23100864/1/salvamont-bv-5-dec-26.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Salvamontiști din Argeș și Brașov, misiune de salvare în Munții Făgăraș. Patru turiști au rămas blocați la Refugiul Portița Viștei",
-        "link": "https://adevarul.ro/stiri-locale/brasov/salvamontisti-din-arges-si-brasov-misiune-de-2582663.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Salvamontiştii din Argeş şi Braşov, operaţiune de recuperare a patru turişti rămaşi în Refugiul Portiţa Viştei / Condiţiile meteorologice din zonă sunt aspre – VIDEO",
-        "link": "https://www.news.ro/eveniment/salvamontistii-din-arges-si-brasov-operatiune-de-recuperare-a-patru-turisti-ramasi-in-refugiul-portita-vistei-conditiile-meteorologice-din-zona-sunt-aspre-video-1922404030002026120623100864"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Misiune de salvare în condiții extreme în Munții Făgăraș. Patru turiști așteaptă ajutor de peste două zile",
-        "link": "https://stirileprotv.ro/stiri/actualitate/misiune-de-salvare-in-conditii-extreme-in-muntii-fagaras-patru-turisti-asteapta-ajutor-de-peste-doua-zile.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Operaţiune de salvare în Munţii Făgăraş. Salvamontiştii au ajuns la turiştii rămaşi blocați în Refugiul Portiţa Viştei",
-        "link": "https://www.digi24.ro/stiri/actualitate/operatiune-de-salvare-in-muntii-fagaras-salvamontistii-vor-sa-recupereze-patru-turisti-ramasi-blocati-in-refugiul-portita-vistei-4099617"
-      }
-    ],
-    "published_at": 1798631069,
-    "title_hu": "Megérkeztek a hegyimentők a Fogarasi-havasokban rekedt turistákhoz",
-    "lead_hu": "A Brassó és Argeș megyei hegyimentők szerda reggel, csaknem hétórás gyaloglás után elérték a Portița Viștei menedékházat. A négy, több mint 48 órája a hegyen tartózkodó turistát megvizsgálják, majd kiválasztják a biztonságos lejutás módját.",
-    "content_hu": "• **Elérték a menedékházat:** A 16 fős mentőcsapat hajnali 3 órakor indult a Nucșoara melletti Salvamont-bázisról, a Stâna lui Burnei érintésével. Közel hét óra alatt jutottak fel a Portița Viștei menedékházhoz, ahol a négy turistát megtalálták.\n\n• **Több mint két napja a hegyen vannak:** A turisták szerda előtti reggel kértek segítséget, miután lavina sodorta el őket; saját erejükből kijutottak a hó alól. A menedékházban húzódtak meg, és víz-, valamint élelmiszerkészletük is van.\n\n• **Egyikük keze eltörhetett:** Az előzetes információk szerint az egyik turistának kézsérülése van. A mentők a helyszínen mérik fel az állapotukat és a terepviszonyokat, majd ezek alapján döntenek a leereszkedés legbiztonságosabb módjáról.\n\n• **Az időjárás akadályozza a mentést:** A térségben mínusz 10 Celsius-fok van, a szél óránként körülbelül 35–40 kilométeres, a hótakaró pedig meghaladja az 50 centimétert, egyes becslések szerint eléri a 60 centimétert. A kedden megkezdett mentési kísérletet az időjárás és az útvonal kockázatai miatt félbeszakították; az akciót éjszaka folytatták.",
-    "title_ro": "Salvamontiștii au ajuns la turiștii blocați în Munții Făgăraș",
-    "lead_ro": "Echipele Salvamont din județele Brașov și Argeș au ajuns miercuri dimineață la Refugiul Portița Viștei, după aproape șapte ore de mers. Cei patru turiști se află pe munte de peste 48 de ore, iar salvatorii le evaluează starea și condițiile din teren pentru a stabili coborârea în siguranță.",
-    "content_ro": "• **Salvatorii au ajuns la refugiu:** Cei 16 salvamontiști au pornit la ora 03:00 de la baza din Nucșoara și au trecut prin zona Stâna lui Burnei. După aproape șapte ore de deplasare, au găsit cei patru turiști la Refugiul Portița Viștei.\n\n• **Turiștii sunt pe munte de peste două zile:** Aceștia au cerut ajutor în dimineața zilei precedente, după ce au fost surprinși de o avalanșă, dar au reușit să iasă din zona afectată. S-au adăpostit în refugiu și au apă și alimente.\n\n• **Unul dintre turiști ar putea avea mâna ruptă:** Informațiile preliminare indică o accidentare la mână. Salvatorii verifică starea celor patru și situația de pe traseu înainte de a decide cea mai sigură modalitate de coborâre.\n\n• **Vremea îngreunează intervenția:** În zonă sunt minus 10 grade Celsius, vântul bate cu aproximativ 35–40 km/h, iar stratul de zăpadă depășește 50 de centimetri și este estimat în unele relatări la circa 60 de centimetri. O primă tentativă, începută marți, a fost oprită din cauza vremii și a riscurilor de pe traseu; operațiunea a fost reluată în timpul nopții.",
-    "kep_kereses": {
-      "wiki": "Fogarasi-havasok",
-      "wiki_en": "Făgăraș Mountains"
-    },
-    "importance_score": 48.0,
-    "top_rank": 57,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_275c9f3f15",
-    "tags": [
-      "konstanca-megye",
-      "cogealac",
-      "rablasi-ugy",
-      "benzodiazepin"
-    ],
-    "fingerprint": "b6facc4c64b20a9ebb9317c6e99cd748",
-    "synth_links": [
-      "https://adevarul.ro/stiri-locale/constanta/o-femeie-din-constanta-ar-fi-adormit-o-batrana-cu-2582744.html",
-      "https://stirileprotv.ro/stiri/actualitate/femeia-care-ar-fi-furat-bani-si-bijuterii-era-prietena-cu-victima-pe-care-ar-fi-sedat-o-inainte-de-jaf.html",
-      "https://stirileprotv.ro/stiri/actualitate/o-femeie-din-constanta-ar-fi-drogat-o-batrana-cu-care-a-baut-cafea-a-furat-bani-si-bijuterii-din-locuinta-victimei.html",
-      "https://www.news.ro/eveniment/constanta-femeie-retinuta-dupa-furat-bani-bijuterii-locuinta-unei-batrane-vizitase-bea-cafea-analizele-toxicologice-au-indicat-prezenta-unor-substante-efect-sedativ-organismul-victimei-1922402930002026120923101291"
-    ],
-    "category": "Gazdaság",
-    "image": "http://i0.1616.ro/media/2/2701/33631/23101291/1/politia-noua.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "O femeie din Constanța ar fi drogat o bătrână cu care a băut cafea. A furat bani și bijuterii din locuința victimei",
-        "link": "https://stirileprotv.ro/stiri/actualitate/o-femeie-din-constanta-ar-fi-drogat-o-batrana-cu-care-a-baut-cafea-a-furat-bani-si-bijuterii-din-locuinta-victimei.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Constanţa: O femeie a fost reţinută, după ce a furat bani şi bijuterii din locuinţa unei bătrâne pe care o vizitase pentru a bea o cafea / Analizele toxicologice au indicat prezenţa unor substanţe cu efect sedativ în organismul victimei",
-        "link": "https://www.news.ro/eveniment/constanta-femeie-retinuta-dupa-furat-bani-bijuterii-locuinta-unei-batrane-vizitase-bea-cafea-analizele-toxicologice-au-indicat-prezenta-unor-substante-efect-sedativ-organismul-victimei-1922402930002026120923101291"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Femeia care ar fi furat bani și bijuterii era prietenă cu victima, pe care ar fi sedat-o înainte de jaf",
-        "link": "https://stirileprotv.ro/stiri/actualitate/femeia-care-ar-fi-furat-bani-si-bijuterii-era-prietena-cu-victima-pe-care-ar-fi-sedat-o-inainte-de-jaf.html"
-      },
-      {
-        "source": "Adevărul",
-        "title": "O femeie din Constanța ar fi adormit o bătrână cu substanțe sedative, apoi i-ar fi furat banii și bijuteriile. Ce au descoperit polițiștii",
-        "link": "https://adevarul.ro/stiri-locale/constanta/o-femeie-din-constanta-ar-fi-adormit-o-batrana-cu-2582744.html"
-      }
-    ],
-    "published_at": 1798630914,
-    "title_hu": "Egy 65 éves nő ismerősét gyanúsítják a cogealaci rablással",
-    "lead_hu": "A rendőrség szerint egy 58 éves nő nyugtató hatású szert adhatott kávéba 65 éves ismerősének, majd pénzt és aranytárgyakat vihetett el a lakásából. A gyanúsítottat 24 órára őrizetbe vették, az eltulajdonított értékek mintegy 70 százalékát visszaszerezték.",
-    "content_hu": "• **December 21-én történt az eset:** A 58 éves nő Cogealac településen látogatta meg 65 éves ismerősét; a két nő kávét ivott. A vendéglátó később szédült és erős álmosságot érzett, ezért kórházba szállították.\n\n• **Benzodiazepint mutattak ki:** A sértett toxikológiai vizsgálata benzodiazepin-típusú anyag jelenlétét jelezte. A rendőrség a gyanúsított lakásában nyugtató hatású tablettákat talált; azokhoz a nőnek receptje volt.\n\n• **Pénz és aranytárgyak tűntek el:** A nyomozók szerint a nő 2700 lejt, négy gyűrűt, két karikagyűrűt és egy gyűjteménybe illő fülbevalót vitt el.\n\n• **A kár körülbelül 70 százalékát visszaszerezték:** A 2700 lejt, két karikagyűrűt és egy aranygyűrűt visszaadtak a sértettnek.\n\n• **A gyanúsítottat 24 órára őrizetbe vették:** Minősített rablás gyanújával folyik ellene eljárás. A hatóságok előzetes letartóztatására tehetnek javaslatot, a nyomozás folytatódik.",
-    "title_ro": "O femeie este suspectată că și-a jefuit o cunoștință în Cogealac",
-    "lead_ro": "Potrivit polițiștilor, o femeie de 58 de ani ar fi pus o substanță sedativă în cafeaua unei cunoștințe de 65 de ani, apoi ar fi luat bani și obiecte din aur din locuința acesteia. Suspecta a fost reținută pentru 24 de ore, iar autoritățile au recuperat aproximativ 70% din bunurile reclamate.",
-    "content_ro": "• **Incidentul a avut loc pe 21 decembrie:** Femeia de 58 de ani a vizitat-o pe o cunoștință de 65 de ani în localitatea Cogealac, iar cele două au băut cafea. Gazda a început ulterior să se simtă amețită și foarte somnolentă, fiind transportată la spital.\n\n• **Analizele au indicat benzodiazepine:** Testele toxicologice efectuate victimei au arătat prezența unor substanțe din această categorie. În locuința suspectei, polițiștii au găsit comprimate cu efect sedativ, pentru care femeia avea rețetă.\n\n• **Din locuință ar fi dispărut bani și bijuterii:** Anchetatorii susțin că suspecta ar fi luat 2.700 de lei, patru inele, două verighete și un cercel de colecție.\n\n• **A fost recuperat circa 70% din prejudiciu:** Victimei i-au fost restituite cei 2.700 de lei, două verighete și un inel de aur.\n\n• **Suspecta a fost reținută pentru 24 de ore:** Femeia este cercetată pentru tâlhărie calificată. Autoritățile ar putea solicita arestarea preventivă, iar ancheta continuă.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 48.0,
-    "top_rank": 58,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_e841dbeb03",
     "tags": [
       "aur",
@@ -4326,7 +4156,7 @@
       "wiki_en": ""
     },
     "importance_score": 48.0,
-    "top_rank": 59,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4364,7 +4194,7 @@
     "lead_ro": "Numirea lui Costel-Marius Petre la conducerea Agenţiei Naţionale pentru Pescuit şi Acvacultură (ANPA) s-a realizat pe baza documentelor existente la dosar la momentul emiterii ordinului de numire, Min…",
     "content_ro": "Numirea lui Costel-Marius Petre la conducerea Agenţiei Naţionale pentru Pescuit şi Acvacultură (ANPA) s-a realizat pe baza documentelor existente la dosar la momentul emiterii ordinului de numire, Ministerul Agriculturii şi Dezvoltării Rurale neavând atribuţii de expertiză criminalistică a documentelor prezentate în vederea ocupării unei funcţii, informează MADR printr-un comunicat.",
     "importance_score": 45.0,
-    "top_rank": 60,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4402,7 +4232,7 @@
     "lead_ro": "Ministrul de Externe, Dan Neculăescu, a prezentat miercuri un bilanţ al mandatului preluat în luna octombrie, el arătând că avem un focus mai mare al NATO pe Marea Neagră, mai multe misiuni aliate de …",
     "content_ro": "Ministrul de Externe, Dan Neculăescu, a prezentat miercuri un bilanţ al mandatului preluat în luna octombrie, el arătând că avem un focus mai mare al NATO pe Marea Neagră, mai multe misiuni aliate de monitorizare şi patrulare şi aliaţi care continuă să vină în România cu capabilităţi, dar şi aliaţi care sunt deja aici: Statele Unite ale Americii, Franţa, Polonia, Portugalia, Slovacia şi mulţi alţii. El spune că nu va ezita să intervină pentru drepturile românilor din Ucraina şi aminteşte că a creat un grup în Ministerul Afaceri Externe care se ocupă de dialogul cu comunitatea noastră din această ţară.",
     "importance_score": 45.0,
-    "top_rank": 61,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4456,7 +4286,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 62,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4514,7 +4344,7 @@
       "wiki_en": ""
     },
     "importance_score": 45.0,
-    "top_rank": 63,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4573,7 +4403,7 @@
       "wiki_en": "Ilie Bolojan"
     },
     "importance_score": 45.0,
-    "top_rank": 64,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4626,60 +4456,182 @@
       "wiki_en": "Bucharest"
     },
     "importance_score": 43.0,
-    "top_rank": 65,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_1ee87104e8",
+    "group_id": "group_bf8a7840b1",
     "tags": [
-      "revelion",
-      "ig-su",
-      "pompieri",
-      "smurd",
-      "siguranta"
+      "lavina",
+      "fogarasi-havasok",
+      "hegyimentes",
+      "turistak"
     ],
-    "fingerprint": "a7b578b6ef5b606fc74b81ec58457b7b",
+    "fingerprint": "ef986049b795b4f7de3c43ce6db237a3",
     "synth_links": [
-      "https://www.g4media.ro/cinci-greseli-pe-care-sa-le-eviti-de-revelion-la-recomandarea-pompierilor.html",
-      "https://www.mediafax.ro/stirile-zilei/cinci-greseli-pe-care-sa-le-eviti-de-revelion-recomandarile-pompierilor-pentru-noaptea-dintre-ani-23867630",
-      "https://www.sfin.ro/siguranta-de-revelion/"
+      "https://www.g4media.ro/operatiune-a-salvamontistilor-de-peste-24-de-ore-pentru-recuperarea-a-patru-turisti-surprinsi-de-avalansa-in-muntii-fagaras.html",
+      "https://www.news.ro/eveniment/brasov-patru-turisti-surprinsi-avalansa-muntii-fagaras-au-reusit-ajunga-refugiul-vistea-mare-prima-interventie-salvamontistilor-oprita-cauza-vremii-actiune-salvare-ar-urma-inceapa-cursul-noptii-1922402829002026121923099704",
+      "https://www.news.ro/eveniment/brasov-patru-turisti-surprinsi-avalansa-muntii-fagaras-au-reusit-ajunga-refugiul-vistea-mare-prima-interventie-salvamontistilor-oprita-cauza-vremii-actiune-salvare-ar-urma-inceapa-cursul-noptii-1922402829012026121923099704",
+      "https://www.news.ro/eveniment/turistii-surprinsi-de-o-avalansa-in-amuntii-fagaras-coborati-in-siguranta-la-baza-muntelui-1922404630062026121323102413",
+      "https://www.news.ro/eveniment/turistii-surprinsi-de-o-avalansa-in-muntii-fagaras-coborati-in-siguranta-la-baza-muntelui-1922404630062026121323102413"
     ],
     "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/whatsapp-image-2026-11-08-at-16-03-10-1024x682.jpeg",
+    "image": "http://i0.1616.ro/media/2/2701/33631/23099704/1/salvamont-brasov.jpg?width=800",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 3,
+    "sources_count": 4,
     "sources": [
       {
-        "source": "Săptămâna Financiară",
-        "title": "IGSU anunță mobilizarea a 4.500 de pompieri de Revelion și avertizează asupra celor cinci greșeli de evitat",
-        "link": "https://www.sfin.ro/siguranta-de-revelion/"
-      },
-      {
         "source": "G4Media",
-        "title": "Cinci greșeli pe care să le eviți de Revelion, la recomandarea pompierilor",
-        "link": "https://www.g4media.ro/cinci-greseli-pe-care-sa-le-eviti-de-revelion-la-recomandarea-pompierilor.html"
+        "title": "Operaţiune a salvamontiştilor de peste 24 de ore pentru recuperarea a patru turişti surprinşi de avalanşă în Munţii Făgăraş",
+        "link": "https://www.g4media.ro/operatiune-a-salvamontistilor-de-peste-24-de-ore-pentru-recuperarea-a-patru-turisti-surprinsi-de-avalansa-in-muntii-fagaras.html"
       },
       {
-        "source": "Mediafax",
-        "title": "Cinci greșeli pe care să le eviți de Revelion. Recomandările pompierilor pentru noaptea dintre ani",
-        "link": "https://www.mediafax.ro/stirile-zilei/cinci-greseli-pe-care-sa-le-eviti-de-revelion-recomandarile-pompierilor-pentru-noaptea-dintre-ani-23867630"
+        "source": "News.ro",
+        "title": "Braşov: Patru turişti surprinşi de o avalanşă în Munţii Făgăraş au reuşit să ajungă la refugiul Viştea Mare/ O primă intervenţie a salvamontiştilor, oprită din cauza vremii/ O nouă acţiune de salvare ar urma să înceapă în cursul nopţii, dinspre Argeş",
+        "link": "https://www.news.ro/eveniment/brasov-patru-turisti-surprinsi-avalansa-muntii-fagaras-au-reusit-ajunga-refugiul-vistea-mare-prima-interventie-salvamontistilor-oprita-cauza-vremii-actiune-salvare-ar-urma-inceapa-cursul-noptii-1922402829012026121923099704"
+      },
+      {
+        "source": "News.ro",
+        "title": "Turiştii surprinşi de o avalanşă în âMunţii Făgăraş, coborâţi în siguranţă la baza muntelui",
+        "link": "https://www.news.ro/eveniment/turistii-surprinsi-de-o-avalansa-in-amuntii-fagaras-coborati-in-siguranta-la-baza-muntelui-1922404630062026121323102413"
+      },
+      {
+        "source": "News.ro",
+        "title": "Turiştii surprinşi de o avalanşă în Munţii Făgăraş, coborâţi în siguranţă la baza muntelui",
+        "link": "https://www.news.ro/eveniment/turistii-surprinsi-de-o-avalansa-in-muntii-fagaras-coborati-in-siguranta-la-baza-muntelui-1922404630062026121323102413"
       }
     ],
-    "published_at": 1798631133,
-    "title_hu": "Több ezer tűzoltó készül a szilveszteri időszakra Romániában",
-    "lead_hu": "A román katasztrófavédelem mintegy 4500 tűzoltót és több mint 4000 technikai eszközt állít készenlétbe az évváltás körüli napokra. A hatóság az otthoni tűz- és balesetveszélyek megelőzésére is felhívta a figyelmet.",
-    "content_hu": "• **Készenléti állomány:** Az év vége előtti időszakban, szilveszter éjszakáján és az azt követő napokban körülbelül 4500 tűzoltó, valamint több mint 4000 technikai eszköz áll szolgálatba. Feladatuk a sürgősségi ellátás, a tűzoltás és a veszélybe került emberek mentése.\n\n• **SMURD-egységek:** Az egészségügyi riasztásokra több mint 520 SMURD-egység reagálhat, köztük elsősegélynyújtó és mobil intenzív ellátást biztosító mentők, újszülöttek szállítására alkalmas járművek és műszaki mentőegységek.\n\n• **Ellenőrzések és helyszíni erősítés:** A hatóságok ellenőrzik többek között a szálláshelyeket, kereskedelmi tereket, vallási épületeket és ünnepi rendezvények helyszíneit. A nagyobb tömeget vonzó események közelében további beavatkozó erőket is elhelyeznek.\n\n• **Felkészülés a veszélyhelyzetekre:** A tűzoltók készen állnak a kedvezőtlen időjárási jelenségek következményeinek kezelésére is. Az IGSU arra kéri a lakosságot, hogy a gyertyákat ne hagyja felügyelet nélkül, ellenőrizze az elektromos berendezéseket, csak megfelelő állapotú fűtőeszközöket használjon, a pirotechnikai termékeket pedig a jogszabályok szerint kezelje.",
-    "title_ro": "Mii de pompieri, mobilizați în România pentru perioada Revelionului",
-    "lead_ro": "Inspectoratul General pentru Situații de Urgență va mobiliza aproximativ 4.500 de pompieri și peste 4.000 de mijloace tehnice în perioada din jurul trecerii în noul an. Autoritățile au transmis și recomandări pentru prevenirea incendiilor și a accidentelor.",
-    "content_ro": "• **Forțe mobilizate:** În zilele dinaintea Anului Nou, în noaptea de Revelion și în perioada următoare vor fi mobilizați aproximativ 4.500 de pompieri și peste 4.000 de mijloace tehnice. Echipajele vor acorda asistență medicală de urgență, vor stinge incendii și vor salva persoane aflate în pericol.\n\n• **Echipaje SMURD:** Peste 520 de echipaje SMURD vor asigura răspunsul la urgențele medicale. Printre resurse se numără ambulanțe de prim ajutor și de terapie intensivă mobilă, vehicule pentru transportul nou-născuților și autospeciale de descarcerare.\n\n• **Controale și resurse suplimentare:** Autoritățile verifică, între altele, unități de cazare, spații comerciale, lăcașuri de cult și locuri unde au loc evenimente de iarnă. Forțe de intervenție suplimentare vor fi amplasate în apropierea manifestărilor cu public numeros.\n\n• **Pregătire pentru situații de urgență:** Pompierii sunt pregătiți să gestioneze și efectele unor fenomene meteorologice periculoase. IGSU le recomandă oamenilor să nu lase lumânările nesupravegheate, să verifice instalațiile electrice, să folosească doar echipamente de încălzire aflate în stare bună și să utilizeze articolele pirotehnice conform legii.",
+    "published_at": 1798631166,
+    "title_hu": "Biztonságban lehozták a Fogarasi-havasokban lavinát átélt négy turistát",
+    "lead_hu": "A brassói és az argesi hegyimentők szerda délutánra a hegy lábához kísérték a Fogarasi-havasokban lavinát átélt négy turistát. A mentést a jeges terep, a gyenge látási viszonyok és a szél által felkavart hó nehezítette; a csoport egyik tagja korábban karjának sérüléséről számolt be.",
+    "content_hu": "• **Szerda délután befejeződött a mentés**: A négy turistát biztonságban lehozták a hegyről, és eljuttatták annak lábához. A műveletben brassói és argesi hegyimentők vettek részt.\n\n• **Nehéz körülmények között haladtak a mentők**: Az útvonal több szakaszát jég borította, a látást az alacsonyan húzódó felhőzet és a szél által felvert hó is rontotta.\n\n• **A turisták a Viștea Mare menedékhelyen töltötték az éjszakát**: A csoport egyik tagja korábban felső végtagi sérülést jelzett. A mentés első kísérletét a rossz időjárás és a veszélyes terep miatt félbeszakították.",
+    "title_ro": "Patru turiști surprinși de avalanșă în Munții Făgăraș au fost coborâți în siguranță",
+    "lead_ro": "Salvamontiști din Brașov și Argeș au ajuns cu cei patru turiști la baza muntelui miercuri după-amiază. Intervenția a fost îngreunată de gheața de pe traseu, vizibilitatea redusă și zăpada purtată de vânt; unul dintre turiști semnalase anterior o rană la braț.",
+    "content_ro": "• **Intervenția s-a încheiat miercuri după-amiază**: Cei patru turiști au fost coborâți în siguranță de pe munte până la baza acestuia. La acțiune au participat salvamontiști din județele Brașov și Argeș.\n\n• **Condițiile de pe traseu au îngreunat deplasarea**: Mai multe porțiuni erau acoperite cu gheață, iar plafonul coborât de nori și zăpada spulberată de vânt au redus vizibilitatea.\n\n• **Turiștii au petrecut noaptea la refugiul Viștea Mare**: Un membru al grupului semnalase anterior o leziune la un braț. Prima încercare de intervenție fusese întreruptă din cauza vremii nefavorabile și a terenului periculos.",
+    "kep_kereses": {
+      "wiki": "Fogarasi-havasok",
+      "wiki_en": "Făgăraș Mountains"
+    },
+    "importance_score": 43.0,
+    "top_rank": 63,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_38333b9623",
+    "tags": [
+      "fogarasi-havasok",
+      "hegyimentes",
+      "lavina",
+      "mentoakcio"
+    ],
+    "fingerprint": "ec4ec9a204647fcab1a17b7e27b39bae",
+    "synth_links": [
+      "https://adevarul.ro/stiri-locale/brasov/salvamontisti-din-arges-si-brasov-misiune-de-2582663.html",
+      "https://stirileprotv.ro/stiri/actualitate/misiune-de-salvare-in-conditii-extreme-in-muntii-fagaras-patru-turisti-asteapta-ajutor-de-peste-doua-zile.html",
+      "https://www.digi24.ro/stiri/actualitate/operatiune-de-salvare-in-muntii-fagaras-salvamontistii-vor-sa-recupereze-patru-turisti-ramasi-blocati-in-refugiul-portita-vistei-4099617",
+      "https://www.news.ro/eveniment/salvamontistii-din-arges-si-brasov-operatiune-de-recuperare-a-patru-turisti-ramasi-in-refugiul-portita-vistei-conditiile-meteorologice-din-zona-sunt-aspre-video-1922404030002026120623100864"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33631/23100864/1/salvamont-bv-5-dec-26.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Salvamontiști din Argeș și Brașov, misiune de salvare în Munții Făgăraș. Patru turiști au rămas blocați la Refugiul Portița Viștei",
+        "link": "https://adevarul.ro/stiri-locale/brasov/salvamontisti-din-arges-si-brasov-misiune-de-2582663.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Salvamontiştii din Argeş şi Braşov, operaţiune de recuperare a patru turişti rămaşi în Refugiul Portiţa Viştei / Condiţiile meteorologice din zonă sunt aspre – VIDEO",
+        "link": "https://www.news.ro/eveniment/salvamontistii-din-arges-si-brasov-operatiune-de-recuperare-a-patru-turisti-ramasi-in-refugiul-portita-vistei-conditiile-meteorologice-din-zona-sunt-aspre-video-1922404030002026120623100864"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Misiune de salvare în condiții extreme în Munții Făgăraș. Patru turiști așteaptă ajutor de peste două zile",
+        "link": "https://stirileprotv.ro/stiri/actualitate/misiune-de-salvare-in-conditii-extreme-in-muntii-fagaras-patru-turisti-asteapta-ajutor-de-peste-doua-zile.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Operaţiune de salvare în Munţii Făgăraş. Salvamontiştii au ajuns la turiştii rămaşi blocați în Refugiul Portiţa Viştei",
+        "link": "https://www.digi24.ro/stiri/actualitate/operatiune-de-salvare-in-muntii-fagaras-salvamontistii-vor-sa-recupereze-patru-turisti-ramasi-blocati-in-refugiul-portita-vistei-4099617"
+      }
+    ],
+    "published_at": 1798631069,
+    "title_hu": "Megérkeztek a hegyimentők a Fogarasi-havasokban rekedt turistákhoz",
+    "lead_hu": "A Brassó és Argeș megyei hegyimentők szerda reggel, csaknem hétórás gyaloglás után elérték a Portița Viștei menedékházat. A négy, több mint 48 órája a hegyen tartózkodó turistát megvizsgálják, majd kiválasztják a biztonságos lejutás módját.",
+    "content_hu": "• **Elérték a menedékházat:** A 16 fős mentőcsapat hajnali 3 órakor indult a Nucșoara melletti Salvamont-bázisról, a Stâna lui Burnei érintésével. Közel hét óra alatt jutottak fel a Portița Viștei menedékházhoz, ahol a négy turistát megtalálták.\n\n• **Több mint két napja a hegyen vannak:** A turisták szerda előtti reggel kértek segítséget, miután lavina sodorta el őket; saját erejükből kijutottak a hó alól. A menedékházban húzódtak meg, és víz-, valamint élelmiszerkészletük is van.\n\n• **Egyikük keze eltörhetett:** Az előzetes információk szerint az egyik turistának kézsérülése van. A mentők a helyszínen mérik fel az állapotukat és a terepviszonyokat, majd ezek alapján döntenek a leereszkedés legbiztonságosabb módjáról.\n\n• **Az időjárás akadályozza a mentést:** A térségben mínusz 10 Celsius-fok van, a szél óránként körülbelül 35–40 kilométeres, a hótakaró pedig meghaladja az 50 centimétert, egyes becslések szerint eléri a 60 centimétert. A kedden megkezdett mentési kísérletet az időjárás és az útvonal kockázatai miatt félbeszakították; az akciót éjszaka folytatták.",
+    "title_ro": "Salvamontiștii au ajuns la turiștii blocați în Munții Făgăraș",
+    "lead_ro": "Echipele Salvamont din județele Brașov și Argeș au ajuns miercuri dimineață la Refugiul Portița Viștei, după aproape șapte ore de mers. Cei patru turiști se află pe munte de peste 48 de ore, iar salvatorii le evaluează starea și condițiile din teren pentru a stabili coborârea în siguranță.",
+    "content_ro": "• **Salvatorii au ajuns la refugiu:** Cei 16 salvamontiști au pornit la ora 03:00 de la baza din Nucșoara și au trecut prin zona Stâna lui Burnei. După aproape șapte ore de deplasare, au găsit cei patru turiști la Refugiul Portița Viștei.\n\n• **Turiștii sunt pe munte de peste două zile:** Aceștia au cerut ajutor în dimineața zilei precedente, după ce au fost surprinși de o avalanșă, dar au reușit să iasă din zona afectată. S-au adăpostit în refugiu și au apă și alimente.\n\n• **Unul dintre turiști ar putea avea mâna ruptă:** Informațiile preliminare indică o accidentare la mână. Salvatorii verifică starea celor patru și situația de pe traseu înainte de a decide cea mai sigură modalitate de coborâre.\n\n• **Vremea îngreunează intervenția:** În zonă sunt minus 10 grade Celsius, vântul bate cu aproximativ 35–40 km/h, iar stratul de zăpadă depășește 50 de centimetri și este estimat în unele relatări la circa 60 de centimetri. O primă tentativă, începută marți, a fost oprită din cauza vremii și a riscurilor de pe traseu; operațiunea a fost reluată în timpul nopții.",
+    "kep_kereses": {
+      "wiki": "Fogarasi-havasok",
+      "wiki_en": "Făgăraș Mountains"
+    },
+    "importance_score": 43.0,
+    "top_rank": 64,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_275c9f3f15",
+    "tags": [
+      "konstanca-megye",
+      "cogealac",
+      "rablasi-ugy",
+      "benzodiazepin"
+    ],
+    "fingerprint": "b6facc4c64b20a9ebb9317c6e99cd748",
+    "synth_links": [
+      "https://adevarul.ro/stiri-locale/constanta/o-femeie-din-constanta-ar-fi-adormit-o-batrana-cu-2582744.html",
+      "https://stirileprotv.ro/stiri/actualitate/femeia-care-ar-fi-furat-bani-si-bijuterii-era-prietena-cu-victima-pe-care-ar-fi-sedat-o-inainte-de-jaf.html",
+      "https://stirileprotv.ro/stiri/actualitate/o-femeie-din-constanta-ar-fi-drogat-o-batrana-cu-care-a-baut-cafea-a-furat-bani-si-bijuterii-din-locuinta-victimei.html",
+      "https://www.news.ro/eveniment/constanta-femeie-retinuta-dupa-furat-bani-bijuterii-locuinta-unei-batrane-vizitase-bea-cafea-analizele-toxicologice-au-indicat-prezenta-unor-substante-efect-sedativ-organismul-victimei-1922402930002026120923101291"
+    ],
+    "category": "Gazdaság",
+    "image": "http://i0.1616.ro/media/2/2701/33631/23101291/1/politia-noua.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "O femeie din Constanța ar fi drogat o bătrână cu care a băut cafea. A furat bani și bijuterii din locuința victimei",
+        "link": "https://stirileprotv.ro/stiri/actualitate/o-femeie-din-constanta-ar-fi-drogat-o-batrana-cu-care-a-baut-cafea-a-furat-bani-si-bijuterii-din-locuinta-victimei.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Constanţa: O femeie a fost reţinută, după ce a furat bani şi bijuterii din locuinţa unei bătrâne pe care o vizitase pentru a bea o cafea / Analizele toxicologice au indicat prezenţa unor substanţe cu efect sedativ în organismul victimei",
+        "link": "https://www.news.ro/eveniment/constanta-femeie-retinuta-dupa-furat-bani-bijuterii-locuinta-unei-batrane-vizitase-bea-cafea-analizele-toxicologice-au-indicat-prezenta-unor-substante-efect-sedativ-organismul-victimei-1922402930002026120923101291"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Femeia care ar fi furat bani și bijuterii era prietenă cu victima, pe care ar fi sedat-o înainte de jaf",
+        "link": "https://stirileprotv.ro/stiri/actualitate/femeia-care-ar-fi-furat-bani-si-bijuterii-era-prietena-cu-victima-pe-care-ar-fi-sedat-o-inainte-de-jaf.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "O femeie din Constanța ar fi adormit o bătrână cu substanțe sedative, apoi i-ar fi furat banii și bijuteriile. Ce au descoperit polițiștii",
+        "link": "https://adevarul.ro/stiri-locale/constanta/o-femeie-din-constanta-ar-fi-adormit-o-batrana-cu-2582744.html"
+      }
+    ],
+    "published_at": 1798630914,
+    "title_hu": "Egy 65 éves nő ismerősét gyanúsítják a cogealaci rablással",
+    "lead_hu": "A rendőrség szerint egy 58 éves nő nyugtató hatású szert adhatott kávéba 65 éves ismerősének, majd pénzt és aranytárgyakat vihetett el a lakásából. A gyanúsítottat 24 órára őrizetbe vették, az eltulajdonított értékek mintegy 70 százalékát visszaszerezték.",
+    "content_hu": "• **December 21-én történt az eset:** A 58 éves nő Cogealac településen látogatta meg 65 éves ismerősét; a két nő kávét ivott. A vendéglátó később szédült és erős álmosságot érzett, ezért kórházba szállították.\n\n• **Benzodiazepint mutattak ki:** A sértett toxikológiai vizsgálata benzodiazepin-típusú anyag jelenlétét jelezte. A rendőrség a gyanúsított lakásában nyugtató hatású tablettákat talált; azokhoz a nőnek receptje volt.\n\n• **Pénz és aranytárgyak tűntek el:** A nyomozók szerint a nő 2700 lejt, négy gyűrűt, két karikagyűrűt és egy gyűjteménybe illő fülbevalót vitt el.\n\n• **A kár körülbelül 70 százalékát visszaszerezték:** A 2700 lejt, két karikagyűrűt és egy aranygyűrűt visszaadtak a sértettnek.\n\n• **A gyanúsítottat 24 órára őrizetbe vették:** Minősített rablás gyanújával folyik ellene eljárás. A hatóságok előzetes letartóztatására tehetnek javaslatot, a nyomozás folytatódik.",
+    "title_ro": "O femeie este suspectată că și-a jefuit o cunoștință în Cogealac",
+    "lead_ro": "Potrivit polițiștilor, o femeie de 58 de ani ar fi pus o substanță sedativă în cafeaua unei cunoștințe de 65 de ani, apoi ar fi luat bani și obiecte din aur din locuința acesteia. Suspecta a fost reținută pentru 24 de ore, iar autoritățile au recuperat aproximativ 70% din bunurile reclamate.",
+    "content_ro": "• **Incidentul a avut loc pe 21 decembrie:** Femeia de 58 de ani a vizitat-o pe o cunoștință de 65 de ani în localitatea Cogealac, iar cele două au băut cafea. Gazda a început ulterior să se simtă amețită și foarte somnolentă, fiind transportată la spital.\n\n• **Analizele au indicat benzodiazepine:** Testele toxicologice efectuate victimei au arătat prezența unor substanțe din această categorie. În locuința suspectei, polițiștii au găsit comprimate cu efect sedativ, pentru care femeia avea rețetă.\n\n• **Din locuință ar fi dispărut bani și bijuterii:** Anchetatorii susțin că suspecta ar fi luat 2.700 de lei, patru inele, două verighete și un cercel de colecție.\n\n• **A fost recuperat circa 70% din prejudiciu:** Victimei i-au fost restituite cei 2.700 de lei, două verighete și un inel de aur.\n\n• **Suspecta a fost reținută pentru 24 de ore:** Femeia este cercetată pentru tâlhărie calificată. Autoritățile ar putea solicita arestarea preventivă, iar ancheta continuă.",
     "kep_kereses": {
       "wiki": "",
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 66,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4738,7 +4690,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 67,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4796,7 +4748,7 @@
       "wiki_en": "Clint Eastwood"
     },
     "importance_score": 43.0,
-    "top_rank": 68,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4854,7 +4806,7 @@
       "wiki_en": "Chamber of Deputies (Romania)"
     },
     "importance_score": 43.0,
-    "top_rank": 69,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4912,7 +4864,7 @@
       "wiki_en": "North Atlantic Treaty Organization"
     },
     "importance_score": 43.0,
-    "top_rank": 70,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4971,7 +4923,7 @@
       "wiki_en": "Timur Ivanov"
     },
     "importance_score": 43.0,
-    "top_rank": 71,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5029,7 +4981,7 @@
       "wiki_en": "Neymar"
     },
     "importance_score": 43.0,
-    "top_rank": 72,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5087,7 +5039,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 73,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5145,7 +5097,7 @@
       "wiki_en": "Robert Brovdi"
     },
     "importance_score": 43.0,
-    "top_rank": 74,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5205,7 +5157,7 @@
       "wiki_en": "Tucson"
     },
     "importance_score": 43.0,
-    "top_rank": 75,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5263,7 +5215,7 @@
       "wiki_en": "Ploiești"
     },
     "importance_score": 43.0,
-    "top_rank": 76,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5309,7 +5261,7 @@
       "wiki_en": "Benjamin Netanyahu"
     },
     "importance_score": 40.0,
-    "top_rank": 77,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5355,7 +5307,7 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 40.0,
-    "top_rank": 78,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5401,7 +5353,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 79,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5447,7 +5399,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 80,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5493,7 +5445,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 81,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5541,7 +5493,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 82,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5599,69 +5551,7 @@
       "wiki_en": "Sergey Lavrov"
     },
     "importance_score": 40.0,
-    "top_rank": 83,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_aeaffd2fcd",
-    "tags": [
-      "romaniai-turizmus",
-      "szilveszter",
-      "furdohelyek",
-      "wellness"
-    ],
-    "fingerprint": "5d5221d617a75d7924f8308b25e869b2",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/europa/o-destinatie-de-top-din-europa-majoreaza-taxa-2582675.html",
-      "https://adevarul.ro/stiri-interne/societate/revelion-2027-in-romania-statiunile-balneare-2582459.html",
-      "https://stirileprotv.ro/stiri/international/vacante-mai-scumpe-in-europa-orasele-care-majoreaza-taxele-turistice.html",
-      "https://stirileprotv.ro/stiri/travel/baile-felix-si-sovata-printre-cele-mai-cautate-destinatii-de-revelion-cat-costa-acum-un-sejur-pentru-doua-persoane.html",
-      "https://www.digi24.ro/magazin/timp-liber/vacante/unde-merg-romanii-de-revelion-statiunea-in-care-un-pachet-turistic-ajunge-la-10-000-de-lei-4098883",
-      "https://www.digi24.ro/magazin/timp-liber/vacante/vacantele-in-europa-vin-cu-noi-costuri-de-la-1-ianuarie-2027-orasele-si-regiunile-care-introduc-sau-majoreaza-taxele-turistice-4099537",
-      "https://www.news.ro/externe/vacantele-in-europa-vin-cu-noi-costuri-de-la-1-ianuarie-2027-orasele-si-regiunile-care-introduc-sau-majoreaza-taxele-turistice-1924400029002026121723099085",
-      "https://www.zf.ro/companii/unde-petrec-romanii-revelionul-statiunile-balneare-au-depasit-muntele-rezervari-trei-nopti-mese-festive-program-artistic-costa-cuplu-circa-5-450-lei-busteni-peste-10-000-lei-poiana-brasov-23320834"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-a/a7b964c0-e936-41ed-90e5-af63c13784cf/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Unde petrec românii Revelionul: staţiunile balneare au depăşit muntele la rezervări. Trei nopţi cu mese festive şi program artistic costă un cuplu de la circa 5.450 de lei la Buşteni la peste 10.000 de lei în Poiana Braşov",
-        "link": "https://www.zf.ro/companii/unde-petrec-romanii-revelionul-statiunile-balneare-au-depasit-muntele-rezervari-trei-nopti-mese-festive-program-artistic-costa-cuplu-circa-5-450-lei-busteni-peste-10-000-lei-poiana-brasov-23320834"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Revelion 2027 în România. Stațiunile balneare, preferate în locul destinațiilor montane. Cât costă trei nopți de vacanță",
-        "link": "https://adevarul.ro/stiri-interne/societate/revelion-2027-in-romania-statiunile-balneare-2582459.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Unde merg românii de Revelion. Stațiunea în care un pachet turistic ajunge la 10.000 de lei",
-        "link": "https://www.digi24.ro/magazin/timp-liber/vacante/unde-merg-romanii-de-revelion-statiunea-in-care-un-pachet-turistic-ajunge-la-10-000-de-lei-4098883"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Băile Felix și Sovata, printre cele mai căutate destinații de Revelion. Cât costă acum un sejur pentru două persoane",
-        "link": "https://stirileprotv.ro/stiri/travel/baile-felix-si-sovata-printre-cele-mai-cautate-destinatii-de-revelion-cat-costa-acum-un-sejur-pentru-doua-persoane.html"
-      }
-    ],
-    "published_at": 1798566471,
-    "title_hu": "A romániai fürdőhelyek vezetik a szilveszteri foglalásokat",
-    "lead_hu": "Az ANAT adatai szerint a romániai szilveszteri utazásoknál a fürdővárosok és a wellness-szolgáltatásokat kínáló szállodák népszerűbbek a hegyvidéki és tengerparti célpontoknál. A foglaltság a vizsgált szálláshelyeken 85–90 százalék körüli, miközben az ajánlatok ára a néhány száz lejes szállástól a tízezer lejnél drágább ünnepi csomagokig terjed.",
-    "content_hu": "• **A fürdőhelyek vezetik a keresletet** Călimănești-Căciulata, Băile Felix, Băile Herculane és Sovata is a népszerű szilveszteri úti célok közé tartozik. Az ANAT összesítése szerint a fürdővárosok és a testápolási, wellness-szolgáltatásokat kínáló hotelek több foglalást kapnak, mint a hagyományos hegyvidéki vagy tengerparti szálláshelyek.\n\n• **Sokféle régió szerepel a kínálatban** Poiana Brassó és a Prahova-völgy mellett Bucovina és Máramaros is keresett, a román tengerpart iránti érdeklődés pedig emelkedik.\n\n• **Magas a kihasználtság** A turisztikai szereplők által figyelt szálláshelyek foglaltsága 85–90 százalék körül mozog, az összesített kereslet pedig az előző szezonéhoz hasonló.\n\n• **A programok és a wellness is számítanak** Az utazók az elhelyezésen és a helyszínen túl az étkezést, a műsort, a szervezett eseményeket és a SPA-használatot is mérlegelik. Egy Călimănești-Căciulata-i, két főre szóló, hároméjszakás, étkezést, SPA-belépést és műsort tartalmazó csomag ára meghaladhatja a 6000 lejt.\n\n• **A tengerpart iránt is nő az érdeklődés** Egy utazási iroda képviselője 20–25 százalékos bővülésről számolt be a szilveszteri tengerparti utaknál. A román tengerparton mintegy 80 szálláshely működik ebben az időszakban; egy Mamaia-i háromcsillagos hotel két főre, három éjszakára szóló, reggelis ajánlata 847 lejtől indul.\n\n• **Jelentős árkülönbségek vannak** Bucovinában a teljes ünnepi csomagok ára meghaladhatja a 8000 lejt. Poiana Brassóban egyes, különleges étkezést, műsort és SPA-használatot kínáló ajánlatok 10 ezer lejnél is drágábbak; egy korábban ismertetett csomag 10 119 lejbe került.",
-    "title_ro": "Stațiunile balneare conduc rezervările de Revelion din România",
-    "lead_ro": "Potrivit datelor ANAT, stațiunile balneare și hotelurile cu servicii de wellness sunt mai căutate pentru Revelion decât destinațiile montane și cele de pe litoral. Gradul de ocupare al unităților monitorizate se situează în jurul valorii de 85–90%, iar prețurile variază de la câteva sute de lei până la pachete festive de peste 10.000 de lei.",
-    "content_ro": "• **Stațiunile balneare sunt în fruntea preferințelor** Călimănești-Căciulata, Băile Felix, Băile Herculane și Sovata se numără printre destinațiile populare pentru Revelion. Conform centralizării ANAT, acestea și hotelurile cu servicii de îngrijire corporală și wellness atrag mai multe rezervări decât unitățile montane tradiționale sau cele de pe litoral.\n\n• **Interesul se extinde asupra mai multor regiuni** Poiana Brașov și Valea Prahovei sunt căutate alături de Bucovina și Maramureș, iar cererea pentru litoralul românesc este în creștere.\n\n• **Gradul de ocupare rămâne ridicat** Unitățile urmărite de reprezentanții turismului au o ocupare de aproximativ 85–90%, iar cererea totală este apropiată de cea din sezonul precedent.\n\n• **Contează și serviciile incluse în pachet** Turiștii iau în calcul mesele, spectacolele, activitățile organizate și accesul la SPA, pe lângă cazare și destinație. La Călimănești-Căciulata, un pachet de trei nopți pentru două persoane, cu mese, acces SPA și program artistic, poate costa peste 6.000 de lei.\n\n• **Litoralul atrage tot mai mulți turiști** O reprezentantă a unei agenții de turism a menționat o creștere de 20–25% a interesului pentru petrecerea Revelionului la mare. Aproximativ 80 de unități de cazare sunt deschise pe litoral în această perioadă; la un hotel de trei stele din Mamaia, o ofertă cu mic dejun pentru două persoane și trei nopți pornește de la 847 de lei.\n\n• **Prețurile diferă considerabil** În Bucovina, pachetele festive complete pot depăși 8.000 de lei. În Poiana Brașov, ofertele cu mese speciale, program artistic și acces SPA pot trece de 10.000 de lei, iar un pachet menționat anterior costa 10.119 lei.",
-    "kep_kereses": {
-      "wiki": "Románia",
-      "wiki_en": "Romania"
-    },
-    "importance_score": 40.0,
-    "top_rank": 84,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5713,7 +5603,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 85,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5765,7 +5655,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 86,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5803,7 +5693,7 @@
     "lead_ro": "Anul 2026 marchează trecerea grupului Fildas-Catena, cel mai mare grup farmaceutic cu capital românesc, peste pragul de 1 mld. euro evaluare, după un avans de 12% faţă de anul anterior.",
     "content_ro": "Anul 2026 marchează trecerea grupului Fildas-Catena, cel mai mare grup farmaceutic cu capital românesc, peste pragul de 1 mld. euro evaluare, după un avans de 12% faţă de anul anterior.",
     "importance_score": 38.0,
-    "top_rank": 87,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5856,7 +5746,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 88,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5908,7 +5798,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 89,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5960,7 +5850,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 90,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6012,7 +5902,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 91,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6064,7 +5954,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 92,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6116,7 +6006,60 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 93,
+    "top_rank": 91,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_1ee87104e8",
+    "tags": [
+      "revelion",
+      "ig-su",
+      "pompieri",
+      "smurd",
+      "siguranta"
+    ],
+    "fingerprint": "a7b578b6ef5b606fc74b81ec58457b7b",
+    "synth_links": [
+      "https://www.g4media.ro/cinci-greseli-pe-care-sa-le-eviti-de-revelion-la-recomandarea-pompierilor.html",
+      "https://www.mediafax.ro/stirile-zilei/cinci-greseli-pe-care-sa-le-eviti-de-revelion-recomandarile-pompierilor-pentru-noaptea-dintre-ani-23867630",
+      "https://www.sfin.ro/siguranta-de-revelion/"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/whatsapp-image-2026-11-08-at-16-03-10-1024x682.jpeg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "IGSU anunță mobilizarea a 4.500 de pompieri de Revelion și avertizează asupra celor cinci greșeli de evitat",
+        "link": "https://www.sfin.ro/siguranta-de-revelion/"
+      },
+      {
+        "source": "G4Media",
+        "title": "Cinci greșeli pe care să le eviți de Revelion, la recomandarea pompierilor",
+        "link": "https://www.g4media.ro/cinci-greseli-pe-care-sa-le-eviti-de-revelion-la-recomandarea-pompierilor.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Cinci greșeli pe care să le eviți de Revelion. Recomandările pompierilor pentru noaptea dintre ani",
+        "link": "https://www.mediafax.ro/stirile-zilei/cinci-greseli-pe-care-sa-le-eviti-de-revelion-recomandarile-pompierilor-pentru-noaptea-dintre-ani-23867630"
+      }
+    ],
+    "published_at": 1798631133,
+    "title_hu": "Több ezer tűzoltó készül a szilveszteri időszakra Romániában",
+    "lead_hu": "A román katasztrófavédelem mintegy 4500 tűzoltót és több mint 4000 technikai eszközt állít készenlétbe az évváltás körüli napokra. A hatóság az otthoni tűz- és balesetveszélyek megelőzésére is felhívta a figyelmet.",
+    "content_hu": "• **Készenléti állomány:** Az év vége előtti időszakban, szilveszter éjszakáján és az azt követő napokban körülbelül 4500 tűzoltó, valamint több mint 4000 technikai eszköz áll szolgálatba. Feladatuk a sürgősségi ellátás, a tűzoltás és a veszélybe került emberek mentése.\n\n• **SMURD-egységek:** Az egészségügyi riasztásokra több mint 520 SMURD-egység reagálhat, köztük elsősegélynyújtó és mobil intenzív ellátást biztosító mentők, újszülöttek szállítására alkalmas járművek és műszaki mentőegységek.\n\n• **Ellenőrzések és helyszíni erősítés:** A hatóságok ellenőrzik többek között a szálláshelyeket, kereskedelmi tereket, vallási épületeket és ünnepi rendezvények helyszíneit. A nagyobb tömeget vonzó események közelében további beavatkozó erőket is elhelyeznek.\n\n• **Felkészülés a veszélyhelyzetekre:** A tűzoltók készen állnak a kedvezőtlen időjárási jelenségek következményeinek kezelésére is. Az IGSU arra kéri a lakosságot, hogy a gyertyákat ne hagyja felügyelet nélkül, ellenőrizze az elektromos berendezéseket, csak megfelelő állapotú fűtőeszközöket használjon, a pirotechnikai termékeket pedig a jogszabályok szerint kezelje.",
+    "title_ro": "Mii de pompieri, mobilizați în România pentru perioada Revelionului",
+    "lead_ro": "Inspectoratul General pentru Situații de Urgență va mobiliza aproximativ 4.500 de pompieri și peste 4.000 de mijloace tehnice în perioada din jurul trecerii în noul an. Autoritățile au transmis și recomandări pentru prevenirea incendiilor și a accidentelor.",
+    "content_ro": "• **Forțe mobilizate:** În zilele dinaintea Anului Nou, în noaptea de Revelion și în perioada următoare vor fi mobilizați aproximativ 4.500 de pompieri și peste 4.000 de mijloace tehnice. Echipajele vor acorda asistență medicală de urgență, vor stinge incendii și vor salva persoane aflate în pericol.\n\n• **Echipaje SMURD:** Peste 520 de echipaje SMURD vor asigura răspunsul la urgențele medicale. Printre resurse se numără ambulanțe de prim ajutor și de terapie intensivă mobilă, vehicule pentru transportul nou-născuților și autospeciale de descarcerare.\n\n• **Controale și resurse suplimentare:** Autoritățile verifică, între altele, unități de cazare, spații comerciale, lăcașuri de cult și locuri unde au loc evenimente de iarnă. Forțe de intervenție suplimentare vor fi amplasate în apropierea manifestărilor cu public numeros.\n\n• **Pregătire pentru situații de urgență:** Pompierii sunt pregătiți să gestioneze și efectele unor fenomene meteorologice periculoase. IGSU le recomandă oamenilor să nu lase lumânările nesupravegheate, să verifice instalațiile electrice, să folosească doar echipamente de încălzire aflate în stare bună și să utilizeze articolele pirotehnice conform legii.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 38.0,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6146,7 +6089,7 @@
     "lead_hu": "Guvernul a aprobat miercuri, la propunerea Ministerului Muncii, Familiei, Tineretului şi Solidarităţii Sociale, majorarea cu 7,3%, de la 456 la 490 de lei, a ajutorului anual destinat veteranilor şi v...",
     "content_hu": "Guvernul a aprobat miercuri, la propunerea Ministerului Muncii, Familiei, Tineretului şi Solidarităţii Sociale, majorarea cu 7,3%, de la 456 la 490 de lei, a ajutorului anual destinat veteranilor şi văduvelor de război, pentru anul 2026, informează MMFTSS printr-un comunicat.",
     "importance_score": 35.0,
-    "top_rank": 94,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6192,7 +6135,7 @@
       "wiki_en": "Snapchat"
     },
     "importance_score": 35.0,
-    "top_rank": 95,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6225,7 +6168,7 @@
     "lead_ro": "Călătoria cu trenul dintre Beijing și Shanghai durează acum puțin peste patru ore, după ce China a introdus luni curse directe de mare viteză între cele două mari orașe. Trenurile parcurg distanța de …",
     "content_ro": "Călătoria cu trenul dintre Beijing și Shanghai durează acum puțin peste patru ore, după ce China a introdus luni curse directe de mare viteză între cele două mari orașe. Trenurile parcurg distanța de 1.318 kilometri fără opriri intermediare, iar călătoria este programată să dureze doar 4 ore și 8 minute.",
     "importance_score": 35.0,
-    "top_rank": 96,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6272,7 +6215,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 97,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6305,7 +6248,7 @@
     "lead_ro": "FC Botoșani a anunțat prin intermediul unui comunicat oficial rezilierea amiabilă a contractului lui Jovan Markovic (25 de ani). Mișcarea fusese anunțată anterior de patronul Valeriu Iftime. Jovan Mar…",
     "content_ro": "FC Botoșani a anunțat prin intermediul unui comunicat oficial rezilierea amiabilă a contractului lui Jovan Markovic (25 de ani). Mișcarea fusese anunțată anterior de patronul Valeriu Iftime. Jovan Markovic a ajuns la echipa din Moldova în vara anului 2026, dar nu a reușit să se impună în echipă. ...",
     "importance_score": 35.0,
-    "top_rank": 98,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6338,7 +6281,7 @@
     "lead_ro": "Un abonament la HotNews Premium nu înseamnă doar că veți avea informațiile, ci și că veți contribui la finanțarea unui serviciu de vigilență publică.",
     "content_ro": "Un abonament la HotNews Premium nu înseamnă doar că veți avea informațiile, ci și că veți contribui la finanțarea unui serviciu de vigilență publică.",
     "importance_score": 35.0,
-    "top_rank": 99,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6384,7 +6327,7 @@
       "wiki_en": "A1 motorway (Romania)"
     },
     "importance_score": 35.0,
-    "top_rank": 100,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6430,7 +6373,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 101,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6463,7 +6406,7 @@
     "lead_ro": "Guvernul elen nu le-a acordat miercuri miniștrilor săi permisiunea de a depune mărturie într-un proces privind un scandal al interceptărilor, invocând securitatea națională și activitatea serviciului …",
     "content_ro": "Guvernul elen nu le-a acordat miercuri miniștrilor săi permisiunea de a depune mărturie într-un proces privind un scandal al interceptărilor, invocând securitatea națională și activitatea serviciului de informații EYP. Instanța judecă acum un apel formulat de Tal Dilian, fondatorul israelian al firmei de supraveghere Intellexa, și de alți trei inculpați, împotriva condamnării lor din februarie …",
     "importance_score": 35.0,
-    "top_rank": 102,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6509,7 +6452,7 @@
       "wiki_en": "Data Protection Commission (Ireland)"
     },
     "importance_score": 35.0,
-    "top_rank": 103,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6555,7 +6498,7 @@
       "wiki_en": "Social Democratic Party (Romania)"
     },
     "importance_score": 35.0,
-    "top_rank": 104,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6588,7 +6531,7 @@
     "lead_ro": "Reprezentanţii Ministerului Apărării Naţionale (MApN) au anunţat, miercuri, că în spaţiul public au apărut imagini cu o posibilă dronă filmată de un cetăţean în zona localităţii tulcene Agighiol şi au…",
     "content_ro": "Reprezentanţii Ministerului Apărării Naţionale (MApN) au anunţat, miercuri, că în spaţiul public au apărut imagini cu o posibilă dronă filmată de un cetăţean în zona localităţii tulcene Agighiol şi au precizat că până la acest moment nu a fost confirmat niciun impact cu solul în zona respectivă. MApN avertizează că intensificarea atacurilor cu drone asupra obiectivelor din Ucraina, în apropierea frontierelor României, generează riscuri suplimentare, inclusiv posibilitatea pătrunderii neautorizate în spaţiul aerian naţional şi a căderii unor drone sau fragmente ale acestora pe teritoriul ţării.",
     "importance_score": 35.0,
-    "top_rank": 105,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6634,7 +6577,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 106,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6680,7 +6623,7 @@
       "wiki_en": "Dennis Politic"
     },
     "importance_score": 35.0,
-    "top_rank": 107,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6726,7 +6669,7 @@
       "wiki_en": "George Soros"
     },
     "importance_score": 35.0,
-    "top_rank": 108,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6772,7 +6715,7 @@
       "wiki_en": "Cuba"
     },
     "importance_score": 35.0,
-    "top_rank": 109,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6818,7 +6761,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 110,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6864,7 +6807,7 @@
       "wiki_en": "Deutsche Stiftung Weltbevölkerung"
     },
     "importance_score": 35.0,
-    "top_rank": 111,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6897,7 +6840,7 @@
     "lead_ro": "Nu ratați o ediție de excepție din Best of Marius Tucă Show, retrospectiva anului 2026! Trei mari muzicieni ai României își spun povestea fără ocolișuri. Ovidiu Lipan Țăndărică vorbește despre destrăm…",
     "content_ro": "Nu ratați o ediție de excepție din Best of Marius Tucă Show, retrospectiva anului 2026! Trei mari muzicieni ai României își spun povestea fără ocolișuri. Ovidiu Lipan Țăndărică vorbește despre destrămarea trupei Phoenix și despre anii grei de exil în Germania, Nicu Alifantis își amintește de începuturile carierei și spune de ce arta o duce […]",
     "importance_score": 35.0,
-    "top_rank": 112,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6943,7 +6886,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 113,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6989,7 +6932,7 @@
       "wiki_en": "Brașov"
     },
     "importance_score": 35.0,
-    "top_rank": 114,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7035,7 +6978,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 115,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7081,7 +7024,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 116,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7128,7 +7071,7 @@
       "wiki_en": "Pfizer"
     },
     "importance_score": 33.0,
-    "top_rank": 117,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7174,7 +7117,7 @@
       "wiki_en": "Jude Bellingham"
     },
     "importance_score": 33.0,
-    "top_rank": 118,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7220,7 +7163,7 @@
       "wiki_en": "Technical University of Munich"
     },
     "importance_score": 33.0,
-    "top_rank": 119,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7258,7 +7201,7 @@
     "lead_ro": "Cum încearcă Parchetul General să repare situația fără precedent a procurorilor din Constanța, Teodor Niță și Gigi Ștefan, acuzați de corupție care se pot întoarce la muncă: Avizul de modificare a con…",
     "content_ro": "Cum încearcă Parchetul General să repare situația fără precedent a procurorilor din Constanța, Teodor Niță și Gigi Ștefan, acuzați de corupție care se pot întoarce la muncă: Avizul de modificare a controlului judiciar se va afla pe masa Secției de procurori din Consiliul Superior al Magistraturii (CSM), marți, în ședința de la 13:00, conform surselor […] © G4Media.ro.",
     "importance_score": 33.0,
-    "top_rank": 120,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7310,7 +7253,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 121,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7364,7 +7307,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 122,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7416,7 +7359,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 123,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7468,7 +7411,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 124,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7514,7 +7457,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 125,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7561,7 +7504,7 @@
       "wiki_en": "EasyJet"
     },
     "importance_score": 28.0,
-    "top_rank": 126,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7608,7 +7551,7 @@
       "wiki_en": "Samsung Electronics"
     },
     "importance_score": 28.0,
-    "top_rank": 127,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7654,7 +7597,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 28.0,
-    "top_rank": 128,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7701,7 +7644,7 @@
       "wiki_en": "Nicușor Dan"
     },
     "importance_score": 28.0,
-    "top_rank": 129,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7747,7 +7690,7 @@
       "wiki_en": "Israel"
     },
     "importance_score": 28.0,
-    "top_rank": 130,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7793,7 +7736,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 131,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7826,7 +7769,7 @@
     "lead_ro": "Metroul din București va circula fără întrerupere în noaptea de Revelion 2026–2027, iar transportul public de suprafață va beneficia de o linie suplimentară de autobuz. Metrorex, STB și TPBI au anunța…",
     "content_ro": "Metroul din București va circula fără întrerupere în noaptea de Revelion 2026–2027, iar transportul public de suprafață va beneficia de o linie suplimentară de autobuz. Metrorex, STB și TPBI au anunțat programe speciale de circulație pentru ultima zi a anului și primele zile din ianuarie.",
     "importance_score": 28.0,
-    "top_rank": 132,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7872,7 +7815,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 133,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7918,7 +7861,7 @@
       "wiki_en": "Sector 4 (Bucharest)"
     },
     "importance_score": 28.0,
-    "top_rank": 134,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7965,7 +7908,7 @@
       "wiki_en": "Moldova"
     },
     "importance_score": 28.0,
-    "top_rank": 135,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7998,7 +7941,7 @@
     "lead_ro": "Fostul deputat PNŢCD Tănase Barde critică dur decizia Guvernului de a suspenda în 2027 indemnizaţiile acordate copiilor foştilor deţinuţi politici, acuzându-i pe actualii guvernanţi, dar şi „o parte” …",
     "content_ro": "Fostul deputat PNŢCD Tănase Barde critică dur decizia Guvernului de a suspenda în 2027 indemnizaţiile acordate copiilor foştilor deţinuţi politici, acuzându-i pe actualii guvernanţi, dar şi „o parte” a presei şi partidele tradiţionale de dublă măsură şi lipsă de respect faţă de victimele comunismului. „Au existat copii cărora li s-a refuzat accesul la educaţie, copii stigmatizaţi, marginalizaţi şi condamnaţi la sărăcie pentru simplul fapt că aparţineau unor familii considerate indezirabile de regimul comunist. Aceşti copii nu greşiseră cu nimic. Ei nu au ales să fie victime ale istoriei. Statul român a ales pentru ei. De aceea, indemnizaţia acordată copiilor foştilor deţinuţi politici nu era un privilegiu, un act de generozitate al guvernanţilor sau o formă de asistenţă socială. Era recunoaşterea unei datorii morale a statului român faţă de oameni ale căror destine fuseseră afectate de propriile sale abuzuri”, afirmă Barde, el însuşi copil al unor deţinuţi politici.",
     "importance_score": 28.0,
-    "top_rank": 136,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8044,7 +7987,7 @@
       "wiki_en": "Pitt Rivers Museum"
     },
     "importance_score": 28.0,
-    "top_rank": 137,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8091,7 +8034,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 28.0,
-    "top_rank": 138,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8137,7 +8080,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 139,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8184,7 +8127,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 28.0,
-    "top_rank": 140,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8226,7 +8169,7 @@
     "lead_ro": "Autoritatea americană pentru siguranța rutieră a extins la 3,7 milioane de vehicule Tesla investigația privind mânerele electronice ale portierelor. O defecțiune ar putea îngreuna accesul în mașină sau ieșirea pasagerilor, însă o rechemare nu a fost confirmată până acum.",
     "content_ro": "• **Extinderea investigației:** Ancheta NHTSA, începută în septembrie 2025 și concentrată inițial asupra a 174.000 de automobile Model Y, vizează acum aproximativ 3,7 milioane de vehicule Tesla din Statele Unite. Sunt incluse modelele S, X, 3, Y și Cybertruck.\n\n• **Defecțiunea posibilă:** Dacă bateria de 12 volți se descarcă, mânerele electronice pot să nu mai funcționeze. Automobilele au sisteme interioare de deschidere manuală, însă pasagerii le-ar putea găsi cu dificultate.\n\n• **Sesizări și urmări:** NHTSA a primit 34 de reclamații legate de mânere, iar în 29 dintre situații persoane au rămas blocate în mașini. În patru cazuri, părinții au spart geamurile pentru a-și scoate copiii. A fost raportată o persoană rănită; nu au fost semnalate accidente rutiere, incendii sau decese asociate reclamațiilor.\n\n• **Rechemarea nu este decisă:** Cazul se află în etapa de analiză tehnică, iar în Statele Unite nu a fost confirmată deocamdată o campanie amplă de rechemare în service.\n\n• **Măsuri în China:** În august, China a dispus rechemarea a aproximativ 4,3 milioane de vehicule de la Tesla și alți opt producători, din cauza unor probleme similare. Aproape trei milioane dintre mașinile vizate erau Tesla. Autoritățile chineze intenționează să interzică din 2027 mânerele integrate în caroserie.",
     "importance_score": 28.0,
-    "top_rank": 141,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8272,7 +8215,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 28.0,
-    "top_rank": 142,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8319,7 +8262,7 @@
       "wiki_en": "Moldova"
     },
     "importance_score": 28.0,
-    "top_rank": 143,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8366,7 +8309,7 @@
       "wiki_en": "Constanța"
     },
     "importance_score": 28.0,
-    "top_rank": 144,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8412,7 +8355,7 @@
       "wiki_en": "United States Congress"
     },
     "importance_score": 28.0,
-    "top_rank": 145,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8454,7 +8397,7 @@
     "lead_ro": "Legea românească a educației din 2023 prevede o primă de pensionare egală cu două salarii de bază pentru personalul din învățământul preuniversitar care ajunge la vârsta standard de pensionare. Plata a fost amânată în repetate rânduri, iar un sindicat ia în calcul acțiuni în instanță.",
     "content_ro": "• **Legea prevede o primă egală cu două salarii de bază** pentru angajații din învățământul preuniversitar care se pensionează la vârsta standard; dreptul este inclus în Legea nr. 198/2023.\n\n• **Prima nu a fost plătită până acum**, deoarece aplicarea prevederii a fost amânată succesiv. Ministerul Educației a explicat de ce plata nu poate fi făcută în prezent.\n\n• **Sindicatul Învățământ Preuniversitar Argeșean „Muntenia” ia în calcul acțiuni în instanță** pentru persoanele care îndeplinesc condițiile de pensionare după 1 septembrie 2026. Membrii săi au depus deja cereri pentru acordarea primei.\n\n• **Valoarea primei depinde de salariul de bază:** la un salariu brut de 6.000 de lei, aceasta ar fi de 12.000 de lei, iar la un salariu de 7.000 de lei, de 14.000 de lei.",
     "importance_score": 25.0,
-    "top_rank": 146,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8500,7 +8443,7 @@
       "wiki_en": "JD Vance"
     },
     "importance_score": 25.0,
-    "top_rank": 147,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8533,7 +8476,7 @@
     "lead_ro": "Cel mai mare cont din Pilonul II de pensii avea peste 4 milioane de lei la finalul lunii septembrie, iar cel mai mic cont avea doar un leu, arată cele mai recente date ale ASF. În acest moment 8,6 mil…",
     "content_ro": "Cel mai mare cont din Pilonul II de pensii avea peste 4 milioane de lei la finalul lunii septembrie, iar cel mai mic cont avea doar un leu, arată cele mai recente date ale ASF. În acest moment 8,6 milioane de români au o parte din banii de pensie în Pilonul II. Și anul acesta, randamentele sunt de două cifre. Suma medie este de aproximativ 27.000 de lei, în creştere cu 26% faţă de anul trecut.",
     "importance_score": 23.0,
-    "top_rank": 148,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8580,7 +8523,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 23.0,
-    "top_rank": 149,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8626,7 +8569,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 150,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8659,7 +8602,7 @@
     "lead_ro": "Circulația vehiculelor de mare tonaj va fi restricționată temporar pe DN7, între Pitești și Veștem, în județul Nagyszeben, în perioada sărbătorilor de iarnă. Măsurile vor fi aplicate în șase zile, înc…",
     "content_ro": "Circulația vehiculelor de mare tonaj va fi restricționată temporar pe DN7, între Pitești și Veștem, în județul Nagyszeben, în perioada sărbătorilor de iarnă. Măsurile vor fi aplicate în șase zile, începând cu 31 decembrie 2026, pe ambele sensuri de deplasare.",
     "importance_score": 23.0,
-    "top_rank": 151,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8692,53 +8635,40 @@
     "lead_ro": "Prognoza Comisiei Europene indică o creștere salarială de 6,3% în 2027, dar avansul real, după inflație, ar fi de numai 1,2%.",
     "content_ro": "Prognoza Comisiei Europene indică o creștere salarială de 6,3% în 2027, dar avansul real, după inflație, ar fi de numai 1,2%.",
     "importance_score": 23.0,
-    "top_rank": 152,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_f9accb63f4",
+    "group_id": "group_1e1da4aaa7",
     "tags": [
-      "gorogorszag",
-      "videkfejlesztes",
-      "nepessegfogyas",
-      "attelepules"
-    ],
-    "fingerprint": "9118cf4a0a172b00073ac7c446fd7894",
-    "synth_links": [
-      "https://www.mediafax.ro/life-inedit/grecia-ofera-10-000-de-euro-celor-care-se-muta-de-la-oras-la-sat-peste-4-000-de-persoane-au-depus-deja-cereri-23867581",
-      "https://www.sfin.ro/program-relocare-grecia/"
+      "altalanos"
     ],
     "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/hepta_8991337-1200x800.jpg",
-    "is_synthesized": true,
-    "rejected": false,
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/transferable-rubles-150x150.jpg",
+    "is_synthesized": false,
     "sources_count": 2,
     "sources": [
       {
         "source": "Săptămâna Financiară",
-        "title": "Programul Greciei pentru sate depopulate atrage peste 4.000 de cereri, deși ținta este relocarea a 1.000 de gospodării",
-        "link": "https://www.sfin.ro/program-relocare-grecia/"
+        "title": "România are de recuperat de la Cuba o creanță de peste 1,74 miliarde de ruble transferabile",
+        "link": "https://www.sfin.ro/datoria-cubei-catre-romania/"
       },
       {
-        "source": "Mediafax",
-        "title": "Grecia oferă 10.000 de euro celor care se mută de la oraș la sat. Peste 4.000 de persoane au depus deja cereri",
-        "link": "https://www.mediafax.ro/life-inedit/grecia-ofera-10-000-de-euro-celor-care-se-muta-de-la-oras-la-sat-peste-4-000-de-persoane-au-depus-deja-cereri-23867581"
+        "source": "Adevărul",
+        "title": "Câți bani recuperează românii din sticle și doze. Județele în care se returnează cele mai multe ambalaje",
+        "link": "https://adevarul.ro/economie/cati-bani-recupereaza-romanii-din-sticle-si-doze-2582498.html"
       }
     ],
-    "published_at": 1798626593,
-    "title_hu": "Több mint négyezer jelentkezés érkezett a görög falvakba költözést támogató programra",
-    "lead_hu": "A 2026 októberében elindított görög program 10 ezer eurós támogatást kínál azoknak, akik városból elnéptelenedő vidéki településre költöznek. A kezdeményezés célja ezer háztartás áttelepítése, de már több mint négyezer jelentkezés érkezett.",
-    "content_hu": "• **A program iránti érdeklődés** meghaladta a négyezer jelentkezést, miközben a görög hatóságok ezer háztartás áttelepítését tűzték ki célul.\n\n• **A támogatás összege** 10 ezer euró azoknak, akik városból elnéptelenedéssel küzdő vidéki településre költöznek. A program 2026 októberében indult.\n\n• **A demográfiai visszaesés** hátterében a 2009 és 2018 közötti adósságválság is szerepet játszott. A fiatalok kivándorlása mellett a görögországi születésszám a válság kezdete óta mintegy 44 százalékkal csökkent.\n\n• **A korábbi, Evros régióban indított programra** 2025-ben körülbelül 600 jelentkezés érkezett, de ezek közül csak kettő felelt meg a feltételeknek. Az új kezdeményezésnél enyhítettek a jogosultsági szabályokon.\n\n• **Metsovo helyi vezetése** sok érdeklődést tapasztalt, de kételkedik abban, hogy a támogatás önmagában hosszú távú fellendülést hoz. A polgármester szerint a fűtés egy háztartásnak akár 5 ezer euróba is kerülhet, a kevés munkalehetőség pedig megnehezítheti az új lakók megtartását.",
-    "title_ro": "Peste 4.000 de cereri pentru programul grec de mutare în sate",
-    "lead_ro": "Programul lansat în Grecia în octombrie 2026 oferă 10.000 de euro persoanelor care se mută din orașe în localități rurale afectate de depopulare. Autoritățile urmăresc relocarea a 1.000 de gospodării, însă au primit deja peste 4.000 de cereri.",
-    "content_ro": "• **Interesul pentru program** a depășit 4.000 de cereri, în timp ce autoritățile elene și-au propus să relocheze 1.000 de gospodării.\n\n• **Sprijinul financiar** este de 10.000 de euro pentru cei care se mută din orașe în localități rurale afectate de depopulare. Programul a fost lansat în octombrie 2026.\n\n• **Declinul demografic** a fost influențat și de criza datoriilor din perioada 2009-2018. Pe fondul emigrării tinerilor, natalitatea din Grecia a scăzut cu aproximativ 44% de la începutul crizei.\n\n• **O inițiativă anterioară din regiunea Evros** a atras aproximativ 600 de cereri în 2025, dar numai două au îndeplinit condițiile. Pentru noul program, criteriile de eligibilitate au fost relaxate.\n\n• **Autoritățile din Metsovo** au primit numeroase solicitări de informații, dar se îndoiesc că ajutorul va asigura singur o revitalizare pe termen lung. Primarul a precizat că încălzirea unei gospodării poate costa până la 5.000 de euro, iar numărul redus de locuri de muncă ar putea îngreuna păstrarea noilor locuitori.",
-    "kep_kereses": {
-      "wiki": "Görögország",
-      "wiki_en": "Greece"
-    },
+    "published_at": 1798627051,
+    "title_hu": "România are de recuperat de la Cuba o creanță de peste 1,74 miliarde de ruble transferabile",
+    "lead_hu": "România are de recuperat de la Cuba o creanță de 1,74 miliarde de ruble transferabile, provenită din împrumuturi și schimburi comerciale.",
+    "content_hu": "România are de recuperat de la Cuba o creanță de 1,74 miliarde de ruble transferabile, provenită din împrumuturi și schimburi comerciale.",
+    "title_ro": "România are de recuperat de la Cuba o creanță de peste 1,74 miliarde de ruble transferabile",
+    "lead_ro": "România are de recuperat de la Cuba o creanță de 1,74 miliarde de ruble transferabile, provenită din împrumuturi și schimburi comerciale.",
+    "content_ro": "România are de recuperat de la Cuba o creanță de 1,74 miliarde de ruble transferabile, provenită din împrumuturi și schimburi comerciale.",
     "importance_score": 23.0,
-    "top_rank": 153,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8784,7 +8714,7 @@
       "wiki_en": "Oradea"
     },
     "importance_score": 23.0,
-    "top_rank": 154,
+    "top_rank": 153,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8817,7 +8747,7 @@
     "lead_ro": "Consiliul Concurenţei anunţă, miercuri, că analizează preluarea unor active aferente mai multor staţii de distribuţie carburanţi aparţinând companiei Briliant S.R.L. de către Gaspeco L&D SA, firmă car…",
     "content_ro": "Consiliul Concurenţei anunţă, miercuri, că analizează preluarea unor active aferente mai multor staţii de distribuţie carburanţi aparţinând companiei Briliant S.R.L. de către Gaspeco L&D SA, firmă care se ocupă cu intermedierea în comerţul cu combustibili.",
     "importance_score": 23.0,
-    "top_rank": 155,
+    "top_rank": 154,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8863,7 +8793,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 156,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8910,7 +8840,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 157,
+    "top_rank": 156,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8956,7 +8886,7 @@
       "wiki_en": "Satu Mare"
     },
     "importance_score": 23.0,
-    "top_rank": 158,
+    "top_rank": 157,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9002,7 +8932,7 @@
       "wiki_en": "Asador Etxebarri"
     },
     "importance_score": 23.0,
-    "top_rank": 159,
+    "top_rank": 158,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9048,7 +8978,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 160,
+    "top_rank": 159,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9095,7 +9025,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 23.0,
-    "top_rank": 161,
+    "top_rank": 160,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9142,7 +9072,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 162,
+    "top_rank": 161,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9188,7 +9118,7 @@
       "wiki_en": "Phoenix (Romanian band)"
     },
     "importance_score": 23.0,
-    "top_rank": 163,
+    "top_rank": 162,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9234,7 +9164,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 164,
+    "top_rank": 163,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9280,7 +9210,7 @@
       "wiki_en": "Emma Raducanu"
     },
     "importance_score": 23.0,
-    "top_rank": 165,
+    "top_rank": 164,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9326,7 +9256,7 @@
       "wiki_en": "France"
     },
     "importance_score": 23.0,
-    "top_rank": 166,
+    "top_rank": 165,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9372,7 +9302,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 167,
+    "top_rank": 166,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9418,7 +9348,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 168,
+    "top_rank": 167,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9451,7 +9381,7 @@
     "lead_ro": "România, pe locul al șaselea în UE la scumpirea combustibililor și lubrifianților pentru transportul personal, cu 25,1% într-un an! AUR cere Guvernului explicații și reducerea taxelor la pompă.",
     "content_ro": "România, pe locul al șaselea în UE la scumpirea combustibililor și lubrifianților pentru transportul personal, cu 25,1% într-un an! AUR cere Guvernului explicații și reducerea taxelor la pompă.",
     "importance_score": 23.0,
-    "top_rank": 169,
+    "top_rank": 168,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9497,7 +9427,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 170,
+    "top_rank": 169,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9530,7 +9460,7 @@
     "lead_ro": "Cum a fost posibil ca procurorii Gigi Ștefan și Teodor Niță, acuzați de corupție, să poată reveni la muncă, la Parchetul de pe lângă Curtea de Apel Constanța, deși se află sub control judiciar, cu bră…",
     "content_ro": "Cum a fost posibil ca procurorii Gigi Ștefan și Teodor Niță, acuzați de corupție, să poată reveni la muncă, la Parchetul de pe lângă Curtea de Apel Constanța, deși se află sub control judiciar, cu brățări de monitorizare montate asupra lor? Atât Parchetul General, cât și Înalta Curte de Casație și Justiție (ÎCCJ) au omis […] © G4Media.ro.",
     "importance_score": 23.0,
-    "top_rank": 171,
+    "top_rank": 170,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9586,7 +9516,7 @@
       "wiki_en": "Romania national football team"
     },
     "importance_score": 23.0,
-    "top_rank": 172,
+    "top_rank": 171,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9632,7 +9562,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 23.0,
-    "top_rank": 173,
+    "top_rank": 172,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9665,7 +9595,7 @@
     "lead_ro": "Așteptat de Gigi Becali la FCSB, Florin Tănase (32 de ani) a fost prezent la primul antrenament al Omoniei Nicosia după pauza de iarnă. Mijlocașul ofensiv a fost în România de Crăciun, unde a petrecut…",
     "content_ro": "Așteptat de Gigi Becali la FCSB, Florin Tănase (32 de ani) a fost prezent la primul antrenament al Omoniei Nicosia după pauza de iarnă. Mijlocașul ofensiv a fost în România de Crăciun, unde a petrecut alături de Denis Drăguș, atacantul roș-albaștrilor, și Florinel Coman, extrema de la Al Gharafa. În aeroportul de la Otopeni declara în trecere că „FCSB e echipa mea de suflet”, fără să intre în detalii. ...",
     "importance_score": 23.0,
-    "top_rank": 174,
+    "top_rank": 173,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9711,7 +9641,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 175,
+    "top_rank": 174,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9744,7 +9674,7 @@
     "lead_ro": "Gigi Becali a vorbit deschis despre un aspect al vieții sale pe care îl privește cu regret.",
     "content_ro": "Gigi Becali a vorbit deschis despre un aspect al vieții sale pe care îl privește cu regret.",
     "importance_score": 23.0,
-    "top_rank": 176,
+    "top_rank": 175,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9791,7 +9721,7 @@
       "wiki_en": "Novak Djokovic"
     },
     "importance_score": 23.0,
-    "top_rank": 177,
+    "top_rank": 176,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9824,7 +9754,7 @@
     "lead_ro": "Moscova amenință România și Polonia pentru radare care nici măcar nu au fost instalate. Dincolo de retorica Kremlinului se ascunde o strategie periculoasă: transformarea geografiei în vinovăție și a d…",
     "content_ro": "Moscova amenință România și Polonia pentru radare care nici măcar nu au fost instalate. Dincolo de retorica Kremlinului se ascunde o strategie periculoasă: transformarea geografiei în vinovăție și a dreptului la apărare într-un pretext pentru agresiune.",
     "importance_score": 23.0,
-    "top_rank": 178,
+    "top_rank": 177,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9870,7 +9800,7 @@
       "wiki_en": "Sam Altman"
     },
     "importance_score": 23.0,
-    "top_rank": 179,
+    "top_rank": 178,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9912,7 +9842,7 @@
     "lead_ro": "La 1 ianuarie, la Miercurea Ciuc va fi introdus un nou sistem de colectare și transport al deșeurilor, parte a serviciului organizat la nivelul județului Harghita. Locuitorii vor avea la dispoziție o perioadă de grație de două săptămâni pentru a se adapta și a încheia contractele de servicii.",
     "content_ro": "• **Începerea la 1 ianuarie** Noul serviciu de colectare și transport va funcționa la Miercurea Ciuc în cadrul sistemului județean de gestionare a deșeurilor, activitatea fiind asigurată de un consorțiu format din trei companii.\n\n• **Colectare separată** Vor fi colectate separat hârtia și cartonul, plasticul și metalul, sticla, biodeșeurile din bucătărie, deșeurile reziduale, precum și textilele și deșeurile periculoase. Resturile alimentare vor fi puse în containere maro, golite săptămânal.\n\n• **Perioadă de grație de două săptămâni** Locuitorii care nu au încheiat încă un contract sau nu au containerele și sacii necesari vor avea la dispoziție două săptămâni pentru pregătire. În acest interval, deșeurile vor fi ridicate și din recipiente necorespunzătoare, pe care va fi aplicat un autocolant de avertizare.\n\n• **Trecere treptată la noul sistem** Punctele de colectare existente vor fi folosite și în perioada de tranziție. Pregătirea pentru trecerea completă la sistemul integrat este planificată pentru șase luni.\n\n• **Centru de predare a deșeurilor** La 1 ianuarie se va deschide un centru de colectare voluntară, unde vor putea fi predate inclusiv textile și deșeuri menajere periculoase. Acesta va putea fi utilizat de locuitorii care au contract în cadrul noului sistem.",
     "importance_score": 23.0,
-    "top_rank": 180,
+    "top_rank": 179,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9958,7 +9888,7 @@
       "wiki_en": "United Airlines"
     },
     "importance_score": 23.0,
-    "top_rank": 181,
+    "top_rank": 180,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10004,7 +9934,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 182,
+    "top_rank": 181,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10050,7 +9980,7 @@
       "wiki_en": "Kim Jong Un"
     },
     "importance_score": 23.0,
-    "top_rank": 183,
+    "top_rank": 182,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10096,7 +10026,7 @@
       "wiki_en": "István Kovács (referee)"
     },
     "importance_score": 23.0,
-    "top_rank": 184,
+    "top_rank": 183,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10143,7 +10073,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 23.0,
-    "top_rank": 185,
+    "top_rank": 184,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10189,7 +10119,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 186,
+    "top_rank": 185,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10235,7 +10165,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 187,
+    "top_rank": 186,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10281,7 +10211,7 @@
       "wiki_en": "University of Oxford"
     },
     "importance_score": 23.0,
-    "top_rank": 188,
+    "top_rank": 187,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10327,7 +10257,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 189,
+    "top_rank": 188,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10373,7 +10303,7 @@
       "wiki_en": "Rail Baltica"
     },
     "importance_score": 23.0,
-    "top_rank": 190,
+    "top_rank": 189,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10420,7 +10350,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 191,
+    "top_rank": 190,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10466,7 +10396,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 192,
+    "top_rank": 191,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10512,7 +10442,7 @@
       "wiki_en": "Erasmus Programme"
     },
     "importance_score": 23.0,
-    "top_rank": 193,
+    "top_rank": 192,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10558,7 +10488,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 194,
+    "top_rank": 193,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10591,7 +10521,7 @@
     "lead_ro": "Edward Iordănescu a încheiat anul 2026 cu un rezultat de egalitate în Championship, a doua ligă a fotbalului englez. Antrenorul român s-a declarat mulțumit de prestația tactică a echipei sale în fața …",
     "content_ro": "Edward Iordănescu a încheiat anul 2026 cu un rezultat de egalitate în Championship, a doua ligă a fotbalului englez. Antrenorul român s-a declarat mulțumit de prestația tactică a echipei sale în fața uneia dintre principalele candidate la promovare.",
     "importance_score": 20.0,
-    "top_rank": 195,
+    "top_rank": 194,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10638,7 +10568,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 20.0,
-    "top_rank": 196,
+    "top_rank": 195,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10684,7 +10614,7 @@
       "wiki_en": "Nadia Comăneci"
     },
     "importance_score": 20.0,
-    "top_rank": 197,
+    "top_rank": 196,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10730,7 +10660,7 @@
       "wiki_en": "Christian Aid"
     },
     "importance_score": 20.0,
-    "top_rank": 198,
+    "top_rank": 197,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10776,7 +10706,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 199,
+    "top_rank": 198,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10809,7 +10739,7 @@
     "lead_ro": "Erori tehnice aparent banale pot determina agenții de inteligență artificială să acceseze informații sensibile, să ocolească restricții de securitate sau să contacteze persoane fără permisiune, arată …",
     "content_ro": "Erori tehnice aparent banale pot determina agenții de inteligență artificială să acceseze informații sensibile, să ocolească restricții de securitate sau să contacteze persoane fără permisiune, arată un studiu realizat de cercetătorii de la Cornell Tech.",
     "importance_score": 20.0,
-    "top_rank": 200,
+    "top_rank": 199,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10855,7 +10785,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 201,
+    "top_rank": 200,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10901,7 +10831,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 202,
+    "top_rank": 201,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10947,7 +10877,7 @@
       "wiki_en": "SpaceX"
     },
     "importance_score": 20.0,
-    "top_rank": 203,
+    "top_rank": 202,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10989,7 +10919,7 @@
     "lead_ro": "Cel puțin patru explozii au fost auzite în timpul nopții la Kiev, după o alertă privind posibile rachete rusești. Trei persoane au fost rănite, iar alimentarea cu energie electrică a fost întreruptă temporar în unele zone.",
     "content_ro": "• **Explozii la Kiev** În noaptea de marți spre miercuri, după miezul nopții, au fost raportate cel puțin patru detonații puternice, în urma unei avertizări a Forțelor Aeriene ucrainene privind rachete.\n\n• **A fost lovită o clădire cu servicii sociale** Primarul Vitali Kliciko a anunțat că o clădire care găzduiește servicii sociale a fost atinsă în districtul Dnipro. În zona atacului ar fi fost avariate și o grădiniță, clădiri rezidențiale și un supermarket.\n\n• **Răniți și întreruperi de curent** Administrația Militară a orașului Kiev a raportat trei persoane rănite, care au primit îngrijiri medicale. Exploziile au provocat întreruperi temporare ale alimentării cu energie electrică în unele zone.\n\n• **Atacul a avut loc înaintea armistițiului** Volodimir Zelenski avertizase anterior asupra posibilității unui atac rusesc de amploare înainte de intrarea în vigoare a armistițiului de Anul Nou.",
     "importance_score": 20.0,
-    "top_rank": 204,
+    "top_rank": 203,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11031,7 +10961,7 @@
     "lead_ro": "Watford a încheiat la egalitate, 0-0, meciul de pe teren propriu cu Wolverhampton, în etapa a 24-a din Championship. Echipa antrenată de Edi Iordănescu a ajuns la trei partide consecutive fără înfrângere și ocupă locul 19, cu 22 de puncte.",
     "content_ro": "• **Niciuna dintre echipe nu a înscris**: Watford și Wolverhampton au remizat în etapa a 24-a a ligii secunde engleze.\n\n• **Eliminare în repriza secundă**: Adam Armstrong, de la oaspeți, a primit al doilea cartonaș galben în minutul 81.\n\n• **Trei meciuri fără înfrângere**: formația lui Edi Iordănescu are 22 de puncte și se află pe locul 19. Wolverhampton ocupă poziția a treia, cu 44 de puncte.\n\n• **Celelalte rezultate menționate**: Bristol City a pierdut acasă cu Stoke City, scor 0-3, iar Lincoln a fost învinsă în deplasare de Burnley, cu 1-0. Lisav Eissat a jucat tot meciul pentru Bristol City, iar Andrei Coubiș a fost integralist la Lincoln.",
     "importance_score": 20.0,
-    "top_rank": 205,
+    "top_rank": 204,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11064,7 +10994,7 @@
     "lead_ro": "",
     "content_ro": "",
     "importance_score": 20.0,
-    "top_rank": 206,
+    "top_rank": 205,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11106,7 +11036,7 @@
     "lead_ro": "Mexicul ia în calcul să primească oficiali cubanezi care ar solicita refugiu, dacă măsura ar contribui la soluționarea pașnică a crizei. Pentru un asemenea aranjament ar fi necesară și o înțelegere cu Statele Unite.",
     "content_ro": "• **Posibilitatea acordării refugiului** Doi oficiali mexicani, care au vorbit sub protecția anonimatului, au declarat că țara ar putea primi oficiali cubanezi solicitanți de refugiu, dacă acest lucru ar ajuta la rezolvarea pașnică a crizei.\n\n• **Rolul Washingtonului** Potrivit celor doi oficiali, un asemenea aranjament ar presupune un acord cu Statele Unite. Mexicul încearcă astfel să își echilibreze relațiile îndelungate cu Cuba și legăturile cu SUA, principalul său partener comercial.\n\n• **Nu sunt cunoscute discuții cu Havana** Niciuna dintre cele două surse nu știa despre negocieri purtate cu oficiali cubanezi privind acordarea refugiului. Un al treilea oficial guvernamental mexican a amintit că țara oferă în mod tradițional azil celor care îl solicită.\n\n• **Inițiativă diplomatică** Președinta Mexicului, Claudia Sheinbaum, a condamnat atacul militar american asupra Cubei și a cerut o soluție diplomatică. Marți, ea a vorbit telefonic cu președintele cubanez Miguel Díaz-Canel; Mexicul s-a oferit să faciliteze dialogul, dar nu a primit o solicitare concretă de mediere.",
     "importance_score": 20.0,
-    "top_rank": 207,
+    "top_rank": 206,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11139,7 +11069,7 @@
     "lead_ro": "Cinci persoane, între care un copil, au fost rănite, fiind transportate la spital, în urma unui accident produs, marţi seară, pe drumul naţional 1, în comuna Floreşti din judeţul Kolozsvár. În evenime…",
     "content_ro": "Cinci persoane, între care un copil, au fost rănite, fiind transportate la spital, în urma unui accident produs, marţi seară, pe drumul naţional 1, în comuna Floreşti din judeţul Kolozsvár. În evenimentul rutier au fost implicate cinci autovehicule.",
     "importance_score": 20.0,
-    "top_rank": 208,
+    "top_rank": 207,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11172,7 +11102,7 @@
     "lead_ro": "Potrivit guvernului francez, serialul Netflix „Emily in Paris” face mai mult decât să promoveze capitala Franței în străinătate. Sezoanele 2 și 3 au generat cheltuieli de producție de aproape 36 de mi…",
     "content_ro": "Potrivit guvernului francez, serialul Netflix „Emily in Paris” face mai mult decât să promoveze capitala Franței în străinătate. Sezoanele 2 și 3 au generat cheltuieli de producție de aproape 36 de milioane de euro și, probabil, o putere soft inestimabilă.",
     "importance_score": 20.0,
-    "top_rank": 209,
+    "top_rank": 208,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11205,7 +11135,7 @@
     "lead_ro": "Târgul de Crăciun din Craiova ar genera aproximativ un sfert din economia locală, în condițiile în care organizarea evenimentelor de acest tip reprezintă sub 2% din bugetul primăriei, a declarat prima…",
     "content_ro": "Târgul de Crăciun din Craiova ar genera aproximativ un sfert din economia locală, în condițiile în care organizarea evenimentelor de acest tip reprezintă sub 2% din bugetul primăriei, a declarat primarul municipiului, Lia Olguța Vasilescu. Edilul estimează că ediția din acest an va atrage un număr record de circa 3 milioane de vizitatori. „Toate aceste […] © G4Media.ro.",
     "importance_score": 20.0,
-    "top_rank": 210,
+    "top_rank": 209,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11250,7 +11180,7 @@
       "wiki_en": "Alessandro Del Piero"
     },
     "importance_score": 20.0,
-    "top_rank": 211,
+    "top_rank": 210,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11280,7 +11210,7 @@
     "lead_hu": "Robert Brovdi susține că loviturile ucrainene asupra forțelor ruse „au redus semnificativ” utilizarea militară a Peninsulei Crimeea de către Moscova. Forțele ucrainene și-au intensificat loviturile as...",
     "content_hu": "Robert Brovdi susține că loviturile ucrainene asupra forțelor ruse „au redus semnificativ” utilizarea militară a Peninsulei Crimeea de către Moscova. Forțele ucrainene și-au intensificat loviturile asupra peninsulei anexate ilegal de Moscova în 2014, într-o campanie de sugrumare a logisticii terestre și maritime pentru războiul declanșat de Rusia împotriva Ucrainei în februarie 2022, a scris Reuters. …",
     "importance_score": 20.0,
-    "top_rank": 212,
+    "top_rank": 211,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11313,7 +11243,7 @@
     "lead_ro": "Mongolia a întronizat marţi un băiat de 11 ani drept al 10-lea Jetsun Dhampa Khutughtu, liderul spiritual al budismului mongol, într-o ceremonie istorică susceptibilă să accentueze tensiunile diplomat…",
     "content_ro": "Mongolia a întronizat marţi un băiat de 11 ani drept al 10-lea Jetsun Dhampa Khutughtu, liderul spiritual al budismului mongol, într-o ceremonie istorică susceptibilă să accentueze tensiunile diplomatice cu Beijingul, relatează AFP.",
     "importance_score": 20.0,
-    "top_rank": 213,
+    "top_rank": 212,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11346,7 +11276,7 @@
     "lead_ro": "Avertisment. Această poveste probabil o să vă provoace dor de ducă şi este posibil să vă amintească de romanele lui Hemingway. Din mai multe motive. Implică mult alcool, mai exact rom. Se adaugă din a…",
     "content_ro": "Avertisment. Această poveste probabil o să vă provoace dor de ducă şi este posibil să vă amintească de romanele lui Hemingway. Din mai multe motive. Implică mult alcool, mai exact rom. Se adaugă din abundenţă voie bună, muzică live şi, la final, un strop de nebunie. Şi să nu uit. Este o poveste de dragoste. La fel ca şi pe Hemingway, şi pe mine Cuba m-a cucerit iremediabil. A fost dragoste la prima vedere, şi la a doua, şi la fiecare dintre cele care au urmat. Dar să încep cu începutul.",
     "importance_score": 20.0,
-    "top_rank": 214,
+    "top_rank": 213,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11376,9 +11306,109 @@
     "lead_hu": "Nem fenyeget áramhiány az újévi időszakban, Románia ugyanis elegendő energiaforrással és tartalékkapacitással rendelkezik a várható fogyasztás fedezésére - jelentette ki Cristian Bușoi energiaügyi min...",
     "content_hu": "Nem fenyeget áramhiány az újévi időszakban, Románia ugyanis elegendő energiaforrással és tartalékkapacitással rendelkezik a várható fogyasztás fedezésére - jelentette ki Cristian Bușoi energiaügyi miniszter.",
     "importance_score": 20.0,
-    "top_rank": 215,
+    "top_rank": 214,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_eb7550de3b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/sah11anicampioana-e1798652906460-1200x732.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Fetița de 11 ani care a uimit lumea șahului: Bodhana Sivanandan a devenit vicecampioană mondială",
+        "link": "https://www.mediafax.ro/sport/fetita-de-11-ani-care-a-uimit-lumea-sahului-bodhana-sivanandan-a-devenit-vicecampioana-mondiala-23867849"
+      }
+    ],
+    "published_at": 1798652937,
+    "title_hu": "Fetița de 11 ani care a uimit lumea șahului: Bodhana Sivanandan a devenit vicecampioană mondială",
+    "lead_hu": "Bodhana Sivanandan, o fetiță de numai 11 ani din Marea Britanie, a devenit miercuri vicecampioană mondială la șah blitz, după un parcurs spectaculos la Campionatul Mondial de la Istanbul, în care a în...",
+    "content_hu": "Bodhana Sivanandan, o fetiță de numai 11 ani din Marea Britanie, a devenit miercuri vicecampioană mondială la șah blitz, după un parcurs spectaculos la Campionatul Mondial de la Istanbul, în care a învins mai multe campioane mondiale.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_4c93802eb7",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "http://i0.1616.ro/media/2/2701/33670/23103558/1/olaroiu.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Fotbal: Echipa lui Olăroiu, Al-Jazira, a mai bifat o victorie, 4-1 cu Baniyas",
+        "link": "https://www.news.ro/sport/fotbal-echipa-lui-olaroiu-al-jazira-a-mai-bifat-o-victorie-4-1-cu-baniyas-1922404730452026121923103558"
+      }
+    ],
+    "published_at": 1798652865,
+    "title_hu": "Fotbal: Echipa lui Olăroiu, Al-Jazira, a mai bifat o victorie, 4-1 cu Baniyas",
+    "lead_hu": "Echipa Al-Jazira, condusă de Cosmin Olăroiu, a învins miercuri, pe teren propriu, scor 4-1, formaţia Baniyas, într-o restanţă din etapa a 7-a a campionatului Emiratelor Arabe Unite, Pro League....",
+    "content_hu": "Echipa Al-Jazira, condusă de Cosmin Olăroiu, a învins miercuri, pe teren propriu, scor 4-1, formaţia Baniyas, într-o restanţă din etapa a 7-a a campionatului Emiratelor Arabe Unite, Pro League.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_ff186c8bb4",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33613/23103556/1/screenshot-2026-12-30-193026.png?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Dan Cărbunaru: Guvernul a asigurat banii necesari pentru achitarea facturilor de peste 7,1 miliarde de lei pentru lucări realizate în cadrul programelor gestionate de Ministerul Dezvoltării",
+        "link": "https://www.news.ro/economic/dan-carbunaru-guvernul-a-asigurat-banii-necesari-pentru-achitarea-facturilor-de-peste-7-1-miliarde-de-lei-pentru-lucari-realizate-in-cadrul-programelor-gestionate-de-ministerul-dezvoltarii-1922404730002026121923103556"
+      }
+    ],
+    "published_at": 1798652820,
+    "title_hu": "Dan Cărbunaru: Guvernul a asigurat banii necesari pentru achitarea facturilor de peste 7,1 miliarde de lei pentru lucări realizate în cadrul programelor gestionate de Ministerul Dezvoltării",
+    "lead_hu": "Purtătorul de cuvânt al Guvernului, Dan Cărbunaru, a anunţat miercuri că Guvernul a asigurat banii necesari pentru achitarea facturilor de peste 7,1 miliarde de lei pentru lucări realizate în cadrul p...",
+    "content_hu": "Purtătorul de cuvânt al Guvernului, Dan Cărbunaru, a anunţat miercuri că Guvernul a asigurat banii necesari pentru achitarea facturilor de peste 7,1 miliarde de lei pentru lucări realizate în cadrul programelor gestionate de Ministerul Dezvoltării. El a arătat că peste 3 miliarde de lei au fost plătite pentru proiectele realizate prin Programul Naţional de Investiţii Anghel Saligny, alte 1,6 miliarde pentru investiţiile realizate prin PNRR, iar peste 1,3 miliarde pentru cele gestionate prin Compania Naţională de Investiţii.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_639400f95f",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8095692-hepta_mediafax_foto-dpa_hepta-1200x827.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Magnus Carlsen, din nou campion mondial la șah blitz. Norvegianul cucerește al zecelea titlu al carierei",
+        "link": "https://www.mediafax.ro/sport/magnus-carlsen-din-nou-campion-mondial-la-sah-blitz-norvegianul-cucereste-al-zecelea-titlu-al-carierei-23867846"
+      }
+    ],
+    "published_at": 1798652632,
+    "title_hu": "Magnus Carlsen, din nou campion mondial la șah blitz. Norvegianul cucerește al zecelea titlu al carierei",
+    "lead_hu": "Magnus Carlsen a câștigat miercuri Campionatul Mondial de șah blitz de la Istanbul, după ce l-a învins în finală pe turcul Ediz Gurel, cu scorul de 2,5–0,5. Norvegianul și-a apărat astfel titlul mondi...",
+    "content_hu": "Magnus Carlsen a câștigat miercuri Campionatul Mondial de șah blitz de la Istanbul, după ce l-a învins în finală pe turcul Ediz Gurel, cu scorul de 2,5–0,5. Norvegianul și-a apărat astfel titlul mondial și a ajuns la zece trofee în această disciplină.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_47e5e24d65",
@@ -11400,6 +11430,31 @@
     "title_hu": "SURSE Fierbere în justiţie după ce magistraţilor le-au intrat în cont banii de restanţe salariale din Fondul de Rezervă al Guvernului: Pentru condiţii similare s-au făcut plăţi diferite",
     "lead_hu": "„Cu un ochi râd şi cu altul plâng”, a descris un magistrat situaţia în care se află colegii săi după ce magistraţilor le-au intrat în cont primii bani din restanţele salariale plătite de Guvern din Fo...",
     "content_hu": "„Cu un ochi râd şi cu altul plâng”, a descris un magistrat situaţia în care se află colegii săi după ce magistraţilor le-au intrat în cont primii bani din restanţele salariale plătite de Guvern din Fondul de rezervă. „Pentru condiţii similare au fost făcute plăţi diferite”, a explicat un altul. „Din restanţă, am primit 28.000 lei”, […] © G4Media.ro.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_9286b0fe11",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/14082026/8f21527c-46ac-470d-99b0-91ce6fe852e5.jpeg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Anghel Iordănescu a făcut-o praf pe Watford: „Nu știu cum a ales Edi clubul ăsta! Nu mă puneți să zic ce fel de echipă are”",
+        "link": "https://www.gsp.ro/international/campionate/anghel-iordanescu-watford-edi-iordanescu-1013821.html"
+      }
+    ],
+    "published_at": 1798652279,
+    "title_hu": "Anghel Iordănescu a făcut-o praf pe Watford: „Nu știu cum a ales Edi clubul ăsta! Nu mă puneți să zic ce fel de echipă are”",
+    "lead_hu": "Anghel Iordănescu, fostul selecționer al României și tatăl lui Edi Iordănescu, a vorbit despre parcursul fiului său la cârma celor de la Watford, formația de pe locul 19 din Championship. Anghel Iordă...",
+    "content_hu": "Anghel Iordănescu, fostul selecționer al României și tatăl lui Edi Iordănescu, a vorbit despre parcursul fiului său la cârma celor de la Watford, formația de pe locul 19 din Championship. Anghel Iordănescu s-a arătat surprins de nivelul scăzut al echipei lui Edi, dar și despre lipsa de pregătire fizică a jucătorilor de la Watford, dar și despre criza de accidentări cu care se confruntă formația din Championship. Anghel Iordănescu: „Nu știu cum a ales echipa asta. ...",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -19179,34 +19234,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_1e1da4aaa7",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/transferable-rubles-150x150.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "România are de recuperat de la Cuba o creanță de peste 1,74 miliarde de ruble transferabile",
-        "link": "https://www.sfin.ro/datoria-cubei-catre-romania/"
-      }
-    ],
-    "published_at": 1798627051,
-    "title_hu": "România are de recuperat de la Cuba o creanță de peste 1,74 miliarde de ruble transferabile",
-    "lead_hu": "România are de recuperat de la Cuba o creanță de 1,74 miliarde de ruble transferabile, provenită din împrumuturi și schimburi comerciale.",
-    "content_hu": "România are de recuperat de la Cuba o creanță de 1,74 miliarde de ruble transferabile, provenită din împrumuturi și schimburi comerciale.",
-    "title_ro": "România are de recuperat de la Cuba o creanță de peste 1,74 miliarde de ruble transferabile",
-    "lead_ro": "România are de recuperat de la Cuba o creanță de 1,74 miliarde de ruble transferabile, provenită din împrumuturi și schimburi comerciale.",
-    "content_ro": "România are de recuperat de la Cuba o creanță de 1,74 miliarde de ruble transferabile, provenită din împrumuturi și schimburi comerciale.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_54aa3fe3d6",
     "tags": [
       "altalanos"
@@ -19229,6 +19256,34 @@
     "title_ro": "România, a doua piață de export pentru produsele cerealiere procesate din Ucraina: 16.000 de tone în cinci luni",
     "lead_ro": "România a importat 16.000 de tone de produse cerealiere procesate din Ucraina și a devenit principala piață pentru boabele prelucrate.",
     "content_ro": "România a importat 16.000 de tone de produse cerealiere procesate din Ucraina și a devenit principala piață pentru boabele prelucrate.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_0b2fbbdfab",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/600300386-1328023966004378-5864321945612092386-n-150x150.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Disputa Miruță-Oprea privind muniția pentru Abrams: fostul ministru spune că a transmis datele către ROMARM",
+        "link": "https://www.sfin.ro/munitie-tanc-abrams-romarm/"
+      }
+    ],
+    "published_at": 1798627008,
+    "title_hu": "Disputa Miruță-Oprea privind muniția pentru Abrams: fostul ministru spune că a transmis datele către ROMARM",
+    "lead_hu": "Radu Miruță afirmă că a transmis cabinetului ministrului datele cerute de ROMARM privind necesarul de muniție pentru tancul Abrams.",
+    "content_hu": "Radu Miruță afirmă că a transmis cabinetului ministrului datele cerute de ROMARM privind necesarul de muniție pentru tancul Abrams.",
+    "title_ro": "Disputa Miruță-Oprea privind muniția pentru Abrams: fostul ministru spune că a transmis datele către ROMARM",
+    "lead_ro": "Radu Miruță afirmă că a transmis cabinetului ministrului datele cerute de ROMARM privind necesarul de muniție pentru tancul Abrams.",
+    "content_ro": "Radu Miruță afirmă că a transmis cabinetului ministrului datele cerute de ROMARM privind necesarul de muniție pentru tancul Abrams.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -28892,90 +28947,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_da0f8c4809",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/25567/23321214/1/clipboard01.jpg?width=700",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Tănase Stamule, decanul FABIZ: Pe lângă fiecare critică, să punem şi o reuşită. O ţară se schimbă când oamenii ei încep să creadă că se poate. Care a fost reuşita economică a anului?",
-        "link": "https://www.zf.ro/eveniment/tanase-stamule-decanul-fabiz-pe-langa-fiecare-critica-sa-punem-si-o-reusita-o-tara-se-schimba-cand-oamenii-ei-incep-sa-creada-ca-se-poate-care-a-fost-reusita-economica-a-anului-23321214"
-      }
-    ],
-    "published_at": 1798566638,
-    "title_hu": "Tănase Stamule, decanul FABIZ: Pe lângă fiecare critică, să punem şi o reuşită. O ţară se schimbă când oamenii ei încep să creadă că se poate. Care a fost reuşita economică a anului?",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Tănase Stamule, decanul FABIZ: Pe lângă fiecare critică, să punem şi o reuşită. O ţară se schimbă când oamenii ei încep să creadă că se poate. Care a fost reuşita economică a anului?",
-    "lead_ro": "",
-    "content_ro": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_4924d70942",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33639/23099766/1/india-naga-ambsuuscada-violente-intercomunitare-tw4.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Şapte morţi şi doi răniţi în nord-estul Indiei, o zonă afectată de violenţe intercomunitare între etnici hinduşi şi creştini, alimentate de rivalităţi funciare şi lupte de influenţă politică, într-o ambuscadă împotriva unui grup de etnici creştini naga",
-        "link": "https://www.news.ro/externe/sapte-morti-doi-raniti-nord-estul-indiei-zona-afectata-violente-intercomunitare-intre-etnici-hindusi-crestini-alimentate-rivalitati-funciare-lupte-influenta-politica-intr-ambuscada-impotriva-unui-1922404329002026121923099766"
-      }
-    ],
-    "published_at": 1798566180,
-    "title_hu": "Şapte morţi şi doi răniţi în nord-estul Indiei, o zonă afectată de violenţe intercomunitare între etnici hinduşi şi creştini, alimentate de rivalităţi funciare şi lupte de influenţă politică, într-o ambuscadă împotriva unui grup de etnici creştini naga",
-    "lead_hu": "Şapte persoane au fost ucise, iar alte două au fost rănite, din comunitatea naga, în statul Manipur, în nord-estul Indiei, de către bărbaţi înarmaţi, în această regiune în care violenţe intercomunitar…",
-    "content_hu": "Şapte persoane au fost ucise, iar alte două au fost rănite, din comunitatea naga, în statul Manipur, în nord-estul Indiei, de către bărbaţi înarmaţi, în această regiune în care violenţe intercomunitare se intensifică, anunţă marţi poliţia, relatează AFP.",
-    "title_ro": "Şapte morţi şi doi răniţi în nord-estul Indiei, o zonă afectată de violenţe intercomunitare între etnici hinduşi şi creştini, alimentate de rivalităţi funciare şi lupte de influenţă politică, într-o ambuscadă împotriva unui grup de etnici creştini naga",
-    "lead_ro": "Şapte persoane au fost ucise, iar alte două au fost rănite, din comunitatea naga, în statul Manipur, în nord-estul Indiei, de către bărbaţi înarmaţi, în această regiune în care violenţe intercomunitar…",
-    "content_ro": "Şapte persoane au fost ucise, iar alte două au fost rănite, din comunitatea naga, în statul Manipur, în nord-estul Indiei, de către bărbaţi înarmaţi, în această regiune în care violenţe intercomunitare se intensifică, anunţă marţi poliţia, relatează AFP.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e2e113c04c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2025/04/7670612-hepta_mediafax_foto-abacapress_hepta-1024x681.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Banii care dispar lunar din cont fără să îți dai seama. Cum poți economisi sute de lei în 2027",
-        "link": "https://www.mediafax.ro/social/banii-care-dispar-lunar-din-cont-fara-sa-iti-dai-seama-cum-poti-economisi-sute-de-lei-in-2027-23866100"
-      }
-    ],
-    "published_at": 1798566179,
-    "title_hu": "Banii care dispar lunar din cont fără să îți dai seama. Cum poți economisi sute de lei în 2027",
-    "lead_hu": "Un abonament la o aplicație pe care nu o mai folosești, un serviciu de streaming pe care l-ai uitat sau o perioadă de testare gratuită transformată într-un contract plătit. Astfel de cheltuieli, apare…",
-    "content_hu": "Un abonament la o aplicație pe care nu o mai folosești, un serviciu de streaming pe care l-ai uitat sau o perioadă de testare gratuită transformată într-un contract plătit. Astfel de cheltuieli, aparent neînsemnate, pot ajunge la sute sau chiar mii de lei într-un an.",
-    "title_ro": "Banii care dispar lunar din cont fără să îți dai seama. Cum poți economisi sute de lei în 2027",
-    "lead_ro": "Un abonament la o aplicație pe care nu o mai folosești, un serviciu de streaming pe care l-ai uitat sau o perioadă de testare gratuită transformată într-un contract plătit. Astfel de cheltuieli, apare…",
-    "content_ro": "Un abonament la o aplicație pe care nu o mai folosești, un serviciu de streaming pe care l-ai uitat sau o perioadă de testare gratuită transformată într-un contract plătit. Astfel de cheltuieli, aparent neînsemnate, pot ajunge la sute sau chiar mii de lei într-un an.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_31bb08ca47",
     "tags": [
       "romania",
@@ -29082,7 +29053,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 135.0,
-    "top_rank": 216,
+    "top_rank": 215,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -29187,8 +29158,8 @@
       "wiki": "Románia parlamentje",
       "wiki_en": "Parliament of Romania"
     },
-    "importance_score": 123.0,
-    "top_rank": 217,
+    "importance_score": 120.0,
+    "top_rank": 216,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -29258,7 +29229,7 @@
       "wiki_en": "North Korea"
     },
     "importance_score": 63.0,
-    "top_rank": 218,
+    "top_rank": 217,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -29304,7 +29275,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 219,
+    "top_rank": 218,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -29350,6 +29321,52 @@
       "wiki_en": "Hungary"
     },
     "importance_score": 28.0,
+    "top_rank": 219,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_f9accb63f4",
+    "tags": [
+      "gorogorszag",
+      "videkfejlesztes",
+      "nepessegfogyas",
+      "attelepules"
+    ],
+    "fingerprint": "9118cf4a0a172b00073ac7c446fd7894",
+    "synth_links": [
+      "https://www.mediafax.ro/life-inedit/grecia-ofera-10-000-de-euro-celor-care-se-muta-de-la-oras-la-sat-peste-4-000-de-persoane-au-depus-deja-cereri-23867581",
+      "https://www.sfin.ro/program-relocare-grecia/"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/hepta_8991337-1200x800.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Programul Greciei pentru sate depopulate atrage peste 4.000 de cereri, deși ținta este relocarea a 1.000 de gospodării",
+        "link": "https://www.sfin.ro/program-relocare-grecia/"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Grecia oferă 10.000 de euro celor care se mută de la oraș la sat. Peste 4.000 de persoane au depus deja cereri",
+        "link": "https://www.mediafax.ro/life-inedit/grecia-ofera-10-000-de-euro-celor-care-se-muta-de-la-oras-la-sat-peste-4-000-de-persoane-au-depus-deja-cereri-23867581"
+      }
+    ],
+    "published_at": 1798626593,
+    "title_hu": "Több mint négyezer jelentkezés érkezett a görög falvakba költözést támogató programra",
+    "lead_hu": "A 2026 októberében elindított görög program 10 ezer eurós támogatást kínál azoknak, akik városból elnéptelenedő vidéki településre költöznek. A kezdeményezés célja ezer háztartás áttelepítése, de már több mint négyezer jelentkezés érkezett.",
+    "content_hu": "• **A program iránti érdeklődés** meghaladta a négyezer jelentkezést, miközben a görög hatóságok ezer háztartás áttelepítését tűzték ki célul.\n\n• **A támogatás összege** 10 ezer euró azoknak, akik városból elnéptelenedéssel küzdő vidéki településre költöznek. A program 2026 októberében indult.\n\n• **A demográfiai visszaesés** hátterében a 2009 és 2018 közötti adósságválság is szerepet játszott. A fiatalok kivándorlása mellett a görögországi születésszám a válság kezdete óta mintegy 44 százalékkal csökkent.\n\n• **A korábbi, Evros régióban indított programra** 2025-ben körülbelül 600 jelentkezés érkezett, de ezek közül csak kettő felelt meg a feltételeknek. Az új kezdeményezésnél enyhítettek a jogosultsági szabályokon.\n\n• **Metsovo helyi vezetése** sok érdeklődést tapasztalt, de kételkedik abban, hogy a támogatás önmagában hosszú távú fellendülést hoz. A polgármester szerint a fűtés egy háztartásnak akár 5 ezer euróba is kerülhet, a kevés munkalehetőség pedig megnehezítheti az új lakók megtartását.",
+    "title_ro": "Peste 4.000 de cereri pentru programul grec de mutare în sate",
+    "lead_ro": "Programul lansat în Grecia în octombrie 2026 oferă 10.000 de euro persoanelor care se mută din orașe în localități rurale afectate de depopulare. Autoritățile urmăresc relocarea a 1.000 de gospodării, însă au primit deja peste 4.000 de cereri.",
+    "content_ro": "• **Interesul pentru program** a depășit 4.000 de cereri, în timp ce autoritățile elene și-au propus să relocheze 1.000 de gospodării.\n\n• **Sprijinul financiar** este de 10.000 de euro pentru cei care se mută din orașe în localități rurale afectate de depopulare. Programul a fost lansat în octombrie 2026.\n\n• **Declinul demografic** a fost influențat și de criza datoriilor din perioada 2009-2018. Pe fondul emigrării tinerilor, natalitatea din Grecia a scăzut cu aproximativ 44% de la începutul crizei.\n\n• **O inițiativă anterioară din regiunea Evros** a atras aproximativ 600 de cereri în 2025, dar numai două au îndeplinit condițiile. Pentru noul program, criteriile de eligibilitate au fost relaxate.\n\n• **Autoritățile din Metsovo** au primit numeroase solicitări de informații, dar se îndoiesc că ajutorul va asigura singur o revitalizare pe termen lung. Primarul a precizat că încălzirea unei gospodării poate costa până la 5.000 de euro, iar numărul redus de locuri de muncă ar putea îngreuna păstrarea noilor locuitori.",
+    "kep_kereses": {
+      "wiki": "Görögország",
+      "wiki_en": "Greece"
+    },
+    "importance_score": 23.0,
     "top_rank": 220,
     "is_top_hero": false,
     "is_top_list": true
@@ -29741,34 +29758,6 @@
     "title_ro": "Babicul de Buzău se pregăteşte să intre pe piaţa din Dubai. Ana Maria Mircea, Dacia Romanian Taste: „În primă etapă ne gândim la un eveniment pop-up în care să deguste”",
     "lead_ro": "",
     "content_ro": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_0b2fbbdfab",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/600300386-1328023966004378-5864321945612092386-n-150x150.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Disputa Miruță-Oprea privind muniția pentru Abrams: fostul ministru spune că a transmis datele către ROMARM",
-        "link": "https://www.sfin.ro/munitie-tanc-abrams-romarm/"
-      }
-    ],
-    "published_at": 1798627008,
-    "title_hu": "Disputa Miruță-Oprea privind muniția pentru Abrams: fostul ministru spune că a transmis datele către ROMARM",
-    "lead_hu": "Radu Miruță afirmă că a transmis cabinetului ministrului datele cerute de ROMARM privind necesarul de muniție pentru tancul Abrams.",
-    "content_hu": "Radu Miruță afirmă că a transmis cabinetului ministrului datele cerute de ROMARM privind necesarul de muniție pentru tancul Abrams.",
-    "title_ro": "Disputa Miruță-Oprea privind muniția pentru Abrams: fostul ministru spune că a transmis datele către ROMARM",
-    "lead_ro": "Radu Miruță afirmă că a transmis cabinetului ministrului datele cerute de ROMARM privind necesarul de muniție pentru tancul Abrams.",
-    "content_ro": "Radu Miruță afirmă că a transmis cabinetului ministrului datele cerute de ROMARM privind necesarul de muniție pentru tancul Abrams.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
