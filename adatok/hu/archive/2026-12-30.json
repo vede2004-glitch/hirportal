@@ -1,5 +1,369 @@
 [
  {
+  "group_id": "group_b62166b1c1",
+  "tags": [
+   "google",
+   "gemini",
+   "kiberbiztonsag",
+   "mestersegesintelligencia"
+  ],
+  "category": "Általános",
+  "image": "https://cdn.portfolio.hu/articles/images-xl/a/l/p/alphabet-google-hacker-hackertamadas-adatlopas-adatszivargas-kiberbiztonsag-kibertamadas-mes-880209.jpg",
+  "is_synthesized": true,
+  "sources_count": 4,
+  "sources": [
+   {
+    "source": "Világgazdaság",
+    "title": "A Google rémálma vált valóra karácsonykor: ellopták a Gemini mesterséges intelligencia titkos programkódját",
+    "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/google-gemini-mesterseges-intelligencia-ai-kod-lopas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Portfolio - Gazdaság",
+    "title": "Megtörtént, amitől a fejlesztők tartottak: illetéktelenek szerezték meg a Google két AI-modelljének forráskódját",
+    "link": "https://www.portfolio.hu/gazdasag/20261229/megtortent-amitol-a-fejlesztok-tartottak-illetektelenek-szereztek-meg-a-google-ket-ai-modelljenek-forraskodjat-886133"
+   },
+   {
+    "source": "Rakéta.hu",
+    "title": "Karácsonykor törtek be a Google rendszerébe, két Gemini-modell kódjával is távoztak a hackerek",
+    "link": "https://raketa.hu/google-gemini-modellek-adatlopas/"
+   },
+   {
+    "source": "HWSW",
+    "title": "Ellopták két AI-modell kódját a Google-től",
+    "link": "https://www.hwsw.hu/hirek/71355/google-gemini-hack-kod-lopas-hacking-hacker-gemini4-carbon-hydrogen.html"
+   }
+  ],
+  "published_at": 1798628790,
+  "title_hu": "Két Gemini-modell kódjához jutottak hozzá a Google rendszerében",
+  "lead_hu": "A Google közlése szerint december 24-én és 25-én illetéktelenek fértek hozzá egy belső felhőrendszerhez, és megszerezték a Gemini 4 Hydrogen, valamint a Gemini 4 Carbon kódjának másolatát. A vállalat nem talált bizonyítékot arra, hogy a támadók módosították volna a modelleket, ügyféladatokat értek volna el, vagy belső munkatárs segítette volna őket.",
+  "content_hu": "• **December 24-én és 25-én történt a behatolás.** A támadók a Gemini 4 Hydrogen és a Gemini 4 Carbon kódját futtató belső, felhőalapú tesztkörnyezethez fértek hozzá.\n\n• **Alkalmazotti hozzáférési adatokhoz kapcsolódó sérülékenységet használtak ki.** A Google nem közölte, pontosan milyen adatok kompromittálódtak, illetve mekkora mennyiségű kódot másoltak le.\n\n• **A támadást automatizált rendszer hajtotta végre.** A Google tájékoztatása szerint nincs bizonyíték arra, hogy a modelleket megváltoztatták, belső munkatárs közreműködött, ügyféladatokhoz vagy még fejlesztés alatt álló modellekhez fértek hozzá.\n\n• **A megszerzett adatok között nem voltak a modellek betanításakor létrejött paraméterek.** A vállalat szerint az incidens modellkódokat és üzleti titoknak számító információkat érintett; az eltulajdonított adatok pontos köre nem ismert.\n\n• **A két modell eltérő feladatokra készült.** A Hydrogen gyors ügynöki műveletekre optimalizált rendszer, a Carbon pedig összetettebb problémák megoldására, kódgenerálásra és kiberbiztonsági feladatokra szolgál.\n\n• **A Google bűnüldöző szervekkel vizsgálja az esetet.** A cég a támadás körülményeinek és az elkövetők kilétének feltárásán dolgozik."
+ },
+ {
+  "group_id": "group_987a3322b4",
+  "tags": [
+   "tisza-part",
+   "orszaggyules",
+   "ugyeszseg",
+   "szavazas"
+  ],
+  "category": "Politika",
+  "image": "https://kep.index.hu/1/0/7315/73153/731534/73153425_5388225_b168c70e4b8df929aa37636a61593df3_wm.jpg",
+  "is_synthesized": true,
+  "sources_count": 3,
+  "sources": [
+   {
+    "source": "Vadhajtások",
+    "title": "Elutasította az ügyészség a Csézy Erzsébet és Schummer Orsolya elleni feljelentéseket",
+    "link": "https://www.vadhajtasok.hu/2026/12/30/elutasitotta-az-ugyeszseg-a-csezy-erzsebet-es-schummer-orsolya-elleni-feljelenteseket"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Jogszabályt sértett két tiszás képviselő, mégsem nyomoznak az ügyükben",
+    "link": "https://24.hu/belfold/2026/12/30/jogszabalyt-sertett-a-ket-tiszas-kepviselo-megsem-nyomoznak-az-ugyukben/"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Elutasította az ügyészség a Csézy Erzsébet és Schummer Orsolya elleni feljelentéseket",
+    "link": "https://index.hu/belfold/2026/12/30/csezi-erzsebet-schummer-orsolya-feljelentes-elutasitas-boka-janos/"
+   }
+  ],
+  "published_at": 1798628361,
+  "title_hu": "Az ügyészség elutasította a két tiszás képviselő elleni feljelentéseket",
+  "lead_hu": "A Fővárosi Nyomozó Ügyészség nem indít eljárást Csézy Erzsébet és Schummer Orsolya ügyében. Határozata szerint a kifogásolt magatartás jogszabályba ütközik, de nem valósít meg bűncselekményt.",
+  "content_hu": "• **Az ügyészség döntése** Elutasították a Bóka János és Tényi István által tett feljelentéseket, amelyek a két tiszás országgyűlési képviselő szavazás közbeni magatartására vonatkoztak.\n\n• **A határozat indoklása** Az ügyészség álláspontja szerint a név szerinti elektronikus szavazási adatok nem részei az ülés jegyzőkönyvének, ezért a számítógépes szavazási lista nem minősül közokiratnak. A képviselői jogokat ugyanakkor személyesen kell gyakorolni.\n\n• **A panasz lehetősége** A feljelentők nyolc napon belül panaszt tehettek a döntés ellen; Tényi István élt ezzel a lehetőséggel.\n\n• **Az előzmény** A feljelentés a 2026. szeptember 22-i parlamenti ülés egyik szavazásához kapcsolódott. A beadványozók október 9-én közokirat-hamisítás gyanúja miatt fordultak az ügyészséghez."
+ },
+ {
+  "group_id": "group_1b4532dc95",
+  "tags": [
+   "jogositvany",
+   "gyermekvedelem",
+   "allami-tamogatas",
+   "fiatalok"
+  ],
+  "category": "Politika",
+  "image": "https://kep.index.hu/1/0/4593/45932/459320/45932090_3502948_174f541f913cdb97fdfdd582c38bd43f_wm.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "HVG - Itthon",
+    "title": "Akár 2,3 millió forintot is ad az állam jogosítványra a gyermekvédelemben élő fiataloknak",
+    "link": "https://hvg.hu/itthon/20261230_jogositvany-allami-tamogatas-gyermekvedelem-fiatalok"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Akár 2,3 millió forintot is ad az állam jogosítványra, megjelent a rendelet a jogosultakról",
+    "link": "https://index.hu/gazdasag/2026/12/30/jogositvany-allami-tamogatas-gyermekvedelem-javitointezet-magyar-kozlony/"
+   }
+  ],
+  "published_at": 1798627605,
+  "title_hu": "Legfeljebb 2,3 millió forinttal segíti az állam a gyermekvédelemben élő fiatalok jogosítványszerzését",
+  "lead_hu": "A 2027. január 1-jén hatályba lépő szabályozás alapján a gyermekvédelmi gondoskodásban élő, illetve javítóintézetben nevelkedő fiatalok is támogatást kaphatnak jogosítvány és kapcsolódó szakmai képesítések megszerzéséhez. A keret jogosultanként legfeljebb 2,3 millió forint lehet.",
+  "content_hu": "• **Hatálybalépés** A Magyar Közlönyben kihirdetett rendelet 2027. január 1-jén lép életbe.\n\n• **Bővülő jogosulti kör** A javítóintézetben nevelkedő fiatalok is igénybe vehetik a támogatást, a gyermekvédelmi utógondozásban részesülő fiatal felnőttek korhatára pedig 25-ről 30 évre emelkedik.\n\n• **Jelentkezési feltétel** A képzésre vagy vizsgára még az ellátás ideje alatt kell jelentkezni; a rendszerből kikerülőknek egy évük van a megkezdett tanfolyam befejezésére vagy a vizsga letételére.\n\n• **Elszámolható költségek** A támogatás többek között az orvosi alkalmassági vizsgálat, az elméleti oktatás, az elsősegélynyújtó tanfolyam, a vizsgák és az okmánykiállítás díját fedezheti. A B, C és CE kategóriás jogosítvány, valamint a hivatásos árufuvarozáshoz szükséges képesítés költségei is elszámolhatók.\n\n• **Felső összeghatár** Az állami hozzájárulás jogosultanként legfeljebb 2,3 millió forint, és ez az összeg a jogosítványokra, valamint a szakmai képesítésre együttesen vonatkozik."
+ },
+ {
+  "group_id": "group_d44f78c662",
+  "tags": [
+   "ferencvaros",
+   "kubatov-gabor",
+   "sylvan-adams",
+   "kerekparozas"
+  ],
+  "category": "Sport",
+  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/9fed7b25-1967-4ad5-af18-d96bcfb5de2f.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Izraeli milliárdossal tárgyalhatott a Fradi elnöke, Kubatov Gábor",
+    "link": "https://24.hu/sport/2026/12/30/kubatov-gabor-ftc-targyalas-izrael/"
+   },
+   {
+    "source": "HVG - Gazdaság",
+    "title": "M4 Sport: Kubatov a Fradi kerékpárszakosztályáról tárgyalt Izraelben",
+    "link": "https://hvg.hu/gazdasag/20261230_kubatov-gabor-izrael-fradi-kerekpar-szakosztaly-targyalas-befekteto"
+   }
+  ],
+  "published_at": 1798627471,
+  "title_hu": "Kubatov Gábor a Fradi kerékpáros szakosztályáról egyeztethetett Izraelben",
+  "lead_hu": "Kubatov Gábor decemberben ferencvárosi küldöttség élén Izraelbe utazott. Az M4 Sport értesülése szerint Sylvan Adams izraeli–kanadai üzletemberrel a klub kerékpáros szakosztályának fejlesztéséről tárgyalhatott; az FTC az utazást megerősítette, a megbeszélés részleteiről nem közölt információt.",
+  "content_hu": "• **Izraeli út** A ferencvárosi delegáció decemberben Kubatov Gábor vezetésével látogatott Izraelbe; az utazás tényét az FTC is megerősítette.\n\n• **Lehetséges egyeztetés** Az M4 Sport beszámolója szerint Kubatov Sylvan Adamsszel találkozhatott, és a Ferencváros kerékpáros szakosztályának fejlesztéséről tárgyalhattak.\n\n• **Eltérő sajtóértesülések** Izraeli lapok korábban a futballcsapat mögé keresett lehetséges befektetőről írtak. A klub a tárgyalások témájáról nem adott további tájékoztatást."
+ },
+ {
+  "group_id": "group_11e5e323d5",
+  "tags": [
+   "levai-balazs",
+   "kozmedia",
+   "magyar-tevesorozatok",
+   "kultura"
+  ],
+  "category": "Kultúra",
+  "image": "https://assets.telex.hu/images/20261230/1798622849-temp-vq6rr9biu8on9nbdcji_cimlap-normal.jpg",
+  "is_synthesized": true,
+  "sources_count": 4,
+  "sources": [
+   {
+    "source": "Világgazdaság",
+    "title": "Újabb fontos kinevezés a közmédiában: Lévai Balázsra bízzák a kulturális területet, feltámasztanák a magyar tévésorozatokat",
+    "link": "https://www.vg.hu/kozelet/2026/12/kozmedia-levai-balazs-kulturalis-terulet-kinevezes-film?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Index - Címlap",
+    "title": "Lévai Balázs lesz a közmédia kulturális vezetője, újra sorozatokat gyártana a közmédia",
+    "link": "https://index.hu/belfold/2026/12/30/kozmedia-mtva-magyar-sorozat-levai-balazs-kert-attila/"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Kert Attila elárulta, mit kért Lévai Balázstól, a közmédia leendő kulturális vezetőjétől",
+    "link": "https://24.hu/belfold/2026/12/30/kert-levai-mrtv-kultura-tevesorozatok/"
+   },
+   {
+    "source": "Telex - Belföld",
+    "title": "Kert Attila bemutatta a megújuló köztévé kulturális vezetőjét",
+    "link": "https://telex.hu/after/2026/12/30/kert-attila-magyar-televizo-levai-balazs-kulturalis-vezeto-tevesorozatok"
+   }
+  ],
+  "published_at": 1798627401,
+  "title_hu": "Lévai Balázs irányítja a közmédia kulturális területét",
+  "lead_hu": "Lévai Balázs producer lesz a megújuló közmédia kulturális vezetője. Kert Attila vezérigazgató azt várja tőle, hogy alkotókkal és műhelyekkel együttműködve segítsen új magyar tévéfilmek és sorozatok készítésében.",
+  "content_hu": "• **Új megbízatás** Kert Attila, a Magyar Rádió és Televízió vezérigazgatója Lévai Balázst nevezte meg a közmédia kulturális területének vezetőjeként.\n\n• **Tervezett sorozatgyártás** Lévai feladatai között szerepelhet a magyar tévéfilmek és sorozatok készítésének újbóli támogatása, szakmai alkotók és műhelyek bevonásával.\n\n• **Korábbi munkái** Lévai többek között a #Sohavégetnemérős, a Pécsi szál és a Nagykarácsony producere volt; a Nyugati nyaralás című filmet rendezte is."
+ },
+ {
+  "group_id": "group_396ae725ec",
+  "tags": [
+   "santos",
+   "diogenes-vinicius",
+   "motorcsonak-baleset",
+   "buzios"
+  ],
+  "category": "Sport",
+  "image": "https://s.24.hu/app/uploads/2026/12/diogenes-1024x576.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Telex - Belföld",
+    "title": "Eltűnt a Santos futballklub kapusa egy motorcsónak-balesetben, az édesanyja és a kisfia meghaltak",
+    "link": "https://telex.hu/sport/2026/12/30/diogenes-vinicius-eltunt-santos-kapusa-motorcsonak-baleset-edesanyja-kisfia-meghalt"
+   },
+   {
+    "source": "24.hu - Legfrissebb",
+    "title": "Tragédia: motorcsónak-balesetben eltűnt a Santos kapusa, édesanyja és kisfia meghalt",
+    "link": "https://24.hu/sport/foci/2026/12/30/motorcsonak-baleset-santos-diogenes-vinicius/"
+   }
+  ],
+  "published_at": 1798627369,
+  "title_hu": "Eltűnt a Santos kapusa egy brazíliai motorcsónak-baleset után",
+  "lead_hu": "Diógenes Vinícius eltűnt, miután egy motorcsónak felborult Búzios partjainál. A balesetben életét vesztette a kapus édesanyja, 11 hónapos kisfia és a gyermek dadája.",
+  "content_hu": "• **A kapust továbbra is keresik** – A 25 éves Diógenes Vinícius a Rio de Janeiro állambeli Búzios közelében történt motorcsónak-baleset után tűnt el.\n\n• **Három ember meghalt** – Az áldozatok Vinícius édesanyja, 11 hónapos fia és a gyermek dadája; a tengerből kimentett áldozatok halálát kórházban állapították meg.\n\n• **A hajó felborult** – A beszámolók szerint az erős szél és a hullámzás miatt borult fel a motorcsónak, az utasok a vízbe estek. A rendőrség szerint a két bérelt hajó nem ütközött össze.\n\n• **Kiterjedt mentés zajlott** – A kutatásban a haditengerészet, a tűzoltóság és a helyi szervek vettek részt; helikoptert, drónokat és búvárokat is bevetettek. A tűzoltók 25 embert mentettek ki."
+ },
+ {
+  "group_id": "group_63fc74e7ee",
+  "tags": [
+   "autopalya-matrica",
+   "utdij",
+   "kozlekedes",
+   "m1-autopalya"
+  ],
+  "category": "Gazdaság",
+  "image": "https://cdn.sonline.hu/2026/12/Sud6Q_9xkqUXktHAqK3q4B1HZ4rtu-Jt9_VRMd75L2s/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zb25saW5lL2ltYWdlcy8yMDI2LzEyLzI4L2MxNjRjOTUwZTBiY2EyMGI5ZDk4ODRiN2E1ZmQ2MmNjMTQxODg2NDJlMTllYzg2ZWE3MmY3NGYyMzUwNjFkODk.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "HEOL (Heves)",
+    "title": "Kiderült, mennyit kell fizetnünk 2027-ben az autópályákon: itt a friss árlista és az új fizetős szakaszok",
+    "link": "https://www.heol.hu/helyi-kozelet/2026/12/utdij-autopalya-matrica-valtozas-2027?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "SONLINE (Somogy)",
+    "title": "Sokan féláron autózhatnak januártól az M7-esen – ezekre a változásokra érdemes odafigyelni 2027-ben",
+    "link": "https://www.sonline.hu/helyi-kozelet/2026/12/autopalya-matrica-2027-arak-valtozas-kulfold?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1798626338,
+  "title_hu": "Változnak az autópálya-matricák szabályai és díjai 2027-ben",
+  "lead_hu": "2027-ben több lépésben módosul a magyar e-matricák rendszere: júliustól az éves országos és megyei matricák érvényessége a választott kezdőnaphoz igazodik. A díjak 1,3 százalékkal emelkednek, és a nyolc- vagy kilencszemélyes, megfelelő járművek januártól a D1 kategóriába kerülnek.",
+  "content_hu": "• **Július 1-jétől változik az éves matricák érvényessége:** az országos és megyei jogosultság a kiválasztott kezdőnaptól számított 365 napig lesz használható. A kezdőnap legkésőbb a vásárlás évének december 31-e lehet.\n\n• **A 2026-os éves matricák 2027. január 31-ig érvényesek:** az új szabály nem változtatja meg ezek lejáratát.\n\n• **Januártól bővül a D1 kategória:** az oda sorolt, legfeljebb 3,5 tonnás, a vezetővel együtt legfeljebb kilenc személy szállítására alkalmas autók kedvezőbb díjkategóriába kerülnek. A besorolás alapja a forgalmi engedélyben szereplő adat.\n\n• **Az útdíjak 1,3 százalékkal nőnek:** a D1-es éves országos matrica 62 560, a megyei 7 280, a napi 5 630, a 10 napos 6 990, a havi pedig 11 320 forintba kerül. Az M1 regionális matrica ára 15 000 forint lesz."
+ },
+ {
+  "group_id": "group_1e1e378c7d",
+  "tags": [
+   "kelebia",
+   "allatkinzas",
+   "kutyamentes",
+   "allatvedelem"
+  ],
+  "category": "Általános",
+  "image": "https://cdn.baon.hu/2026/12/tT3SlomE_qbqPLQd4anrOYXGucxLh4CxU9_P13az6Ng/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW9uL2ltYWdlcy8yMDI2LzEyLzI5L2M0MDcwMTU2ZDNhOTlkNjg1ZjdmODgxNThhZGE3NTNjMjk3Zjg4ZDkxMDY4YWRkZGVjN2M4NDIxZWIyN2M2YmU.jpg",
+  "is_synthesized": true,
+  "sources_count": 6,
+  "sources": [
+   {
+    "source": "SZOLJON (Szolnok)",
+    "title": "Vaslapáttal verte félholtra a kölyökkutyát, de az állatvédők még idejében érkeztek",
+    "link": "https://www.szoljon.hu/hazai-kek-hirek/2026/12/allatkinzas-kelebia-kolyokkutya-vaslapat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "ZAOL (Zala)",
+    "title": "Vaslapáttal verte félholtra a kölyökkutyát, de az állatvédők még idejében érkeztek",
+    "link": "https://www.zaol.hu/hazai-kek-hirek/2026/12/allatkinzas-kelebia-kolyokkutya-vaslapat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "HAON (Hajdú-Bihar)",
+    "title": "Vaslapáttal verte félholtra a kölyökkutyát, de az állatvédők még idejében érkeztek",
+    "link": "https://www.haon.hu/hazai-kek-hirek/2026/12/allatkinzas-kelebia-kolyokkutya-vaslapat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Délmagyar (Csongrád)",
+    "title": "Vaslapáttal verte félholtra a kölyökkutyát, de az állatvédők még idejében érkeztek",
+    "link": "https://www.delmagyar.hu/hazai-kek-hirek/2026/12/allatkinzas-kelebia-kolyokkutya-vaslapat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Kisalföld (Győr)",
+    "title": "Vaslapáttal verte félholtra a kölyökkutyát, de az állatvédők még idejében érkeztek",
+    "link": "https://www.kisalfold.hu/hazai-kek-hirek/2026/12/allatkinzas-kelebia-kolyokkutya-vaslapat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "NOOL (Nógrád)",
+    "title": "Vaslapáttal verte félholtra a kölyökkutyát, de az állatvédők még idejében érkeztek",
+    "link": "https://www.nool.hu/hazai-kek-hirek/2026/12/allatkinzas-kelebia-kolyokkutya-vaslapat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1798625792,
+  "title_hu": "Súlyosan megsérült kölyökkutyát mentettek ki Kelebián",
+  "lead_hu": "December 29-én Kelebián egy vaslapáttal bántalmazott kölyökkutyát találtak meg az állatvédők és a hatóságok. A kritikus állapotú állatot állatorvoshoz vitték, a bántalmazással gyanúsított férfit pedig előállították.",
+  "content_hu": "• **A mentés körülményei** Kerékpározók figyeltek fel a kutya hangjára, majd értesítették a Kelebiai Kutyamentő Alapítványt. A segítők és a hatóságok a kert végében, egy zsákban találták meg az állatot.\n\n• **A kölyökkutya sérülései** Az állatorvosi vizsgálat kiterjedt ödémát és koponyatörést állapított meg. A kutyát azonnali ellátásra vitték.\n\n• **Hatósági intézkedés** A rendőrök tanúvallomások és helyszíni nyomok alapján egy közeli vendéglátóhelyről állították elő a bántalmazással gyanúsított férfit. A kölyök anyját is elhozhatták az ingatlanból a jegyző engedélyével."
+ },
+ {
+  "group_id": "group_1bcbb1682d",
+  "tags": [
+   "uzemanyagarak",
+   "benzin",
+   "gazolaj",
+   "arvaltozas"
+  ],
+  "category": "Gazdaság",
+  "image": "https://cdn.delmagyar.hu/2026/11/N8UrCSp5-n1hq9haiBqBtnkUg0_EGwXvaMzNgwaYB9A/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1kZWxtYWd5YXIvaW1hZ2VzLzIwMjYvMTEvMDMvYzVkZWM2YzRkYWIyOTgzMmIwMGQ3ODkwYzZmM2JkMDRjYWExZmFiNDkyOWQ3NDI3ZTg1ZThlMjhlODUwNzVlYg.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "BAON (Bács-Kiskun)",
+    "title": "Változtak az üzemanyagárak: a benzineseknek megint többet kell fizetniük",
+    "link": "https://www.baon.hu/helyi-kozelet/2026/12/uzemanyag-dragulas-benzin-gazolaj-bacs-kiskun?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   },
+   {
+    "source": "Délmagyar (Csongrád)",
+    "title": "Változott a benzin átlagára, de a gázolajé ezúttal nem",
+    "link": "https://www.delmagyar.hu/helyi-kozelet/2026/12/uzemanyag-aremelkedes-benzin-csongrad-csanad?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1798625700,
+  "title_hu": "Három forinttal emelkedett a benzin átlagára",
+  "lead_hu": "Szerdán a 95-ös benzin országos átlagára literenként 3 forinttal nőtt. A gázolaj átlagára nem változott, és jelenleg 79 forinttal magasabb a benzinénél.",
+  "content_hu": "• **A benzin drágult:** Szerdára a 95-ös benzin országos átlagára literenként 3 forinttal emelkedett az előző napi értékhez képest.\n\n• **A gázolaj ára változatlan maradt:** A dízel országos átlagára nem mozdult el.\n\n• **Nagy a különbség a két üzemanyag között:** A gázolaj átlagára 79 forinttal haladja meg a benzinét.\n\n• **Az adatok országos átlagot mutatnak:** A közölt értékeket a magyarországi töltőállomások aktuális árai alapján számítják, az egyes kutakon ettől eltérő árak lehetnek."
+ },
+ {
+  "group_id": "group_bf16f9a352",
+  "tags": [
+   "aranyvizum",
+   "vendegbefektetoi-vizum",
+   "idegenrendeszet",
+   "magyarorszag"
+  ],
+  "category": "Politika",
+  "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/9ce80469-938d-406f-be9b-55e4ae81aa4c.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "ATV",
+    "title": "Megszűnik az aranyvízum januártól: elkaszálják az Orbán-kormány programját",
+    "link": "https://www.atv.hu/belfold/20261230/aranyvizum-magyarorszag-megszunes/"
+   },
+   {
+    "source": "HVG - Itthon",
+    "title": "Megszüntetik az Orbán-kormány vagyonos külföldieknek kedvező programját",
+    "link": "https://hvg.hu/itthon/20261230_megszuntetik-az-orban-kormany-vagyonos-kulfoldieknek-kedvezo-programjat"
+   }
+  ],
+  "published_at": 1798625460,
+  "title_hu": "Januártól megszűnik a vendégbefektetői aranyvízum",
+  "lead_hu": "Január 1-jétől kikerül a magyar szabályozásból a vendégbefektetői vízumprogram. A korábban megszerzett tartózkodási engedélyek lejáratukig érvényesek maradnak, de meghosszabbításukra nem lesz mód.",
+  "content_hu": "• **Január 1-jétől megszűnik a program** – a Magyar Közlönyben megjelent belügyminiszteri rendelet lezárja a vendégbefektetői vízumprogramot, és a kapcsolódó ügyintézési, illetve díjszabási szabályokat is módosítja.\n\n• **A meglévő engedélyek érvényben maradnak** – a korábban kiadott tartózkodási engedélyeket nem vonják vissza, de a lejáratuk után nem lehet őket meghosszabbítani.\n\n• **A konstrukció jelentős befektetéshez kötődött** – a 2024-ben bevezetett programban legalább 250 ezer eurót kellett megfelelő ingatlanalapba fektetni, vagy egymillió eurós adományt kellett adni egy felsőoktatási intézménynek.\n\n• **2025 augusztusának végéig 78 engedélyt adtak ki** – az addig jelentkező 273 ember közül ennyien jutottak tíz évre szóló tartózkodási engedélyhez."
+ },
+ {
+  "group_id": "group_4de9d7ee9d",
+  "tags": [
+   "arresstop",
+   "elelmiszerarak",
+   "inflacio",
+   "csaladi-kiadasok"
+  ],
+  "category": "Politika",
+  "image": "https://cdn.magyarnemzet.hu/2026/12/MTTOO6AsIcDR17XHR2Vb2M_OgugCSdZAaF7i1RVushQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMjkvMGU2MjhmNTlhZTI0ZGMxNzYzOTJjNmY1ZTg5NWQ3Y2Y2MjBjYmI2ODI0NTQyZTYwNDA0YzdlOTgwNzU5NTRiNQ.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Vadhajtások",
+    "title": "Az árrésstop kivezetése sokba kerül a családoknak",
+    "link": "https://www.vadhajtasok.hu/2026/12/30/az-arresstop-kivezetese-sokba-kerul-a-csaladoknak"
+   },
+   {
+    "source": "Magyar Nemzet",
+    "title": "Az árrésstop kivezetése sokba kerül a családoknak",
+    "link": "https://magyarnemzet.hu/gazdasag/2026/12/arresstop-kivezetes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+   }
+  ],
+  "published_at": 1798625185,
+  "title_hu": "Megszűnt az árrésstop, több termék ára emelkedett",
+  "lead_hu": "Az árrésstop december 8-án szűnt meg, miután a parlament november 24-én megszavazta a kivezetéséről szóló javaslatot. A közölt ár-összehasonlítások egyes termékeknél jelentős drágulást mutatnak, míg a Bankmonitor számításai korábbi árazás visszaállásának esetére vonatkozó becslések.",
+  "content_hu": "• **A kivezetés időpontja** Magyar Péter október 19-én jelentette be az intézkedés megszüntetését; az Országgyűlés november 24-én fogadta el a javaslatot, az árrésstop pedig december 8-án ért véget.\n\n• **A drágulás mértéke** A Czunyiné Bertalan Judit által közzétett árlistában egyes termékek ára több mint 50 százalékkal emelkedett: egy 200 grammos gyümölcsös joghurt 301 forintról 459 forintra, egy kilogrammos BL55-ös liszt 198 forintról 299 forintra változott.\n\n• **További árkülönbségek** Az árlistában szereplő példák között egyes joghurtok, sertészsírok, tej és tojás is drágult; a felsorolt termékeknél eltérő mértékű változásokat közöltek.\n\n• **Előzetes becslések** A Bankmonitor számítása szerint, ha a boltok visszatérnek a korábbi árazáshoz, egyes termékeknél – például a margarinnál – akár 50 százalékos áremelkedés is lehetséges. Szalai Piroska havi 20–30 ezer forintos többletkiadást valószínűsített egy kétgyermekes családnál."
+ },
+ {
   "group_id": "group_2e03828ef9",
   "tags": [
    "leverkusen",
@@ -784,35 +1148,6 @@
   "title_hu": "Kutyákkal is várja a szilveszterezőket a müncheni repülőtér",
   "lead_hu": "A müncheni repülőtér termináljai szilveszter éjjelén a kutyák és gazdáik előtt is nyitva állnak. A kezdeményezés célja, hogy az állatok nyugodt helyen vészeljék át a tűzijátékokkal járó zajt.",
   "content_hu": "• **A müncheni repülőtér nyitva tart** szilveszter éjszakáján a kutyával érkező gazdák előtt; a terminálokban az állatok nassolnivalót is kaphatnak.\n\n• **Ingyenes parkolás** jár december 31-én a kutyatulajdonosoknak a P20-as parkolóházban, legfeljebb 12 órára.\n\n• **Más repülőterek is fogadnak kutyákat:** Frankfurtban, Düsseldorfban és Köln–Bonnban pórázon vihetők be az állatok a nyilvános területekre. A berlini repülőtér termináljai éjjel-nappal nyitva vannak, szállodáiban mintegy 400 kutyát várnak; Stuttgartban külön ajánlatokkal készültek a kutyás vendégeknek."
- },
- {
-  "group_id": "group_b62166b1c1",
-  "tags": [
-   "google",
-   "gemini",
-   "kibertamadas",
-   "forraskod"
-  ],
-  "category": "Általános",
-  "image": "https://cdn.portfolio.hu/articles/images-xl/a/l/p/alphabet-google-hacker-hackertamadas-adatlopas-adatszivargas-kiberbiztonsag-kibertamadas-mes-880209.jpg",
-  "is_synthesized": true,
-  "sources_count": 2,
-  "sources": [
-   {
-    "source": "Világgazdaság",
-    "title": "A Google rémálma vált valóra karácsonykor: ellopták a Gemini mesterséges intelligencia titkos programkódját",
-    "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/google-gemini-mesterseges-intelligencia-ai-kod-lopas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-   },
-   {
-    "source": "Portfolio - Gazdaság",
-    "title": "Megtörtént, amitől a fejlesztők tartottak: illetéktelenek szerezték meg a Google két AI-modelljének forráskódját",
-    "link": "https://www.portfolio.hu/gazdasag/20261229/megtortent-amitol-a-fejlesztok-tartottak-illetektelenek-szereztek-meg-a-google-ket-ai-modelljenek-forraskodjat-886133"
-   }
-  ],
-  "published_at": 1798615332,
-  "title_hu": "Másolat készült a Google két Gemini-modelljének forráskódjáról",
-  "lead_hu": "Illetéktelenek hozzáfértek a Google Gemini 4 Hydrogen és Gemini 4 Carbon modelljeit futtató tesztkörnyezethez, ahonnan megszerezték a forráskódok másolatát. A vállalat bűnüldöző szervekkel együtt vizsgálja az esetet és az elkövető kilétét.",
-  "content_hu": "• **A tesztkörnyezetet december 24-én és 25-én érte behatolás.** A Google tájékoztatása szerint a támadó a Gemini 4 Hydrogen és a Gemini 4 Carbon rendszereket futtató digitális környezethez fért hozzá.\n\n• **A hozzáféréshez egy alkalmazott belépési adataival kapcsolatos sérülékenységet használtak ki.** A támadó a két modell forráskódjának másolatát szerezte meg; a Google az eltulajdonított adatok pontos mennyiségét nem közölte.\n\n• **A Google bűnüldöző szervekkel működik együtt a vizsgálatban.** A vállalat az elkövető azonosításán is dolgozik.\n\n• **A Carbon a két érintett modell közül a fejlettebb.** A rendszereket arra tervezték, hogy a felhasználók nevében önállóan hajtsanak végre feladatokat."
  },
  {
   "group_id": "group_0df5ebdd25",
