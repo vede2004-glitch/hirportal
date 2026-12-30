@@ -698,95 +698,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_301ccc64be",
-    "tags": [
-      "google",
-      "gemini",
-      "kibertamadas",
-      "mesterseges-intelligencia"
-    ],
-    "fingerprint": "19df93a642b45858b7e7370ef8bda5dc",
-    "synth_links": [
-      "https://adevarul.ro/stiri-interne/evenimente/un-hacker-a-furat-codul-din-doua-modele-gemini-2582651.html",
-      "https://hotnews.ro/un-hacker-a-furat-cod-de-la-doua-modele-ai-gemini-anuntul-google-e-o-premiera-spun-expertii-2445146",
-      "https://stirileprotv.ro/stiri/international/atac-cibernetic-la-google-hackeri-au-furat-codul-a-doua-modele-gemini.html",
-      "https://www.digi24.ro/stiri/sci-tech/google-tinta-unui-atac-cibernetic-de-craciun-hackerii-au-furat-codul-celor-mai-noi-modele-de-inteligenta-artificiala-gemini-4099725",
-      "https://www.g4media.ro/bresa-de-securitate-la-google-un-atacator-cibernetic-a-obtinut-copii-ale-codului-sursa-pentru-doua-modele-de-inteligenta-artificiala-gemini.html",
-      "https://www.g4media.ro/bresa-de-securitate-la-google-un-hacker-a-obtinut-copii-ale-codului-sursa-pentru-doua-modele-de-inteligenta-artificiala-gemini.html",
-      "https://www.mediafax.ro/externe/google-sustine-ca-hackerii-au-furat-un-cod-legat-de-modelele-de-inteligenta-artificiala-gemini-in-timpul-craciunului-23867291",
-      "https://www.news.ro/economic/atac-cibernetic-la-google-codul-a-doua-modele-de-inteligenta-artificiala-gemini-a-fost-furat-1922404929002026122023100003",
-      "https://www.sfin.ro/cod-modele-gemini/",
-      "https://www.zf.ro/business-hi-tech/google-una-dintre-cele-sigure-companii-lume-sparta-hackeri-craciun-au-furate-copii-codului-spatele-doua-dintre-cele-modele-gemini-ar-putea-face-hackerii-datele-furate-23321320"
-    ],
-    "category": "Általános",
-    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/6b33cefe616bd8d572a46b0d-150x150.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 9,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Google susține că hackerii au furat un cod legat de modelele de inteligență artificială Gemini în timpul Crăciunului",
-        "link": "https://www.mediafax.ro/externe/google-sustine-ca-hackerii-au-furat-un-cod-legat-de-modelele-de-inteligenta-artificiala-gemini-in-timpul-craciunului-23867291"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Google anunță că un hacker a copiat cod din două modele AI Gemini după un atac de Crăciun asupra mediului de testare",
-        "link": "https://www.sfin.ro/cod-modele-gemini/"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Un hacker a furat cod de la două modele AI Gemini. Anunțul Google e o premieră, spun experții",
-        "link": "https://hotnews.ro/un-hacker-a-furat-cod-de-la-doua-modele-ai-gemini-anuntul-google-e-o-premiera-spun-expertii-2445146"
-      },
-      {
-        "source": "News.ro",
-        "title": "Atac cibernetic la Google: codul a două modele de inteligenţă artificială Gemini a fost furat",
-        "link": "https://www.news.ro/economic/atac-cibernetic-la-google-codul-a-doua-modele-de-inteligenta-artificiala-gemini-a-fost-furat-1922404929002026122023100003"
-      },
-      {
-        "source": "G4Media",
-        "title": "Breșă de securitate la Google: Un atacator cibernetic a obținut copii ale codului sursă pentru două modele de inteligență artificială Gemini",
-        "link": "https://www.g4media.ro/bresa-de-securitate-la-google-un-atacator-cibernetic-a-obtinut-copii-ale-codului-sursa-pentru-doua-modele-de-inteligenta-artificiala-gemini.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Atac cibernetic la Google. Hackeri au furat codul a două modele Gemini",
-        "link": "https://stirileprotv.ro/stiri/international/atac-cibernetic-la-google-hackeri-au-furat-codul-a-doua-modele-gemini.html"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "Google, una dintre cele mai sigure companii din lume, spartă de hackeri chiar de Crăciun: au fost furate copii ale codului din spatele a două dintre cele mai noi modele AI Gemini. Ce ar putea face hackerii cu datele furate",
-        "link": "https://www.zf.ro/business-hi-tech/google-una-dintre-cele-sigure-companii-lume-sparta-hackeri-craciun-au-furate-copii-codului-spatele-doua-dintre-cele-modele-gemini-ar-putea-face-hackerii-datele-furate-23321320"
-      },
-      {
-        "source": "Digi24",
-        "title": "Google, ținta unui atac cibernetic de Crăciun. Hackerii au furat codul celor mai noi modele de inteligență artificială Gemini",
-        "link": "https://www.digi24.ro/stiri/sci-tech/google-tinta-unui-atac-cibernetic-de-craciun-hackerii-au-furat-codul-celor-mai-noi-modele-de-inteligenta-artificiala-gemini-4099725"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Un hacker a furat codul din două modele Gemini chiar de Crăciun. Ce spune Google despre datele utilizatorilor",
-        "link": "https://adevarul.ro/stiri-interne/evenimente/un-hacker-a-furat-codul-din-doua-modele-gemini-2582651.html"
-      }
-    ],
-    "published_at": 1798618343,
-    "title_hu": "Karácsonykor loptak kódmásolatokat két Gemini-modellről",
-    "lead_hu": "A Google szerint december 24-én és 25-én egy támadó hozzáfért a cég felhőalapú tesztkörnyezetéhez, és kódmásolatokat szerzett a Gemini 4 Hydrogen, valamint a Gemini 4 Carbon egyes változatairól. Az FBI is vizsgálja az ügyet; a vállalat nem talált jelet arra, hogy felhasználói adatok vagy más modellek érintettek lennének.",
-    "content_hu": "• **December 24–25-én történt a behatolás:** a támadó egy Google-alkalmazott hitelesítési adataihoz kapcsolódó sérülékenységet kihasználva jutott be a Gemini-modelleket tároló, felhőalapú tesztkörnyezetbe. A Google biztonsági csapata megszüntette a hozzáférését.\n\n• **Két modell kódjáról készültek másolatok:** az érintett rendszerek a Gemini 4 Hydrogen és a Gemini 4 Carbon egyes változatai voltak. A modelleket novemberben mutatták be; mindkettő képes önállóan feladatokat végrehajtani a felhasználók nevében, a Carbon pedig a kettő közül a fejlettebb. A Google nem közölte, mekkora mennyiségű kód került illetéktelenekhez.\n\n• **Az FBI vizsgálja az esetet:** az Alphabet tájékoztatást adott az amerikai tőzsdefelügyeletnek, a Google pedig a hatóságokkal együttműködve próbálja feltárni a történteket és azonosítani az elkövetőt. A vállalat szerint nem találtak bizonyítékot arra, hogy a modelleket módosították volna, Google-alkalmazott vett volna részt a támadásban, vagy ügyfél-, felhasználói és tanítási adatokhoz fértek volna hozzá. Más modelleket sem érintett az ügy, a szolgáltatások működése rendben van.\n\n• **A megszerzett adatok köre befolyásolja a kockázatot:** a Google nem erősítette meg, hogy a kódon kívül a modellek súlyaihoz is hozzáfértek-e. Ezek a tanítás eredményeként létrejövő, értékes összetevők; megszerzésük nagyobb következményekkel járhatna. Heidy Khlaaf, az AI Now Institute kutatója szerint a fejlesztési kód a modellek létrehozásának módszereiről is árulkodhat.\n\n• **Más kódmegszerzési kísérletekről is beszámolt a Google:** a vállalat közlése szerint saját és más cégek AI-modelljeinek kódját is megpróbálták már megszerezni, lemásolni vagy kikövetkeztetni. Isaac Evans, a Semgrep vezetője az esetet az első nyilvánosan ismert, nagy AI-céget érintő kódlopásként jellemezte. A Mistral korábban szintén tesztkörnyezetet érintő biztonsági eseményt jelentett be, részletek nélkül.\n\n• **Vegyesen mozdultak a részvények:** az Alphabet papírjai kedden mintegy 1,6 százalékot veszítettek értékükből, a CrowdStrike és a Palo Alto Networks részvényei pedig körülbelül 2 százalékkal erősödtek.",
-    "title_ro": "Coduri ale unor modele Gemini au fost copiate într-un atac de Crăciun",
-    "lead_ro": "Google a anunțat că, pe 24 și 25 decembrie, un atacator a accesat mediul cloud de testare al companiei și a obținut copii ale codului pentru unele versiuni Gemini 4 Hydrogen și Gemini 4 Carbon. FBI investighează cazul, iar Google spune că nu a găsit indicii privind accesarea datelor utilizatorilor sau implicarea altor modele.",
-    "content_ro": "• **Atacul a avut loc pe 24 și 25 decembrie:** folosind o vulnerabilitate asociată datelor de autentificare ale unui angajat Google, atacatorul a pătruns în mediul cloud de testare unde erau găzduite modelele Gemini. Echipa de securitate a companiei i-a blocat accesul.\n\n• **Au fost copiate coduri pentru două modele:** este vorba despre unele versiuni Gemini 4 Hydrogen și Gemini 4 Carbon. Modelele au fost prezentate în noiembrie și pot executa autonom sarcini în numele utilizatorilor; Carbon este cel mai avansat dintre cele două. Google nu a precizat cât cod a fost obținut.\n\n• **FBI investighează incidentul:** Alphabet a informat autoritatea americană de supraveghere a piețelor financiare, iar Google cooperează cu autoritățile pentru clarificarea cazului și identificarea responsabilului. Compania afirmă că nu a găsit dovezi că modelele ar fi fost modificate, că angajați Google ar fi participat la atac sau că au fost accesate date despre clienți, utilizatori ori materiale de antrenare. Niciun alt model nu ar fi fost afectat, iar serviciile funcționează normal.\n\n• **Natura datelor obținute determină amploarea riscului:** Google nu a confirmat dacă atacatorul a avut acces și la ponderile modelelor, componente valoroase rezultate din antrenare, a căror obținere ar putea avea consecințe mai importante. Heidy Khlaaf, cercetătoare la AI Now Institute, a arătat că informațiile din codul de dezvoltare pot dezvălui metodele folosite la construirea modelelor.\n\n• **Google a menționat și alte tentative de obținere a codului:** potrivit companiei, au existat încercări de a accesa, copia sau deduce codul modelelor AI dezvoltate de Google și de alte firme. Isaac Evans, directorul Semgrep, a descris cazul drept primul furt de cod făcut public care vizează o companie importantă din domeniul AI. Mistral anunțase anterior un incident de securitate într-un mediu de testare, fără să ofere detalii.\n\n• **Acțiunile companiilor au avut evoluții diferite:** marți, titlurile Alphabet au scăzut cu aproximativ 1,6%, în timp ce acțiunile CrowdStrike și Palo Alto Networks au crescut cu circa 2%.",
-    "kep_kereses": {
-      "wiki": "Google",
-      "wiki_en": "Google"
-    },
-    "importance_score": 105.0,
-    "top_rank": 6,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_9a927516e6",
     "tags": [
       "novak-eduard",
@@ -865,7 +776,7 @@
       "wiki_en": "Eduard Novak"
     },
     "importance_score": 100.0,
-    "top_rank": 7,
+    "top_rank": 6,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -960,6 +871,95 @@
       "wiki_en": "Pope Leo XIV"
     },
     "importance_score": 100.0,
+    "top_rank": 7,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_301ccc64be",
+    "tags": [
+      "google",
+      "gemini",
+      "kibertamadas",
+      "mesterseges-intelligencia"
+    ],
+    "fingerprint": "19df93a642b45858b7e7370ef8bda5dc",
+    "synth_links": [
+      "https://adevarul.ro/stiri-interne/evenimente/un-hacker-a-furat-codul-din-doua-modele-gemini-2582651.html",
+      "https://hotnews.ro/un-hacker-a-furat-cod-de-la-doua-modele-ai-gemini-anuntul-google-e-o-premiera-spun-expertii-2445146",
+      "https://stirileprotv.ro/stiri/international/atac-cibernetic-la-google-hackeri-au-furat-codul-a-doua-modele-gemini.html",
+      "https://www.digi24.ro/stiri/sci-tech/google-tinta-unui-atac-cibernetic-de-craciun-hackerii-au-furat-codul-celor-mai-noi-modele-de-inteligenta-artificiala-gemini-4099725",
+      "https://www.g4media.ro/bresa-de-securitate-la-google-un-atacator-cibernetic-a-obtinut-copii-ale-codului-sursa-pentru-doua-modele-de-inteligenta-artificiala-gemini.html",
+      "https://www.g4media.ro/bresa-de-securitate-la-google-un-hacker-a-obtinut-copii-ale-codului-sursa-pentru-doua-modele-de-inteligenta-artificiala-gemini.html",
+      "https://www.mediafax.ro/externe/google-sustine-ca-hackerii-au-furat-un-cod-legat-de-modelele-de-inteligenta-artificiala-gemini-in-timpul-craciunului-23867291",
+      "https://www.news.ro/economic/atac-cibernetic-la-google-codul-a-doua-modele-de-inteligenta-artificiala-gemini-a-fost-furat-1922404929002026122023100003",
+      "https://www.sfin.ro/cod-modele-gemini/",
+      "https://www.zf.ro/business-hi-tech/google-una-dintre-cele-sigure-companii-lume-sparta-hackeri-craciun-au-furate-copii-codului-spatele-doua-dintre-cele-modele-gemini-ar-putea-face-hackerii-datele-furate-23321320"
+    ],
+    "category": "Általános",
+    "image": "https://www.sfin.ro/wp-content/uploads/2026/12/6b33cefe616bd8d572a46b0d-150x150.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 9,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Google susține că hackerii au furat un cod legat de modelele de inteligență artificială Gemini în timpul Crăciunului",
+        "link": "https://www.mediafax.ro/externe/google-sustine-ca-hackerii-au-furat-un-cod-legat-de-modelele-de-inteligenta-artificiala-gemini-in-timpul-craciunului-23867291"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Google anunță că un hacker a copiat cod din două modele AI Gemini după un atac de Crăciun asupra mediului de testare",
+        "link": "https://www.sfin.ro/cod-modele-gemini/"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Un hacker a furat cod de la două modele AI Gemini. Anunțul Google e o premieră, spun experții",
+        "link": "https://hotnews.ro/un-hacker-a-furat-cod-de-la-doua-modele-ai-gemini-anuntul-google-e-o-premiera-spun-expertii-2445146"
+      },
+      {
+        "source": "News.ro",
+        "title": "Atac cibernetic la Google: codul a două modele de inteligenţă artificială Gemini a fost furat",
+        "link": "https://www.news.ro/economic/atac-cibernetic-la-google-codul-a-doua-modele-de-inteligenta-artificiala-gemini-a-fost-furat-1922404929002026122023100003"
+      },
+      {
+        "source": "G4Media",
+        "title": "Breșă de securitate la Google: Un atacator cibernetic a obținut copii ale codului sursă pentru două modele de inteligență artificială Gemini",
+        "link": "https://www.g4media.ro/bresa-de-securitate-la-google-un-atacator-cibernetic-a-obtinut-copii-ale-codului-sursa-pentru-doua-modele-de-inteligenta-artificiala-gemini.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Atac cibernetic la Google. Hackeri au furat codul a două modele Gemini",
+        "link": "https://stirileprotv.ro/stiri/international/atac-cibernetic-la-google-hackeri-au-furat-codul-a-doua-modele-gemini.html"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Google, una dintre cele mai sigure companii din lume, spartă de hackeri chiar de Crăciun: au fost furate copii ale codului din spatele a două dintre cele mai noi modele AI Gemini. Ce ar putea face hackerii cu datele furate",
+        "link": "https://www.zf.ro/business-hi-tech/google-una-dintre-cele-sigure-companii-lume-sparta-hackeri-craciun-au-furate-copii-codului-spatele-doua-dintre-cele-modele-gemini-ar-putea-face-hackerii-datele-furate-23321320"
+      },
+      {
+        "source": "Digi24",
+        "title": "Google, ținta unui atac cibernetic de Crăciun. Hackerii au furat codul celor mai noi modele de inteligență artificială Gemini",
+        "link": "https://www.digi24.ro/stiri/sci-tech/google-tinta-unui-atac-cibernetic-de-craciun-hackerii-au-furat-codul-celor-mai-noi-modele-de-inteligenta-artificiala-gemini-4099725"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Un hacker a furat codul din două modele Gemini chiar de Crăciun. Ce spune Google despre datele utilizatorilor",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/un-hacker-a-furat-codul-din-doua-modele-gemini-2582651.html"
+      }
+    ],
+    "published_at": 1798618343,
+    "title_hu": "Karácsonykor loptak kódmásolatokat két Gemini-modellről",
+    "lead_hu": "A Google szerint december 24-én és 25-én egy támadó hozzáfért a cég felhőalapú tesztkörnyezetéhez, és kódmásolatokat szerzett a Gemini 4 Hydrogen, valamint a Gemini 4 Carbon egyes változatairól. Az FBI is vizsgálja az ügyet; a vállalat nem talált jelet arra, hogy felhasználói adatok vagy más modellek érintettek lennének.",
+    "content_hu": "• **December 24–25-én történt a behatolás:** a támadó egy Google-alkalmazott hitelesítési adataihoz kapcsolódó sérülékenységet kihasználva jutott be a Gemini-modelleket tároló, felhőalapú tesztkörnyezetbe. A Google biztonsági csapata megszüntette a hozzáférését.\n\n• **Két modell kódjáról készültek másolatok:** az érintett rendszerek a Gemini 4 Hydrogen és a Gemini 4 Carbon egyes változatai voltak. A modelleket novemberben mutatták be; mindkettő képes önállóan feladatokat végrehajtani a felhasználók nevében, a Carbon pedig a kettő közül a fejlettebb. A Google nem közölte, mekkora mennyiségű kód került illetéktelenekhez.\n\n• **Az FBI vizsgálja az esetet:** az Alphabet tájékoztatást adott az amerikai tőzsdefelügyeletnek, a Google pedig a hatóságokkal együttműködve próbálja feltárni a történteket és azonosítani az elkövetőt. A vállalat szerint nem találtak bizonyítékot arra, hogy a modelleket módosították volna, Google-alkalmazott vett volna részt a támadásban, vagy ügyfél-, felhasználói és tanítási adatokhoz fértek volna hozzá. Más modelleket sem érintett az ügy, a szolgáltatások működése rendben van.\n\n• **A megszerzett adatok köre befolyásolja a kockázatot:** a Google nem erősítette meg, hogy a kódon kívül a modellek súlyaihoz is hozzáfértek-e. Ezek a tanítás eredményeként létrejövő, értékes összetevők; megszerzésük nagyobb következményekkel járhatna. Heidy Khlaaf, az AI Now Institute kutatója szerint a fejlesztési kód a modellek létrehozásának módszereiről is árulkodhat.\n\n• **Más kódmegszerzési kísérletekről is beszámolt a Google:** a vállalat közlése szerint saját és más cégek AI-modelljeinek kódját is megpróbálták már megszerezni, lemásolni vagy kikövetkeztetni. Isaac Evans, a Semgrep vezetője az esetet az első nyilvánosan ismert, nagy AI-céget érintő kódlopásként jellemezte. A Mistral korábban szintén tesztkörnyezetet érintő biztonsági eseményt jelentett be, részletek nélkül.\n\n• **Vegyesen mozdultak a részvények:** az Alphabet papírjai kedden mintegy 1,6 százalékot veszítettek értékükből, a CrowdStrike és a Palo Alto Networks részvényei pedig körülbelül 2 százalékkal erősödtek.",
+    "title_ro": "Coduri ale unor modele Gemini au fost copiate într-un atac de Crăciun",
+    "lead_ro": "Google a anunțat că, pe 24 și 25 decembrie, un atacator a accesat mediul cloud de testare al companiei și a obținut copii ale codului pentru unele versiuni Gemini 4 Hydrogen și Gemini 4 Carbon. FBI investighează cazul, iar Google spune că nu a găsit indicii privind accesarea datelor utilizatorilor sau implicarea altor modele.",
+    "content_ro": "• **Atacul a avut loc pe 24 și 25 decembrie:** folosind o vulnerabilitate asociată datelor de autentificare ale unui angajat Google, atacatorul a pătruns în mediul cloud de testare unde erau găzduite modelele Gemini. Echipa de securitate a companiei i-a blocat accesul.\n\n• **Au fost copiate coduri pentru două modele:** este vorba despre unele versiuni Gemini 4 Hydrogen și Gemini 4 Carbon. Modelele au fost prezentate în noiembrie și pot executa autonom sarcini în numele utilizatorilor; Carbon este cel mai avansat dintre cele două. Google nu a precizat cât cod a fost obținut.\n\n• **FBI investighează incidentul:** Alphabet a informat autoritatea americană de supraveghere a piețelor financiare, iar Google cooperează cu autoritățile pentru clarificarea cazului și identificarea responsabilului. Compania afirmă că nu a găsit dovezi că modelele ar fi fost modificate, că angajați Google ar fi participat la atac sau că au fost accesate date despre clienți, utilizatori ori materiale de antrenare. Niciun alt model nu ar fi fost afectat, iar serviciile funcționează normal.\n\n• **Natura datelor obținute determină amploarea riscului:** Google nu a confirmat dacă atacatorul a avut acces și la ponderile modelelor, componente valoroase rezultate din antrenare, a căror obținere ar putea avea consecințe mai importante. Heidy Khlaaf, cercetătoare la AI Now Institute, a arătat că informațiile din codul de dezvoltare pot dezvălui metodele folosite la construirea modelelor.\n\n• **Google a menționat și alte tentative de obținere a codului:** potrivit companiei, au existat încercări de a accesa, copia sau deduce codul modelelor AI dezvoltate de Google și de alte firme. Isaac Evans, directorul Semgrep, a descris cazul drept primul furt de cod făcut public care vizează o companie importantă din domeniul AI. Mistral anunțase anterior un incident de securitate într-un mediu de testare, fără să ofere detalii.\n\n• **Acțiunile companiilor au avut evoluții diferite:** marți, titlurile Alphabet au scăzut cu aproximativ 1,6%, în timp ce acțiunile CrowdStrike și Palo Alto Networks au crescut cu circa 2%.",
+    "kep_kereses": {
+      "wiki": "Google",
+      "wiki_en": "Google"
+    },
+    "importance_score": 98.0,
     "top_rank": 8,
     "is_top_hero": false,
     "is_top_list": true
@@ -4430,11 +4430,6 @@
     "title_ro": "Șeful ANPA, reținut într-un dosar privind diplome presupus falsificate",
     "lead_ro": "Costel Marius Petre, președintele Agenției Naționale pentru Pescuit și Acvacultură, a fost reținut pentru 24 de ore la 30 decembrie 2026. Anchetatorii suspectează că ar fi folosit acte de studii falsificate pentru a obține funcții publice; au fost efectuate zece percheziții.",
     "content_ro": "• **Reținere:** Costel Marius Petre, șeful ANPA, a fost reținut pentru 24 de ore la 30 decembrie 2026 și urma să fie prezentat procurorului.\n\n• **Suspiciunile anchetatorilor:** Potrivit anchetei, din 2023 Petre ar fi folosit documente falsificate care atestau absolvirea liceului și a unor studii universitare pentru a obține funcții în administrația publică.\n\n• **Percheziții și funcții:** Polițiștii au efectuat zece percheziții în Constanța și București. Petre a lucrat anterior la Consiliul Județean Constanța și la Primăria Năvodari, unde a fost arhitect-șef.\n\n• **Cercetări și prejudiciu:** Dosarul vizează, între altele, suspiciuni de înșelăciune, fals material în înscrisuri oficiale, uz de fals și fals în declarații. Valoarea prejudiciului presupus nu a fost încă stabilită.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": "",
-      "probak": 2
-    },
     "importance_score": 45.0,
     "top_rank": 61,
     "is_top_hero": false,
@@ -5217,53 +5212,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_ac5af30b5b",
-    "tags": [
-      "moldova",
-      "eu-csatlakozas",
-      "oroszorszag",
-      "energia",
-      "valasztasok"
-    ],
-    "fingerprint": "cbf79360998781b40516cb0ce4422abf",
-    "synth_links": [
-      "https://stirileprotv.ro/stiri/international/retrospectiva-2026-republica-moldova-intre-amenintarea-rusiei-si-speranta-integrarii-europene-ce-urmeaza-in-2027.html",
-      "https://www.news.ro/externe/retrospectiva-2026-republica-moldova-intre-razboiul-de-la-granita-presiunile-rusiei-si-cursa-pentru-aderarea-la-uniunea-europeana-in-2027-urmeaza-un-nou-test-electoral-cu-primaria-chisinau-in-joc-1922400030002026120923091130"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33639/23091130/1/maia-sandu-intre-steagurile-moldovei-si-ue-cu-putin-in-fundal.jpg?width=800",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Retrospectivă 2026: Republica Moldova, între amenințarea Rusiei și speranța integrării europene. Ce urmează în 2027",
-        "link": "https://stirileprotv.ro/stiri/international/retrospectiva-2026-republica-moldova-intre-amenintarea-rusiei-si-speranta-integrarii-europene-ce-urmeaza-in-2027.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "RETROSPECTIVĂ 2026. Republica Moldova, între războiul de la graniţă, presiunile Rusiei şi cursa pentru aderarea la Uniunea Europeană. În 2027 urmează un nou test electoral, cu Primăria Chişinău în joc",
-        "link": "https://www.news.ro/externe/retrospectiva-2026-republica-moldova-intre-razboiul-de-la-granita-presiunile-rusiei-si-cursa-pentru-aderarea-la-uniunea-europeana-in-2027-urmeaza-un-nou-test-electoral-cu-primaria-chisinau-in-joc-1922400030002026120923091130"
-      }
-    ],
-    "published_at": 1798618759,
-    "title_hu": "Moldova 2026 végére minden uniós tárgyalási fejezetet megnyitott",
-    "lead_hu": "A Moldovai Köztársaság 2026 végére az uniós csatlakozási tárgyalások valamennyi fejezetét megnyitotta, és a folyamat 2028-as lezárása is célként szerepel. Az ország orosz energiafüggősége mérséklődött, miközben a háború biztonsági és gazdasági következményei továbbra is terhelik.",
-    "content_hu": "• **Uniós tárgyalások:** December 18-án, Brüsszelben, az EU–Moldova csatlakozási konferencia ötödik ülésén megnyitották az utolsó két tárgyalási klasztert is. Ezzel minden csatlakozási terület tárgyalása megkezdődött.\n\n• **A következő lépések:** Az Európai Bizottság ütemterve szerint Moldova 2027-ben a 33 tematikus fejezetből akár 25-öt is ideiglenesen lezárhat. A tárgyalások teljes lezárásának lehetséges időpontjaként 2028 szerepel.\n\n• **Energiaellátás:** A Romániával kiépített összeköttetések hozzájárultak ahhoz, hogy Moldova kevésbé függjön az orosz energiaforrásoktól.\n\n• **Biztonsági és gazdasági nehézségek:** Az ukrajnai háború következményei, az orosz drónok és rakéták légteret érintő ismételt megsértései, valamint a Moszkvának tulajdonított destabilizációs műveletek továbbra is kihívást jelentenek. A lakosság gazdasági nehézségeket is tapasztal.\n\n• **A 2027-es választások:** A helyhatósági választásokat jelentősen átalakított közigazgatási-területi felosztás mellett rendezik meg. A kampány egyik fontos tétje a chișinăui polgármesteri tisztség lesz.",
-    "title_ro": "Republica Moldova a deschis toate capitolele negocierilor de aderare la UE",
-    "lead_ro": "La finalul anului 2026, Republica Moldova avea deschise toate capitolele negocierilor de aderare la Uniunea Europeană, iar încheierea procesului în 2028 este o perspectivă menționată. Dependența energetică de Rusia s-a redus, însă războiul din Ucraina continuă să aducă riscuri de securitate și dificultăți economice.",
-    "content_ro": "• **Negocierile cu UE:** La 18 decembrie, la Bruxelles, a cincea Conferință de aderare UE–Republica Moldova a deschis ultimele două clustere de negociere. Astfel, discuțiile au început pentru toate domeniile aderării.\n\n• **Etapele următoare:** Potrivit calendarului Comisiei Europene, în 2027 ar putea fi închise provizoriu până la 25 dintre cele 33 de capitole tematice. Anul 2028 este indicat drept o posibilă dată pentru încheierea negocierilor.\n\n• **Energie:** Interconectarea cu România a contribuit la diminuarea dependenței Republicii Moldova de sursele energetice rusești.\n\n• **Riscuri și dificultăți:** Războiul din Ucraina, pătrunderile repetate în spațiul aerian moldovenesc ale dronelor și rachetelor rusești și operațiunile de destabilizare atribuite Moscovei continuă să reprezinte provocări. Populația se confruntă și cu probleme economice.\n\n• **Alegerile din 2027:** Scrutinul local va avea loc după o modificare amplă a organizării administrativ-teritoriale. Primăria Chișinău se numără printre mizele importante ale alegerilor.",
-    "kep_kereses": {
-      "wiki": "Moldovai Köztársaság",
-      "wiki_en": "Moldova"
-    },
-    "importance_score": 40.0,
-    "top_rank": 77,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_02f3a1cdb6",
     "tags": [
       "szergej-lavrov",
@@ -5317,7 +5265,7 @@
       "wiki_en": "Sergey Lavrov"
     },
     "importance_score": 40.0,
-    "top_rank": 78,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5379,7 +5327,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 40.0,
-    "top_rank": 79,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5437,7 +5385,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 80,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5496,7 +5444,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 81,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5555,7 +5503,7 @@
       "wiki_en": "Alliance for the Union of Romanians"
     },
     "importance_score": 40.0,
-    "top_rank": 82,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5613,7 +5561,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 83,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5665,7 +5613,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 38.0,
-    "top_rank": 84,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5717,61 +5665,7 @@
       "wiki_en": ""
     },
     "importance_score": 38.0,
-    "top_rank": 85,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_0404dd100f",
-    "tags": [
-      "idojaras",
-      "sarga-riasztas",
-      "kod",
-      "eros-szel",
-      "romania"
-    ],
-    "fingerprint": "6a065fb3bb39b105762e5d616eb09291",
-    "synth_links": [
-      "https://maszol.ro/belfold/Suru-kod-es-orkanereju-szellokesek-miatt-adtak-ki-sarga-jelzesu-riasztasokat",
-      "https://www.mediafax.ro/stirile-zilei/ceata-si-vizibilitate-redusa-in-sud-vant-puternic-in-nord-cod-galben-emis-de-anm-pentru-mai-multe-judete-23867426",
-      "https://www.mediafax.ro/stirile-zilei/vant-puternic-in-nord-ceata-si-vizibilitate-redusa-in-sud-cod-galben-emis-de-anm-pentru-mai-multe-judete-23867426",
-      "https://www.presasm.ro/cod-galben-la-satu-mare-lista-localitatilor-vizate-si-cand-expira-avertizarea-meteo/55044"
-    ],
-    "category": "Általános",
-    "image": "https://www.presasm.ro/uploads/2024/10/ceata-densa7.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Ceață și vizibilitate redusă în sud, vânt puternic în nord. Cod galben emis de ANM pentru mai multe județe",
-        "link": "https://www.mediafax.ro/stirile-zilei/ceata-si-vizibilitate-redusa-in-sud-vant-puternic-in-nord-cod-galben-emis-de-anm-pentru-mai-multe-judete-23867426"
-      },
-      {
-        "source": "Maszol",
-        "title": "Sűrű köd és orkánerejű széllökések miatt adtak ki sárga jelzésű riasztásokat",
-        "link": "https://maszol.ro/belfold/Suru-kod-es-orkanereju-szellokesek-miatt-adtak-ki-sarga-jelzesu-riasztasokat"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Vânt puternic în nord, ceață și vizibilitate redusă în sud. Cod galben emis de ANM pentru mai multe județe",
-        "link": "https://www.mediafax.ro/stirile-zilei/vant-puternic-in-nord-ceata-si-vizibilitate-redusa-in-sud-cod-galben-emis-de-anm-pentru-mai-multe-judete-23867426"
-      }
-    ],
-    "published_at": 1798607985,
-    "title_hu": "Köd és erős szél miatt adtak ki sárga riasztásokat Romániában",
-    "lead_hu": "Szerda reggel több romániai megyében sárga jelzésű időjárási figyelmeztetés volt érvényben. Egyes térségekben a köd rontotta a látási viszonyokat, az északi hegyvidékeken pedig 90–120 km/órás széllökésekre figyelmeztettek.",
-    "content_hu": "• **Köd több megyében** Krassó-Szörény, Maros, Konstanca és Tulcea egyes részein a látótávolság 200 méter alá, elszórtan 50 méter alá csökkenhetett. A köd helyenként jegesedést is okozhatott.\n\n• **Erős széllökések az északi térségekben** Kolozs és Suceava megye magashegyi területeire is riasztást adtak ki; a széllökések sebessége elérhette a 90–120 km/órát.\n\n• **Reggeli figyelmeztetések** A riasztások szerda reggel, megyei területektől függően, különböző időpontokig voltak érvényben.",
-    "title_ro": "Alerte cod galben de ceață și vânt puternic în România",
-    "lead_ro": "Miercuri dimineață, mai multe județe din România s-au aflat sub avertizări meteorologice de cod galben. Ceața a redus vizibilitatea în unele zone, iar în regiunile montane din nord au fost prognozate rafale de 90–120 km/h.",
-    "content_ro": "• **Ceață în mai multe județe** În unele zone din Caraș-Severin, Mureș, Constanța și Tulcea, vizibilitatea putea scădea sub 200 de metri și, izolat, sub 50 de metri. Ceața putea favoriza local formarea poleiului.\n\n• **Rafale puternice în nord** Au fost emise avertizări pentru zonele montane din județele Cluj și Suceava, unde vântul putea atinge 90–120 km/h.\n\n• **Avertizări valabile dimineața** Codurile galbene au fost în vigoare miercuri dimineață, până la ore diferite în funcție de județ și de fenomen.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 38.0,
-    "top_rank": 86,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5817,7 +5711,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 87,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5863,7 +5757,7 @@
       "wiki_en": "Greece"
     },
     "importance_score": 35.0,
-    "top_rank": 88,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5909,7 +5803,7 @@
       "wiki_en": "Oradea"
     },
     "importance_score": 35.0,
-    "top_rank": 89,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5942,7 +5836,7 @@
     "lead_ro": "Consiliul Concurenţei anunţă, miercuri, că analizează preluarea unor active aferente mai multor staţii de distribuţie carburanţi aparţinând companiei Briliant S.R.L. de către Gaspeco L&D SA, firmă car…",
     "content_ro": "Consiliul Concurenţei anunţă, miercuri, că analizează preluarea unor active aferente mai multor staţii de distribuţie carburanţi aparţinând companiei Briliant S.R.L. de către Gaspeco L&D SA, firmă care se ocupă cu intermedierea în comerţul cu combustibili.",
     "importance_score": 35.0,
-    "top_rank": 90,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5988,7 +5882,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 91,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6035,7 +5929,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 92,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6081,7 +5975,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 93,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6127,7 +6021,7 @@
       "wiki_en": "Satu Mare"
     },
     "importance_score": 35.0,
-    "top_rank": 94,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6160,7 +6054,7 @@
     "lead_ro": "Coca-Cola HBC România, îmbuteliatorul care produce în fabricile de la Ploieşti, Timişoara şi Vatra Dornei băuturile Coca-Cola, Fanta, Sprite şi Cappy, dar şi apele Dorna, a fost evaluat în 2026 la 6,0…",
     "content_ro": "Coca-Cola HBC România, îmbuteliatorul care produce în fabricile de la Ploieşti, Timişoara şi Vatra Dornei băuturile Coca-Cola, Fanta, Sprite şi Cappy, dar şi apele Dorna, a fost evaluat în 2026 la 6,06 miliarde de lei (1,13 miliarde de euro), practic acelaşi nivel ca anul trecut în lei, dar cu 5% mai puţin în euro.",
     "importance_score": 35.0,
-    "top_rank": 95,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6206,7 +6100,7 @@
       "wiki_en": "Asador Etxebarri"
     },
     "importance_score": 35.0,
-    "top_rank": 96,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6252,7 +6146,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 97,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6299,7 +6193,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 35.0,
-    "top_rank": 98,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6346,7 +6240,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 99,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6392,7 +6286,7 @@
       "wiki_en": "Social Democratic Party (Romania)"
     },
     "importance_score": 35.0,
-    "top_rank": 100,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6438,7 +6332,7 @@
       "wiki_en": "Phoenix (Romanian band)"
     },
     "importance_score": 35.0,
-    "top_rank": 101,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6484,7 +6378,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 102,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6530,7 +6424,7 @@
       "wiki_en": "Emma Raducanu"
     },
     "importance_score": 35.0,
-    "top_rank": 103,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6576,7 +6470,7 @@
       "wiki_en": "Alexandra Căpitănescu"
     },
     "importance_score": 35.0,
-    "top_rank": 104,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6622,7 +6516,7 @@
       "wiki_en": "France"
     },
     "importance_score": 35.0,
-    "top_rank": 105,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6668,7 +6562,7 @@
       "wiki_en": "Bucharest"
     },
     "importance_score": 35.0,
-    "top_rank": 106,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6714,7 +6608,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 107,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6760,7 +6654,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 108,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6807,7 +6701,7 @@
       "wiki_en": "Făgăraș Mountains"
     },
     "importance_score": 35.0,
-    "top_rank": 109,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6853,7 +6747,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 110,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6899,7 +6793,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 111,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6945,40 +6839,7 @@
       "wiki_en": "Leverkusen"
     },
     "importance_score": 35.0,
-    "top_rank": 112,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_89ebe973e9",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2021/09/ciocan-judecator-pexels-e1673271540612.jpeg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "EXCLUSIV | De ce se pot întoarce la muncă procurorii din Constanța, judecați pentru corupție sub control judiciar: Cum au omis Parchetul General și Înalta Curte acest ”detaliu”",
-        "link": "https://www.g4media.ro/exclusiv-de-ce-se-pot-intoarce-la-munca-procurorii-din-constanta-judecati-pentru-coruptie-sub-control-judiciar-cum-au-omis-parchetul-general-si-inalta-curte-acest-detaliu.html"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Sentință în dosarul angajărilor „pe carnet de partid” de la Apele Române: inculpații au fost achitați. Cum motivează instanța verdictul",
-        "link": "https://hotnews.ro/sentinta-in-dosarul-angajarilor-pe-carnet-de-partid-de-la-apele-romane-inculpatii-au-fost-achitati-cum-motiveaza-instanta-verdictul-2445583"
-      }
-    ],
-    "published_at": 1798618491,
-    "title_hu": "EXCLUSIV | De ce se pot întoarce la muncă procurorii din Constanța, judecați pentru corupție sub control judiciar: Cum au omis Parchetul General și Înalta Curte acest ”detaliu”",
-    "lead_hu": "Cum a fost posibil ca procurorii Gigi Ștefan și Teodor Niță, acuzați de corupție, să poată reveni la muncă, la Parchetul de pe lângă Curtea de Apel Constanța, deși se află sub control judiciar, cu bră…",
-    "content_hu": "Cum a fost posibil ca procurorii Gigi Ștefan și Teodor Niță, acuzați de corupție, să poată reveni la muncă, la Parchetul de pe lângă Curtea de Apel Constanța, deși se află sub control judiciar, cu brățări de monitorizare montate asupra lor? Atât Parchetul General, cât și Înalta Curte de Casație și Justiție (ÎCCJ) au omis […] © G4Media.ro.",
-    "title_ro": "EXCLUSIV | De ce se pot întoarce la muncă procurorii din Constanța, judecați pentru corupție sub control judiciar: Cum au omis Parchetul General și Înalta Curte acest ”detaliu”",
-    "lead_ro": "Cum a fost posibil ca procurorii Gigi Ștefan și Teodor Niță, acuzați de corupție, să poată reveni la muncă, la Parchetul de pe lângă Curtea de Apel Constanța, deși se află sub control judiciar, cu bră…",
-    "content_ro": "Cum a fost posibil ca procurorii Gigi Ștefan și Teodor Niță, acuzați de corupție, să poată reveni la muncă, la Parchetul de pe lângă Curtea de Apel Constanța, deși se află sub control judiciar, cu brățări de monitorizare montate asupra lor? Atât Parchetul General, cât și Înalta Curte de Casație și Justiție (ÎCCJ) au omis […] © G4Media.ro.",
-    "importance_score": 35.0,
-    "top_rank": 113,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7030,7 +6891,7 @@
       "wiki_en": "Gibraltar"
     },
     "importance_score": 35.0,
-    "top_rank": 114,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7083,7 +6944,54 @@
       "wiki_en": "Alliance for the Union of Romanians"
     },
     "importance_score": 35.0,
-    "top_rank": 115,
+    "top_rank": 112,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_ac5af30b5b",
+    "tags": [
+      "moldova",
+      "eu-csatlakozas",
+      "oroszorszag",
+      "energia",
+      "valasztasok"
+    ],
+    "fingerprint": "cbf79360998781b40516cb0ce4422abf",
+    "synth_links": [
+      "https://stirileprotv.ro/stiri/international/retrospectiva-2026-republica-moldova-intre-amenintarea-rusiei-si-speranta-integrarii-europene-ce-urmeaza-in-2027.html",
+      "https://www.news.ro/externe/retrospectiva-2026-republica-moldova-intre-razboiul-de-la-granita-presiunile-rusiei-si-cursa-pentru-aderarea-la-uniunea-europeana-in-2027-urmeaza-un-nou-test-electoral-cu-primaria-chisinau-in-joc-1922400030002026120923091130"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33639/23091130/1/maia-sandu-intre-steagurile-moldovei-si-ue-cu-putin-in-fundal.jpg?width=800",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Retrospectivă 2026: Republica Moldova, între amenințarea Rusiei și speranța integrării europene. Ce urmează în 2027",
+        "link": "https://stirileprotv.ro/stiri/international/retrospectiva-2026-republica-moldova-intre-amenintarea-rusiei-si-speranta-integrarii-europene-ce-urmeaza-in-2027.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "RETROSPECTIVĂ 2026. Republica Moldova, între războiul de la graniţă, presiunile Rusiei şi cursa pentru aderarea la Uniunea Europeană. În 2027 urmează un nou test electoral, cu Primăria Chişinău în joc",
+        "link": "https://www.news.ro/externe/retrospectiva-2026-republica-moldova-intre-razboiul-de-la-granita-presiunile-rusiei-si-cursa-pentru-aderarea-la-uniunea-europeana-in-2027-urmeaza-un-nou-test-electoral-cu-primaria-chisinau-in-joc-1922400030002026120923091130"
+      }
+    ],
+    "published_at": 1798618759,
+    "title_hu": "Moldova 2026 végére minden uniós tárgyalási fejezetet megnyitott",
+    "lead_hu": "A Moldovai Köztársaság 2026 végére az uniós csatlakozási tárgyalások valamennyi fejezetét megnyitotta, és a folyamat 2028-as lezárása is célként szerepel. Az ország orosz energiafüggősége mérséklődött, miközben a háború biztonsági és gazdasági következményei továbbra is terhelik.",
+    "content_hu": "• **Uniós tárgyalások:** December 18-án, Brüsszelben, az EU–Moldova csatlakozási konferencia ötödik ülésén megnyitották az utolsó két tárgyalási klasztert is. Ezzel minden csatlakozási terület tárgyalása megkezdődött.\n\n• **A következő lépések:** Az Európai Bizottság ütemterve szerint Moldova 2027-ben a 33 tematikus fejezetből akár 25-öt is ideiglenesen lezárhat. A tárgyalások teljes lezárásának lehetséges időpontjaként 2028 szerepel.\n\n• **Energiaellátás:** A Romániával kiépített összeköttetések hozzájárultak ahhoz, hogy Moldova kevésbé függjön az orosz energiaforrásoktól.\n\n• **Biztonsági és gazdasági nehézségek:** Az ukrajnai háború következményei, az orosz drónok és rakéták légteret érintő ismételt megsértései, valamint a Moszkvának tulajdonított destabilizációs műveletek továbbra is kihívást jelentenek. A lakosság gazdasági nehézségeket is tapasztal.\n\n• **A 2027-es választások:** A helyhatósági választásokat jelentősen átalakított közigazgatási-területi felosztás mellett rendezik meg. A kampány egyik fontos tétje a chișinăui polgármesteri tisztség lesz.",
+    "title_ro": "Republica Moldova a deschis toate capitolele negocierilor de aderare la UE",
+    "lead_ro": "La finalul anului 2026, Republica Moldova avea deschise toate capitolele negocierilor de aderare la Uniunea Europeană, iar încheierea procesului în 2028 este o perspectivă menționată. Dependența energetică de Rusia s-a redus, însă războiul din Ucraina continuă să aducă riscuri de securitate și dificultăți economice.",
+    "content_ro": "• **Negocierile cu UE:** La 18 decembrie, la Bruxelles, a cincea Conferință de aderare UE–Republica Moldova a deschis ultimele două clustere de negociere. Astfel, discuțiile au început pentru toate domeniile aderării.\n\n• **Etapele următoare:** Potrivit calendarului Comisiei Europene, în 2027 ar putea fi închise provizoriu până la 25 dintre cele 33 de capitole tematice. Anul 2028 este indicat drept o posibilă dată pentru încheierea negocierilor.\n\n• **Energie:** Interconectarea cu România a contribuit la diminuarea dependenței Republicii Moldova de sursele energetice rusești.\n\n• **Riscuri și dificultăți:** Războiul din Ucraina, pătrunderile repetate în spațiul aerian moldovenesc ale dronelor și rachetelor rusești și operațiunile de destabilizare atribuite Moscovei continuă să reprezinte provocări. Populația se confruntă și cu probleme economice.\n\n• **Alegerile din 2027:** Scrutinul local va avea loc după o modificare amplă a organizării administrativ-teritoriale. Primăria Chișinău se numără printre mizele importante ale alegerilor.",
+    "kep_kereses": {
+      "wiki": "Moldovai Köztársaság",
+      "wiki_en": "Moldova"
+    },
+    "importance_score": 33.0,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7130,7 +7038,7 @@
       "wiki_en": "Constanța"
     },
     "importance_score": 33.0,
-    "top_rank": 116,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7176,7 +7084,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 117,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7221,6 +7129,98 @@
       "wiki": "Az Amerikai Egyesült Államok Kongresszusa",
       "wiki_en": "United States Congress"
     },
+    "importance_score": 33.0,
+    "top_rank": 116,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_0404dd100f",
+    "tags": [
+      "idojaras",
+      "sarga-riasztas",
+      "kod",
+      "eros-szel",
+      "romania"
+    ],
+    "fingerprint": "6a065fb3bb39b105762e5d616eb09291",
+    "synth_links": [
+      "https://maszol.ro/belfold/Suru-kod-es-orkanereju-szellokesek-miatt-adtak-ki-sarga-jelzesu-riasztasokat",
+      "https://www.mediafax.ro/stirile-zilei/ceata-si-vizibilitate-redusa-in-sud-vant-puternic-in-nord-cod-galben-emis-de-anm-pentru-mai-multe-judete-23867426",
+      "https://www.mediafax.ro/stirile-zilei/vant-puternic-in-nord-ceata-si-vizibilitate-redusa-in-sud-cod-galben-emis-de-anm-pentru-mai-multe-judete-23867426",
+      "https://www.presasm.ro/cod-galben-la-satu-mare-lista-localitatilor-vizate-si-cand-expira-avertizarea-meteo/55044"
+    ],
+    "category": "Általános",
+    "image": "https://www.presasm.ro/uploads/2024/10/ceata-densa7.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Ceață și vizibilitate redusă în sud, vânt puternic în nord. Cod galben emis de ANM pentru mai multe județe",
+        "link": "https://www.mediafax.ro/stirile-zilei/ceata-si-vizibilitate-redusa-in-sud-vant-puternic-in-nord-cod-galben-emis-de-anm-pentru-mai-multe-judete-23867426"
+      },
+      {
+        "source": "Maszol",
+        "title": "Sűrű köd és orkánerejű széllökések miatt adtak ki sárga jelzésű riasztásokat",
+        "link": "https://maszol.ro/belfold/Suru-kod-es-orkanereju-szellokesek-miatt-adtak-ki-sarga-jelzesu-riasztasokat"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Vânt puternic în nord, ceață și vizibilitate redusă în sud. Cod galben emis de ANM pentru mai multe județe",
+        "link": "https://www.mediafax.ro/stirile-zilei/vant-puternic-in-nord-ceata-si-vizibilitate-redusa-in-sud-cod-galben-emis-de-anm-pentru-mai-multe-judete-23867426"
+      }
+    ],
+    "published_at": 1798607985,
+    "title_hu": "Köd és erős szél miatt adtak ki sárga riasztásokat Romániában",
+    "lead_hu": "Szerda reggel több romániai megyében sárga jelzésű időjárási figyelmeztetés volt érvényben. Egyes térségekben a köd rontotta a látási viszonyokat, az északi hegyvidékeken pedig 90–120 km/órás széllökésekre figyelmeztettek.",
+    "content_hu": "• **Köd több megyében** Krassó-Szörény, Maros, Konstanca és Tulcea egyes részein a látótávolság 200 méter alá, elszórtan 50 méter alá csökkenhetett. A köd helyenként jegesedést is okozhatott.\n\n• **Erős széllökések az északi térségekben** Kolozs és Suceava megye magashegyi területeire is riasztást adtak ki; a széllökések sebessége elérhette a 90–120 km/órát.\n\n• **Reggeli figyelmeztetések** A riasztások szerda reggel, megyei területektől függően, különböző időpontokig voltak érvényben.",
+    "title_ro": "Alerte cod galben de ceață și vânt puternic în România",
+    "lead_ro": "Miercuri dimineață, mai multe județe din România s-au aflat sub avertizări meteorologice de cod galben. Ceața a redus vizibilitatea în unele zone, iar în regiunile montane din nord au fost prognozate rafale de 90–120 km/h.",
+    "content_ro": "• **Ceață în mai multe județe** În unele zone din Caraș-Severin, Mureș, Constanța și Tulcea, vizibilitatea putea scădea sub 200 de metri și, izolat, sub 50 de metri. Ceața putea favoriza local formarea poleiului.\n\n• **Rafale puternice în nord** Au fost emise avertizări pentru zonele montane din județele Cluj și Suceava, unde vântul putea atinge 90–120 km/h.\n\n• **Avertizări valabile dimineața** Codurile galbene au fost în vigoare miercuri dimineață, până la ore diferite în funcție de județ și de fenomen.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 33.0,
+    "top_rank": 117,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_b7284ada85",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-f/f7a6274a-065c-4c68-b823-d9089ee26385/index.webp?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Ucraina a găsit o metodă ingenioasă de a păcăli bruiajul rusesc. Fiecare dronă transmite informații pentru următoarea",
+        "link": "https://adevarul.ro/stiri-externe/europa/ucraina-a-gasit-o-metoda-ingenioasa-de-a-pacali-2582593.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Rusia a lansat 55 de rachete și aproape 350 de drone asupra Ucrainei, într-un atac asupra infrastructurii energetice. Zelenski: Diplomația își pierde orice sens",
+        "link": "https://www.mediafax.ro/externe/rusia-a-lansat-55-de-rachete-si-aproape-350-de-drone-asupra-ucrainei-intr-un-atac-asupra-infrastructurii-energetice-zelenski-diplomatia-isi-pierde-orice-sens-23867609"
+      },
+      {
+        "source": "News.ro",
+        "title": "Rusia a lansat 55 de rachete şi 350 de drone asupra Ucrainei, cu câteva ore înainte de intrarea în vigoare a celui de-al doilea armistiţiu din perioada sărbătorilor. Atacurile ar putea dura toată ziua, avertizează Zelenski",
+        "link": "https://www.news.ro/externe/rusia-lansat-55-rachete-350-drone-asupra-ucrainei-cateva-ore-inainte-intrarea-vigoare-celui-doilea-armistitiu-perioada-sarbatorilor-atacurile-ar-putea-dura-toata-ziua-avertizeaza-zelenski-1922401430202026121323102043"
+      }
+    ],
+    "published_at": 1798604845,
+    "title_hu": "Ucraina a găsit o metodă ingenioasă de a păcăli bruiajul rusesc. Fiecare dronă transmite informații pentru următoarea",
+    "lead_hu": "Planificatorii atacurilor ucrainene modifică permanent rutele de zbor ale dronelor kamikaze. Datele transmise de aparatele care au participat deja la misiuni îi ajută să identifice zonele în care Rusi…",
+    "content_hu": "Planificatorii atacurilor ucrainene modifică permanent rutele de zbor ale dronelor kamikaze. Datele transmise de aparatele care au participat deja la misiuni îi ajută să identifice zonele în care Rusia utilizează sisteme de război electronic.",
+    "title_ro": "Ucraina a găsit o metodă ingenioasă de a păcăli bruiajul rusesc. Fiecare dronă transmite informații pentru următoarea",
+    "lead_ro": "Planificatorii atacurilor ucrainene modifică permanent rutele de zbor ale dronelor kamikaze. Datele transmise de aparatele care au participat deja la misiuni îi ajută să identifice zonele în care Rusi…",
+    "content_ro": "Planificatorii atacurilor ucrainene modifică permanent rutele de zbor ale dronelor kamikaze. Datele transmise de aparatele care au participat deja la misiuni îi ajută să identifice zonele în care Rusia utilizează sisteme de război electronic.",
     "importance_score": 33.0,
     "top_rank": 118,
     "is_top_hero": false,
@@ -7680,6 +7680,39 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_89ebe973e9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.g4media.ro/wp-content/uploads/2021/09/ciocan-judecator-pexels-e1673271540612.jpeg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "EXCLUSIV | De ce se pot întoarce la muncă procurorii din Constanța, judecați pentru corupție sub control judiciar: Cum au omis Parchetul General și Înalta Curte acest ”detaliu”",
+        "link": "https://www.g4media.ro/exclusiv-de-ce-se-pot-intoarce-la-munca-procurorii-din-constanta-judecati-pentru-coruptie-sub-control-judiciar-cum-au-omis-parchetul-general-si-inalta-curte-acest-detaliu.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Sentință în dosarul angajărilor „pe carnet de partid” de la Apele Române: inculpații au fost achitați. Cum motivează instanța verdictul",
+        "link": "https://hotnews.ro/sentinta-in-dosarul-angajarilor-pe-carnet-de-partid-de-la-apele-romane-inculpatii-au-fost-achitati-cum-motiveaza-instanta-verdictul-2445583"
+      }
+    ],
+    "published_at": 1798618491,
+    "title_hu": "EXCLUSIV | De ce se pot întoarce la muncă procurorii din Constanța, judecați pentru corupție sub control judiciar: Cum au omis Parchetul General și Înalta Curte acest ”detaliu”",
+    "lead_hu": "Cum a fost posibil ca procurorii Gigi Ștefan și Teodor Niță, acuzați de corupție, să poată reveni la muncă, la Parchetul de pe lângă Curtea de Apel Constanța, deși se află sub control judiciar, cu bră…",
+    "content_hu": "Cum a fost posibil ca procurorii Gigi Ștefan și Teodor Niță, acuzați de corupție, să poată reveni la muncă, la Parchetul de pe lângă Curtea de Apel Constanța, deși se află sub control judiciar, cu brățări de monitorizare montate asupra lor? Atât Parchetul General, cât și Înalta Curte de Casație și Justiție (ÎCCJ) au omis […] © G4Media.ro.",
+    "title_ro": "EXCLUSIV | De ce se pot întoarce la muncă procurorii din Constanța, judecați pentru corupție sub control judiciar: Cum au omis Parchetul General și Înalta Curte acest ”detaliu”",
+    "lead_ro": "Cum a fost posibil ca procurorii Gigi Ștefan și Teodor Niță, acuzați de corupție, să poată reveni la muncă, la Parchetul de pe lângă Curtea de Apel Constanța, deși se află sub control judiciar, cu bră…",
+    "content_ro": "Cum a fost posibil ca procurorii Gigi Ștefan și Teodor Niță, acuzați de corupție, să poată reveni la muncă, la Parchetul de pe lângă Curtea de Apel Constanța, deși se află sub control judiciar, cu brățări de monitorizare montate asupra lor? Atât Parchetul General, cât și Înalta Curte de Casație și Justiție (ÎCCJ) au omis […] © G4Media.ro.",
+    "importance_score": 28.0,
+    "top_rank": 128,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_7811fe6fca",
     "tags": [
       "roman-labdarugo-valogatott",
@@ -7721,7 +7754,7 @@
       "wiki_en": "Romania national football team"
     },
     "importance_score": 28.0,
-    "top_rank": 128,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7767,7 +7800,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 28.0,
-    "top_rank": 129,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7800,7 +7833,7 @@
     "lead_ro": "Așteptat de Gigi Becali la FCSB, Florin Tănase (32 de ani) a fost prezent la primul antrenament al Omoniei Nicosia după pauza de iarnă. Mijlocașul ofensiv a fost în România de Crăciun, unde a petrecut…",
     "content_ro": "Așteptat de Gigi Becali la FCSB, Florin Tănase (32 de ani) a fost prezent la primul antrenament al Omoniei Nicosia după pauza de iarnă. Mijlocașul ofensiv a fost în România de Crăciun, unde a petrecut alături de Denis Drăguș, atacantul roș-albaștrilor, și Florinel Coman, extrema de la Al Gharafa. În aeroportul de la Otopeni declara în trecere că „FCSB e echipa mea de suflet”, fără să intre în detalii. ...",
     "importance_score": 28.0,
-    "top_rank": 130,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7846,7 +7879,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 131,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7879,7 +7912,7 @@
     "lead_ro": "Gigi Becali a vorbit deschis despre un aspect al vieții sale pe care îl privește cu regret.",
     "content_ro": "Gigi Becali a vorbit deschis despre un aspect al vieții sale pe care îl privește cu regret.",
     "importance_score": 28.0,
-    "top_rank": 132,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7925,7 +7958,7 @@
       "wiki_en": "Alliance for the Union of Romanians"
     },
     "importance_score": 28.0,
-    "top_rank": 133,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7972,7 +8005,7 @@
       "wiki_en": "Novak Djokovic"
     },
     "importance_score": 28.0,
-    "top_rank": 134,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8018,7 +8051,7 @@
       "wiki_en": "Max Verstappen"
     },
     "importance_score": 28.0,
-    "top_rank": 135,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8051,7 +8084,7 @@
     "lead_ro": "Moscova amenință România și Polonia pentru radare care nici măcar nu au fost instalate. Dincolo de retorica Kremlinului se ascunde o strategie periculoasă: transformarea geografiei în vinovăție și a d…",
     "content_ro": "Moscova amenință România și Polonia pentru radare care nici măcar nu au fost instalate. Dincolo de retorica Kremlinului se ascunde o strategie periculoasă: transformarea geografiei în vinovăție și a dreptului la apărare într-un pretext pentru agresiune.",
     "importance_score": 28.0,
-    "top_rank": 136,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8097,7 +8130,7 @@
       "wiki_en": "Sam Altman"
     },
     "importance_score": 28.0,
-    "top_rank": 137,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8139,7 +8172,7 @@
     "lead_ro": "La 1 ianuarie, la Miercurea Ciuc va fi introdus un nou sistem de colectare și transport al deșeurilor, parte a serviciului organizat la nivelul județului Harghita. Locuitorii vor avea la dispoziție o perioadă de grație de două săptămâni pentru a se adapta și a încheia contractele de servicii.",
     "content_ro": "• **Începerea la 1 ianuarie** Noul serviciu de colectare și transport va funcționa la Miercurea Ciuc în cadrul sistemului județean de gestionare a deșeurilor, activitatea fiind asigurată de un consorțiu format din trei companii.\n\n• **Colectare separată** Vor fi colectate separat hârtia și cartonul, plasticul și metalul, sticla, biodeșeurile din bucătărie, deșeurile reziduale, precum și textilele și deșeurile periculoase. Resturile alimentare vor fi puse în containere maro, golite săptămânal.\n\n• **Perioadă de grație de două săptămâni** Locuitorii care nu au încheiat încă un contract sau nu au containerele și sacii necesari vor avea la dispoziție două săptămâni pentru pregătire. În acest interval, deșeurile vor fi ridicate și din recipiente necorespunzătoare, pe care va fi aplicat un autocolant de avertizare.\n\n• **Trecere treptată la noul sistem** Punctele de colectare existente vor fi folosite și în perioada de tranziție. Pregătirea pentru trecerea completă la sistemul integrat este planificată pentru șase luni.\n\n• **Centru de predare a deșeurilor** La 1 ianuarie se va deschide un centru de colectare voluntară, unde vor putea fi predate inclusiv textile și deșeuri menajere periculoase. Acesta va putea fi utilizat de locuitorii care au contract în cadrul noului sistem.",
     "importance_score": 28.0,
-    "top_rank": 138,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8185,7 +8218,7 @@
       "wiki_en": "United Airlines"
     },
     "importance_score": 28.0,
-    "top_rank": 139,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8231,7 +8264,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 140,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8277,7 +8310,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 141,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8323,7 +8356,7 @@
       "wiki_en": "Kim Jong Un"
     },
     "importance_score": 28.0,
-    "top_rank": 142,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8369,7 +8402,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 143,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8415,7 +8448,7 @@
       "wiki_en": "István Kovács (referee)"
     },
     "importance_score": 28.0,
-    "top_rank": 144,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8462,7 +8495,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 28.0,
-    "top_rank": 145,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8508,7 +8541,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 146,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8554,7 +8587,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 147,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8600,7 +8633,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 148,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8646,7 +8679,7 @@
       "wiki_en": "University of Oxford"
     },
     "importance_score": 28.0,
-    "top_rank": 149,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8692,7 +8725,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 150,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8738,7 +8771,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 151,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8784,7 +8817,7 @@
       "wiki_en": "Rail Baltica"
     },
     "importance_score": 28.0,
-    "top_rank": 152,
+    "top_rank": 153,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8831,7 +8864,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 153,
+    "top_rank": 154,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8877,7 +8910,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 154,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8923,7 +8956,7 @@
       "wiki_en": "Erasmus Programme"
     },
     "importance_score": 28.0,
-    "top_rank": 155,
+    "top_rank": 156,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8969,7 +9002,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 156,
+    "top_rank": 157,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9015,7 +9048,7 @@
       "wiki_en": "Luca de Meo"
     },
     "importance_score": 28.0,
-    "top_rank": 157,
+    "top_rank": 158,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9048,7 +9081,7 @@
     "lead_ro": "Edward Iordănescu a încheiat anul 2026 cu un rezultat de egalitate în Championship, a doua ligă a fotbalului englez. Antrenorul român s-a declarat mulțumit de prestația tactică a echipei sale în fața …",
     "content_ro": "Edward Iordănescu a încheiat anul 2026 cu un rezultat de egalitate în Championship, a doua ligă a fotbalului englez. Antrenorul român s-a declarat mulțumit de prestația tactică a echipei sale în fața uneia dintre principalele candidate la promovare.",
     "importance_score": 28.0,
-    "top_rank": 158,
+    "top_rank": 159,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9095,7 +9128,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 28.0,
-    "top_rank": 159,
+    "top_rank": 160,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9141,7 +9174,7 @@
       "wiki_en": "Nadia Comăneci"
     },
     "importance_score": 28.0,
-    "top_rank": 160,
+    "top_rank": 161,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9183,7 +9216,7 @@
     "lead_ro": "Legea românească a educației din 2023 prevede o primă de pensionare egală cu două salarii de bază pentru personalul din învățământul preuniversitar care ajunge la vârsta standard de pensionare. Plata a fost amânată în repetate rânduri, iar un sindicat ia în calcul acțiuni în instanță.",
     "content_ro": "• **Legea prevede o primă egală cu două salarii de bază** pentru angajații din învățământul preuniversitar care se pensionează la vârsta standard; dreptul este inclus în Legea nr. 198/2023.\n\n• **Prima nu a fost plătită până acum**, deoarece aplicarea prevederii a fost amânată succesiv. Ministerul Educației a explicat de ce plata nu poate fi făcută în prezent.\n\n• **Sindicatul Învățământ Preuniversitar Argeșean „Muntenia” ia în calcul acțiuni în instanță** pentru persoanele care îndeplinesc condițiile de pensionare după 1 septembrie 2026. Membrii săi au depus deja cereri pentru acordarea primei.\n\n• **Valoarea primei depinde de salariul de bază:** la un salariu brut de 6.000 de lei, aceasta ar fi de 12.000 de lei, iar la un salariu de 7.000 de lei, de 14.000 de lei.",
     "importance_score": 28.0,
-    "top_rank": 161,
+    "top_rank": 162,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9229,7 +9262,7 @@
       "wiki_en": "Bucharest"
     },
     "importance_score": 25.0,
-    "top_rank": 162,
+    "top_rank": 163,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9275,7 +9308,7 @@
       "wiki_en": "JD Vance"
     },
     "importance_score": 25.0,
-    "top_rank": 163,
+    "top_rank": 164,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9321,7 +9354,7 @@
       "wiki_en": "Michael Schumacher"
     },
     "importance_score": 25.0,
-    "top_rank": 164,
+    "top_rank": 165,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9367,7 +9400,7 @@
       "wiki_en": "Government of France"
     },
     "importance_score": 25.0,
-    "top_rank": 165,
+    "top_rank": 166,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9413,7 +9446,7 @@
       "wiki_en": "Jay-Jay Okocha"
     },
     "importance_score": 25.0,
-    "top_rank": 166,
+    "top_rank": 167,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9455,7 +9488,7 @@
     "lead_ro": "Propunerea de restructurare a companiei de stat din industria de apărare va fi analizată de Consiliul Suprem de Apărare a Țării, iar o decizie a Guvernului este așteptată în ianuarie. Sindicatele solicită reluarea negocierilor și avertizează că planul ar putea pune în pericol inclusiv fabricile încă profitabile.",
     "content_ro": "• **Avizul CSAT:** Planul de reorganizare a ROMARM, companie care coordonează 15 fabrici militare de stat, va fi analizat de Consiliul Suprem de Apărare a Țării; potrivit ministrului Economiei, ședința este prevăzută cel târziu până la 15 ianuarie 2027.\n\n• **Decizia Guvernului:** După avizare, Executivul ar putea aproba reorganizarea prin hotărâre, iar ROMARM ar urma să preia filialele companiei.\n\n• **Obiectivele propunerii:** Planul ar centraliza conducerea companiilor la nivelul ROMARM, ar scurta procesul de aprobare a investițiilor și ar reduce numărul unor funcții de conducere și administrare.\n\n• **Rezervele sindicatelor:** Reprezentanții angajaților resping forma actuală a proiectului și cer reluarea discuțiilor cu Ministerul Economiei. Ei susțin că aplicarea măsurilor ar putea afecta activitatea fabricilor din industria de apărare care încă obțin profit.",
     "importance_score": 25.0,
-    "top_rank": 167,
+    "top_rank": 168,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9501,7 +9534,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 168,
+    "top_rank": 169,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9547,7 +9580,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 169,
+    "top_rank": 170,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9594,7 +9627,7 @@
       "wiki_en": "Cuba"
     },
     "importance_score": 25.0,
-    "top_rank": 170,
+    "top_rank": 171,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9636,7 +9669,7 @@
     "lead_ro": "Echipe Salvamont din Argeș și Brașov au pornit miercuri dimineață spre Refugiul Portița Viștei, unde se află patru turiști. Temperaturile scăzute, vântul și stratul consistent de zăpadă îngreunează operațiunea.",
     "content_ro": "• **Deplasarea echipelor:** Salvatorii au plecat la ora 03:00 de la baza Salvamont din Nucșoara și urmau să ajungă la refugiu pe ruta care trece prin Stâna lui Burnei. Pentru intervenție era prevăzută participarea a 16 salvamontiști.\n\n• **Avalanșă și posibilă accidentare:** Cei patru turiști au fost surprinși de o avalanșă, dar au reușit să părăsească zona afectată. Informațiile inițiale indicau că unul dintre ei avea o problemă la un membru superior; starea sa urma să fie evaluată de echipele ajunse la fața locului.\n\n• **Condiții dificile:** În zonă s-au înregistrat minus 10 grade Celsius, vânt de 35–40 km/h și aproximativ 60 de centimetri de zăpadă. Salvatorii verifică permanent condițiile de deplasare.",
     "importance_score": 23.0,
-    "top_rank": 171,
+    "top_rank": 172,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9669,7 +9702,7 @@
     "lead_ro": "Președintele american Donald Trump a ordonat primul atac cu rachete al Statelor Unite asupra Cubei din mai multe motive, dar unul dintre ele le depășește pe toate: pentru că poate, scrie Axios.",
     "content_ro": "Președintele american Donald Trump a ordonat primul atac cu rachete al Statelor Unite asupra Cubei din mai multe motive, dar unul dintre ele le depășește pe toate: pentru că poate, scrie Axios.",
     "importance_score": 23.0,
-    "top_rank": 172,
+    "top_rank": 173,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9715,7 +9748,7 @@
       "wiki_en": "Christian Aid"
     },
     "importance_score": 23.0,
-    "top_rank": 173,
+    "top_rank": 174,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9760,39 +9793,6 @@
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 23.0,
-    "top_rank": 174,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_b7284ada85",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-f/f7a6274a-065c-4c68-b823-d9089ee26385/index.webp?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Ucraina a găsit o metodă ingenioasă de a păcăli bruiajul rusesc. Fiecare dronă transmite informații pentru următoarea",
-        "link": "https://adevarul.ro/stiri-externe/europa/ucraina-a-gasit-o-metoda-ingenioasa-de-a-pacali-2582593.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Rusia a lansat 55 de rachete și aproape 350 de drone asupra Ucrainei, într-un atac asupra infrastructurii energetice. Zelenski: Diplomația își pierde orice sens",
-        "link": "https://www.mediafax.ro/externe/rusia-a-lansat-55-de-rachete-si-aproape-350-de-drone-asupra-ucrainei-intr-un-atac-asupra-infrastructurii-energetice-zelenski-diplomatia-isi-pierde-orice-sens-23867609"
-      }
-    ],
-    "published_at": 1798604845,
-    "title_hu": "Ucraina a găsit o metodă ingenioasă de a păcăli bruiajul rusesc. Fiecare dronă transmite informații pentru următoarea",
-    "lead_hu": "Planificatorii atacurilor ucrainene modifică permanent rutele de zbor ale dronelor kamikaze. Datele transmise de aparatele care au participat deja la misiuni îi ajută să identifice zonele în care Rusi…",
-    "content_hu": "Planificatorii atacurilor ucrainene modifică permanent rutele de zbor ale dronelor kamikaze. Datele transmise de aparatele care au participat deja la misiuni îi ajută să identifice zonele în care Rusia utilizează sisteme de război electronic.",
-    "title_ro": "Ucraina a găsit o metodă ingenioasă de a păcăli bruiajul rusesc. Fiecare dronă transmite informații pentru următoarea",
-    "lead_ro": "Planificatorii atacurilor ucrainene modifică permanent rutele de zbor ale dronelor kamikaze. Datele transmise de aparatele care au participat deja la misiuni îi ajută să identifice zonele în care Rusi…",
-    "content_ro": "Planificatorii atacurilor ucrainene modifică permanent rutele de zbor ale dronelor kamikaze. Datele transmise de aparatele care au participat deja la misiuni îi ajută să identifice zonele în care Rusia utilizează sisteme de război electronic.",
     "importance_score": 23.0,
     "top_rank": 175,
     "is_top_hero": false,
@@ -11619,6 +11619,231 @@
     "top_rank": 219,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_eb29e88c7c",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Patru inspectori școlari noi, în Bihor. Cine sunt cei numiți în funcții",
+        "link": "https://www.ebihoreanul.ro/stiri/patru-inspectori-scolari-noi-in-bihor-cine-sunt-cei-numiti-in-functii-207722.html"
+      }
+    ],
+    "published_at": 1798629689,
+    "title_hu": "Patru inspectori școlari noi, în Bihor. Cine sunt cei numiți în funcții",
+    "lead_hu": "Inspectoratul Școlar Județean Bihor are din această săptămână patru noi inspectori școlari, care ocupă tot atâtea funcții rămase vacante în instituție în ultima perioadă. Pe de altă parte, șeful IȘJ B...",
+    "content_hu": "Inspectoratul Școlar Județean Bihor are din această săptămână patru noi inspectori școlari, care ocupă tot atâtea funcții rămase vacante în instituție în ultima perioadă. Pe de altă parte, șeful IȘJ Bihor, Nicolae Avram, a declarat că nu a identificat încă profesori potriviți pentru alte două poziții.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_8c2510505c",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://cdn.adh.reperio.news/image-c/c1fe8e11-d873-4ec3-9a42-88d348d2d7d8/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Prețul aurului, 30 decembrie 2026. Gramul de aur se ieftinește pentru a treia ședință consecutivă, în penultima zi din an",
+        "link": "https://adevarul.ro/economie/pretul-aurului-30-decembrie-2026-gramul-de-aur-2582790.html"
+      }
+    ],
+    "published_at": 1798629471,
+    "title_hu": "Prețul aurului, 30 decembrie 2026. Gramul de aur se ieftinește pentru a treia ședință consecutivă, în penultima zi din an",
+    "lead_hu": "Aurul continuă să se ieftinească la finalul anului 2026. În penultima zi din an, gramul de aur a coborât sub pragul de 575 de lei, după trei ședințe consecutive de scădere. Față de Ajunul Crăciunului,...",
+    "content_hu": "Aurul continuă să se ieftinească la finalul anului 2026. În penultima zi din an, gramul de aur a coborât sub pragul de 575 de lei, după trei ședințe consecutive de scădere. Față de Ajunul Crăciunului, prețul acestuia este cu peste 12 lei mai mic.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_d18df6051a",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/30122026/b08fec6a-7c31-4b5c-85db-eda259c339d3.png?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Manchester United - Sunderland, duel pentru salvare în Premier League » Echipele probabile",
+        "link": "https://www.gsp.ro/international/campionate/live-manchester-united-sunderland-etapa-18-premier-league-1013718.html"
+      }
+    ],
+    "published_at": 1798629334,
+    "title_hu": "Manchester United - Sunderland, duel pentru salvare în Premier League » Echipele probabile",
+    "lead_hu": "Manchester United și Sunderland se întâlnesc astăzi, de la ora 21:30, într-un duel din cadrul etapei cu numărul 18 din Premier League. Partida de pe „Old Trafford” va fi transmisă în format liveTEXT p...",
+    "content_hu": "Manchester United și Sunderland se întâlnesc astăzi, de la ora 21:30, într-un duel din cadrul etapei cu numărul 18 din Premier League. Partida de pe „Old Trafford” va fi transmisă în format liveTEXT pe GSP.ro, dar și în direct pe platforma Voyo. Cele două cluburi se află într-o situație neobișnuită și tensionată: luptă directă în jumătatea inferioară a clasamentului, pentru a se îndepărta de zona retrogradării. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_fb88eaf524",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.adh.reperio.news/image-2/29cd9049-229c-4bf2-a644-02aae94978dd/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Curs valutar BNR, 30 decembrie 2026. Leul pierde teren în fața principalelor monede. Dolarul se apreciază puternic",
+        "link": "https://adevarul.ro/economie/curs-valutar-bnr-30-decembrie-2026-leul-pierde-2582788.html"
+      }
+    ],
+    "published_at": 1798629316,
+    "title_hu": "Curs valutar BNR, 30 decembrie 2026. Leul pierde teren în fața principalelor monede. Dolarul se apreciază puternic",
+    "lead_hu": "Leul s-a depreciat miercuri, 30 decembrie, în raport cu euro, dolarul american, francul elvețian și lira sterlină. Cea mai mare creștere dintre cele patru monede a fost înregistrată de dolarul america...",
+    "content_hu": "Leul s-a depreciat miercuri, 30 decembrie, în raport cu euro, dolarul american, francul elvețian și lira sterlină. Cea mai mare creștere dintre cele patru monede a fost înregistrată de dolarul american, care s-a scumpit cu peste trei bani într-o singură zi.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_0be46be3ae",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33670/23101623/1/riner.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "După ce şi-a anunţat candidatura la funcţia de preşedinte, Teddy Riner a căzut vertiginos în clasamentul personalităţilor preferate ale francezilor",
+        "link": "https://www.news.ro/sport/dupa-ce-si-a-anuntat-candidatura-la-functia-de-presedinte-teddy-riner-a-cazut-vertiginos-in-clasamentul-personalitatilor-preferate-ale-francezilor-1922401530162026121323101623"
+      }
+    ],
+    "published_at": 1798629316,
+    "title_hu": "După ce şi-a anunţat candidatura la funcţia de preşedinte, Teddy Riner a căzut vertiginos în clasamentul personalităţilor preferate ale francezilor",
+    "lead_hu": "Teddy Riner înregistrează o cădere vertiginoasă în clasamentul personalităţilor preferate ale francezilor de la anunţarea candidaturii sale la alegerile prezidenţiale, conform sondajului Ifop realizat...",
+    "content_hu": "Teddy Riner înregistrează o cădere vertiginoasă în clasamentul personalităţilor preferate ale francezilor de la anunţarea candidaturii sale la alegerile prezidenţiale, conform sondajului Ifop realizat pentru TF1-LCI şi Paris-Match.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_4ed670c20a",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwOCUyRjA3JTJGMjMyMzMzMl8yMzIz/MzMyX0N1bS12b3ItZmktY2FsY3VsYXRl/LXBlbnNpaWxlLXByaXZhdGUtZGluLXBp/bG9udWwtSUlJXy1Gb3RvLUdldHR5LUlt/YWdlcy5qcGcmaGFzaD1kY2FiMDAwMGZmMTMwMDZmMWE2N2Q1NTY3MDdhZTQ3Zg==.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Câți bani au acumulat românii, în medie, în Pilonul II de pensii. Diferență uriașă față de cel mai mare cont",
+        "link": "https://www.digi24.ro/stiri/economie/cati-bani-au-acumulat-romanii-in-medie-in-pilonul-ii-de-pensii-diferenta-uriasa-fata-de-cel-mai-mare-cont-4100061"
+      }
+    ],
+    "published_at": 1798629304,
+    "title_hu": "Câți bani au acumulat românii, în medie, în Pilonul II de pensii. Diferență uriașă față de cel mai mare cont",
+    "lead_hu": "Cel mai mare cont din Pilonul II de pensii avea peste 4 milioane de lei la finalul lunii septembrie, iar cel mai mic cont avea doar un leu, arată cele mai recente date ale ASF. În acest moment 8,6 mil...",
+    "content_hu": "Cel mai mare cont din Pilonul II de pensii avea peste 4 milioane de lei la finalul lunii septembrie, iar cel mai mic cont avea doar un leu, arată cele mai recente date ale ASF. În acest moment 8,6 milioane de români au o parte din banii de pensie în Pilonul II. Și anul acesta, randamentele sunt de două cifre. Suma medie este de aproximativ 27.000 de lei, în creştere cu 26% faţă de anul trecut.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_871493e92e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMiUyRjI1JTJGMjUxMDU4NF8yNTEw/NTg0X2RyLWNyaXN0aWFuLXBhbmRyZWEu/anBnJmhhc2g9ZjNhM2I1YzRlZWU0MTUyZmNlN2Q5ZWQ4ZTM2ZmU2MmQ=.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Efectele temperaturilor scăzute asupra afecțiunilor preexistente",
+        "link": "https://www.digi24.ro/sanatate-digimatinal/efectele-temperaturilor-scazute-asupra-afectiunilor-preexistente-4100067"
+      }
+    ],
+    "published_at": 1798629218,
+    "title_hu": "Efectele temperaturilor scăzute asupra afecțiunilor preexistente",
+    "lead_hu": "În zilele geroase, chiar și activitățile fizice pe care o persoană le desfășoară în mod obișnuit pot deveni mai solicitante pentru organism. Adaptarea la temperaturile scăzute presupune o serie de mod...",
+    "content_hu": "În zilele geroase, chiar și activitățile fizice pe care o persoană le desfășoară în mod obișnuit pot deveni mai solicitante pentru organism. Adaptarea la temperaturile scăzute presupune o serie de modificări ale circulației sanguine și ale respirației, care pot agrava afecțiunile cardiovasculare și respiratorii preexistente.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_80397fdd2e",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://stirileprotv.ro/img/2026/12/30/102404/gettyimages-banca-europeana.jpg?fm=jpg&q=80&fit=crop&crop=1936%2C1548%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Avertismentul Băncii Centrale Europene înainte de Revelion. Mai multe bănci din Europa suspendă serviciile de mobile banking",
+        "link": "https://stirileprotv.ro/stiri/actualitate/avertismentul-bancii-centrale-europene-inainte-de-revelion-mai-multe-banci-din-europa-suspenda-serviciile-de-mobile-banking.html"
+      }
+    ],
+    "published_at": 1798629109,
+    "title_hu": "Avertismentul Băncii Centrale Europene înainte de Revelion. Mai multe bănci din Europa suspendă serviciile de mobile banking",
+    "lead_hu": "Chiar înainte de Crăciun, Banca Centrală Europeană a avertizat asupra unor posibile atacuri informatice și le-a recomandat oamenilor să păstreze mai mulți bani cash pe durata sărbătorilor....",
+    "content_hu": "Chiar înainte de Crăciun, Banca Centrală Europeană a avertizat asupra unor posibile atacuri informatice și le-a recomandat oamenilor să păstreze mai mulți bani cash pe durata sărbătorilor.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_2b57d26ac7",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/39726/23322074/1/2849976-publimedia-shutterstock-copy.jpg?width=700",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "​Bani pentru voluntariat. România are un buget de aproape 6 mil. euro în 2027 prin Corpul european de solidaritate, cu 7,5% mai mult decât în 2026",
+        "link": "https://www.zf.ro/economia-verde/bani-pentru-voluntariat-romania-are-un-buget-de-aproape-6-mil-euro-in-2027-prin-corpul-european-de-solidaritate-cu-7-5-mai-mult-decat-in-2026-23322074"
+      }
+    ],
+    "published_at": 1798629066,
+    "title_hu": "​Bani pentru voluntariat. România are un buget de aproape 6 mil. euro în 2027 prin Corpul european de solidaritate, cu 7,5% mai mult decât în 2026",
+    "lead_hu": "",
+    "content_hu": "",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_ec881faec0",
@@ -28913,174 +29138,6 @@
     "title_ro": "Doliu în muzica populară românească! Ana Pacatiuș s-a stins din viață la 87 de ani",
     "lead_ro": "Muzica populară românească a pierdut una dintre vocile care au contribuit la păstrarea și promovarea folclorului autentic. Ana Pacatiuș, interpreta care a urcat pe scenă timp de peste șase decenii, a …",
     "content_ro": "Muzica populară românească a pierdut una dintre vocile care au contribuit la păstrarea și promovarea folclorului autentic. Ana Pacatiuș, interpreta care a urcat pe scenă timp de peste șase decenii, a murit la 87 de ani. De-a lungul carierei, aceasta a influențat numeroși tineri artiști și a contribuit la transmiterea tradițiilor muzicale către noile generații. […]",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_b48113b160",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/41446/23320907/1/marin-preda.jpg?width=700",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Cum pregătesc universităţile generaţia care va duce România mai departe? Marian Preda, rectorul Universităţii din Bucureşti: „Dacă vom reuşi să formăm elite autentice, vom contribui decisiv la viitorul României”",
-        "link": "https://www.zf.ro/zf-gen-z/pregatesc-universitatile-generatia-duce-romania-departe-marian-preda-rectorul-universitatii-bucuresti-vom-reusi-formam-elite-autentice-vom-contribui-decisiv-viitorul-romaniei-23320907"
-      }
-    ],
-    "published_at": 1798543284,
-    "title_hu": "Cum pregătesc universităţile generaţia care va duce România mai departe? Marian Preda, rectorul Universităţii din Bucureşti: „Dacă vom reuşi să formăm elite autentice, vom contribui decisiv la viitorul României”",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Cum pregătesc universităţile generaţia care va duce România mai departe? Marian Preda, rectorul Universităţii din Bucureşti: „Dacă vom reuşi să formăm elite autentice, vom contribui decisiv la viitorul României”",
-    "lead_ro": "",
-    "content_ro": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_50fc929444",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-c/cacfa650-987b-49e2-beb7-6e7b444ba012/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Curs valutar BNR, 29 decembrie. Euro se apropie din nou de record, iar dolarul continuă să crească",
-        "link": "https://adevarul.ro/economie/curs-valutar-bnr-29-decembrie-euro-se-apropie-2582519.html"
-      }
-    ],
-    "published_at": 1798543174,
-    "title_hu": "Curs valutar BNR, 29 decembrie. Euro se apropie din nou de record, iar dolarul continuă să crească",
-    "lead_hu": "Leul a pierdut teren în fața principalelor monede internaționale în ultimele zile ale anului. Marți, 29 decembrie 2026, euro a ajuns la 5,3491 lei, apropiindu-se din nou de maximul înregistrat în octo…",
-    "content_hu": "Leul a pierdut teren în fața principalelor monede internaționale în ultimele zile ale anului. Marți, 29 decembrie 2026, euro a ajuns la 5,3491 lei, apropiindu-se din nou de maximul înregistrat în octombrie, iar dolarul american a urcat la 5,0099 lei.",
-    "title_ro": "Curs valutar BNR, 29 decembrie. Euro se apropie din nou de record, iar dolarul continuă să crească",
-    "lead_ro": "Leul a pierdut teren în fața principalelor monede internaționale în ultimele zile ale anului. Marți, 29 decembrie 2026, euro a ajuns la 5,3491 lei, apropiindu-se din nou de maximul înregistrat în octo…",
-    "content_ro": "Leul a pierdut teren în fața principalelor monede internaționale în ultimele zile ale anului. Marți, 29 decembrie 2026, euro a ajuns la 5,3491 lei, apropiindu-se din nou de maximul înregistrat în octombrie, iar dolarul american a urcat la 5,0099 lei.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9ccb792f37",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "O capitală importantă din Europa a înregistrat cel mai mare exod al populației din rândul țărilor industrializate",
-        "link": "https://hotnews.ro/o-capitala-importanta-din-europa-a-inregistrat-cel-mai-mare-exod-al-populatiei-din-randul-tarilor-industrializate-2444694"
-      }
-    ],
-    "published_at": 1798543174,
-    "title_hu": "O capitală importantă din Europa a înregistrat cel mai mare exod al populației din rândul țărilor industrializate",
-    "lead_hu": "Londra a înregistrat, începând din 2006, cel mai mare exod al locuitorilor dintre capitalele lumii industrializate, potrivit Organizației pentru Cooperare și Dezvoltare Economică (OCDE). Între 2006 și…",
-    "content_hu": "Londra a înregistrat, începând din 2006, cel mai mare exod al locuitorilor dintre capitalele lumii industrializate, potrivit Organizației pentru Cooperare și Dezvoltare Economică (OCDE). Între 2006 și 2025, Londra a înregistrat o pierdere netă de aproximativ 1,8 milioane de locuitori în favoarea altor regiuni ale Regatului Unit, dintre care peste 130.000 numai în cele 12 …",
-    "title_ro": "O capitală importantă din Europa a înregistrat cel mai mare exod al populației din rândul țărilor industrializate",
-    "lead_ro": "Londra a înregistrat, începând din 2006, cel mai mare exod al locuitorilor dintre capitalele lumii industrializate, potrivit Organizației pentru Cooperare și Dezvoltare Economică (OCDE). Între 2006 și…",
-    "content_ro": "Londra a înregistrat, începând din 2006, cel mai mare exod al locuitorilor dintre capitalele lumii industrializate, potrivit Organizației pentru Cooperare și Dezvoltare Economică (OCDE). Între 2006 și 2025, Londra a înregistrat o pierdere netă de aproximativ 1,8 milioane de locuitori în favoarea altor regiuni ale Regatului Unit, dintre care peste 130.000 numai în cele 12 …",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_c83945934b",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-9/99eaa1b4-0d9c-404f-8050-e7f18427e11b/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "România ocupă locul 47 în lume la sport, într-o ierarhie alcătuită după alte criterii decât medaliile obținute",
-        "link": "https://adevarul.ro/sport/romania-ocupa-locul-47-in-lume-la-sport-intr-o-2582516.html"
-      }
-    ],
-    "published_at": 1798542841,
-    "title_hu": "România ocupă locul 47 în lume la sport, într-o ierarhie alcătuită după alte criterii decât medaliile obținute",
-    "lead_hu": "Site-ul cotidianului francez „LEquipe” a publicat un clasament al țărilor lumii după performanțele obținute în sport. Bazat pe o metodologie științifică, acest sistem evaluează performanța a 206 țări …",
-    "content_hu": "Site-ul cotidianului francez „LEquipe” a publicat un clasament al țărilor lumii după performanțele obținute în sport. Bazat pe o metodologie științifică, acest sistem evaluează performanța a 206 țări în 115 discipline sportive.",
-    "title_ro": "România ocupă locul 47 în lume la sport, într-o ierarhie alcătuită după alte criterii decât medaliile obținute",
-    "lead_ro": "Site-ul cotidianului francez „LEquipe” a publicat un clasament al țărilor lumii după performanțele obținute în sport. Bazat pe o metodologie științifică, acest sistem evaluează performanța a 206 țări …",
-    "content_ro": "Site-ul cotidianului francez „LEquipe” a publicat un clasament al țărilor lumii după performanțele obținute în sport. Bazat pe o metodologie științifică, acest sistem evaluează performanța a 206 țări în 115 discipline sportive.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_a68ed5cbdd",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8061218-mediafax_foto-abacapress_hepta-1200x800.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Anul 2027 începe cu un spectaculos fenomen astronomic. Ploaie de meteori, vizibilă cu ochiul liber",
-        "link": "https://www.mediafax.ro/life-inedit/anul-2027-incepe-cu-un-spectaculos-fenomen-astronomic-ploaie-de-meteori-vizibila-cu-ochiul-liber-23867112"
-      }
-    ],
-    "published_at": 1798542838,
-    "title_hu": "Anul 2027 începe cu un spectaculos fenomen astronomic. Ploaie de meteori, vizibilă cu ochiul liber",
-    "lead_hu": "Pasionații de astronomie vor avea parte de un spectacol pe cer în primele zile ale anului 2027, odată cu intensificarea activității curentului de meteori Quadrantide.",
-    "content_hu": "Pasionații de astronomie vor avea parte de un spectacol pe cer în primele zile ale anului 2027, odată cu intensificarea activității curentului de meteori Quadrantide.",
-    "title_ro": "Anul 2027 începe cu un spectaculos fenomen astronomic. Ploaie de meteori, vizibilă cu ochiul liber",
-    "lead_ro": "Pasionații de astronomie vor avea parte de un spectacol pe cer în primele zile ale anului 2027, odată cu intensificarea activității curentului de meteori Quadrantide.",
-    "content_ro": "Pasionații de astronomie vor avea parte de un spectacol pe cer în primele zile ale anului 2027, odată cu intensificarea activității curentului de meteori Quadrantide.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_75b535f5b2",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.adh.reperio.news/image-b/bc5cd18a-325d-4fe4-ab9c-769e78bd5f8a/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Cât costă gramul de aur marți, 29 decembrie. Metalul prețios continuă să se ieftinească înainte de finalul anului",
-        "link": "https://adevarul.ro/economie/cat-costa-gramul-de-aur-marti-29-decembrie-2582517.html"
-      }
-    ],
-    "published_at": 1798542737,
-    "title_hu": "Cât costă gramul de aur marți, 29 decembrie. Metalul prețios continuă să se ieftinească înainte de finalul anului",
-    "lead_hu": "Prețul gramului de aur a scăzut marți, 29 decembrie 2026, la 578,3794 lei, potrivit cotației Băncii Naționale a României (BNR), centralizate de CursBNR.ro. Metalul prețios este mai ieftin cu 0,6104 le…",
-    "content_hu": "Prețul gramului de aur a scăzut marți, 29 decembrie 2026, la 578,3794 lei, potrivit cotației Băncii Naționale a României (BNR), centralizate de CursBNR.ro. Metalul prețios este mai ieftin cu 0,6104 lei față de ședința precedentă, înregistrând o depreciere de 0,11%.",
-    "title_ro": "Cât costă gramul de aur marți, 29 decembrie. Metalul prețios continuă să se ieftinească înainte de finalul anului",
-    "lead_ro": "Prețul gramului de aur a scăzut marți, 29 decembrie 2026, la 578,3794 lei, potrivit cotației Băncii Naționale a României (BNR), centralizate de CursBNR.ro. Metalul prețios este mai ieftin cu 0,6104 le…",
-    "content_ro": "Prețul gramului de aur a scăzut marți, 29 decembrie 2026, la 578,3794 lei, potrivit cotației Băncii Naționale a României (BNR), centralizate de CursBNR.ro. Metalul prețios este mai ieftin cu 0,6104 lei față de ședința precedentă, înregistrând o depreciere de 0,11%.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
