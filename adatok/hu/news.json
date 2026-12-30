@@ -2852,7 +2852,7 @@
     "title_hu": "Adatvédelmi incidens érte az IBUSZ informatikai rendszerét",
     "lead_hu": "December 24-én külső támadók jutottak be az IBUSZ ügyviteli rendszerébe. A vizsgálat eddigi eredménye szerint egy szűk ügyfélkör online befizetéseihez tartozó e-mail-címek kerültek illetéktelenekhez, bankkártyaszámokat nem találtak az érintett fájlokban.",
     "content_hu": "• **A támadás időpontja** Az IBUSZ informatikai rendszerét december 24-én érte külső támadás; az elkövetők jogosulatlanul fértek hozzá az utazási megrendelésekhez kapcsolódó adatokat is tartalmazó adatbázishoz.\n\n• **Az érintett adatok köre** A jelenlegi vizsgálat szerint egy kisebb ügyfélcsoport korábbi online befizetéseihez kapcsolódó e-mail-címek kerültek illetéktelen kézbe. Más személyes adatok eltulajdonítására egyelőre nem találtak bizonyítékot, az azonosított fájlokban pedig nem voltak bankkártyaszámok.\n\n• **A honlap és a helyreállítás** A vállalat elővigyázatosságból átmenetileg leállította weboldalát, informatikai szakemberei pedig az incidens feltárásán és a biztonságos működés helyreállításán dolgoznak.\n\n• **Figyelmeztetés az ügyfeleknek** Az IBUSZ azt javasolja, hogy az ügyfelek legyenek óvatosak az olyan megkeresésekkel, amelyek újabb befizetést kérnek, vagy visszatérítést és kártérítést ígérnek. Kétség esetén korábbról ismert, hivatalos elérhetőségen ellenőrizzék az üzenet valódiságát.",
-    "importance_score": 53.0,
+    "importance_score": 50.0,
     "top_rank": 30,
     "is_top_hero": false,
     "is_top_list": true
@@ -2913,7 +2913,7 @@
       "wiki": "Magyar Posta",
       "wiki_en": "Magyar Posta"
     },
-    "importance_score": 53.0,
+    "importance_score": 50.0,
     "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
@@ -3042,46 +3042,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_d51614519b",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-165999267-tozsde-technikai-elemzes-grafikon-arfolyam-eses-zuhanas-reszveny-reszv-877812.jpg",
-    "is_synthesized": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "Történelmi csúcson a Magyar Telekom, zsákolják a kvantumrészvényeket",
-        "link": "https://www.portfolio.hu/befektetes/20261229/tortenelmi-csucson-a-magyar-telekom-zsakoljak-a-kvantumreszvenyeket-886033"
-      },
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "Erősen kezdte a napot a magyar tőzsde",
-        "link": "https://www.portfolio.hu/befektetes/20261229/erosen-kezdte-a-napot-a-magyar-tozsde-886033"
-      },
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "40 ezer forint felett az OTP!",
-        "link": "https://www.portfolio.hu/befektetes/20261229/40-ezer-forint-felett-az-otp-886033"
-      },
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "Történelmi csúcson a Magyar Telekom",
-        "link": "https://www.portfolio.hu/befektetes/20261229/tortenelmi-csucson-a-magyar-telekom-886033"
-      }
-    ],
-    "published_at": 1798578060,
-    "title_hu": "Történelmi csúcson a Magyar Telekom, zsákolják a kvantumrészvényeket",
-    "lead_hu": "Eséssel indult a hét az amerikai tőzsdéken, kedd reggelre azonban javult a hangulat, miután Kuba egyelőre nem vágott vissza a hétfői amerikai légicsapásokra. A chiprészvények vezetésével emelkedtek re…",
-    "content_hu": "Eséssel indult a hét az amerikai tőzsdéken, kedd reggelre azonban javult a hangulat, miután Kuba egyelőre nem vágott vissza a hétfői amerikai légicsapásokra. A chiprészvények vezetésével emelkedtek reggel az ázsiai tőzsdék, Európában pedig enyhe emelkedéssel telik a kereskedés, a magyar tőzsde erősen teljesít, az OTP ismét 40 000 forint fölé emelkedett, a Telekom pedig november után először ért el új történelmi csúcsot.",
-    "importance_score": 48.0,
-    "top_rank": 34,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_df5770c4ed",
     "tags": [
       "kuba",
@@ -3132,7 +3092,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 48.0,
-    "top_rank": 35,
+    "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3172,7 +3132,7 @@
     "lead_hu": "A hatóságok is a helyszínre siettek. A balesetben két személygépjármű volt érintett.",
     "content_hu": "A hatóságok is a helyszínre siettek. A balesetben két személygépjármű volt érintett.",
     "importance_score": 45.0,
-    "top_rank": 36,
+    "top_rank": 35,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3216,6 +3176,46 @@
     "title_hu": "Kiemelt beruházás lett a Kőbánya-Kispest–Kecskemét vasútvonal fejlesztése",
     "lead_hu": "A kormány kiemelt beruházássá nyilvánította a Kőbánya-Kispest–Lajosmizse–Kecskemét vasútvonal fejlesztésének előkészítését és megvalósítását. A rendelet a Pest Megyei Kormányhivatalt jelöli ki több koordinációs és hatósági feladatra, és egyes településképi eljárásokat is mellőz.",
     "content_hu": "• **Kiemelt beruházás** A kedden közzétett kormányrendelet a vasútvonal fejlesztésének előkészítését és kivitelezését is kiemelt beruházássá minősíti.\n\n• **Hatósági feladatok** A koordinációt és több hatósági ügy intézését a Pest Megyei Kormányhivatalhoz rendelték; a beruházásnál az Országos Építészeti Tervtanács jár el.\n\n• **Településképi szabályok** A fejlesztéshez kapcsolódó építmények esetében nem kell településképi véleményezési és bejelentési eljárást lefolytatni, illetve szakmai konzultációt tartani. A rendelet bizonyos beépítési feltételeket is meghatároz, köztük nulla százalékos minimális zöldfelületet és a parkolóhelyek kialakításának mellőzését.\n\n• **Forráskeret** Vitézy Dávid júliusban arról számolt be, hogy a kormány 240 milliárd forint uniós forrást különített el a vonal fejlesztésére.",
+    "importance_score": 43.0,
+    "top_rank": 36,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_d51614519b",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-165999267-tozsde-technikai-elemzes-grafikon-arfolyam-eses-zuhanas-reszveny-reszv-877812.jpg",
+    "is_synthesized": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Történelmi csúcson a Magyar Telekom, zsákolják a kvantumrészvényeket",
+        "link": "https://www.portfolio.hu/befektetes/20261229/tortenelmi-csucson-a-magyar-telekom-zsakoljak-a-kvantumreszvenyeket-886033"
+      },
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Erősen kezdte a napot a magyar tőzsde",
+        "link": "https://www.portfolio.hu/befektetes/20261229/erosen-kezdte-a-napot-a-magyar-tozsde-886033"
+      },
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "40 ezer forint felett az OTP!",
+        "link": "https://www.portfolio.hu/befektetes/20261229/40-ezer-forint-felett-az-otp-886033"
+      },
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Történelmi csúcson a Magyar Telekom",
+        "link": "https://www.portfolio.hu/befektetes/20261229/tortenelmi-csucson-a-magyar-telekom-886033"
+      }
+    ],
+    "published_at": 1798578060,
+    "title_hu": "Történelmi csúcson a Magyar Telekom, zsákolják a kvantumrészvényeket",
+    "lead_hu": "Eséssel indult a hét az amerikai tőzsdéken, kedd reggelre azonban javult a hangulat, miután Kuba egyelőre nem vágott vissza a hétfői amerikai légicsapásokra. A chiprészvények vezetésével emelkedtek re…",
+    "content_hu": "Eséssel indult a hét az amerikai tőzsdéken, kedd reggelre azonban javult a hangulat, miután Kuba egyelőre nem vágott vissza a hétfői amerikai légicsapásokra. A chiprészvények vezetésével emelkedtek reggel az ázsiai tőzsdék, Európában pedig enyhe emelkedéssel telik a kereskedés, a magyar tőzsde erősen teljesít, az OTP ismét 40 000 forint fölé emelkedett, a Telekom pedig november után először ért el új történelmi csúcsot.",
     "importance_score": 43.0,
     "top_rank": 37,
     "is_top_hero": false,
@@ -5448,7 +5448,7 @@
       "wiki": "Várpalota",
       "wiki_en": "Várpalota"
     },
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
