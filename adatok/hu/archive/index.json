@@ -38505,17 +38505,16 @@
   },
   "group_8d5fa8d254": {
    "d": "2026-12-29",
-   "s": "enyhe-szerda-varhato-bekesben-es-a-jaszkunsagban-2026-12-29-17-00-00",
-   "t": 1798563600,
-   "h": "Enyhe szerda várható Békésben és a Jászkunságban",
+   "s": "enyhe-szeles-szerda-varhato-bekesben-es-a-jaszkunsagban-2026-12-30-04-35-00",
+   "t": 1798605300,
+   "h": "Enyhe, szeles szerda várható Békésben és a Jászkunságban",
    "c": "Általános",
    "g": [
     "idojaras",
-    "idojaras-elorejelzes",
     "bekes-varmegye",
-    "jasz-nagykun-szolnok"
+    "jasz-nagykun-szolnok-varmegye"
    ],
-   "n": 2
+   "n": 3
   },
   "group_2a6dcf4f48": {
    "d": "2026-12-29",
@@ -38589,17 +38588,17 @@
   },
   "group_c4dc534269": {
    "d": "2026-12-29",
-   "s": "esos-szeles-ido-varhato-az-ev-utolso-napjaiban-2026-12-29-18-00-00",
-   "t": 1798567200,
-   "h": "Esős, szeles idő várható az év utolsó napjaiban",
+   "s": "eso-es-eros-szel-kiserheti-a-szilvesztert-2026-12-30-05-00-53",
+   "t": 1798606853,
+   "h": "Eső és erős szél kísérheti a szilvesztert",
    "c": "Általános",
    "g": [
     "idojaras",
     "szilveszter",
     "csapadek",
-    "hidegfront"
+    "borsod"
    ],
-   "n": 2
+   "n": 4
   },
   "group_50901ed47a": {
    "d": "2026-12-29",
@@ -38726,6 +38725,20 @@
     "kozlekedes"
    ],
    "n": 3
+  },
+  "group_32ce5918ac": {
+   "d": "2026-12-30",
+   "s": "ket-f-16-os-utkozott-ossze-a-tucsoni-repuloteren-2026-12-30-04-18-01",
+   "t": 1798604281,
+   "h": "Két F-16-os ütközött össze a tucsoni repülőtéren",
+   "c": "Általános",
+   "g": [
+    "f-16",
+    "arizona",
+    "tucson",
+    "legibaleset"
+   ],
+   "n": 2
   }
  },
  "slugs": {
@@ -43122,6 +43135,9 @@
   "ujabb-budapesti-befekteteseket-tervez-a-dubaji-uzletember-2026-12-29-20-28-38": "group_2724284d2e",
   "tobb-szazmillio-forintos-tartozast-torleszt-a-kutyapart-2026-12-29-20-25-00": "group_adaf4b9531",
   "h5n1-virust-mutattak-ki-egy-mezoturi-pulykatelepen-2026-12-29-20-19-45": "group_f06fd4250e",
-  "kiemelt-beruhazas-lett-a-kobanya-kispest-kecskemet-vasutvonal-fejlesztese-2026-12-29-21-42-21": "group_007fee6d7a"
+  "kiemelt-beruhazas-lett-a-kobanya-kispest-kecskemet-vasutvonal-fejlesztese-2026-12-29-21-42-21": "group_007fee6d7a",
+  "eso-es-eros-szel-kiserheti-a-szilvesztert-2026-12-30-05-00-53": "group_c4dc534269",
+  "enyhe-szeles-szerda-varhato-bekesben-es-a-jaszkunsagban-2026-12-30-04-35-00": "group_8d5fa8d254",
+  "ket-f-16-os-utkozott-ossze-a-tucsoni-repuloteren-2026-12-30-04-18-01": "group_32ce5918ac"
  }
 }
