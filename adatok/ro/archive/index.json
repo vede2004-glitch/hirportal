@@ -60399,19 +60399,19 @@
   },
   "group_4526ae2acd": {
    "d": "2026-12-30",
-   "s": "romania-a-bevandorlok-es-a-kivandorlok-fontos-cel-es-kiindulo-orszaga-2026-12-30-11-56-33",
-   "t": 1798631793,
-   "h": "Románia a bevándorlók és a kivándorlók fontos cél- és kiinduló országa",
+   "s": "romania-egyszerre-celorszag-es-a-kivandorlas-kiindulopontja-2026-12-30-21-40-35",
+   "t": 1798666835,
+   "h": "Románia egyszerre célország és a kivándorlás kiindulópontja",
    "c": "Általános",
    "g": [
     "romania",
-    "migratie",
-    "imigratie",
+    "migracio",
     "diaspora",
-    "piata-muncii"
+    "bevandorlas",
+    "kivandorlas"
    ],
-   "n": 4,
-   "h_ro": "România, țară de destinație pentru imigranți și de plecare pentru emigranți"
+   "n": 5,
+   "h_ro": "România, țară de destinație pentru imigranți și punct de plecare pentru emigranți"
   },
   "group_0446153d11": {
    "d": "2026-12-30",
@@ -60840,18 +60840,19 @@
   },
   "group_ec5eff839c": {
    "d": "2026-12-30",
-   "s": "negy-halalos-aldozatot-kovetelt-a-buzios-kozeleben-tortent-hajobaleset-2026-12-30-17-12-35",
-   "t": 1798650755,
-   "h": "Négy halálos áldozatot követelt a Búzios közelében történt hajóbaleset",
-   "c": "Bulvár",
+   "s": "a-kisfiat-probalta-kimenteni-a-vizbol-a-buziosnal-meghalt-santos-kapus-2026-12-30-21-10-27",
+   "t": 1798665027,
+   "h": "A kisfiát próbálta kimenteni a vízből a Búziosnál meghalt Santos-kapus",
+   "c": "Általános",
    "g": [
+    "diogenes-vinicius",
     "santos",
-    "diogenes-vinicius-da-silva",
-    "brazil-foci",
-    "hajobaleset"
+    "buzios",
+    "hajobaleset",
+    "brazil-foci"
    ],
-   "n": 10,
-   "h_ro": "Patru persoane au murit în accidentul naval din apropiere de Búzios"
+   "n": 12,
+   "h_ro": "Portarul lui Santos a intrat în apă încercând să-și salveze fiul, în accidentul de la Búzios"
   },
   "group_1edb05fffd": {
    "d": "2026-12-30",
@@ -63154,6 +63155,66 @@
    ],
    "n": 2,
    "h_ro": "Inter a încheiat anul 2026 cu 102 de goluri"
+  },
+  "group_4f5fbee6e3": {
+   "d": "2026-12-30",
+   "s": "csaladi-gyulekezohelyek-kijelolesere-keri-a-tulceaiakat-a-katasztrofavedelem-2026-12-30-21-18-04",
+   "t": 1798665484,
+   "h": "Családi gyülekezőhelyek kijelölésére kéri a tulceaiakat a katasztrófavédelem",
+   "c": "Általános",
+   "g": [
+    "tulcea",
+    "katasztrofavedelem",
+    "droneveszely",
+    "csaladi-biztonsag"
+   ],
+   "n": 2,
+   "h_ro": "ISU Tulcea le recomandă familiilor să stabilească din timp locuri de întâlnire"
+  },
+  "group_dfab9189ce": {
+   "d": "2026-12-30",
+   "s": "forgokapukkal-ellenoriznek-a-jegyeket-a-bukaresti-villamosmegallokban-2026-12-30-22-04-25",
+   "t": 1798668265,
+   "h": "Forgókapukkal ellenőriznék a jegyeket a bukaresti villamosmegállókban",
+   "c": "Általános",
+   "g": [
+    "bukarest",
+    "stb",
+    "villamos",
+    "jegyellenorzes"
+   ],
+   "n": 2,
+   "h_ro": "STB ia în calcul turnicheți pentru controlul biletelor în stațiile de tramvai"
+  },
+  "group_df51d816c7": {
+   "d": "2026-12-30",
+   "s": "musetti-legyozte-djokovicsot-a-six-kings-slam-dontojeben-2026-12-30-21-31-52",
+   "t": 1798666312,
+   "h": "Musetti legyőzte Djokovicsot a Six Kings Slam döntőjében",
+   "c": "Általános",
+   "g": [
+    "lorenzo-musetti",
+    "novak-djokovic",
+    "six-kings-slam",
+    "tenisz"
+   ],
+   "n": 2,
+   "h_ro": "Musetti l-a învins pe Djokovic în finala Six Kings Slam"
+  },
+  "group_258b9516cc": {
+   "d": "2026-12-30",
+   "s": "a-gucci-ugyfeleirol-tett-kijelentesei-utan-esett-a-kering-arfolyama-2026-12-30-21-08-07",
+   "t": 1798664887,
+   "h": "A Gucci ügyfeleiről tett kijelentései után esett a Kering árfolyama",
+   "c": "Általános",
+   "g": [
+    "kering",
+    "gucci",
+    "luxusipar",
+    "reszvenypiac"
+   ],
+   "n": 2,
+   "h_ro": "Acțiunile Kering au scăzut după declarațiile despre clienții Gucci"
   }
  },
  "slugs": {
@@ -69346,6 +69407,12 @@
   "orosz-tamadasok-utan-aramszunet-sujtotta-kijev-nagy-reszet-2026-12-30-20-44-08": "group_d8f0984c18",
   "enyhe-ido-varhato-romaniaban-szilveszterkor-2026-12-30-20-34-52": "group_621cb93ee3",
   "ujevi-jelkepek-amelyekhez-szerencset-es-anyagi-biztonsagot-tarsitanak-2026-12-30-20-31-21": "group_a79def48a0",
-  "102-gollal-zarta-a-2026-os-evet-az-inter-2026-12-30-20-05-25": "group_a7abed237b"
+  "102-gollal-zarta-a-2026-os-evet-az-inter-2026-12-30-20-05-25": "group_a7abed237b",
+  "a-kisfiat-probalta-kimenteni-a-vizbol-a-buziosnal-meghalt-santos-kapus-2026-12-30-21-10-27": "group_ec5eff839c",
+  "romania-egyszerre-celorszag-es-a-kivandorlas-kiindulopontja-2026-12-30-21-40-35": "group_4526ae2acd",
+  "csaladi-gyulekezohelyek-kijelolesere-keri-a-tulceaiakat-a-katasztrofavedelem-2026-12-30-21-18-04": "group_4f5fbee6e3",
+  "forgokapukkal-ellenoriznek-a-jegyeket-a-bukaresti-villamosmegallokban-2026-12-30-22-04-25": "group_dfab9189ce",
+  "musetti-legyozte-djokovicsot-a-six-kings-slam-dontojeben-2026-12-30-21-31-52": "group_df51d816c7",
+  "a-gucci-ugyfeleirol-tett-kijelentesei-utan-esett-a-kering-arfolyama-2026-12-30-21-08-07": "group_258b9516cc"
  }
 }
