@@ -1528,7 +1528,7 @@
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 68.0,
+    "importance_score": 63.0,
     "top_rank": 19,
     "is_top_hero": false,
     "is_top_list": true
@@ -2558,55 +2558,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_64001a8bfe",
-    "tags": [
-      "franciaorszag",
-      "kibertamadas",
-      "kiberbiztonsag",
-      "sebstien-lecornu"
-    ],
-    "fingerprint": "a4f5d133c01c54dd7d604fff1a92e853",
-    "synth_links": [
-      "https://24.hu/kulfold/2026/12/30/franciaorszag-pelda-nelkuli-kibertamadasok/",
-      "https://hvg.hu/tudomany/20261230_franciaorszag-lecornu-hackertamadas",
-      "https://index.hu/kulfold/2026/12/30/sebastien-lecornu-franciorszag-kibertamadas-hackerek/"
-    ],
-    "category": "Politika",
-    "image": "https://s.24.hu/app/uploads/2026/12/sebastien-lecornu-e1798644369200-1024x577.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "HVG - Tudomány & Tech",
-        "title": "Francia kormányfő: óriási kibertámadási hullámot indítottak el Franciaország ellen",
-        "link": "https://hvg.hu/tudomany/20261230_franciaorszag-lecornu-hackertamadas"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Óriási kibertámadási hullámot indítottak el Franciaország ellen",
-        "link": "https://index.hu/kulfold/2026/12/30/sebastien-lecornu-franciorszag-kibertamadas-hackerek/"
-      },
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Francia miniszterelnök: példa nélküli kibertámadásokkal néz szembe Franciaország",
-        "link": "https://24.hu/kulfold/2026/12/30/franciaorszag-pelda-nelkuli-kibertamadasok/"
-      }
-    ],
-    "published_at": 1798651653,
-    "title_hu": "Kibertámadás érte a francia parlamenti oldalakat",
-    "lead_hu": "Sébastien Lecornu francia miniszterelnök példátlan méretű kibertámadási hullámról számolt be. A nemzetgyűlés és a parlamenti választások weboldalait támadás érte, a hatóságok pedig ideiglenesen elérhetetlenné tették az érintett felületeket.",
-    "content_hu": "• **A támadás időpontja és célpontjai** A kiberbiztonsági ügynökség kedden, nem sokkal éjfél előtt észlelte a nemzetgyűlés és a parlamenti választások honlapját érintő támadást.\n\n• **A weboldalak állapota** A hatóságok lekapcsolták az érintett oldalakat; a támadók azok megjelenését is módosították.\n\n• **Vizsgálat indult** A párizsi ügyészség jogosulatlan hozzáférés, adatmanipuláció és állami adatfeldolgozó rendszer működésének megzavarása miatt nyomoz.\n\n• **Bizalmas adatok helyzete** Egyelőre nem közölték, hogy a támadók hozzáfértek-e érzékeny információkhoz.\n\n• **Franciaország válasza** Lecornu szerint a mesterséges intelligencia ipari léptékűvé teszi a kibertámadásokat, ezért átmeneti digitális szolgáltatáskiesésekre is sor kerülhet a nagyobb károk megelőzésére. A kormány 130 millió eurót szán a támadások automatikus felismerésére és a biztonsági hiányosságok javítására.",
-    "kep_kereses": {
-      "wiki": "Sébastien Lecornu",
-      "wiki_en": "Sébastien Lecornu"
-    },
-    "importance_score": 45.0,
-    "top_rank": 37,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_8e099d036d",
     "tags": [
       "tugan-szohijev",
@@ -2652,7 +2603,7 @@
       "wiki_en": "Vienna Philharmonic"
     },
     "importance_score": 43.0,
-    "top_rank": 38,
+    "top_rank": 37,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2702,7 +2653,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 43.0,
-    "top_rank": 39,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2757,7 +2708,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 40,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2812,7 +2763,7 @@
       "wiki_en": "Siófok"
     },
     "importance_score": 43.0,
-    "top_rank": 41,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2863,7 +2814,7 @@
     "lead_hu": "A Google közlése szerint december 24-én és 25-én illetéktelenek fértek hozzá egy belső felhőrendszerhez, és megszerezték a Gemini 4 Hydrogen, valamint a Gemini 4 Carbon kódjának másolatát. A vállalat nem talált bizonyítékot arra, hogy a támadók módosították volna a modelleket, ügyféladatokat értek volna el, vagy belső munkatárs segítette volna őket.",
     "content_hu": "• **December 24-én és 25-én történt a behatolás.** A támadók a Gemini 4 Hydrogen és a Gemini 4 Carbon kódját futtató belső, felhőalapú tesztkörnyezethez fértek hozzá.\n\n• **Alkalmazotti hozzáférési adatokhoz kapcsolódó sérülékenységet használtak ki.** A Google nem közölte, pontosan milyen adatok kompromittálódtak, illetve mekkora mennyiségű kódot másoltak le.\n\n• **A támadást automatizált rendszer hajtotta végre.** A Google tájékoztatása szerint nincs bizonyíték arra, hogy a modelleket megváltoztatták, belső munkatárs közreműködött, ügyféladatokhoz vagy még fejlesztés alatt álló modellekhez fértek hozzá.\n\n• **A megszerzett adatok között nem voltak a modellek betanításakor létrejött paraméterek.** A vállalat szerint az incidens modellkódokat és üzleti titoknak számító információkat érintett; az eltulajdonított adatok pontos köre nem ismert.\n\n• **A két modell eltérő feladatokra készült.** A Hydrogen gyors ügynöki műveletekre optimalizált rendszer, a Carbon pedig összetettebb problémák megoldására, kódgenerálásra és kiberbiztonsági feladatokra szolgál.\n\n• **A Google bűnüldöző szervekkel vizsgálja az esetet.** A cég a támadás körülményeinek és az elkövetők kilétének feltárásán dolgozik.",
     "importance_score": 43.0,
-    "top_rank": 42,
+    "top_rank": 41,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2918,7 +2869,7 @@
       "wiki_en": ""
     },
     "importance_score": 43.0,
-    "top_rank": 43,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2973,7 +2924,7 @@
       "wiki_en": "Christian Democratic People's Party (Hungary)"
     },
     "importance_score": 40.0,
-    "top_rank": 44,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3029,6 +2980,55 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
+    "top_rank": 44,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_64001a8bfe",
+    "tags": [
+      "franciaorszag",
+      "kibertamadas",
+      "kiberbiztonsag",
+      "sebstien-lecornu"
+    ],
+    "fingerprint": "a4f5d133c01c54dd7d604fff1a92e853",
+    "synth_links": [
+      "https://24.hu/kulfold/2026/12/30/franciaorszag-pelda-nelkuli-kibertamadasok/",
+      "https://hvg.hu/tudomany/20261230_franciaorszag-lecornu-hackertamadas",
+      "https://index.hu/kulfold/2026/12/30/sebastien-lecornu-franciorszag-kibertamadas-hackerek/"
+    ],
+    "category": "Politika",
+    "image": "https://s.24.hu/app/uploads/2026/12/sebastien-lecornu-e1798644369200-1024x577.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "HVG - Tudomány & Tech",
+        "title": "Francia kormányfő: óriási kibertámadási hullámot indítottak el Franciaország ellen",
+        "link": "https://hvg.hu/tudomany/20261230_franciaorszag-lecornu-hackertamadas"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Óriási kibertámadási hullámot indítottak el Franciaország ellen",
+        "link": "https://index.hu/kulfold/2026/12/30/sebastien-lecornu-franciorszag-kibertamadas-hackerek/"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Francia miniszterelnök: példa nélküli kibertámadásokkal néz szembe Franciaország",
+        "link": "https://24.hu/kulfold/2026/12/30/franciaorszag-pelda-nelkuli-kibertamadasok/"
+      }
+    ],
+    "published_at": 1798651653,
+    "title_hu": "Kibertámadás érte a francia parlamenti oldalakat",
+    "lead_hu": "Sébastien Lecornu francia miniszterelnök példátlan méretű kibertámadási hullámról számolt be. A nemzetgyűlés és a parlamenti választások weboldalait támadás érte, a hatóságok pedig ideiglenesen elérhetetlenné tették az érintett felületeket.",
+    "content_hu": "• **A támadás időpontja és célpontjai** A kiberbiztonsági ügynökség kedden, nem sokkal éjfél előtt észlelte a nemzetgyűlés és a parlamenti választások honlapját érintő támadást.\n\n• **A weboldalak állapota** A hatóságok lekapcsolták az érintett oldalakat; a támadók azok megjelenését is módosították.\n\n• **Vizsgálat indult** A párizsi ügyészség jogosulatlan hozzáférés, adatmanipuláció és állami adatfeldolgozó rendszer működésének megzavarása miatt nyomoz.\n\n• **Bizalmas adatok helyzete** Egyelőre nem közölték, hogy a támadók hozzáfértek-e érzékeny információkhoz.\n\n• **Franciaország válasza** Lecornu szerint a mesterséges intelligencia ipari léptékűvé teszi a kibertámadásokat, ezért átmeneti digitális szolgáltatáskiesésekre is sor kerülhet a nagyobb károk megelőzésére. A kormány 130 millió eurót szán a támadások automatikus felismerésére és a biztonsági hiányosságok javítására.",
+    "kep_kereses": {
+      "wiki": "Sébastien Lecornu",
+      "wiki_en": "Sébastien Lecornu"
+    },
+    "importance_score": 38.0,
     "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
@@ -3179,55 +3179,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_194d5d4d40",
-    "tags": [
-      "magyar-peter",
-      "tisza-part",
-      "ausztria",
-      "sieles"
-    ],
-    "fingerprint": "eed289983b25e7732d28df7e71a1f777",
-    "synth_links": [
-      "https://hang.hu/kulfold/magyar-peter-kikuldtek-a-propagandistakat-abba-az-osztrak-faluba-ahol-sielek-195044",
-      "https://hirtv.origo.hu/ahirtvhirei/2026/12/magyar-peter-sieles-ausztria-csaladi-vakacio",
-      "https://nlc.hu/ezvan/20261230/meglepo-tarsasagban-fotoztak-le-magyar-petert/xw39nmn"
-    ],
-    "category": "Politika",
-    "image": "",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Magyar Hang",
-        "title": "Magyar Péter: kiküldték a propagandistákat abba az osztrák faluba, ahol síelek",
-        "link": "https://hang.hu/kulfold/magyar-peter-kikuldtek-a-propagandistakat-abba-az-osztrak-faluba-ahol-sielek-195044"
-      },
-      {
-        "source": "Hír TV",
-        "title": "Családi vakáció vagy kötetlen frakcióülés? – Magyar Péter síútjának helyszínéről jelentkezett a Hír TV",
-        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/magyar-peter-sieles-ausztria-csaladi-vakacio"
-      },
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "Nem akárkik társaságában pihen Magyar Péter - fotó",
-        "link": "https://nlc.hu/ezvan/20261230/meglepo-tarsasagban-fotoztak-le-magyar-petert/xw39nmn"
-      }
-    ],
-    "published_at": 1798640640,
-    "title_hu": "Magyar Péter ausztriai síútjáról számolt be a Hír TV",
-    "lead_hu": "Magyar Péter december végén két fiával utazott Ausztriába síelni, ahol a beszámolók szerint Tisza-párti politikusok is csatlakoztak hozzá. Az útról a Hír TV is tudósított; Magyar Péter azt állította, hogy a stáb tagjai a szálláshelyek környékén keresték őket.",
-    "content_hu": "• **Az ausztriai út** Magyar Péter december 27-én indult síelni két fiával, és a közösségi oldalán jelezte, hogy tervei szerint január 2-án tér haza.\n\n• **A társaság** Forsthoffer Ágnes és Radnai Márk is együtt síelt Magyar Péterrel; a Hír TV beszámolója szerint több Tisza-frakciós képviselő is feltűnt a helyszínen.\n\n• **A Hír TV tudósítása** A csatorna munkatársai az ausztriai síút helyszínéről jelentkeztek. Magyar Péter azt írta, hogy a stáb tagjai hoteleknél és hüttéknél érdeklődtek utánuk, és zaklatták a vendéglátókat.\n\n• **A költségek** A Hír TV közlése szerint Magyar Péter azt mondta, hogy az utazást nem közpénzből finanszírozta.\n\n• **A közösségi bejegyzések** Magyar Péter képeket és videókat is megosztott a pihenéséről, köztük egy fotót Forsthoffer Ágnes két kutyájával.",
-    "kep_kereses": {
-      "wiki": "Magyar Péter (politikus)",
-      "wiki_en": "Péter Magyar"
-    },
-    "importance_score": 38.0,
-    "top_rank": 49,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_0833936794",
     "tags": [
       "skandinav-lotto",
@@ -3266,7 +3217,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 50,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3309,7 +3260,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 51,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3352,7 +3303,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 52,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3396,7 +3347,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 53,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3440,7 +3391,7 @@
       "wiki_en": "Győri Audi ETO KC"
     },
     "importance_score": 35.0,
-    "top_rank": 54,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3483,7 +3434,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3526,7 +3477,7 @@
       "wiki_en": "Hungarian State Railways"
     },
     "importance_score": 35.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3569,7 +3520,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 57,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3612,7 +3563,7 @@
       "wiki_en": "Fidesz"
     },
     "importance_score": 35.0,
-    "top_rank": 58,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3655,7 +3606,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 59,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3700,7 +3651,7 @@
     "lead_hu": "A kormány kiemelt beruházássá nyilvánította a Kőbánya-Kispest–Lajosmizse–Kecskemét vasútvonal fejlesztésének előkészítését és megvalósítását. A rendelet a Pest Megyei Kormányhivatalt jelöli ki több koordinációs és hatósági feladatra, és egyes településképi eljárásokat is mellőz.",
     "content_hu": "• **Kiemelt beruházás** A kedden közzétett kormányrendelet a vasútvonal fejlesztésének előkészítését és kivitelezését is kiemelt beruházássá minősíti.\n\n• **Hatósági feladatok** A koordinációt és több hatósági ügy intézését a Pest Megyei Kormányhivatalhoz rendelték; a beruházásnál az Országos Építészeti Tervtanács jár el.\n\n• **Településképi szabályok** A fejlesztéshez kapcsolódó építmények esetében nem kell településképi véleményezési és bejelentési eljárást lefolytatni, illetve szakmai konzultációt tartani. A rendelet bizonyos beépítési feltételeket is meghatároz, köztük nulla százalékos minimális zöldfelületet és a parkolóhelyek kialakításának mellőzését.\n\n• **Forráskeret** Vitézy Dávid júliusban arról számolt be, hogy a kormány 240 milliárd forint uniós forrást különített el a vonal fejlesztésére.",
     "importance_score": 35.0,
-    "top_rank": 60,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3743,7 +3694,7 @@
       "wiki_en": "Democratic Alliance of Hungarians in Romania"
     },
     "importance_score": 33.0,
-    "top_rank": 61,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3786,7 +3737,7 @@
       "wiki_en": "Government of Hungary"
     },
     "importance_score": 33.0,
-    "top_rank": 62,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3816,7 +3767,7 @@
     "lead_hu": "Mi történik majd, ha a lap egyik újságírója a kormányhivatal működésében talál valami disznóságot?",
     "content_hu": "Mi történik majd, ha a lap egyik újságírója a kormányhivatal működésében talál valami disznóságot?",
     "importance_score": 33.0,
-    "top_rank": 63,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3860,7 +3811,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 64,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3903,7 +3854,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 65,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3944,6 +3895,55 @@
     "kep_kereses": {
       "wiki": "",
       "wiki_en": ""
+    },
+    "importance_score": 33.0,
+    "top_rank": 65,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_194d5d4d40",
+    "tags": [
+      "magyar-peter",
+      "tisza-part",
+      "ausztria",
+      "sieles"
+    ],
+    "fingerprint": "eed289983b25e7732d28df7e71a1f777",
+    "synth_links": [
+      "https://hang.hu/kulfold/magyar-peter-kikuldtek-a-propagandistakat-abba-az-osztrak-faluba-ahol-sielek-195044",
+      "https://hirtv.origo.hu/ahirtvhirei/2026/12/magyar-peter-sieles-ausztria-csaladi-vakacio",
+      "https://nlc.hu/ezvan/20261230/meglepo-tarsasagban-fotoztak-le-magyar-petert/xw39nmn"
+    ],
+    "category": "Politika",
+    "image": "",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Magyar Hang",
+        "title": "Magyar Péter: kiküldték a propagandistákat abba az osztrák faluba, ahol síelek",
+        "link": "https://hang.hu/kulfold/magyar-peter-kikuldtek-a-propagandistakat-abba-az-osztrak-faluba-ahol-sielek-195044"
+      },
+      {
+        "source": "Hír TV",
+        "title": "Családi vakáció vagy kötetlen frakcióülés? – Magyar Péter síútjának helyszínéről jelentkezett a Hír TV",
+        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/magyar-peter-sieles-ausztria-csaladi-vakacio"
+      },
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Nem akárkik társaságában pihen Magyar Péter - fotó",
+        "link": "https://nlc.hu/ezvan/20261230/meglepo-tarsasagban-fotoztak-le-magyar-petert/xw39nmn"
+      }
+    ],
+    "published_at": 1798640640,
+    "title_hu": "Magyar Péter ausztriai síútjáról számolt be a Hír TV",
+    "lead_hu": "Magyar Péter december végén két fiával utazott Ausztriába síelni, ahol a beszámolók szerint Tisza-párti politikusok is csatlakoztak hozzá. Az útról a Hír TV is tudósított; Magyar Péter azt állította, hogy a stáb tagjai a szálláshelyek környékén keresték őket.",
+    "content_hu": "• **Az ausztriai út** Magyar Péter december 27-én indult síelni két fiával, és a közösségi oldalán jelezte, hogy tervei szerint január 2-án tér haza.\n\n• **A társaság** Forsthoffer Ágnes és Radnai Márk is együtt síelt Magyar Péterrel; a Hír TV beszámolója szerint több Tisza-frakciós képviselő is feltűnt a helyszínen.\n\n• **A Hír TV tudósítása** A csatorna munkatársai az ausztriai síút helyszínéről jelentkeztek. Magyar Péter azt írta, hogy a stáb tagjai hoteleknél és hüttéknél érdeklődtek utánuk, és zaklatták a vendéglátókat.\n\n• **A költségek** A Hír TV közlése szerint Magyar Péter azt mondta, hogy az utazást nem közpénzből finanszírozta.\n\n• **A közösségi bejegyzések** Magyar Péter képeket és videókat is megosztott a pihenéséről, köztük egy fotót Forsthoffer Ágnes két kutyájával.",
+    "kep_kereses": {
+      "wiki": "Magyar Péter (politikus)",
+      "wiki_en": "Péter Magyar"
     },
     "importance_score": 33.0,
     "top_rank": 66,
@@ -6521,7 +6521,7 @@
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
@@ -7075,6 +7075,56 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_c03fa9aa9d",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://galeria.index.hu/kulfold/2026/12/30/kulonleges_karacsony_utani_csemeget_kaptak_az_elefantok/",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Karácsony után is folytatódik a lakoma, ilyen meglepetést még nem kaptak az elefántok",
+        "link": "https://index.hu/mindekozben/poszt/2026/12/30/karacsony-utan-is-folytatodik-a-lakoma-ilyen-meglepetest-meg-nem-kaptak-az-elefantok/"
+      }
+    ],
+    "published_at": 1798662133,
+    "title_hu": "Karácsony után is folytatódik a lakoma, ilyen meglepetést még nem kaptak az elefántok",
+    "lead_hu": "",
+    "content_hu": "",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_7c1ad1639b",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.vg.hu/2026/12/8-0CSHL6DxMScq17_384o0yHoZTmFoFsMaehAljqkOQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzMwL2RmYmYyZDFmNDIzNzE2YTQxYmYxNDViNDdkMGU1YWJkYTQzNmVjYzIxZjNlZjY4ZmYzYjUzNGQ4ZmI1ZjgwMTM.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Világgazdaság",
+        "title": "Január 1-jén váltás jön az Európai Unió Tanácsának élén: öt nagy célt neveztek meg – a legutóbbi magyar elnökség Orbán Viktor erőfeszítései miatt is emlékezetes",
+        "link": "https://www.vg.hu/kozelet/2026/12/litvan-europai-unio-tanacsa-elnokseg-vedelem-energia?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798662014,
+    "title_hu": "Január 1-jén váltás jön az Európai Unió Tanácsának élén: öt nagy célt neveztek meg – a legutóbbi magyar elnökség Orbán Viktor erőfeszítései miatt is emlékezetes",
+    "lead_hu": "Litvánia veszi át az uniós soros tanácsi elnökséget: öt fontos területen alakítaná Európa jövőjét....",
+    "content_hu": "Litvánia veszi át az uniós soros tanácsi elnökséget: öt fontos területen alakítaná Európa jövőjét.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_8ad2b38cfa",
     "tags": [
       "altalanos"
@@ -7200,6 +7250,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_c3fa83a2f1",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.kisalfold.hu/2026/12/kiqJWDTQroZe6tVOl_xSNWAFcLfvQ0FycIragfI_nEw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1raXNhbGZvbGQvaW1hZ2VzLzIwMjYvMTIvMjkvOGE5MDcxOTljOGQwM2NlOWRmMjgzYTA4ZmEyYjMxMmQ4ZDVhZWY1OTgzMmEyNTA0MWU1NDgzY2MyMWZkOThjOA.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Kisalföld (Győr)",
+        "title": "Marika néni születésnapját ünnepelték a mosonudvariak, 90 éves lett",
+        "link": "https://www.kisalfold.hu/helyi-kozelet/2026/12/marika-neni-szuletesnap-mosonudvar-unnep-koszontes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798661156,
+    "title_hu": "Marika néni születésnapját ünnepelték a mosonudvariak, 90 éves lett",
+    "lead_hu": "Kerek születésnapot ünnepelt a közelmúltban Vincze Mihályné Marika néni Mosonudvaron. 90 éves lett....",
+    "content_hu": "Kerek születésnapot ünnepelt a közelmúltban Vincze Mihályné Marika néni Mosonudvaron. 90 éves lett.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_a5512ffbcf",
     "tags": [
       "altalanos"
@@ -7319,6 +7394,31 @@
     "title_hu": "Gyilkosság karácsonykor: egy nő és három gyermek vesztette életét",
     "lead_hu": "Az ügyben jelenleg nyomozás folyik.",
     "content_hu": "Az ügyben jelenleg nyomozás folyik.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_92e97bb8df",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.szoljon.hu/2026/12/FFLbB8Ho-gphDYoWCBGKQmcQNob584JDXruFyfPcwz8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zem9sam9uL2ltYWdlcy8yMDI2LzEyLzI5L2NlYjVmNmM5ZTRkNDgyNWVkM2M4MmM5Mzk1ZTRlODE3OWYwODVjOGU0ZDY4NTUxZDU1NTA1MjYxMDEyNzJjNTc.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "SZOLJON (Szolnok)",
+        "title": "A fodrásztól a gyártulajdonosig sokan megérzik a változásokat 2027-ben",
+        "link": "https://www.szoljon.hu/hazai-gazdasag/2026/12/adovaltozasok-kata-atalanyado-cegauto-epitmenyado?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798660800,
+    "title_hu": "A fodrásztól a gyártulajdonosig sokan megérzik a változásokat 2027-ben",
+    "lead_hu": "A kisvállalkozóktól a nagyvállalatokig sokan számolhatnak növekvő terhekkel....",
+    "content_hu": "A kisvállalkozóktól a nagyvállalatokig sokan számolhatnak növekvő terhekkel.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -24994,131 +25094,6 @@
     "title_hu": "Kiderült, amit az EU nem akart: ömlik be az orosz gáz Magyarország egyetlen gázvezetén, Musk segítséget nyújt a paski atomerőmű miatt – a legolvasottabb külföldi hírek 2026-ban",
     "lead_hu": "",
     "content_hu": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_bb057f540f",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://vadhajtasok.b-cdn.net/photos/shares/takacs-1782199610.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Vadhajtások",
-        "title": "Takács Péter a Tótth testvérekről: Az egyik Norvégiából távvezérli az egészségügyet, a másik letarolja a szélerőműtendert?",
-        "link": "https://www.vadhajtasok.hu/2026/12/29/takacs-peter-a-totth-testverekrol-az-egyik-norvegiabol-tavvezerli-az-egeszsegugyet-a-masik-letarolja-a-szeleromutendert"
-      }
-    ],
-    "published_at": 1798576214,
-    "title_hu": "Takács Péter a Tótth testvérekről: Az egyik Norvégiából távvezérli az egészségügyet, a másik letarolja a szélerőműtendert?",
-    "lead_hu": "Újabb éles bírálatot fogalmazott meg Takács Péter a Tisza-kormány egykori és jelenlegi vezető tisztségviselőivel szemben.",
-    "content_hu": "Újabb éles bírálatot fogalmazott meg Takács Péter a Tisza-kormány egykori és jelenlegi vezető tisztségviselőivel szemben.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_a1fb81b666",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Vasút és fürdő a friss kormányrendeletekben: több beruházásról is döntöttek",
-        "link": "https://index.hu/belfold/2026/12/29/kormanyrendelet-magyar-kozlony-beruhazas-vasut-barlangfurdo/"
-      }
-    ],
-    "published_at": 1798576200,
-    "title_hu": "Vasút és fürdő a friss kormányrendeletekben: több beruházásról is döntöttek",
-    "lead_hu": "A Magyar Közlönyből válogattunk.",
-    "content_hu": "A Magyar Közlönyből válogattunk.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_2724284d2e",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.vg.hu/2026/12/zj-K-fPrkveXlpbI-em0sUGkaIfNdCRNL2dawcdzSh0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzI5LzIwMzNlZDYyNDY0ZDE1ZTM5Yzg1N2JiZDMyZWVkZTIyZjIxOTY3NTE2MDU5YTE2NjI4NmI5MWMxZmZhNmRmYmY.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Világgazdaság",
-        "title": "Megszólalt Dubaj egyik leggazdagabb üzletembere: újabb beruházásokat tervez Budapesten, Magyar Péterrel is személyesen tárgyalna",
-        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/dubaji-milliardos-al-habtoor-befektetesek-magyarorszag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798576118,
-    "title_hu": "Megszólalt Dubaj egyik leggazdagabb üzletembere: újabb beruházásokat tervez Budapesten, Magyar Péterrel is személyesen tárgyalna",
-    "lead_hu": "Magyarországi terveiről beszélt Khalaf Ahmad Al Habtoor.",
-    "content_hu": "Magyarországi terveiről beszélt Khalaf Ahmad Al Habtoor.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_247ef5eb0a",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261228/1798467233-temp-62e171j1ujjsdifhlnb_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "A bicikli megmentette a szegénységtől, aztán a látnoka lett",
-        "link": "https://telex.hu/sport/2026/12/29/meghalt-ernesto-colnago-kerekparepito"
-      }
-    ],
-    "published_at": 1798576069,
-    "title_hu": "A bicikli megmentette a szegénységtől, aztán a látnoka lett",
-    "lead_hu": "Ernesto Colnago 94 évesen halt meg, de az öröksége tapintható a kerékpársportban. Magára mindig szerelőként tekintett, miközben nagy újító is volt. A tárcsaféket, a karbonvázat is neki köszönhetjük, d…",
-    "content_hu": "Ernesto Colnago 94 évesen halt meg, de az öröksége tapintható a kerékpársportban. Magára mindig szerelőként tekintett, miközben nagy újító is volt. A tárcsaféket, a karbonvázat is neki köszönhetjük, de az acélvázaiért is sokan rajonganak.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_adaf4b9531",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://kep.index.hu/1/0/7314/73148/731480/73148033_5387833_e6842b1757d698062ac72f284eb0df16_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Nagy bajban a Magyar Kétfarkú Kutya Párt: még mindig több százmillió forinttal tartoznak az államnak",
-        "link": "https://index.hu/belfold/2026/12/29/magyar-ketfarku-kutya-part-tartozas-kampanyfinanszirozas-toth-benedek-csanad/"
-      }
-    ],
-    "published_at": 1798575900,
-    "title_hu": "Nagy bajban a Magyar Kétfarkú Kutya Párt: még mindig több százmillió forinttal tartoznak az államnak",
-    "lead_hu": "A tartozás egyelőre nem jogerős, mivel a párt megtámadta az Államkincstár határozatát.",
-    "content_hu": "A tartozás egyelőre nem jogerős, mivel a párt megtámadta az Államkincstár határozatát.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
