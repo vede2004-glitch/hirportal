@@ -101,11 +101,6 @@
     "title_hu": "Kilencéves kislány halt meg egy zalaszentbalázsi lövöldözésben",
     "lead_hu": "December 30-án este egy 56 éves férfi sörétes fegyverrel halálosan megsebesített egy kilencéves kislányt Zalaszentbalázson. A rendőrök elfogták a férfit, az eset előzményeit és körülményeit vizsgálják.",
     "content_hu": "• **A lövés körülményei:** December 30-án este a férfi átment a szomszédjához, ahol figyelmeztetés nélkül rálőtt az ott tartózkodó gyermekre. A kislány a gyors orvosi segítség ellenére a helyszínen meghalt.\n\n• **A feltételezett elkövető:** A rendőrök a helyszínen elfogták az 56 éves férfit. A korábbi összefoglaló szerint engedély nélkül tartotta a sörétes fegyvert.\n\n• **A lövöldözést megelőző bejelentés:** A férfi az előző napon feltehetően rasszista és fenyegető tartalmú üzeneteket tett közzé a közösségi médiában. A gyermek egyik rokona emiatt rendőrségi bejelentést tett. A rendőrök szerda délután megpróbálták előállítani a férfit, de nem találták otthon.\n\n• **Hatósági intézkedések:** Több rendőri egység érkezett a településre, a helyszínen pedig a Zala megyei rendőrfőkapitány-helyettes is megjelent. Magyar Péter miniszterelnök részvétét fejezte ki a családnak, nyugalomra intett, és folyamatos tájékoztatást kért a rendőrségtől. A belügyminiszter kapcsolatban állt a helyszínen tartózkodó rendőri vezetővel.",
-    "kep_kereses": {
-      "wiki": "Zalaszentbalázs",
-      "wiki_en": "",
-      "probak": 2
-    },
     "importance_score": 135.0,
     "top_rank": 1,
     "is_top_hero": true,
@@ -1884,7 +1879,7 @@
       "wiki": "Kelebia",
       "wiki_en": "Kelebia"
     },
-    "importance_score": 63.0,
+    "importance_score": 60.0,
     "top_rank": 23,
     "is_top_hero": false,
     "is_top_list": true
@@ -2229,61 +2224,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_891f2cc53b",
-    "tags": [
-      "villamos-energia",
-      "aramszamla",
-      "kisvallalkozas",
-      "rezsivedelem"
-    ],
-    "fingerprint": "7e4b340c49474951a7d76491bbfe8edc",
-    "synth_links": [
-      "https://magyarnemzet.hu/gazdasag/2026/12/megjelent-a-rendelet-januari-villanyszamlak-alapdij-kompenzacio-csapda-2027?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.heol.hu/helyi-kozelet/2026/12/rendszerhasznalati-dij-valtozas-mvm-villamosenergia?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.nool.hu/helyi-kozelet/2026/12/rendszerhasznalati-dij-villamosenergia-szamla-mvm?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.vadhajtasok.hu/2026/12/30/januartol-valtozik-a-villanyszamla-a-kisvallalkozasok-jarnak-rosszul-az-uj-szabalyokkal"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.heol.hu/2026/12/HDZipHiwM69LTLvmQgLnEi4h-xStOfX6sY-lAbbtfKI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzA5LzUyNmY0ZTVlMWJmMzE2OWFmNWM4NTdmNDgyYTBjYzJlNDQzNWQzNTljZjBlNzJmYzk5YWY5ZmU4OTYwNmIwZDI.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "HEOL (Heves)",
-        "title": "Januártól új szabályok jönnek az áramszámláknál, erre nem árt odafigyelni!",
-        "link": "https://www.heol.hu/helyi-kozelet/2026/12/rendszerhasznalati-dij-valtozas-mvm-villamosenergia?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "NOOL (Nógrád)",
-        "title": "Fontos hír az MVM-től, januártól átalakul a villanyszámla: drágul az alapdíj, de így alakul a végösszeg",
-        "link": "https://www.nool.hu/helyi-kozelet/2026/12/rendszerhasznalati-dij-villamosenergia-szamla-mvm?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "Januártól változik a villanyszámla, a kisvállalkozások járnak rosszul az új szabályokkal",
-        "link": "https://www.vadhajtasok.hu/2026/12/30/januartol-valtozik-a-villanyszamla-a-kisvallalkozasok-jarnak-rosszul-az-uj-szabalyokkal"
-      },
-      {
-        "source": "Magyar Nemzet",
-        "title": "Itt a rejtett csavar, megjelent a rendelet a januári villanyszámlákról",
-        "link": "https://magyarnemzet.hu/gazdasag/2026/12/megjelent-a-rendelet-januari-villanyszamlak-alapdij-kompenzacio-csapda-2027?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798658442,
-    "title_hu": "Változik a villanyszámla: a kisvállalkozásoknál nőhetnek a költségek",
-    "lead_hu": "2027. január 1-jétől emelkedik a villamosenergia havi elosztói alapdíja, miközben csökkennek a fogyasztással arányos díjak. A lakossági ügyfelek kompenzációt kapnak az alapdíj növekedésére, az egyetemes szolgáltatásban maradó kisvállalkozásoknál viszont a megtakarításnál nagyobb lehet a többletkiadás.",
-    "content_hu": "• **2027. január 1-jétől** módosulnak a villamosenergia-díjak: az A1 és A2 tarifák havi bruttó elosztói alapdíja 153,04 forintról 1521,46 forintra emelkedik, a fogyasztással arányos díjak pedig mérséklődnek.\n\n• **A lakossági ügyfelek alapdíját kompenzálják**, ezért az emelés önmagában nem növeli a fizetendő összeget. A kilowattóránkénti bruttó lakossági végfelhasználói ár valamennyi tarifában változatlan marad.\n\n• **A kisvállalkozásoknál a díjcsökkenés nem feltétlenül ellensúlyozza az alapdíj emelkedését.** Az A1-es tarifán, az MVM Émász területén a kedvezményes, évi 4606 kilowattórás sávban 60,73 forintról 58,10 forintra csökken az egységár. A nem lakossági ügyfelek nem kapják meg az alapdíj-kompenzációt, így éves szinten 16 421 forinttal magasabb alapdíjjal számolhatnak.\n\n• **A kedvezményes sáv teljes kihasználása mellett is nőhet a kisvállalkozások éves számlája.** Az alacsonyabb egységár legfeljebb 12 138 forintos éves megtakarítást jelenthet, így a teljes keretet felhasználóknál is több mint négyezer forint lehet a többlet. Alacsonyabb fogyasztás esetén a növekedés elérheti a 10–16 ezer forintot; a sáv felett az energiadíj a lakossági piaci árhoz igazodik.\n\n• **A háztartási napelemes rendszerek tulajdonosainak egy része magasabb átvételi árat kaphat** a hálózatba visszatáplált áramért. Ez bizonyos elszámolási módoknál az energiadíj emelkedésével függ össze.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 55.0,
-    "top_rank": 29,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_df5770c4ed",
     "tags": [
       "kuba",
@@ -2341,7 +2281,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 55.0,
-    "top_rank": 30,
+    "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2396,7 +2336,7 @@
       "wiki_en": "Anita Görbicz"
     },
     "importance_score": 53.0,
-    "top_rank": 31,
+    "top_rank": 30,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2451,7 +2391,7 @@
       "wiki_en": "Anita Görbicz"
     },
     "importance_score": 53.0,
-    "top_rank": 32,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2508,7 +2448,7 @@
     "lead_hu": "A várólista-csökkentési program felülvizsgálatakor húszezer, legalább fél éve ortopédiai műtétre váró beteget kerestek meg. Négyezer embernél kiderült, hogy nem kérik a műtétet, már átestek rajta, vagy egészségi állapotuk miatt egyelőre nem operálhatók.",
     "content_hu": "• **Húszezer beteget értek el:** a nyilvántartás alapján legalább hat hónapja ortopédiai műtétre várakozó pácienseket telefonon keresték meg.\n\n• **Négyezer beteg lekerülhet a listáról:** egy részük nem kívánja a beavatkozást, másokat időközben másik kórházban vagy magánintézményben megoperáltak, illetve vannak, akiknél egy másik betegség akadályozza a műtétet.\n\n• **A program több területet érint:** a várólisták ellenőrzése mellett eszközbeszerzést, a dolgozók anyagi ösztönzését és a betegek elégedettségének mérését is tervezik. A szakmai protokollok felülvizsgálatakor a kivizsgálás egyszerűsítését és a betegek kiválasztási szempontjait is áttekintették.\n\n• **Növelnék a műtők kapacitását:** az ortopédiai műtőkben a tervek szerint a 8 és 15 óra közötti időszakban három helyett négy beavatkozást végeznének. Kisebb műtétekhez 16 egynapos sebészeti központot is bevonnának; a programban dolgozó egészségügyi csapatok díjazásánál 1,3-as szorzót alkalmaznak.\n\n• **2027 végére rövidebb várakozást céloznak:** a cél, hogy a protézisműtétre várók a fekvőbeteg-ellátásban hat hónapnál kevesebbet várjanak. Az eszközbeszerzések fedezetét a 2027-es költségvetésbe tervezték be.\n\n• **Elmaradás volt a többletműtéteknél:** a december eleji adatok szerint a kórházak az év végére tervezett többletbeavatkozások 62 százalékát végezték el; a legnagyobb lemaradás a csípőprotézis-műtéteknél jelentkezett.\n\n• **A programot tízmilliárd forintos kerettel jelentették be:** Magyar Péter szeptemberben ismertette a kormány tervét, amely elsőként a hosszú várakozási idejű területeket, köztük a csípő- és térdprotézis-, valamint a szürkehályog-műtéteket célozta.",
     "importance_score": 53.0,
-    "top_rank": 33,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2569,6 +2509,61 @@
       "wiki_en": ""
     },
     "importance_score": 53.0,
+    "top_rank": 33,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_891f2cc53b",
+    "tags": [
+      "villamos-energia",
+      "aramszamla",
+      "kisvallalkozas",
+      "rezsivedelem"
+    ],
+    "fingerprint": "7e4b340c49474951a7d76491bbfe8edc",
+    "synth_links": [
+      "https://magyarnemzet.hu/gazdasag/2026/12/megjelent-a-rendelet-januari-villanyszamlak-alapdij-kompenzacio-csapda-2027?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.heol.hu/helyi-kozelet/2026/12/rendszerhasznalati-dij-valtozas-mvm-villamosenergia?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.nool.hu/helyi-kozelet/2026/12/rendszerhasznalati-dij-villamosenergia-szamla-mvm?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.vadhajtasok.hu/2026/12/30/januartol-valtozik-a-villanyszamla-a-kisvallalkozasok-jarnak-rosszul-az-uj-szabalyokkal"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.heol.hu/2026/12/HDZipHiwM69LTLvmQgLnEi4h-xStOfX6sY-lAbbtfKI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzA5LzUyNmY0ZTVlMWJmMzE2OWFmNWM4NTdmNDgyYTBjYzJlNDQzNWQzNTljZjBlNzJmYzk5YWY5ZmU4OTYwNmIwZDI.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "Januártól új szabályok jönnek az áramszámláknál, erre nem árt odafigyelni!",
+        "link": "https://www.heol.hu/helyi-kozelet/2026/12/rendszerhasznalati-dij-valtozas-mvm-villamosenergia?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "NOOL (Nógrád)",
+        "title": "Fontos hír az MVM-től, januártól átalakul a villanyszámla: drágul az alapdíj, de így alakul a végösszeg",
+        "link": "https://www.nool.hu/helyi-kozelet/2026/12/rendszerhasznalati-dij-villamosenergia-szamla-mvm?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Januártól változik a villanyszámla, a kisvállalkozások járnak rosszul az új szabályokkal",
+        "link": "https://www.vadhajtasok.hu/2026/12/30/januartol-valtozik-a-villanyszamla-a-kisvallalkozasok-jarnak-rosszul-az-uj-szabalyokkal"
+      },
+      {
+        "source": "Magyar Nemzet",
+        "title": "Itt a rejtett csavar, megjelent a rendelet a januári villanyszámlákról",
+        "link": "https://magyarnemzet.hu/gazdasag/2026/12/megjelent-a-rendelet-januari-villanyszamlak-alapdij-kompenzacio-csapda-2027?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798658442,
+    "title_hu": "Változik a villanyszámla: a kisvállalkozásoknál nőhetnek a költségek",
+    "lead_hu": "2027. január 1-jétől emelkedik a villamosenergia havi elosztói alapdíja, miközben csökkennek a fogyasztással arányos díjak. A lakossági ügyfelek kompenzációt kapnak az alapdíj növekedésére, az egyetemes szolgáltatásban maradó kisvállalkozásoknál viszont a megtakarításnál nagyobb lehet a többletkiadás.",
+    "content_hu": "• **2027. január 1-jétől** módosulnak a villamosenergia-díjak: az A1 és A2 tarifák havi bruttó elosztói alapdíja 153,04 forintról 1521,46 forintra emelkedik, a fogyasztással arányos díjak pedig mérséklődnek.\n\n• **A lakossági ügyfelek alapdíját kompenzálják**, ezért az emelés önmagában nem növeli a fizetendő összeget. A kilowattóránkénti bruttó lakossági végfelhasználói ár valamennyi tarifában változatlan marad.\n\n• **A kisvállalkozásoknál a díjcsökkenés nem feltétlenül ellensúlyozza az alapdíj emelkedését.** Az A1-es tarifán, az MVM Émász területén a kedvezményes, évi 4606 kilowattórás sávban 60,73 forintról 58,10 forintra csökken az egységár. A nem lakossági ügyfelek nem kapják meg az alapdíj-kompenzációt, így éves szinten 16 421 forinttal magasabb alapdíjjal számolhatnak.\n\n• **A kedvezményes sáv teljes kihasználása mellett is nőhet a kisvállalkozások éves számlája.** Az alacsonyabb egységár legfeljebb 12 138 forintos éves megtakarítást jelenthet, így a teljes keretet felhasználóknál is több mint négyezer forint lehet a többlet. Alacsonyabb fogyasztás esetén a növekedés elérheti a 10–16 ezer forintot; a sáv felett az energiadíj a lakossági piaci árhoz igazodik.\n\n• **A háztartási napelemes rendszerek tulajdonosainak egy része magasabb átvételi árat kaphat** a hálózatba visszatáplált áramért. Ez bizonyos elszámolási módoknál az energiadíj emelkedésével függ össze.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 48.0,
     "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
@@ -3540,49 +3535,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_12b9fc1a2b",
-    "tags": [
-      "kosarlabda",
-      "nka-universitas-pecs",
-      "atomeromu-se",
-      "nb-i-a"
-    ],
-    "fingerprint": "3a06b315dd49e677a0f71a6beff23c56",
-    "synth_links": [
-      "https://www.bama.hu/helyi-sport/2026/12/huszpontos-hatranybol-szerzett-oriasi-skalpot-az-nka?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.teol.hu/helyi-sport/2026/12/teljes-leolvadas-pecsett-huszpontos-elonyrol-kapott-ki-az-ase?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Sport",
-    "image": "https://cdn.bama.hu/2026/12/eA31w4I4lkCs1jYlEq0OGPuOljtRZ0Ws7WWuBqB4eXU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW1hL2ltYWdlcy8yMDI2LzEyLzMwL2NiMTVkMDE2YTllNDY5NjI4YzU0NzUwYzNiNzE0NDJiY2VjMmNiOWIzYzAyNzM5OTY4NGI1YjYzODEzNTIzMDY.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "TEOL (Tolna)",
-        "title": "Teljes leolvadás Pécsett: húszpontos előnyről kapott ki az ASE",
-        "link": "https://www.teol.hu/helyi-sport/2026/12/teljes-leolvadas-pecsett-huszpontos-elonyrol-kapott-ki-az-ase?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "BAMA (Baranya)",
-        "title": "Húszpontos hátrányból, szerzett óriási skalpot az NKA",
-        "link": "https://www.bama.hu/helyi-sport/2026/12/huszpontos-hatranybol-szerzett-oriasi-skalpot-az-nka?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798657966,
-    "title_hu": "Az NKA Pécs húszpontos hátrányból fordítva győzte le a listavezetőt",
-    "lead_hu": "Az NKA Universitas Pécs 77–74-re nyert az Atomerőmű SE ellen a férfi kosárlabda NB I/A 14. fordulójában. A pécsiek az első negyedben húszpontos hátrányba kerültek, majd a találkozó végére megfordították az állást.",
-    "content_hu": "• **Pécsi fordítás:** Az NKA Universitas Pécs 77–74-re legyőzte a tabella élén álló Atomerőmű SE-t a bajnokság 14. fordulójában.\n\n• **Nagy paksi előny:** Az ASE az első negyed végén 31–11-re vezetett, a félidőben pedig 50–34 volt az állás a vendégek javára.\n\n• **Döntő hajrá:** A pécsi csapat a harmadik negyedben csökkentette a különbséget, majd a záró játékrészben átvette a vezetést. A győzelmet Colak utolsó pillanatokban szerzett hárompontosa biztosította.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 35.0,
-    "top_rank": 54,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_d559da2610",
     "tags": [
       "rmdsz",
@@ -3621,80 +3573,7 @@
       "wiki_en": "Democratic Alliance of Hungarians in Romania"
     },
     "importance_score": 33.0,
-    "top_rank": 55,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_0049195f73",
-    "tags": [
-      "tavfutes",
-      "koltsegmegoszto",
-      "tarsashaz",
-      "futesi-dij"
-    ],
-    "fingerprint": "d45c6a23333b990479de9f924afe89ce",
-    "synth_links": [
-      "https://index.hu/gazdasag/2026/12/30/tavfutes-tavho-koltsegmegoszto-futesszamla-magyar-kozlony/",
-      "https://www.atv.hu/belfold/20261230/tavfutes-koltsegmegoszto-halasztas/"
-    ],
-    "category": "Gazdaság",
-    "image": "https://kep.index.hu/1/0/7315/73152/731523/73152365_5388143_df4c98083e4c38152822b100279f7572_wm.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "ATV",
-        "title": "Változik a távfűtés elszámolása, az utolsó pillanatban kaptak haladékot a társasházak",
-        "link": "https://www.atv.hu/belfold/20261230/tavfutes-koltsegmegoszto-halasztas/"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Az utolsó pillanatban döntött a kormány, sok távfűtéses házban fellélegezhetnek",
-        "link": "https://index.hu/gazdasag/2026/12/30/tavfutes-tavho-koltsegmegoszto-futesszamla-magyar-kozlony/"
-      }
-    ],
-    "published_at": 1798647420,
-    "title_hu": "Két év haladékot kaptak a költségmegosztókat még fel nem szerelő társasházak",
-    "lead_hu": "A kormány két évvel eltolta a megemelt fűtésidíj-elszámolás alkalmazását azoknál a távfűtéses épületeknél, ahol még hiányoznak a radiátorra szerelhető költségmegosztók. A készülékek felszerelésére vonatkozó előírás továbbra is érvényes.",
-    "content_hu": "• **Két évvel később jöhet a magasabb elszámolás** A módosítás szerint a szolgáltató csak a felszerelési határidő lejárta után két évvel alkalmazhat emelt fűtésidíjat az érintett épületekben.\n\n• **A felszerelési kötelezettség megmaradt** A költségmegosztókat továbbra is fel kell szerelni azokban az ingatlanokban, ahol ez műszakilag lehetséges és gazdaságos.\n\n• **December 30-án lépett hatályba a rendelet** A Magyar Közlönyben közzétett szabályozás a távhőszolgáltatás elszámolását módosította.\n\n• **Az eredeti határidő 2027. január 1.** A korábbi előírás szerint eddig kellett felszerelni az eszközöket az arra alkalmas lakóépületekben és vegyes rendeltetésű ingatlanokban.\n\n• **A korábbi szabály jelentős díjemeléssel járt volna** A költségmegosztók hiányában az érintett lakások fűtési hőmennyiségét az épület átlagos, légköbméterre jutó fogyasztásának két és félszeresével számolták volna el.",
-    "kep_kereses": {
-      "wiki": "Magyarország kormánya",
-      "wiki_en": "Government of Hungary"
-    },
-    "importance_score": 33.0,
-    "top_rank": 56,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_59510bb341",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.vaol.hu/2026/12/LoIP2j4Yqaqvm9SM6yCRt6ebEcCs7wuBUawQTwfJgm8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12YW9sL2ltYWdlcy8yMDI2LzEyLzMwLzBlMmMwZjk1YWQ5OGMxYTgwNWIwZTlkMmE2MDBiOTc2Mjg5NTQzNTA3YmUzMTEyNzY2N2VmN2U4ZjhlMTc2ZDQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "VAOL (Vas)",
-        "title": "\"Álljunk meg egy pillanatra!\" - Juszt László reagált az Ugytudjuk.hu alapítójának kormányhivatali megbízására",
-        "link": "https://www.vaol.hu/helyi-kozelet/2026/12/juszt-laszlo-ugytudjuk-alapito-kormanyhivatali-megbizas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Magyar Nemzet",
-        "title": "„Álljunk meg!” – még Juszt László is kiakadt a kormányhivatal kommunikációs vezetőjévé kinevezett laptulajdonos miatt",
-        "link": "https://magyarnemzet.hu/belfold/2026/12/alljunk-meg-meg-juszt-laszlo-is-kiakadt-a-kormanyhivatal-kommunikacios-vezetojeve-kinevezett-laptulajdonos-miatt?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798647268,
-    "title_hu": "\"Álljunk meg egy pillanatra!\" - Juszt László reagált az Ugytudjuk.hu alapítójának kormányhivatali megbízására",
-    "lead_hu": "Mi történik majd, ha a lap egyik újságírója a kormányhivatal működésében talál valami disznóságot?",
-    "content_hu": "Mi történik majd, ha a lap egyik újságírója a kormányhivatal működésében talál valami disznóságot?",
-    "importance_score": 33.0,
-    "top_rank": 57,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3744,7 +3623,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 33.0,
-    "top_rank": 58,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3794,7 +3673,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 59,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3843,7 +3722,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 60,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3892,7 +3771,7 @@
       "wiki_en": "Turkey"
     },
     "importance_score": 33.0,
-    "top_rank": 61,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3941,7 +3820,7 @@
       "wiki_en": "Social Democratic Party of Austria"
     },
     "importance_score": 33.0,
-    "top_rank": 62,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3976,7 +3855,7 @@
     "lead_hu": "A város hivatásos tűzoltói siettek a tűzhöz....",
     "content_hu": "A város hivatásos tűzoltói siettek a tűzhöz.",
     "importance_score": 33.0,
-    "top_rank": 63,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4011,7 +3890,7 @@
     "lead_hu": "Két autó karambolozott a Markusovszky utcában....",
     "content_hu": "Két autó karambolozott a Markusovszky utcában.",
     "importance_score": 33.0,
-    "top_rank": 64,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4060,7 +3939,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 65,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4110,7 +3989,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 66,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4145,7 +4024,7 @@
     "lead_hu": "Állj meg kislány és mondom a választ – pontosabban te leszel az, aki mondod a választ; mi pedig rákérdezünk a legismertebb magyar retro bulislágerekre. The post Kvíz: a 70–80-as évek szilveszteri házi…",
     "content_hu": "Állj meg kislány és mondom a választ – pontosabban te leszel az, aki mondod a választ; mi pedig rákérdezünk a legismertebb magyar retro bulislágerekre. The post Kvíz: a 70–80-as évek szilveszteri házibulijai – emlékszel a magyar slágerekre? first appeared on 24.hu.",
     "importance_score": 30.0,
-    "top_rank": 67,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4194,7 +4073,50 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 68,
+    "top_rank": 65,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_12b9fc1a2b",
+    "tags": [
+      "kosarlabda",
+      "nka-universitas-pecs",
+      "atomeromu-se",
+      "nb-i-a"
+    ],
+    "fingerprint": "3a06b315dd49e677a0f71a6beff23c56",
+    "synth_links": [
+      "https://www.bama.hu/helyi-sport/2026/12/huszpontos-hatranybol-szerzett-oriasi-skalpot-az-nka?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.teol.hu/helyi-sport/2026/12/teljes-leolvadas-pecsett-huszpontos-elonyrol-kapott-ki-az-ase?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+    ],
+    "category": "Sport",
+    "image": "https://cdn.bama.hu/2026/12/eA31w4I4lkCs1jYlEq0OGPuOljtRZ0Ws7WWuBqB4eXU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW1hL2ltYWdlcy8yMDI2LzEyLzMwL2NiMTVkMDE2YTllNDY5NjI4YzU0NzUwYzNiNzE0NDJiY2VjMmNiOWIzYzAyNzM5OTY4NGI1YjYzODEzNTIzMDY.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "TEOL (Tolna)",
+        "title": "Teljes leolvadás Pécsett: húszpontos előnyről kapott ki az ASE",
+        "link": "https://www.teol.hu/helyi-sport/2026/12/teljes-leolvadas-pecsett-huszpontos-elonyrol-kapott-ki-az-ase?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "BAMA (Baranya)",
+        "title": "Húszpontos hátrányból, szerzett óriási skalpot az NKA",
+        "link": "https://www.bama.hu/helyi-sport/2026/12/huszpontos-hatranybol-szerzett-oriasi-skalpot-az-nka?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798657966,
+    "title_hu": "Az NKA Pécs húszpontos hátrányból fordítva győzte le a listavezetőt",
+    "lead_hu": "Az NKA Universitas Pécs 77–74-re nyert az Atomerőmű SE ellen a férfi kosárlabda NB I/A 14. fordulójában. A pécsiek az első negyedben húszpontos hátrányba kerültek, majd a találkozó végére megfordították az állást.",
+    "content_hu": "• **Pécsi fordítás:** Az NKA Universitas Pécs 77–74-re legyőzte a tabella élén álló Atomerőmű SE-t a bajnokság 14. fordulójában.\n\n• **Nagy paksi előny:** Az ASE az első negyed végén 31–11-re vezetett, a félidőben pedig 50–34 volt az állás a vendégek javára.\n\n• **Döntő hajrá:** A pécsi csapat a harmadik negyedben csökkentette a különbséget, majd a záró játékrészben átvette a vezetést. A győzelmet Colak utolsó pillanatokban szerzett hárompontosa biztosította.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 28.0,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4238,7 +4160,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 69,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4282,7 +4204,7 @@
       "wiki_en": "Győri Audi ETO KC"
     },
     "importance_score": 28.0,
-    "top_rank": 70,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4325,7 +4247,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 71,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4368,7 +4290,7 @@
       "wiki_en": "Hungarian State Railways"
     },
     "importance_score": 28.0,
-    "top_rank": 72,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4411,7 +4333,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 73,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4454,7 +4376,7 @@
       "wiki_en": "Fidesz"
     },
     "importance_score": 28.0,
-    "top_rank": 74,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4497,7 +4419,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 75,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4540,7 +4462,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 76,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4583,7 +4505,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 77,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4626,94 +4548,80 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 78,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_983473ccd1",
+    "group_id": "group_0049195f73",
     "tags": [
-      "magyar-orvosi-kamara",
-      "surgossegi-ellatas",
-      "egeszsegugy",
-      "bajcsy-korhaz"
+      "tavfutes",
+      "koltsegmegoszto",
+      "tarsashaz",
+      "futesi-dij"
     ],
-    "fingerprint": "6e8f1e2731bedc9afcc424edbe5d00e1",
+    "fingerprint": "d45c6a23333b990479de9f924afe89ce",
     "synth_links": [
-      "https://index.hu/belfold/2026/12/30/magyar-orvosi-kamara-bajcsy-zsilinszky-korhaz-tragedia-surgossegi-felmondas/",
-      "https://www.portfolio.hu/gazdasag/20261230/feszult-legkor-felmondasok-nyilt-agresszio-egyre-durvabb-a-helyzet-a-surgossegi-osztalyokon-a-mok-szerint-886345"
+      "https://index.hu/gazdasag/2026/12/30/tavfutes-tavho-koltsegmegoszto-futesszamla-magyar-kozlony/",
+      "https://www.atv.hu/belfold/20261230/tavfutes-koltsegmegoszto-halasztas/"
     ],
-    "category": "Általános",
-    "image": "https://cdn.portfolio.hu/articles/images-xl/a/_/b/a-bajcsy-zsilinszky-korhaz-2026-december-29-en-880359.jpg",
+    "category": "Gazdaság",
+    "image": "https://kep.index.hu/1/0/7315/73152/731523/73152365_5388143_df4c98083e4c38152822b100279f7572_wm.jpg",
     "is_synthesized": true,
     "rejected": false,
     "sources_count": 2,
     "sources": [
+      {
+        "source": "ATV",
+        "title": "Változik a távfűtés elszámolása, az utolsó pillanatban kaptak haladékot a társasházak",
+        "link": "https://www.atv.hu/belfold/20261230/tavfutes-koltsegmegoszto-halasztas/"
+      },
       {
         "source": "Index - Címlap",
-        "title": "Riasztó fejleményekről számolt be a Magyar Orvosi Kamara a Bajcsy-kórházban történt tragédia után",
-        "link": "https://index.hu/belfold/2026/12/30/magyar-orvosi-kamara-bajcsy-zsilinszky-korhaz-tragedia-surgossegi-felmondas/"
-      },
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Feszült légkör, felmondások, nyílt agresszió – Egyre durvább a helyzet a sürgősségi osztályokon a MOK szerint",
-        "link": "https://www.portfolio.hu/gazdasag/20261230/feszult-legkor-felmondasok-nyilt-agresszio-egyre-durvabb-a-helyzet-a-surgossegi-osztalyokon-a-mok-szerint-886345"
+        "title": "Az utolsó pillanatban döntött a kormány, sok távfűtéses házban fellélegezhetnek",
+        "link": "https://index.hu/gazdasag/2026/12/30/tavfutes-tavho-koltsegmegoszto-futesszamla-magyar-kozlony/"
       }
     ],
-    "published_at": 1798647660,
-    "title_hu": "A sürgősségi osztályok nehézségeiről számolt be az orvosi kamara",
-    "lead_hu": "A Magyar Orvosi Kamara jelzései szerint több sürgősségi osztályon feszült a légkör, és felmondások, valamint agresszív incidensek is nehezítik a munkát. A Bajcsy-kórházban történt tragédia körülményeit vizsgálják; a kamara az eredmények nyilvánosságra hozatalát kéri.",
-    "content_hu": "• **Feszült munkakörülmények** A Magyar Orvosi Kamara több sürgősségi osztályról kapott jelzéseket a fokozódó feszültségről, a felmondásokról és a dolgozókat érő agresszióról.\n\n• **Hosszú műszakok** Egyes helyeken a kieső munkatársakat csak 48 órás folyamatos műszakokkal tudták helyettesíteni.\n\n• **Vizsgálat a Bajcsy-kórházban** A tragédia ügyében folyamatban lévő vizsgálat eredményeinek teljes nyilvánosságát sürgeti a kamara; mulasztás esetén következményekre van szükség.\n\n• **A dolgozók védelme** A MOK elutasítja az egészségügyi dolgozók kollektív megbélyegzését, és fellépést ígér a fenyegetések, illetve a szidalmazás ellen.",
+    "published_at": 1798647420,
+    "title_hu": "Két év haladékot kaptak a költségmegosztókat még fel nem szerelő társasházak",
+    "lead_hu": "A kormány két évvel eltolta a megemelt fűtésidíj-elszámolás alkalmazását azoknál a távfűtéses épületeknél, ahol még hiányoznak a radiátorra szerelhető költségmegosztók. A készülékek felszerelésére vonatkozó előírás továbbra is érvényes.",
+    "content_hu": "• **Két évvel később jöhet a magasabb elszámolás** A módosítás szerint a szolgáltató csak a felszerelési határidő lejárta után két évvel alkalmazhat emelt fűtésidíjat az érintett épületekben.\n\n• **A felszerelési kötelezettség megmaradt** A költségmegosztókat továbbra is fel kell szerelni azokban az ingatlanokban, ahol ez műszakilag lehetséges és gazdaságos.\n\n• **December 30-án lépett hatályba a rendelet** A Magyar Közlönyben közzétett szabályozás a távhőszolgáltatás elszámolását módosította.\n\n• **Az eredeti határidő 2027. január 1.** A korábbi előírás szerint eddig kellett felszerelni az eszközöket az arra alkalmas lakóépületekben és vegyes rendeltetésű ingatlanokban.\n\n• **A korábbi szabály jelentős díjemeléssel járt volna** A költségmegosztók hiányában az érintett lakások fűtési hőmennyiségét az épület átlagos, légköbméterre jutó fogyasztásának két és félszeresével számolták volna el.",
     "kep_kereses": {
-      "wiki": "Magyar Orvosi Kamara",
-      "wiki_en": ""
+      "wiki": "Magyarország kormánya",
+      "wiki_en": "Government of Hungary"
     },
     "importance_score": 28.0,
-    "top_rank": 79,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_f7709110a4",
+    "group_id": "group_59510bb341",
     "tags": [
-      "balla-gyorgy",
-      "totth-arpad",
-      "egeszsegugy",
-      "korhazak"
+      "altalanos"
     ],
-    "fingerprint": "a3caa93f4548589ae8857068fcb85460",
-    "synth_links": [
-      "https://hirtv.origo.hu/ahirtvhirei/2026/12/korhaz-totth-arpad-balla-gyorgy",
-      "https://magyarnemzet.hu/belfold/2026/12/balla-gyorgy-orszagos-korhazi-foigazgato-totth-arpad-problemak-tragediak?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.vadhajtasok.hu/2026/12/30/balla-gyorgy-az-orszagos-korhazi-foigazgato-a-norveg-helyett-a-magyar-egeszseguggyel-foglalkozzon"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.hirtv.hu/2026/12/V8q5dUPy4E0aS3OfkGIJU8xw3-FFOL5H0NuMhF_wfMA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8zMC84YmJhNzkzOGIxOTJiMTY2MTNlNzJhMDc5M2M0MDZjYWYxZDRlYmUzNjZhNjllMWM5YzBkYTdmZWUyMjFiMDVi.jpg",
-    "is_synthesized": true,
-    "rejected": false,
+    "category": "Általános",
+    "image": "https://cdn.vaol.hu/2026/12/LoIP2j4Yqaqvm9SM6yCRt6ebEcCs7wuBUawQTwfJgm8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12YW9sL2ltYWdlcy8yMDI2LzEyLzMwLzBlMmMwZjk1YWQ5OGMxYTgwNWIwZTlkMmE2MDBiOTc2Mjg5NTQzNTA3YmUzMTEyNzY2N2VmN2U4ZjhlMTc2ZDQ.jpg",
+    "is_synthesized": false,
     "sources_count": 2,
     "sources": [
       {
-        "source": "Vadhajtások",
-        "title": "Balla György: Az országos kórházi főigazgató a norvég helyett a magyar egészségüggyel foglalkozzon",
-        "link": "https://www.vadhajtasok.hu/2026/12/30/balla-gyorgy-az-orszagos-korhazi-foigazgato-a-norveg-helyett-a-magyar-egeszseguggyel-foglalkozzon"
+        "source": "VAOL (Vas)",
+        "title": "\"Álljunk meg egy pillanatra!\" - Juszt László reagált az Ugytudjuk.hu alapítójának kormányhivatali megbízására",
+        "link": "https://www.vaol.hu/helyi-kozelet/2026/12/juszt-laszlo-ugytudjuk-alapito-kormanyhivatali-megbizas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
       },
       {
-        "source": "Hír TV",
-        "title": "Balla György: Az itthoni válságos helyzettel kellene foglalkoznia az országos kórházi főigazgatónak",
-        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/korhaz-totth-arpad-balla-gyorgy"
+        "source": "Magyar Nemzet",
+        "title": "„Álljunk meg!” – még Juszt László is kiakadt a kormányhivatal kommunikációs vezetőjévé kinevezett laptulajdonos miatt",
+        "link": "https://magyarnemzet.hu/belfold/2026/12/alljunk-meg-meg-juszt-laszlo-is-kiakadt-a-kormanyhivatal-kommunikacios-vezetojeve-kinevezett-laptulajdonos-miatt?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
       }
     ],
-    "published_at": 1798647497,
-    "title_hu": "Balla György bírálta az országos kórházi főigazgatót",
-    "lead_hu": "Balla György Fidesz-képviselő szerint Tótth Árpádnak a magyar egészségügy problémáival kellene foglalkoznia, nem a norvég érdekeltségeivel. Az OKFŐ megerősítette, hogy a főigazgató tulajdonosa és ügyvezetője egy norvég társaságnak, ugyanakkor cáfolta, hogy rendszeresen Norvégiába járna dolgozni.",
-    "content_hu": "• **Balla György bírálata** A Fidesz országgyűlési képviselője a Hír TV-nek nyilatkozva azt mondta, Tótth Árpádnak az itthoni betegellátás gondjaival kellene foglalkoznia. Balla az Országos Mentőszolgálat helyzetét és a sürgősségi ellátás problémáit is szóba hozta.\n\n• **Norvég érdekeltség** Az Országos Kórházi Főigazgatóság közlése szerint Tótth Árpád tulajdonosa és ügyvezetője a Norvégiában bejegyzett Tracing Argonauts AS-nek. A főigazgatóság azt is közölte, hogy kinevezése óta két korábban vállalt kötelezettséget zártak le a főigazgató norvégiai orvosi vállalkozásában, de részleteket nem ismertetett.\n\n• **A rendszeres munkavégzésről szóló állítás** Az OKFŐ cáfolta, hogy Tótth rendszeresen Norvégiába utazna dolgozni. Balla bírálata azután hangzott el, hogy nyilvánosságra kerültek a főigazgató külföldi érdekeltségeiről szóló információk.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
+    "published_at": 1798647268,
+    "title_hu": "\"Álljunk meg egy pillanatra!\" - Juszt László reagált az Ugytudjuk.hu alapítójának kormányhivatali megbízására",
+    "lead_hu": "Mi történik majd, ha a lap egyik újságírója a kormányhivatal működésében talál valami disznóságot?",
+    "content_hu": "Mi történik majd, ha a lap egyik újságírója a kormányhivatal működésében talál valami disznóságot?",
     "importance_score": 28.0,
-    "top_rank": 80,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4757,7 +4665,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 81,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4800,7 +4708,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 82,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4843,7 +4751,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 83,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4886,7 +4794,7 @@
       "wiki_en": "Szolnok"
     },
     "importance_score": 28.0,
-    "top_rank": 84,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4947,7 +4855,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 85,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4991,7 +4899,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 86,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5021,6 +4929,93 @@
     "lead_hu": "Több műtétet végeznének naponta.",
     "content_hu": "Több műtétet végeznének naponta.",
     "importance_score": 28.0,
+    "top_rank": 85,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_983473ccd1",
+    "tags": [
+      "magyar-orvosi-kamara",
+      "surgossegi-ellatas",
+      "egeszsegugy",
+      "bajcsy-korhaz"
+    ],
+    "fingerprint": "6e8f1e2731bedc9afcc424edbe5d00e1",
+    "synth_links": [
+      "https://index.hu/belfold/2026/12/30/magyar-orvosi-kamara-bajcsy-zsilinszky-korhaz-tragedia-surgossegi-felmondas/",
+      "https://www.portfolio.hu/gazdasag/20261230/feszult-legkor-felmondasok-nyilt-agresszio-egyre-durvabb-a-helyzet-a-surgossegi-osztalyokon-a-mok-szerint-886345"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.portfolio.hu/articles/images-xl/a/_/b/a-bajcsy-zsilinszky-korhaz-2026-december-29-en-880359.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Riasztó fejleményekről számolt be a Magyar Orvosi Kamara a Bajcsy-kórházban történt tragédia után",
+        "link": "https://index.hu/belfold/2026/12/30/magyar-orvosi-kamara-bajcsy-zsilinszky-korhaz-tragedia-surgossegi-felmondas/"
+      },
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Feszült légkör, felmondások, nyílt agresszió – Egyre durvább a helyzet a sürgősségi osztályokon a MOK szerint",
+        "link": "https://www.portfolio.hu/gazdasag/20261230/feszult-legkor-felmondasok-nyilt-agresszio-egyre-durvabb-a-helyzet-a-surgossegi-osztalyokon-a-mok-szerint-886345"
+      }
+    ],
+    "published_at": 1798647660,
+    "title_hu": "A sürgősségi osztályok nehézségeiről számolt be az orvosi kamara",
+    "lead_hu": "A Magyar Orvosi Kamara jelzései szerint több sürgősségi osztályon feszült a légkör, és felmondások, valamint agresszív incidensek is nehezítik a munkát. A Bajcsy-kórházban történt tragédia körülményeit vizsgálják; a kamara az eredmények nyilvánosságra hozatalát kéri.",
+    "content_hu": "• **Feszült munkakörülmények** A Magyar Orvosi Kamara több sürgősségi osztályról kapott jelzéseket a fokozódó feszültségről, a felmondásokról és a dolgozókat érő agresszióról.\n\n• **Hosszú műszakok** Egyes helyeken a kieső munkatársakat csak 48 órás folyamatos műszakokkal tudták helyettesíteni.\n\n• **Vizsgálat a Bajcsy-kórházban** A tragédia ügyében folyamatban lévő vizsgálat eredményeinek teljes nyilvánosságát sürgeti a kamara; mulasztás esetén következményekre van szükség.\n\n• **A dolgozók védelme** A MOK elutasítja az egészségügyi dolgozók kollektív megbélyegzését, és fellépést ígér a fenyegetések, illetve a szidalmazás ellen.",
+    "kep_kereses": {
+      "wiki": "Magyar Orvosi Kamara",
+      "wiki_en": ""
+    },
+    "importance_score": 23.0,
+    "top_rank": 86,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_f7709110a4",
+    "tags": [
+      "balla-gyorgy",
+      "totth-arpad",
+      "egeszsegugy",
+      "korhazak"
+    ],
+    "fingerprint": "a3caa93f4548589ae8857068fcb85460",
+    "synth_links": [
+      "https://hirtv.origo.hu/ahirtvhirei/2026/12/korhaz-totth-arpad-balla-gyorgy",
+      "https://magyarnemzet.hu/belfold/2026/12/balla-gyorgy-orszagos-korhazi-foigazgato-totth-arpad-problemak-tragediak?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+      "https://www.vadhajtasok.hu/2026/12/30/balla-gyorgy-az-orszagos-korhazi-foigazgato-a-norveg-helyett-a-magyar-egeszseguggyel-foglalkozzon"
+    ],
+    "category": "Politika",
+    "image": "https://cdn.hirtv.hu/2026/12/V8q5dUPy4E0aS3OfkGIJU8xw3-FFOL5H0NuMhF_wfMA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8zMC84YmJhNzkzOGIxOTJiMTY2MTNlNzJhMDc5M2M0MDZjYWYxZDRlYmUzNjZhNjllMWM5YzBkYTdmZWUyMjFiMDVi.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Vadhajtások",
+        "title": "Balla György: Az országos kórházi főigazgató a norvég helyett a magyar egészségüggyel foglalkozzon",
+        "link": "https://www.vadhajtasok.hu/2026/12/30/balla-gyorgy-az-orszagos-korhazi-foigazgato-a-norveg-helyett-a-magyar-egeszseguggyel-foglalkozzon"
+      },
+      {
+        "source": "Hír TV",
+        "title": "Balla György: Az itthoni válságos helyzettel kellene foglalkoznia az országos kórházi főigazgatónak",
+        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/korhaz-totth-arpad-balla-gyorgy"
+      }
+    ],
+    "published_at": 1798647497,
+    "title_hu": "Balla György bírálta az országos kórházi főigazgatót",
+    "lead_hu": "Balla György Fidesz-képviselő szerint Tótth Árpádnak a magyar egészségügy problémáival kellene foglalkoznia, nem a norvég érdekeltségeivel. Az OKFŐ megerősítette, hogy a főigazgató tulajdonosa és ügyvezetője egy norvég társaságnak, ugyanakkor cáfolta, hogy rendszeresen Norvégiába járna dolgozni.",
+    "content_hu": "• **Balla György bírálata** A Fidesz országgyűlési képviselője a Hír TV-nek nyilatkozva azt mondta, Tótth Árpádnak az itthoni betegellátás gondjaival kellene foglalkoznia. Balla az Országos Mentőszolgálat helyzetét és a sürgősségi ellátás problémáit is szóba hozta.\n\n• **Norvég érdekeltség** Az Országos Kórházi Főigazgatóság közlése szerint Tótth Árpád tulajdonosa és ügyvezetője a Norvégiában bejegyzett Tracing Argonauts AS-nek. A főigazgatóság azt is közölte, hogy kinevezése óta két korábban vállalt kötelezettséget zártak le a főigazgató norvégiai orvosi vállalkozásában, de részleteket nem ismertetett.\n\n• **A rendszeres munkavégzésről szóló állítás** Az OKFŐ cáfolta, hogy Tótth rendszeresen Norvégiába utazna dolgozni. Balla bírálata azután hangzott el, hogy nyilvánosságra kerültek a főigazgató külföldi érdekeltségeiről szóló információk.",
+    "kep_kereses": {
+      "wiki": "",
+      "wiki_en": ""
+    },
+    "importance_score": 23.0,
     "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
@@ -7253,6 +7248,56 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_26036e3a9e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.magyarnemzet.hu/2026/12/SkBb5fH0uydGlFt9z59pPtjgMcoTQqEeoA_x4rl5n3Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMzAvMzE3Y2JlZDhiNWNmZGU0ZWMwMDk2NzZkNzI0NzE2NDI5YzFiMzQ2MjQyNDUzMzZhYjQyZjkyODlmN2Y4NDQ5OQ.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Szoboszlai: kapufa és gólpasszok a Premier League-évzárón",
+        "link": "https://magyarnemzet.hu/sport/2026/12/liverpool-aston-villa-szoboszlai-kapufa-golpassz-piros?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798669123,
+    "title_hu": "Szoboszlai: kapufa és gólpasszok a Premier League-évzárón",
+    "lead_hu": "Az Aston Villa otthonában vívott rangadót a Liverpool....",
+    "content_hu": "Az Aston Villa otthonában vívott rangadót a Liverpool.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_dd78199eb9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7315/73158/731582/73158225_5388597_2394f082e1ca45fa9f21367f19bf5dce_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Szoboszlai Dominik szétlőtte a lécet, majd kiosztott két remek gólpasszt a Liverpoolban",
+        "link": "https://index.hu/sport/futball/2026/12/30/szoboszlai-dominik-liverpool-aston-villa-premier-league-anglia/"
+      }
+    ],
+    "published_at": 1798669080,
+    "title_hu": "Szoboszlai Dominik szétlőtte a lécet, majd kiosztott két remek gólpasszt a Liverpoolban",
+    "lead_hu": "Andoni Iraola csapata 0–2-ről felállva győzte le a riválisát....",
+    "content_hu": "Andoni Iraola csapata 0–2-ről felállva győzte le a riválisát.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_7dc3204856",
     "tags": [
       "altalanos"
@@ -7272,6 +7317,56 @@
     "title_hu": "Idegenlégió: megszűnni valaki más hazájáért",
     "lead_hu": "A francia Julie Joubert három évig fotózta az idegenlégiósokat, akiket a szervezet annyira uniformizál, hogy a neveiket is alig merik leírni....",
     "content_hu": "A francia Julie Joubert három évig fotózta az idegenlégiósokat, akiket a szervezet annyira uniformizál, hogy a neveiket is alig merik leírni.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_1201001197",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261230/1798668436-temp-qrq4bm9na8ig4ebhfjd_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Akár 500 millió dollárt fizethet a Snapchat anyacége, hogy lezárja a pert, ami szerint szándékosan tette függővé a tiniket",
+        "link": "https://telex.hu/kulfold/2026/12/30/snapchat-snap-500-millio-dollar-fuggoseg-peren-kivuli-egyezseg"
+      }
+    ],
+    "published_at": 1798668547,
+    "title_hu": "Akár 500 millió dollárt fizethet a Snapchat anyacége, hogy lezárja a pert, ami szerint szándékosan tette függővé a tiniket",
+    "lead_hu": "A Snap nem ismerte el a jogsértést, de vállalta, hogy napi 90 percre korlátozza, mennyit használhatják a tinédzserek a Snapchat nagy részét....",
+    "content_hu": "A Snap nem ismerte el a jogsértést, de vállalta, hogy napi 90 percre korlátozza, mennyit használhatják a tinédzserek a Snapchat nagy részét.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_bb2626663b",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.portfolio.hu/articles/images-xl/u/z/e/uzemanyagar-benzinar-dizelar-benzin-dizel-uzemanyag-tankolas-benzin-uzemanyag-benzin-815108.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Megrohamozták a német benzinkutakat – Brutális drágulással indulhat az új év",
+        "link": "https://www.portfolio.hu/gazdasag/20261230/megrohamoztak-a-nemet-benzinkutakat-brutalis-dragulassal-indulhat-az-uj-ev-886385"
+      }
+    ],
+    "published_at": 1798668540,
+    "title_hu": "Megrohamozták a német benzinkutakat – Brutális drágulással indulhat az új év",
+    "lead_hu": "Hosszú sorok alakultak ki szerdán a németországi benzinkutaknál, az autósok igyekeznek kihasználni az év végén lejáró adókedvezményt. Egyesek már kannákban halmozzák fel az üzemanyagot, miközben az ol...",
+    "content_hu": "Hosszú sorok alakultak ki szerdán a németországi benzinkutaknál, az autósok igyekeznek kihasználni az év végén lejáró adókedvezményt. Egyesek már kannákban halmozzák fel az üzemanyagot, miközben az olajipari érdekképviselet szerint januártól literenként akár 30 eurócentes drágulás is jöhet - írja a BR24.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -25297,31 +25392,6 @@
     "title_hu": "Napi horoszkóp: a kreatív energiák mellett ma nem érdemes mindenre azonnal reagálni",
     "lead_hu": "Ezen a szerdán a beszélgetések viszik a prímet: van, ahol egy spontán üzenet dobhatja fel a hangulatot, máshol egy mélyebb, őszinte eszmecsere hozhat közelebb valakit. Közben több jegynél előkerül a s…",
     "content_hu": "Ezen a szerdán a beszélgetések viszik a prímet: van, ahol egy spontán üzenet dobhatja fel a hangulatot, máshol egy mélyebb, őszinte eszmecsere hozhat közelebb valakit. Közben több jegynél előkerül a saját ritmus védelme is: ne akarj mindenre egyszerre reagálni. Adj teret kreatív energiáidnak. The post Napi horoszkóp: a kreatív energiák mellett ma nem érdemes mindenre azonnal reagálni first appeared on nlc.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_1201001197",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261230/1798668436-temp-qrq4bm9na8ig4ebhfjd_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Akár 500 millió dollárt fizethet a Snapchat anyacége, hogy lezárja a pert, ami szerint szándékosan tette függővé a tiniket",
-        "link": "https://telex.hu/kulfold/2026/12/30/snapchat-snap-500-millio-dollar-fuggoseg-peren-kivuli-egyezseg"
-      }
-    ],
-    "published_at": 1798668547,
-    "title_hu": "Akár 500 millió dollárt fizethet a Snapchat anyacége, hogy lezárja a pert, ami szerint szándékosan tette függővé a tiniket",
-    "lead_hu": "A Snap nem ismerte el a jogsértést, de vállalta, hogy napi 90 percre korlátozza, mennyit használhatják a tinédzserek a Snapchat nagy részét....",
-    "content_hu": "A Snap nem ismerte el a jogsértést, de vállalta, hogy napi 90 percre korlátozza, mennyit használhatják a tinédzserek a Snapchat nagy részét.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
