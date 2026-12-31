@@ -1320,7 +1320,7 @@
     "kep_kereses": {
       "wiki": "Magyarország kormánya",
       "wiki_en": "Government of Hungary",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 60.0,
     "top_rank": 16,
@@ -2934,6 +2934,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_e560adabf4",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.vg.hu/2026/12/B7WDCRuQFAmJ052JQ0z5wbY2FuAPCWb7-j2Q1DZfglw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzMxL2JjYjQ2NGM4MWQyNzUxOGZlNjRjZTNlNDAxNWM1YzY1ZjI5NjAyZWI1MWUxNTkzYmE2NzIwZTFhZjVhNmFiZWQ.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Világgazdaság",
+        "title": "Valami nem stimmel Magyarország legújabb gyárával, már Kínában is feltűnt, hogy a Tisza-kormány alatt akadályozzák a megépítését: a debreceni BMW ihatja meg a levét – az EU állhat a háttérben",
+        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/gyar-akkumulator-kina-epites-engedelyek-bmw-tisza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Világgazdaság",
+        "title": "Kimondták: Európa legnagyobb akkumulátorgyártója lehet Magyarország, de óriási hibát követhet el a kormány – komoly veszélyre figyelmeztetett Kaderják Péter",
+        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/akkumulatoripar-magyarorszag-europa-kaderjak-peter?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798695141,
+    "title_hu": "Valami nem stimmel Magyarország legújabb gyárával, már Kínában is feltűnt, hogy a Tisza-kormány alatt akadályozzák a megépítését: a debreceni BMW ihatja meg a levét – az EU állhat a háttérben",
+    "lead_hu": "A szigorodó magyarországi hatósági ellenőrzések pedig az egész debreceni akkumulátoripari ellátási láncra hatással lehetnek.",
+    "content_hu": "A szigorodó magyarországi hatósági ellenőrzések pedig az egész debreceni akkumulátoripari ellátási láncra hatással lehetnek.",
+    "importance_score": 40.0,
+    "top_rank": 42,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_891f2cc53b",
     "tags": [
       "villamos-energia",
@@ -2984,7 +3014,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 42,
+    "top_rank": 43,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3039,7 +3069,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 43,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3095,7 +3125,7 @@
       "wiki_en": "Gyöngyös"
     },
     "importance_score": 40.0,
-    "top_rank": 44,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3151,7 +3181,7 @@
       "wiki_en": "Luca de Meo"
     },
     "importance_score": 40.0,
-    "top_rank": 45,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3206,7 +3236,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 46,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3257,7 +3287,7 @@
     "lead_hu": "A Google közlése szerint december 24-én és 25-én illetéktelenek fértek hozzá egy belső felhőrendszerhez, és megszerezték a Gemini 4 Hydrogen, valamint a Gemini 4 Carbon kódjának másolatát. A vállalat nem talált bizonyítékot arra, hogy a támadók módosították volna a modelleket, ügyféladatokat értek volna el, vagy belső munkatárs segítette volna őket.",
     "content_hu": "• **December 24-én és 25-én történt a behatolás.** A támadók a Gemini 4 Hydrogen és a Gemini 4 Carbon kódját futtató belső, felhőalapú tesztkörnyezethez fértek hozzá.\n\n• **Alkalmazotti hozzáférési adatokhoz kapcsolódó sérülékenységet használtak ki.** A Google nem közölte, pontosan milyen adatok kompromittálódtak, illetve mekkora mennyiségű kódot másoltak le.\n\n• **A támadást automatizált rendszer hajtotta végre.** A Google tájékoztatása szerint nincs bizonyíték arra, hogy a modelleket megváltoztatták, belső munkatárs közreműködött, ügyféladatokhoz vagy még fejlesztés alatt álló modellekhez fértek hozzá.\n\n• **A megszerzett adatok között nem voltak a modellek betanításakor létrejött paraméterek.** A vállalat szerint az incidens modellkódokat és üzleti titoknak számító információkat érintett; az eltulajdonított adatok pontos köre nem ismert.\n\n• **A két modell eltérő feladatokra készült.** A Hydrogen gyors ügynöki műveletekre optimalizált rendszer, a Carbon pedig összetettebb problémák megoldására, kódgenerálásra és kiberbiztonsági feladatokra szolgál.\n\n• **A Google bűnüldöző szervekkel vizsgálja az esetet.** A cég a támadás körülményeinek és az elkövetők kilétének feltárásán dolgozik.",
     "importance_score": 40.0,
-    "top_rank": 47,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3312,7 +3342,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 48,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3355,7 +3385,37 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 49,
+    "top_rank": 50,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_9303511008",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2216928860-bikapiac-tozsde-wall-street-arany-reszvenypiac-befektetes-reszveny-tok-874554.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "85 éve nem látott évzárás jöhet az amerikai tőzsdén",
+        "link": "https://www.portfolio.hu/befektetes/20261231/85-eve-nem-latott-evzaras-johet-az-amerikai-tozsden-886403"
+      },
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "A második világháború óta nem látott évzárás jöhet az amerikai tőzsdén",
+        "link": "https://www.portfolio.hu/befektetes/20261231/a-masodik-vilaghaboru-ota-nem-latott-evzaras-johet-az-amerikai-tozsden-886403"
+      }
+    ],
+    "published_at": 1798703580,
+    "title_hu": "85 éve nem látott évzárás jöhet az amerikai tőzsdén",
+    "lead_hu": "Három nap alatt elolvadt az S&P 500 decemberi nyeresége. Ha ma nem sikerül ledolgoznia a mínuszt, 1941 óta először zárhatja veszteséggel az év utolsó négy hónapjának mindegyikét az amerikai részvényin…",
+    "content_hu": "Három nap alatt elolvadt az S&P 500 decemberi nyeresége. Ha ma nem sikerül ledolgoznia a mínuszt, 1941 óta először zárhatja veszteséggel az év utolsó négy hónapjának mindegyikét az amerikai részvényindex. A határidős jegyzések egyelőre Európában és Amerikában is esést vetítenek előre, közben az olaj és a réz ára is megugrott.",
+    "importance_score": 35.0,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3398,7 +3458,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 50,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3441,7 +3501,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 51,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3484,7 +3544,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 52,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3544,7 +3604,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 53,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3587,7 +3647,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 54,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3630,7 +3690,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 55,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3673,7 +3733,7 @@
       "wiki_en": "Cuba"
     },
     "importance_score": 35.0,
-    "top_rank": 56,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3716,7 +3776,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 57,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3760,7 +3820,7 @@
       "wiki_en": "California"
     },
     "importance_score": 35.0,
-    "top_rank": 58,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3803,7 +3863,7 @@
       "wiki_en": "Burnet Institute"
     },
     "importance_score": 35.0,
-    "top_rank": 59,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3847,7 +3907,7 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 35.0,
-    "top_rank": 60,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3890,7 +3950,7 @@
       "wiki_en": "Győri Audi ETO KC"
     },
     "importance_score": 35.0,
-    "top_rank": 61,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3940,7 +4000,7 @@
       "wiki_en": "Vienna Philharmonic"
     },
     "importance_score": 35.0,
-    "top_rank": 62,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3990,7 +4050,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 35.0,
-    "top_rank": 63,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4035,7 +4095,7 @@
     "lead_hu": "A Tisza Párt választási győzelmét követően a Fidesz támogatottsága és politikai mozgástere is visszaesett a beszámolók szerint. Az év végi értékelések a párt belső nehézségeit és a NER gazdasági környezetének megrendülését is kiemelték.",
     "content_hu": "• **Visszaeső támogatottság** A 444 által idézett adatok szerint a Fidesz támogatottsága három évtizedes mélypontra került; a 30 év alattiak körében 6 százalékos, a Tisza Párt híveinek számát 4,4 millióra, a Fideszét 1,1 millióra tették.\n\n• **A választási vereség következményei** A Telex év végi elemzése szerint a Tisza Párt kétharmados győzelme az államigazgatás, a gazdasági holdudvar és a Fidesz szavazótábora szempontjából is súlyos fordulatot hozott.\n\n• **Átrendeződés a párt körül** Az elemzés több korábbi fideszes politikus visszalépéséről vagy pályamódosításáról számolt be, miközben a párt parlamenti frakciójának összetétele is megváltozott.\n\n• **Év végi politikai mérleg** A Magyar Hang műsorában a kormányváltás várakozásai, a Tisza-kormány összetétele, az alkotmányozás és a Fideszhez kötött korrupciós ügyek is napirendre kerültek.",
     "importance_score": 30.0,
-    "top_rank": 64,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4084,7 +4144,7 @@
       "wiki_en": "Sébastien Lecornu"
     },
     "importance_score": 30.0,
-    "top_rank": 65,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4134,7 +4194,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 30.0,
-    "top_rank": 66,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4184,7 +4244,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 67,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4233,7 +4293,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 68,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4282,7 +4342,7 @@
       "wiki_en": "Social Democratic Party of Austria"
     },
     "importance_score": 30.0,
-    "top_rank": 69,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4317,7 +4377,7 @@
     "lead_hu": "A város hivatásos tűzoltói siettek a tűzhöz....",
     "content_hu": "A város hivatásos tűzoltói siettek a tűzhöz.",
     "importance_score": 30.0,
-    "top_rank": 70,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4352,7 +4412,7 @@
     "lead_hu": "Két autó karambolozott a Markusovszky utcában....",
     "content_hu": "Két autó karambolozott a Markusovszky utcában.",
     "importance_score": 30.0,
-    "top_rank": 71,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4401,7 +4461,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 72,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4431,7 +4491,7 @@
     "lead_hu": "Thrilleketől a romantikus komédiákig.",
     "content_hu": "Thrilleketől a romantikus komédiákig.",
     "importance_score": 28.0,
-    "top_rank": 73,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4474,7 +4534,7 @@
       "wiki_en": "MBH Bank"
     },
     "importance_score": 28.0,
-    "top_rank": 74,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4517,7 +4577,7 @@
       "wiki_en": "Democratic Alliance of Hungarians in Romania"
     },
     "importance_score": 25.0,
-    "top_rank": 75,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4560,7 +4620,7 @@
       "wiki_en": "Government of Hungary"
     },
     "importance_score": 25.0,
-    "top_rank": 76,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4590,7 +4650,7 @@
     "lead_hu": "Mi történik majd, ha a lap egyik újságírója a kormányhivatal működésében talál valami disznóságot?",
     "content_hu": "Mi történik majd, ha a lap egyik újságírója a kormányhivatal működésében talál valami disznóságot?",
     "importance_score": 25.0,
-    "top_rank": 77,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4634,7 +4694,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 78,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4677,7 +4737,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 79,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4720,7 +4780,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 80,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4781,7 +4841,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 81,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4825,7 +4885,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 82,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4855,7 +4915,7 @@
     "lead_hu": "Több műtétet végeznének naponta.",
     "content_hu": "Több műtétet végeznének naponta.",
     "importance_score": 25.0,
-    "top_rank": 83,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4898,7 +4958,7 @@
       "wiki_en": "Jeffrey Epstein"
     },
     "importance_score": 23.0,
-    "top_rank": 84,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4937,7 +4997,7 @@
     "lead_hu": "A Liverpool 5-2-re győzte le az Aston Villát, miután kétgólos hátrányból fordított. Szoboszlai Dominik két gólpasszal járult hozzá csapata sikeréhez.",
     "content_hu": "• **Kétgólos Villa-előny** Az Aston Villa 2-0-ra vezetett, mielőtt Tyrone Mings kiállítása után a Liverpool emberelőnybe került.\n\n• **Liverpool-fordítás** A vendégek ledolgozták a hátrányukat, majd 5-2-re megnyerték a mérkőzést. A gólszerzők között Alexis Mac Allister, Federico Chiesa, Lewis Koumas és Florian Wirtz is szerepelt.\n\n• **Szoboszlai két asszisztja** A magyar középpályás Mac Allister és Wirtz találatához adott gólpasszt, és végigjátszotta a találkozót.",
     "importance_score": 23.0,
-    "top_rank": 85,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4979,8 +5039,8 @@
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 23.0,
-    "top_rank": 86,
+    "importance_score": 20.0,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5023,7 +5083,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 87,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5066,7 +5126,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 88,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5110,7 +5170,7 @@
       "wiki_en": "Győri Audi ETO KC"
     },
     "importance_score": 20.0,
-    "top_rank": 89,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5153,7 +5213,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 90,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5196,7 +5256,7 @@
       "wiki_en": "Hungarian State Railways"
     },
     "importance_score": 20.0,
-    "top_rank": 91,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5239,7 +5299,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 92,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5282,7 +5342,7 @@
       "wiki_en": "Fidesz"
     },
     "importance_score": 20.0,
-    "top_rank": 93,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5325,7 +5385,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 94,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5368,7 +5428,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 95,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5411,7 +5471,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 96,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5454,7 +5514,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 97,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5498,7 +5558,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 98,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5541,7 +5601,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 99,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5584,7 +5644,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 100,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5614,7 +5674,7 @@
     "lead_hu": "Az orosz ombudsman a hazatérő katonák beszámolóira hivatkozva azt állította, hogy javultak a fogva tartás körülményei, miután ukrán kollégájával felkeresték a fogva tartás helyszíneit.",
     "content_hu": "Az orosz ombudsman a hazatérő katonák beszámolóira hivatkozva azt állította, hogy javultak a fogva tartás körülményei, miután ukrán kollégájával felkeresték a fogva tartás helyszíneit.",
     "importance_score": 20.0,
-    "top_rank": 101,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5657,7 +5717,7 @@
       "wiki_en": "Déli railway station"
     },
     "importance_score": 20.0,
-    "top_rank": 102,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5700,7 +5760,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 20.0,
-    "top_rank": 103,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5743,7 +5803,7 @@
       "wiki_en": "Ursula von der Leyen"
     },
     "importance_score": 20.0,
-    "top_rank": 104,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5786,7 +5846,7 @@
       "wiki_en": "Szolnok"
     },
     "importance_score": 20.0,
-    "top_rank": 105,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5829,7 +5889,7 @@
       "wiki_en": "Moderna"
     },
     "importance_score": 20.0,
-    "top_rank": 106,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5872,7 +5932,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 107,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5915,7 +5975,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 108,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5958,7 +6018,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 20.0,
-    "top_rank": 109,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6001,7 +6061,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 110,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6044,7 +6104,7 @@
       "wiki_en": "Romanian Air Force"
     },
     "importance_score": 20.0,
-    "top_rank": 111,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6087,7 +6147,7 @@
       "wiki_en": "Beau Greaves"
     },
     "importance_score": 20.0,
-    "top_rank": 112,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6130,7 +6190,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 113,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6173,7 +6233,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 114,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6216,7 +6276,7 @@
       "wiki_en": "Leverkusen"
     },
     "importance_score": 20.0,
-    "top_rank": 115,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6246,7 +6306,7 @@
     "lead_hu": "Hét év alatt több mint másfél millió autóval zsugorodott az uniós újautó-piac, miközben gyökeresen átalakultak az erőviszonyok. A Ford forgalma közel kétharmadával, az Opelé több mint felével esett vi…",
     "content_hu": "Hét év alatt több mint másfél millió autóval zsugorodott az uniós újautó-piac, miközben gyökeresen átalakultak az erőviszonyok. A Ford forgalma közel kétharmadával, az Opelé több mint felével esett vissza, a kínai gyártók pedig sorra előzik meg a patinás márkákat. Mindeközben a hagyományos benzines és dízelautók piaci részesedése közel 90 százalékról alig több mint 27 százalékra zuhant.",
     "importance_score": 20.0,
-    "top_rank": 116,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6306,7 +6366,7 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 20.0,
-    "top_rank": 117,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6349,7 +6409,7 @@
       "wiki_en": "Khaemweset"
     },
     "importance_score": 20.0,
-    "top_rank": 118,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6379,7 +6439,7 @@
     "lead_hu": "Forgalomkorlátozásra kell készülniük az autósoknak december 31-én Dombóvár belvárosában.",
     "content_hu": "Forgalomkorlátozásra kell készülniük az autósoknak december 31-én Dombóvár belvárosában.",
     "importance_score": 20.0,
-    "top_rank": 119,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6422,7 +6482,7 @@
       "wiki_en": "Alliance for the Union of Romanians"
     },
     "importance_score": 20.0,
-    "top_rank": 120,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6465,7 +6525,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 121,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6508,7 +6568,7 @@
       "wiki_en": "Hungarian State Railways"
     },
     "importance_score": 20.0,
-    "top_rank": 122,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6551,7 +6611,7 @@
       "wiki_en": "Leaning Tower of Pisa"
     },
     "importance_score": 20.0,
-    "top_rank": 123,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6581,7 +6641,7 @@
     "lead_hu": "Az egykori LMP-s politikus szerint a Tisza-frakció több tagjának még egy előre megírt szöveg felolvasása is komoly nehézséget okoz.",
     "content_hu": "Az egykori LMP-s politikus szerint a Tisza-frakció több tagjának még egy előre megírt szöveg felolvasása is komoly nehézséget okoz.",
     "importance_score": 20.0,
-    "top_rank": 124,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6611,7 +6671,7 @@
     "lead_hu": "Új adószabályok lépnek életbe az új év első napján, módosul a nyugdíjak és a családtámogatások kiszámításának néhány fontos részlete, de a közlekedésben is jönnek fontos változások.",
     "content_hu": "Új adószabályok lépnek életbe az új év első napján, módosul a nyugdíjak és a családtámogatások kiszámításának néhány fontos részlete, de a közlekedésben is jönnek fontos változások.",
     "importance_score": 20.0,
-    "top_rank": 125,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6654,7 +6714,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 126,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6693,7 +6753,7 @@
     "lead_hu": "Nyolcra emelkedett a halálos áldozatok száma, miután szerdán reggel kiemelték az utolsó keresett ember holttestét a németországi Leverkusenben összeomlott lakóház romjai alól. A hatóságok egy 56 éves lakót gyanúsítanak azzal, hogy szándékosan idézhette elő a tüzet és a robbanást.",
     "content_hu": "• **Nyolc halálos áldozat** A négyemeletes lakóház hétfői összeomlása után szerdán reggel megtalálták az utolsó keresett embert is. Az áldozatok között egy hétéves kislány, három 29, 54 és 67 éves férfi, valamint egy 56 éves nő is van; egy ember személyazonosságát még nem állapították meg.\n\n• **Folytatódik a helyszín átvizsgálása** Eltűntként már senkit sem tartanak nyilván, a mentők azonban tovább kutatnak, hogy kizárják további áldozatok jelenlétét. A kereséshez többek között kotrógépeket, kutyákat, drónokat és kamerás eszközöket használtak.\n\n• **Egy lakót gyanúsítanak** A rendőrség és az ügyészség szerint az épület 56 éves lakója okozhatta szándékosan a tüzet és a robbanást. A súlyosan sérült férfit kórházban ápolják, ezért egyelőre nem tudták kihallgatni; a nyomozók elektronikus eszközöket és felvételeket is vizsgálnak.",
     "importance_score": 20.0,
-    "top_rank": 127,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6723,7 +6783,7 @@
     "lead_hu": "Az év utolsó napján már nem érdemes rohanni, futni viszont annál inkább!",
     "content_hu": "Az év utolsó napján már nem érdemes rohanni, futni viszont annál inkább!",
     "importance_score": 20.0,
-    "top_rank": 128,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6766,7 +6826,37 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 129,
+    "top_rank": 131,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_67496e7f83",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.hirtv.hu/2026/12/RbjWhCcJFg5NXuXf5unlMwboVLpZpuuVDo8Bie8-1Hk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8zMC83YmYxZjY2NDE1Nzk5ZTlmNTdlMmQ1MTJjY2Y2NzI4YmU0MmYwNTM0YWZkYWNmZDg1MDdkZGFlYTg4NDQ1NzE2.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Hír TV",
+        "title": "Miért buknak el az újévi fogadalmak?",
+        "link": "https://hirtv.origo.hu/hirtvszines/2026/12/miert-buknak-el-az-ujevi-fogadalmak"
+      },
+      {
+        "source": "Hír TV",
+        "title": "Mit érdemes enni szilveszterkor és újévkor?",
+        "link": "https://hirtv.origo.hu/hirtvszines/2026/12/mit-erdemes-enni-szilveszterkor-es-ujevkor"
+      }
+    ],
+    "published_at": 1798621839,
+    "title_hu": "Miért buknak el az újévi fogadalmak?",
+    "lead_hu": "Minden második magyar tesz újévi fogadalmat.",
+    "content_hu": "Minden második magyar tesz újévi fogadalmat.",
+    "importance_score": 20.0,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6805,7 +6895,7 @@
     "lead_hu": "A novemberben indult várólista-csökkentési program keretében húszezer, legalább fél éve műtétre váró beteget kerestek meg. Közülük négyezren már nem igénylik a beavatkozást, máshol megoperálták őket, vagy egészségi állapotuk miatt jelenleg nem műthetők.",
     "content_hu": "• **A várólisták felülvizsgálata** során húszezer, több mint hat hónapja műtétre váró beteget kerestek meg. Négyezer ember esetében kiderült, hogy már nem kérik a beavatkozást, máshol elvégezték a műtétet, vagy egyelőre nem alkalmasak rá.\n\n• **A szakmai munka alapja** a betegvizsgálatok egyszerűsítésének és a műtétre várók kiválasztási szempontjainak áttekintése volt.\n\n• **Jövő évtől új eszközök és ösztönzők** is támogathatják a várólisták rövidítését. Az intézmények munkáját a betegelégedettségi eredmények közzétételével is értékelnék.\n\n• **Növelnék a műtők teljesítményét:** egy ortopédiai műtőben a 8 és 15 óra közötti időszakban jellemző három beavatkozás helyett négyet végeznének el. A kisebb műtétekbe 16 egynapos sebészeti központot is bevonnának.",
     "importance_score": 20.0,
-    "top_rank": 130,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6848,9 +6938,84 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 131,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_1d99f6bd00",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://femina.hu/neon/media/renditions/442/442292/802c08519eda119b.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Femina",
+        "title": "Óriási változások jönnek holnaptól a közösségi közlekedésben: közel 400 ezer magyart érint",
+        "link": "https://femina.hu/utazas/budapest-kornyeki-kozlekedes-valtozasok/"
+      }
+    ],
+    "published_at": 1798704600,
+    "title_hu": "Óriási változások jönnek holnaptól a közösségi közlekedésben: közel 400 ezer magyart érint",
+    "lead_hu": "Ezekre a változásokra lehet számítani 2027-től....",
+    "content_hu": "Ezekre a változásokra lehet számítani 2027-től.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_b739627a85",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.vg.hu/2026/12/yOrvnIXAl3cy5eUDr22gL_gzCGCUwjcEEVYPpMAxy6Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzMxLzhhY2MyNmZjMWQ3MjZjOTg0NzM1ZjY1YTY5Y2JhM2YzODhkNGRkNDk2NzZkMWEzZDYzYjNjYWMwNGRhY2Y3OWY.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Világgazdaság",
+        "title": "Moszkva megszólalt az év végén Magyarországról: a külügyminisztériumból vázolták fel, mi lesz az orosz energiával és Paks II-vel – egyértelműen a Tisza-kormányra hárították a felelősséget",
+        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/paks-ii-atomeromu-oroszok-magyar-kormanyra-varnak-tisza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798704542,
+    "title_hu": "Moszkva megszólalt az év végén Magyarországról: a külügyminisztériumból vázolták fel, mi lesz az orosz energiával és Paks II-vel – egyértelműen a Tisza-kormányra hárították a felelősséget",
+    "lead_hu": "Paks II. ügyében az oroszok a magyar kormány döntésére várnak....",
+    "content_hu": "Paks II. ügyében az oroszok a magyar kormány döntésére várnak.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_628809859a",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "444.hu",
+        "title": "Szociális államtitkár: A kormány 2027-ben társadalmi érzékenyítő kampányt is indít",
+        "link": "https://444.hu/2026/12/31/szocialis-allamtitkar-a-kormany-2027-ben-tarsadalmi-erzekenyito-kampanyt-is-indit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      }
+    ],
+    "published_at": 1798704289,
+    "title_hu": "Szociális államtitkár: A kormány 2027-ben társadalmi érzékenyítő kampányt is indít",
+    "lead_hu": "Szabó-Tóth Kinga a zalaszentbalázsi gyermekgyilkossággal kapcsolatban arról írt, hogy a rasszizmus nem elfogadható....",
+    "content_hu": "Szabó-Tóth Kinga a zalaszentbalázsi gyermekgyilkossággal kapcsolatban arról írt, hogy a rasszizmus nem elfogadható.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_4cdff9167a",
@@ -7028,6 +7193,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_a9e0a39bbd",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.boon.hu/2026/12/r65aXh9g5jyyfwRu2f3t4SbfRLUz_ThL6Wygc0exhKY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib29uL2ltYWdlcy8yMDI2LzEyLzMxLzVhZDExYzRiMWVmMWEwNWVjYTM5YWVmY2VmZjA2NGNlODI0YjFhNDYzODU4YTk5YzJiNDU0YmJjMmU4MjI1OTg.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BOON (Borsod)",
+        "title": "Bővült a lista: szigorúbb környezetvédelmi felügyelet alá kerülnek a miskolci akkumulátorgyárak is!",
+        "link": "https://www.boon.hu/helyi-kozelet/2026/12/miskolci-akkumulatorgyarak-szabalyozas-dontes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798704000,
+    "title_hu": "Bővült a lista: szigorúbb környezetvédelmi felügyelet alá kerülnek a miskolci akkumulátorgyárak is!",
+    "lead_hu": "Az új döntés a Magyar Közlönyben jelent meg....",
+    "content_hu": "Az új döntés a Magyar Közlönyben jelent meg.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_3c8e64b1a9",
     "tags": [
       "altalanos"
@@ -7153,31 +7343,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_9303511008",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2216928860-bikapiac-tozsde-wall-street-arany-reszvenypiac-befektetes-reszveny-tok-874554.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "85 éve nem látott évzárás jöhet az amerikai tőzsdén",
-        "link": "https://www.portfolio.hu/befektetes/20261231/85-eve-nem-latott-evzaras-johet-az-amerikai-tozsden-886403"
-      }
-    ],
-    "published_at": 1798703580,
-    "title_hu": "85 éve nem látott évzárás jöhet az amerikai tőzsdén",
-    "lead_hu": "Három nap alatt elolvadt az S&P 500 decemberi nyeresége. Ha ma nem sikerül ledolgoznia a mínuszt, 1941 óta először zárhatja veszteséggel az év utolsó négy hónapjának mindegyikét az amerikai részvényin…",
-    "content_hu": "Három nap alatt elolvadt az S&P 500 decemberi nyeresége. Ha ma nem sikerül ledolgoznia a mínuszt, 1941 óta először zárhatja veszteséggel az év utolsó négy hónapjának mindegyikét az amerikai részvényindex. A határidős jegyzések egyelőre Európában és Amerikában is esést vetítenek előre, közben az olaj és a réz ára is megugrott.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_8ec565d33c",
     "tags": [
       "altalanos"
@@ -7278,6 +7443,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_55d0ac6c30",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.haon.hu/2026/12/IqLLRqVfeclLkE9KOewl8rxZckEky7ZmKcJexky_pdI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oYW9uL2ltYWdlcy8yMDI2LzEyLzMwLzQ1MDU3MjQyNzgxODIyM2VmYzVkNTk1MzJlYjVmZTk2MTlkYWM2NmY3NDdiMmNjMDZjZDM3YzAyYmUzNjA3NGE.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HAON (Hajdú-Bihar)",
+        "title": "Durva illegális tűzijáték-bizniszre csaptak le a rendőrök Debrecenben",
+        "link": "https://www.haon.hu/helyi-kek-hirek/2026/12/tuzijatek-petarda-pirotechnika-rendorseg-debrecen?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798703043,
+    "title_hu": "Durva illegális tűzijáték-bizniszre csaptak le a rendőrök Debrecenben",
+    "lead_hu": "Lecsaptak rá a rendőrök....",
+    "content_hu": "Lecsaptak rá a rendőrök.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_3a34c3b389",
     "tags": [
       "gazdasag"
@@ -7297,6 +7487,31 @@
     "title_hu": "Hirtelen kilőtt az olaj és a gáz ára!",
     "lead_hu": "Nagyot emelkedett az olaj és az európai földgáz ára az év utolsó kereskedési napján, miután sajtóértesülések szerint Donald Trump újabb nagyszabású katonai csapásokat mérlegel Irán ellen.",
     "content_hu": "Nagyot emelkedett az olaj és az európai földgáz ára az év utolsó kereskedési napján, miután sajtóértesülések szerint Donald Trump újabb nagyszabású katonai csapásokat mérlegel Irán ellen.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_e169b41b5b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.haon.hu/2026/12/A8sLcTI2r3PHKOTDtadahbbjHGCOH8N-GfjTHpKkptM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oYW9uL2ltYWdlcy8yMDI2LzEyLzMxL2EwZDYxZmY2ZmRlMzg2MWViMjI4ZTIyNmRkZWRiZDZmNjYwOWRiZDA2OGUyODU4ZmQ1NmQxODBhNWUyYzllZWQ.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HAON (Hajdú-Bihar)",
+        "title": "Autó gyulladt ki Hajdú-Biharban, a tűz a garázstetőre is átterjedt",
+        "link": "https://www.haon.hu/helyi-kek-hirek/2026/12/tuz-garazs-debrecen-letavertes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798702880,
+    "title_hu": "Autó gyulladt ki Hajdú-Biharban, a tűz a garázstetőre is átterjedt",
+    "lead_hu": "A létavértesi önkormányzati és a debreceni hivatásos tűzoltók vonultak a helyszínre....",
+    "content_hu": "A létavértesi önkormányzati és a debreceni hivatásos tűzoltók vonultak a helyszínre.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -9472,31 +9687,6 @@
     "title_hu": "Sztárfellépőkkel búcsúztatták az óévet a babóti jégpályán – videó",
     "lead_hu": "Babóton december 30-án előszilveszteri bulival várták a szórakozni vágyókat a jégpályán.",
     "content_hu": "Babóton december 30-án előszilveszteri bulival várták a szórakozni vágyókat a jégpályán.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e560adabf4",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.vg.hu/2026/12/B7WDCRuQFAmJ052JQ0z5wbY2FuAPCWb7-j2Q1DZfglw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzMxL2JjYjQ2NGM4MWQyNzUxOGZlNjRjZTNlNDAxNWM1YzY1ZjI5NjAyZWI1MWUxNTkzYmE2NzIwZTFhZjVhNmFiZWQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Világgazdaság",
-        "title": "Valami nem stimmel Magyarország legújabb gyárával, már Kínában is feltűnt, hogy a Tisza-kormány alatt akadályozzák a megépítését: a debreceni BMW ihatja meg a levét – az EU állhat a háttérben",
-        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/gyar-akkumulator-kina-epites-engedelyek-bmw-tisza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798695141,
-    "title_hu": "Valami nem stimmel Magyarország legújabb gyárával, már Kínában is feltűnt, hogy a Tisza-kormány alatt akadályozzák a megépítését: a debreceni BMW ihatja meg a levét – az EU állhat a háttérben",
-    "lead_hu": "A szigorodó magyarországi hatósági ellenőrzések pedig az egész debreceni akkumulátoripari ellátási láncra hatással lehetnek.",
-    "content_hu": "A szigorodó magyarországi hatósági ellenőrzések pedig az egész debreceni akkumulátoripari ellátási láncra hatással lehetnek.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -23603,31 +23793,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_67496e7f83",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.hirtv.hu/2026/12/RbjWhCcJFg5NXuXf5unlMwboVLpZpuuVDo8Bie8-1Hk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8zMC83YmYxZjY2NDE1Nzk5ZTlmNTdlMmQ1MTJjY2Y2NzI4YmU0MmYwNTM0YWZkYWNmZDg1MDdkZGFlYTg4NDQ1NzE2.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Hír TV",
-        "title": "Miért buknak el az újévi fogadalmak?",
-        "link": "https://hirtv.origo.hu/hirtvszines/2026/12/miert-buknak-el-az-ujevi-fogadalmak"
-      }
-    ],
-    "published_at": 1798621839,
-    "title_hu": "Miért buknak el az újévi fogadalmak?",
-    "lead_hu": "Minden második magyar tesz újévi fogadalmat.",
-    "content_hu": "Minden második magyar tesz újévi fogadalmat.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_d44d1b357f",
     "tags": [
       "altalanos"
@@ -24947,131 +25112,6 @@
     "title_hu": "Idén is mi voltunk az unió legnagyobb gáztermelője",
     "lead_hu": "Ennek ellenére importra szorulunk, de jövőre, a Neptun Deep projektnek köszönhetően, változik a helyzet.",
     "content_hu": "Ennek ellenére importra szorulunk, de jövőre, a Neptun Deep projektnek köszönhetően, változik a helyzet.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e79d723d8c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/30/cikk_SP2_6667-1536x1152.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Évértékelő – Burleanu szerint csalódást okozott a román válogatott 2026-os éve",
-        "link": "https://maszol.ro/sport/Evertekelo-Burleanu-szerint-csalodast-okozott-a-roman-valogatott-2026-os-eve"
-      }
-    ],
-    "published_at": 1798618266,
-    "title_hu": "Évértékelő – Burleanu szerint csalódást okozott a román válogatott 2026-os éve",
-    "lead_hu": "Răzvan Burleanu a korosztályos válogatottak eredményeiben és a fiatal játékosok fejlődésében biztató jeleket lát.",
-    "content_hu": "Răzvan Burleanu a korosztályos válogatottak eredményeiben és a fiatal játékosok fejlődésében biztató jeleket lát.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e17d49b2c3",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7314/73144/731440/73144035_5387545_985e06a1c5d16adeca68df31b8280bc0_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Nézőpont kérdése, hogy félig tele, vagy félig üres-e a pohár, hogyha női teniszezőink 2026-os évéről beszélünk",
-        "link": "https://index.hu/sport/tenisz/2026/12/30/magyar-tenisz-2026-noi-jatekosaink-eredmenyei-bondar-anna-udvardy-panna-galfi-dalma-stollar-fanny/"
-      }
-    ],
-    "published_at": 1798618140,
-    "title_hu": "Nézőpont kérdése, hogy félig tele, vagy félig üres-e a pohár, hogyha női teniszezőink 2026-os évéről beszélünk",
-    "lead_hu": "Bondár zárta legeredményesebben a szezont, Udvardy az év végre kiesett a top 100-ból.",
-    "content_hu": "Bondár zárta legeredményesebben a szezont, Udvardy az év végre kiesett a top 100-ból.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_9f28dc2417",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ATV",
-        "title": "Ez volt az idei karácsony slágerajándéka: 20-30 százalékkal többet vettek belőlük",
-        "link": "https://www.atv.hu/belfold/20261230/karacsony-forgalom-roller-teve/"
-      }
-    ],
-    "published_at": 1798618140,
-    "title_hu": "Ez volt az idei karácsony slágerajándéka: 20-30 százalékkal többet vettek belőlük",
-    "lead_hu": "Meglepő fordulatokat hozott az idei karácsony a boltokban: az OLED tévék és a játékkonzolok iránt óriási volt a kereslet, a rollerek eladása viszont látványosan bezuhant.",
-    "content_hu": "Meglepő fordulatokat hozott az idei karácsony a boltokban: az OLED tévék és a játékkonzolok iránt óriási volt a kereslet, a rollerek eladása viszont látványosan bezuhant.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_df5770c4ed",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261230/1798618024-temp-ka6hnoeglvbkfkpeppi_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Telex - Belföld",
-        "title": "Több mint száz amerikai jogász adott ki közleményt arról, hogy Kuba megtámadása sértette a nemzetközi jogot",
-        "link": "https://telex.hu/kulfold/2026/12/30/donald-trump-kuba-tamadas-nemzetkozi-jog"
-      }
-    ],
-    "published_at": 1798618077,
-    "title_hu": "Több mint száz amerikai jogász adott ki közleményt arról, hogy Kuba megtámadása sértette a nemzetközi jogot",
-    "lead_hu": "Az aláírók között van például harvardi, stanfordi és a Yale-en dolgozó oktató is.",
-    "content_hu": "Az aláírók között van például harvardi, stanfordi és a Yale-en dolgozó oktató is.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_61d93bb4ae",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/30/cikk_722986331_1707103896966060_7447570444172568045_n.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Apai örömök – Megszületett Neymar ötödik gyermeke",
-        "link": "https://maszol.ro/sport/apai-oromok-Megszuletett-Neymar-otodik-gyermeke"
-      }
-    ],
-    "published_at": 1798618043,
-    "title_hu": "Apai örömök – Megszületett Neymar ötödik gyermeke",
-    "lead_hu": "Ötödik gyermeke világrajöttének örülhet Neymar, a brazil labdarúgó.",
-    "content_hu": "Ötödik gyermeke világrajöttének örülhet Neymar, a brazil labdarúgó.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
