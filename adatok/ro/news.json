@@ -249,11 +249,6 @@
     "title_ro": "Metsola și von der Leyen au transmis mesaje la două decenii de la aderarea României la UE",
     "lead_ro": "Roberta Metsola și Ursula von der Leyen s-au adresat românilor prin mesaje video cu ocazia împlinirii a douăzeci de ani de la aderarea țării la Uniunea Europeană. Aniversarea va fi marcată la 1 ianuarie 2027, iar etapele importante ale pregătirii aderării s-au desfășurat între 1995 și 2005.",
     "content_ro": "• **Aniversarea:** România a devenit membră a Uniunii Europene la 1 ianuarie 2007, astfel că două decenii de la aderare se împlinesc la 1 ianuarie 2027. Bulgaria a intrat în UE în aceeași zi, numărul statelor membre a crescut de la 25 la 27, iar limba română a devenit una dintre cele 23 de limbi oficiale ale Uniunii.\n\n• **Mesajul Robertei Metsola:** Președinta Parlamentului European și-a început mesajul video din 31 decembrie în limba română, apoi a continuat în engleză. Ea a evidențiat contribuția și determinarea românilor în construirea viitorului european comun și a subliniat importanța unității.\n\n• **Etapele aderării:** România a depus cererea de aderare în 1995, iar negocierile au început în 2000. Discuțiile s-au încheiat în decembrie 2004, iar Traian Băsescu a semnat Tratatul de Aderare la Luxemburg, la 25 aprilie 2005.\n\n• **Evaluarea Ursulei von der Leyen:** Președinta Comisiei Europene a menționat peste 100 de miliarde de euro în fonduri europene printre factorii care au sprijinit dezvoltarea României. Ea a evidențiat investițiile în drumuri, școli și spitale, programul Erasmus+, creșterea exporturilor și a veniturilor, precum și evoluția industriei auto, a sectorului de apărare și a tehnologiei.\n\n• **Rolul european al României:** Potrivit Ursulei von der Leyen, România contribuie la securitatea regiunii Mării Negre, iar resursele sale naturale sprijină aprovizionarea zonei. Pompierii români participă și la operațiuni de salvare în alte țări europene.",
-    "kep_kereses": {
-      "wiki": "Ursula von der Leyen",
-      "wiki_en": "Ursula von der Leyen",
-      "probak": 2
-    },
     "importance_score": 145.0,
     "top_rank": 2,
     "is_top_hero": false,
@@ -969,7 +964,7 @@
       "wiki": "",
       "wiki_en": ""
     },
-    "importance_score": 93.0,
+    "importance_score": 90.0,
     "top_rank": 9,
     "is_top_hero": false,
     "is_top_list": true
@@ -1297,6 +1292,70 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_1944291f1d",
+    "tags": [
+      "becsi-ujevi-koncert",
+      "tugan-szohijev",
+      "ukrajna",
+      "balti-allamok"
+    ],
+    "fingerprint": "e55764178fb30752fbcddf6ab23b2bbe",
+    "synth_links": [
+      "https://hotnews.ro/radioteleviziunile-publice-din-tarile-baltice-nu-vor-mai-transmite-concertul-de-anul-nou-de-la-viena-in-semn-de-solidaritate-cu-ucraina-2446024",
+      "https://stirileprotv.ro/stiri/international/mai-multe-tari-din-europa-nu-mai-transmit-concertul-de-anul-nou-de-la-viena-dirijorul-rus-refuza-sa-condamne-razboiul.html",
+      "https://www.ebihoreanul.ro/stiri/cand-se-transmite-concertul-de-anul-nou-de-la-viena-controverse-in-jurul-dirijorului-rus-ales-pentru-editia-din-2027-207749.html",
+      "https://www.g4media.ro/filarmonica-din-viena-boicotata-de-tarile-baltice-si-ucraina-concertul-de-anul-nou-nu-va-fi-difuzat-din-cauza-dirijorului-rus-tugan-sohiev-a-fost-decorat-de-putin.html",
+      "https://www.news.ro/cultura-media/posturile-de-televiziune-din-tarile-baltice-boicoteaza-concertul-de-anul-nou-de-la-viena-1922404331032026120623104604"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/12/30/190053/62602542.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 5,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Mai multe țări din Europa nu mai transmit Concertul de Anul Nou de la Viena. Dirijorul rus refuză să condamne războiul",
+        "link": "https://stirileprotv.ro/stiri/international/mai-multe-tari-din-europa-nu-mai-transmit-concertul-de-anul-nou-de-la-viena-dirijorul-rus-refuza-sa-condamne-razboiul.html"
+      },
+      {
+        "source": "G4Media",
+        "title": "Filarmonica din Viena, boicotată de Țările Baltice și Ucraina / Concertul de Anul Nou nu va fi difuzat din cauza dirijorului rus / Tugan Sohiev a fost decorat de Putin",
+        "link": "https://www.g4media.ro/filarmonica-din-viena-boicotata-de-tarile-baltice-si-ucraina-concertul-de-anul-nou-nu-va-fi-difuzat-din-cauza-dirijorului-rus-tugan-sohiev-a-fost-decorat-de-putin.html"
+      },
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Când se transmite Concertul de Anul Nou de la Viena. Controverse în jurul dirijorului rus ales pentru ediția din 2027",
+        "link": "https://www.ebihoreanul.ro/stiri/cand-se-transmite-concertul-de-anul-nou-de-la-viena-controverse-in-jurul-dirijorului-rus-ales-pentru-editia-din-2027-207749.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Posturile de televiziune din ţările baltice boicotează Concertul de Anul Nou de la Viena",
+        "link": "https://www.news.ro/cultura-media/posturile-de-televiziune-din-tarile-baltice-boicoteaza-concertul-de-anul-nou-de-la-viena-1922404331032026120623104604"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Radioteleviziunile publice din țările baltice nu vor mai transmite Concertul de Anul Nou de la Viena în semn de solidaritate cu Ucraina",
+        "link": "https://hotnews.ro/radioteleviziunile-publice-din-tarile-baltice-nu-vor-mai-transmite-concertul-de-anul-nou-de-la-viena-in-semn-de-solidaritate-cu-ucraina-2446024"
+      }
+    ],
+    "published_at": 1798692183,
+    "title_hu": "A balti közmédia sem közvetíti a bécsi újévi koncertet",
+    "lead_hu": "Lettország, Litvánia és Észtország közszolgálati médiaszolgáltatói nem adják le a Bécsi Filharmonikusok 2027. január 1-jei újévi koncertjét, amelyet Tugan Szohijev vezényel. A döntést Ukrajna iránti szolidaritással indokolták; Lettországban és Litvániában korábbi koncertfelvételek, Észtországban pedig a nemzeti szimfonikus zenekar műsora kerül a helyére.",
+    "content_hu": "• **A balti közmédia döntése** Lettország, Litvánia és Észtország közszolgálati rádiói és televíziói kihagyják a 2027-es koncertet, csatlakozva az ukrán Suspilne korábbi bojkottjához. A döntést Ukrajna támogatásával indokolták.\n\n• **Eltérő műsor a koncert helyett** A lett és a litván csatornák korábbi bécsi újévi koncerteket tűznek műsorra, míg Észtországban az Észt Nemzeti Szimfonikus Zenekar koncertje lesz látható.\n\n• **Szohijevvel kapcsolatos kifogások** A lett LSM vezetője szerint a karmester és a Bécsi Filharmonikusok elnöke a zene reményt adó, gyógyító szerepéről beszélt, de nem foglalt egyértelműen állást az orosz agresszió ügyében. A litván LRT arra is felhívta a figyelmet, hogy Szohijev 2022-ben távozott a moszkvai Bolsoj Színház művészeti vezetői posztjáról, és nyilvánosan nem ítélte el Oroszország Ukrajna elleni támadását.\n\n• **Politikai bírálatok és kitüntetések** Az ukrán közmédia szintén bojkottálja az eseményt, Ukrajna ausztriai nagykövete pedig kifogásolta Szohijev részvételét. A karmester két orosz állami kitüntetést kapott Vlagyimir Putyintól, még a 2022 februárjában kezdődött invázió előtt.\n\n• **A romániai közvetítés** A TVR 1 január 1-jén, helyi idő szerint 12.15-től élőben adja a koncertet, amelyet a TVR Cultural este 20 órakor ismétel meg. Az eseményt több mint 150 országban közvetítik.",
+    "title_ro": "Televiziunile publice baltice nu vor transmite Concertul de Anul Nou de la Viena",
+    "lead_ro": "Radiodifuziunile și televiziunile publice din Letonia, Lituania și Estonia nu vor difuza concertul de Anul Nou al Filarmonicii din Viena, programat pentru 1 ianuarie 2027 și dirijat de Tugan Sokhiev. Decizia a fost motivată prin solidaritatea cu Ucraina; în locul transmisiunii, Letonia și Lituania vor prezenta ediții mai vechi, iar Estonia va difuza un concert al orchestrei sale naționale.",
+    "content_ro": "• **Decizia radioteleviziunilor baltice** Posturile publice din Letonia, Lituania și Estonia renunță la difuzarea concertului din 2027, alăturându-se televiziunii publice ucrainene Suspilne, care anunțase anterior boicotul. Cele trei state și-au explicat hotărârea prin sprijinul acordat Ucrainei.\n\n• **Programele alternative** Letonia și Lituania vor difuza înregistrări ale unor ediții anterioare ale concertului vienez, iar postul estonian va înlocui transmisiunea cu un concert al Orchestrei Simfonice Naționale a Estoniei.\n\n• **Criticile la adresa lui Sokhiev** Conducerea LSM din Letonia a considerat insuficiente comentariile dirijorului și ale președintelui Filarmonicii din Viena despre rolul muzicii în oferirea speranței, în absența unei poziții clare privind agresiunea Rusiei. LRT din Lituania a menționat că Sokhiev a părăsit în 2022 funcția de director artistic al Teatrului Bolșoi din Moscova și nu a condamnat public atacul Rusiei asupra Ucrainei.\n\n• **Reacția Ucrainei și distincțiile** Suspilne nu va transmite concertul, iar ambasadorul Ucrainei în Austria a criticat participarea dirijorului. Vladimir Putin i-a acordat lui Sokhiev două distincții de stat, ambele înaintea invaziei începute în februarie 2022.\n\n• **Difuzarea în România** TVR 1 va transmite concertul în direct la 1 ianuarie, de la ora 12:15, iar TVR Cultural îl va relua la ora 20:00. Evenimentul va fi difuzat în peste 150 de țări.",
+    "kep_kereses": {
+      "wiki": "Tugan Szohijev",
+      "wiki_en": "Tugan Sokhiev"
+    },
+    "importance_score": 70.0,
+    "top_rank": 14,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_a9503382e9",
     "tags": [
       "kering",
@@ -1367,70 +1426,6 @@
     "kep_kereses": {
       "wiki": "Luca de Meo",
       "wiki_en": "Luca de Meo"
-    },
-    "importance_score": 73.0,
-    "top_rank": 14,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_1944291f1d",
-    "tags": [
-      "becsi-ujevi-koncert",
-      "tugan-szohijev",
-      "ukrajna",
-      "balti-allamok"
-    ],
-    "fingerprint": "e55764178fb30752fbcddf6ab23b2bbe",
-    "synth_links": [
-      "https://hotnews.ro/radioteleviziunile-publice-din-tarile-baltice-nu-vor-mai-transmite-concertul-de-anul-nou-de-la-viena-in-semn-de-solidaritate-cu-ucraina-2446024",
-      "https://stirileprotv.ro/stiri/international/mai-multe-tari-din-europa-nu-mai-transmit-concertul-de-anul-nou-de-la-viena-dirijorul-rus-refuza-sa-condamne-razboiul.html",
-      "https://www.ebihoreanul.ro/stiri/cand-se-transmite-concertul-de-anul-nou-de-la-viena-controverse-in-jurul-dirijorului-rus-ales-pentru-editia-din-2027-207749.html",
-      "https://www.g4media.ro/filarmonica-din-viena-boicotata-de-tarile-baltice-si-ucraina-concertul-de-anul-nou-nu-va-fi-difuzat-din-cauza-dirijorului-rus-tugan-sohiev-a-fost-decorat-de-putin.html",
-      "https://www.news.ro/cultura-media/posturile-de-televiziune-din-tarile-baltice-boicoteaza-concertul-de-anul-nou-de-la-viena-1922404331032026120623104604"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2026/12/30/190053/62602542.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Mai multe țări din Europa nu mai transmit Concertul de Anul Nou de la Viena. Dirijorul rus refuză să condamne războiul",
-        "link": "https://stirileprotv.ro/stiri/international/mai-multe-tari-din-europa-nu-mai-transmit-concertul-de-anul-nou-de-la-viena-dirijorul-rus-refuza-sa-condamne-razboiul.html"
-      },
-      {
-        "source": "G4Media",
-        "title": "Filarmonica din Viena, boicotată de Țările Baltice și Ucraina / Concertul de Anul Nou nu va fi difuzat din cauza dirijorului rus / Tugan Sohiev a fost decorat de Putin",
-        "link": "https://www.g4media.ro/filarmonica-din-viena-boicotata-de-tarile-baltice-si-ucraina-concertul-de-anul-nou-nu-va-fi-difuzat-din-cauza-dirijorului-rus-tugan-sohiev-a-fost-decorat-de-putin.html"
-      },
-      {
-        "source": "Ebihoreanul (Nagyvárad/Bihar)",
-        "title": "Când se transmite Concertul de Anul Nou de la Viena. Controverse în jurul dirijorului rus ales pentru ediția din 2027",
-        "link": "https://www.ebihoreanul.ro/stiri/cand-se-transmite-concertul-de-anul-nou-de-la-viena-controverse-in-jurul-dirijorului-rus-ales-pentru-editia-din-2027-207749.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Posturile de televiziune din ţările baltice boicotează Concertul de Anul Nou de la Viena",
-        "link": "https://www.news.ro/cultura-media/posturile-de-televiziune-din-tarile-baltice-boicoteaza-concertul-de-anul-nou-de-la-viena-1922404331032026120623104604"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Radioteleviziunile publice din țările baltice nu vor mai transmite Concertul de Anul Nou de la Viena în semn de solidaritate cu Ucraina",
-        "link": "https://hotnews.ro/radioteleviziunile-publice-din-tarile-baltice-nu-vor-mai-transmite-concertul-de-anul-nou-de-la-viena-in-semn-de-solidaritate-cu-ucraina-2446024"
-      }
-    ],
-    "published_at": 1798692183,
-    "title_hu": "A balti közmédia sem közvetíti a bécsi újévi koncertet",
-    "lead_hu": "Lettország, Litvánia és Észtország közszolgálati médiaszolgáltatói nem adják le a Bécsi Filharmonikusok 2027. január 1-jei újévi koncertjét, amelyet Tugan Szohijev vezényel. A döntést Ukrajna iránti szolidaritással indokolták; Lettországban és Litvániában korábbi koncertfelvételek, Észtországban pedig a nemzeti szimfonikus zenekar műsora kerül a helyére.",
-    "content_hu": "• **A balti közmédia döntése** Lettország, Litvánia és Észtország közszolgálati rádiói és televíziói kihagyják a 2027-es koncertet, csatlakozva az ukrán Suspilne korábbi bojkottjához. A döntést Ukrajna támogatásával indokolták.\n\n• **Eltérő műsor a koncert helyett** A lett és a litván csatornák korábbi bécsi újévi koncerteket tűznek műsorra, míg Észtországban az Észt Nemzeti Szimfonikus Zenekar koncertje lesz látható.\n\n• **Szohijevvel kapcsolatos kifogások** A lett LSM vezetője szerint a karmester és a Bécsi Filharmonikusok elnöke a zene reményt adó, gyógyító szerepéről beszélt, de nem foglalt egyértelműen állást az orosz agresszió ügyében. A litván LRT arra is felhívta a figyelmet, hogy Szohijev 2022-ben távozott a moszkvai Bolsoj Színház művészeti vezetői posztjáról, és nyilvánosan nem ítélte el Oroszország Ukrajna elleni támadását.\n\n• **Politikai bírálatok és kitüntetések** Az ukrán közmédia szintén bojkottálja az eseményt, Ukrajna ausztriai nagykövete pedig kifogásolta Szohijev részvételét. A karmester két orosz állami kitüntetést kapott Vlagyimir Putyintól, még a 2022 februárjában kezdődött invázió előtt.\n\n• **A romániai közvetítés** A TVR 1 január 1-jén, helyi idő szerint 12.15-től élőben adja a koncertet, amelyet a TVR Cultural este 20 órakor ismétel meg. Az eseményt több mint 150 országban közvetítik.",
-    "title_ro": "Televiziunile publice baltice nu vor transmite Concertul de Anul Nou de la Viena",
-    "lead_ro": "Radiodifuziunile și televiziunile publice din Letonia, Lituania și Estonia nu vor difuza concertul de Anul Nou al Filarmonicii din Viena, programat pentru 1 ianuarie 2027 și dirijat de Tugan Sokhiev. Decizia a fost motivată prin solidaritatea cu Ucraina; în locul transmisiunii, Letonia și Lituania vor prezenta ediții mai vechi, iar Estonia va difuza un concert al orchestrei sale naționale.",
-    "content_ro": "• **Decizia radioteleviziunilor baltice** Posturile publice din Letonia, Lituania și Estonia renunță la difuzarea concertului din 2027, alăturându-se televiziunii publice ucrainene Suspilne, care anunțase anterior boicotul. Cele trei state și-au explicat hotărârea prin sprijinul acordat Ucrainei.\n\n• **Programele alternative** Letonia și Lituania vor difuza înregistrări ale unor ediții anterioare ale concertului vienez, iar postul estonian va înlocui transmisiunea cu un concert al Orchestrei Simfonice Naționale a Estoniei.\n\n• **Criticile la adresa lui Sokhiev** Conducerea LSM din Letonia a considerat insuficiente comentariile dirijorului și ale președintelui Filarmonicii din Viena despre rolul muzicii în oferirea speranței, în absența unei poziții clare privind agresiunea Rusiei. LRT din Lituania a menționat că Sokhiev a părăsit în 2022 funcția de director artistic al Teatrului Bolșoi din Moscova și nu a condamnat public atacul Rusiei asupra Ucrainei.\n\n• **Reacția Ucrainei și distincțiile** Suspilne nu va transmite concertul, iar ambasadorul Ucrainei în Austria a criticat participarea dirijorului. Vladimir Putin i-a acordat lui Sokhiev două distincții de stat, ambele înaintea invaziei începute în februarie 2022.\n\n• **Difuzarea în România** TVR 1 va transmite concertul în direct la 1 ianuarie, de la ora 12:15, iar TVR Cultural îl va relua la ora 20:00. Evenimentul va fi difuzat în peste 150 de țări.",
-    "kep_kereses": {
-      "wiki": "Tugan Szohijev",
-      "wiki_en": "Tugan Sokhiev"
     },
     "importance_score": 70.0,
     "top_rank": 15,
@@ -4925,6 +4920,39 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_f16b47f83e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/ruginoasa-1200x800.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Precizările Jandarmeriei după incidentele de la Ruginoasa, unde participanții au încercat să lovească forțele de ordine cu bâtele",
+        "link": "https://www.mediafax.ro/social/precizarile-jandarmeriei-dupa-incidentele-de-la-ruginoasa-unde-participantii-au-incercat-sa-loveasca-fortele-de-ordine-cu-batele-23867970"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Incidente la tradiția mascaților din Ruginoasa. Jandarmii au intervenit după ce participanții au încercat să-i lovească cu bâtele",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/incidente-la-traditia-mascatilor-din-ruginoasa-2582953.html"
+      }
+    ],
+    "published_at": 1798700437,
+    "title_hu": "Precizările Jandarmeriei după incidentele de la Ruginoasa, unde participanții au încercat să lovească forțele de ordine cu bâtele",
+    "lead_hu": "Jandarmii din Bacău precizează că au fost nevoiți să folosească echipamentele din dotare la Ruginoasa, unde două cete de localnici se înfruntă, în mod tradițional la finalul fiecărui an lovindu-se cu …",
+    "content_hu": "Jandarmii din Bacău precizează că au fost nevoiți să folosească echipamentele din dotare la Ruginoasa, unde două cete de localnici se înfruntă, în mod tradițional la finalul fiecărui an lovindu-se cu bâte. Anul acesta participanții au forțat cordoanele de jandarmi care despărțeau cele două tabere, iar unii dintre ei au încercat, chiar să lovească cu bâtele forțele de ordine.",
+    "title_ro": "Precizările Jandarmeriei după incidentele de la Ruginoasa, unde participanții au încercat să lovească forțele de ordine cu bâtele",
+    "lead_ro": "Jandarmii din Bacău precizează că au fost nevoiți să folosească echipamentele din dotare la Ruginoasa, unde două cete de localnici se înfruntă, în mod tradițional la finalul fiecărui an lovindu-se cu …",
+    "content_ro": "Jandarmii din Bacău precizează că au fost nevoiți să folosească echipamentele din dotare la Ruginoasa, unde două cete de localnici se înfruntă, în mod tradițional la finalul fiecărui an lovindu-se cu bâte. Anul acesta participanții au forțat cordoanele de jandarmi care despărțeau cele două tabere, iar unii dintre ei au încercat, chiar să lovească cu bâtele forțele de ordine.",
+    "importance_score": 35.0,
+    "top_rank": 72,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_e76c12ab50",
     "tags": [
       "romania",
@@ -4967,7 +4995,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 72,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5013,7 +5041,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 73,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5059,7 +5087,7 @@
       "wiki_en": "UNESCO"
     },
     "importance_score": 35.0,
-    "top_rank": 74,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5105,7 +5133,7 @@
       "wiki_en": "Luca de Meo"
     },
     "importance_score": 35.0,
-    "top_rank": 75,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5138,7 +5166,7 @@
     "lead_ro": "Digistoria – cele mai importante evenimente petrecute pe 31 decembrie",
     "content_ro": "Digistoria – cele mai importante evenimente petrecute pe 31 decembrie",
     "importance_score": 35.0,
-    "top_rank": 76,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5184,7 +5212,7 @@
       "wiki_en": "National Security Agency"
     },
     "importance_score": 35.0,
-    "top_rank": 77,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5226,7 +5254,7 @@
     "lead_ro": "Din ianuarie 2027, vârsta standard de pensionare pentru femei va fi de 62 de ani și 8 luni, cu o lună peste nivelul valabil în a doua jumătate a anului 2026. Crește și stagiul complet de cotizare, iar condițiile individuale depind de luna și anul nașterii.",
     "content_ro": "• **Din ianuarie 2027**, vârsta standard de pensionare pentru femei ajunge la 62 de ani și 8 luni, cu o lună mai mult decât pragul aplicabil în a doua jumătate a anului 2026.\n\n• **Stagiul complet de cotizare** crește, de asemenea: la începutul anului va fi de 33 de ani și 8 luni, iar în etapele ulterioare va ajunge la 34 de ani.\n\n• **Primele vizate** sunt femeile născute în mai 1964. Pentru acestea, stagiul complet de cotizare este de 33 de ani și 8 luni, iar perioada minimă necesară rămâne de 15 ani.\n\n• **Din iulie 2027**, vârsta standard de pensionare va fi de 62 de ani și 9 luni. Condițiile aplicabile fiecărei persoane sunt stabilite în funcție de luna și anul nașterii.",
     "importance_score": 35.0,
-    "top_rank": 78,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5273,7 +5301,7 @@
       "wiki_en": "Melania Trump"
     },
     "importance_score": 35.0,
-    "top_rank": 79,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5321,7 +5349,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 35.0,
-    "top_rank": 80,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5367,7 +5395,7 @@
       "wiki_en": "Kiribati"
     },
     "importance_score": 35.0,
-    "top_rank": 81,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5413,7 +5441,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 82,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5460,7 +5488,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 83,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5507,7 +5535,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 84,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5553,7 +5581,7 @@
       "wiki_en": "China"
     },
     "importance_score": 35.0,
-    "top_rank": 85,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5586,7 +5614,7 @@
     "lead_ro": "Szabadtéri szilveszteri rendezvényre várják a marosvásárhelyieket december 31-én, csütörtökön a Győzelem térre, ahol közösen köszönthetik a 2027-es esztendőt. Az ünnepi program 22:30-kor kezdődik DJ K…",
     "content_ro": "Szabadtéri szilveszteri rendezvényre várják a marosvásárhelyieket december 31-én, csütörtökön a Győzelem térre, ahol közösen köszönthetik a 2027-es esztendőt. Az ünnepi program 22:30-kor kezdődik DJ Krixie fellépésével, aki 23:30-ig gondoskodik a hangulatról. Ezt követően Andrei Chelbezan veszi át a zenét, és egészen hajnali 1 óráig szórakoztatja a közönséget. Az új év beköszöntét éjfélkor látványos tűzijáték teszi […]",
     "importance_score": 35.0,
-    "top_rank": 86,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5638,7 +5666,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 87,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5691,7 +5719,7 @@
       "wiki_en": "Bucharest"
     },
     "importance_score": 35.0,
-    "top_rank": 88,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5744,7 +5772,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 89,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5797,7 +5825,7 @@
       "wiki_en": ""
     },
     "importance_score": 33.0,
-    "top_rank": 90,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5849,7 +5877,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 91,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5901,7 +5929,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 92,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5953,7 +5981,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 93,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6007,7 +6035,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 94,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6059,7 +6087,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 95,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6111,7 +6139,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 96,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6164,7 +6192,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 97,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6216,7 +6244,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 98,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6268,7 +6296,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 99,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6320,7 +6348,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 100,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6372,7 +6400,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 101,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6424,7 +6452,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 102,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6470,7 +6498,7 @@
       "wiki_en": "Bitcoin"
     },
     "importance_score": 28.0,
-    "top_rank": 103,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6516,7 +6544,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 28.0,
-    "top_rank": 104,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6562,7 +6590,7 @@
       "wiki_en": "China"
     },
     "importance_score": 28.0,
-    "top_rank": 105,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6608,7 +6636,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 106,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6654,7 +6682,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 28.0,
-    "top_rank": 107,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6701,7 +6729,7 @@
       "wiki_en": "Volodymyr Zelenskyy"
     },
     "importance_score": 28.0,
-    "top_rank": 108,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6747,7 +6775,7 @@
       "wiki_en": "Tulcea"
     },
     "importance_score": 28.0,
-    "top_rank": 109,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6793,7 +6821,7 @@
       "wiki_en": ""
     },
     "importance_score": 28.0,
-    "top_rank": 110,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6835,7 +6863,7 @@
     "lead_ro": "La ultima ședință din 2026, Guvernul României a adoptat o ordonanță de urgență care permite scoaterea la concurs a cel mult unei cincimi dintre posturile publice neocupate, în cazuri justificate. Angajările necesită aprobarea Executivului și trebuie să se încadreze în bugetele de personal deja aprobate.",
     "content_ro": "• **Plafon de 20%** Ordonanța permite instituțiilor publice centrale și locale să organizeze concursuri sau examene pentru cel mult o cincime dintre posturile vacante ori ocupate temporar.\n\n• **Este necesară aprobarea Guvernului** Instituțiile pot recurge la această posibilitate doar pentru situații argumentate temeinic și pe baza unui memorandum aprobat de Guvern.\n\n• **Fără fonduri suplimentare** Cheltuielile de personal aferente angajărilor trebuie să se încadreze în bugetele deja aprobate. Purtătorul de cuvânt al Guvernului, Dan Cărbunaru, a precizat că actul stabilește cadrul general, iar solicitările vor fi analizate individual.\n\n• **Restricția anterioară** O ordonanță adoptată cu aproximativ două săptămâni mai devreme suspendase, ca regulă generală, concursurile de angajare în instituțiile publice în 2027, cu excepții precum sănătatea și apărarea. Pentru cazuri justificate, aceasta permitea ocuparea a cel mult 15% dintre posturile vacantate după începutul anului.",
     "importance_score": 28.0,
-    "top_rank": 111,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6882,7 +6910,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 28.0,
-    "top_rank": 112,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6928,7 +6956,7 @@
       "wiki_en": "Chelsea F.C."
     },
     "importance_score": 25.0,
-    "top_rank": 113,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6974,7 +7002,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 25.0,
-    "top_rank": 114,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7020,7 +7048,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 25.0,
-    "top_rank": 115,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7066,7 +7094,7 @@
       "wiki_en": "Kyriakos Mitsotakis"
     },
     "importance_score": 25.0,
-    "top_rank": 116,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7112,7 +7140,7 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 25.0,
-    "top_rank": 117,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7158,7 +7186,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 118,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7204,7 +7232,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 119,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7252,7 +7280,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 120,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7299,7 +7327,7 @@
       "wiki_en": "Pfizer"
     },
     "importance_score": 25.0,
-    "top_rank": 121,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7345,7 +7373,7 @@
       "wiki_en": "Jude Bellingham"
     },
     "importance_score": 25.0,
-    "top_rank": 122,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7391,7 +7419,7 @@
       "wiki_en": "Technical University of Munich"
     },
     "importance_score": 25.0,
-    "top_rank": 123,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7438,7 +7466,7 @@
       "wiki_en": "Government of Romania"
     },
     "importance_score": 25.0,
-    "top_rank": 124,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7484,7 +7512,7 @@
       "wiki_en": "Hungary"
     },
     "importance_score": 25.0,
-    "top_rank": 125,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7530,7 +7558,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 126,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7577,7 +7605,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 25.0,
-    "top_rank": 127,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7623,7 +7651,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 25.0,
-    "top_rank": 128,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7665,7 +7693,7 @@
     "lead_ro": "Mustafa Suleyman, șeful departamentului de inteligență artificială al Microsoft, estimează că AI ar putea aduce progrese medicale importante în 2027, dar avertizează și asupra unui incident major legat de controlul tehnologiei. El cere cooperare mai strânsă și mai multă atenție pentru siguranța dezvoltării AI.",
     "content_ro": "• **Riscuri de control:** Suleyman se așteaptă ca în 2027 agenți sau sisteme AI să pătrundă într-un centru de date, iar oprirea lor să devină dificilă.\n\n• **Amenințări cibernetice:** Potrivit șefului Microsoft, agenții AI autonomi ar putea fi folosiți în atacuri care pun în pericol infrastructura critică. Reducerea costurilor atacurilor și răspândirea cunoștințelor necesare ar putea amplifica riscurile.\n\n• **Posibile beneficii medicale:** Suleyman consideră că AI poate accelera cercetarea proteinelor, anticorpilor și terapiilor genetice și ar putea depăși cei mai buni medici în unele sarcini de diagnosticare. Dezvoltarea medicamentelor va necesita în continuare studii pe animale și studii clinice.\n\n• **Rezultate de diagnosticare:** În cercetarea menționată în articol, un sistem bazat pe un model lingvistic de mari dimensiuni a identificat corect 80% dintre cazurile anterioare din departamentele de urgență, față de 47% în cazul medicilor generaliști.\n\n• **Cooperare internațională:** Suleyman a cerut o colaborare mai strânsă între Statele Unite și China, precum și între laboratoarele AI aflate în competiție. El a pledat pentru coordonarea regulilor de siguranță și încetinirea ritmului dezvoltării.",
     "importance_score": 23.0,
-    "top_rank": 129,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7711,7 +7739,7 @@
       "wiki_en": "Anthropic"
     },
     "importance_score": 23.0,
-    "top_rank": 130,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7757,7 +7785,7 @@
       "wiki_en": "Liverpool F.C."
     },
     "importance_score": 23.0,
-    "top_rank": 131,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7799,7 +7827,7 @@
     "lead_ro": "Administratorul judiciar al Societății de Transport București a prezentat un plan prin care călătorii și-ar valida titlurile de călătorie pe peron, înainte de urcarea în tramvai. Sistemul ar putea folosi și coduri QR, însă spațiul redus din unele stații ridică temeri privind aglomerația.",
     "content_ro": "• **Validarea s-ar face în stație** – Remus Borza, administratorul judiciar al STB, a prezentat ideea ca pasagerii să își valideze titlurile de călătorie pe peron înainte de a urca în tramvai.\n\n• **Planul include turnicheți și verificare prin QR** – Accesul în zona delimitată a stației ar urma să semene cu cel de la metrou, iar biletele ar putea fi verificate inclusiv cu ajutorul codurilor QR. Măsura urmărește reducerea numărului celor care circulă fără bilet.\n\n• **Stațiile înguste ar putea îngreuna aplicarea sistemului** – Unele stații din București au spațiu limitat, iar criticii propunerii se tem că, la orele aglomerate, s-ar forma cozi pe trotuare sau în apropierea trecerilor de pietoni.",
     "importance_score": 23.0,
-    "top_rank": 132,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7846,7 +7874,7 @@
       "wiki_en": "Cristian Bușoi"
     },
     "importance_score": 23.0,
-    "top_rank": 133,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7892,7 +7920,7 @@
       "wiki_en": "Lorenzo Musetti"
     },
     "importance_score": 23.0,
-    "top_rank": 134,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7938,7 +7966,7 @@
       "wiki_en": "Luca de Meo"
     },
     "importance_score": 23.0,
-    "top_rank": 135,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7985,7 +8013,7 @@
       "wiki_en": "Kyiv"
     },
     "importance_score": 23.0,
-    "top_rank": 136,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8031,7 +8059,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 137,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8077,7 +8105,7 @@
       "wiki_en": "Inter Milan"
     },
     "importance_score": 23.0,
-    "top_rank": 138,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8124,7 +8152,7 @@
       "wiki_en": "El Niño"
     },
     "importance_score": 23.0,
-    "top_rank": 139,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8170,7 +8198,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 140,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8216,7 +8244,7 @@
       "wiki_en": "Prahova Valley"
     },
     "importance_score": 23.0,
-    "top_rank": 141,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8261,8 +8289,8 @@
       "wiki": "",
       "wiki_en": "U-BT Cluj-Napoca"
     },
-    "importance_score": 23.0,
-    "top_rank": 142,
+    "importance_score": 20.0,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8295,7 +8323,7 @@
     "lead_ro": "Un biciclist a fost grav rănit, miercuri seară, după ce a fost lovit de un autoturism pe centura localității Sântandrei. Personalul medical ajuns la fața locului îi efectuează manevre de resuscitare, …",
     "content_ro": "Un biciclist a fost grav rănit, miercuri seară, după ce a fost lovit de un autoturism pe centura localității Sântandrei. Personalul medical ajuns la fața locului îi efectuează manevre de resuscitare, iar traficul rutier este blocat în totalitate.",
     "importance_score": 20.0,
-    "top_rank": 143,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8341,7 +8369,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 144,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8389,7 +8417,7 @@
       "wiki_en": "Carlos Alcaraz"
     },
     "importance_score": 20.0,
-    "top_rank": 145,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8422,7 +8450,7 @@
     "lead_ro": "Marian Sîntion a făcut dezvăluiri despre experiențele care i-au marcat cariera, la Dan Capatos Show. Procurorul cunoscut pentru prinderea fraților Balint a vorbit despre audieri, presiuni profesionale…",
     "content_ro": "Marian Sîntion a făcut dezvăluiri despre experiențele care i-au marcat cariera, la Dan Capatos Show. Procurorul cunoscut pentru prinderea fraților Balint a vorbit despre audieri, presiuni profesionale și libertatea din sistem. Acesta a explicat și de ce activitatea din Procuratură nu este întotdeauna ceea ce pare. CANCAN.RO are toate detaliile în exclusivitate! Marian Sîntion a […]",
     "importance_score": 20.0,
-    "top_rank": 146,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8468,7 +8496,7 @@
       "wiki_en": "Chamber of Deputies (Romania)"
     },
     "importance_score": 20.0,
-    "top_rank": 147,
+    "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8514,7 +8542,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 148,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8561,7 +8589,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 149,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8607,7 +8635,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 150,
+    "top_rank": 151,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8653,7 +8681,7 @@
       "wiki_en": "Beijing–Shanghai high-speed railway"
     },
     "importance_score": 20.0,
-    "top_rank": 151,
+    "top_rank": 152,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8699,7 +8727,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 152,
+    "top_rank": 153,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8746,7 +8774,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 153,
+    "top_rank": 154,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8792,7 +8820,7 @@
       "wiki_en": "A1 motorway (Romania)"
     },
     "importance_score": 20.0,
-    "top_rank": 154,
+    "top_rank": 155,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8838,7 +8866,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 155,
+    "top_rank": 156,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8884,7 +8912,7 @@
       "wiki_en": "Data Protection Commission (Ireland)"
     },
     "importance_score": 20.0,
-    "top_rank": 156,
+    "top_rank": 157,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8930,7 +8958,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 157,
+    "top_rank": 158,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8976,7 +9004,7 @@
       "wiki_en": "Dennis Politic"
     },
     "importance_score": 20.0,
-    "top_rank": 158,
+    "top_rank": 159,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9022,7 +9050,7 @@
       "wiki_en": "George Soros"
     },
     "importance_score": 20.0,
-    "top_rank": 159,
+    "top_rank": 160,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9068,7 +9096,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 160,
+    "top_rank": 161,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9114,7 +9142,7 @@
       "wiki_en": "Deutsche Stiftung Weltbevölkerung"
     },
     "importance_score": 20.0,
-    "top_rank": 161,
+    "top_rank": 162,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9160,7 +9188,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 162,
+    "top_rank": 163,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9206,7 +9234,7 @@
       "wiki_en": "Brașov"
     },
     "importance_score": 20.0,
-    "top_rank": 163,
+    "top_rank": 164,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9252,7 +9280,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 164,
+    "top_rank": 165,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9298,7 +9326,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 165,
+    "top_rank": 166,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9344,7 +9372,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 166,
+    "top_rank": 167,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9391,7 +9419,7 @@
       "wiki_en": "EasyJet"
     },
     "importance_score": 20.0,
-    "top_rank": 167,
+    "top_rank": 168,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9438,7 +9466,7 @@
       "wiki_en": "Samsung Electronics"
     },
     "importance_score": 20.0,
-    "top_rank": 168,
+    "top_rank": 169,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9484,7 +9512,7 @@
       "wiki_en": "Romania"
     },
     "importance_score": 20.0,
-    "top_rank": 169,
+    "top_rank": 170,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9530,7 +9558,7 @@
       "wiki_en": "Israel"
     },
     "importance_score": 20.0,
-    "top_rank": 170,
+    "top_rank": 171,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9576,7 +9604,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 171,
+    "top_rank": 172,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9609,7 +9637,7 @@
     "lead_ro": "Metroul din București va circula fără întrerupere în noaptea de Revelion 2026–2027, iar transportul public de suprafață va beneficia de o linie suplimentară de autobuz. Metrorex, STB și TPBI au anunța…",
     "content_ro": "Metroul din București va circula fără întrerupere în noaptea de Revelion 2026–2027, iar transportul public de suprafață va beneficia de o linie suplimentară de autobuz. Metrorex, STB și TPBI au anunțat programe speciale de circulație pentru ultima zi a anului și primele zile din ianuarie.",
     "importance_score": 20.0,
-    "top_rank": 172,
+    "top_rank": 173,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9655,7 +9683,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 173,
+    "top_rank": 174,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9701,7 +9729,7 @@
       "wiki_en": "Sector 4 (Bucharest)"
     },
     "importance_score": 20.0,
-    "top_rank": 174,
+    "top_rank": 175,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9748,7 +9776,7 @@
       "wiki_en": "Moldova"
     },
     "importance_score": 20.0,
-    "top_rank": 175,
+    "top_rank": 176,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9781,7 +9809,7 @@
     "lead_ro": "Fostul deputat PNŢCD Tănase Barde critică dur decizia Guvernului de a suspenda în 2027 indemnizaţiile acordate copiilor foştilor deţinuţi politici, acuzându-i pe actualii guvernanţi, dar şi „o parte” …",
     "content_ro": "Fostul deputat PNŢCD Tănase Barde critică dur decizia Guvernului de a suspenda în 2027 indemnizaţiile acordate copiilor foştilor deţinuţi politici, acuzându-i pe actualii guvernanţi, dar şi „o parte” a presei şi partidele tradiţionale de dublă măsură şi lipsă de respect faţă de victimele comunismului. „Au existat copii cărora li s-a refuzat accesul la educaţie, copii stigmatizaţi, marginalizaţi şi condamnaţi la sărăcie pentru simplul fapt că aparţineau unor familii considerate indezirabile de regimul comunist. Aceşti copii nu greşiseră cu nimic. Ei nu au ales să fie victime ale istoriei. Statul român a ales pentru ei. De aceea, indemnizaţia acordată copiilor foştilor deţinuţi politici nu era un privilegiu, un act de generozitate al guvernanţilor sau o formă de asistenţă socială. Era recunoaşterea unei datorii morale a statului român faţă de oameni ale căror destine fuseseră afectate de propriile sale abuzuri”, afirmă Barde, el însuşi copil al unor deţinuţi politici.",
     "importance_score": 20.0,
-    "top_rank": 176,
+    "top_rank": 177,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9827,7 +9855,7 @@
       "wiki_en": "Pitt Rivers Museum"
     },
     "importance_score": 20.0,
-    "top_rank": 177,
+    "top_rank": 178,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9860,7 +9888,7 @@
     "lead_ro": "Perspectiva preliminariilor pentru Campionatul European 2028 a stârnit reacții în rândul foștilor fotbaliști români. Dan Alexa, Gabi Tamaș, Laszlo Balint, Dorel Zaharia, Ștefan Grigorie, Marian Consta…",
     "content_ro": "Perspectiva preliminariilor pentru Campionatul European 2028 a stârnit reacții în rândul foștilor fotbaliști români. Dan Alexa, Gabi Tamaș, Laszlo Balint, Dorel Zaharia, Ștefan Grigorie, Marian Constantinescu, Dinu Todoran și Marian Cristescu au vorbit, în exclusivitate pentru GSP.ro, despre șansele „tricolorilor”, provocările care îl așteaptă pe Gică Hagi și problemele fotbalului românesc. ...",
     "importance_score": 20.0,
-    "top_rank": 178,
+    "top_rank": 179,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9893,7 +9921,7 @@
     "lead_ro": "Cel mai mare cont din Pilonul II de pensii avea peste 4 milioane de lei la finalul lunii septembrie, iar cel mai mic cont avea doar un leu, arată cele mai recente date ale ASF. În acest moment 8,6 mil…",
     "content_ro": "Cel mai mare cont din Pilonul II de pensii avea peste 4 milioane de lei la finalul lunii septembrie, iar cel mai mic cont avea doar un leu, arată cele mai recente date ale ASF. În acest moment 8,6 milioane de români au o parte din banii de pensie în Pilonul II. Și anul acesta, randamentele sunt de două cifre. Suma medie este de aproximativ 27.000 de lei, în creştere cu 26% faţă de anul trecut.",
     "importance_score": 20.0,
-    "top_rank": 179,
+    "top_rank": 180,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9940,7 +9968,7 @@
       "wiki_en": "Ukraine"
     },
     "importance_score": 20.0,
-    "top_rank": 180,
+    "top_rank": 181,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9986,7 +10014,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 181,
+    "top_rank": 182,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10019,7 +10047,7 @@
     "lead_ro": "Circulația vehiculelor de mare tonaj va fi restricționată temporar pe DN7, între Pitești și Veștem, în județul Nagyszeben, în perioada sărbătorilor de iarnă. Măsurile vor fi aplicate în șase zile, înc…",
     "content_ro": "Circulația vehiculelor de mare tonaj va fi restricționată temporar pe DN7, între Pitești și Veștem, în județul Nagyszeben, în perioada sărbătorilor de iarnă. Măsurile vor fi aplicate în șase zile, începând cu 31 decembrie 2026, pe ambele sensuri de deplasare.",
     "importance_score": 20.0,
-    "top_rank": 182,
+    "top_rank": 183,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10052,7 +10080,7 @@
     "lead_ro": "Prognoza Comisiei Europene indică o creștere salarială de 6,3% în 2027, dar avansul real, după inflație, ar fi de numai 1,2%.",
     "content_ro": "Prognoza Comisiei Europene indică o creștere salarială de 6,3% în 2027, dar avansul real, după inflație, ar fi de numai 1,2%.",
     "importance_score": 20.0,
-    "top_rank": 183,
+    "top_rank": 184,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10085,7 +10113,7 @@
     "lead_ro": "România are de recuperat de la Cuba o creanță de 1,74 miliarde de ruble transferabile, provenită din împrumuturi și schimburi comerciale.",
     "content_ro": "România are de recuperat de la Cuba o creanță de 1,74 miliarde de ruble transferabile, provenită din împrumuturi și schimburi comerciale.",
     "importance_score": 20.0,
-    "top_rank": 184,
+    "top_rank": 185,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10131,7 +10159,7 @@
       "wiki_en": "Oradea"
     },
     "importance_score": 20.0,
-    "top_rank": 185,
+    "top_rank": 186,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10164,7 +10192,7 @@
     "lead_ro": "Consiliul Concurenţei anunţă, miercuri, că analizează preluarea unor active aferente mai multor staţii de distribuţie carburanţi aparţinând companiei Briliant S.R.L. de către Gaspeco L&D SA, firmă car…",
     "content_ro": "Consiliul Concurenţei anunţă, miercuri, că analizează preluarea unor active aferente mai multor staţii de distribuţie carburanţi aparţinând companiei Briliant S.R.L. de către Gaspeco L&D SA, firmă care se ocupă cu intermedierea în comerţul cu combustibili.",
     "importance_score": 20.0,
-    "top_rank": 186,
+    "top_rank": 187,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10210,7 +10238,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 187,
+    "top_rank": 188,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10257,7 +10285,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 188,
+    "top_rank": 189,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10303,7 +10331,7 @@
       "wiki_en": "Satu Mare"
     },
     "importance_score": 20.0,
-    "top_rank": 189,
+    "top_rank": 190,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10336,7 +10364,7 @@
     "lead_ro": "Crăciunul nu este doar despre a fi mai buni. Într-o lume tot mai agitată, devine o ocazie şi pentru a fi mai liniştiţi, mai aproape de familie. E o oportunitate pentru ca grijile să dispară, chiar şi …",
     "content_ro": "Crăciunul nu este doar despre a fi mai buni. Într-o lume tot mai agitată, devine o ocazie şi pentru a fi mai liniştiţi, mai aproape de familie. E o oportunitate pentru ca grijile să dispară, chiar şi pentru o zi.",
     "importance_score": 20.0,
-    "top_rank": 190,
+    "top_rank": 191,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10382,7 +10410,7 @@
       "wiki_en": "Asador Etxebarri"
     },
     "importance_score": 20.0,
-    "top_rank": 191,
+    "top_rank": 192,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10429,7 +10457,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 192,
+    "top_rank": 193,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10475,7 +10503,7 @@
       "wiki_en": "Phoenix (Romanian band)"
     },
     "importance_score": 20.0,
-    "top_rank": 193,
+    "top_rank": 194,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10521,7 +10549,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 194,
+    "top_rank": 195,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10567,7 +10595,7 @@
       "wiki_en": "Emma Raducanu"
     },
     "importance_score": 20.0,
-    "top_rank": 195,
+    "top_rank": 196,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10613,7 +10641,7 @@
       "wiki_en": "France"
     },
     "importance_score": 20.0,
-    "top_rank": 196,
+    "top_rank": 197,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10659,7 +10687,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 197,
+    "top_rank": 198,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10705,7 +10733,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 198,
+    "top_rank": 199,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10738,7 +10766,7 @@
     "lead_ro": "Cum a fost posibil ca procurorii Gigi Ștefan și Teodor Niță, acuzați de corupție, să poată reveni la muncă, la Parchetul de pe lângă Curtea de Apel Constanța, deși se află sub control judiciar, cu bră…",
     "content_ro": "Cum a fost posibil ca procurorii Gigi Ștefan și Teodor Niță, acuzați de corupție, să poată reveni la muncă, la Parchetul de pe lângă Curtea de Apel Constanța, deși se află sub control judiciar, cu brățări de monitorizare montate asupra lor? Atât Parchetul General, cât și Înalta Curte de Casație și Justiție (ÎCCJ) au omis […] © G4Media.ro.",
     "importance_score": 20.0,
-    "top_rank": 199,
+    "top_rank": 200,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10794,7 +10822,7 @@
       "wiki_en": "Romania national football team"
     },
     "importance_score": 20.0,
-    "top_rank": 200,
+    "top_rank": 201,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10840,7 +10868,7 @@
       "wiki_en": "European Union"
     },
     "importance_score": 20.0,
-    "top_rank": 201,
+    "top_rank": 202,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10873,7 +10901,7 @@
     "lead_ro": "Așteptat de Gigi Becali la FCSB, Florin Tănase (32 de ani) a fost prezent la primul antrenament al Omoniei Nicosia după pauza de iarnă. Mijlocașul ofensiv a fost în România de Crăciun, unde a petrecut…",
     "content_ro": "Așteptat de Gigi Becali la FCSB, Florin Tănase (32 de ani) a fost prezent la primul antrenament al Omoniei Nicosia după pauza de iarnă. Mijlocașul ofensiv a fost în România de Crăciun, unde a petrecut alături de Denis Drăguș, atacantul roș-albaștrilor, și Florinel Coman, extrema de la Al Gharafa. În aeroportul de la Otopeni declara în trecere că „FCSB e echipa mea de suflet”, fără să intre în detalii. ...",
     "importance_score": 20.0,
-    "top_rank": 202,
+    "top_rank": 203,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10906,7 +10934,7 @@
     "lead_ro": "Gigi Becali a vorbit deschis despre un aspect al vieții sale pe care îl privește cu regret.",
     "content_ro": "Gigi Becali a vorbit deschis despre un aspect al vieții sale pe care îl privește cu regret.",
     "importance_score": 20.0,
-    "top_rank": 203,
+    "top_rank": 204,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -10953,9 +10981,109 @@
       "wiki_en": "Novak Djokovic"
     },
     "importance_score": 20.0,
-    "top_rank": 204,
+    "top_rank": 205,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_c627c6419f",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "RomKat",
+        "title": "Leó pápa idei utolsó katekézise: A papság egy szolgálat, formája a lelkipásztori szeretet",
+        "link": "https://romkat.ro/2026/12/31/leo-papa-idei-utolso-katekezise-a-papsag-egy-szolgalat-formaja-a-lelkipasztori-szeretet/"
+      }
+    ],
+    "published_at": 1798701443,
+    "title_hu": "Leó pápa idei utolsó katekézise: A papság egy szolgálat, formája a lelkipásztori szeretet",
+    "lead_hu": "A Karácsony előtt tartott katekézisében a szentatya Isten Fia születésének misztériumáról elmélkedett, most a december 30-i utolsó katekézisében pedig visszatért a zsinati dokumentumok korábbi témájáh...",
+    "content_hu": "A Karácsony előtt tartott katekézisében a szentatya Isten Fia születésének misztériumáról elmélkedett, most a december 30-i utolsó katekézisében pedig visszatért a zsinati dokumentumok korábbi témájához és ezúttal annak… The post Leó pápa idei utolsó katekézise: A papság egy szolgálat, formája a lelkipásztori szeretet appeared first on RomKat.ro.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_107120b357",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.zi-de-zi.ro/wp-content/uploads/2026/12/982385686_2183105242310072_1936817607802596213_n.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Zi de Zi (Marosvásárhely)",
+        "title": "Tradiții în Ajun de Anul Nou",
+        "link": "https://www.zi-de-zi.ro/2026/12/31/traditii-in-ajun-de-anul-nou-2/"
+      }
+    ],
+    "published_at": 1798701335,
+    "title_hu": "Tradiții în Ajun de Anul Nou",
+    "lead_hu": "Intâmpinarea Anului Nou este pusă sub semnul plugușorului, o poveste a pâinii care descrie principalele lucrări agricole. Trecerea… Post-ul Tradiții în Ajun de Anul Nou apare prima dată în Zi de Zi....",
+    "content_hu": "Intâmpinarea Anului Nou este pusă sub semnul plugușorului, o poveste a pâinii care descrie principalele lucrări agricole. Trecerea… Post-ul Tradiții în Ajun de Anul Nou apare prima dată în Zi de Zi.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_0958ece27c",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33613/23104851/1/id286962-inquam-photos-george-calin.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "AFDJ: Valoarea totală a investiţiei la Bala 2 este estimată la 1,36 miliarde lei. Suma de 841,4 milioane lei, avansată de Ministerul Transporturilor, reprezintă doar componenta de construcţii-montaj",
+        "link": "https://www.news.ro/economic/afdj-valoarea-totala-a-investitiei-la-bala-2-este-estimata-la-1-36-miliarde-lei-suma-de-841-4-milioane-lei-avansata-de-ministerul-transporturilor-reprezinta-doar-componenta-de-constructii-montaj-1922401531002026120923104851"
+      }
+    ],
+    "published_at": 1798701300,
+    "title_hu": "AFDJ: Valoarea totală a investiţiei la Bala 2 este estimată la 1,36 miliarde lei. Suma de 841,4 milioane lei, avansată de Ministerul Transporturilor, reprezintă doar componenta de construcţii-montaj",
+    "lead_hu": "Administraţia Fluvială „Dunărea de Jos” (AFDJ) susţine că valoarea totală a proiectului hidrotehnic de la Bala 2, din zona Cernavodă, este estimată la 1,36 miliarde de lei, în creştere cu 340 de milio...",
+    "content_hu": "Administraţia Fluvială „Dunărea de Jos” (AFDJ) susţine că valoarea totală a proiectului hidrotehnic de la Bala 2, din zona Cernavodă, este estimată la 1,36 miliarde de lei, în creştere cu 340 de milioane faţă de precedenta estimare, din 2024. Suma de 841,4 milioane lei, avansată de Ministerul Transporturilor, reprezintă doar componenta de construcţii-montaj",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_37d2cf27f9",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/08122026/a86d6585-a044-48c8-9d23-0856a3684089.png?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Gale Monfils nu a amintit direct de Svitolina în mesajul de final de an: „Nu regret nimic. Nu port aceste experiențe ca pe o povară”",
+        "link": "https://www.gsp.ro/sporturi/tenis/gale-monfils-nu-a-amintit-direct-de-svitolina-in-mesajul-de-final-de-an-1013932.html"
+      }
+    ],
+    "published_at": 1798701245,
+    "title_hu": "Gale Monfils nu a amintit direct de Svitolina în mesajul de final de an: „Nu regret nimic. Nu port aceste experiențe ca pe o povară”",
+    "lead_hu": "Anul 2026 a adus despărțirea neașteptată dintre Elina Svitolina (32 de ani, #6 WTA) și Gael Monfils (40 de ani). Mariajul acestora a ajuns la sfârșit, vestea fiind dată la mijlocul lunii octombrie de ...",
+    "content_hu": "Anul 2026 a adus despărțirea neașteptată dintre Elina Svitolina (32 de ani, #6 WTA) și Gael Monfils (40 de ani). Mariajul acestora a ajuns la sfârșit, vestea fiind dată la mijlocul lunii octombrie de jucătoarea ucraineană. Cu câteva ore înainte de intrarea în 2027, francezul a făcut o retrospectivă a anului pe Instagram, în care a scris despre tot ceea ce a trăit în 2026. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_c08b197497",
@@ -10977,6 +11105,56 @@
     "title_hu": "Consiliera lui Geoană când era președinte PSD, Ana Maria Cătăuță, numită președintă la Agenția Română pentru Investiții și Comerț Exterior",
     "lead_hu": "Ana Maria Cătăuță, fostă deputată PSD și consilieră a lui Mircea Geoană când acesta era președinte PSD, a fost numită în funcția de președinte la Agenția Română pentru Investiții și Comerț Exterior (A...",
     "content_hu": "Ana Maria Cătăuță, fostă deputată PSD și consilieră a lui Mircea Geoană când acesta era președinte PSD, a fost numită în funcția de președinte la Agenția Română pentru Investiții și Comerț Exterior (ARICE). „Începând cu data intrării în vigoare a prezentei decizii, doamna Ana-Maria Cătăuță se numește în funcția de președinte, cu rang de secretar […] © G4Media.ro.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_e3b2da3aa2",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/12/31/070953/ciocolata-calda-si-cozonac.jpg?fm=jpg&q=80&fit=crop&crop=1600%2C900%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Ciocolata caldă și cozonacul, secretul unui desert savuros.. Cum le savurăm fără prea multe calorii",
+        "link": "https://stirileprotv.ro/stiri/doctor-de-bine/ciocolata-calda-si-cozonacul-secretul-unui-desert-savuros-cum-le-savuram-fara-prea-multe-calorii.html"
+      }
+    ],
+    "published_at": 1798701003,
+    "title_hu": "Ciocolata caldă și cozonacul, secretul unui desert savuros.. Cum le savurăm fără prea multe calorii",
+    "lead_hu": "Dacă e ultima zi din an, ne bucurăm de cel mai gustos desert, ciocolata. În caz că vă gândiți la calorii, ciocolata caldă cu lapte este varianta potrivită....",
+    "content_hu": "Dacă e ultima zi din an, ne bucurăm de cel mai gustos desert, ciocolata. În caz că vă gândiți la calorii, ciocolata caldă cu lapte este varianta potrivită.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_9aed12e688",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-b/b8497086-fc81-4608-8469-256518b83145/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Retrospectiva anului 2026 în imagini: momentele care au definit ultimele 12 luni în plan intern",
+        "link": "https://adevarul.ro/video/retrospectiva-anului-2026-in-imagini-momentele-2582945.html"
+      }
+    ],
+    "published_at": 1798700979,
+    "title_hu": "Retrospectiva anului 2026 în imagini: momentele care au definit ultimele 12 luni în plan intern",
+    "lead_hu": "Anul 2026 rezumat în cadre surprinse de fotografii Inquam Photos. Momentele care au definit ultimele 12 luni în plan intern....",
+    "content_hu": "Anul 2026 rezumat în cadre surprinse de fotografii Inquam Photos. Momentele care au definit ultimele 12 luni în plan intern.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -11005,34 +11183,6 @@
     "title_ro": "El este bărbatul cu care s-a cuplat Gabriella, după ce s-a iubit cu Marco la Insula iubirii",
     "lead_ro": "În încercarea de a o face de râs pe Frankie, Prințul Marco a căutat prin arhivele conversațiilor cu ea și a scos la înaintare mai multe „probe” compromițătoare. Una dintre ele are legătură cu Gabriell…",
     "content_ro": "În încercarea de a o face de râs pe Frankie, Prințul Marco a căutat prin arhivele conversațiilor cu ea și a scos la înaintare mai multe „probe” compromițătoare. Una dintre ele are legătură cu Gabriella, cea pe care fosta ispită o considera prietenă, dar pe care o bârfea în același timp împreună cu Marco și […]",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_f16b47f83e",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/ruginoasa-1200x800.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Precizările Jandarmeriei după incidentele de la Ruginoasa, unde participanții au încercat să lovească forțele de ordine cu bâtele",
-        "link": "https://www.mediafax.ro/social/precizarile-jandarmeriei-dupa-incidentele-de-la-ruginoasa-unde-participantii-au-incercat-sa-loveasca-fortele-de-ordine-cu-batele-23867970"
-      }
-    ],
-    "published_at": 1798700437,
-    "title_hu": "Precizările Jandarmeriei după incidentele de la Ruginoasa, unde participanții au încercat să lovească forțele de ordine cu bâtele",
-    "lead_hu": "Jandarmii din Bacău precizează că au fost nevoiți să folosească echipamentele din dotare la Ruginoasa, unde două cete de localnici se înfruntă, în mod tradițional la finalul fiecărui an lovindu-se cu …",
-    "content_hu": "Jandarmii din Bacău precizează că au fost nevoiți să folosească echipamentele din dotare la Ruginoasa, unde două cete de localnici se înfruntă, în mod tradițional la finalul fiecărui an lovindu-se cu bâte. Anul acesta participanții au forțat cordoanele de jandarmi care despărțeau cele două tabere, iar unii dintre ei au încercat, chiar să lovească cu bâtele forțele de ordine.",
-    "title_ro": "Precizările Jandarmeriei după incidentele de la Ruginoasa, unde participanții au încercat să lovească forțele de ordine cu bâtele",
-    "lead_ro": "Jandarmii din Bacău precizează că au fost nevoiți să folosească echipamentele din dotare la Ruginoasa, unde două cete de localnici se înfruntă, în mod tradițional la finalul fiecărui an lovindu-se cu …",
-    "content_ro": "Jandarmii din Bacău precizează că au fost nevoiți să folosească echipamentele din dotare la Ruginoasa, unde două cete de localnici se înfruntă, în mod tradițional la finalul fiecărui an lovindu-se cu bâte. Anul acesta participanții au forțat cordoanele de jandarmi care despărțeau cele două tabere, iar unii dintre ei au încercat, chiar să lovească cu bâtele forțele de ordine.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -28819,286 +28969,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_c6f0201929",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/mimi-camatareasa.jpg-1200x675.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "Mimi Cămătăreasa, dezvăluiri incendiare despre vedetele care au trecut prin patul lui Nuțu Cămătaru: ”A fost adusă de Sile”",
-        "link": "https://www.cancan.ro/mimi-camatareasa-dezvaluiri-incendiare-despre-vedetele-care-au-trecut-prin-patul-lui-nutu-camataru-a-fost-adusa-de-sile-21573408"
-      }
-    ],
-    "published_at": 1798615287,
-    "title_hu": "Mimi Cămătăreasa, dezvăluiri incendiare despre vedetele care au trecut prin patul lui Nuțu Cămătaru: ”A fost adusă de Sile”",
-    "lead_hu": "Mimi Cămătăreasa, mama fraților Cămătaru, a făcut dezvăluiri controversate despre femeile care ar fi trecut prin viața lui Nuțu. În cadrul serialului „Cămătarii”, aceasta a vorbit fără rețineri despre…",
-    "content_hu": "Mimi Cămătăreasa, mama fraților Cămătaru, a făcut dezvăluiri controversate despre femeile care ar fi trecut prin viața lui Nuțu. În cadrul serialului „Cămătarii”, aceasta a vorbit fără rețineri despre relațiile pe care fiul său le-ar fi avut de-a lungul timpului, dar și despre femeile care ar fi ajuns în preajma lui prin intermediul lui Sile. […]",
-    "title_ro": "Mimi Cămătăreasa, dezvăluiri incendiare despre vedetele care au trecut prin patul lui Nuțu Cămătaru: ”A fost adusă de Sile”",
-    "lead_ro": "Mimi Cămătăreasa, mama fraților Cămătaru, a făcut dezvăluiri controversate despre femeile care ar fi trecut prin viața lui Nuțu. În cadrul serialului „Cămătarii”, aceasta a vorbit fără rețineri despre…",
-    "content_ro": "Mimi Cămătăreasa, mama fraților Cămătaru, a făcut dezvăluiri controversate despre femeile care ar fi trecut prin viața lui Nuțu. În cadrul serialului „Cămătarii”, aceasta a vorbit fără rețineri despre relațiile pe care fiul său le-ar fi avut de-a lungul timpului, dar și despre femeile care ar fi ajuns în preajma lui prin intermediul lui Sile. […]",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_618cd61f92",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8096970-mediafax_foto-dpa_hepta-1-1200x800.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Musk și Zuckerberg, printre cei cinci directori ai companiilor AI ce vor participa la o audiere în Congresul SUA. Democrații pregătesc reglementări în domeniul inteligenței artificiale",
-        "link": "https://www.mediafax.ro/stirile-zilei/musk-si-zuckerberg-printre-cei-cinci-directori-ai-companiilor-ai-ce-vor-participa-la-o-audiere-in-congresul-sua-democratii-pregatesc-reglementari-in-domeniul-inteligentei-artificiale-23867486"
-      }
-    ],
-    "published_at": 1798615236,
-    "title_hu": "Musk și Zuckerberg, printre cei cinci directori ai companiilor AI ce vor participa la o audiere în Congresul SUA. Democrații pregătesc reglementări în domeniul inteligenței artificiale",
-    "lead_hu": "Cinci dintre cei mai proeminenți directori din domeniul AI, inclusiv Elon Musk, Mark Zuckerberg și Sam Altman, vor participa la o audiere în Congresul Statelor Unite în luna februarie, în contextul în…",
-    "content_hu": "Cinci dintre cei mai proeminenți directori din domeniul AI, inclusiv Elon Musk, Mark Zuckerberg și Sam Altman, vor participa la o audiere în Congresul Statelor Unite în luna februarie, în contextul în care democrații pregătesc un proiect de reglementare a inteligenței artificiale.",
-    "title_ro": "Musk și Zuckerberg, printre cei cinci directori ai companiilor AI ce vor participa la o audiere în Congresul SUA. Democrații pregătesc reglementări în domeniul inteligenței artificiale",
-    "lead_ro": "Cinci dintre cei mai proeminenți directori din domeniul AI, inclusiv Elon Musk, Mark Zuckerberg și Sam Altman, vor participa la o audiere în Congresul Statelor Unite în luna februarie, în contextul în…",
-    "content_ro": "Cinci dintre cei mai proeminenți directori din domeniul AI, inclusiv Elon Musk, Mark Zuckerberg și Sam Altman, vor participa la o audiere în Congresul Statelor Unite în luna februarie, în contextul în care democrații pregătesc un proiect de reglementare a inteligenței artificiale.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_c35cccb839",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2024/11/Max-Verstappen.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Max Verstappen, ales pilotul anului 2026 de către șefii echipelor din F1",
-        "link": "https://www.g4media.ro/max-verstappen-ales-pilotul-anului-2026-de-catre-sefii-echipelor-din-f1.html"
-      }
-    ],
-    "published_at": 1798615173,
-    "title_hu": "Max Verstappen, ales pilotul anului 2026 de către șefii echipelor din F1",
-    "lead_hu": "Max Verstappen a fost desemnat cel mai bun pilot al sezonului 2026 de către șefii de echipe din Formula 1. Pe circuite, olandezul a fost al doilea, după campionul mondial Kimi Antonelli. Pentru al șas…",
-    "content_hu": "Max Verstappen a fost desemnat cel mai bun pilot al sezonului 2026 de către șefii de echipe din Formula 1. Pe circuite, olandezul a fost al doilea, după campionul mondial Kimi Antonelli. Pentru al șaselea an consecutiv, Verstappen a fost ales drept cel mai bun pilot din Formula 1 de către șefii echipelor implicate în […] © G4Media.ro.",
-    "title_ro": "Max Verstappen, ales pilotul anului 2026 de către șefii echipelor din F1",
-    "lead_ro": "Max Verstappen a fost desemnat cel mai bun pilot al sezonului 2026 de către șefii de echipe din Formula 1. Pe circuite, olandezul a fost al doilea, după campionul mondial Kimi Antonelli. Pentru al șas…",
-    "content_ro": "Max Verstappen a fost desemnat cel mai bun pilot al sezonului 2026 de către șefii de echipe din Formula 1. Pe circuite, olandezul a fost al doilea, după campionul mondial Kimi Antonelli. Pentru al șaselea an consecutiv, Verstappen a fost ales drept cel mai bun pilot din Formula 1 de către șefii echipelor implicate în […] © G4Media.ro.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_6b5ba91d36",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-7/796204ab-3d72-4d2f-b8cc-0fa6c271734f/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Primul producător de vinuri bio listat la Bursă a vândut 124 de hectare de vie și are noi acționari majoritari. Ce s-a întâmplat cu Vifrana",
-        "link": "https://adevarul.ro/economie/primul-producator-de-vinuri-bio-listat-la-bursa-a-2582687.html"
-      }
-    ],
-    "published_at": 1798615140,
-    "title_hu": "Primul producător de vinuri bio listat la Bursă a vândut 124 de hectare de vie și are noi acționari majoritari. Ce s-a întâmplat cu Vifrana",
-    "lead_hu": "Producătorul de vinuri ecologice Vifrana, care deține o cramă în localitatea Adamclisi, județul Constanța, are noi acționari majoritari, în urma unor tranzacții de peste trei milioane de lei.",
-    "content_hu": "Producătorul de vinuri ecologice Vifrana, care deține o cramă în localitatea Adamclisi, județul Constanța, are noi acționari majoritari, în urma unor tranzacții de peste trei milioane de lei.",
-    "title_ro": "Primul producător de vinuri bio listat la Bursă a vândut 124 de hectare de vie și are noi acționari majoritari. Ce s-a întâmplat cu Vifrana",
-    "lead_ro": "Producătorul de vinuri ecologice Vifrana, care deține o cramă în localitatea Adamclisi, județul Constanța, are noi acționari majoritari, în urma unor tranzacții de peste trei milioane de lei.",
-    "content_ro": "Producătorul de vinuri ecologice Vifrana, care deține o cramă în localitatea Adamclisi, județul Constanța, are noi acționari majoritari, în urma unor tranzacții de peste trei milioane de lei.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_af9e8b918c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-1/1af034fa-f14a-4c1c-91d4-7a8ebd88134d/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26c%3D0%252C0%252C1%252C1%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Două avioane F-16 s-au ciocnit pe pista unui aeroport din SUA și au luat foc. Cum s-a întâmplat totul",
-        "link": "https://adevarul.ro/stiri-externe/sua/doua-avioane-f-16-s-au-ciocnit-pe-pista-unui-2582683.html"
-      }
-    ],
-    "published_at": 1798615132,
-    "title_hu": "Două avioane F-16 s-au ciocnit pe pista unui aeroport din SUA și au luat foc. Cum s-a întâmplat totul",
-    "lead_hu": "Incident neobișnuit pe aeroportul internațional din Tucson, statul american Arizona, unde două avioane de vânătoare F-16 s-au ciocnit în timp ce se deplasau pe pistă.",
-    "content_hu": "Incident neobișnuit pe aeroportul internațional din Tucson, statul american Arizona, unde două avioane de vânătoare F-16 s-au ciocnit în timp ce se deplasau pe pistă.",
-    "title_ro": "Două avioane F-16 s-au ciocnit pe pista unui aeroport din SUA și au luat foc. Cum s-a întâmplat totul",
-    "lead_ro": "Incident neobișnuit pe aeroportul internațional din Tucson, statul american Arizona, unde două avioane de vânătoare F-16 s-au ciocnit în timp ce se deplasau pe pistă.",
-    "content_ro": "Incident neobișnuit pe aeroportul internațional din Tucson, statul american Arizona, unde două avioane de vânătoare F-16 s-au ciocnit în timp ce se deplasau pe pistă.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_02f3a1cdb6",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2026/03/27/195144/serghei-lavrov.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C682%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Rusia cere din nou ca România sa nu mai facă parte din NATO „Nu va fi posibil să încheiem lucrurile”",
-        "link": "https://stirileprotv.ro/stiri/international/rusia-cere-din-nou-ca-romania-sa-nu-mai-faca-parte-din-nato-nu-va-fi-posibil-sa-incheiem-lucrurile.html"
-      }
-    ],
-    "published_at": 1798615012,
-    "title_hu": "Rusia cere din nou ca România sa nu mai facă parte din NATO „Nu va fi posibil să încheiem lucrurile”",
-    "lead_hu": "Ministrul rus de Externe, Serghei Lavrov, a readus în discuție una dintre cele mai controversate cereri ale Moscovei în relația cu NATO: revenirea Alianței la configurația din 1997, înaintea extinderi…",
-    "content_hu": "Ministrul rus de Externe, Serghei Lavrov, a readus în discuție una dintre cele mai controversate cereri ale Moscovei în relația cu NATO: revenirea Alianței la configurația din 1997, înaintea extinderii sale către Europa Centrală și de Est.",
-    "title_ro": "Rusia cere din nou ca România sa nu mai facă parte din NATO „Nu va fi posibil să încheiem lucrurile”",
-    "lead_ro": "Ministrul rus de Externe, Serghei Lavrov, a readus în discuție una dintre cele mai controversate cereri ale Moscovei în relația cu NATO: revenirea Alianței la configurația din 1997, înaintea extinderi…",
-    "content_ro": "Ministrul rus de Externe, Serghei Lavrov, a readus în discuție una dintre cele mai controversate cereri ale Moscovei în relația cu NATO: revenirea Alianței la configurația din 1997, înaintea extinderii sale către Europa Centrală și de Est.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_da207c2dfa",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "image": "https://hargitanepe.ro//images/data/423x222/1798569309_0_int_hulladek_sajttaj_lfcs-5-_web.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Hargita Népe",
-        "title": "Pénteken lép életbe az új rendszer",
-        "link": "https://hargitanepe.ro/penteken-lep-eletbe-az-uj-rendszer"
-      }
-    ],
-    "published_at": 1798614871,
-    "title_hu": "Pénteken lép életbe az új rendszer",
-    "lead_hu": "A Csíkszeredában péntektől üzemelő új hulladékgyűjtési és -szállítási rendszer működéséről, valamint a lakosságot érintő tudnivalókról tartottak sajtótájékoztatót tegnap Csíkszeredában, az AVE România…",
-    "content_hu": "A Csíkszeredában péntektől üzemelő új hulladékgyűjtési és -szállítási rendszer működéséről, valamint a lakosságot érintő tudnivalókról tartottak sajtótájékoztatót tegnap Csíkszeredában, az AVE România taplocai telephelyén.",
-    "title_ro": "Pénteken lép életbe az új rendszer",
-    "lead_ro": "A Csíkszeredában péntektől üzemelő új hulladékgyűjtési és -szállítási rendszer működéséről, valamint a lakosságot érintő tudnivalókról tartottak sajtótájékoztatót tegnap Csíkszeredában, az AVE România…",
-    "content_ro": "A Csíkszeredában péntektől üzemelő új hulladékgyűjtési és -szállítási rendszer működéséről, valamint a lakosságot érintő tudnivalókról tartottak sajtótájékoztatót tegnap Csíkszeredában, az AVE România taplocai telephelyén.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_04a277d46c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-e/e76f238e-d34a-4f45-a26e-c5601ecd10d1/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Radarele care au stârnit furia Moscovei înainte de a fi instalate. De ce amenință Rusia România și Polonia",
-        "link": "https://adevarul.ro/blogurile-adevarul/radarele-care-au-starnit-furia-moscovei-inainte-de-2582688.html"
-      }
-    ],
-    "published_at": 1798614823,
-    "title_hu": "Radarele care au stârnit furia Moscovei înainte de a fi instalate. De ce amenință Rusia România și Polonia",
-    "lead_hu": "Moscova amenință România și Polonia pentru radare care nici măcar nu au fost instalate. Dincolo de retorica Kremlinului se ascunde o strategie periculoasă: transformarea geografiei în vinovăție și a d…",
-    "content_hu": "Moscova amenință România și Polonia pentru radare care nici măcar nu au fost instalate. Dincolo de retorica Kremlinului se ascunde o strategie periculoasă: transformarea geografiei în vinovăție și a dreptului la apărare într-un pretext pentru agresiune.",
-    "title_ro": "Radarele care au stârnit furia Moscovei înainte de a fi instalate. De ce amenință Rusia România și Polonia",
-    "lead_ro": "Moscova amenință România și Polonia pentru radare care nici măcar nu au fost instalate. Dincolo de retorica Kremlinului se ascunde o strategie periculoasă: transformarea geografiei în vinovăție și a d…",
-    "content_ro": "Moscova amenință România și Polonia pentru radare care nici măcar nu au fost instalate. Dincolo de retorica Kremlinului se ascunde o strategie periculoasă: transformarea geografiei în vinovăție și a dreptului la apărare într-un pretext pentru agresiune.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_79a67d6d3f",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/bibi-bunica-1200x686.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "Război pe față între familia Iotu și Remi Dobre, la 9 luni după Insula Iubirii. Bunica Biancăi rupe tăcerea și spune adevărul: Ce i-a făcut Remi lui Bibi, când erau împreună",
-        "link": "https://www.cancan.ro/razboi-pe-fata-intre-familia-iotu-si-remi-dobre-la-9-luni-dupa-insula-iubirii-bunica-biancai-rupe-tacerea-si-spune-adevarul-ce-i-a-facut-remi-lui-bibi-cand-erau-impreuna-21573415"
-      }
-    ],
-    "published_at": 1798614814,
-    "title_hu": "Război pe față între familia Iotu și Remi Dobre, la 9 luni după Insula Iubirii. Bunica Biancăi rupe tăcerea și spune adevărul: Ce i-a făcut Remi lui Bibi, când erau împreună",
-    "lead_hu": "Bianca Iotu și Remi Dobre au format unul dintre cuplurile care s-au destrămat la Insula Iubirii sezonul 10. Ambii au picat în ispită, iar despărțirea finală a fost una cu multe reproșuri. „Războiul” p…",
-    "content_hu": "Bianca Iotu și Remi Dobre au format unul dintre cuplurile care s-au destrămat la Insula Iubirii sezonul 10. Ambii au picat în ispită, iar despărțirea finală a fost una cu multe reproșuri. „Războiul” pare că nu s-a încheiat nici acum. La nouă luni după filmările din Thailanda, Bibi și Remi nu vor să mai audă […]",
-    "title_ro": "Război pe față între familia Iotu și Remi Dobre, la 9 luni după Insula Iubirii. Bunica Biancăi rupe tăcerea și spune adevărul: Ce i-a făcut Remi lui Bibi, când erau împreună",
-    "lead_ro": "Bianca Iotu și Remi Dobre au format unul dintre cuplurile care s-au destrămat la Insula Iubirii sezonul 10. Ambii au picat în ispită, iar despărțirea finală a fost una cu multe reproșuri. „Războiul” p…",
-    "content_ro": "Bianca Iotu și Remi Dobre au format unul dintre cuplurile care s-au destrămat la Insula Iubirii sezonul 10. Ambii au picat în ispită, iar despărțirea finală a fost una cu multe reproșuri. „Războiul” pare că nu s-a încheiat nici acum. La nouă luni după filmările din Thailanda, Bibi și Remi nu vor să mai audă […]",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_43d20af898",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "http://i0.1616.ro/media/2/2701/33670/23101087/1/mauricio.jpg?width=800",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Mauricio Pochettino relativizează rolul lui Donald Trump în cazul Folarin Balogun de la Cupa Mondială: „Nu cred că este ceea ce cred oamenii”",
-        "link": "https://www.news.ro/sport/mauricio-pochettino-relativizeaza-rolul-lui-donald-trump-in-cazul-folarin-balogun-de-la-cupa-mondiala-nu-cred-ca-este-ceea-ce-cred-oamenii-1922401130452026120923101087"
-      }
-    ],
-    "published_at": 1798614705,
-    "title_hu": "Mauricio Pochettino relativizează rolul lui Donald Trump în cazul Folarin Balogun de la Cupa Mondială: „Nu cred că este ceea ce cred oamenii”",
-    "lead_hu": "La o lună şi jumătate după plecarea sa din Statele Unite pentru a prelua conducerea echipei Manchester United, lumea se aştepta ca Mauricio Pochettino să se exprime mai liber cu privire la cazul Balog…",
-    "content_hu": "La o lună şi jumătate după plecarea sa din Statele Unite pentru a prelua conducerea echipei Manchester United, lumea se aştepta ca Mauricio Pochettino să se exprime mai liber cu privire la cazul Balogun, unul dintre evenimentele marcante ale anului sportiv 2026.",
-    "title_ro": "Mauricio Pochettino relativizează rolul lui Donald Trump în cazul Folarin Balogun de la Cupa Mondială: „Nu cred că este ceea ce cred oamenii”",
-    "lead_ro": "La o lună şi jumătate după plecarea sa din Statele Unite pentru a prelua conducerea echipei Manchester United, lumea se aştepta ca Mauricio Pochettino să se exprime mai liber cu privire la cazul Balog…",
-    "content_ro": "La o lună şi jumătate după plecarea sa din Statele Unite pentru a prelua conducerea echipei Manchester United, lumea se aştepta ca Mauricio Pochettino să se exprime mai liber cu privire la cazul Balogun, unul dintre evenimentele marcante ale anului sportiv 2026.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_847f4df837",
     "tags": [
       "sport",
@@ -29140,7 +29010,7 @@
       "wiki_en": ""
     },
     "importance_score": 35.0,
-    "top_rank": 205,
+    "top_rank": 206,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -29178,7 +29048,7 @@
     "lead_ro": "Cum încearcă Parchetul General să repare situația fără precedent a procurorilor din Constanța, Teodor Niță și Gigi Ștefan, acuzați de corupție care se pot întoarce la muncă: Avizul de modificare a con…",
     "content_ro": "Cum încearcă Parchetul General să repare situația fără precedent a procurorilor din Constanța, Teodor Niță și Gigi Ștefan, acuzați de corupție care se pot întoarce la muncă: Avizul de modificare a controlului judiciar se va afla pe masa Secției de procurori din Consiliul Superior al Magistraturii (CSM), marți, în ședința de la 13:00, conform surselor […] © G4Media.ro.",
     "importance_score": 30.0,
-    "top_rank": 206,
+    "top_rank": 207,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -29224,7 +29094,7 @@
       "wiki_en": "Embraer"
     },
     "importance_score": 28.0,
-    "top_rank": 207,
+    "top_rank": 208,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -29270,7 +29140,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 208,
+    "top_rank": 209,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -29316,7 +29186,7 @@
       "wiki_en": "Greece"
     },
     "importance_score": 20.0,
-    "top_rank": 209,
+    "top_rank": 210,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -29362,7 +29232,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 210,
+    "top_rank": 211,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -29408,7 +29278,7 @@
       "wiki_en": "CFR Călători"
     },
     "importance_score": 20.0,
-    "top_rank": 211,
+    "top_rank": 212,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -29455,7 +29325,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 212,
+    "top_rank": 213,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -29501,7 +29371,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 213,
+    "top_rank": 214,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -30228,34 +30098,6 @@
     "title_ro": "Între timp, în Maldive: ce face la plajă fostul mare internațional român. Postarea a stârnit sute de comentarii",
     "lead_ro": "Florin Prunea (58 de ani), fost internațional român și component al Generației de Aur, a ales să își petreacă vacanța de final de an în Maldive. Fostul portar a postat mai multe imagini inedite din ti…",
     "content_ro": "Florin Prunea (58 de ani), fost internațional român și component al Generației de Aur, a ales să își petreacă vacanța de final de an în Maldive. Fostul portar a postat mai multe imagini inedite din timpul vacanței desfășurate în una dintre cele mai exotice destinații din lume. FOTO. Florin Prunea, imagini inedite în vacanța din Maldive +1 FOTO Florin Prunea își petrece vacanța de sfârșit de an în Maldive, alături de partenera sa, Lăcrămioara Ursu. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_8cfd62a14d",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.adh.reperio.news/image-9/9be65611-183c-4b4b-8be0-9ae6b48143df/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "De la internaționali la rezerve de lux. Cei cinci granzi ai Superligii care au dat greș pe piața transferurilor în 2026",
-        "link": "https://adevarul.ro/sport/de-la-internationali-la-rezerve-de-lux-cei-cinci-2582692.html"
-      }
-    ],
-    "published_at": 1798615069,
-    "title_hu": "De la internaționali la rezerve de lux. Cei cinci granzi ai Superligii care au dat greș pe piața transferurilor în 2026",
-    "lead_hu": "Anul 2026 a adus numeroase transferuri în SuperLiga, însă nu toate mutările au avut rezultatele sperate de cluburi.",
-    "content_hu": "Anul 2026 a adus numeroase transferuri în SuperLiga, însă nu toate mutările au avut rezultatele sperate de cluburi.",
-    "title_ro": "De la internaționali la rezerve de lux. Cei cinci granzi ai Superligii care au dat greș pe piața transferurilor în 2026",
-    "lead_ro": "Anul 2026 a adus numeroase transferuri în SuperLiga, însă nu toate mutările au avut rezultatele sperate de cluburi.",
-    "content_ro": "Anul 2026 a adus numeroase transferuri în SuperLiga, însă nu toate mutările au avut rezultatele sperate de cluburi.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
