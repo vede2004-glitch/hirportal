@@ -191,7 +191,7 @@
     "kep_kereses": {
       "wiki": "Zalaszentbalázs",
       "wiki_en": "",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 275.0,
     "top_rank": 1,
@@ -981,7 +981,7 @@
     "kep_kereses": {
       "wiki": "Magyar Péter (politikus)",
       "wiki_en": "Péter Magyar (politician)",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 75.0,
     "top_rank": 10,
@@ -3056,6 +3056,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_e560adabf4",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://cdn.vg.hu/2026/12/B7WDCRuQFAmJ052JQ0z5wbY2FuAPCWb7-j2Q1DZfglw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzMxL2JjYjQ2NGM4MWQyNzUxOGZlNjRjZTNlNDAxNWM1YzY1ZjI5NjAyZWI1MWUxNTkzYmE2NzIwZTFhZjVhNmFiZWQ.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Világgazdaság",
+        "title": "Valami nem stimmel Magyarország legújabb gyárával, már Kínában is feltűnt, hogy a Tisza-kormány alatt akadályozzák a megépítését: a debreceni BMW ihatja meg a levét – az EU állhat a háttérben",
+        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/gyar-akkumulator-kina-epites-engedelyek-bmw-tisza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Világgazdaság",
+        "title": "Kimondták: Európa legnagyobb akkumulátorgyártója lehet Magyarország, de óriási hibát követhet el a kormány – komoly veszélyre figyelmeztetett Kaderják Péter",
+        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/akkumulatoripar-magyarorszag-europa-kaderjak-peter?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798695141,
+    "title_hu": "Valami nem stimmel Magyarország legújabb gyárával, már Kínában is feltűnt, hogy a Tisza-kormány alatt akadályozzák a megépítését: a debreceni BMW ihatja meg a levét – az EU állhat a háttérben",
+    "lead_hu": "A szigorodó magyarországi hatósági ellenőrzések pedig az egész debreceni akkumulátoripari ellátási láncra hatással lehetnek.",
+    "content_hu": "A szigorodó magyarországi hatósági ellenőrzések pedig az egész debreceni akkumulátoripari ellátási láncra hatással lehetnek.",
+    "importance_score": 40.0,
+    "top_rank": 43,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_1b4532dc95",
     "tags": [
       "jogositvany",
@@ -3106,7 +3136,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 43,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3162,7 +3192,7 @@
       "wiki_en": "Gyöngyös"
     },
     "importance_score": 40.0,
-    "top_rank": 44,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3218,7 +3248,7 @@
       "wiki_en": "Luca de Meo"
     },
     "importance_score": 40.0,
-    "top_rank": 45,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3273,7 +3303,7 @@
       "wiki_en": ""
     },
     "importance_score": 40.0,
-    "top_rank": 46,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3324,7 +3354,7 @@
     "lead_hu": "A Google közlése szerint december 24-én és 25-én illetéktelenek fértek hozzá egy belső felhőrendszerhez, és megszerezték a Gemini 4 Hydrogen, valamint a Gemini 4 Carbon kódjának másolatát. A vállalat nem talált bizonyítékot arra, hogy a támadók módosították volna a modelleket, ügyféladatokat értek volna el, vagy belső munkatárs segítette volna őket.",
     "content_hu": "• **December 24-én és 25-én történt a behatolás.** A támadók a Gemini 4 Hydrogen és a Gemini 4 Carbon kódját futtató belső, felhőalapú tesztkörnyezethez fértek hozzá.\n\n• **Alkalmazotti hozzáférési adatokhoz kapcsolódó sérülékenységet használtak ki.** A Google nem közölte, pontosan milyen adatok kompromittálódtak, illetve mekkora mennyiségű kódot másoltak le.\n\n• **A támadást automatizált rendszer hajtotta végre.** A Google tájékoztatása szerint nincs bizonyíték arra, hogy a modelleket megváltoztatták, belső munkatárs közreműködött, ügyféladatokhoz vagy még fejlesztés alatt álló modellekhez fértek hozzá.\n\n• **A megszerzett adatok között nem voltak a modellek betanításakor létrejött paraméterek.** A vállalat szerint az incidens modellkódokat és üzleti titoknak számító információkat érintett; az eltulajdonított adatok pontos köre nem ismert.\n\n• **A két modell eltérő feladatokra készült.** A Hydrogen gyors ügynöki műveletekre optimalizált rendszer, a Carbon pedig összetettebb problémák megoldására, kódgenerálásra és kiberbiztonsági feladatokra szolgál.\n\n• **A Google bűnüldöző szervekkel vizsgálja az esetet.** A cég a támadás körülményeinek és az elkövetők kilétének feltárásán dolgozik.",
     "importance_score": 40.0,
-    "top_rank": 47,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3377,61 +3407,6 @@
     "kep_kereses": {
       "wiki": "",
       "wiki_en": ""
-    },
-    "importance_score": 40.0,
-    "top_rank": 48,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_0df5ebdd25",
-    "tags": [
-      "kdnp",
-      "retvari-bence",
-      "orszagjaras",
-      "gyermekvedelem"
-    ],
-    "fingerprint": "1365b1d59a507f39b13e1ecd8247c80a",
-    "synth_links": [
-      "https://hang.hu/belfold/orszagjarassal-kezdi-a-jovo-evet-a-kdnp-195014",
-      "https://index.hu/belfold/2026/12/30/orszagjaras-kdnp-fidesz-retvari-bence-tisza-parlament-magyar-peter/",
-      "https://telex.hu/belfold/2026/12/30/retvari-bence-kdnp-orszagjaras-ujraertelmezes-valasztasok",
-      "https://www.vadhajtasok.hu/2026/12/30/jovore-orszagjarasra-indul-a-kdnp"
-    ],
-    "category": "Politika",
-    "image": "https://assets.telex.hu/images/20261230/1798608116-temp-u72n27eihnct6igikah_cimlap-normal.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Országjárásra indul a KDNP 2027-ben",
-        "link": "https://index.hu/belfold/2026/12/30/orszagjaras-kdnp-fidesz-retvari-bence-tisza-parlament-magyar-peter/"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Jövőre országjárásra indul a KDNP",
-        "link": "https://telex.hu/belfold/2026/12/30/retvari-bence-kdnp-orszagjaras-ujraertelmezes-valasztasok"
-      },
-      {
-        "source": "Magyar Hang",
-        "title": "Országjárással kezdi a jövő évet a KDNP",
-        "link": "https://hang.hu/belfold/orszagjarassal-kezdi-a-jovo-evet-a-kdnp-195014"
-      },
-      {
-        "source": "Vadhajtások",
-        "title": "Jövőre országjárásra indul a KDNP",
-        "link": "https://www.vadhajtasok.hu/2026/12/30/jovore-orszagjarasra-indul-a-kdnp"
-      }
-    ],
-    "published_at": 1798614660,
-    "title_hu": "Országjárást tervez 2027 elejére a KDNP",
-    "lead_hu": "A KDNP 2027 elején országjárást indítana, amelynek egyik központi témája a digitális gyermekvédelem lesz. Rétvári Bence a nyugdíjszabályok módosításáról és az egyházügyi törvényről is beszélt.",
-    "content_hu": "• **Országjárás 2027 elején** Rétvári Bence pártelnök szerint a KDNP 300–400 ezer, kereszténydemokrata értékrend iránt fogékony választót szeretne elérni. A párt céljai között említette a közösség megerősítését, a KDNP láthatóbbá tételét és a digitális csatlakozás megkönnyítését.\n\n• **Digitális gyermekvédelem** A téma az országjárás kiemelt kérdései közé kerülhet, a párt pedig a tavaszi parlamenti ülésszakban ismét benyújtaná az erről szóló javaslatát.\n\n• **Özvegyi nyugdíjak** A KDNP önálló kezdeményezést készít a rendszer átalakítására és a juttatások igazságosabbá tételére.\n\n• **Egyházügyi törvény** A kormány jogalkotási programjában szereplő módosításhoz a párt határozott álláspontot kíván kialakítani.\n\n• **A választási eredmény értékelése** Rétvári a 16 évnyi kormányzás után tapasztalt vereség okai között a hivatalban lévő hatalommal szembeni változtatási igényt is megnevezte. A Tisza támogatottságának választások utáni növekedését az elszámoltatásnak tulajdonította; a KDNP elnöke szerint a templomba járók között is voltak, akik a Tiszára szavaztak.\n\n• **A KDNP önálló támogatottsága** A Republikon Intézet decemberi felmérésében a párt önálló eredménye minden mérési szinten nulla százalékra kerekedett; a kutatás a Fidesz–KDNP közös támogatottságát is mérte.",
-    "kep_kereses": {
-      "wiki": "Kereszténydemokrata Néppárt",
-      "wiki_en": "Christian Democratic People's Party (Hungary)"
     },
     "importance_score": 40.0,
     "top_rank": 49,
@@ -6535,6 +6510,36 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_1dc04402a6",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "December 31-én életbe lép az új vagyonadó: az ékszerek és az autók is számíthatnak",
+        "link": "https://nlc.hu/ezvan/20261230/vagyonado-2027-ertekhatar/85eth9s"
+      },
+      {
+        "source": "BOON (Borsod)",
+        "title": "Új adó jön, szilveszterkor már az is számít, kinek a nevén van a ház",
+        "link": "https://www.boon.hu/helyi-gazdasag/2026/12/vagyonado-nav-2027-uj-ado?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798624980,
+    "title_hu": "December 31-én életbe lép az új vagyonadó: az ékszerek és az autók is számíthatnak",
+    "lead_hu": "Nemcsak a milliárdos ingatlanok és a bankszámlákon tartott megtakarítások számíthatnak bele az új vagyonadó alapjába: a nagy értékű autókat, ékszereket és műtárgyakat is figyelembe kell venni. A decem…",
+    "content_hu": "Nemcsak a milliárdos ingatlanok és a bankszámlákon tartott megtakarítások számíthatnak bele az új vagyonadó alapjába: a nagy értékű autókat, ékszereket és műtárgyakat is figyelembe kell venni. A december 31-én hatályba lépő törvény ugyanakkor nem minden vagyonos családot érint egyformán. A NAV most részletesen összegyűjtötte a teendőket, mi pedig konkrét példákon mutatjuk meg, ki mennyit fizethet, és mi történik a házastársak közös vagyonával. The post December 31-én életbe lép az új vagyonadó: az ékszerek és az autók is számíthatnak first appeared on nlc.",
+    "importance_score": 20.0,
+    "top_rank": 122,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_86750a24ef",
     "tags": [
       "altalanos"
@@ -6560,7 +6565,7 @@
     "lead_hu": "Az év utolsó napján már nem érdemes rohanni, futni viszont annál inkább!",
     "content_hu": "Az év utolsó napján már nem érdemes rohanni, futni viszont annál inkább!",
     "importance_score": 20.0,
-    "top_rank": 122,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6603,7 +6608,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 123,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6647,7 +6652,37 @@
       "wiki_en": "Christian Democratic People's Party (Hungary)"
     },
     "importance_score": 20.0,
-    "top_rank": 124,
+    "top_rank": 125,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_67496e7f83",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.hirtv.hu/2026/12/RbjWhCcJFg5NXuXf5unlMwboVLpZpuuVDo8Bie8-1Hk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8zMC83YmYxZjY2NDE1Nzk5ZTlmNTdlMmQ1MTJjY2Y2NzI4YmU0MmYwNTM0YWZkYWNmZDg1MDdkZGFlYTg4NDQ1NzE2.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Hír TV",
+        "title": "Miért buknak el az újévi fogadalmak?",
+        "link": "https://hirtv.origo.hu/hirtvszines/2026/12/miert-buknak-el-az-ujevi-fogadalmak"
+      },
+      {
+        "source": "Hír TV",
+        "title": "Mit érdemes enni szilveszterkor és újévkor?",
+        "link": "https://hirtv.origo.hu/hirtvszines/2026/12/mit-erdemes-enni-szilveszterkor-es-ujevkor"
+      }
+    ],
+    "published_at": 1798621839,
+    "title_hu": "Miért buknak el az újévi fogadalmak?",
+    "lead_hu": "Minden második magyar tesz újévi fogadalmat.",
+    "content_hu": "Minden második magyar tesz újévi fogadalmat.",
+    "importance_score": 20.0,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6686,7 +6721,7 @@
     "lead_hu": "A novemberben indult várólista-csökkentési program keretében húszezer, legalább fél éve műtétre váró beteget kerestek meg. Közülük négyezren már nem igénylik a beavatkozást, máshol megoperálták őket, vagy egészségi állapotuk miatt jelenleg nem műthetők.",
     "content_hu": "• **A várólisták felülvizsgálata** során húszezer, több mint hat hónapja műtétre váró beteget kerestek meg. Négyezer ember esetében kiderült, hogy már nem kérik a beavatkozást, máshol elvégezték a műtétet, vagy egyelőre nem alkalmasak rá.\n\n• **A szakmai munka alapja** a betegvizsgálatok egyszerűsítésének és a műtétre várók kiválasztási szempontjainak áttekintése volt.\n\n• **Jövő évtől új eszközök és ösztönzők** is támogathatják a várólisták rövidítését. Az intézmények munkáját a betegelégedettségi eredmények közzétételével is értékelnék.\n\n• **Növelnék a műtők teljesítményét:** egy ortopédiai műtőben a 8 és 15 óra közötti időszakban jellemző három beavatkozás helyett négyet végeznének el. A kisebb műtétekbe 16 egynapos sebészeti központot is bevonnának.",
     "importance_score": 20.0,
-    "top_rank": 125,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6729,7 +6764,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 126,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6759,7 +6794,7 @@
     "lead_hu": "Eddig leginkább attól tarthattunk, hogy a mesterséges intelligencia téves választ ad vagy hallucinál. Most már az is kockázatot jelenthet, ha pontosan végrehajt egy utasítást, csak épp nem úgy, ahogy …",
     "content_hu": "Eddig leginkább attól tarthattunk, hogy a mesterséges intelligencia téves választ ad vagy hallucinál. Most már az is kockázatot jelenthet, ha pontosan végrehajt egy utasítást, csak épp nem úgy, ahogy mi várnánk. Az AI-ügynökök megjelenésével a technológia kilépett a chatbotok világából: komplex rendszerekhez kapcsolódik, adatokat dolgoz fel, döntéseket készít elő, és fejlesztői, valamint üzleti folyamatokba épül be. Innentől nemcsak az a kérdés, mire képes, hanem az is, ki felügyeli, ki érti, mit csinál, ki viseli a felelősséget, és mi történik, ha egy vállalat túl későn veszi észre, hogy működésének egy részét már egy külső modellre bízta. Bánhegyi Csanádot, a Magyar Telekom adat- és mesterségesintelligencia-alapú üzleti megoldásaiért felelős kereskedelmi vezetőjét többek között arról kérdeztük, hol tartanak ma a cégek az AI bevezetésében, mennyire jelent valódi biztonságot az emberi ellenőrzés, és hogyan kerülhető el a technológiai kiszolgáltatottság. Szó volt arról is, mit jelent egyáltalán jól használni az AI-t, és miért válhat a kreativitás, a felelősség és a kontroll megtartása a következő évek egyik legfontosabb vállalati kérdésévé.A cikk megjelenését a Magyar Telekom támogatta.",
     "importance_score": 20.0,
-    "top_rank": 127,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6789,7 +6824,7 @@
     "lead_hu": "Július végén megszűnik az érintett diákok hallgatói jogviszonya a Nemzeti Közszolgálati Egyetemen.",
     "content_hu": "Július végén megszűnik az érintett diákok hallgatói jogviszonya a Nemzeti Közszolgálati Egyetemen.",
     "importance_score": 20.0,
-    "top_rank": 128,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6832,50 +6867,7 @@
       "wiki_en": "Munich Airport"
     },
     "importance_score": 20.0,
-    "top_rank": 129,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_0300b10c93",
-    "tags": [
-      "tuzijatek",
-      "szilveszter",
-      "pirotechnika",
-      "balesetmegelozes"
-    ],
-    "fingerprint": "a0e6052d2656b7b69934f871f8296fd4",
-    "synth_links": [
-      "https://www.atv.hu/belfold/20261230/tuzijatek-szilveszter-szabalyok/",
-      "https://www.beol.hu/helyi-kozelet/2026/12/szilveszteri-tuzijatek-szabaly-petarda?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.beol.hu/2026/12/VyOYAfnHJlMynSdnjgf3dXKpT0K--1YiMlhAMwXJCyQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iZW9sL2ltYWdlcy8yMDI2LzEyLzI5L2U0ZmMxMDYwNjVjYmEyZmRmYzRlZjc4ZDdlZWY0MjBiY2ZhZGM1MThlMGRlMmIzODc4MzU3YzVkMGY5NGE0OTM.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "ATV",
-        "title": "Akár 50 százalékkal is bezuhanhat idén a tűzijátékok eladása – Szigorodnak a szabályok, akár 200 ezres bírság is járhat a felelőtlen használatért",
-        "link": "https://www.atv.hu/belfold/20261230/tuzijatek-szilveszter-szabalyok/"
-      },
-      {
-        "source": "BEOL (Békés)",
-        "title": "Elmondták, mi most a sláger: pár száz, de több 10 ezer forintért is árulnak tűzijátékot szilveszterre",
-        "link": "https://www.beol.hu/helyi-kozelet/2026/12/szilveszteri-tuzijatek-szabaly-petarda?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798614480,
-    "title_hu": "Változó kereslet és széles kínálat a szilveszteri tűzijátékoknál",
-    "lead_hu": "Az ATV szerint a szigorodó szabályok miatt akár a felére is csökkenhet a tűzijátékok iránti kereslet. Egy békéscsabai forgalmazó ugyanakkor arról számolt be, hogy náluk a vásárlók főként tűzijátéktelepeket és kisebb pirotechnikai termékeket keresnek.",
-    "content_hu": "• **Visszaeső keresletre számítanak** Az ATV beszámolója szerint az idei szabályszigorítások nyomán akár 50 százalékkal is kevesebb tűzijáték fogyhat, a rendőrség pedig a szabályos használat fontosságára figyelmeztet.\n\n• **Sokféle árú termék kapható** Egy békéscsabai árusítóhelyen néhány száz forintos apróságok és több tízezer forintos tűzijátéktelepek is szerepelnek a kínálatban.\n\n• **A telepek és a kisebb termékek népszerűek** A Leskovics Pirotechnika Kft. tájékoztatása szerint a vásárlók körében kelendők az egyszeri indítással több lövést leadó telepek, valamint a kisebb, főként gyerekeknek szánt termékek.\n\n• **A szabályokról eltérő tájékoztatás jelent meg** Míg az ATV szigorításokról írt, a békéscsabai forgalmazó a korábbi szabályok változatlanságáról számolt be. A cég emellett a használati útmutató betartását és az engedéllyel rendelkező árusoktól való vásárlást hangsúlyozta.\n\n• **A fel nem használt termékek visszavitelére is van határidő** A békéscsabai cég közlése szerint a harmadik kategóriás, fel nem használt tűzijátékokat január 5-ig kell visszavinni a forgalmazóhoz; hibás termékeket szintén vissza kell adni.",
-    "kep_kereses": {
-      "wiki": "",
-      "wiki_en": ""
-    },
-    "importance_score": 20.0,
-    "top_rank": 130,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6899,6 +6891,31 @@
     "title_hu": "Szerencsehozó szilveszteri malacpogácsa – Vendégvárónak és ajándéknak is ideális",
     "lead_hu": "Ezek a jópofa malacpogácsák mindenki arcára mosolyt csalnak szilveszterkor.",
     "content_hu": "Ezek a jópofa malacpogácsák mindenki arcára mosolyt csalnak szilveszterkor.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_23e2e11842",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "NLC (Nők Lapja Café)",
+        "title": "Januártól több pénz maradhat a fizetésedből, de egy nyilatkozaton is múlhat",
+        "link": "https://nlc.hu/ezvan/20261231/adojovairas-2027-adoeloleg-nyilatkozat/brx1pbb"
+      }
+    ],
+    "published_at": 1798700664,
+    "title_hu": "Januártól több pénz maradhat a fizetésedből, de egy nyilatkozaton is múlhat",
+    "lead_hu": "2027 januárjától új adójóváírás csökkentheti a munkavállalók személyi jövedelemadóját. A kedvezmény havi összege akár 20 820 forint is lehet, ám aki már az év közbeni fizetésében szeretné érvényesíten...",
+    "content_hu": "2027 januárjától új adójóváírás csökkentheti a munkavállalók személyi jövedelemadóját. A kedvezmény havi összege akár 20 820 forint is lehet, ám aki már az év közbeni fizetésében szeretné érvényesíteni, annak időben adóelőleg-nyilatkozatot kell tennie. Mutatjuk, kiket érint a változás, és mire érdemes figyelni az első januári bérszámfejtés előtt. The post Januártól több pénz maradhat a fizetésedből, de egy nyilatkozaton is múlhat first appeared on nlc.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -7049,6 +7066,31 @@
     "title_hu": "Így lesz roppanós a szilveszteri virsli: ezt a 7 hibát ne kövesd el",
     "lead_hu": "Szétrepedt a virsli, lejött a bőre, vagy éppen ízetlen és vizes lett? Bár a virsli főzése az egyik legegyszerűbb konyhai feladatnak tűnik, több ponton is elronthatjuk. A tökéletes szilveszteri virsli …",
     "content_hu": "Szétrepedt a virsli, lejött a bőre, vagy éppen ízetlen és vizes lett? Bár a virsli főzése az egyik legegyszerűbb konyhai feladatnak tűnik, több ponton is elronthatjuk. A tökéletes szilveszteri virsli titka már a bevásárlásnál kezdődik, de a víz hőmérsékletén és a főzési időn is sok múlik. Mutatjuk, hogyan kerülhet igazán roppanós, szaftos virsli az ünnepi asztalra.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_a80f407fd2",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.feol.hu/2026/12/CLUArMGZSEdMOKHeu-FSFgQNoK0INWSZO0OFTDIab_g/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1mZW9sL2ltYWdlcy8yMDI2LzEyLzMxL2RmYTBhYjIwOTBkODM0YmNkNWJiNjdiNGQzYjIyOTNiMWEyZTUzOWFkZjRkMjljYzZhMjU3Y2JhZjY1ZDAyZmU.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "FEOL (Fejér)",
+        "title": "Szoboszlai Dominik és Cser-Palkovics András együtt sem tudta megállítani a székesfehérvári legendát",
+        "link": "https://www.feol.hu/helyi-sport/2026/12/szoboszlai-dominik-toplista-negyedik-negyedev?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798700040,
+    "title_hu": "Szoboszlai Dominik és Cser-Palkovics András együtt sem tudta megállítani a székesfehérvári legendát",
+    "lead_hu": "Hajszálon múlt, hogy ismét a Liverpool klasszisa örülhessen az első helynek....",
+    "content_hu": "Hajszálon múlt, hogy ismét a Liverpool klasszisa örülhessen az első helynek.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8374,31 +8416,6 @@
     "title_hu": "Sztárfellépőkkel búcsúztatták az óévet a babóti jégpályán – videó",
     "lead_hu": "Babóton december 30-án előszilveszteri bulival várták a szórakozni vágyókat a jégpályán.",
     "content_hu": "Babóton december 30-án előszilveszteri bulival várták a szórakozni vágyókat a jégpályán.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e560adabf4",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.vg.hu/2026/12/B7WDCRuQFAmJ052JQ0z5wbY2FuAPCWb7-j2Q1DZfglw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzMxL2JjYjQ2NGM4MWQyNzUxOGZlNjRjZTNlNDAxNWM1YzY1ZjI5NjAyZWI1MWUxNTkzYmE2NzIwZTFhZjVhNmFiZWQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Világgazdaság",
-        "title": "Valami nem stimmel Magyarország legújabb gyárával, már Kínában is feltűnt, hogy a Tisza-kormány alatt akadályozzák a megépítését: a debreceni BMW ihatja meg a levét – az EU állhat a háttérben",
-        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/gyar-akkumulator-kina-epites-engedelyek-bmw-tisza?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798695141,
-    "title_hu": "Valami nem stimmel Magyarország legújabb gyárával, már Kínában is feltűnt, hogy a Tisza-kormány alatt akadályozzák a megépítését: a debreceni BMW ihatja meg a levét – az EU állhat a háttérben",
-    "lead_hu": "A szigorodó magyarországi hatósági ellenőrzések pedig az egész debreceni akkumulátoripari ellátási láncra hatással lehetnek.",
-    "content_hu": "A szigorodó magyarországi hatósági ellenőrzések pedig az egész debreceni akkumulátoripari ellátási láncra hatással lehetnek.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -21280,31 +21297,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_1dc04402a6",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "NLC (Nők Lapja Café)",
-        "title": "December 31-én életbe lép az új vagyonadó: az ékszerek és az autók is számíthatnak",
-        "link": "https://nlc.hu/ezvan/20261230/vagyonado-2027-ertekhatar/85eth9s"
-      }
-    ],
-    "published_at": 1798624980,
-    "title_hu": "December 31-én életbe lép az új vagyonadó: az ékszerek és az autók is számíthatnak",
-    "lead_hu": "Nemcsak a milliárdos ingatlanok és a bankszámlákon tartott megtakarítások számíthatnak bele az új vagyonadó alapjába: a nagy értékű autókat, ékszereket és műtárgyakat is figyelembe kell venni. A decem…",
-    "content_hu": "Nemcsak a milliárdos ingatlanok és a bankszámlákon tartott megtakarítások számíthatnak bele az új vagyonadó alapjába: a nagy értékű autókat, ékszereket és műtárgyakat is figyelembe kell venni. A december 31-én hatályba lépő törvény ugyanakkor nem minden vagyonos családot érint egyformán. A NAV most részletesen összegyűjtötte a teendőket, mi pedig konkrét példákon mutatjuk meg, ki mennyit fizethet, és mi történik a házastársak közös vagyonával. The post December 31-én életbe lép az új vagyonadó: az ékszerek és az autók is számíthatnak first appeared on nlc.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_9f5f3e4a7b",
     "tags": [
       "altalanos"
@@ -22499,31 +22491,6 @@
     "title_hu": "Kelemen Hunor ellen is büntetőfeljelentést tett az AUR",
     "lead_hu": "Három büntetőfeljelentést tett kedden az ügyészségen a szélsőséges Románok Egyesüléséért Szövetség (AUR) hazaárulás, felségárulás és gyűlöletre uszítás miatt. Ez utóbbi feljelentés tizenöt közéleti sz…",
     "content_hu": "Három büntetőfeljelentést tett kedden az ügyészségen a szélsőséges Románok Egyesüléséért Szövetség (AUR) hazaárulás, felségárulás és gyűlöletre uszítás miatt. Ez utóbbi feljelentés tizenöt közéleti személyiséget érint, köztük Kelemen Hunort, az RMDSZ elnökét, valamint ismert újságírókat, értelmiségieket és politikai elemzőket.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_67496e7f83",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.hirtv.hu/2026/12/RbjWhCcJFg5NXuXf5unlMwboVLpZpuuVDo8Bie8-1Hk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8zMC83YmYxZjY2NDE1Nzk5ZTlmNTdlMmQ1MTJjY2Y2NzI4YmU0MmYwNTM0YWZkYWNmZDg1MDdkZGFlYTg4NDQ1NzE2.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Hír TV",
-        "title": "Miért buknak el az újévi fogadalmak?",
-        "link": "https://hirtv.origo.hu/hirtvszines/2026/12/miert-buknak-el-az-ujevi-fogadalmak"
-      }
-    ],
-    "published_at": 1798621839,
-    "title_hu": "Miért buknak el az újévi fogadalmak?",
-    "lead_hu": "Minden második magyar tesz újévi fogadalmat.",
-    "content_hu": "Minden második magyar tesz újévi fogadalmat.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -24974,56 +24941,6 @@
     "title_hu": "Már nem kell sokat várni! Mutatjuk, mikor érhet Szolnokra az 570 tonnás szállítmány – galériával",
     "lead_hu": "Szerda délelőtt különleges látvány fogadhatja a Tisza partjára érkezőket.",
     "content_hu": "Szerda délelőtt különleges látvány fogadhatja a Tisza partjára érkezőket.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_b8152f4fb3",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.vaol.hu/2026/12/BHMzYx5y8EpPMX2CJ7TBRoFLv5SReO7a9qbIoZCulwY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12YW9sL2ltYWdlcy8yMDI2LzEyLzI5LzUzZWI1YjgyMDY5YjdiZjdjZmEzN2MxM2NmMWExNWE5YThjMWEyNWFhZWM3MWRkYWQ5OTg0NzAwMzlhYzc4YTY.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "VAOL (Vas)",
-        "title": "Ápolási díj és GYOD utalás 2027: a várható dátumok hónapról hónapra",
-        "link": "https://www.vaol.hu/helyi-kozelet/2026/12/apolasi-dij-utalas-gyod-2027?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798614619,
-    "title_hu": "Ápolási díj és GYOD utalás 2027: a várható dátumok hónapról hónapra",
-    "lead_hu": "Az ápolási díj és a GYOD 2027-es várható utalási dátumai egy helyen.",
-    "content_hu": "Az ápolási díj és a GYOD 2027-es várható utalási dátumai egy helyen.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_31759f2899",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.szoljon.hu/2026/12/ZyMKQYzrlxxZzr3IwueUW40eMcCRyWR3RKEMgceSY7k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zem9sam9uL2ltYWdlcy8yMDI2LzEyLzI5L2I5YjhkMzg2Y2E3M2I2ZTFhYmNiZTIyYzY0MDA1OTQ3OTAyZDJjMTRkYTNjZjM5MmVjZTYwMjdmMjRjYzI3ZDM.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "SZOLJON (Szolnok)",
-        "title": "Útlezárás és forgalomterelés Rákócziújfaluban, változik a 442-es főút megközelítése",
-        "link": "https://www.szoljon.hu/helyi-kozelet/2026/12/utlezaras-rakocziujfalu-442-es-fout-forgalomtereles?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798614565,
-    "title_hu": "Útlezárás és forgalomterelés Rákócziújfaluban, változik a 442-es főút megközelítése",
-    "lead_hu": "Szerdán megváltozik a közlekedési rend Rákócziújfaluban.",
-    "content_hu": "Szerdán megváltozik a közlekedési rend Rákócziújfaluban.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
