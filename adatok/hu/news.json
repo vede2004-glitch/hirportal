@@ -624,7 +624,7 @@
       "wiki": "Tortum",
       "wiki_en": "Tortum"
     },
-    "importance_score": 140.0,
+    "importance_score": 133.0,
     "top_rank": 3,
     "is_top_hero": false,
     "is_top_list": true
@@ -4177,6 +4177,41 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_3a34c3b389",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-xl/g/a/z/gazar-energiavalsag-foldgaz-euro-gaz-energiaarak-rezsi-futes-energia-inflacio-854908.jpg",
+    "is_synthesized": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Portfolio - Gazdaság",
+        "title": "Hirtelen kilőtt az olaj és a gáz ára!",
+        "link": "https://www.portfolio.hu/gazdasag/20261231/hirtelen-kilott-az-olaj-es-a-gaz-ara-886417"
+      },
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Trump bejelentésére felrobbant a rézpiac, közben az olaj ára is kilőtt",
+        "link": "https://www.portfolio.hu/befektetes/20261231/trump-bejelentesere-felrobbant-a-rezpiac-kozben-az-olaj-ara-is-kilott-886403"
+      },
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Esik Amerika, de a rézbányászok kilőttek",
+        "link": "https://www.portfolio.hu/befektetes/20261231/esik-amerika-de-a-rezbanyaszok-kilottek-886403"
+      }
+    ],
+    "published_at": 1798702920,
+    "title_hu": "Hirtelen kilőtt az olaj és a gáz ára!",
+    "lead_hu": "Nagyot emelkedett az olaj és az európai földgáz ára az év utolsó kereskedési napján, miután sajtóértesülések szerint Donald Trump újabb nagyszabású katonai csapásokat mérlegel Irán ellen.",
+    "content_hu": "Nagyot emelkedett az olaj és az európai földgáz ára az év utolsó kereskedési napján, miután sajtóértesülések szerint Donald Trump újabb nagyszabású katonai csapásokat mérlegel Irán ellen.",
+    "importance_score": 33.0,
+    "top_rank": 65,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_bfb2b21f34",
     "tags": [
       "fidesz",
@@ -4217,7 +4252,7 @@
     "lead_hu": "A Tisza Párt választási győzelmét követően a Fidesz támogatottsága és politikai mozgástere is visszaesett a beszámolók szerint. Az év végi értékelések a párt belső nehézségeit és a NER gazdasági környezetének megrendülését is kiemelték.",
     "content_hu": "• **Visszaeső támogatottság** A 444 által idézett adatok szerint a Fidesz támogatottsága három évtizedes mélypontra került; a 30 év alattiak körében 6 százalékos, a Tisza Párt híveinek számát 4,4 millióra, a Fideszét 1,1 millióra tették.\n\n• **A választási vereség következményei** A Telex év végi elemzése szerint a Tisza Párt kétharmados győzelme az államigazgatás, a gazdasági holdudvar és a Fidesz szavazótábora szempontjából is súlyos fordulatot hozott.\n\n• **Átrendeződés a párt körül** Az elemzés több korábbi fideszes politikus visszalépéséről vagy pályamódosításáról számolt be, miközben a párt parlamenti frakciójának összetétele is megváltozott.\n\n• **Év végi politikai mérleg** A Magyar Hang műsorában a kormányváltás várakozásai, a Tisza-kormány összetétele, az alkotmányozás és a Fideszhez kötött korrupciós ügyek is napirendre kerültek.",
     "importance_score": 30.0,
-    "top_rank": 65,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4264,56 +4299,6 @@
     "kep_kereses": {
       "wiki": "Sébastien Lecornu",
       "wiki_en": "Sébastien Lecornu"
-    },
-    "importance_score": 30.0,
-    "top_rank": 66,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_efdd2f7ed9",
-    "tags": [
-      "donald-trump",
-      "orosz-ukran-haboru",
-      "hadifogolycsere",
-      "tuzszunet"
-    ],
-    "fingerprint": "0392bf2ee0008cec57ae49f7ca147f38",
-    "synth_links": [
-      "https://index.hu/kulfold/2026/12/29/oroszorszag-ukrajna-hadifoglyok-hazateres-unnep-donald-trump/",
-      "https://magyarnemzet.hu/kulfold/2026/12/donald-trump-most-pedig-vessunk-veget-a-haborunak?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-      "https://www.vadhajtasok.hu/2026/12/30/trump-kozolte-hogy-telefonon-beszelt-vlagyimir-putyinnal",
-      "https://www.vg.hu/kozelet/2026/12/donald-trump-orosz-ukran-haboru-48-oras-tuzszunet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-    ],
-    "category": "Politika",
-    "image": "https://kep.index.hu/1/0/7314/73146/731464/73146433_5387725_cb18e952363cd0f2aaa2b5951604e0c7_wm.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Vadhajtások",
-        "title": "Trump közölte, hogy telefonon beszélt Vlagyimir Putyinnal",
-        "link": "https://www.vadhajtasok.hu/2026/12/30/trump-kozolte-hogy-telefonon-beszelt-vlagyimir-putyinnal"
-      },
-      {
-        "source": "Világgazdaság",
-        "title": "Ma este 48 órára elhallgathatnak a fegyverek Ukrajnában – Donald Trump telefonon beszélt az orosz elnökkel, majd elmondta, szerinte akar-e békét Putyin",
-        "link": "https://www.vg.hu/kozelet/2026/12/donald-trump-orosz-ukran-haboru-48-oras-tuzszunet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Donald Trump: Most pedig vessünk véget a háborúnak!",
-        "link": "https://index.hu/kulfold/2026/12/29/oroszorszag-ukrajna-hadifoglyok-hazateres-unnep-donald-trump/"
-      }
-    ],
-    "published_at": 1798645825,
-    "title_hu": "Trump újabb fogolycseréről és rövid tűzszünetről számolt be",
-    "lead_hu": "Donald Trump amerikai elnök közlése szerint Oroszország és Ukrajna december 30-án és 31-én összesen 700-700 hadifoglyot cserélhet ki. A csere első szakaszában Fehéroroszországban mindkét oldalról 350 ember tért haza, miközben egy 48 órás tűzszünet lehetősége is felmerült.",
-    "content_hu": "• **A tervezett fogolycsere** Donald Trump bejelentése szerint a felek december 30-án és 31-én 700-700 hadifoglyot engednek szabadon az Abu-Dzabiban kötött megállapodás alapján.\n\n• **Az első szakasz** során Fehéroroszországban 350 orosz és 350 ukrán katona szabadult ki. A közvetítésben az Egyesült Államok és az Egyesült Arab Emírségek vett részt.\n\n• **A lehetséges tűzszünet** a front teljes hosszára kiterjedhet, és 48 órán át tarthat. A beszámoló szerint moszkvai idő szerint december 31-én 0:01-kor kezdődhetett.\n\n• **Trump értékelése** szerint Vlagyimir Putyin orosz elnök és az európai vezetők is a háború lezárását és a békét szeretnék.",
-    "kep_kereses": {
-      "wiki": "Donald Trump",
-      "wiki_en": "Donald Trump"
     },
     "importance_score": 30.0,
     "top_rank": 67,
@@ -4883,49 +4868,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_82063815ca",
-    "tags": [
-      "baka-andras",
-      "zalaszentbalazs",
-      "reszvetnyilvanitas",
-      "gyermekgyilkossag"
-    ],
-    "fingerprint": "93c5aee9ce9d422caebc53895c38aa1e",
-    "synth_links": [
-      "https://hang.hu/belfold/baka-andras-szemelyesen-fejezte-ki-reszvetet-a-megolt-kislany-csaladjanak-195064",
-      "https://hvg.hu/itthon/20261231_baka-andras-zalaszentbalazs-gyerekgyilkossag-reszvetnyilvanitas"
-    ],
-    "category": "Általános",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/1e8f2c9f-0cab-4ade-b9c5-fa0dc8b1a603.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Magyar Hang",
-        "title": "Baka András személyesen fejezte ki részvétét a megölt kislány családjának",
-        "link": "https://hang.hu/belfold/baka-andras-szemelyesen-fejezte-ki-reszvetet-a-megolt-kislany-csaladjanak-195064"
-      },
-      {
-        "source": "HVG - Itthon",
-        "title": "Baka András személyesen fejezte ki részvétét az áldozat családjának",
-        "link": "https://hvg.hu/itthon/20261231_baka-andras-zalaszentbalazs-gyerekgyilkossag-reszvetnyilvanitas"
-      }
-    ],
-    "published_at": 1798710420,
-    "title_hu": "Baka András felkereste a Zalaszentbalázson meggyilkolt kislány családját",
-    "lead_hu": "Baka András köztársasági elnök személyesen kereste fel a Zalaszentbalázson megölt kilencéves Barbara hozzátartozóit. Az államfő együttérzését fejezte ki, a tragédia körülményeinek tisztázását pedig az illetékes hatóságokra bízta.",
-    "content_hu": "• **Személyes részvétnyilvánítás:** Baka András a kislány otthonánál találkozott a gyászoló családdal, és gyertyát is gyújtott az áldozat emlékére.\n\n• **Az államfő nyilatkozata:** Baka szerint az elsődleges feladat most a család iránti együttérzés kifejezése; az eset hátterének feltárása és az esetleges felelősség megállapítása a hatóságokra tartozik.\n\n• **A tragédia körülményei:** A kilencéves Barbarát Zalaszentbalázson lőtte le egy 56 éves férfi egy engedély nélkül tartott sörétes fegyverrel. A rendőrök elfogták a gyanúsítottat, az ügyben emberölés miatt indult eljárás.\n\n• **Kormányzati reakció:** Magyar Péter miniszterelnök megszakította szabadságát, és a településre utazott; a rendőrség a nyomozás állásáról is tájékoztatást ígért.",
-    "kep_kereses": {
-      "wiki": "Baka András",
-      "wiki_en": "András Baka"
-    },
-    "importance_score": 28.0,
-    "top_rank": 82,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_df11cde35b",
     "tags": [
       "eger",
@@ -4965,7 +4907,7 @@
       "wiki_en": "Eger"
     },
     "importance_score": 28.0,
-    "top_rank": 83,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5008,7 +4950,7 @@
       "wiki_en": "Russia"
     },
     "importance_score": 28.0,
-    "top_rank": 84,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5051,7 +4993,7 @@
       "wiki_en": "MBH Bank"
     },
     "importance_score": 25.0,
-    "top_rank": 85,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5081,7 +5023,7 @@
     "lead_hu": "Komoly fennakadást okozott egy közlekedési baleset a 6701-es úton.",
     "content_hu": "Komoly fennakadást okozott egy közlekedési baleset a 6701-es úton.",
     "importance_score": 25.0,
-    "top_rank": 86,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5124,7 +5066,7 @@
       "wiki_en": "Democratic Alliance of Hungarians in Romania"
     },
     "importance_score": 25.0,
-    "top_rank": 87,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5154,6 +5096,49 @@
     "lead_hu": "Mi történik majd, ha a lap egyik újságírója a kormányhivatal működésében talál valami disznóságot?",
     "content_hu": "Mi történik majd, ha a lap egyik újságírója a kormányhivatal működésében talál valami disznóságot?",
     "importance_score": 25.0,
+    "top_rank": 87,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_82063815ca",
+    "tags": [
+      "baka-andras",
+      "zalaszentbalazs",
+      "reszvetnyilvanitas",
+      "gyermekgyilkossag"
+    ],
+    "fingerprint": "93c5aee9ce9d422caebc53895c38aa1e",
+    "synth_links": [
+      "https://hang.hu/belfold/baka-andras-szemelyesen-fejezte-ki-reszvetet-a-megolt-kislany-csaladjanak-195064",
+      "https://hvg.hu/itthon/20261231_baka-andras-zalaszentbalazs-gyerekgyilkossag-reszvetnyilvanitas"
+    ],
+    "category": "Általános",
+    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/1e8f2c9f-0cab-4ade-b9c5-fa0dc8b1a603.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Magyar Hang",
+        "title": "Baka András személyesen fejezte ki részvétét a megölt kislány családjának",
+        "link": "https://hang.hu/belfold/baka-andras-szemelyesen-fejezte-ki-reszvetet-a-megolt-kislany-csaladjanak-195064"
+      },
+      {
+        "source": "HVG - Itthon",
+        "title": "Baka András személyesen fejezte ki részvétét az áldozat családjának",
+        "link": "https://hvg.hu/itthon/20261231_baka-andras-zalaszentbalazs-gyerekgyilkossag-reszvetnyilvanitas"
+      }
+    ],
+    "published_at": 1798710420,
+    "title_hu": "Baka András felkereste a Zalaszentbalázson meggyilkolt kislány családját",
+    "lead_hu": "Baka András köztársasági elnök személyesen kereste fel a Zalaszentbalázson megölt kilencéves Barbara hozzátartozóit. Az államfő együttérzését fejezte ki, a tragédia körülményeinek tisztázását pedig az illetékes hatóságokra bízta.",
+    "content_hu": "• **Személyes részvétnyilvánítás:** Baka András a kislány otthonánál találkozott a gyászoló családdal, és gyertyát is gyújtott az áldozat emlékére.\n\n• **Az államfő nyilatkozata:** Baka szerint az elsődleges feladat most a család iránti együttérzés kifejezése; az eset hátterének feltárása és az esetleges felelősség megállapítása a hatóságokra tartozik.\n\n• **A tragédia körülményei:** A kilencéves Barbarát Zalaszentbalázson lőtte le egy 56 éves férfi egy engedély nélkül tartott sörétes fegyverrel. A rendőrök elfogták a gyanúsítottat, az ügyben emberölés miatt indult eljárás.\n\n• **Kormányzati reakció:** Magyar Péter miniszterelnök megszakította szabadságát, és a településre utazott; a rendőrség a nyomozás állásáról is tájékoztatást ígért.",
+    "kep_kereses": {
+      "wiki": "Baka András",
+      "wiki_en": "András Baka"
+    },
+    "importance_score": 23.0,
     "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
@@ -5567,36 +5552,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_3a34c3b389",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/g/a/z/gazar-energiavalsag-foldgaz-euro-gaz-energiaarak-rezsi-futes-energia-inflacio-854908.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Portfolio - Gazdaság",
-        "title": "Hirtelen kilőtt az olaj és a gáz ára!",
-        "link": "https://www.portfolio.hu/gazdasag/20261231/hirtelen-kilott-az-olaj-es-a-gaz-ara-886417"
-      },
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "Trump bejelentésére felrobbant a rézpiac, közben az olaj ára is kilőtt",
-        "link": "https://www.portfolio.hu/befektetes/20261231/trump-bejelentesere-felrobbant-a-rezpiac-kozben-az-olaj-ara-is-kilott-886403"
-      }
-    ],
-    "published_at": 1798702920,
-    "title_hu": "Hirtelen kilőtt az olaj és a gáz ára!",
-    "lead_hu": "Nagyot emelkedett az olaj és az európai földgáz ára az év utolsó kereskedési napján, miután sajtóértesülések szerint Donald Trump újabb nagyszabású katonai csapásokat mérlegel Irán ellen.",
-    "content_hu": "Nagyot emelkedett az olaj és az európai földgáz ára az év utolsó kereskedési napján, miután sajtóértesülések szerint Donald Trump újabb nagyszabású katonai csapásokat mérlegel Irán ellen.",
-    "importance_score": 23.0,
-    "top_rank": 100,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_18077e0ce8",
     "tags": [
       "nav",
@@ -5634,6 +5589,36 @@
       "wiki": "Nemzeti Adó- és Vámhivatal",
       "wiki_en": ""
     },
+    "importance_score": 23.0,
+    "top_rank": 100,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_c809971816",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/zala-1-e1798701445276-1024x577.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "„Virrasztás egy ártatlan gyermekért” – gyertyagyújtással emlékeznek a meggyilkolt roma kislányra a Kossuth téren",
+        "link": "https://24.hu/belfold/2026/12/31/zalaszentbalazs-gyermekgyilkossag-virrasztas-gyertyagyujtas-kossuth-ter/"
+      },
+      {
+        "source": "Vadhajtások",
+        "title": "Gyertyagyújtással emlékeztek a Zalaszentbalázson meggyilkolt kislányra a Fidesz képviselői",
+        "link": "https://www.vadhajtasok.hu/2026/12/31/gyertyagyujtassal-emlekeztek-a-zalaszentbalazson-meggyilkolt-kislanyra-a-fidesz-kepviseloi"
+      }
+    ],
+    "published_at": 1798702240,
+    "title_hu": "„Virrasztás egy ártatlan gyermekért” – gyertyagyújtással emlékeznek a meggyilkolt roma kislányra a Kossuth téren",
+    "lead_hu": "A csendes megemlékezést január elsején este hat órára hirdették meg. The post „Virrasztás egy ártatlan gyermekért” – gyertyagyújtással emlékeznek a meggyilkolt roma kislányra a Kossuth téren first app…",
+    "content_hu": "A csendes megemlékezést január elsején este hat órára hirdették meg. The post „Virrasztás egy ártatlan gyermekért” – gyertyagyújtással emlékeznek a meggyilkolt roma kislányra a Kossuth téren first appeared on 24.hu.",
     "importance_score": 23.0,
     "top_rank": 101,
     "is_top_hero": false,
@@ -6493,6 +6478,56 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_76d2ba63b5",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://kep.index.hu/1/0/7315/73158/731583/73158313_5388603_95e212f7abfe2d00304e9a2d1f3fc5eb_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Óvszer, tepertő, elásott milliárdok és egy parlamenti krimi",
+        "link": "https://index.hu/belfold/2026/12/31/2026-legszurrealisabb-hirei-szavazas-hanko-balazs-magyar-peter-radnai-mark/"
+      }
+    ],
+    "published_at": 1798732080,
+    "title_hu": "Óvszer, tepertő, elásott milliárdok és egy parlamenti krimi",
+    "lead_hu": "Egészen bizarr dolgok történtek Magyarországon idén....",
+    "content_hu": "Egészen bizarr dolgok történtek Magyarországon idén.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_097abd7ec0",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.vaol.hu/2026/12/c3BLjatrkPGjl2o5Lv3OczyS1Wulvki-nhkt8ni0WrI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12YW9sL2ltYWdlcy8yMDI2LzEyLzMwLzllYzI5NTczMDM4MTNkNjczODY5YTkyNTAwOTdjNTI4ZTg2YjJkNzUzMTI3YTliNmRjMjUwYzQyOTllMzM1ZTU.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "VAOL (Vas)",
+        "title": "Stílusos szilveszteri dekoráció - a kevesebb néha több",
+        "link": "https://www.vaol.hu/otthon/2026/12/dekoracio-szilveszteri-a-kevesebb-neha-tobb?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798731725,
+    "title_hu": "Stílusos szilveszteri dekoráció - a kevesebb néha több",
+    "lead_hu": "Teremtsünk ünnepi hangulatot anélkül, hogy túlzásba esnénk. Hogy mire ügyeljünk, arról Szabó-Kóbor Lili dekoratőr mesélt....",
+    "content_hu": "Teremtsünk ünnepi hangulatot anélkül, hogy túlzásba esnénk. Hogy mire ügyeljünk, arról Szabó-Kóbor Lili dekoratőr mesélt.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_d982898b8d",
     "tags": [
       "altalanos"
@@ -6593,6 +6628,56 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_1d83849b13",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.boon.hu/2026/12/ENPYFRLDEVHwWhZTAvh83d5O5acmvoYg4WoV3FATICE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib29uL2ltYWdlcy8yMDI2LzEyLzI5L2U4ZDZkMDdiZjExNmY0MWNhZjg0ZmU4Mjk1NWI1MTkyNzdjZjg2OGRmMWFlNDFjNTFmNjMxZWM5OTVhMmU3ODI.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BOON (Borsod)",
+        "title": "Jobb volt férjnél lenni szilveszterkor a borsodi falvakban",
+        "link": "https://www.boon.hu/helyi-eletstilus/2026/12/szilveszteri-babonak-ujevi-nepszokasok-borsod?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798731000,
+    "title_hu": "Jobb volt férjnél lenni szilveszterkor a borsodi falvakban",
+    "lead_hu": "Még a pártában maradt lányokat sem kímélték....",
+    "content_hu": "Még a pártában maradt lányokat sem kímélték.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_3621fdc04c",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.kemma.hu/2026/12/f5DHPubZHxU-pRIvGjNHADI0C-TmpDvfg9tria118EE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1rZW1tYS9pbWFnZXMvMjAyNi8xMi8zMS9hNGIzOTkzNzU3YTdlYmM1MDVkZmMxMzAwMjU1YjMyYmJmNDRhNzFmYzRjZmQ2ODdhODUzMGJiMTE5ODEwNzVl.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "KEMMA (Komárom)",
+        "title": "A Tisza országgyűlési képviselője is megszólalt a tatabányai sziget kritikus nyílt levele után",
+        "link": "https://www.kemma.hu/helyi-kozelet/2026/12/sopov-ildiko-tisza-sziget-tatabanya-feszultseg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798730960,
+    "title_hu": "A Tisza országgyűlési képviselője is megszólalt a tatabányai sziget kritikus nyílt levele után",
+    "lead_hu": "A tatabányai Jó szerencsét! Tisza-sziget nyílt levélben jelentette be, hogy kilép a Komárom-Esztergom megyei 1-es választókerületből....",
+    "content_hu": "A tatabányai Jó szerencsét! Tisza-sziget nyílt levélben jelentette be, hogy kilép a Komárom-Esztergom megyei 1-es választókerületből.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_00db606186",
     "tags": [
       "altalanos"
@@ -6612,6 +6697,31 @@
     "title_hu": "Véget ér a vállalkozók türelmi ideje, komoly következménye lehet a hibáknak",
     "lead_hu": "A nyugtaadat-szolgáltatás januártól már bírságköteles lehet....",
     "content_hu": "A nyugtaadat-szolgáltatás januártól már bírságköteles lehet.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_c2e18c6fe6",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.heol.hu/2026/12/ndUM3HyaxwEcR3JmmAgRlgnMnwd8VcRAeE3h61YJQ2c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzI5L2VmMGY3YjRmNmY5YzUwN2NmOWIwZGQ1MWZlZjA4YTJkN2IzNzMyOGU1MmNhZWUzZWI3Nzk2NTA1Y2EwMDJmZGY.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "Félszáz éves videó Egerről: felismeri magát, vagy ismerősét?",
+        "link": "https://www.heol.hu/helyi-kultura/2026/12/egri-var-brody-konyvtar-archiv-felvetel?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798730908,
+    "title_hu": "Félszáz éves videó Egerről: felismeri magát, vagy ismerősét?",
+    "lead_hu": "Lomtalanításból került elő a helytörténeti mozgóképes érték....",
+    "content_hu": "Lomtalanításból került elő a helytörténeti mozgóképes érték.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -15293,31 +15403,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_c809971816",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.24.hu/app/uploads/2026/12/zala-1-e1798701445276-1024x577.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "„Virrasztás egy ártatlan gyermekért” – gyertyagyújtással emlékeznek a meggyilkolt roma kislányra a Kossuth téren",
-        "link": "https://24.hu/belfold/2026/12/31/zalaszentbalazs-gyermekgyilkossag-virrasztas-gyertyagyujtas-kossuth-ter/"
-      }
-    ],
-    "published_at": 1798702240,
-    "title_hu": "„Virrasztás egy ártatlan gyermekért” – gyertyagyújtással emlékeznek a meggyilkolt roma kislányra a Kossuth téren",
-    "lead_hu": "A csendes megemlékezést január elsején este hat órára hirdették meg. The post „Virrasztás egy ártatlan gyermekért” – gyertyagyújtással emlékeznek a meggyilkolt roma kislányra a Kossuth téren first app…",
-    "content_hu": "A csendes megemlékezést január elsején este hat órára hirdették meg. The post „Virrasztás egy ártatlan gyermekért” – gyertyagyújtással emlékeznek a meggyilkolt roma kislányra a Kossuth téren first appeared on 24.hu.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_5d6da153c5",
     "tags": [
       "altalanos"
@@ -16637,6 +16722,31 @@
     "title_hu": "Lavina sodort el nyolc turistát a Fogarasi-havasokban",
     "lead_hu": "Az Argeş megyei hegyimentők egy nyolcfős turistacsoport kimentésén dolgoznak, akiket lavina sodort el a Fogarasi-havasokban, a Râiosu és a Buda csúcs között.",
     "content_hu": "Az Argeş megyei hegyimentők egy nyolcfős turistacsoport kimentésén dolgoznak, akiket lavina sodort el a Fogarasi-havasokban, a Râiosu és a Buda csúcs között.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_cf7412c9a0",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.magyarnemzet.hu/2026/12/emREvA2YgdglA1bPYgxsCrZBCuwhIRdQzbkTFGUtBRE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMzEvNzNmOWJjMjRlOThjMTc3OGMxZjYwNWRlODJlNzQxNzMwNTNiZTgwMTYzNDM0ZGY2ZWNiMTMxYjMyNTEyYjcwYg.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Újévi tűzszünet és hadifogoly csere: 48 órán át hallgatnak a fegyverek",
+        "link": "https://magyarnemzet.hu/kulfold/2026/12/ujevi-tuzszunet-es-hadifogoly-csere-48-oran-at-hallgatnak-a-fegyverek?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798697508,
+    "title_hu": "Újévi tűzszünet és hadifogoly csere: 48 órán át hallgatnak a fegyverek",
+    "lead_hu": "350-350 hadifogoly térhet haza Belaruszon kerszetül....",
+    "content_hu": "350-350 hadifogoly térhet haza Belaruszon kerszetül.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -18537,6 +18647,31 @@
     "title_hu": "Küzdős győzelem Szegeden: ezúttal is Filipovity Márkó kosara döntötte el a mérkőzést",
     "lead_hu": "Fordulatos és nehéz mérkőzésen harcolta ki a győzelmet a Kaposvári KK Szegeden.",
     "content_hu": "Fordulatos és nehéz mérkőzésen harcolta ki a győzelmet a Kaposvári KK Szegeden.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_dd44db58ad",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20261230/1798662887-temp-3f09i6a8eei35dbognb_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Telex - Belföld",
+        "title": "Putyin Trumpnak: Oroszország nem gyors tűzszünetet, hanem tartós békemegállapodást akar",
+        "link": "https://telex.hu/kulfold/2026/12/30/vlagyimir-putyin-donald-trump-telefonhivas-orosz-ukran-haboru-tuzszunet-targyalas-kuba"
+      }
+    ],
+    "published_at": 1798663182,
+    "title_hu": "Putyin Trumpnak: Oroszország nem gyors tűzszünetet, hanem tartós békemegállapodást akar",
+    "lead_hu": "Az amerikai és az orosz elnök idén nyolcadszor beszélt telefonon. A kubai helyzetet is megvitatták....",
+    "content_hu": "Az amerikai és az orosz elnök idén nyolcadszor beszélt telefonon. A kubai helyzetet is megvitatták.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -23437,81 +23572,6 @@
     "title_hu": "Megérte idén lakást venni? Mérlegen a 2026-os ingatlanpiac",
     "lead_hu": "A Négyzetméter évértékelő adásában Futó Péter volt a vendégünk.",
     "content_hu": "A Négyzetméter évértékelő adásában Futó Péter volt a vendégünk.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e29eb657ef",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.hirtv.hu/2026/12/gj_mRLTN4uplaXBbNIud6feYnbwO2bsFA8CttNeyoSc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8zMC81ZmU2MDdjYTk2ZTQ4YTkwY2ZlYWM4ZjhlZTUzMzJlNzhjNjNmOWU2ZDEyMjQ5ODNiMjcxNDExMTljNmZkNjMw.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Hír TV",
-        "title": "Szűcs Judith megmutatta féltve őrzött fellépőruháit és legkedvesebb emlékeit",
-        "link": "https://hirtv.origo.hu/hirtvszines/2026/12/szucs-judith-megmutatta-feltve-orzott-felleporuhait-es-legkedvesebb-emlekeit"
-      }
-    ],
-    "published_at": 1798645808,
-    "title_hu": "Szűcs Judith megmutatta féltve őrzött fellépőruháit és legkedvesebb emlékeit",
-    "lead_hu": "Otthonában idézte fel pályafutása legemlékezetesebb pillanatait.",
-    "content_hu": "Otthonában idézte fel pályafutása legemlékezetesebb pillanatait.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_14324ed3d6",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://cdn.hirtv.hu/2026/12/ouPZBApfpq3pIp7lE1zjzuLkIdsXjMglWezWgQERero/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oaXJ0di9pbWFnZXMvMjAyNi8xMi8zMC9mYzJkOGYxMjc5ODdhNDEyNTJjMDEzOGQ2NTkzM2YxZmFhNjhlZmExZmU1MWU1MWIxZDE0MmFmMTI5MDRhOWE4.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Hír TV",
-        "title": "Biztonsági őrök próbálták eltávolítani Gőbl Györgyöt az RTL székháza elől",
-        "link": "https://hirtv.origo.hu/ahirtvhirei/2026/12/biztonsagi-orok-probaltak-eltavolitani-gobl-gyorgyot-az-rtl-szekhaza-elol"
-      }
-    ],
-    "published_at": 1798645478,
-    "title_hu": "Biztonsági őrök próbálták eltávolítani Gőbl Györgyöt az RTL székháza elől",
-    "lead_hu": "Folytatja éhségsztrájkját.",
-    "content_hu": "Folytatja éhségsztrájkját.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3bfebe58f4",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://assets.telex.hu/images/20261230/1798644016-temp-tg8pfkn8peih5hncjfh_cimlap-normal.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Transtelex",
-        "title": "Lemondott sepsiszentgyörgyi alpolgármesteri és tanácsosi mandátumáról Sztakics Éva",
-        "link": "https://transtelex.ro/kozelet/2026/12/30/sztakics-eva-lemondas-sepsiszentgyorgy"
-      }
-    ],
-    "published_at": 1798645390,
-    "title_hu": "Lemondott sepsiszentgyörgyi alpolgármesteri és tanácsosi mandátumáról Sztakics Éva",
-    "lead_hu": "Visszatér a Székely Mikó Kollégium igazgatói pozíciójába, már meg is kapta a megbízást a tanfelügyelőségtől.",
-    "content_hu": "Visszatér a Székely Mikó Kollégium igazgatói pozíciójába, már meg is kapta a megbízást a tanfelügyelőségtől.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
