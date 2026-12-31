@@ -40197,17 +40197,17 @@
   },
   "group_5beb783021": {
    "d": "2026-12-30",
-   "s": "a-vartnal-nagyobb-lehet-a-vilag-nepessege-2026-vegere-2026-12-30-16-10-29",
-   "t": 1798647029,
-   "h": "A vártnál nagyobb lehet a világ népessége 2026 végére",
+   "s": "2026-vegere-8-34-milliard-ember-elhet-a-foldon-2026-12-31-05-52-00",
+   "t": 1798696320,
+   "h": "2026 végére 8,34 milliárd ember élhet a Földön",
    "c": "Általános",
    "g": [
-    "vilagnepesseg",
+    "nepesseg",
     "demografia",
     "afrika",
-    "europai-unio"
+    "azsia"
    ],
-   "n": 2
+   "n": 4
   },
   "group_94fb887f2e": {
    "d": "2026-12-30",
@@ -40463,32 +40463,31 @@
   },
   "group_f0f94ffb63": {
    "d": "2026-12-30",
-   "s": "enyhe-felhos-es-szeles-ido-varhato-szilveszterkor-nogradban-es-hevesben-2026-12-30-19-00-24",
-   "t": 1798657224,
-   "h": "Enyhe, felhős és szeles idő várható szilveszterkor Nógrádban és Hevesben",
+   "s": "felhos-enyhe-ido-es-esti-eso-varhato-szilveszterkor-nogradban-es-hevesben-2026-12-31-06-00-00",
+   "t": 1798696800,
+   "h": "Felhős, enyhe idő és esti eső várható szilveszterkor Nógrádban és Hevesben",
    "c": "Általános",
    "g": [
+    "nograd",
+    "heves",
     "idojaras",
-    "szilveszter",
-    "nograd-varmegye",
-    "heves-varmegye",
-    "hungaromet"
+    "szilveszter"
    ],
-   "n": 2
+   "n": 5
   },
   "group_f85741c559": {
    "d": "2026-12-30",
-   "s": "kilenceves-roma-kislany-halt-meg-egy-zalaszentbalazsi-lovoldozesben-2026-12-30-22-11-59",
-   "t": 1798668719,
-   "h": "Kilencéves roma kislány halt meg egy zalaszentbalázsi lövöldözésben",
+   "s": "gyasz-es-ujabb-politikai-reakciok-a-zalaszentbalazsi-gyermekgyilkossag-utan-2026-12-31-05-54-17",
+   "t": 1798696457,
+   "h": "Gyász és újabb politikai reakciók a zalaszentbalázsi gyermekgyilkosság után",
    "c": "Politika",
    "g": [
     "zalaszentbalazs",
-    "zala-megye",
-    "rendorsegi-ugy",
-    "kozbiztonsag"
+    "gyermekgyilkossag",
+    "rendorsegi-nyomozas",
+    "roma-kozosseg"
    ],
-   "n": 18
+   "n": 23
   },
   "group_0e9eaa17ec": {
    "d": "2026-12-30",
@@ -40545,6 +40544,35 @@
     "jupiter"
    ],
    "n": 3
+  },
+  "group_e4f4895778": {
+   "d": "2026-12-31",
+   "s": "januarban-folytatodhatnak-az-ukrajnai-rendezesi-targyalasok-2026-12-31-05-39-00",
+   "t": 1798695540,
+   "h": "Januárban folytatódhatnak az ukrajnai rendezési tárgyalások",
+   "c": "Politika",
+   "g": [
+    "ukrajna",
+    "oroszorszag",
+    "putyin",
+    "trump",
+    "abu-dzabi"
+   ],
+   "n": 2
+  },
+  "group_447e9d895f": {
+   "d": "2026-12-31",
+   "s": "fodor-csenge-a-gyor-valsagarol-es-meghiusult-szerzodeshosszabbitasarol-beszelt-2026-12-31-05-35-00",
+   "t": 1798695300,
+   "h": "Fodor Csenge a Győr válságáról és meghiúsult szerződéshosszabbításáról beszélt",
+   "c": "Sport",
+   "g": [
+    "gyori-audi-eto",
+    "kezilabda",
+    "fodor-csenge",
+    "klubvalsag"
+   ],
+   "n": 2
   }
  },
  "slugs": {
@@ -45130,6 +45158,11 @@
   "ket-golpasszal-segitette-szoboszlai-a-liverpool-forditasat-2026-12-30-22-28-20": "group_26036e3a9e",
   "tavoztak-a-torokorszagi-s-400-asok-enyhulhet-az-f-35-osok-ugye-2026-12-30-23-28-41": "group_bc1e515b8d",
   "uj-allamtitkarok-erkeznek-ket-miniszterium-elere-2026-12-31-05-00-00": "group_b6068a30d3",
-  "mit-jeleznek-az-asztrologiai-elorejelzesek-2027-re-2026-12-31-05-00-00": "group_ed947b4c3a"
+  "mit-jeleznek-az-asztrologiai-elorejelzesek-2027-re-2026-12-31-05-00-00": "group_ed947b4c3a",
+  "gyasz-es-ujabb-politikai-reakciok-a-zalaszentbalazsi-gyermekgyilkossag-utan-2026-12-31-05-54-17": "group_f85741c559",
+  "felhos-enyhe-ido-es-esti-eso-varhato-szilveszterkor-nogradban-es-hevesben-2026-12-31-06-00-00": "group_f0f94ffb63",
+  "2026-vegere-8-34-milliard-ember-elhet-a-foldon-2026-12-31-05-52-00": "group_5beb783021",
+  "januarban-folytatodhatnak-az-ukrajnai-rendezesi-targyalasok-2026-12-31-05-39-00": "group_e4f4895778",
+  "fodor-csenge-a-gyor-valsagarol-es-meghiusult-szerzodeshosszabbitasarol-beszelt-2026-12-31-05-35-00": "group_447e9d895f"
  }
 }
