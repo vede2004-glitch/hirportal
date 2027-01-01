@@ -42153,17 +42153,18 @@
   },
   "group_c956258100": {
    "d": "2027-01-01",
-   "s": "generacios-dohanytermek-tilalom-lepett-eletbe-az-egyesult-kiralysagban-2027-01-01-09-49-41",
-   "t": 1798796981,
-   "h": "Generációs dohánytermék-tilalom lépett életbe az Egyesült Királyságban",
+   "s": "elethosszig-tarto-dohanytermek-vasarlasi-tilalom-lepett-eletbe-a-brit-fiataloknak-2027-01-01-18-17-00",
+   "t": 1798827420,
+   "h": "Élethosszig tartó dohánytermék-vásárlási tilalom lépett életbe a brit fiataloknak",
    "c": "Általános",
    "g": [
     "egyesult-kiralysag",
     "dohanyzas",
-    "dohanytilalom",
-    "kozegeszsegugy"
+    "dohanytermekek",
+    "egeszsegugy",
+    "generacios-tilalom"
    ],
-   "n": 2
+   "n": 5
   },
   "group_82a493c555": {
    "d": "2027-01-01",
@@ -42521,17 +42522,18 @@
   },
   "group_1d8d2d3cb7": {
    "d": "2027-01-01",
-   "s": "itthon-es-kulfoldon-is-megemlekeznek-a-zalaszentbalazsi-kislanyrol-2027-01-01-14-57-00",
-   "t": 1798815420,
-   "h": "Itthon és külföldön is megemlékeznek a zalaszentbalázsi kislányról",
+   "s": "orszagszerte-es-kulfoldon-is-megemlekeztek-a-zalaszentbalazsi-kislanyrol-2027-01-01-19-01-56",
+   "t": 1798830116,
+   "h": "Országszerte és külföldön is megemlékeztek a zalaszentbalázsi kislányról",
    "c": "Általános",
    "g": [
     "zalaszentbalazs",
     "megemlekezes",
-    "gyertyagyujtas",
-    "roma-kozosseg"
+    "gyermekgyilkossag",
+    "roma-kozosseg",
+    "nyomozas"
    ],
-   "n": 5
+   "n": 8
   },
   "group_8aec0ab7f9": {
    "d": "2027-01-01",
@@ -43063,6 +43065,48 @@
     "luxusjachtok",
     "szilveszter",
     "karib-tenger"
+   ],
+   "n": 2
+  },
+  "group_edf1b20cad": {
+   "d": "2027-01-01",
+   "s": "villamosutkozes-tortent-a-kossuth-teren-2027-01-01-18-13-12",
+   "t": 1798827192,
+   "h": "Villamosütközés történt a Kossuth téren",
+   "c": "Általános",
+   "g": [
+    "budapest",
+    "kossuth-ter",
+    "villamosbaleset",
+    "kozlekedes"
+   ],
+   "n": 3
+  },
+  "group_0a36bd85ec": {
+   "d": "2027-01-01",
+   "s": "lovedek-sebesitett-meg-egy-ferfit-szilveszterkor-szigetszentmikloson-2027-01-01-18-35-00",
+   "t": 1798828500,
+   "h": "Lövedék sebesített meg egy férfit szilveszterkor Szigetszentmiklóson",
+   "c": "Általános",
+   "g": [
+    "szigetszentmiklos",
+    "tuzijatek",
+    "legpuska",
+    "serules"
+   ],
+   "n": 2
+  },
+  "group_1636a68f0f": {
+   "d": "2027-01-01",
+   "s": "edzesen-elszenvedett-fejserulese-utan-meghalt-arthur-sales-2027-01-01-18-27-41",
+   "t": 1798828061,
+   "h": "Edzésen elszenvedett fejsérülése után meghalt Arthur Sales",
+   "c": "Sport",
+   "g": [
+    "arthur-sales",
+    "mamelodi-sundowns",
+    "labdarugas",
+    "fejserules"
    ],
    "n": 2
   }
@@ -47922,6 +47966,11 @@
   "otezer-dron-rajzolt-fenykepeket-hongkong-ujevi-egboltjara-2027-01-01-17-16-48": "group_43cd31e74d",
   "ballonok-miatt-emelkedtek-levegobe-a-magyar-gripenek-2027-01-01-17-05-39": "group_fd94d3d6d2",
   "zoe-lett-2027-elso-babaja-magyarorszagon-2027-01-01-17-02-01": "group_99efbc842a",
-  "kozel-ketszaz-luxusjacht-gyult-ossze-st-barts-partjainal-2027-01-01-16-45-19": "group_57f6025820"
+  "kozel-ketszaz-luxusjacht-gyult-ossze-st-barts-partjainal-2027-01-01-16-45-19": "group_57f6025820",
+  "orszagszerte-es-kulfoldon-is-megemlekeztek-a-zalaszentbalazsi-kislanyrol-2027-01-01-19-01-56": "group_1d8d2d3cb7",
+  "elethosszig-tarto-dohanytermek-vasarlasi-tilalom-lepett-eletbe-a-brit-fiataloknak-2027-01-01-18-17-00": "group_c956258100",
+  "villamosutkozes-tortent-a-kossuth-teren-2027-01-01-18-13-12": "group_edf1b20cad",
+  "lovedek-sebesitett-meg-egy-ferfit-szilveszterkor-szigetszentmikloson-2027-01-01-18-35-00": "group_0a36bd85ec",
+  "edzesen-elszenvedett-fejserulese-utan-meghalt-arthur-sales-2027-01-01-18-27-41": "group_1636a68f0f"
  }
 }
