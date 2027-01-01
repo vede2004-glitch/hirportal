@@ -2263,7 +2263,7 @@
     "kep_kereses": {
       "wiki": "",
       "wiki_en": "",
-      "probak": 1
+      "probak": 2
     },
     "importance_score": 50.0,
     "top_rank": 23,
@@ -2574,6 +2574,49 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_6b5bc942b9",
+    "tags": [
+      "vasuti-baleset",
+      "budapest",
+      "railjet",
+      "mav"
+    ],
+    "fingerprint": "852533ec9cbebfb26f5b97999d086fb5",
+    "synth_links": [
+      "https://telex.hu/belfold/2027/01/01/gazolas-vasuti-atjaro-mav-baleset",
+      "https://www.vadhajtasok.hu/2027/01/01/elgazolt-a-vonat-egy-embert-szilveszter-ejjelen-egy-budapesti-vasuti-atjaroban"
+    ],
+    "category": "Általános",
+    "image": "https://vadhajtasok.b-cdn.net/photos/shares/vonat-1795874401.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Vadhajtások",
+        "title": "Elgázolt a vonat egy embert szilveszter éjjelén egy budapesti vasúti átjáróban",
+        "link": "https://www.vadhajtasok.hu/2027/01/01/elgazolt-a-vonat-egy-embert-szilveszter-ejjelen-egy-budapesti-vasuti-atjaroban"
+      },
+      {
+        "source": "Telex - Belföld",
+        "title": "Gázolt a vonat Szilveszter éjjelén, egy budapesti vasúti átjáróban",
+        "link": "https://telex.hu/belfold/2027/01/01/gazolas-vasuti-atjaro-mav-baleset"
+      }
+    ],
+    "published_at": 1798785428,
+    "title_hu": "Embert gázolt a Railjet egy budapesti vasúti átjáróban",
+    "lead_hu": "Szilveszter éjjel baleset történt a XI. kerületi Muskétás utcai vasúti átjárónál: a Zürich felől érkező Railjet elgázolt egy embert. Az eset miatt korlátozták a vonatforgalmat Kelenföld és Budaörs között.",
+    "content_hu": "• **A baleset helyszíne és ideje** A Zürichből Budapestre tartó Railjet szilveszter éjjel elgázolt egy embert a XI. kerületi Muskétás utcai vasúti átjárónál.\n\n• **Az utasok továbbutazása** A MÁV a vonat negyven utasának mentesítő járatokat biztosított.\n\n• **Forgalmi korlátozás** A helyszínelés idején Kelenföld és Budaörs között csak az egyik vágányt használhatták a vonatok, ezért a győri fővonalon hosszabb menetidőre kellett számítani.",
+    "kep_kereses": {
+      "wiki": "Budapest",
+      "wiki_en": "Budapest"
+    },
+    "importance_score": 40.0,
+    "top_rank": 29,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_7fcd51cb5c",
     "tags": [
       "donald-trump",
@@ -2622,49 +2665,6 @@
     "kep_kereses": {
       "wiki": "Donald Trump",
       "wiki_en": "Donald Trump"
-    },
-    "importance_score": 43.0,
-    "top_rank": 29,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_6b5bc942b9",
-    "tags": [
-      "vasuti-baleset",
-      "budapest",
-      "railjet",
-      "mav"
-    ],
-    "fingerprint": "852533ec9cbebfb26f5b97999d086fb5",
-    "synth_links": [
-      "https://telex.hu/belfold/2027/01/01/gazolas-vasuti-atjaro-mav-baleset",
-      "https://www.vadhajtasok.hu/2027/01/01/elgazolt-a-vonat-egy-embert-szilveszter-ejjelen-egy-budapesti-vasuti-atjaroban"
-    ],
-    "category": "Általános",
-    "image": "https://vadhajtasok.b-cdn.net/photos/shares/vonat-1795874401.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Vadhajtások",
-        "title": "Elgázolt a vonat egy embert szilveszter éjjelén egy budapesti vasúti átjáróban",
-        "link": "https://www.vadhajtasok.hu/2027/01/01/elgazolt-a-vonat-egy-embert-szilveszter-ejjelen-egy-budapesti-vasuti-atjaroban"
-      },
-      {
-        "source": "Telex - Belföld",
-        "title": "Gázolt a vonat Szilveszter éjjelén, egy budapesti vasúti átjáróban",
-        "link": "https://telex.hu/belfold/2027/01/01/gazolas-vasuti-atjaro-mav-baleset"
-      }
-    ],
-    "published_at": 1798785428,
-    "title_hu": "Embert gázolt a Railjet egy budapesti vasúti átjáróban",
-    "lead_hu": "Szilveszter éjjel baleset történt a XI. kerületi Muskétás utcai vasúti átjárónál: a Zürich felől érkező Railjet elgázolt egy embert. Az eset miatt korlátozták a vonatforgalmat Kelenföld és Budaörs között.",
-    "content_hu": "• **A baleset helyszíne és ideje** A Zürichből Budapestre tartó Railjet szilveszter éjjel elgázolt egy embert a XI. kerületi Muskétás utcai vasúti átjárónál.\n\n• **Az utasok továbbutazása** A MÁV a vonat negyven utasának mentesítő járatokat biztosított.\n\n• **Forgalmi korlátozás** A helyszínelés idején Kelenföld és Budaörs között csak az egyik vágányt használhatták a vonatok, ezért a győri fővonalon hosszabb menetidőre kellett számítani.",
-    "kep_kereses": {
-      "wiki": "Budapest",
-      "wiki_en": "Budapest"
     },
     "importance_score": 40.0,
     "top_rank": 30,
@@ -3508,6 +3508,41 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_c01174cf1f",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-1071648272-e1798014341356-1024x577.jpg",
+    "is_synthesized": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Ezektől a híres emberektől búcsúztunk el 2026-ban – galéria",
+        "link": "https://24.hu/kultura/2026/12/31/hiressegek-halal-2026-galeria/"
+      },
+      {
+        "source": "BAON (Bács-Kiskun)",
+        "title": "Ők már nincsenek velünk: ismert kecskemétiek, akiktől 2026-ban búcsúztunk",
+        "link": "https://www.baon.hu/helyi-kozelet/2026/12/halal-rendor-tuzolto-2026-kecskemet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "Kisalföld (Győr)",
+        "title": "Tíz világsztár, akiktől 2026-ban búcsúztunk – Hollywood legendái és generációk kedvencei távoztak",
+        "link": "https://www.kisalfold.hu/helyi-kozelet/2027/01/hollywoodi-legenda-elhunytak-2026?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798708158,
+    "title_hu": "Ezektől a híres emberektől búcsúztunk el 2026-ban – galéria",
+    "lead_hu": "Galériában szedtük össze, kiktől búcsúzott a világ 2026-ban. The post Ezektől a híres emberektől búcsúztunk el 2026-ban – galéria first appeared on 24.hu.",
+    "content_hu": "Galériában szedtük össze, kiktől búcsúzott a világ 2026-ban. The post Ezektől a híres emberektől búcsúztunk el 2026-ban – galéria first appeared on 24.hu.",
+    "importance_score": 30.0,
+    "top_rank": 48,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_d9e33ab79f",
     "tags": [
       "gyori-audi-eto",
@@ -3553,7 +3588,7 @@
       "wiki_en": "Győri Audi ETO KC"
     },
     "importance_score": 30.0,
-    "top_rank": 48,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3603,7 +3638,42 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 49,
+    "top_rank": 50,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_b9bf122b81",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://maszol.ro/resized/2026_December/31/cikk_pexels-einfoto-35463405.jpg",
+    "is_synthesized": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Mit kívánjunk az új évre? Szívhez szóló és humoros újévi köszöntők 2027-re",
+        "link": "https://maszol.ro/eletmod/Mit-kivanjunk-az-uj-evre-Szivhez-szolo-es-humoros-ujevi-koszontok-2027-re"
+      },
+      {
+        "source": "TEOL (Tolna)",
+        "title": "Újévi babonák – Mit szabad és mit tilos tenni szilveszterkor és újévkor, ha szerencsés évet szeretnénk?",
+        "link": "https://www.teol.hu/helyi-kozelet/2026/12/babona-hiedelem-nepszokas-mit-szabad-mit-nem?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "SZOLJON (Szolnok)",
+        "title": "Mit ne csináljon ma, ha jó évet szeretne – Ön betartja az újévi babonákat?",
+        "link": "https://www.szoljon.hu/helyi-kozelet/2027/01/ujevi-babonak-szerencse-jaszkunsag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798706700,
+    "title_hu": "Mit kívánjunk az új évre? Szívhez szóló és humoros újévi köszöntők 2027-re",
+    "lead_hu": "Nem feltétlenül a legszebb vers, a legviccesebb üzenet vagy a leglátványosabb bejegyzés marad emlékezetes, hanem az, hogy az év fordulóján gondoltunk egymásra.",
+    "content_hu": "Nem feltétlenül a legszebb vers, a legviccesebb üzenet vagy a leglátványosabb bejegyzés marad emlékezetes, hanem az, hogy az év fordulóján gondoltunk egymásra.",
+    "importance_score": 30.0,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3633,7 +3703,37 @@
     "lead_hu": "Három csillagjegy számára már 2027 első hetei is örömteli fordulatokat tartogathatnak. A szerencsés évkezdés pedig olyan lendületet adhat nekik, amely az egész esztendőjüket meghatározza. The post 3 c…",
     "content_hu": "Három csillagjegy számára már 2027 első hetei is örömteli fordulatokat tartogathatnak. A szerencsés évkezdés pedig olyan lendületet adhat nekik, amely az egész esztendőjüket meghatározza. The post 3 csillagjegy, akiknek tökéletesen indul az év, és a siker egész évben elkíséri őket first appeared on nlc.",
     "importance_score": 28.0,
-    "top_rank": 50,
+    "top_rank": 52,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_e89f61ed9c",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2216928860-bikapiac-tozsde-wall-street-arany-reszvenypiac-befektetes-reszveny-tok-874554.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Elfogyott a lendület Amerikában – Így búcsúzott a Wall Street 2026-tól",
+        "link": "https://www.portfolio.hu/befektetes/20261231/elfogyott-a-lendulet-amerikaban-igy-bucsuzott-a-wall-street-2026-tol-886403"
+      },
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Így búcsúzott a Wall Street 2026-tól - 1941 óta nem csinált ilyet az S&P 500",
+        "link": "https://www.portfolio.hu/befektetes/20261231/igy-bucsuzott-a-wall-street-2026-tol-1941-ota-nem-csinalt-ilyet-az-sp-500-886403"
+      }
+    ],
+    "published_at": 1798754460,
+    "title_hu": "Elfogyott a lendület Amerikában – Így búcsúzott a Wall Street 2026-tól",
+    "lead_hu": "Donald Trump az év utolsó kereskedési napján is alaposan felkavarta az állóvizet a piacokon. Az amerikai elnök vámbejelentését követően 18 százalékos pluszban is járt a réz árfolyama, miközben az olaj…",
+    "content_hu": "Donald Trump az év utolsó kereskedési napján is alaposan felkavarta az állóvizet a piacokon. Az amerikai elnök vámbejelentését követően 18 százalékos pluszban is járt a réz árfolyama, miközben az olaj ára több mint 4 százalékkal ugrott meg arra a hírre, hogy az USA újabb katonai csapásokat fontolgat Irán ellen. Az európai részvénypiacokon eközben kisebb mozgásokat láthattunk, a magyar és a német tőzsdén pedig ma már nem volt kereskedés. Amerikában pedig estek a tőzsdék.",
+    "importance_score": 28.0,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3675,7 +3775,37 @@
     "lead_hu": "A 2026-os év politikai mérlegét a magyarországi hatalomváltás és a romániai kormányválság is meghatározta. Egy év végi összegzés szerint a romániai válság májustól októberig tartott.",
     "content_hu": "• **Magyarországi hatalomváltás** A Maszol publicistája a 2026-os év erdélyi nézőpontból meghatározó politikai eseményei közé sorolta a magyarországi változást.\n\n• **Romániai kormányválság** A politikai bizonytalanság májustól októberig húzódott; a felek végül olyan megoldásra jutottak, amely már korábban is reális lehetőségnek tűnt.\n\n• **Nemzetpolitikai következmények** A publicista szerint a budapesti változások az erdélyi magyar közösség helyzetét is érinthetik.",
     "importance_score": 25.0,
-    "top_rank": 51,
+    "top_rank": 54,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_3a34c3b389",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2216928860-bikapiac-tozsde-wall-street-arany-reszvenypiac-befektetes-reszveny-tok-874554.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Esik Amerika, de a rézbányászok kilőttek",
+        "link": "https://www.portfolio.hu/befektetes/20261231/esik-amerika-de-a-rezbanyaszok-kilottek-886403"
+      },
+      {
+        "source": "Portfolio - Befektetés",
+        "title": "Trump bejelentésére felrobbant a rézpiac, közben az olaj ára is kilőtt",
+        "link": "https://www.portfolio.hu/befektetes/20261231/trump-bejelentesere-felrobbant-a-rezpiac-kozben-az-olaj-ara-is-kilott-886403"
+      }
+    ],
+    "published_at": 1798731840,
+    "title_hu": "Esik Amerika, de a rézbányászok kilőttek",
+    "lead_hu": "Donald Trump az év utolsó kereskedési napján is alaposan felkavarta az állóvizet a piacokon. Az amerikai elnök vámbejelentését követően 18 százalékos pluszban is járt a réz árfolyama, miközben az olaj…",
+    "content_hu": "Donald Trump az év utolsó kereskedési napján is alaposan felkavarta az állóvizet a piacokon. Az amerikai elnök vámbejelentését követően 18 százalékos pluszban is járt a réz árfolyama, miközben az olaj ára több mint 4 százalékkal ugrott meg arra a hírre, hogy az USA újabb katonai csapásokat fontolgat Irán ellen. Az európai részvénypiacokon eközben kisebb mozgásokat láthattunk, a magyar és a német tőzsdén pedig ma már nem volt kereskedés. Amerikában pedig esnek a tőzsdék.",
+    "importance_score": 25.0,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3719,7 +3849,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 52,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3762,7 +3892,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 53,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3805,7 +3935,7 @@
       "wiki_en": "BKK Centre for Budapest Transport"
     },
     "importance_score": 25.0,
-    "top_rank": 54,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3848,7 +3978,7 @@
       "wiki_en": ""
     },
     "importance_score": 25.0,
-    "top_rank": 55,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3892,7 +4022,7 @@
       "wiki_en": "Eger"
     },
     "importance_score": 25.0,
-    "top_rank": 56,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3933,7 +4063,7 @@
     "lead_hu": "Többen gyűltek össze Zalaszentbalázson, hogy gyertyagyújtással tisztelegjenek a kilencéves kislány emléke előtt. A tragédia miatt a helyszínen politikusok is részvétüket fejezték ki a családnak.",
     "content_hu": "• **Megemlékezés Zalaszentbalázson** Több tucat ember gyűlt össze gyertyákkal és plüssállatokkal, hogy emlékezzen a meggyilkolt kilencéves kislányra.\n\n• **A tragédia körülményei** A kislányt a szomszédja lőtte agyon; a feltételezett elkövetőt letartóztatták.\n\n• **Részvétnyilvánítás** Radics Béla és Nagy Bálint a helyszínen fejezte ki együttérzését a gyászoló családdal. Radics Béla elfogadhatatlannak nevezte, hogy egy gyermek a bőrszíne miatt veszítse életét.",
     "importance_score": 23.0,
-    "top_rank": 57,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3976,7 +4106,7 @@
       "wiki_en": ""
     },
     "importance_score": 23.0,
-    "top_rank": 58,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4019,7 +4149,7 @@
       "wiki_en": "Berlin"
     },
     "importance_score": 23.0,
-    "top_rank": 59,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4063,7 +4193,7 @@
       "wiki_en": "Viktor Orbán"
     },
     "importance_score": 23.0,
-    "top_rank": 60,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4093,7 +4223,7 @@
     "lead_hu": "A pápa arra kérte a híveket szilveszteri hálaadó szertartásán, hogy a szenvedők szemével tekintsenek a világra.",
     "content_hu": "A pápa arra kérte a híveket szilveszteri hálaadó szertartásán, hogy a szenvedők szemével tekintsenek a világra.",
     "importance_score": 20.0,
-    "top_rank": 61,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4132,7 +4262,7 @@
     "lead_hu": "A rendőrség utólag közölte, hogy a folyamatban lévő büntetőeljárás feladata tisztázni az elkövető védekezését és a bűncselekmény indítékát. A sajtótájékoztatón korábban azt mondták, hogy a két család közötti konfliktus vezetett a tragédiához.",
     "content_hu": "• **A rendőrségi pontosítás** A csütörtök délutáni nagykanizsai sajtótájékoztatón elhangzottakhoz később hozzátették: az elkövető védekezésének ellenőrzése és a tett indítékának feltárása a nyomozás része.\n\n• **A korábbi tájékoztatás** A rendőrök információi alapján az elkövető nem tartozott csoportosuláshoz, és a hatóság korábban nem faji vagy etnikai indítékú bűncselekményként írta le az esetet. A tájékoztatás a két család megromlott viszonyát nevezte meg előzményként.\n\n• **A közösségi médiás bejegyzések** A beszámolók szerint az elkövető a gyilkosság előtti napon rasszista tartalmú bejegyzést tett közzé a Facebookon; a miniszterelnök fenyegető üzenetekről is írt. Az áldozat egyik rokona bejelentést tett, a rendőrök pedig megpróbálták előállítani a férfit, de nem találták otthon.\n\n• **A nyomozás folytatása** Sajtóértesülés szerint a nyomozást a Nemzeti Nyomozó Iroda veszi át, és az addigi eljárás szakszerűségét is vizsgálják.",
     "importance_score": 20.0,
-    "top_rank": 62,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4175,7 +4305,37 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 63,
+    "top_rank": 67,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_2ee469a434",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.24.hu/app/uploads/2026/12/1000030910-masolat-1024x576.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Rendőrség: A győri emberölés miatt keresett férfi holttestét találhatták meg az Iparcsatornában",
+        "link": "https://24.hu/belfold/2026/12/31/gyor-emberoles-elkoveto-meghalt/"
+      },
+      {
+        "source": "24.hu - Legfrissebb",
+        "title": "Kisalföld: a likócsi emberölés miatt keresett férfi holttestét találhatták meg",
+        "link": "https://24.hu/belfold/2026/12/31/holttest-gyor-likocsi-gyilkossag-elkoveto-kisalfold/"
+      }
+    ],
+    "published_at": 1798741420,
+    "title_hu": "Rendőrség: A győri emberölés miatt keresett férfi holttestét találhatták meg az Iparcsatornában",
+    "lead_hu": "Novemberben egy nőt lőttek le Likócson. Feltehetően az élettársának holtteste került most elő, akit a gyilkosság miatt köröztek. The post Rendőrség: A győri emberölés miatt keresett férfi holttestét t…",
+    "content_hu": "Novemberben egy nőt lőttek le Likócson. Feltehetően az élettársának holtteste került most elő, akit a gyilkosság miatt köröztek. The post Rendőrség: A győri emberölés miatt keresett férfi holttestét találhatták meg az Iparcsatornában first appeared on 24.hu.",
+    "importance_score": 20.0,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4218,7 +4378,7 @@
       "wiki_en": "Grand Theft Auto VI"
     },
     "importance_score": 20.0,
-    "top_rank": 64,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4261,7 +4421,7 @@
       "wiki_en": "Strasbourg Cathedral"
     },
     "importance_score": 20.0,
-    "top_rank": 65,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4304,7 +4464,7 @@
       "wiki_en": "Piroska Molnár"
     },
     "importance_score": 20.0,
-    "top_rank": 66,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4347,7 +4507,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 67,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4390,7 +4550,7 @@
       "wiki_en": "Erste Group"
     },
     "importance_score": 20.0,
-    "top_rank": 68,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4433,7 +4593,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 69,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4477,7 +4637,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 70,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4520,7 +4680,7 @@
       "wiki_en": "Our Homeland Movement"
     },
     "importance_score": 20.0,
-    "top_rank": 71,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4559,7 +4719,7 @@
     "lead_hu": "A román közegészségügyi intézet járványügyi riasztást rendelt el, miután három hete magas az influenzás megbetegedések száma. Az idei szezonban eddig 25-en haltak meg igazolt influenzafertőzésben.",
     "content_hu": "• **Megugrott az esetszám**: december 20. és 27. között 8404 influenzás megbetegedést regisztráltak Romániában, az előző heti 6118 után.\n\n• **Tíz újabb haláleset**: a legutóbbi héten tíz, influenzavírushoz köthető halálesetet erősítettek meg; a szezonban összesen 25-en hunytak el.\n\n• **Országos terjedés**: valamennyi megyéből jelentettek eseteket. Bukarestben 1189, Kolozs megyében 618, Konstanca megyében 545, Prahova megyében pedig 464 megbetegedést tartottak nyilván.\n\n• **A riasztás nem járványkihirdetés**: az intézkedés a hivatalos járvány kihirdetését megelőző lépés. Az egészségügyi intézményeknek többek között a látogatások korlátozását, a védőeszközök használatát és a készletek biztosítását javasolták.",
     "importance_score": 20.0,
-    "top_rank": 72,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4602,7 +4762,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 73,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4645,7 +4805,7 @@
       "wiki_en": "National Security Agency"
     },
     "importance_score": 20.0,
-    "top_rank": 74,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4692,7 +4852,7 @@
       "wiki_en": "Quadrantids"
     },
     "importance_score": 20.0,
-    "top_rank": 75,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4735,7 +4895,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 76,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4778,7 +4938,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 77,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4821,7 +4981,37 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 78,
+    "top_rank": 83,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_8080baeaed",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.heol.hu/2026/12/ioRcBBMZnKvCMl19QTAhUxr0v3KSF00PqXeoVZXNpUA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzMxL2U4NDdmNWFjNGJmMzgzNTYwZDIwYzNjYTE4YTY3ZGRlNTZhYWVlNjlhMTBiMmFhMGUzYzA5NjE4ZGE0MjlmMDI.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "HEOL (Heves)",
+        "title": "Az országban egész sor biomassza fűtőmű van, miért pont az egri került veszélybe?",
+        "link": "https://www.heol.hu/helyi-gazdasag/2026/12/eger-bimoassza-futomu-egererdo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      },
+      {
+        "source": "HEOL (Heves)",
+        "title": "Az országban egész sor biomassza fűtőmű van, miért pont az egri került veszélybe?",
+        "link": "https://www.heol.hu/helyi-gazdasag/2026/12/eger-biomassza-futomu-egererdo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798716474,
+    "title_hu": "Az országban egész sor biomassza fűtőmű van, miért pont az egri került veszélybe?",
+    "lead_hu": "Az országban több hasonló fűtőmű is működik vagy éppen terveben van, ezeket gyűjtöttük most össze.",
+    "content_hu": "Az országban több hasonló fűtőmű is működik vagy éppen terveben van, ezeket gyűjtöttük most össze.",
+    "importance_score": 20.0,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4864,7 +5054,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 79,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4903,7 +5093,7 @@
     "lead_hu": "71 éves korában meghalt Biró Gábor székelyudvarhelyi festőművész. A város 2026-ban Pro Urbe díjjal ismerte el munkásságát.",
     "content_hu": "• **71 éves korában hunyt el** Biró Gábor festőművész; halálhírét Székelyudvarhely önkormányzata közölte.\n\n• **Székelyudvarhelyen született és alkotott**: 1955. október 10-én látta meg a napvilágot a városban, és később oda tért vissza.\n\n• **A Haáz Rezső Múzeum munkatársa is volt**; pályája során festőként, rajztanárként, szerkesztőként és restaurátorként dolgozott.\n\n• **2026-ban Pro Urbe díjat kapott** Székelyudvarhelytől. 2011-ben a Magyar Köztársasági Érdemrend lovagkeresztjével tüntették ki.",
     "importance_score": 20.0,
-    "top_rank": 80,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4946,7 +5136,7 @@
       "wiki_en": "Larry Ellison"
     },
     "importance_score": 20.0,
-    "top_rank": 81,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4989,37 +5179,7 @@
       "wiki_en": "András Baka"
     },
     "importance_score": 20.0,
-    "top_rank": 82,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_c01174cf1f",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-1071648272-e1798014341356-1024x577.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Ezektől a híres emberektől búcsúztunk el 2026-ban – galéria",
-        "link": "https://24.hu/kultura/2026/12/31/hiressegek-halal-2026-galeria/"
-      },
-      {
-        "source": "BAON (Bács-Kiskun)",
-        "title": "Ők már nincsenek velünk: ismert kecskemétiek, akiktől 2026-ban búcsúztunk",
-        "link": "https://www.baon.hu/helyi-kozelet/2026/12/halal-rendor-tuzolto-2026-kecskemet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798708158,
-    "title_hu": "Ezektől a híres emberektől búcsúztunk el 2026-ban – galéria",
-    "lead_hu": "Galériában szedtük össze, kiktől búcsúzott a világ 2026-ban. The post Ezektől a híres emberektől búcsúztunk el 2026-ban – galéria first appeared on 24.hu.",
-    "content_hu": "Galériában szedtük össze, kiktől búcsúzott a világ 2026-ban. The post Ezektől a híres emberektől búcsúztunk el 2026-ban – galéria first appeared on 24.hu.",
-    "importance_score": 20.0,
-    "top_rank": 83,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5062,7 +5222,7 @@
       "wiki_en": ""
     },
     "importance_score": 20.0,
-    "top_rank": 84,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5092,7 +5252,7 @@
     "lead_hu": "Fordulatos, de összességében sikeres évet zártak a magyar alapkezelők: a geopolitikai feszültségek, a mesterséges intelligenciához kapcsolódó részvények hullámvasútja és a forint erősödése egyaránt pr…",
     "content_hu": "Fordulatos, de összességében sikeres évet zártak a magyar alapkezelők: a geopolitikai feszültségek, a mesterséges intelligenciához kapcsolódó részvények hullámvasútja és a forint erősödése egyaránt próbára tették a befektetőket. Az új év egyik legnagyobb kérdése az AI-beruházások megtérülése lesz, miközben idehaza az euróbevezetés felé vezető út és a kamatkonvergencia teremthet új befektetési lehetőségeket, de komoly kihívásokat is tartogathat a szektor számára. Több alapkezelő is az aktívan kezelt befektetések felértékelődésére számít, miközben a mesterséges intelligencia a mindennapi működést is átalakíthatja. A Portfolio most megkérte a legnagyobb magyar alapkezelők vezetőit, hogy értékeljék a mögöttünk hagyott évet, és adjanak előrejelzést 2027-re. A válaszadók az alábbi kérdésekben osztották meg véleményüket: 1. Hogyan értékeli 2026-ot saját alapkezelője és az alapkezelői szektor szempontjából? 2. Mit tekint saját alapkezelője és a szektor előtt álló legnagyobb kihívásnak 2027-re? 3. Mely termékek, szolgáltatások és innovációk területén hozhat növekedést, előrelépést 2027 saját alapkezelőjénél, illetve az alapkezelői szektorban?",
     "importance_score": 20.0,
-    "top_rank": 85,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5135,7 +5295,7 @@
       "wiki_en": "Donald Trump"
     },
     "importance_score": 20.0,
-    "top_rank": 86,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5178,37 +5338,7 @@
       "wiki_en": "Paks II Nuclear Power Plant"
     },
     "importance_score": 20.0,
-    "top_rank": 87,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_b9bf122b81",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://maszol.ro/resized/2026_December/31/cikk_pexels-einfoto-35463405.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Mit kívánjunk az új évre? Szívhez szóló és humoros újévi köszöntők 2027-re",
-        "link": "https://maszol.ro/eletmod/Mit-kivanjunk-az-uj-evre-Szivhez-szolo-es-humoros-ujevi-koszontok-2027-re"
-      },
-      {
-        "source": "TEOL (Tolna)",
-        "title": "Újévi babonák – Mit szabad és mit tilos tenni szilveszterkor és újévkor, ha szerencsés évet szeretnénk?",
-        "link": "https://www.teol.hu/helyi-kozelet/2026/12/babona-hiedelem-nepszokas-mit-szabad-mit-nem?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798706700,
-    "title_hu": "Mit kívánjunk az új évre? Szívhez szóló és humoros újévi köszöntők 2027-re",
-    "lead_hu": "Nem feltétlenül a legszebb vers, a legviccesebb üzenet vagy a leglátványosabb bejegyzés marad emlékezetes, hanem az, hogy az év fordulóján gondoltunk egymásra.",
-    "content_hu": "Nem feltétlenül a legszebb vers, a legviccesebb üzenet vagy a leglátványosabb bejegyzés marad emlékezetes, hanem az, hogy az év fordulóján gondoltunk egymásra.",
-    "importance_score": 20.0,
-    "top_rank": 88,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5251,9 +5381,34 @@
       "wiki_en": "Vladimir Putin"
     },
     "importance_score": 20.0,
-    "top_rank": 89,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_6b9256221f",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://assets.telex.hu/images/20270101/1798790586-temp-rt4qi558seufcooeopl_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Transtelex",
+        "title": "Csökken a normál gázolaj adókedvezménye január 1-jétől",
+        "link": "https://transtelex.ro/penzcsinalok/2027/01/01/gazolaj-aremelkedes-jovedeki-ado"
+      }
+    ],
+    "published_at": 1798790889,
+    "title_hu": "Csökken a normál gázolaj adókedvezménye január 1-jétől",
+    "lead_hu": "Literenként kb. 17 banival több jövedéki adót számolnak az év első napjától egy liter üzemanyagra....",
+    "content_hu": "Literenként kb. 17 banival több jövedéki adót számolnak az év első napjától egy liter üzemanyagra.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_5fc3c35679",
@@ -5325,6 +5480,31 @@
     "title_hu": "„Nyomorult féreg vagyok\" Stohl András úgy beszélt a válásáról, hogy a szemünk is kikerekedett",
     "lead_hu": "Stohl András őszintén nyilatkozott arról, hogy van egy évvel a válás után.",
     "content_hu": "Stohl András őszintén nyilatkozott arról, hogy van egy évvel a válás után.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_ab2f343e25",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Manna",
+        "title": "Másnaposság ellen: mi segít tényleg, és mi az, ami csak árt?",
+        "link": "https://webcafe.hu/egeszseg/masnapossag-ellen-mi-segit/"
+      }
+    ],
+    "published_at": 1798790700,
+    "title_hu": "Másnaposság ellen: mi segít tényleg, és mi az, ami csak árt?",
+    "lead_hu": "Zúg a fejed, kiszáradt a szád, és valaki már a harmadik csodaszert ajánlja. Megnézzük, melyiknek van értelme, és melyik fájdalomcsillapítóval kell vigyáznod....",
+    "content_hu": "Zúg a fejed, kiszáradt a szád, és valaki már a harmadik csodaszert ajánlja. Megnézzük, melyiknek van értelme, és melyik fájdalomcsillapítóval kell vigyáznod.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -5456,6 +5636,31 @@
     "is_top_list": false
   },
   {
+    "group_id": "group_2b666b0511",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.zaol.hu/2026/12/E8KnjiKbSG9EKl1pAWhw5-s-shSe8oSfkRNsdh9ugUM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC16YW9sL2ltYWdlcy8yMDI2LzEyLzI3L2M5ZjgxMDFhNjNkMjUxYjBjNjk4NDM0MDgwOTNiZGU4OGYyYTQ0MmZhODY3NGExN2I4NWExYzZjNWE1OGQ4ZTM.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ZAOL (Zala)",
+        "title": "Ezeket semmiképp se tedd január elsején, ha szerencsés évet szeretnél!",
+        "link": "https://www.zaol.hu/helyi-kozelet/2027/01/babonak-szilveszter-ujev-esztendo-szerencse?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798790400,
+    "title_hu": "Ezeket semmiképp se tedd január elsején, ha szerencsés évet szeretnél!",
+    "lead_hu": "A néphit szerint az is befolyásolhatja az egész esztendőnket, hogyan töltjük január első napját....",
+    "content_hu": "A néphit szerint az is befolyásolhatja az egész esztendőnket, hogyan töltjük január első napját.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_4bcb39b035",
     "tags": [
       "altalanos"
@@ -5475,6 +5680,31 @@
     "title_hu": "Három kislány és egy kisfiú – Ők az új év első babái Székelyföldön",
     "lead_hu": "Marosvásárhelyen és Székelyudvarhelyen ikrek, Székelyudvarhelyen egy kisfiú született.",
     "content_hu": "Marosvásárhelyen és Székelyudvarhelyen ikrek, Székelyudvarhelyen egy kisfiú született.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_b4339f46b9",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.nool.hu/2026/12/Glp_bz97x4HrJzv8B-rxHOKhlCcMjpJjINEhfotXL2Q/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ub29sL2ltYWdlcy8yMDI2LzEyLzMxLzc4MDI3NDhkZWJlOWI0MzI4MmI3NDUwYTkyMDQ5YTkzYTU4YTdmN2E5ZjQ0ODExYmI5M2E1NmIzMDcyZGQyNjk.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "NOOL (Nógrád)",
+        "title": "Hősök, bajnokok és példaképek – nógrádi sikertörténetek, melyekre büszkén emlékezhetünk",
+        "link": "https://www.nool.hu/helyi-kozelet/2027/01/nogradi-sikertortenetek-buszkeseg-elismeres-eredmeny?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798789841,
+    "title_hu": "Hősök, bajnokok és példaképek – nógrádi sikertörténetek, melyekre büszkén emlékezhetünk",
+    "lead_hu": "Ezekre a nógrádi sikertörténetekre büszkék lehetünk....",
+    "content_hu": "Ezekre a nógrádi sikertörténetekre büszkék lehetünk.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -5525,6 +5755,31 @@
     "title_hu": "Ki jött, ki ment? Így alakult át Kecskemét vezetői köre 2026-ban",
     "lead_hu": "Több olyan intézmény is van, ahol azonban bizalmat szavaztak a régi vezetőknek",
     "content_hu": "Több olyan intézmény is van, ahol azonban bizalmat szavaztak a régi vezetőknek",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_4ce1de182d",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.delmagyar.hu/2027/01/kQgTKm5HQiIXuma-aaN7pg_LPqkK6b1lVtjbInLvh2Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1kZWxtYWd5YXIvaW1hZ2VzLzIwMjcvMDEvMDEvMjg2MzE3YTk1MDZhMGUxMWMyNGYxNzRkNGFmZjlhZjdhYzZjMGU3YWQzZTMxNGFhNGY2MjUzMTRiOGQ1MzVmMg.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Délmagyar (Csongrád)",
+        "title": "Csak a szokásos: ismét hatalmas bulival búcsúztatta Szeged az óévet + FOTÓK, VIDEÓ",
+        "link": "https://www.delmagyar.hu/helyi-kozelet/2027/01/szegedi-szilveszter-gaspar-laci-kek-csillag-szeged?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798789800,
+    "title_hu": "Csak a szokásos: ismét hatalmas bulival búcsúztatta Szeged az óévet + FOTÓK, VIDEÓ",
+    "lead_hu": "A szegedi szilveszter megmutatta, hogy a bulizásnak nincs korhatára....",
+    "content_hu": "A szegedi szilveszter megmutatta, hogy a bulizásnak nincs korhatára.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -7731,31 +7986,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_e89f61ed9c",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2216928860-bikapiac-tozsde-wall-street-arany-reszvenypiac-befektetes-reszveny-tok-874554.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "Elfogyott a lendület Amerikában – Így búcsúzott a Wall Street 2026-tól",
-        "link": "https://www.portfolio.hu/befektetes/20261231/elfogyott-a-lendulet-amerikaban-igy-bucsuzott-a-wall-street-2026-tol-886403"
-      }
-    ],
-    "published_at": 1798754460,
-    "title_hu": "Elfogyott a lendület Amerikában – Így búcsúzott a Wall Street 2026-tól",
-    "lead_hu": "Donald Trump az év utolsó kereskedési napján is alaposan felkavarta az állóvizet a piacokon. Az amerikai elnök vámbejelentését követően 18 százalékos pluszban is járt a réz árfolyama, miközben az olaj…",
-    "content_hu": "Donald Trump az év utolsó kereskedési napján is alaposan felkavarta az állóvizet a piacokon. Az amerikai elnök vámbejelentését követően 18 százalékos pluszban is járt a réz árfolyama, miközben az olaj ára több mint 4 százalékkal ugrott meg arra a hírre, hogy az USA újabb katonai csapásokat fontolgat Irán ellen. Az európai részvénypiacokon eközben kisebb mozgásokat láthattunk, a magyar és a német tőzsdén pedig ma már nem volt kereskedés. Amerikában pedig estek a tőzsdék.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_e1e70705be",
     "tags": [
       "gazdasag"
@@ -8550,31 +8780,6 @@
     "title_hu": "Emlékszel Gabriela Sabatinire? 56 évesen ragyogóbb szépség, mint valaha",
     "lead_hu": "Gabriela Sabatini a '90-es évek sztárteniszezője volt, most, 56 évesen dögösebb és szebb, mint bármikor.",
     "content_hu": "Gabriela Sabatini a '90-es évek sztárteniszezője volt, most, 56 évesen dögösebb és szebb, mint bármikor.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_2ee469a434",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.24.hu/app/uploads/2026/12/1000030910-masolat-1024x576.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Rendőrség: A győri emberölés miatt keresett férfi holttestét találhatták meg az Iparcsatornában",
-        "link": "https://24.hu/belfold/2026/12/31/gyor-emberoles-elkoveto-meghalt/"
-      }
-    ],
-    "published_at": 1798741420,
-    "title_hu": "Rendőrség: A győri emberölés miatt keresett férfi holttestét találhatták meg az Iparcsatornában",
-    "lead_hu": "Novemberben egy nőt lőttek le Likócson. Feltehetően az élettársának holtteste került most elő, akit a gyilkosság miatt köröztek. The post Rendőrség: A győri emberölés miatt keresett férfi holttestét t…",
-    "content_hu": "Novemberben egy nőt lőttek le Likócson. Feltehetően az élettársának holtteste került most elő, akit a gyilkosság miatt köröztek. The post Rendőrség: A győri emberölés miatt keresett férfi holttestét találhatták meg az Iparcsatornában first appeared on 24.hu.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -10375,31 +10580,6 @@
     "title_hu": "Óvszer, tepertő, elásott milliárdok és egy parlamenti krimi",
     "lead_hu": "Egészen bizarr dolgok történtek Magyarországon idén.",
     "content_hu": "Egészen bizarr dolgok történtek Magyarországon idén.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3a34c3b389",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2216928860-bikapiac-tozsde-wall-street-arany-reszvenypiac-befektetes-reszveny-tok-874554.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Portfolio - Befektetés",
-        "title": "Esik Amerika, de a rézbányászok kilőttek",
-        "link": "https://www.portfolio.hu/befektetes/20261231/esik-amerika-de-a-rezbanyaszok-kilottek-886403"
-      }
-    ],
-    "published_at": 1798731840,
-    "title_hu": "Esik Amerika, de a rézbányászok kilőttek",
-    "lead_hu": "Donald Trump az év utolsó kereskedési napján is alaposan felkavarta az állóvizet a piacokon. Az amerikai elnök vámbejelentését követően 18 százalékos pluszban is járt a réz árfolyama, miközben az olaj…",
-    "content_hu": "Donald Trump az év utolsó kereskedési napján is alaposan felkavarta az állóvizet a piacokon. Az amerikai elnök vámbejelentését követően 18 százalékos pluszban is járt a réz árfolyama, miközben az olaj ára több mint 4 százalékkal ugrott meg arra a hírre, hogy az USA újabb katonai csapásokat fontolgat Irán ellen. Az európai részvénypiacokon eközben kisebb mozgásokat láthattunk, a magyar és a német tőzsdén pedig ma már nem volt kereskedés. Amerikában pedig esnek a tőzsdék.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -14981,31 +15161,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_8080baeaed",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.heol.hu/2026/12/ioRcBBMZnKvCMl19QTAhUxr0v3KSF00PqXeoVZXNpUA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oZW9sL2ltYWdlcy8yMDI2LzEyLzMxL2U4NDdmNWFjNGJmMzgzNTYwZDIwYzNjYTE4YTY3ZGRlNTZhYWVlNjlhMTBiMmFhMGUzYzA5NjE4ZGE0MjlmMDI.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HEOL (Heves)",
-        "title": "Az országban egész sor biomassza fűtőmű van, miért pont az egri került veszélybe?",
-        "link": "https://www.heol.hu/helyi-gazdasag/2026/12/eger-bimoassza-futomu-egererdo?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798716474,
-    "title_hu": "Az országban egész sor biomassza fűtőmű van, miért pont az egri került veszélybe?",
-    "lead_hu": "Az országban több hasonló fűtőmű is működik vagy éppen terveben van, ezeket gyűjtöttük most össze.",
-    "content_hu": "Az országban több hasonló fűtőmű is működik vagy éppen terveben van, ezeket gyűjtöttük most össze.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_ff1d18cf32",
     "tags": [
       "altalanos"
@@ -18650,81 +18805,6 @@
     "title_hu": "Január 1-jétől fontos változások jönnek Győrben, több támogatás is átalakul",
     "lead_hu": "2027. január 1-jén több győri önkormányzati rendelet is hatályba lép. Megújul a szociális támogatások rendszere, emelkedik a lakhatási támogatás összege.",
     "content_hu": "2027. január 1-jén több győri önkormányzati rendelet is hatályba lép. Megújul a szociális támogatások rendszere, emelkedik a lakhatási támogatás összege.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_6863358f36",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://cdn.delmagyar.hu/2026/12/VCjy2gCbZfAkwmEJv7LR7aTkn5dAAWkqffdpkNu9bA0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1kZWxtYWd5YXIvaW1hZ2VzLzIwMjYvMTIvMzEvOWJhMWMwYTk3YWI1YmQ3MmFiNzQyYWU4NWQ5NWY0NDY3ZjhhOTlkYWZiMDY0MWY0NjczZmJiZTQ4N2I3M2M4MQ.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Délmagyar (Csongrád)",
-        "title": "Tragédia Bakson: egy ember meghalt a családi házban keletkezett tűzben",
-        "link": "https://www.delmagyar.hu/helyi-kek-hirek/2026/12/tragedia-haztuz-katasztrofavedelem-baks?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798704675,
-    "title_hu": "Tragédia Bakson: egy ember meghalt a családi házban keletkezett tűzben",
-    "lead_hu": "A szoba egy része kiégett, a ház megtelt füsttel.",
-    "content_hu": "A szoba egy része kiégett, a ház megtelt füsttel.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_19eba6b019",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://kep.index.hu/1/0/7141/71411/714113/71411317_5265669_88cec3a8221a8d4d3c5a7ebe2ad39a81_wm.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Index - Címlap",
-        "title": "Hetvenegy polgármesteri pozíció sorsa dőlt el időközi választáson Magyarországon",
-        "link": "https://index.hu/belfold/2026/12/31/idokozi-valasztas-onkormanyzati-valasztas-polgarmester-kepviselok-nemzeti-valasztasi-iroda/"
-      }
-    ],
-    "published_at": 1798704660,
-    "title_hu": "Hetvenegy polgármesteri pozíció sorsa dőlt el időközi választáson Magyarországon",
-    "lead_hu": "A leggyakrabban lemondás vagy a testület feloszlása volt az ok.",
-    "content_hu": "A leggyakrabban lemondás vagy a testület feloszlása volt az ok.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_1d99f6bd00",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "image": "https://femina.hu/neon/media/renditions/442/442292/802c08519eda119b.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Femina",
-        "title": "Óriási változások jönnek holnaptól a közösségi közlekedésben: közel 400 ezer magyart érint",
-        "link": "https://femina.hu/utazas/budapest-kornyeki-kozlekedes-valtozasok/"
-      }
-    ],
-    "published_at": 1798704600,
-    "title_hu": "Óriási változások jönnek holnaptól a közösségi közlekedésben: közel 400 ezer magyart érint",
-    "lead_hu": "Ezekre a változásokra lehet számítani 2027-től.",
-    "content_hu": "Ezekre a változásokra lehet számítani 2027-től.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
