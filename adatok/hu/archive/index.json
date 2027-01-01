@@ -41674,17 +41674,17 @@
   },
   "group_c53fbd4cb2": {
    "d": "2026-12-31",
-   "s": "2027-ben-tobb-jarmukategoriaban-no-a-gepjarmuado-2026-12-31-17-56-12",
-   "t": 1798739772,
-   "h": "2027-ben több járműkategóriában nő a gépjárműadó",
+   "s": "2027-es-gepjarmuado-egyes-autoknal-no-masoknal-csokken-a-teher-2027-01-01-06-00-21",
+   "t": 1798783221,
+   "h": "2027-es gépjárműadó: egyes autóknál nő, másoknál csökken a teher",
    "c": "Gazdaság",
    "g": [
     "gepjarmuado",
-    "autoado",
-    "tehergepjarmu",
-    "adozas"
+    "auto",
+    "adozas",
+    "teherauto"
    ],
-   "n": 2
+   "n": 3
   },
   "group_26c4d7b34b": {
    "d": "2026-12-31",
@@ -41864,6 +41864,48 @@
     "idojaras-elorejelzes",
     "havazas",
     "szel"
+   ],
+   "n": 2
+  },
+  "group_e4039093a3": {
+   "d": "2027-01-01",
+   "s": "leveltari-adatok-cafoljak-munk-artur-titanic-mentesrol-szolo-tortenetet-2027-01-01-06-01-12",
+   "t": 1798783272,
+   "h": "Levéltári adatok cáfolják Munk Artúr Titanic-mentésről szóló történetét",
+   "c": "Kultúra",
+   "g": [
+    "munk-artur",
+    "titanic",
+    "carpathia",
+    "irodalomtortenet"
+   ],
+   "n": 4
+  },
+  "group_b38b1dc5a2": {
+   "d": "2027-01-01",
+   "s": "farakasrol-terjedt-at-a-tuz-egy-epulet-tetozetere-2027-01-01-05-51-40",
+   "t": 1798782700,
+   "h": "Farakásról terjedt át a tűz egy épület tetőzetére",
+   "c": "Általános",
+   "g": [
+    "mezotur",
+    "tuzeset",
+    "tuzoltosag",
+    "vakota-zug"
+   ],
+   "n": 2
+  },
+  "group_a1d1a770eb": {
+   "d": "2027-01-01",
+   "s": "nyugodt-kezdest-es-atgondolt-terveket-igernek-az-ujevi-horoszkopok-2027-01-01-05-30-00",
+   "t": 1798781400,
+   "h": "Nyugodt kezdést és átgondolt terveket ígérnek az újévi horoszkópok",
+   "c": "Általános",
+   "g": [
+    "horoszkop",
+    "ujev",
+    "csillagjegyek",
+    "napi-horoszkop"
    ],
    "n": 2
   }
@@ -46601,6 +46643,10 @@
   "gyertyagyujtassal-emlekeztek-a-zalaszentbalazson-meggyilkolt-kislanyra-2026-12-31-21-36-17": "group_c809971816",
   "99-evesen-elhunyt-peter-walker-szinesz-2026-12-31-21-17-00": "group_d964ebd4cb",
   "baka-andras-jogallami-kereteket-es-bekesebb-kozeletet-surgetett-ujevi-beszedeben-2026-12-31-23-51-00": "group_dcfc9953c7",
-  "napos-ido-utan-eso-havazas-es-eros-szel-erkezhet-2027-01-01-05-06-00": "group_d250553008"
+  "napos-ido-utan-eso-havazas-es-eros-szel-erkezhet-2027-01-01-05-06-00": "group_d250553008",
+  "leveltari-adatok-cafoljak-munk-artur-titanic-mentesrol-szolo-tortenetet-2027-01-01-06-01-12": "group_e4039093a3",
+  "2027-es-gepjarmuado-egyes-autoknal-no-masoknal-csokken-a-teher-2027-01-01-06-00-21": "group_c53fbd4cb2",
+  "farakasrol-terjedt-at-a-tuz-egy-epulet-tetozetere-2027-01-01-05-51-40": "group_b38b1dc5a2",
+  "nyugodt-kezdest-es-atgondolt-terveket-igernek-az-ujevi-horoszkopok-2027-01-01-05-30-00": "group_a1d1a770eb"
  }
 }
