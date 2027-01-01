@@ -3442,49 +3442,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_db272cb282",
-    "tags": [
-      "eu",
-      "orosz-lng",
-      "gazdasag",
-      "energiaellatas"
-    ],
-    "fingerprint": "e60cf293dc8ae98985b3f52809ec0a4e",
-    "synth_links": [
-      "https://444.hu/2027/01/01/matol-nem-johet-orosz-lng-az-europai-unioba?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "https://index.hu/gazdasag/2027/01/01/lng-vezetekes-gaz-europai-unio-importtilalom/"
-    ],
-    "category": "Politika",
-    "image": "https://kep.index.hu/1/0/7317/73170/731708/73170881_5389539_bf0fe1d18f6a77acbe090f1f49f02594_wm.jpg",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "444.hu",
-        "title": "Mától nem jöhet orosz LNG az Európai Unióba",
-        "link": "https://444.hu/2027/01/01/matol-nem-johet-orosz-lng-az-europai-unioba?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-      },
-      {
-        "source": "Index - Címlap",
-        "title": "Életbe lépett az orosz LNG-tilalom az EU-ban, szeptembertől a vezetéken is leállhat a szállítás",
-        "link": "https://index.hu/gazdasag/2027/01/01/lng-vezetekes-gaz-europai-unio-importtilalom/"
-      }
-    ],
-    "published_at": 1798789671,
-    "title_hu": "Életbe lépett az orosz LNG uniós behozatali tilalma",
-    "lead_hu": "Az Európai Unió megtiltotta az orosz cseppfolyósított földgáz importját. A vezetékes orosz gáz behozatala szeptember 30-tól szűnhet meg, bár bizonyos feltételekkel a határidő 2027 novemberéig kitolható.",
-    "content_hu": "• **Az LNG-import tilalma** Az Európai Unióban életbe lépett az orosz cseppfolyósított földgáz behozatalára vonatkozó korlátozás.\n\n• **A vezetékes gáz menetrendje** Az orosz vezetékes földgáz importját szeptember 30-tól tiltanák meg, de meghatározott körülmények között 2027. november 1-jéig halasztható a teljes leállás.\n\n• **Az orosz gáz uniós részesedése** 2026 első tizenegy hónapjában Oroszország az EU LNG-importjának 15 százalékát, a vezetékes földgáz behozatalának pedig 11 százalékát adta. Az Egyesült Államok részesedése az LNG-importból 63 százalék volt.\n\n• **A beszerzések értéke** Az uniós országok 2026 októberének végéig 13,2 milliárd eurót fizettek orosz LNG-ért és vezetékes földgázért.\n\n• **A kieső mennyiség pótlása** A várakozások szerint a hiányt nagyobb LNG-behozatallal, illetve norvég, azerbajdzsáni és algériai szállítások növelésével kezelhetik. Súlyos ellátásbiztonsági kockázat esetén a tilalom ideiglenesen felfüggeszthető.",
-    "kep_kereses": {
-      "wiki": "Európai Unió",
-      "wiki_en": "European Union"
-    },
-    "importance_score": 35.0,
-    "top_rank": 51,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_6b5bc942b9",
     "tags": [
       "vasuti-baleset",
@@ -3523,7 +3480,7 @@
       "wiki_en": "Budapest"
     },
     "importance_score": 33.0,
-    "top_rank": 52,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3576,7 +3533,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 53,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3626,7 +3583,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 54,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3675,7 +3632,7 @@
       "wiki_en": ""
     },
     "importance_score": 30.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3725,7 +3682,7 @@
       "wiki_en": "OTP Bank"
     },
     "importance_score": 30.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3774,6 +3731,49 @@
       "wiki_en": "Péter Magyar"
     },
     "importance_score": 30.0,
+    "top_rank": 56,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_db272cb282",
+    "tags": [
+      "eu",
+      "orosz-lng",
+      "gazdasag",
+      "energiaellatas"
+    ],
+    "fingerprint": "e60cf293dc8ae98985b3f52809ec0a4e",
+    "synth_links": [
+      "https://444.hu/2027/01/01/matol-nem-johet-orosz-lng-az-europai-unioba?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "https://index.hu/gazdasag/2027/01/01/lng-vezetekes-gaz-europai-unio-importtilalom/"
+    ],
+    "category": "Politika",
+    "image": "https://kep.index.hu/1/0/7317/73170/731708/73170881_5389539_bf0fe1d18f6a77acbe090f1f49f02594_wm.jpg",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "444.hu",
+        "title": "Mától nem jöhet orosz LNG az Európai Unióba",
+        "link": "https://444.hu/2027/01/01/matol-nem-johet-orosz-lng-az-europai-unioba?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+      },
+      {
+        "source": "Index - Címlap",
+        "title": "Életbe lépett az orosz LNG-tilalom az EU-ban, szeptembertől a vezetéken is leállhat a szállítás",
+        "link": "https://index.hu/gazdasag/2027/01/01/lng-vezetekes-gaz-europai-unio-importtilalom/"
+      }
+    ],
+    "published_at": 1798789671,
+    "title_hu": "Életbe lépett az orosz LNG uniós behozatali tilalma",
+    "lead_hu": "Az Európai Unió megtiltotta az orosz cseppfolyósított földgáz importját. A vezetékes orosz gáz behozatala szeptember 30-tól szűnhet meg, bár bizonyos feltételekkel a határidő 2027 novemberéig kitolható.",
+    "content_hu": "• **Az LNG-import tilalma** Az Európai Unióban életbe lépett az orosz cseppfolyósított földgáz behozatalára vonatkozó korlátozás.\n\n• **A vezetékes gáz menetrendje** Az orosz vezetékes földgáz importját szeptember 30-tól tiltanák meg, de meghatározott körülmények között 2027. november 1-jéig halasztható a teljes leállás.\n\n• **Az orosz gáz uniós részesedése** 2026 első tizenegy hónapjában Oroszország az EU LNG-importjának 15 százalékát, a vezetékes földgáz behozatalának pedig 11 százalékát adta. Az Egyesült Államok részesedése az LNG-importból 63 százalék volt.\n\n• **A beszerzések értéke** Az uniós országok 2026 októberének végéig 13,2 milliárd eurót fizettek orosz LNG-ért és vezetékes földgázért.\n\n• **A kieső mennyiség pótlása** A várakozások szerint a hiányt nagyobb LNG-behozatallal, illetve norvég, azerbajdzsáni és algériai szállítások növelésével kezelhetik. Súlyos ellátásbiztonsági kockázat esetén a tilalom ideiglenesen felfüggeszthető.",
+    "kep_kereses": {
+      "wiki": "Európai Unió",
+      "wiki_en": "European Union"
+    },
+    "importance_score": 28.0,
     "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
@@ -5245,6 +5245,106 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_6980dbbc48",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.magyarnemzet.hu/2026/12/W_oWmUgZdJuacpuuKRBwIrTywgnEtE8laKvnGDwQgXE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMzAvMTNlOGFlZDkxYTU5YTgxZjA0ODQ4Mzk1N2M3ODNkYWIyYzA0MDYxNzU5NDcyMDA0Zjc1MDZjYmNlYzFmMDJmYw.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Magyar Nemzet",
+        "title": "Új korszak: 2027-ben elszabadul a mesterséges intelligencia Hollywoodban",
+        "link": "https://magyarnemzet.hu/kulfold/2027/01/uj-korszak-2027-mesterseges-intelligencia-hollywood?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798800368,
+    "title_hu": "Új korszak: 2027-ben elszabadul a mesterséges intelligencia Hollywoodban",
+    "lead_hu": "A stúdiók nem egyetlen varázsgombot keresnek, amelytől magától megszületik a kasszasiker....",
+    "content_hu": "A stúdiók nem egyetlen varázsgombot keresnek, amelytől magától megszületik a kasszasiker.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_8be11404a4",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.szon.hu/2026/12/fW1qwbIaeV6Cn4fIlnCfqgc_6hY3ss9FNCP2lsntAg0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1zem9uL2ltYWdlcy8yMDI2LzEyLzMxLzQ5ZDk1MDVlNjg4Y2U0M2M2NTUyZWJlYmIwZmNhMWFiNTc3YTJiZjY5MjYwMGE5MTBhYTZjNTE0ZWJmNmZmMmY.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "SZON (Szabolcs)",
+        "title": "Nagy segítség az elkóborolt kedvenceknek: újévkor is működnek ezek a chipolvasók Nyíregyházán és Szabolcs megyében",
+        "link": "https://www.szon.hu/helyi-kozelet/2027/01/chipolvasok-nyiregyhazan-es-szabolcs-megyeben?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798800300,
+    "title_hu": "Nagy segítség az elkóborolt kedvenceknek: újévkor is működnek ezek a chipolvasók Nyíregyházán és Szabolcs megyében",
+    "lead_hu": "Sok kutya ijed meg a hangos durrogástól, ezeken a helyeken működik chipolvasó a megyében....",
+    "content_hu": "Sok kutya ijed meg a hangos durrogástól, ezeken a helyeken működik chipolvasó a megyében.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_7dd07223d1",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://kep.index.hu/1/0/7317/73172/731720/73172073_5389637_74b91c8a836a362a526bc7f541b46727_wm.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Index - Címlap",
+        "title": "Dupla családi pótlék, legalább 120 ezres nyugdíj és magasabb minimálbér jön 2027-től",
+        "link": "https://index.hu/belfold/2027/01/01/valtozas-ellatasok-berek-novekedes-kormany-2027/"
+      }
+    ],
+    "published_at": 1798800120,
+    "title_hu": "Dupla családi pótlék, legalább 120 ezres nyugdíj és magasabb minimálbér jön 2027-től",
+    "lead_hu": "Régi követeléseket törlesztettek, de nem mindenki elégedett....",
+    "content_hu": "Régi követeléseket törlesztettek, de nem mindenki elégedett.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_3337376f6b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.haon.hu/2027/01/Vk8plXLtFcGiwmfAlQSMMKTvyLPsh9EIx6tw_oYvrT8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1oYW9uL2ltYWdlcy8yMDI3LzAxLzAxLzNiZWFiZWI3OTBkZWJjOGRmNzM3YmIwZmRkYjFiNzJlY2QyMjU4OGUxMGRlZTZiOGFjYjc5YjlhOTVmMDk1ODA.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HAON (Hajdú-Bihar)",
+        "title": "Döbbenet! Szilveszter éjszaka égett rommá a hajdú-bihari család otthona!",
+        "link": "https://www.haon.hu/helyi-kek-hirek/2027/01/tuz-fulop-csaladi-haz-lakhatatlan-tuzoltok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798800028,
+    "title_hu": "Döbbenet! Szilveszter éjszaka égett rommá a hajdú-bihari család otthona!",
+    "lead_hu": "Míg az ország nagy része ünnepelt, egy fülöpi családnak a tűz martalékává vált az otthona....",
+    "content_hu": "Míg az ország nagy része ünnepelt, egy fülöpi családnak a tűz martalékává vált az otthona.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_6f2aecd9a9",
     "tags": [
       "altalanos"
@@ -5389,6 +5489,31 @@
     "title_hu": "Kisfiú az év első babája Csíkszeredában",
     "lead_hu": "",
     "content_hu": "",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_b0240817da",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.boon.hu/2027/01/j0wr3uA1ifgQZfoeeEtuI6VZWid06RbV3c43WmPhE90/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1ib29uL2ltYWdlcy8yMDI3LzAxLzAxLzlhMTRlYTQ5NDg1N2QzMzljMzFhNzEwODY3M2MxMzlkNTM5ZWNlM2MxZGQ4ODBjMmMyYWVkOGE5ODBlMWIzODE.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "BOON (Borsod)",
+        "title": "Így mozoghatod le a szilveszteri kaját! Itt az év első túrája",
+        "link": "https://www.boon.hu/helyi-eletstilus/2027/01/tura-ujevi-szendro?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+      }
+    ],
+    "published_at": 1798799511,
+    "title_hu": "Így mozoghatod le a szilveszteri kaját! Itt az év első túrája",
+    "lead_hu": "Segítünk, hogy egy kis mozgással induljon az év!...",
+    "content_hu": "Segítünk, hogy egy kis mozgással induljon az év!",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -8939,6 +9064,31 @@
     "title_hu": "Bikini-koncerttel búcsúztatták 2026-ot Sopronban – fotók, videó",
     "lead_hu": "A leghűségesebb város méltó módon búcsúztatta az esztendőt.",
     "content_hu": "A leghűségesebb város méltó módon búcsúztatta az esztendőt.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_409a294535",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.youtube.com/embed/CE_6A1zOlwM",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ATV",
+        "title": "Mától új néven és kibővült feladatkörrel működik tovább a BKK, új korszak kezdődik Budapest és környéke közlekedésében",
+        "link": "https://www.atv.hu/belfold/20270101/bkk-budapest-kozlekedes-varosterseg/"
+      }
+    ],
+    "published_at": 1798783620,
+    "title_hu": "Mától új néven és kibővült feladatkörrel működik tovább a BKK, új korszak kezdődik Budapest és környéke közlekedésében",
+    "lead_hu": "Január 1-jétől Budapesti Várostérségi Közlekedési Központ néven, kibővített feladatkörrel működik tovább a Budapesti Közlekedési Központ (BKK)....",
+    "content_hu": "Január 1-jétől Budapesti Várostérségi Közlekedési Központ néven, kibővített feladatkörrel működik tovább a Budapesti Közlekedési Központ (BKK).",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -17964,131 +18114,6 @@
     "title_hu": "Újabb bölényborjú született a hátszegi rezervátumban",
     "lead_hu": "Az egészséges borjú szorosan követi az anyját.",
     "content_hu": "Az egészséges borjú szorosan követi az anyját.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_1faf962a17",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "image": "https://cdn.baon.hu/2026/12/n8xxcdNAZbXy7KsfGYPBaR3w19qo1Jusx-ihZTnW_6s/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1iYW9uL2ltYWdlcy8yMDI2LzEyLzMxL2U4NGVlMzMxMjg1Njk0ODJkODI5MjljYzg2NmNiOTkzYzBhMzM3MWQ2YjNiOGIyOGZjMmI2ZGE4ODI0MDA4Zjc.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "BAON (Bács-Kiskun)",
-        "title": "Szilveszter napján a kecskeméti ügyészség épülete elől jelentkezett be Gőbl György + videó",
-        "link": "https://www.baon.hu/helyi-kozelet/2026/12/gobl-gyorgy-demonstracio-kecskemeti-ugyeszseg?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798714137,
-    "title_hu": "Szilveszter napján a kecskeméti ügyészség épülete elől jelentkezett be Gőbl György + videó",
-    "lead_hu": "A jogvédő immár tizenegyedik napja folytat éhségsztrájkot Varga-Bajusz Veronika szabadon bocsátásáért.",
-    "content_hu": "A jogvédő immár tizenegyedik napja folytat éhségsztrájkot Varga-Bajusz Veronika szabadon bocsátásáért.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d7d7452d61",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "image": "https://cdn.vg.hu/2026/12/Z81w452o_xGc27rIdx9MXSbxEB5aCUKAc5W3UI9HPHo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC12aWxhZ2dhemRhc2FnL2ltYWdlcy8yMDI2LzEyLzMxL2JhN2MxY2VmMmVkMGY3ZWU3YTYzNTU1YjUzZjZmZmU3Y2UwM2VlNjQzZjY2YTRkNTUxZTZhMWYxMDkxMDAxOTY.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Világgazdaság",
-        "title": "Most már kár tagadni: valami nagyon nincs rendben Kapitány István minisztériumában, sorra távoznak a vezetők a legrosszabbkor – Magyarország fölé energetikai vihar tornyosul",
-        "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/kapitany-istvan-magyar-energetika-vezetok-levaltasa?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-      }
-    ],
-    "published_at": 1798713779,
-    "title_hu": "Most már kár tagadni: valami nagyon nincs rendben Kapitány István minisztériumában, sorra távoznak a vezetők a legrosszabbkor – Magyarország fölé energetikai vihar tornyosul",
-    "lead_hu": "A kormányváltást követő vezetőcserék önmagukban nem rendkívüliek, ám az újonnan kinevezett szakemberek gyors távozása már más megvilágításba helyezi a történteket.",
-    "content_hu": "A kormányváltást követő vezetőcserék önmagukban nem rendkívüliek, ám az újonnan kinevezett szakemberek gyors távozása már más megvilágításba helyezi a történteket.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_4279c1a3d9",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/6122a8d1-cfa6-42aa-8ab1-f6181c794db3.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HVG - Itthon",
-        "title": "Mit lehet tudni a zalaszentbalázsi gyerekgyilkosságról?",
-        "link": "https://hvg.hu/itthon/20261231_zalaszentbalazs-gyerekgyilkossag-osszefoglalo-baka-magyar-posfai-rendorseg"
-      }
-    ],
-    "published_at": 1798713720,
-    "title_hu": "Mit lehet tudni a zalaszentbalázsi gyerekgyilkosságról?",
-    "lead_hu": "Az elkövetőt elfogták, a férfi rasszista indíttatásból követhette el tettét.",
-    "content_hu": "Az elkövetőt elfogták, a férfi rasszista indíttatásból követhette el tettét.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_efd75b6aa9",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Magyar Hang",
-        "title": "Együtt Pénzes Márkért – egy család küzdelme kisfiuk jövőjéért",
-        "link": "https://hang.hu/belfold/egyutt-penzes-markert-egy-csalad-kuzdelme-kisfiuk-jovojeert-195067"
-      }
-    ],
-    "published_at": 1798713720,
-    "title_hu": "Együtt Pénzes Márkért – egy család küzdelme kisfiuk jövőjéért",
-    "lead_hu": "A kerepesi kisfiú Duchenne-féle izomdisztrófiával él, egy ritka, súlyos genetikai betegséggel, amely az izmok fokozatos leépülésével jár. A reményt jelentő kezelés költsége azonban meghaladja az egymi…",
-    "content_hu": "A kerepesi kisfiú Duchenne-féle izomdisztrófiával él, egy ritka, súlyos genetikai betegséggel, amely az izmok fokozatos leépülésével jár. A reményt jelentő kezelés költsége azonban meghaladja az egymilliárd forintot.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_71615b077a",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.24.hu/app/uploads/2026/12/karacsony-e1798712555885-1024x577.jpg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "24.hu - Legfrissebb",
-        "title": "Karácsony Gergely egy TGM-idézettel reagált a gyermekgyilkosságra",
-        "link": "https://24.hu/belfold/2026/12/31/karacsony-gergely-zalaszentbalazsi-gyermekgyilkossag-tgm/"
-      }
-    ],
-    "published_at": 1798713702,
-    "title_hu": "Karácsony Gergely egy TGM-idézettel reagált a gyermekgyilkosságra",
-    "lead_hu": "A főpolgármester szerint a zalaszentbalázsi kislány egy összetartó országban „minden lehetett volna”. The post Karácsony Gergely egy TGM-idézettel reagált a gyermekgyilkosságra first appeared on 24.hu…",
-    "content_hu": "A főpolgármester szerint a zalaszentbalázsi kislány egy összetartó országban „minden lehetett volna”. The post Karácsony Gergely egy TGM-idézettel reagált a gyermekgyilkosságra first appeared on 24.hu.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
