@@ -42858,17 +42858,17 @@
   },
   "group_e91bf57a5a": {
    "d": "2027-01-01",
-   "s": "eso-havas-eso-es-ho-is-erkezhet-szombaton-2027-01-01-15-30-00",
-   "t": 1798817400,
-   "h": "Eső, havas eső és hó is érkezhet szombaton",
+   "s": "esovel-indulhat-hoval-folytatodhat-a-szombat-2027-01-02-07-43-00",
+   "t": 1798875780,
+   "h": "Esővel indulhat, hóval folytatódhat a szombat",
    "c": "Általános",
    "g": [
     "idojaras",
-    "csapadek",
     "havazas",
-    "bacs-kiskun"
+    "eso",
+    "hungaromet"
    ],
-   "n": 2
+   "n": 4
   },
   "group_228f5ff860": {
    "d": "2027-01-01",
@@ -43000,17 +43000,17 @@
   },
   "group_5f42490c21": {
    "d": "2027-01-01",
-   "s": "kolcsonosen-a-tuzszunet-megsertesevel-vadolja-egymast-oroszorszag-es-ukrajna-2027-01-01-17-55-29",
-   "t": 1798826129,
-   "h": "Kölcsönösen a tűzszünet megsértésével vádolja egymást Oroszország és Ukrajna",
+   "s": "lejart-az-ujevi-tuzszunet-a-felek-tobb-ezer-jogsertessel-vadoljak-egymast-2027-01-02-07-40-00",
+   "t": 1798875600,
+   "h": "Lejárt az újévi tűzszünet, a felek több ezer jogsértéssel vádolják egymást",
    "c": "Politika",
    "g": [
-    "orosz-ukran-haboru",
-    "tuzszunet",
     "ukrajna",
-    "oroszorszag"
+    "oroszorszag",
+    "orosz-ukran-haboru",
+    "tuzszunet"
    ],
-   "n": 2
+   "n": 4
   },
   "group_43cd31e74d": {
    "d": "2027-01-01",
@@ -43154,17 +43154,17 @@
   },
   "group_c6ef8be8f3": {
    "d": "2027-01-01",
-   "s": "matolcsy-vitatja-az-mnb-alapitvanyok-vagyonveszteset-es-uj-vizsgalatot-ker-2027-01-01-20-26-49",
-   "t": 1798835209,
-   "h": "Matolcsy vitatja az MNB-alapítványok vagyonvesztését, és új vizsgálatot kér",
+   "s": "matolcsy-levelben-vitatta-az-alapitvanyi-vagyon-eltuneset-2027-01-02-07-47-37",
+   "t": 1798876057,
+   "h": "Matolcsy levélben vitatta az alapítványi vagyon eltűnését",
    "c": "Politika",
    "g": [
     "matolcsy-gyorgy",
     "mnb",
-    "mnb-alapitvany",
-    "padme"
+    "alapitvanyok",
+    "parlamenti-vizsgalat"
    ],
-   "n": 4
+   "n": 6
   },
   "group_c96c3e20f1": {
    "d": "2027-01-01",
@@ -43266,17 +43266,18 @@
   },
   "group_18a611aa43": {
    "d": "2027-01-02",
-   "s": "megugrott-az-olaj-ara-az-iran-elleni-tamadasok-hirere-2027-01-02-06-05-00",
-   "t": 1798869900,
-   "h": "Megugrott az olaj ára az Irán elleni támadások hírére",
+   "s": "tovabb-elezodott-az-irani-konfliktus-az-olajpiac-is-reagalt-2027-01-02-07-40-01",
+   "t": 1798875601,
+   "h": "Tovább éleződött az iráni konfliktus, az olajpiac is reagált",
    "c": "Politika",
    "g": [
     "iran",
     "olajar",
-    "kozel-kelet",
-    "donald-trump"
+    "izrael",
+    "egyesult-allamok",
+    "szaud-arabia"
    ],
-   "n": 2
+   "n": 8
   },
   "group_5318a1d47d": {
    "d": "2027-01-02",
@@ -43336,18 +43337,18 @@
   },
   "group_ecfb8a8209": {
    "d": "2027-01-02",
-   "s": "ujabb-reszletek-az-iran-elleni-amerikai-izraeli-tamadasokrol-2027-01-02-07-03-45",
-   "t": 1798873425,
-   "h": "Újabb részletek az Irán elleni amerikai–izraeli támadásokról",
+   "s": "iran-amerikai-izraeli-tamadasokrol-es-raketacsapasokrol-szamolt-be-2027-01-02-07-54-35",
+   "t": 1798876475,
+   "h": "Irán amerikai–izraeli támadásokról és rakétacsapásokról számolt be",
    "c": "Politika",
    "g": [
     "iran",
     "izrael",
     "egyesult-allamok",
-    "donald-trump",
-    "legicsapasok"
+    "kozel-kelet",
+    "raketacsapasok"
    ],
-   "n": 10
+   "n": 16
   },
   "group_76c91695c9": {
    "d": "2027-01-02",
@@ -43475,6 +43476,20 @@
     "dron",
     "bbc",
     "amerikai-katonai-akcio"
+   ],
+   "n": 2
+  },
+  "group_044d005c02": {
+   "d": "2027-01-02",
+   "s": "a-feher-haz-szerint-irani-merenyletek-celpontja-lehetett-trump-es-csaladja-2027-01-02-07-22-15",
+   "t": 1798874535,
+   "h": "A Fehér Ház szerint iráni merényletek célpontja lehetett Trump és családja",
+   "c": "Politika",
+   "g": [
+    "donald-trump",
+    "iran",
+    "feher-haz",
+    "amerikai-hirszerzes"
    ],
    "n": 2
   }
@@ -48371,6 +48386,12 @@
   "tobb-tamogatas-es-magasabb-berek-de-ujabb-dragulasok-is-jonnek-2027-ben-2027-01-02-05-47-31": "group_1f1fdb6f4f",
   "onkentes-olasz-hegyimentok-segitik-a-bajba-jutott-turistakat-az-alpokban-2027-01-02-05-36-35": "group_fa99b84bb5",
   "szilveszteri-verses-tortenetek-oriztek-homorodjanosfalva-emlekeit-2027-01-02-05-36-27": "group_c526647b3f",
-  "a-bbc-riportja-nem-tamasztotta-ala-a-havannai-hajogyar-elleni-csapas-indokait-2027-01-01-21-30-52": "group_3cd0bec69f"
+  "a-bbc-riportja-nem-tamasztotta-ala-a-havannai-hajogyar-elleni-csapas-indokait-2027-01-01-21-30-52": "group_3cd0bec69f",
+  "iran-amerikai-izraeli-tamadasokrol-es-raketacsapasokrol-szamolt-be-2027-01-02-07-54-35": "group_ecfb8a8209",
+  "tovabb-elezodott-az-irani-konfliktus-az-olajpiac-is-reagalt-2027-01-02-07-40-01": "group_18a611aa43",
+  "matolcsy-levelben-vitatta-az-alapitvanyi-vagyon-eltuneset-2027-01-02-07-47-37": "group_c6ef8be8f3",
+  "esovel-indulhat-hoval-folytatodhat-a-szombat-2027-01-02-07-43-00": "group_e91bf57a5a",
+  "lejart-az-ujevi-tuzszunet-a-felek-tobb-ezer-jogsertessel-vadoljak-egymast-2027-01-02-07-40-00": "group_5f42490c21",
+  "a-feher-haz-szerint-irani-merenyletek-celpontja-lehetett-trump-es-csaladja-2027-01-02-07-22-15": "group_044d005c02"
  }
 }
