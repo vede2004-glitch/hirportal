@@ -1,5 +1,621 @@
 [
  {
+  "group_id": "group_276cbebae7",
+  "tags": [
+   "cadastru",
+   "ancpi",
+   "geoportal",
+   "atac-cibernetic"
+  ],
+  "category": "Erdély",
+  "image": "https://assets.telex.hu/images/20270102/1798872812-temp-vfqftu41fv927ecfeko_cimlap-normal.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Ebihoreanul (Nagyvárad/Bihar)",
+    "title": "După mai bine de cinci luni de la atacul cibernetic asupra Cadastrului, harta proprietăților din România este din nou accesibilă online",
+    "link": "https://www.ebihoreanul.ro/stiri/harta-proprietatilor-din-romania-din-nou-disponibila-online-cum-poti-verifica-gratuit-limitele-unui-teren-207777.html"
+   },
+   {
+    "source": "Transtelex",
+    "title": "Csaknem fél évvel a hekkertámadás után újra működik a romániai kataszteri hivatal online térképe",
+    "link": "https://transtelex.ro/kozelet/2027/01/02/hekkertamadas-ujra-mukodik-romaniai-kataszteri-hivatal-online-terkep"
+   }
+  ],
+  "published_at": 1798895173,
+  "title_hu": "Újra elérhető Románia online kataszteri térképe",
+  "lead_hu": "Az Országos Kataszteri Hivatal ismét hozzáférhetővé tette a romániai ingatlanok térképét. Az ingyenes online szolgáltatás a 2026. július 14-i kibertámadás után csaknem fél évig nem működött.",
+  "content_hu": "• **Újraindult a térkép**: az ANCPI ismét elérhetővé tette a Geoportal online felületét, ahol az érdeklődők ingyenesen kereshetnek rá az ingatlanokra.\n\n• **Telekhatárok is ellenőrizhetők**: a térkép segítségével megtekinthető az ingatlanok elhelyezkedése és kataszteri határa, ami telekvásárlásnál és tervezési munkáknál is hasznos lehet.\n\n• **Kibertámadás okozta a leállást**: a hivatal informatikai rendszerét 2026. július 14-én érte támadás; a lakosság számára elérhető térkép csaknem fél évig maradt hozzáférhetetlen.",
+  "title_ro": "Harta cadastrală online a României este din nou disponibilă",
+  "lead_ro": "Agenția Națională de Cadastru și Publicitate Imobiliară a repus în funcțiune harta online a proprietăților din România. Serviciul gratuit nu a fost disponibil aproape jumătate de an, după atacul cibernetic din 14 iulie 2026.",
+  "content_ro": "• **Harta a fost repornită**: ANCPI a redeschis platforma online Geoportal, unde persoanele interesate pot căuta gratuit informații despre imobile.\n\n• **Pot fi consultate limitele proprietăților**: utilizatorii pot vedea amplasarea și limitele cadastrale ale terenurilor, informații utile înaintea unei achiziții sau în activități de planificare.\n\n• **Întreruperea a fost provocată de un atac cibernetic**: sistemul informatic al instituției a fost atacat la 14 iulie 2026, iar harta destinată publicului a rămas inaccesibilă aproape jumătate de an."
+ },
+ {
+  "group_id": "group_1cb26767ed",
+  "tags": [
+   "romania",
+   "tulcea",
+   "plauru",
+   "mistral",
+   "legvedelem"
+  ],
+  "category": "Általános",
+  "image": "https://www.g4media.ro/wp-content/uploads/2025/11/Rachete-sisteme-MANPAD-MISTRAL-e1764171640717.jpg",
+  "is_synthesized": true,
+  "sources_count": 4,
+  "sources": [
+   {
+    "source": "G4Media",
+    "title": "Dronă doborâtă în Tulcea de un sistem de apărare antiaeriană Mistral / România a cumpărat în noiembrie 231 de sisteme antirachetă franceze portabile Mistral",
+    "link": "https://www.g4media.ro/drona-doborata-in-tulcea-de-un-sistem-de-aparare-antiaeriana-mistral-romania-a-cumparat-in-noiembrie-231-de-sisteme-antiracheta-franceze-portabile-mistral.html"
+   },
+   {
+    "source": "Ziarul Financiar",
+    "title": "România a doborât o ţintă aeriană în judeţul Tulcea cu sistemul Mistral. Intervenţia a avut loc în zona localităţii Plauru",
+    "link": "https://www.zf.ro/eveniment/romania-a-doborat-o-tinta-aeriana-in-judetul-tulcea-cu-sistemul-mistral-interventia-a-avut-loc-in-zona-localitatii-plauru-23325353"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "Dronă, doborâtă de sistemul de apărare antiaeriană Mistral la Plauru, anunță MApN",
+    "link": "https://hotnews.ro/tinta-aeriana-doborata-de-sistemul-de-aparare-antiaeriana-mistral-la-plauru-anunta-mapn-2447850"
+   },
+   {
+    "source": "News.ro",
+    "title": "MApN: Ţintă aeriană doborâtă de un sistem de apărare antiaeriană Mistral, în zona localităţii Plauru, judeţul Tulcea",
+    "link": "https://www.news.ro/eveniment/mapn-tinta-aeriana-doborata-de-un-sistem-de-aparare-antiaeriana-mistral-in-zona-localitatii-plauru-judetul-tulcea-1922404602382027011423112603"
+   }
+  ],
+  "published_at": 1798895055,
+  "title_hu": "Mistral-rendszerrel semmisítettek meg egy légi célt Tulcea megyében",
+  "lead_hu": "A román védelmi minisztérium szerint január 2-án egy, az ország légterébe belépő légi célt lőttek le a Mistral légvédelmi rendszerrel. Az elfogás Plauru közelében, Tulcea megyében történt.",
+  "content_hu": "• **Január 2-án 14:14-kor** a román légvédelem egy légi célt semmisített meg Plauru térségében, Tulcea megyében.\n\n• **A cél belépett Románia légterébe** – közölte a védelmi minisztérium; az objektum pontos típusáról nem adott tájékoztatást.\n\n• **Mistral légvédelmi rendszert vetettek be** az elfogáshoz. A minisztérium közlése szerint továbbra is figyeli a légi helyzetet, és annak alakulásáról később adhat tájékoztatást.\n\n• **A térségben korábban riasztást adtak ki:** a katasztrófavédelem 14:06-kor RO-Alert üzenetet küldött Tulcea megye keleti részére.",
+  "title_ro": "O țintă aeriană, doborâtă cu un sistem Mistral în județul Tulcea",
+  "lead_ro": "Ministerul Apărării Naționale din România a anunțat că, pe 2 ianuarie, o țintă aeriană intrată în spațiul național a fost doborâtă cu un sistem Mistral. Intervenția a avut loc în apropierea localității Plauru, din județul Tulcea.",
+  "content_ro": "• **Pe 2 ianuarie, la ora 14:14**, apărarea antiaeriană română a doborât o țintă aeriană în zona localității Plauru, județul Tulcea.\n\n• **Ținta pătrunsese în spațiul aerian al României**, potrivit Ministerului Apărării; instituția nu a precizat ce tip de obiect era.\n\n• **Pentru interceptare a fost folosit un sistem antiaerian Mistral.** Ministerul a precizat că monitorizează în continuare situația aeriană și că va reveni cu informații, în funcție de evoluția acesteia.\n\n• **În zonă fusese emisă anterior o alertă:** la ora 14:06, Inspectoratul pentru Situații de Urgență a transmis un mesaj RO-Alert pentru estul județului Tulcea."
+ },
+ {
+  "group_id": "group_b9126810f3",
+  "tags": [
+   "egeszseg",
+   "szurovizsgalat",
+   "vernyomas",
+   "koleszterin"
+  ],
+  "category": "Általános",
+  "image": "https://stirileprotv.ro/img/2026/12/30/101958/shutterstock-4227961037.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C668%2C0%2C0&w=1280",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Adevărul",
+    "title": "Lista analizelor medicale pe care ar trebui să le faci la început de an. Ce investigații sunt recomandate după 30, 40 și 50 de ani",
+    "link": "https://adevarul.ro/stiri-interne/societate/lista-analizelor-medicale-pe-care-ar-trebui-sa-le-2583338.html"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Ce analize medicale este bine să faci la început de an. Lista investigațiilor în funcție de vârstă",
+    "link": "https://stirileprotv.ro/stiri/sanatate/ce-analize-medicale-este-bine-sa-faci-la-inceput-de-an-lista-investigatiilor-in-functie-de-varsta.html"
+   }
+  ],
+  "published_at": 1798894850,
+  "title_hu": "Milyen egészségügyi vizsgálatokra érdemes figyelni életkor szerint?",
+  "lead_hu": "Az év eleje jó alkalom lehet az elhalasztott orvosi ellenőrzések pótlására, de a januári vizsgálatok önmagukban nem fontosabbak az év más időszakában végzetteknél. A szükséges vizsgálatokról az életkor, az egészségi állapot és a családi előzmények alapján érdemes orvossal egyeztetni.",
+  "content_hu": "• **A panaszmentesség nem zárja ki az eltéréseket:** A magas vérnyomás, a megemelkedett koleszterin- vagy vércukorszint, illetve a vesebetegségek sokáig tünetmentesek maradhatnak.\n\n• **Első lépésként háziorvosi konzultáció javasolt:** Az orvos ellenőrizheti a vérnyomást és a testsúlyt, valamint áttekintheti az életmódot, a szedett gyógyszereket és a családi kórtörténetet.\n\n• **A vizsgálatok szükségessége egyéni:** Közeli rokonok szív-érrendszeri betegségei vagy cukorbetegsége esetén az orvos korábbi vagy gyakoribb ellenőrzéseket javasolhat. A vizsgálatok típusát és ismétlésük idejét az előzmények és a korábbi eredmények alapján határozza meg.\n\n• **A koleszterinszint ellenőrzése kockázat nélkül is szóba jöhet:** A forrás szerint a kockázati tényezőkkel nem rendelkező felnőtteknél 19 éves kortól általában körülbelül ötévente végezhető ilyen vizsgálat; dohányzás, túlsúly vagy családi előzmény esetén gyakoribb ellenőrzésre lehet szükség.",
+  "title_ro": "Ce controale medicale merită luate în considerare în funcție de vârstă",
+  "lead_ro": "Începutul anului poate fi un prilej de a recupera controalele medicale amânate, însă analizele făcute în ianuarie nu sunt, prin ele însele, mai importante decât cele efectuate în alte luni. Investigațiile potrivite se stabilesc împreună cu medicul, ținând cont de vârstă, starea de sănătate și antecedentele familiale.",
+  "content_ro": "• **Lipsa simptomelor nu exclude problemele de sănătate:** Hipertensiunea, valorile ridicate ale colesterolului sau glicemiei și bolile renale pot evolua mult timp fără semne evidente.\n\n• **Primul pas poate fi o consultație la medicul de familie:** Medicul poate verifica tensiunea arterială și greutatea și poate discuta despre stilul de viață, tratamentele urmate și istoricul medical al familiei.\n\n• **Investigațiile se stabilesc individual:** Dacă rude apropiate au avut boli cardiovasculare sau diabet, medicul poate recomanda controale mai devreme ori mai frecvente. Tipul analizelor și intervalul de repetare se decid în funcție de istoricul medical și de rezultatele anterioare.\n\n• **Verificarea colesterolului poate fi utilă și în lipsa factorilor de risc:** Potrivit sursei, pentru adulții fără factori de risc evaluarea poate fi făcută, în general, la intervale de aproximativ cinci ani, începând de la 19 ani; fumatul, excesul ponderal sau antecedentele familiale pot justifica verificări mai dese."
+ },
+ {
+  "group_id": "group_b1059b412a",
+  "tags": [
+   "calin-donca",
+   "uzletbezaras",
+   "bukarest",
+   "kiskereskedelem"
+  ],
+  "category": "Bulvár",
+  "image": "https://www.cancan.ro/wp-content/uploads/2027/01/donca.jpg-1200x675.jpeg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Cancan.ro",
+    "title": "Ce a apărut pe ușa magazinului deținut de Călin Donca pe 1 ianuarie 2027. Început de an cu probleme pentru afacerist",
+    "link": "https://www.cancan.ro/ce-a-aparut-pe-usa-magazinului-detinut-de-calin-donca-pe-1-ianuarie-2027-inceput-de-an-cu-probleme-pentru-afacerist-21574938"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "La doar șase luni de la deschidere, magazinul din București al unui cunoscut om de afaceri s-a închis chiar de pe 1 ianuarie",
+    "link": "https://hotnews.ro/la-doar-sase-luni-de-la-deschidere-magazinul-unui-cunoscut-om-de-afaceri-s-a-inchis-chiar-de-pe-1-ianuarie-2447244"
+   }
+  ],
+  "published_at": 1798894571,
+  "title_hu": "Fél év után bezárt Călin Donca bukaresti üzlete",
+  "lead_hu": "2027. január 1-jén bezárt a Călin Donca nevéhez kötődő Dor de gusturi românești üzlet Bukarestben. A bolt körülbelül hat hónappal korábban nyílt meg; az internetes rendelés továbbra is elérhető.",
+  "content_hu": "• **Bezárás:** 2027. január 1-jétől nem működik a Dor de gusturi românești üzlete a bukaresti Șoseaua Nicolae Titulescu úton.\n\n• **Rövid működés:** A Călin Donca által fejlesztett és népszerűsített bolt nagyjából fél évvel a megnyitása után zárt be.\n\n• **Online vásárlás:** Amíg nem találnak új üzlethelyiségeket, a termékek továbbra is megrendelhetők a weboldalon.",
+  "title_ro": "Magazinul din București asociat lui Călin Donca s-a închis după șase luni",
+  "lead_ro": "Magazinul Dor de gusturi românești asociat omului de afaceri Călin Donca s-a închis la 1 ianuarie 2027, în București. Unitatea funcționase aproximativ șase luni, iar comenzile online sunt în continuare disponibile.",
+  "content_ro": "• **Închiderea:** Magazinul Dor de gusturi românești de pe Șoseaua Nicolae Titulescu din București și-a încetat activitatea la 1 ianuarie 2027.\n\n• **Durata activității:** Unitatea dezvoltată și promovată de Călin Donca s-a închis la aproximativ șase luni de la deschidere.\n\n• **Comenzi online:** Până la identificarea unor noi spații comerciale, produsele pot fi comandate în continuare online."
+ },
+ {
+  "group_id": "group_61a83bb710",
+  "tags": [
+   "eltunes",
+   "hollandia",
+   "dambovita",
+   "moreni"
+  ],
+  "category": "Általános",
+  "image": "http://i0.1616.ro/media/2/2701/33673/23112548/1/whatsapp-image-2027-01-02-at-14-03-22.jpg?width=800",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Digi24",
+    "title": "O româncă a fost dată dispărută în Olanda, după ce a plecat de acasă şi nu mai poate fi contactată. Ce spune partenerul femeii",
+    "link": "https://www.digi24.ro/stiri/actualitate/evenimente/o-romanca-a-fost-data-disparuta-in-olanda-dupa-ce-a-plecat-de-acasa-si-nu-mai-poate-fi-contactata-ce-spune-partenerul-femeii-4103267"
+   },
+   {
+    "source": "News.ro",
+    "title": "Româncă dată dispărută după ce a plecat de la domiciliul său din Olanda şi nu mai poate fi contactată. Partenerul femeii spune că nu ştie unde se află aceasta",
+    "link": "https://www.news.ro/sport/evenimente-sportive/romanca-data-disparuta-dupa-ce-a-plecat-de-la-domiciliul-sau-din-olanda-si-nu-mai-poate-fi-contactata-partenerul-femeii-spune-ca-nu-stie-unde-se-afla-aceasta-1922402402202027011423112548"
+   }
+  ],
+  "published_at": 1798894253,
+  "title_hu": "Eltűnt egy 28 éves román nő Hollandiában",
+  "lead_hu": "A Dâmbovița megyei Drimba Diana Cerasela Hollandiában hagyta el otthonát, azóta hozzátartozói nem tudják elérni. Édesanyja január 2-án bejelentést tett a moreni rendőrségen.",
+  "content_hu": "• **Eltűnés Hollandiában** A 28 éves Drimba Diana Cerasela elment hollandiai lakóhelyéről, és azóta nem került kapcsolatba a családjával.\n\n• **A partner sem tudja, hol van** A nő élettársa azt közölte, hogy nincs információja a tartózkodási helyéről.\n\n• **Rendőrségi bejelentés** Az édesanya január 2-án fordult a Dâmbovița megyei Moreni rendőrségéhez. A hatóságok a nő megtalálásához a lakosság segítségét kérték.\n\n• **Személyleírás** A rendőrség tájékoztatása szerint a nő 148 centiméter magas, 50 kilogramm, sötét haja és barna szeme van. Aki információval rendelkezik, a 112-es segélyhívón vagy a legközelebbi rendőri egységnél jelezheti.",
+  "title_ro": "O româncă de 28 de ani a dispărut în Olanda",
+  "lead_ro": "Drimba Diana Cerasela, din județul Dâmbovița, a plecat de la locuința sa din Olanda, iar familia nu a mai reușit să ia legătura cu ea. Mama femeii a sesizat poliția din Moreni pe 2 ianuarie.",
+  "content_ro": "• **Dispariție în Olanda** Drimba Diana Cerasela, în vârstă de 28 de ani, a plecat de la domiciliul său din Olanda și nu a mai putut fi contactată de familie.\n\n• **Partenerul nu îi cunoaște locul** Concubinul femeii a spus că nu știe unde se află aceasta.\n\n• **Sesizare la poliție** Mama tinerei s-a adresat poliției din Moreni, județul Dâmbovița, pe 2 ianuarie. Autoritățile au cerut sprijinul publicului pentru găsirea ei.\n\n• **Semnalmente** Potrivit poliției, femeia are 1,48 metri înălțime, 50 de kilograme, păr brunet și ochi căprui. Informațiile utile pot fi transmise la 112 sau la cea mai apropiată unitate de poliție."
+ },
+ {
+  "group_id": "group_c7f18a1445",
+  "tags": [
+   "iran",
+   "iszfahan",
+   "natanz",
+   "fordo",
+   "nuklearis-letesitmenyek"
+  ],
+  "category": "Általános",
+  "image": "http://i0.1616.ro/media/2/2701/33613/23112464/1/aiea.png?width=800",
+  "is_synthesized": true,
+  "sources_count": 3,
+  "sources": [
+   {
+    "source": "ProTV Stiri",
+    "title": "Atacuri masive asupra complexelor nucleare iraniene. AIEA confirmă loviturile de la Isfahan,︉ Natanz și Fordo",
+    "link": "https://stirileprotv.ro/stiri/international/atacuri-masive-asupra-complexelor-nucleare-iraniene-aiea-confirma-loviturile-de-la-isfahan-natanz-si-fordo.html"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "Atacuri cu rachete la complexul nuclear de la Isfahan, anunţă AIEA. Lovituri și la Natanz și Fordo",
+    "link": "https://hotnews.ro/atacuri-cu-rachete-la-complexul-nuclear-de-la-isfahan-anunta-aiea-lovituri-si-la-natanz-si-fordo-2447817"
+   },
+   {
+    "source": "News.ro",
+    "title": "ATACURI ÎN IRAN - Complexul nuclear de la Isfahan a fost lovit în urma atacurilor, anunţă AIEA/ Atacuri la Natanz şi Fordo",
+    "link": "https://www.news.ro/economic/atacuri-in-iran-complexul-nuclear-de-la-isfahan-a-fost-lovit-in-urma-atacurilor-anunta-aiea-atacuri-la-natanz-si-fordo-1922401102452027011423112464"
+   }
+  ],
+  "published_at": 1798894204,
+  "title_hu": "Támadás érte az iráni nukleáris létesítményeket",
+  "lead_hu": "Az iráni hatóságok tájékoztatása szerint légicsapások és rakétatámadások érték az iszfaháni nukleáris komplexumot, valamint Natanz és Fordo létesítményeit. A Nemzetközi Atomenergia-ügynökség nem kapott jelentést a célpontokon kívüli sugárzási szint emelkedéséről.",
+  "content_hu": "• **Iszfahán** Az iráni tájékoztatás szerint a közép-iráni nukleáris komplexumot a reggeli órákban légicsapások és rakéták támadták; erről a Nemzetközi Atomenergia-ügynökség is értesült.\n\n• **Natanz és Fordo** A jelentések szerint a két további iráni nukleáris létesítményt is támadás érte. Az iráni egészségügyi minisztérium egyik vezető tisztviselője szerint az első mérések nem jeleztek rendellenes sugárzást.\n\n• **Sugárzási helyzet** Az ügynökség közlése alapján Iszfahán környezetében, a komplexumon kívül nem észleltek sugárzásszint-emelkedést. Az iráni Atomenergia-szervezet szintén nem számolt be radioaktív szennyeződés kockázatáról.\n\n• **Izraeli közlés** Az izraeli hadsereg bejelentette, hogy nagyszabású műveletet indított egy Natanz környéki urándúsító létesítmény ellen. Az izraeli fél szerint Irán titokban dolgozott dúsítási képességeinek helyreállításán.",
+  "title_ro": "Instalațiile nucleare din Iran, vizate de atacuri",
+  "lead_ro": "Potrivit autorităților iraniene, complexul nuclear de la Isfahan a fost atacat cu rachete și din aer, iar siturile de la Natanz și Fordo au fost, de asemenea, vizate. Agenția Internațională pentru Energie Atomică nu a primit informații despre creșterea nivelului radiațiilor în afara complexului de la Isfahan.",
+  "content_ro": "• **Isfahan** Autoritățile iraniene au informat Agenția Internațională pentru Energie Atomică despre atacuri aeriene și cu rachete asupra complexului nuclear din centrul țării, în cursul dimineții.\n\n• **Natanz și Fordo** Relatările indică faptul că au fost atacate și cele două situri nucleare. Un oficial al Ministerului iranian al Sănătății a declarat că măsurătorile inițiale nu au arătat niveluri anormale de radiații.\n\n• **Situația radiațiilor** Agenția nu a fost informată despre o creștere a nivelului radiațiilor în afara complexului de la Isfahan. Organizația pentru Energie Atomică a Iranului a transmis, de asemenea, că nu există risc de contaminare radioactivă.\n\n• **Anunțul Israelului** Armata israeliană a declarat că a lansat o operațiune de amploare împotriva unei instalații de îmbogățire a uraniului din zona Natanz. Potrivit Israelului, Iranul lucra în secret la refacerea capacităților sale de îmbogățire."
+ },
+ {
+  "group_id": "group_1e568c0f20",
+  "tags": [
+   "tulcea",
+   "dronriasztas",
+   "ro-alert",
+   "romania",
+   "ukrajna"
+  ],
+  "category": "Általános",
+  "image": "https://www.g4media.ro/wp-content/uploads/2025/11/Comuna-Grindu-Tulcea.jpeg",
+  "is_synthesized": true,
+  "sources_count": 6,
+  "sources": [
+   {
+    "source": "G4Media",
+    "title": "Tulcea începe anul cu o nouă alertă de drone / Au fost peste 150 de alerte în 2026, în județ",
+    "link": "https://www.g4media.ro/tulcea-incepe-anul-cu-o-noua-alerta-de-drone-au-fost-peste-150-de-alerte-in-2026-in-judet.html"
+   },
+   {
+    "source": "Adevărul",
+    "title": "RO-Alert în Tulcea, sâmbătă dimineață, privind o posibilă incursiune de drone. Locuitorii, îndemnați să se adăpostească",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/ro-alert-in-tulcea-sambata-dimineata-privind-o-2583262.html"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Tulcea începe anul cu o nouă alertă de drone. 161 de mesaje RO-Alert au fost transmise în 2026",
+    "link": "https://www.mediafax.ro/social/23868661-23868661"
+   },
+   {
+    "source": "Digi24",
+    "title": "Alertă privind posibile incursiuni de drone pentru judeţul Tulcea. A fost emis mesaj RO-Alert",
+    "link": "https://www.digi24.ro/stiri/actualitate/alerta-privind-posibile-incursiuni-de-drone-pentru-judetul-tulcea-a-fost-emis-mesaj-ro-alert-4102907"
+   },
+   {
+    "source": "News.ro",
+    "title": "Alertă privind posibile incursiuni ale dronelor, pentru judeţul Tulcea",
+    "link": "https://www.news.ro/eveniment/alerta-privind-posibile-incursiuni-ale-dronelor-pentru-judetul-tulcea-1922400202332027010823111524"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Tulcea începe anul cu o nouă alertă de drone. Nou mesaj RO-Alert emis pentru zona de est a județului / Dronă doborâtă în zona localității Plauru",
+    "link": "https://www.mediafax.ro/social/tulcea-incepe-anul-cu-o-noua-alerta-de-drone-nou-mesaj-ro-alert-emis-pentru-zona-de-est-a-judetului-drona-doborata-in-zona-localitatii-plauru-23868661"
+   }
+  ],
+  "published_at": 1798894201,
+  "title_hu": "Drónt lőttek le Tulcea megyében, újabb RO-Alert-riadót adtak ki",
+  "lead_hu": "Január 2-án délelőtt és délután is RO-Alert-üzenet figyelmeztette Tulcea megye lakóit a lehetséges drónveszélyre. A román védelmi minisztérium szerint egy, a román légtérbe belépő légi célt Mistral légvédelmi rendszerrel lőttek le Plauru közelében.",
+  "content_hu": "• **Délelőtti riasztás:** A román radarok január 2-án az ukrán légtérben, Vâlcove településtől keletre észleltek egy légi célt. A román légierő két F–16-os gépe felszállt a fetesti-i 86. légibázisról, az északi térség lakói pedig 7:57-kor kaptak RO-Alert-üzenetet.\n\n• **Újabb figyelmeztetés:** A délelőtti légi riasztás 9:27-kor ért véget. Délután 14:06-kor Tulcea megye keleti részére ismét RO-Alert-üzenetet küldtek.\n\n• **Légi cél megsemmisítése:** A román védelmi minisztérium közlése szerint egy román légtérbe jutott légi célt 14:14-kor Mistral légvédelmi rendszerrel lőttek le a Tulcea megyei Plauru környékén. A minisztérium továbbra is figyeli a légi helyzetet.\n\n• **Éves adatok:** A hatóságok 2026. november 30-ig 146 RO-Alert-üzenetet adtak ki Tulcea megyében, decemberben pedig további 15-öt. Az éves összesítés így 161 riasztás volt.",
+  "title_ro": "O dronă a fost doborâtă în județul Tulcea, după o nouă alertă RO-Alert",
+  "lead_ro": "Pe 2 ianuarie, locuitorii județului Tulcea au primit mesaje RO-Alert atât dimineața, cât și după-amiaza, din cauza riscului aerian. Potrivit Ministerului Apărării Naționale, o țintă care a intrat în spațiul aerian românesc a fost doborâtă cu un sistem Mistral, în apropiere de Plauru.",
+  "content_ro": "• **Alerta de dimineață:** Pe 2 ianuarie, radarele românești au detectat o țintă aeriană în spațiul ucrainean, la est de localitatea Vâlcove. Două avioane F-16 au decolat de la Baza 86 Aeriană Fetești, iar la ora 07:57 a fost transmisă o alertă RO-Alert pentru nordul județului.\n\n• **O nouă avertizare:** Alarma aeriană de dimineață s-a încheiat la ora 09:27. La 14:06, autoritățile au trimis un alt mesaj RO-Alert pentru zona de est a județului Tulcea.\n\n• **Țintă aeriană doborâtă:** Ministerul Apărării Naționale a anunțat că, la ora 14:14, o țintă intrată în spațiul aerian al României a fost doborâtă cu un sistem antiaerian Mistral, în zona localității Plauru. Ministerul continuă monitorizarea situației aeriene.\n\n• **Bilanțul anual:** Până la 30 noiembrie 2026, în județul Tulcea fuseseră emise 146 de mesaje RO-Alert, iar în decembrie au mai fost transmise 15. Totalul pentru anul 2026 a ajuns astfel la 161 de avertizări."
+ },
+ {
+  "group_id": "group_a24a292a93",
+  "tags": [
+   "bistrita-nasaud",
+   "branistea",
+   "kozlekedesi-baleset",
+   "serultek"
+  ],
+  "category": "Általános",
+  "image": "http://i0.1616.ro/media/2/2701/33631/23112405/1/politia-noua.jpg?width=800",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Digi24",
+    "title": "Accident grav în Bistrița-Năsăud: o mașină a derapat, a rupt un gard și s-a oprit în curtea unei case. Patru persoane au fost rănite",
+    "link": "https://www.digi24.ro/stiri/actualitate/evenimente/accident-grav-in-bistrita-nasaud-o-masina-a-derapat-a-rupt-un-gard-si-s-a-oprit-in-curtea-unei-case-patru-persoane-au-fost-ranite-4103243"
+   },
+   {
+    "source": "News.ro",
+    "title": "Bistriţa-Năsăud: Patru răniţi, după ce un autoturism a derapat, a rupt un gard şi s-a oprit în curtea unei case",
+    "link": "https://www.news.ro/eveniment/bistrita-nasaud-patru-raniti-dupa-ce-un-autoturism-a-derapat-a-rupt-un-gard-si-s-a-oprit-in-curtea-unei-case-1922405102002027011323112405"
+   }
+  ],
+  "published_at": 1798893885,
+  "title_hu": "Négyen sérültek meg egy Branișteában történt balesetben",
+  "lead_hu": "Szombaton egy autó lesodródott az útról a Beszterce-Naszód megyei Branișteában, áttört egy kerítést, majd egy ház udvarán állt meg. A jármű öt utasa közül négyet kórházba vittek.",
+  "content_hu": "• **A baleset helyszíne** A jármű Branișteában tért le az útról, átszakított egy udvari kerítést, és egy lakóház telkén állt meg.\n\n• **Négy sérült** Az autóban öten utaztak; közülük négyen, egy férfi és három nő, további vizsgálatokra szorultak. Mind az öt utast ébernek és együttműködőnek találták, egyikük önerőből nem tudott kiszállni.\n\n• **Kórházi ellátás** Két sérültet a besztercei SMURD sürgősségi osztályára, másik kettőt a bethleni sürgősségi részlegre szállítottak. Az ötödik utas nem kérte a kórházi szállítást.",
+  "title_ro": "Patru persoane rănite într-un accident produs în Braniștea",
+  "lead_ro": "Sâmbătă, o mașină a ieșit de pe șosea în localitatea Braniștea, județul Bistrița-Năsăud, a trecut printr-un gard și s-a oprit în curtea unei case. Patru dintre cei cinci ocupanți au fost duși la spital.",
+  "content_ro": "• **Locul accidentului** Autoturismul a derapat în Braniștea, a rupt gardul unei gospodării și a ajuns în curtea unei locuințe.\n\n• **Patru răniți** În mașină se aflau cinci persoane; patru dintre ele, un bărbat și trei femei, au avut nevoie de investigații medicale. Toți ocupanții erau conștienți și cooperanți, iar unul nu a reușit să iasă singur din autoturism.\n\n• **Transportul la spital** Două victime au fost duse la Compartimentul de Primiri Urgențe Beclean, iar alte două la Unitatea de Primiri Urgențe SMURD Bistrița. A cincea persoană a refuzat transportul la spital."
+ },
+ {
+  "group_id": "group_e78306cf42",
+  "tags": [
+   "iran",
+   "mojtaba-khamenei",
+   "ahmad-vahidi",
+   "legicsapas"
+  ],
+  "category": "Általános",
+  "image": "https://www.mediafax.ro/wp-content/uploads/2025/06/8051025-hepta_mediafax_foto-abacapress_hepta-1024x683.jpg",
+  "is_synthesized": true,
+  "sources_count": 12,
+  "sources": [
+   {
+    "source": "News.ro",
+    "title": "ATACURI ÎN IRAN - Ministrul iranian de Externe, Abbas Araghchi, pare să răspundă atacurilor americano-israeliene",
+    "link": "https://www.news.ro/externe/atacuri-in-iran-ministrul-iranian-de-externe-abbas-araghchi-pare-sa-raspunda-atacurilor-americano-israeliene-1922405702122027010523111303"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Israelul are indicii puternice că liderul suprem al Iranului se afla în clădirea bombardată și crede că l-a ucis. Oficial american: „Dacă era acolo, este mort”",
+    "link": "https://www.mediafax.ro/externe/israelul-are-indicii-puternice-ca-liderul-suprem-al-iranului-se-afla-in-cladirea-bombardata-si-crede-ca-l-a-ucis-oficial-american-daca-era-acolo-este-mort-23868610"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Explozii în trei mari orașe din Iran. Axios: Israelul ar fi încercat să îl asasineze pe liderul suprem Mojtaba Khamenei | Trump confirmă atacurile și lansează noi amenințări",
+    "link": "https://www.mediafax.ro/externe/explozii-in-trei-mari-orase-din-iran-axios-israelul-ar-fi-incercat-sa-il-asasineze-pe-liderul-suprem-mojtaba-khamenei-trump-confirma-atacurile-si-lanseaza-noi-amenintari-23868533"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Israelul a încercat să îl asasineze pe liderul suprem al Iranului. Ce se știe despre soarta lui Mojtaba Khamenei",
+    "link": "https://stirileprotv.ro/stiri/international/israelul-a-incercat-sa-il-asasineze-pe-liderul-suprem-al-iranului-ce-se-stie-despre-soarta-lui-mojtaba-khamenei.html"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "Reacția Iranului: „Vom aplica lovituri devastatoare dușmanilor și aliaților lor”",
+    "link": "https://hotnews.ro/reactia-iranului-vom-aplica-lovituri-devastatoare-dusmanilor-si-aliatilor-lor-2447381"
+   },
+   {
+    "source": "ProTV Stiri",
+    "title": "Surse din Israel afirmă că liderul suprem al Iranului, Mojtaba Khamenei, ar fi fost ucis în bombarmament. Iranul infirmă",
+    "link": "https://stirileprotv.ro/stiri/international/surse-din-israel-afirma-ca-liderul-suprem-al-iranului-mojtaba-khamenei-ar-fi-fost-ucis-in-bombarmament-iranul-infirma.html"
+   },
+   {
+    "source": "Ziarul Financiar",
+    "title": "Surse israeliene susţin că liderul suprem al Iranului, Mojtaba Khamenei, a fost ucis",
+    "link": "https://www.zf.ro/business-international/surse-israeliene-sustin-ca-liderul-suprem-al-iranului-mojtaba-khamenei-a-fost-ucis-23325234"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Surse israeliene susțin că liderul suprem al Iranului, Mojtaba Khamenei, a fost ucis",
+    "link": "https://www.mediafax.ro/externe/surse-israeliene-sustin-ca-liderul-suprem-al-iranului-mojtaba-khamenei-a-fost-ucis-23868752"
+   },
+   {
+    "source": "G4Media",
+    "title": "Presa din Israel: Liderul suprem al Iranului, Mojtaba Khamenei, ar fi fost ucis într-un bombardament",
+    "link": "https://www.g4media.ro/presa-din-israel-liderul-suprem-al-iranului-mojtaba-khamenei-ar-fi-fost-ucis-intr-un-bombardament.html"
+   },
+   {
+    "source": "HotNews.ro",
+    "title": "Cine este Mojtaba Khamenei, liderul suprem al Iranului, și ce se știe despre el după atacurile SUA și Israel",
+    "link": "https://hotnews.ro/cine-este-mojtaba-khamenei-liderul-suprem-al-iranului-si-ce-se-stie-despre-el-dupa-atacurile-sua-si-israel-2447586"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Surse israeliene susțin că liderul suprem al Iranului, Mojtaba Khamenei, a fost ucis / Iranul contestă informațiile",
+    "link": "https://www.mediafax.ro/externe/surse-israeliene-sustin-ca-liderul-suprem-al-iranului-mojtaba-khamenei-a-fost-ucis-iranul-contesta-informatiile-23868752"
+   },
+   {
+    "source": "Adevărul",
+    "title": "Presa israeliană anunță că liderul suprem al Iranului, Mojtaba Khamenei, ar fi fost ucis în bombardamentele americano-israeliene",
+    "link": "https://adevarul.ro/stiri-externe/in-lume/presa-israeliana-anunta-ca-liderul-suprem-al-2583330.html"
+   }
+  ],
+  "published_at": 1798893874,
+  "title_hu": "Ahmad Vahidi élő adásban cáfolta saját halálhírét, Khamenei sorsa továbbra is kérdéses",
+  "lead_hu": "Ahmad Vahidi iráni parancsnok telefonon jelentkezett az állami televízió műsorában, és visszautasította azokat az izraeli sajtóértesüléseket, amelyek szerint ő és Mojtaba Khamenei is meghaltak. Vahidi Khamenei állapotáról vagy tartózkodási helyéről nem közölt részleteket; az iráni legfelsőbb vezető halálát továbbra sem erősítették meg hivatalosan.",
+  "content_hu": "• **Továbbra sem igazolt Khamenei halála** Izraeli médiumok névtelen forrásokra hivatkozva arról számoltak be, hogy Mojtaba Khamenei meghalt az amerikai–izraeli légicsapásokban. Effie Defrin izraeli katonai szóvivő megerősítette, hogy Khamenei a művelet célpontjai között volt, de a Mashhadot ért támadás eredményét még vizsgálták. Az izraeli közlés szerint a bevetésben több mint 200 harci repülő vett részt; a halálhírt nem támasztották alá nyilvános bizonyítékokkal.\n\n• **Vahidi telefonon cáfolta saját halálhírét** A Forradalmi Gárda parancsnoka az iráni állami IRINN televízió élő műsorában jelentkezett, és hamisnak nevezte azokat a híreket, amelyek szerint ő és Khamenei is meghaltak. Vahidi szerint ezek az értesülések az ország destabilizálását és belső zavargások ösztönzését szolgálják. Khamenei állapotáról és hollétéről azonban nem adott tájékoztatást, így a vezető sorsát nem tisztázta.\n\n• **Eltérő állítások Khamenei túléléséről** Abbas Araghchi iráni külügyminiszternek tulajdonított korábbi tájékoztatás szerint a legfelsőbb vezető túlélte a támadást. Donald Trump amerikai elnök úgy fogalmazott, hogy Khamenei és Vahidi halálának esélyét 50–50-re, esetleg 70–30-ra becsüli, és szerinte 24–48 órán belül több derülhet ki.\n\n• **Jalili haláláról iráni hírügynökség számolt be** Az IRNA részvétnyilvánításról adott hírt Saeed Jalili halála után. Jalili korábban nukleáris főtárgyalóként dolgozott, a Legfelsőbb Nemzetbiztonsági Tanácsban pedig a legfelsőbb vezetőt képviselte. A korábbi beszámolók családtagjai halálát is említették.\n\n• **Mojtaba Khamenei Ali Khamenei fia** Az 57 éves Mojtaba Khamenei apja február 28-i halála után került a legfelsőbb vezetői tisztségbe; a Szakértők Gyűlése márciusban választotta meg.",
+  "title_ro": "Ahmad Vahidi și-a infirmat telefonic moartea, iar soarta lui Khamenei rămâne neclară",
+  "lead_ro": "Comandantul iranian Ahmad Vahidi a intervenit telefonic într-o emisiune a televiziunii de stat și a respins relatările presei israeliene potrivit cărora el și Mojtaba Khamenei ar fi murit. Vahidi nu a oferit detalii despre starea sau locul în care se află Khamenei, iar decesul liderului suprem iranian nu a fost confirmat oficial.",
+  "content_ro": "• **Moartea lui Khamenei nu este confirmată** Presa israeliană a relatat, citând surse anonime, că Mojtaba Khamenei ar fi murit în urma atacurilor aeriene americano-israeliene. Purtătorul de cuvânt al armatei israeliene, Effie Defrin, a confirmat că liderul iranian s-a aflat printre țintele operațiunii, însă rezultatul loviturii asupra orașului Mashhad era încă evaluat. Potrivit comunicării israeliene, la operațiune au participat peste 200 de avioane de luptă; relatările despre moartea lui Khamenei nu au fost însoțite de dovezi publice.\n\n• **Vahidi a respins telefonic informația despre propria moarte** Comandantul Gardienilor Revoluției a intrat în direct la televiziunea publică iraniană IRINN și a negat relatările potrivit cărora el și Khamenei ar fi fost uciși. Vahidi a afirmat că aceste informații urmăresc destabilizarea Iranului și încurajarea tulburărilor interne. El nu a precizat însă care este starea lui Khamenei sau unde se află, astfel că soarta liderului rămâne neclară.\n\n• **Au fost vehiculate versiuni diferite despre supraviețuirea lui Khamenei** Potrivit unei informări atribuite anterior ministrului iranian de externe Abbas Araghchi, liderul suprem ar fi supraviețuit atacului. Președintele american Donald Trump a estimat la 50-50, posibil chiar 70-30, șansele ca Mojtaba Khamenei și Ahmad Vahidi să fi murit și a spus că în 24–48 de ore ar putea exista mai multă claritate.\n\n• **O agenție iraniană a anunțat moartea lui Jalili** IRNA a relatat despre transmiterea unor condoleanțe după decesul lui Saeed Jalili. Fost negociator-șef în dosarul nuclear, Jalili îl reprezenta pe liderul suprem în Consiliul Suprem de Securitate Națională. Relatările anterioare au menționat și moartea unor membri ai familiei sale.\n\n• **Mojtaba Khamenei este fiul lui Ali Khamenei** Mojtaba, în vârstă de 57 de ani, a ajuns în funcția de lider suprem după moartea tatălui său, survenită la 28 februarie; Adunarea Experților l-a ales în martie."
+ },
+ {
+  "group_id": "group_e38269eb2a",
+  "tags": [
+   "bukarest",
+   "elektromos-roller",
+   "halalos-baleset",
+   "rendorsegi-vizsgalat"
+  ],
+  "category": "Általános",
+  "image": "https://maszol.ro/resized/2027_Januar/02/cikk_mento-ISU_(1)_(1).jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Maszol",
+    "title": "Felborult elektromos rollerével és meghalt egy 37 éves férfi",
+    "link": "https://maszol.ro/belfold/Felborult-elektromos-rollerevel-es-meghalt-egy-37-eves-ferfi"
+   },
+   {
+    "source": "Mediatica.ro",
+    "title": "Halálos balesetet szenvedett az elektromos rollerrel közlekedő férfi",
+    "link": "https://www.mediatica.ro/hirek/sotet-ugyek/halalos-balesetet-szenvedett-az-elektromos-rollerrel-kozlekedo-ferfi"
+   }
+  ],
+  "published_at": 1798893420,
+  "title_hu": "Halálos rollerbaleset történt Bukarestben újév reggelén",
+  "lead_hu": "Egy 37 éves férfi életét vesztette, miután január 1-jén reggel elesett elektromos rollerével Bukarestben. A rendőrség büntetőeljárás keretében vizsgálja a baleset körülményeit.",
+  "content_hu": "• **A baleset időpontja és helyszíne:** Január 1-jén reggel, 8 óra 15 perc körül érkezett bejelentés egy bukaresti, harmadik kerületi közúti balesetről.\n\n• **A történtek:** A 37 éves férfi a saját elektromos rollerével közlekedett, amikor eddig tisztázatlan okból elvesztette uralmát a jármű felett, majd az úttestre esett. A sérülései halálosnak bizonyultak.\n\n• **A vizsgálat:** A közlekedési rendőrség gondatlanságból elkövetett emberölés gyanúja miatt indított eljárást; a baleset pontos körülményeit továbbra is vizsgálják.",
+  "title_ro": "Accident mortal cu trotineta, în București, în dimineața de Anul Nou",
+  "lead_ro": "Un bărbat de 37 de ani a murit după ce a căzut de pe trotineta electrică, în București, în dimineața zilei de 1 ianuarie. Poliția cercetează împrejurările accidentului într-un dosar penal.",
+  "content_ro": "• **Data și locul accidentului:** Pe 1 ianuarie, în jurul orei 8:15, autoritățile au fost anunțate despre un accident rutier petrecut în Sectorul 3 al Bucureștiului.\n\n• **Cum s-a produs:** Bărbatul de 37 de ani se deplasa cu trotineta electrică proprie când, din motive încă neclarificate, a pierdut controlul acesteia și a căzut pe carosabil. Leziunile suferite au fost fatale.\n\n• **Ancheta:** Poliția rutieră a deschis un dosar penal pentru ucidere din culpă și continuă cercetările pentru a stabili circumstanțele exacte ale accidentului."
+ },
+ {
+  "group_id": "group_80a3cf3155",
+  "tags": [
+   "diogenes-vinicius",
+   "santos-fc",
+   "neymar",
+   "buzios",
+   "brazil-futball"
+  ],
+  "category": "Sport",
+  "image": "http://i0.1616.ro/media/2/2701/33670/23110806/1/diogenes.jpg?width=800",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Adevărul",
+    "title": "Diogenes Vinicius a fost înmormântat lângă Pelé. Ce spune conducătorul bărcii care s-a răsturnat",
+    "link": "https://adevarul.ro/sport/diogenes-vinicius-a-fost-inmormantat-langa-pele-2583333.html"
+   },
+   {
+    "source": "News.ro",
+    "title": "Diogenes, bebeluşul său şi mama sa au fost înmormântaţi la Santos",
+    "link": "https://www.news.ro/sport/diogenes-bebelusul-sau-si-mama-sa-au-fost-inmormantati-la-santos-1922403401362027012323110806"
+   }
+  ],
+  "published_at": 1798893394,
+  "title_hu": "Neymar is részt vett a Santos kapusának temetésén",
+  "lead_hu": "A Santos 25 éves kapusát, Diógenes Viníciust, édesanyját és 11 hónapos fiát pénteken temették el Santosban. A szertartáson Neymar és a klub több játékosa is megjelent; a Búzios közelében történt hajóbaleset körülményeit tovább vizsgálják.",
+  "content_hu": "• **A temetés Santosban volt** Diógenes Vinícius, a Santos kapusa, édesanyja, Vilma Maria Silva és 11 hónapos fia, Miguel búcsúztatóját pénteken tartották a város Memorial Ecumênico temetőjében.\n\n• **Neymar és csapattársak is eljöttek** A Santos teljes keretéből többen részt vettek a szertartáson, köztük Neymar. A játékos 25 éves volt, és 17 mérkőzésen szerepelt a klub színeiben.\n\n• **A szerződés végéig folyósítják a fizetését** Marcelo Teixeira klubelnök közölte, hogy Diógenes fizetését a szerződés 2028. decemberi lejártáig tovább utalják.\n\n• **Négyen haltak meg a hajóbalesetben** A tragédia Búzios partjainál történt. Az áldozatok között volt Diógenes édesanyja, a kisfia és a család 45 éves dadája, Kátia Regina Nunes is; a baleset körülményeit a brazil hatóságok vizsgálják.",
+  "title_ro": "Neymar a participat la înmormântarea portarului lui Santos",
+  "lead_ro": "Portarul în vârstă de 25 de ani al echipei Santos, Diógenes Vinícius, mama sa și fiul său de 11 luni au fost înmormântați vineri, la Santos. La ceremonie au fost prezenți Neymar și mai mulți jucători ai clubului; autoritățile continuă să investigheze accidentul nautic produs în apropiere de Búzios.",
+  "content_ro": "• **Înmormântarea a avut loc la Santos** Ceremonia pentru Diógenes Vinícius, portarul echipei Santos, mama sa, Vilma Maria Silva, și fiul său de 11 luni, Miguel, s-a desfășurat vineri la cimitirul Memorial Ecumênico din oraș.\n\n• **Neymar și colegii de echipă au fost prezenți** Mai mulți membri ai lotului Santos au participat la funeralii, printre ei numărându-se și Neymar. Diógenes avea 25 de ani și jucase în 17 meciuri pentru club.\n\n• **Salariul va fi plătit până la încheierea contractului** Marcelo Teixeira, președintele clubului, a anunțat că salariul lui Diógenes va fi achitat până la expirarea contractului, în decembrie 2028.\n\n• **Patru persoane au murit în accidentul nautic** Tragedia s-a produs în largul orașului Búzios. Printre victime s-au numărat mama lui Diógenes, fiul său și Kátia Regina Nunes, bona familiei, în vârstă de 45 de ani; autoritățile braziliene investighează circumstanțele accidentului."
+ },
+ {
+  "group_id": "group_ba36c98220",
+  "tags": [
+   "romania",
+   "serbia",
+   "hataratkelo",
+   "kozlekedes"
+  ],
+  "category": "Általános",
+  "image": "https://www.mediafax.ro/wp-content/uploads/2027/01/7344880-mediafax_foto-sebastian_tataru-1200x800.jpg",
+  "is_synthesized": true,
+  "sources_count": 5,
+  "sources": [
+   {
+    "source": "Săptămâna Financiară",
+    "title": "Trafic intens la Foeni, Jimbolia și Moravița: Poliția de Frontieră indică rute alternative pentru șoferi",
+    "link": "https://www.sfin.ro/trafic-frontiera-rute-alternative/"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Trafic intens la intrarea în România, în punctele de frontieră Foeni, Jimbolia și Moravița. Ce alternative pot lua în considerare șoferii",
+    "link": "https://www.mediafax.ro/stirile-zilei/trafic-intens-la-intrarea-in-romania-in-punctele-de-frontiera-foeni-jimbolia-si-moravita-ce-alternative-pot-lua-in-considerare-soferii-23868764"
+   },
+   {
+    "source": "News.ro",
+    "title": "Aglomeraţie la intrarea în ţară dinspre Serbia la punctele de trecere a frontierei de la Foeni, Jimbolia şi Moraviţa. Poliţia de Frontieră recomandă şoferilor să aleagă alte rute pentru a intra în România",
+    "link": "https://www.news.ro/eveniment/aglomeratie-intrarea-tara-dinspre-serbia-punctele-trecere-frontierei-foeni-jimbolia-moravita-politia-frontiera-recomanda-soferilor-aleaga-rute-intra-romania-1922402902192027011323112365"
+   },
+   {
+    "source": "Digi24",
+    "title": "Aglomeraţie la intrarea în ţară dinspre Serbia. Recomandările Poliţiei de Frontieră pentru şoferii care vor să intre în România",
+    "link": "https://www.digi24.ro/stiri/actualitate/aglomeratie-la-intrarea-in-tara-dinspre-serbia-recomandarile-politiei-de-frontiera-pentru-soferii-care-vor-sa-intre-in-romania-4103231"
+   },
+   {
+    "source": "G4Media",
+    "title": "Aglomerație la granița cu Serbia / Cozi și timpi mari de așteptare la PTF Foeni și Jimbolia",
+    "link": "https://www.g4media.ro/aglomeratie-la-granita-cu-serbia-cozi-si-timpi-mari-de-asteptare-la-ptf-foeni-si-jimbolia.html"
+   }
+  ],
+  "published_at": 1798892984,
+  "title_hu": "Torlódás a szerb–román határon: alternatív átkelőket ajánlanak",
+  "lead_hu": "Szombat délután a Romániába tartó autósoknak akár 40 percet is várniuk kellett a Foeni, Jimbolia és Moravița határátkelőknél. A határőrség más átkelőket javasolt, az aktuális forgalmi helyzet pedig online és telefonon is ellenőrizhető.",
+  "content_hu": "• **Akár 40 perces várakozás** alakult ki szombat délután a Szerbia felől Romániába tartó forgalomban a Foeni, Jimbolia és Moravița átkelőknél.\n\n• **Alternatív útvonalak:** a hatóság a Valcani és Lunga, valamint a Naidăș, Porțile de Fier I és Porțile de Fier II határátkelőket ajánlotta.\n\n• **Valcani és Lunga korlátozásai:** mindkét átkelő 8 és 20 óra között működik, személyautók és legfeljebb 3,5 tonnás járművek használhatják.\n\n• **Indulás előtti ellenőrzés:** az utazóknak érdemes az úti célhoz és a forgalomhoz igazítaniuk az útvonalat, tájékozódniuk a várakozásról és az átkelők nyitvatartásáról, valamint ellenőrizniük az okmányok érvényességét. Az aktuális adatok a https://www.politiadefrontiera.ro/ro/traficonline/ oldalon, további információ a 021.9590-es telefonszámon érhető el.",
+  "title_ro": "Aglomerație la granița dintre Serbia și România: sunt recomandate puncte alternative",
+  "lead_ro": "Sâmbătă după-amiază, șoferii care intrau în România au avut de așteptat până la 40 de minute la punctele de trecere Foeni, Jimbolia și Moravița. Poliția de Frontieră a indicat rute alternative, iar situația traficului poate fi verificată online sau telefonic.",
+  "content_ro": "• **Așteptări de până la 40 de minute** s-au înregistrat sâmbătă după-amiază la intrarea în România dinspre Serbia, la punctele Foeni, Jimbolia și Moravița.\n\n• **Puncte alternative:** autoritățile au recomandat folosirea punctelor Valcani și Lunga, precum și a celor de la Naidăș, Porțile de Fier I și Porțile de Fier II.\n\n• **Programul și restricțiile de la Valcani și Lunga:** ambele puncte sunt deschise între orele 8:00 și 20:00 și permit trecerea autoturismelor și a vehiculelor cu masa de cel mult 3,5 tone.\n\n• **Verificări înainte de plecare:** șoferii sunt îndrumați să aleagă punctul de trecere în funcție de destinație și trafic, să consulte timpii de așteptare și programul de funcționare și să se asigure că documentele de călătorie sunt valabile. Situația actualizată este disponibilă la https://www.politiadefrontiera.ro/ro/traficonline/, iar informații suplimentare pot fi obținute la 021.9590."
+ },
+ {
+  "group_id": "group_18cc3bb4a9",
+  "tags": [
+   "dambovita",
+   "arest-preventiv",
+   "minor",
+   "ancheta-penala"
+  ],
+  "category": "Általános",
+  "image": "http://i0.1616.ro/media/2/2701/33631/23112427/1/catuse.jpg?width=800",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Adevărul",
+    "title": "Bărbat din Dâmbovița, arestat preventiv după ce ar fi întreținut relații sexuale cu sora sa de 14 ani",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/barbat-din-dambovita-arestat-preventiv-dupa-ce-ar-2583334.html"
+   },
+   {
+    "source": "News.ro",
+    "title": "Dâmboviţa: Mandat de arestare preventivă pe numele unui bărbat de 31 de ani care şi-a violat sora adolescentă. Mama celor doi a aflat că se întâlneau şi aveau relaţii intime, reclamând fapta",
+    "link": "https://www.news.ro/eveniment/dambovita-mandat-de-arestare-preventiva-pe-numele-unui-barbat-de-31-de-ani-care-si-a-violat-sora-adolescenta-mama-celor-doi-a-aflat-ca-se-intalneau-si-aveau-relatii-intime-reclamand-fapta-1922405502372027011323112427"
+   }
+  ],
+  "published_at": 1798892600,
+  "title_hu": "Előzetes letartóztatásba került egy férfi Dâmbovițában",
+  "lead_hu": "Előzetes letartóztatásba helyeztek egy 31 éves férfit a romániai Dâmbovița megyében, akit kiskorú sérelmére elkövetett nemi erőszakkal gyanúsítanak. A sértett a férfi 14 éves húga; az ügyet az édesanyjuk bejelentése után vizsgálják.",
+  "content_hu": "• **Előzetes letartóztatás** A Dâmbovița megyei férfit kiskorú sérelmére elkövetett nemi erőszak gyanújával vették őrizetbe, majd előzetes letartóztatásba helyezték.\n\n• **A sértett a húga** A nyomozás szerint a 31 éves férfi 14 éves testvérével találkozott, és szexuális kapcsolatra vette rá. A feltételezett esetek 2026 októbere és decembere között történhettek.\n\n• **Anyjuk tett bejelentést** A két testvér édesanyja értesült a történtekről, majd a rendőrséghez fordult. A hatóságok vizsgálják az eset körülményeit.",
+  "title_ro": "Un bărbat din Dâmbovița a fost arestat preventiv",
+  "lead_ro": "Un bărbat de 31 de ani din județul Dâmbovița a fost arestat preventiv, fiind cercetat pentru viol asupra unui minor. Victima este sora sa, în vârstă de 14 ani, iar cazul a fost sesizat de mama celor doi.",
+  "content_ro": "• **Arestare preventivă** Bărbatul este cercetat într-un dosar de viol asupra unui minor și a fost plasat în arest preventiv.\n\n• **Sora sa, în vârstă de 14 ani** Potrivit anchetei, bărbatul s-ar fi întâlnit cu sora sa și ar fi determinat-o să întrețină relații sexuale. Faptele reclamate ar fi avut loc între octombrie și decembrie 2026.\n\n• **Sesizarea mamei** Mama celor doi a aflat despre situație și a anunțat poliția. Autoritățile cercetează împrejurările cazului."
+ },
+ {
+  "group_id": "group_7b285d8158",
+  "tags": [
+   "bukarest",
+   "vasuti-baleset",
+   "cfr-calatori",
+   "sina"
+  ],
+  "category": "Általános",
+  "image": "https://cdn.adh.reperio.news/image-d/dda2cd58-03a6-46c6-bc9a-83d640b7b832/index.png?p=w%3D1000%26h%3D600%26a%3D0%26c%3D0%252C0.305%252C1%252C0.381%26f%3Djpeg&file=image.jpeg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "G4Media",
+    "title": "Incident în Gara de Nord / Trenul spre Suceava a dărâmat opritoarele de la peron / ”O bucată de şină a fost împinsă direct spre peron, bine că s-a ferit lumea”",
+    "link": "https://www.g4media.ro/incident-in-gara-de-nord-trenul-spre-suceava-a-daramat-opritoarele-de-la-peron-o-bucata-de-sina-a-fost-impinsa-direct-spre-peron-bine-ca-s-a-ferit-lumea.html"
+   },
+   {
+    "source": "Adevărul",
+    "title": "Incident grav în Gara de Nord: Un tren CFR Călători a lovit opritoarele de la capătul liniei. O șină a ajuns pe peron",
+    "link": "https://adevarul.ro/stiri-locale/bucuresti/incident-grav-in-gara-de-nord-un-tren-cfr-2583282.html"
+   }
+  ],
+  "published_at": 1798891929,
+  "title_hu": "Vasúti ütközés történt a bukaresti Északi pályaudvaron",
+  "lead_hu": "Január 2-án reggel egy Suceavába induló CFR Călători-szerelvény a bukaresti Északi pályaudvaron nekiütközött a vágányvégi ütközőknek. Az ütközés nyomán egy síndarab a peron felé mozdult, de senki nem sérült meg.",
+  "content_hu": "• **Az ütközés körülményei** A kilenc kocsiból és egy mozdonyból álló, üres szerelvényt reggel 5:50 körül, a 10-es vágányon manőverezték, amikor elérte a vágány végét és nekiütközött az ütközőknek.\n\n• **Veszély a peronnál** Az ütközés következtében a vasúti infrastruktúra egyes elemei elmozdultak, egy síndarab pedig a peron irányába került. A vonat érkezésének bejelentése után utasok tartottak a peron felé.\n\n• **Személyi sérülés nem történt** A rendelkezésre álló információk szerint nem volt sérült, és a szerelvény sem siklott ki.\n\n• **Késéssel indult a járat** A Suceavába tartó vonat menetrend szerint 6 órakor indult volna, de 109 percet késett; a problémás kocsit a vizsgálatok idejére a helyszínen hagyták.",
+  "title_ro": "Incident feroviar în Gara de Nord din București",
+  "lead_ro": "În dimineața zilei de 2 ianuarie, o garnitură CFR Călători destinată cursei spre Suceava a lovit opritoarele de la capătul liniei în Gara de Nord. În urma impactului, o bucată de șină a fost împinsă către peron, însă nu au existat victime.",
+  "content_ro": "• **Cum s-a produs incidentul** Garnitura goală, alcătuită din nouă vagoane și o locomotivă, era manevrată pe linia 10 în jurul orei 05:50, când a ajuns la capătul liniei și a lovit opritoarele.\n\n• **Pericol în zona peronului** Impactul a dislocat elemente ale infrastructurii, iar o bucată de șină a fost împinsă spre peron. Pasagerii se îndreptau deja către acesta după anunțarea trenului.\n\n• **Fără victime sau deraiere** Potrivit informațiilor disponibile, nimeni nu a fost rănit, iar garnitura nu a deraiat.\n\n• **Plecare întârziată** Trenul spre Suceava era programat să plece la ora 06:00, dar a avut o întârziere de 109 minute. Vagonul implicat a fost lăsat pe linie pentru verificări și investigații."
+ },
+ {
+  "group_id": "group_c5c3fba911",
+  "tags": [
+   "egyesult-kiralysag",
+   "autobusz",
+   "menetdij",
+   "tomegkozlekedes"
+  ],
+  "category": "Gazdaság",
+  "image": "https://www.mediafax.ro/wp-content/uploads/2027/01/7780552-hepta_mediafax_foto-abacapress_hepta-1200x904.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "Ziarul Financiar",
+    "title": "Marea Britanie reduce tarifele pentru biletele de autobuz. Finanţare de 400 milioane lire sterline",
+    "link": "https://www.zf.ro/business-international/marea-britanie-reduce-tarifele-pentru-biletele-de-autobuz-finantare-de-400-milioane-lire-sterline-23325293"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Marea Britanie reduce tarifele pentru biletele de autobuz. Finanțare guvernamentală în valoare de 400 de milioane de lire sterline",
+    "link": "https://www.mediafax.ro/stirile-zilei/marea-britanie-reduce-tarifele-pentru-biletele-de-autobuz-finantare-guvernamentala-in-valoare-de-400-de-milioane-de-lire-sterline-23868774"
+   }
+  ],
+  "published_at": 1798891598,
+  "title_hu": "Két fontra csökken az autóbuszjegyek díjplafonja az Egyesült Királyságban",
+  "lead_hu": "A brit kormány szombattól 3 fontról 2 fontra mérsékli az autóbuszjegyek díjplafonját, amely 2027. december 31-ig marad érvényben. A programot 400 millió fonttal támogatják, de csak a csatlakozó szolgáltatók által bevont járatokra vonatkozik.",
+  "content_hu": "• **Új díjplafon:** Szombattól legfeljebb 2 fontba kerülhet egy jegy az érintett brit buszjáratokon; a korábbi felső határ 3 font volt. Az intézkedés 2027. december 31-ig tart.\n\n• **Kormányzati támogatás:** A program finanszírozására 400 millió fontot különítettek el. A szolgáltatók a 2 fontos plafonnál alacsonyabb viteldíjat is meghatározhatnak.\n\n• **Kivételek:** A rendszerbe önként belépő üzemeltetőknek csak az általuk megjelölt útvonalai tartoznak a programba. A távolsági buszok, az iskolabuszok és a repülőtéri járatok kimaradnak; Londonban külön díjszabás érvényes, ahol egy út 1,85 font, a napi felső határ pedig 5,55 font.\n\n• **Korábbi tapasztalatok:** Angliában 2023-ban vezették be először a 2 fontos plafont, amelyet később 3 fontra emeltek. Egy közlekedési minisztériumi értékelés szerint az eredeti intézkedés az első tíz hónapban körülbelül 5 százalékkal növelte az utazások számát, mintegy 30 millió többletutat eredményezve.\n\n• **Várható megtakarítás:** Aki hetente öt napon át napi két buszt használ, és korábban utanként 3 fontot fizetett, az heti 10 fontot takaríthat meg. A miniszterek emellett három év alatt több mint 3 milliárd fontot ígértek az autóbusz-szolgáltatásokra.",
+  "title_ro": "Plafonul tarifelor pentru autobuze scade la două lire în Regatul Unit",
+  "lead_ro": "Începând de sâmbătă, plafonul tarifelor pentru biletele de autobuz din Regatul Unit va fi redus de la trei la două lire și va rămâne în vigoare până la 31 decembrie 2027. Schema beneficiază de o finanțare guvernamentală de 400 de milioane de lire, dar se aplică doar pe rutele incluse de operatorii participanți.",
+  "content_ro": "• **Noul plafon:** De sâmbătă, un bilet pe rutele de autobuz eligibile va costa cel mult două lire, față de limita anterioară de trei lire. Măsura este valabilă până la 31 decembrie 2027.\n\n• **Finanțare guvernamentală:** Pentru schemă au fost alocate 400 de milioane de lire. Operatorii pot stabili tarife mai mici decât plafonul de două lire.\n\n• **Rute exceptate:** Participă doar operatorii care aderă voluntar și numai pe traseele incluse de aceștia. Autocarele, autobuzele școlare și serviciile către aeroporturi nu sunt acoperite. Londra are un sistem tarifar separat: o călătorie costă 1,85 lire, iar limita zilnică este de 5,55 lire.\n\n• **Rezultate anterioare:** Anglia a introdus pentru prima dată plafonul de două lire în 2023, înainte ca acesta să fie majorat la trei lire. O evaluare realizată pentru Ministerul Transporturilor a estimat că schema inițială a sporit numărul călătoriilor cu aproximativ 5% în primele zece luni, adăugând circa 30 de milioane de deplasări.\n\n• **Economii estimate:** O persoană care călătorește cu două autobuze pe zi, cinci zile pe săptămână, și plătea câte trei lire pentru fiecare cursă ar putea economisi zece lire săptămânal. Miniștrii au mai promis peste trei miliarde de lire pentru serviciile de autobuz pe parcursul a trei ani."
+ },
+ {
+  "group_id": "group_4b5aebaf40",
+  "tags": [
+   "feherje",
+   "fitnessz",
+   "szivbetegseg",
+   "taplalekkiegeszitok"
+  ],
+  "category": "Általános",
+  "image": "https://www.mediafax.ro/wp-content/uploads/2027/01/sala-de-forta-1200x675.jpg",
+  "is_synthesized": true,
+  "sources_count": 2,
+  "sources": [
+   {
+    "source": "ProTV Stiri",
+    "title": "Excesul de proteine și suplimente în sala de fitness poate pune inima în pericol. Avertismentul unui medic",
+    "link": "https://stirileprotv.ro/divers/excesul-de-proteine-si-suplimente-in-sala-de-fitness-poate-pune-inima-in-pericol-avertismentul-unui-medic.html"
+   },
+   {
+    "source": "Mediafax",
+    "title": "Tot mai mulți tineri se prăbușesc la sală. Avertismentul cardiologilor despre proteine și suplimente",
+    "link": "https://www.mediafax.ro/sanatate/tot-mai-multi-tineri-se-prabusesc-la-sala-avertismentul-cardiologilor-despre-proteine-si-suplimente-23868757"
+   }
+  ],
+  "published_at": 1798891469,
+  "title_hu": "A túlzásba vitt edzés és a fel nem ismert szívbetegség is kockázatot jelenthet",
+  "lead_hu": "A súlyzós edzést végző fiatalok közül sokan a szükségesnél több fehérjét és étrend-kiegészítőt fogyasztanak, ez azonban nem garantál gyorsabb izomépítést. A kardiológusok szerint intenzív terhelésnél egy addig fel nem ismert szívbetegség jelenthet veszélyt, ezért bizonyos tünetekkel edzés előtt orvoshoz kell fordulni.",
+  "content_hu": "• **A fehérjebevitel önmagában nem gyorsítja biztosan az izomépítést:** A szervezet igényét meghaladó mennyiség fogyasztása nem jelent garantált előnyt. A rendelkezésre álló információk szerint a többletfehérje közvetlenül nem bizonyított oka a hirtelen szívmegállásnak; a háttérben gyakran fel nem ismert szívprobléma állhat.\n\n• **Az intenzív terhelés előhozhat rejtett szívbetegséget:** A kemény edzés növeli a pulzust és a vérnyomást, miközben a szív oxigénigénye is emelkedik. A kockázatok között szerepelhet a szívizom megvastagodása, a koszorúerek rendellenessége és az öröklött ritmuszavar.\n\n• **Bizonyos panaszok kivizsgálást indokolnak:** Mellkasi fájdalom, megmagyarázhatatlan légszomj, szédülés vagy ájulás esetén, illetve fiatal korban bekövetkezett családi hirtelen szívhalál esetén ajánlott orvoshoz fordulni az intenzív edzés megkezdése előtt.\n\n• **A fehérjeajánlás függ a terheléstől:** Az Európai Élelmiszerbiztonsági Hatóság felnőtteknek testsúlykilogrammonként napi 0,83 grammot javasol, ami 80 kilogrammnál körülbelül 66 gramm. Sportolóknak a Nemzetközi Sporttáplálkozási Társaság szerint kilogrammonként 1,4–2 gramm lehet megfelelő, vagyis 80 kilogrammos testsúlynál 112–160 gramm.\n\n• **A kiegészítőket körültekintően érdemes használni:** A tejsavófehérje mértékkel általában biztonságos egészséges embereknek, de megfelelő fehérjebevitel tojásból, halból, hüvelyesekből, tejből és diófélékből is elérhető. Vesebetegség esetén óvatosság indokolt, a stimulánsokat tartalmazó készítmények pedig emelhetik a pulzust és a vérnyomást.\n\n• **Az edzés fokozatossága fontos:** A terhelés lassú növelése, a megfelelő pihenés és folyadékbevitel biztonságosabb megközelítés, mint a közösségi médiában látott edzésminták követése.",
+  "title_ro": "Efortul excesiv și bolile de inimă nediagnosticate pot prezenta riscuri",
+  "lead_ro": "Mulți tineri care fac antrenamente cu greutăți consumă mai multe proteine și suplimente decât le sunt necesare, fără ca acest lucru să garanteze dezvoltarea mai rapidă a musculaturii. Cardiologii atrag atenția că efortul intens poate scoate la iveală o afecțiune cardiacă nedepistată, iar anumite simptome justifică un consult medical înaintea antrenamentelor solicitante.",
+  "content_ro": "• **Mai multe proteine nu înseamnă automat rezultate mai bune:** Un aport care depășește necesarul organismului nu garantează o dezvoltare musculară mai rapidă. Potrivit informațiilor disponibile, excesul de proteine nu este dovedit ca o cauză directă a stopului cardiac; în multe cazuri, problema este o afecțiune cardiacă necunoscută.\n\n• **Efortul intens poate evidenția probleme cardiace nedepistate:** Antrenamentele solicitante accelerează pulsul și cresc tensiunea arterială, iar inima are nevoie de mai mult oxigen. Printre afecțiunile asociate riscului se numără îngroșarea mușchiului cardiac, anomaliile arterelor coronare și tulburările de ritm moștenite.\n\n• **Unele simptome impun o evaluare medicală:** Durerea în piept, dificultățile de respirație fără o explicație clară, amețeala sau leșinul, precum și cazurile de moarte subită cardiacă la vârste tinere în familie sunt motive pentru a cere sfatul unui medic înainte de antrenamente intense.\n\n• **Necesarul de proteine depinde de nivelul de activitate:** Autoritatea Europeană pentru Siguranța Alimentară recomandă adulților 0,83 grame pe kilogram de greutate corporală pe zi, aproximativ 66 de grame pentru o persoană de 80 de kilograme. Pentru persoanele active, Societatea Internațională de Nutriție Sportivă indică un interval de 1,4–2 grame pe kilogram, echivalentul a 112–160 de grame la 80 de kilograme.\n\n• **Suplimentele trebuie folosite cu prudență:** Proteina din zer este, în general, sigură pentru persoanele sănătoase dacă este consumată moderat, iar ouăle, peștele, leguminoasele, laptele și nucile pot asigura proteine. Persoanele cu boli renale trebuie să fie prudente, iar produsele cu stimulente pot crește pulsul și tensiunea arterială.\n\n• **Creșterea treptată a efortului este recomandată:** Majorarea graduală a intensității, odihna suficientă și hidratarea sunt preferabile urmării unor modele de antrenament prezentate pe rețelele de socializare."
+ },
+ {
   "group_id": "group_ff066d5a20",
   "tags": [
    "iasi",
@@ -101,44 +717,6 @@
   "title_ro": "OCDE: economia României ar putea reveni la creștere în 2027",
   "lead_ro": "Potrivit prognozei OCDE publicate în decembrie 2026, economia României ar putea scădea cu 0,5% în 2026, apoi ar urma să crească cu 1,9% în 2027 și cu 2,3% în 2028. Inflația este așteptată să se tempereze, în timp ce datoria publică ar putea continua să urce.",
   "content_ro": "• **Creșterea economică:** OCDE estimează o contracție a PIB-ului României de 0,5% în 2026, urmată de avansuri de 1,9% în 2027 și 2,3% în 2028.\n\n• **Inflația și consumul:** Rata medie anuală a inflației ar putea coborî de la 8,4% în 2026 la 4,5% în 2027 și la 3,1% în 2028. După o scădere estimată la 2,2% în 2026, consumul privat ar putea crește cu 2% în 2027 și cu 2,2% în 2028.\n\n• **Dobânda de politică monetară:** Banca Națională a României ar putea începe reducerea dobânzii în trimestrul al treilea din 2027. În scenariul OCDE, aceasta ar coborî de la 6,5%, nivelul consemnat la redactarea raportului, la 5% în 2028.\n\n• **Deficitul și datoria publică:** Deficitul bugetar raportat la PIB ar putea scădea de la 7,8% în 2025 la 6,3% în 2026, 6,1% în 2027 și 5,8% în 2028. Datoria publică este estimată să urce de la 60,4% din PIB în 2026 la 63,1% în 2027 și 65,9% în 2028.\n\n• **Riscuri și industrie:** OCDE indică drept riscuri dezechilibrele bugetare, deprecierea leului și posibile noi creșteri ale prețurilor la energie. În primele nouă luni din 2026, producția industrială a României a scăzut în medie cu 4%, iar încrederea mediului de afaceri a ajuns la un minim record."
- },
- {
-  "group_id": "group_ba36c98220",
-  "tags": [
-   "romania",
-   "hataratkelok",
-   "forgalom",
-   "foeni",
-   "moravita"
-  ],
-  "category": "Általános",
-  "image": "https://www.mediafax.ro/wp-content/uploads/2027/01/7344880-mediafax_foto-sebastian_tataru-1200x800.jpg",
-  "is_synthesized": true,
-  "sources_count": 3,
-  "sources": [
-   {
-    "source": "Săptămâna Financiară",
-    "title": "Trafic intens la Foeni, Jimbolia și Moravița: Poliția de Frontieră indică rute alternative pentru șoferi",
-    "link": "https://www.sfin.ro/trafic-frontiera-rute-alternative/"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Trafic intens la intrarea în România, în punctele de frontieră Foeni, Jimbolia și Moravița. Ce alternative pot lua în considerare șoferii",
-    "link": "https://www.mediafax.ro/stirile-zilei/trafic-intens-la-intrarea-in-romania-in-punctele-de-frontiera-foeni-jimbolia-si-moravita-ce-alternative-pot-lua-in-considerare-soferii-23868764"
-   },
-   {
-    "source": "News.ro",
-    "title": "Aglomeraţie la intrarea în ţară dinspre Serbia la punctele de trecere a frontierei de la Foeni, Jimbolia şi Moraviţa. Poliţia de Frontieră recomandă şoferilor să aleagă alte rute pentru a intra în România",
-    "link": "https://www.news.ro/eveniment/aglomeratie-intrarea-tara-dinspre-serbia-punctele-trecere-frontierei-foeni-jimbolia-moravita-politia-frontiera-recomanda-soferilor-aleaga-rute-intra-romania-1922402902192027011323112365"
-   }
-  ],
-  "published_at": 1798890850,
-  "title_hu": "Torlódás alakult ki három szerb–román határátkelőnél",
-  "lead_hu": "Szombat délután Foeni, Jimbolia és Moravița átkelőinél akár 40 perces várakozás is kialakult a Romániába belépő autósoknak. A határőrség alternatív útvonalak igénybevételét javasolta.",
-  "content_hu": "• **Akár 40 perces várakozás** alakult ki szombat délután a Szerbia felől Romániába vezető Foeni, Jimbolia és Moravița határátkelőknél.\n\n• **Más átkelők is választhatók:** a hatóság Valcani és Lunga, valamint Naidăș, Porțile de Fier I és Porțile de Fier II irányát ajánlotta alternatívaként.\n\n• **Valcani és Lunga nyitvatartása** 8 és 20 óra közötti; ezeken a pontokon személyautók és legfeljebb 3,5 tonnás járművek kelhetnek át.\n\n• **Indulás előtt érdemes tájékozódni** a várakozási időkről, a nyitvatartásról és a járművekre vonatkozó korlátozásokról, valamint ellenőrizni kell az úti okmányok érvényességét.",
-  "title_ro": "Aglomerație la trei puncte de trecere a frontierei dintre Serbia și România",
-  "lead_ro": "Sâmbătă după-amiază, șoferii care intrau în România au așteptat până la 40 de minute la Foeni, Jimbolia și Moravița. Poliția de Frontieră le-a recomandat să ia în calcul rute alternative.",
-  "content_ro": "• **Așteptarea a ajuns până la 40 de minute** sâmbătă după-amiază la punctele Foeni, Jimbolia și Moravița, pe sensul de intrare în România dinspre Serbia.\n\n• **Există și alte variante de trecere:** autoritățile au indicat punctele Valcani și Lunga, precum și Naidăș, Porțile de Fier I și Porțile de Fier II.\n\n• **Programul punctelor Valcani și Lunga** este între orele 08:00 și 20:00; acestea pot fi folosite de autoturisme și vehicule cu masa de cel mult 3,5 tone.\n\n• **Înainte de plecare, șoferii sunt sfătuiți să se informeze** despre timpii de așteptare, orarul de funcționare și restricțiile pentru vehicule, precum și să verifice valabilitatea documentelor de călătorie."
  },
  {
   "group_id": "group_5e3e222881",
@@ -773,78 +1351,6 @@
   "title_ro": "A murit preotul pensionar Páll Antal",
   "lead_ro": "Páll Antal, protopop onorific și preot pensionar, a murit la 31 decembrie 2026, la vârsta de 70 de ani. A slujit ca paroh la Sighișoara între 2009 și 2020, iar înmormântarea sa va avea loc la 5 ianuarie, la Luduș.",
   "content_ro": "• **Moartea lui Páll Antal** Protopopul onorific a murit la 31 decembrie 2026, în al 70-lea an de viață și în al 44-lea an de preoție.\n\n• **Formarea și hirotonirea** S-a născut la Luduș, la 20 ianuarie 1957, a studiat teologia la Alba Iulia și a fost hirotonit preot la 19 iunie 1983.\n\n• **Locurile în care a slujit** A activat la Sfântu Gheorghe și Zagon, iar între 1993 și 2009 a fost preot vicar la București și preotul comunității maghiare. În perioada 1997–2001 a îndeplinit și funcția de secretar general al Conferinței Episcopilor Catolici din România.\n\n• **Anii de la Sighișoara** Din 2009 până în 2020 a fost parohul bisericii Sfântul Iosif din Sighișoara. Ulterior, a slujit ca preot ajutător la Gheorgheni, apoi a locuit la Căminul pentru Vârstnici Sfânta Elisabeta.\n\n• **Priveghiul și înmormântarea** Priveghiul va avea loc la Gheorgheni în 3 ianuarie și la Luduș în 4 ianuarie. Slujba de înmormântare este programată pentru 5 ianuarie, de la ora 13:00, la biserica romano-catolică „Adormirea Maicii Domnului” din Luduș; va fi înmormântat în mormântul familiei."
- },
- {
-  "group_id": "group_e78306cf42",
-  "tags": [
-   "iran",
-   "mojtaba-khamenei",
-   "izraeli-iran-konfliktus",
-   "amerikai-iran-konfliktus"
-  ],
-  "category": "Általános",
-  "image": "https://www.mediafax.ro/wp-content/uploads/2025/06/8051025-hepta_mediafax_foto-abacapress_hepta-1024x683.jpg",
-  "is_synthesized": true,
-  "sources_count": 10,
-  "sources": [
-   {
-    "source": "News.ro",
-    "title": "ATACURI ÎN IRAN - Ministrul iranian de Externe, Abbas Araghchi, pare să răspundă atacurilor americano-israeliene",
-    "link": "https://www.news.ro/externe/atacuri-in-iran-ministrul-iranian-de-externe-abbas-araghchi-pare-sa-raspunda-atacurilor-americano-israeliene-1922405702122027010523111303"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Israelul are indicii puternice că liderul suprem al Iranului se afla în clădirea bombardată și crede că l-a ucis. Oficial american: „Dacă era acolo, este mort”",
-    "link": "https://www.mediafax.ro/externe/israelul-are-indicii-puternice-ca-liderul-suprem-al-iranului-se-afla-in-cladirea-bombardata-si-crede-ca-l-a-ucis-oficial-american-daca-era-acolo-este-mort-23868610"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Explozii în trei mari orașe din Iran. Axios: Israelul ar fi încercat să îl asasineze pe liderul suprem Mojtaba Khamenei | Trump confirmă atacurile și lansează noi amenințări",
-    "link": "https://www.mediafax.ro/externe/explozii-in-trei-mari-orase-din-iran-axios-israelul-ar-fi-incercat-sa-il-asasineze-pe-liderul-suprem-mojtaba-khamenei-trump-confirma-atacurile-si-lanseaza-noi-amenintari-23868533"
-   },
-   {
-    "source": "ProTV Stiri",
-    "title": "Israelul a încercat să îl asasineze pe liderul suprem al Iranului. Ce se știe despre soarta lui Mojtaba Khamenei",
-    "link": "https://stirileprotv.ro/stiri/international/israelul-a-incercat-sa-il-asasineze-pe-liderul-suprem-al-iranului-ce-se-stie-despre-soarta-lui-mojtaba-khamenei.html"
-   },
-   {
-    "source": "HotNews.ro",
-    "title": "Reacția Iranului: „Vom aplica lovituri devastatoare dușmanilor și aliaților lor”",
-    "link": "https://hotnews.ro/reactia-iranului-vom-aplica-lovituri-devastatoare-dusmanilor-si-aliatilor-lor-2447381"
-   },
-   {
-    "source": "ProTV Stiri",
-    "title": "Surse din Israel afirmă că liderul suprem al Iranului, Mojtaba Khamenei, ar fi fost ucis în bombarmament. Iranul infirmă",
-    "link": "https://stirileprotv.ro/stiri/international/surse-din-israel-afirma-ca-liderul-suprem-al-iranului-mojtaba-khamenei-ar-fi-fost-ucis-in-bombarmament-iranul-infirma.html"
-   },
-   {
-    "source": "Ziarul Financiar",
-    "title": "Surse israeliene susţin că liderul suprem al Iranului, Mojtaba Khamenei, a fost ucis",
-    "link": "https://www.zf.ro/business-international/surse-israeliene-sustin-ca-liderul-suprem-al-iranului-mojtaba-khamenei-a-fost-ucis-23325234"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Surse israeliene susțin că liderul suprem al Iranului, Mojtaba Khamenei, a fost ucis",
-    "link": "https://www.mediafax.ro/externe/surse-israeliene-sustin-ca-liderul-suprem-al-iranului-mojtaba-khamenei-a-fost-ucis-23868752"
-   },
-   {
-    "source": "G4Media",
-    "title": "Presa din Israel: Liderul suprem al Iranului, Mojtaba Khamenei, ar fi fost ucis într-un bombardament",
-    "link": "https://www.g4media.ro/presa-din-israel-liderul-suprem-al-iranului-mojtaba-khamenei-ar-fi-fost-ucis-intr-un-bombardament.html"
-   },
-   {
-    "source": "HotNews.ro",
-    "title": "Cine este Mojtaba Khamenei, liderul suprem al Iranului, și ce se știe despre el după atacurile SUA și Israel",
-    "link": "https://hotnews.ro/cine-este-mojtaba-khamenei-liderul-suprem-al-iranului-si-ce-se-stie-despre-el-dupa-atacurile-sua-si-israel-2447586"
-   }
-  ],
-  "published_at": 1798889151,
-  "title_hu": "Ellentmondó hírek Mojtaba Khamenei sorsáról az iráni légicsapások után",
-  "lead_hu": "Izraeli forrásokra hivatkozó médiumok szerint Mojtaba Khamenei életét veszíthette a Mashhadban végrehajtott légicsapásban, de halálát hivatalosan nem erősítették meg. Donald Trump szerint a következő 24–48 órában válhat világosabbá, mi történt az iráni vezetővel és Ahmad Vahidivel.",
-  "content_hu": "• **Mojtaba Khamenei haláláról szóló, meg nem erősített értesülések** Izraeli sajtóforrások azt állították, hogy Irán legfelsőbb vezetője meghalt a Mashhadban végrehajtott támadásban. Az izraeli hadsereg megerősítette, hogy Khamenei a művelet célpontjai között volt, de közölte: még vizsgálja a csapás eredményét. A halálhírt nem támasztották alá nyilvános bizonyítékokkal, és hivatalos megerősítés sem érkezett.\n\n• **Eltérő közlések az iráni vezető állapotáról** Egyes beszámolók szerint Irán cáfolta Khamenei halálát, Abbas Araghchi külügyminiszter pedig a hírek alapján regionális vezetőknek azt mondta, hogy a legfelsőbb vezető túlélte a támadást. Donald Trump amerikai elnök úgy vélte, hogy Khamenei és Ahmad Vahidi, a Forradalmi Gárda parancsnoka is meghalhatott; az erre vonatkozó esélyt 50–50, illetve akár 70–30 arányúnak nevezte, és 24–48 órás időtávon belüli tisztázást valószínűsített.\n\n• **Ahmad Vahidi sorsa sem tisztázott** A beszámolók szerint a Forradalmi Gárda vezetője szintén a csapások célpontjai között volt, és egyes értesülések a halálát is felvetették. Ezt az információt sem erősítették meg, az N12 tudósítása pedig nem közölt adatot Vahidi állapotáról.\n\n• **Saeed Jalili haláláról iráni közlés is megjelent** Az IRNA az iráni elnök részvétnyilvánításáról számolt be Jalili halála után. A korábbi nukleáris főtárgyaló a Legfelsőbb Nemzetbiztonsági Tanácsban a legfelsőbb vezető képviselője volt. A korábbi beszámolók családtagjai halálát is említették.\n\n• **Mojtaba Khamenei a korábbi legfelsőbb vezető fia** Az 57 éves Mojtaba Khamenei apja, Ali Khamenei február 28-i halála után került az iráni legfelsőbb vezetői tisztségbe; a Szakértők Gyűlése márciusban választotta meg.",
-  "title_ro": "Informații contradictorii despre soarta lui Mojtaba Khamenei după atacurile aeriene din Iran",
-  "lead_ro": "Presa care citează surse israeliene a relatat că Mojtaba Khamenei ar fi murit în urma unui atac aerian asupra complexului din Mashhad, însă decesul nu a fost confirmat oficial. Donald Trump a spus că situația liderului iranian și cea a lui Ahmad Vahidi s-ar putea clarifica în următoarele 24–48 de ore.",
-  "content_ro": "• **Moartea lui Mojtaba Khamenei nu a fost confirmată** Mai multe publicații israeliene au transmis, citând surse proprii, că liderul suprem al Iranului ar fi fost ucis în atacul de la Mashhad. Armata israeliană a confirmat că l-a vizat, dar a precizat că încă evaluează rezultatul operațiunii. Nu au fost prezentate public dovezi care să confirme decesul.\n\n• **Declarațiile despre starea liderului iranian diferă** Unele relatări au indicat că Iranul a infirmat moartea lui Khamenei, iar ministrul de externe Abbas Araghchi le-ar fi comunicat unor lideri din regiune că acesta a supraviețuit. Președintele american Donald Trump a spus că atât Khamenei, cât și Ahmad Vahidi, comandantul Gărzii Revoluționare, ar putea fi morți. El a evaluat șansele la 50-50, posibil 70-30, și a estimat că ar putea exista informații mai clare în 24–48 de ore.\n\n• **Situația lui Ahmad Vahidi rămâne necunoscută** Potrivit relatărilor, comandantul Gărzii Revoluționare a fost, de asemenea, vizat de atacuri, iar unele informații au sugerat că ar fi fost ucis. Nici acest lucru nu a fost confirmat; relatarea N12 nu a precizat ce s-a întâmplat cu Vahidi.\n\n• **IRNA a relatat despre moartea lui Saeed Jalili** Agenția iraniană a transmis că președintele Masoud Pezeshkian a prezentat condoleanțe după decesul lui Jalili. Fostul negociator nuclear îl reprezenta pe liderul suprem în Consiliul Suprem de Securitate Națională. Relatările anterioare au menționat și moartea unor membri ai familiei sale.\n\n• **Mojtaba Khamenei este fiul fostului lider suprem** În vârstă de 57 de ani, el a preluat funcția după moartea tatălui său, Ali Khamenei, la 28 februarie. Adunarea Experților l-a ales în martie."
  },
  {
   "group_id": "group_26bfa6c8e6",
@@ -2618,53 +3124,6 @@
   "title_ro": "Politica din România ar putea rămâne fragilă în 2027",
   "lead_ro": "După criza politică din România din 2026, tensiunile guvernamentale ar putea continua și în 2027, în timp ce problemele economice și politice de fond rămân nerezolvate. Analiștii consideră că deciziile bugetare vor pune guvernarea la încercare, iar pentru toamnă este luată în calcul și posibilitatea unei noi crize.",
   "content_ro": "• **Cauzele crizei persistă:** După turbulențele politice din 2026, actorii care susțin actuala formulă de guvernare continuă să aibă interese și priorități diferite.\n\n• **Deciziile economice pot testa guvernul:** Măsurile economice și bugetare din 2027 ar putea scoate la iveală divergențele din interiorul guvernării, în timp ce opoziția parlamentară exercită presiuni.\n\n• **Riscurile politice ar putea crește în toamnă:** Politologul Sergiu Mişcoiu anticipează pentru prima parte a anului o confruntare politică de durată și nu exclude apariția unei noi crize majore în toamnă.\n\n• **O criză guvernamentală nu este inevitabilă:** Analistul George Jiglău apreciază că tensiunile politice pot continua în 2027, fără ca acestea să ducă în mod necesar la o criză guvernamentală de amploarea celei din 2026."
- },
- {
-  "group_id": "group_1e568c0f20",
-  "tags": [
-   "tulcea",
-   "ro-alert",
-   "dron-riasztas",
-   "romania"
-  ],
-  "category": "Általános",
-  "image": "https://www.g4media.ro/wp-content/uploads/2025/11/Comuna-Grindu-Tulcea.jpeg",
-  "is_synthesized": true,
-  "sources_count": 5,
-  "sources": [
-   {
-    "source": "G4Media",
-    "title": "Tulcea începe anul cu o nouă alertă de drone / Au fost peste 150 de alerte în 2026, în județ",
-    "link": "https://www.g4media.ro/tulcea-incepe-anul-cu-o-noua-alerta-de-drone-au-fost-peste-150-de-alerte-in-2026-in-judet.html"
-   },
-   {
-    "source": "Adevărul",
-    "title": "RO-Alert în Tulcea, sâmbătă dimineață, privind o posibilă incursiune de drone. Locuitorii, îndemnați să se adăpostească",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/ro-alert-in-tulcea-sambata-dimineata-privind-o-2583262.html"
-   },
-   {
-    "source": "Mediafax",
-    "title": "Tulcea începe anul cu o nouă alertă de drone. 161 de mesaje RO-Alert au fost transmise în 2026",
-    "link": "https://www.mediafax.ro/social/23868661-23868661"
-   },
-   {
-    "source": "Digi24",
-    "title": "Alertă privind posibile incursiuni de drone pentru judeţul Tulcea. A fost emis mesaj RO-Alert",
-    "link": "https://www.digi24.ro/stiri/actualitate/alerta-privind-posibile-incursiuni-de-drone-pentru-judetul-tulcea-a-fost-emis-mesaj-ro-alert-4102907"
-   },
-   {
-    "source": "News.ro",
-    "title": "Alertă privind posibile incursiuni ale dronelor, pentru judeţul Tulcea",
-    "link": "https://www.news.ro/eveniment/alerta-privind-posibile-incursiuni-ale-dronelor-pentru-judetul-tulcea-1922400202332027010823111524"
-   }
-  ],
-  "published_at": 1798872294,
-  "title_hu": "Drónveszély miatt adtak ki RO-Alert-riasztást Tulcea megyében",
-  "lead_hu": "Január 2-án reggel drónok lehetséges behatolására figyelmeztető RO-Alert-üzenetet küldtek Tulcea megye északi részére. A román radarok egy, az ukrán légtérben, Vâlcove településtől keletre észlelt légi célt követtek, két F–16-os pedig felszállt.",
-  "content_hu": "• **Riasztás január 2-án:** A hatóságok 7:57-kor RO-Alert-üzenetet küldtek Tulcea megye északi részének lakói számára, és arra kérték őket, hogy keressenek menedéket.\n\n• **Légi megfigyelés:** A román védelmi minisztérium radarjai egy légi célt észleltek az ukrán légtérben, Vâlcove településtől keletre. A román légierő két F–16-os repülőgépe felszállt a fetesti-i 86. légibázisról.\n\n• **Korábbi riasztás:** A térségben legutóbb december 30-án este adtak ki hasonló figyelmeztetést.\n\n• **Éves összesítés:** Tulcea megyében 2026-ban összesen 161 RO-Alert-üzenetet küldtek ki: november végéig 146-ot, decemberben pedig további 15-öt.",
-  "title_ro": "Alertă RO-Alert privind dronele, în județul Tulcea",
-  "lead_ro": "În dimineața zilei de 2 ianuarie, locuitorii din nordul județului Tulcea au primit un mesaj RO-Alert privind o posibilă incursiune a dronelor. Radarele românești au detectat o țintă aeriană în spațiul ucrainean, la est de Vâlcove, iar două avioane F-16 au decolat.",
-  "content_ro": "• **Avertizare pe 2 ianuarie:** La ora 07:57, autoritățile au transmis un mesaj RO-Alert pentru nordul județului Tulcea și le-au recomandat locuitorilor să se adăpostească.\n\n• **Contact radar:** Sistemele Ministerului Apărării Naționale au identificat o țintă aeriană în spațiul ucrainean, la est de localitatea Vâlcove. Două aeronave F-16 românești au decolat de la Baza 86 Aeriană Fetești.\n\n• **Avertizarea precedentă:** Un mesaj similar fusese emis în zonă în seara de 30 decembrie.\n\n• **Bilanț anual:** În 2026 au fost transmise 161 de mesaje RO-Alert în județul Tulcea: 146 până la sfârșitul lunii noiembrie și încă 15 în decembrie."
  },
  {
   "group_id": "group_2b014625af",
